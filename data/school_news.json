@@ -1,8 +1,37 @@
 {
-  "fetched_at": "2026-11-28T04:07:25Z",
+  "fetched_at": "2026-11-29T03:28:27Z",
   "source": "各校公式ホームページ（小牧市立学校）",
   "max_items": 3,
   "schools": [
+    {
+      "slug": "sue-e",
+      "level": "elem",
+      "names": {
+        "ja": "陶小学校",
+        "ja_kids": "すえ小学校",
+        "en": "Sue Elem. School",
+        "zh": "陶小学"
+      },
+      "url": "https://www.komaki-aic.ed.jp/sue-e/",
+      "latest_date": "2026-11-29",
+      "items": [
+        {
+          "title": "11/29 スクールバス体験乗車会",
+          "date": "2026-11-29",
+          "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136731189?tm=20261129110543"
+        },
+        {
+          "title": "11/27 今日の給食",
+          "date": "2026-11-29",
+          "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136725933?tm=20261127133754"
+        },
+        {
+          "title": "４年生 楽しかったね☆",
+          "date": "2026-11-27",
+          "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136724732?tm=20261127120124"
+        }
+      ]
+    },
     {
       "slug": "hikarigaoka-j",
       "level": "jhs",
@@ -58,35 +87,6 @@
           "title": "【職業人体験】",
           "date": "2026-11-27",
           "url": "https://www.komaki-aic.ed.jp/toryo_j/weblog/136727203?tm=20261127165841"
-        }
-      ]
-    },
-    {
-      "slug": "sue-e",
-      "level": "elem",
-      "names": {
-        "ja": "陶小学校",
-        "ja_kids": "すえ小学校",
-        "en": "Sue Elem. School",
-        "zh": "陶小学"
-      },
-      "url": "https://www.komaki-aic.ed.jp/sue-e/",
-      "latest_date": "2026-11-27",
-      "items": [
-        {
-          "title": "４年生 楽しかったね☆",
-          "date": "2026-11-27",
-          "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136724732?tm=20261127120124"
-        },
-        {
-          "title": "１・２年生校外学習",
-          "date": "2026-11-26",
-          "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136719496?tm=20261126153036"
-        },
-        {
-          "title": "たくさんの学びがあった校外学習！",
-          "date": "2026-11-26",
-          "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136719726?tm=20261126154651"
         }
       ]
     },
