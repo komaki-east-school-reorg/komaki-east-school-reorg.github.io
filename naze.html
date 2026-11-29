@@ -177,6 +177,23 @@
     .nz-n { display: inline-block; white-space: nowrap; background: var(--primary); color: var(--white); border-radius: 999px; padding: .05rem .6rem; font-size: .8rem; font-weight: 800; margin-top: .25rem; }
     .nz-steps li:nth-child(2) .nz-n { margin-left: .3rem; } .nz-steps li:nth-child(3) .nz-n { margin-left: .6rem; }
     .nz-steps p { margin: 0; }
+    .nz-tree { list-style: none; margin: 0; padding: 0; display: grid; gap: .8rem; }
+    .nz-tree > li { border-left: 3px solid var(--border); padding-left: .6rem; min-width: 0; }
+    .nz-tree summary { cursor: pointer; list-style: none; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: .2rem .6rem; align-items: start; }
+    .nz-tree summary::-webkit-details-marker { display: none; }
+    .nz-tree summary::after { content: "＋"; font-weight: 800; color: var(--primary); }
+    .nz-tree details[open] > summary::after { content: "−"; }
+    .nz-tree summary > [data-i18n] { display: block; margin: 0; }
+    .nz-tree .nz-steps { margin: .7rem 0 0 .6rem; }
+    .nz-end { border: 1px solid var(--border); border-radius: 10px; padding: .25rem .7rem; font-size: .82rem; font-weight: 700; line-height: 1.6; }
+    .nz-tree .nz-end { margin: .6rem 0 0 .6rem; display: inline-block; }
+    .nz-end--root { border: 2px solid var(--primary); } .nz-end--unk { border-style: dashed; }
+    .nz-legend { list-style: none; margin: .4rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
+    .nz-back { background: var(--white); border-radius: 0 12px 12px 0; padding: .7rem 1rem; margin: 1rem 0 0; }
+    .nz-back b { display: block; color: var(--primary-dark); }
+    .nz-all { font: inherit; font-weight: 700; margin-top: .8rem; padding: .5rem 1rem; min-height: 44px; border: 2px solid var(--primary); border-radius: 999px; background: var(--white); color: var(--primary-dark); cursor: pointer; }
+    .nz-all[aria-pressed="true"] .nz-all-o, .nz-all[aria-pressed="false"] .nz-all-c { display: none; }
+    .nz-com { padding-left: 1.3rem; } .nz-com li { line-height: 1.85; margin-bottom: .35rem; } .nz-com a { display: inline-block; padding: 0 .3rem; }
     .nz-root { margin: 1rem 0 0; background: var(--primary-dark); color: var(--white); border-radius: 14px; padding: .8rem 1.1rem; display: flex; flex-wrap: wrap; gap: .3rem .8rem; align-items: baseline; }
     .nz-root-l { flex: none; background: var(--accent); color: var(--primary-dark); border-radius: 999px; padding: .05rem .7rem; font-size: .82rem; font-weight: 800; }
     .nz-root p { margin: 0; flex: 1 1 16rem; font-size: .95rem; line-height: 1.8; }
@@ -368,13 +385,17 @@
         <li data-i18n="naze_m_fig2">「なぜ？」をくり返す</li>
         <li data-i18n="naze_m_fig3">真因（根っこの原因）</li>
       </ol>
-      <p data-i18n="naze_m_p2">このページは、デンソーの工場での実践を紹介した本の考え方にならい、次の3つを守ります。</p>
+      <p data-i18n="naze_m_p2">このページは、デンソーの工場での実践を紹介した本の考え方にならう3つと、なぜなぜ分析で広く行われている2つの、あわせて5つを守ります。</p>
       <ul class="nz-rules">
         <li data-i18n-html="naze_m_r1"><strong>2つの道で掘る</strong>：「なぜ起きたか（起きた原因）」と「なぜ防げなかったか（しくみの原因）」を分けて考えます。</li>
         <li data-i18n-html="naze_m_r2"><strong>人ではなく、しくみに向ける</strong>：だれかを責めるのではなく、決め方や手順のどこに穴があったかを探します。</li>
         <li data-i18n-html="naze_m_r3"><strong>1段ずつ確かめる</strong>：各段の答えに、【事実】（公表資料にもとづき出典つき）か 🔎（当サイトの見方）の印を付けます。</li>
+        <li data-i18n-html="naze_m_r4"><strong>原因が複数あれば枝を分ける</strong>：一つの「なぜ？」の答えは一つとは限りません。A・B・Cの枝に分け、それぞれを別に掘ります。（広く行われている進め方）</li>
+        <li data-i18n-html="naze_m_r5"><strong>「だから」で読み返す</strong>：いちばん深い答えから「だから」でさかのぼり、問題までつながるかを確かめます。（広く行われている進め方）</li>
       </ul>
       <p class="nz-src" data-i18n="naze_m_src">出典：『デンソーから学んだ本当の「なぜなぜ分析」』（日刊工業新聞社、2017年）。手法を紹介するための参照で、本書やデンソーがこの計画を分析したものではありません。</p>
+      <p data-i18n="naze_m_end">枝の終わりには印を付けます。すべての枝が真因に届くわけではありません。</p>
+      <ul class="nz-legend"><li class="nz-end nz-end--root" data-i18n="naze_end_root">🔴 真因：しくみを変えれば手が打てる</li><li class="nz-end nz-end--stop" data-i18n="naze_end_stop">⬜ ここで止める：市だけでは変えられない</li><li class="nz-end nz-end--unk" data-i18n="naze_end_unk">❓ 公表資料では確かめられない</li></ul>
       <p style="margin-top:1rem;" data-i18n="naze_list_lead">出発点は、計画そのものが抱える次の5つの問題点です。</p>
       <ol class="nz-list">
         <li><a href="#why-purpose" data-i18n="naze_a1_t">教育の質が、計画の第一の目的になっていない</a></li>
@@ -383,6 +404,7 @@
         <li><a href="#why-design" data-i18n="naze_a4_t">統合後の学校の姿が、閉校の決定より後回しになっている</a></li>
         <li><a href="#why-process" data-i18n="naze_a5_t">決め方の中に、住民が変えられる余地が見えない</a></li>
       </ol>
+      <p><button type="button" class="nz-all" id="nz-all" aria-pressed="false" hidden><span class="nz-all-o" data-i18n="naze_open">すべての枝を開く</span><span class="nz-all-c" data-i18n="naze_close">すべての枝を閉じる</span></button></p>
     </div>
   </section>
 
@@ -393,21 +415,42 @@
       <div class="nz-paths">
         <div class="nz-path">
           <p class="nz-path-h" data-i18n="naze_path1">起きた原因の道</p>
-          <ol class="nz-steps">
-            <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>1</span><p class="rev-fact" data-i18n="naze_a1_o1">【事実】市は児童生徒数の見込みから「学校再編に猶予はない」とし、最短で実施できる令和9年度に第1期を行うと決めました（パブリックコメントへの市の考え方）。</p></li>
-            <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>2</span><p class="rev-fact" data-i18n="naze_a1_o2">【事実】新しい学校の教育目標と教育課程は、再編を決めたあとの令和7年7月から、学校再編準備調査研究委員会が協議しています（篠岡地区学校再編だより）。</p></li>
-            <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>3</span><p class="rev-view" data-i18n="naze_a1_o3">🔎 期限から逆算して進めたため、「学校をいくつにするか」が先に決まり、「何を良くするか」は新しい学校で考える順番になりました。</p></li>
+          <ol class="nz-tree">
+            <li><details open><summary><span class="nz-n"><span data-i18n="naze_why">なぜ</span>1-A</span><span class="rev-view" data-i18n="naze_a1_o3">🔎 期限から逆算して進めたため、「学校をいくつにするか」が先に決まり、「何を良くするか」は新しい学校で考える順番になりました。</span></summary>
+              <ol class="nz-steps">
+                <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>2</span><p class="rev-fact" data-i18n="naze_a1_o2">【事実】新しい学校の教育目標と教育課程は、再編を決めたあとの令和7年7月から、学校再編準備調査研究委員会が協議しています（篠岡地区学校再編だより）。</p></li>
+                <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>3</span><p class="rev-fact" data-i18n="naze_a1_o1">【事実】市は児童生徒数の見込みから「学校再編に猶予はない」とし、最短で実施できる令和9年度に第1期を行うと決めました（パブリックコメントへの市の考え方）。</p></li>
+              </ol>
+              <p class="nz-end nz-end--root"><span data-i18n="naze_end_root">🔴 真因：しくみを変えれば手が打てる</span></p></details></li>
+            <li><details><summary><span class="nz-n"><span data-i18n="naze_why">なぜ</span>1-B</span><span class="rev-view" data-i18n="naze_a1_ob2">🔎 出発点が「人数」と「建物」だったため、答えも「学校をいくつにし、どの校舎を使うか」の形になりました。</span></summary>
+              <ol class="nz-steps">
+                <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>2</span><p class="rev-fact" data-i18n="naze_a1_ob1">【事実】市の検討は、児童生徒数の減少と学校施設の老朽化という2つの課題から始まりました（パブリックコメントへの市の考え方）。</p></li>
+              </ol>
+              <p class="nz-end nz-end--root"><span data-i18n="naze_end_root">🔴 真因：しくみを変えれば手が打てる</span></p></details></li>
+            <li><details><summary><span class="nz-n"><span data-i18n="naze_why">なぜ</span>1-C</span><span class="rev-view" data-i18n="naze_a1_oc2">🔎 教育を第一に掲げてはいますが、「規模が整えば学びが良くなる」という前提を、何で確かめるのかが示されていません。</span></summary>
+              <ol class="nz-steps">
+                <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>2</span><p class="rev-fact" data-i18n="naze_a1_oc1">【事実】市は「よりよい教育環境の整備が第一」とし、学び合いには一定の学校規模が必要なので再編すると説明しています（パブリックコメントへの市の考え方）。</p></li>
+              </ol>
+              <p class="nz-end nz-end--unk"><a href="review.html#rev-open" data-i18n="naze_end_unk">❓ 公表資料では確かめられない</a></p></details></li>
           </ol>
         </div>
         <div class="nz-path">
           <p class="nz-path-h" data-i18n="naze_path2">防げなかった原因の道（しくみ）</p>
-          <ol class="nz-steps">
-            <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>1</span><p class="rev-fact" data-i18n="naze_a1_c1">【事実】市の適正規模は1校12〜24学級という学級の数の基準で、市は「適正規模は学級の数のことで、1学級の人数ではない」と計画に書き加えました（新たな学校づくり推進計画）。</p></li>
-            <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>2</span><p class="rev-view" data-i18n="naze_a1_c2">🔎 学級の数の基準は「規模が足りているか」を測る物差しで、「学びが良くなったか」を測る物差しではありません。後者を決める手順が、計画づくりの中にありませんでした。</p></li>
-            <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>3</span><p class="rev-fact" data-i18n="naze_a1_c3">【事実】市は、小規模校には一人一人に目が届きやすい良さがあると認めたうえで、クラス替えができない、活躍の場を確保しにくいなどの課題を挙げています（パブリックコメントへの市の考え方）。</p></li>
+          <ol class="nz-tree">
+            <li><details open><summary><span class="nz-n"><span data-i18n="naze_why">なぜ</span>1-A</span><span class="rev-view" data-i18n="naze_a1_c2">🔎 学級の数の基準は「規模が足りているか」を測る物差しで、「学びが良くなったか」を測る物差しではありません。後者を決める手順が、計画づくりの中にありませんでした。</span></summary>
+              <ol class="nz-steps">
+                <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>2</span><p class="rev-fact" data-i18n="naze_a1_c1">【事実】市の適正規模は1校12〜24学級という学級の数の基準で、市は「適正規模は学級の数のことで、1学級の人数ではない」と計画に書き加えました（新たな学校づくり推進計画）。</p></li>
+              </ol>
+              <p class="nz-end nz-end--root"><span data-i18n="naze_end_root">🔴 真因：しくみを変えれば手が打てる</span></p></details></li>
+            <li><details><summary><span class="nz-n"><span data-i18n="naze_why">なぜ</span>1-B</span><span class="rev-view" data-i18n="naze_a1_cb2">🔎 小規模校の良さと課題は並べられていますが、同じ物差しで比べる手順が無いため、良さは判断に生かされませんでした。</span></summary>
+              <ol class="nz-steps">
+                <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>2</span><p class="rev-fact" data-i18n="naze_a1_c3">【事実】市は、小規模校には一人一人に目が届きやすい良さがあると認めたうえで、クラス替えができない、活躍の場を確保しにくいなどの課題を挙げています（パブリックコメントへの市の考え方）。</p></li>
+              </ol>
+              <p class="nz-end nz-end--root"><span data-i18n="naze_end_root">🔴 真因：しくみを変えれば手が打てる</span></p></details></li>
           </ol>
         </div>
       </div>
+      <p class="nz-back rev-view"><b data-i18n="naze_back">「だから」で読み返す</b><span data-i18n-html="naze_a1_bk">学びを確かめる物差しを決める手順が無かった。<strong>だから</strong>、測れる「学級の数」が目的の代わりになった。<strong>だから</strong>、教育の質は掲げられても、計画を動かす目的にはならなかった。</span></p>
       <div class="nz-root"><span class="nz-root-l" data-i18n="naze_root_lbl">この道の真因</span><p data-i18n="naze_a1_r">計画の目的が「教育の質を上げること」ではなく「規模の基準を満たすこと」として組み立てられ、質を確かめる物差しを持つしくみが無かったこと。</p></div>
     </div>
   </section>
@@ -419,21 +462,46 @@
       <div class="nz-paths">
         <div class="nz-path">
           <p class="nz-path-h" data-i18n="naze_path1">起きた原因の道</p>
-          <ol class="nz-steps">
-            <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>1</span><p class="rev-fact" data-i18n="naze_a2_o1">【事実】市は、0〜5歳の人数がわかるので、今後6年間の児童生徒数はかなり正確に見込めると説明しています（パブリックコメントへの市の考え方）。</p></li>
-            <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>2</span><p class="rev-view" data-i18n="naze_a2_o2">🔎 6年先までの数は、すでに生まれている子の数でほぼ決まります。そのため見込みは「いまの流れが続いたら」の数になり、住まいや転入が変わったときの数は考えに入りません。</p></li>
-            <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>3</span><p class="rev-fact" data-i18n="naze_a2_o3">【事実】篠岡地区の19歳以下は20年前の半分以下、65歳以上は約2.5倍です。一方、東部地域の従業者数は平成21年の12,388人から平成26年の20,671人へ増えました（東部振興構想）。</p></li>
+          <ol class="nz-tree">
+            <li><details open><summary><span class="nz-n"><span data-i18n="naze_why">なぜ</span>1-A</span><span class="rev-view" data-i18n="naze_a2_o2">🔎 6年先までの数は、すでに生まれている子の数でほぼ決まります。そのため見込みは「いまの流れが続いたら」の数になり、住まいや転入が変わったときの数は考えに入りません。</span></summary>
+              <ol class="nz-steps">
+                <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>2</span><p class="rev-fact" data-i18n="naze_a2_o1">【事実】市は、0〜5歳の人数がわかるので、今後6年間の児童生徒数はかなり正確に見込めると説明しています（パブリックコメントへの市の考え方）。</p></li>
+              </ol>
+              <p class="nz-end nz-end--stop"><span data-i18n="naze_end_stop">⬜ ここで止める：市だけでは変えられない</span></p></details></li>
+            <li><details><summary><span class="nz-n"><span data-i18n="naze_why">なぜ</span>1-B</span><span class="rev-view" data-i18n="naze_a2_ob2">🔎 20年を超える先は、まだ生まれていない子の数です。出生や転入をどう置いた推計なのかは、公表資料からは確かめられません。</span></summary>
+              <ol class="nz-steps">
+                <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>2</span><p class="rev-fact" data-i18n="naze_a2_ob1">【事実】市は令和30年度までの推計をもとに、再編後の小学校はその間、適正規模を保てる見込みだと答えています（パブリックコメントへの市の考え方）。</p></li>
+              </ol>
+              <p class="nz-end nz-end--unk"><a href="review.html#rev-open" data-i18n="naze_end_unk">❓ 公表資料では確かめられない</a></p></details></li>
+            <li><details><summary><span class="nz-n"><span data-i18n="naze_why">なぜ</span>1-C</span><span class="rev-view" data-i18n="naze_a2_oc2">🔎 桃花台の大半は一戸建て専用の地区計画で、桃花台線は平成18年に廃線になりました。働く人が増えても、若い世帯が住める家と通う足が足りず、子どもの数に結びつきにくかったと考えます。</span></summary>
+              <ol class="nz-steps">
+                <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>2</span><p class="rev-fact" data-i18n="naze_a2_o3">【事実】篠岡地区の19歳以下は20年前の半分以下、65歳以上は約2.5倍です。一方、東部地域の従業者数は平成21年の12,388人から平成26年の20,671人へ増えました（東部振興構想）。</p></li>
+              </ol>
+              <p class="nz-end nz-end--root"><span data-i18n="naze_end_root">🔴 真因：しくみを変えれば手が打てる</span></p></details></li>
           </ol>
         </div>
         <div class="nz-path">
           <p class="nz-path-h" data-i18n="naze_path2">防げなかった原因の道（しくみ）</p>
-          <ol class="nz-steps">
-            <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>1</span><p class="rev-fact" data-i18n="naze_a2_c1">【事実】学校再編は教育委員会、東部のまちづくりと土地利用は都市政策部、子育てはこども未来部、企業立地は地域活性化営業部と、所管が分かれています。</p></li>
-            <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>2</span><p class="rev-fact" data-i18n="naze_a2_c2">【事実】東部振興構想の成果の指標は生産年齢人口の割合で、2026年11月の中間見直し（案）でも、子どもの数を数える指標はありません（東部まちづくり審議会の会議資料）。</p></li>
-            <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>3</span><p class="rev-view" data-i18n="naze_a2_c3">🔎 子どもの数を目標に持つ部署が無いため、「減る見込み」に合わせる計画はあっても、「減り方を変える」手立てと同じ場で比べられていません。</p></li>
+          <ol class="nz-tree">
+            <li><details open><summary><span class="nz-n"><span data-i18n="naze_why">なぜ</span>1-A</span><span class="rev-view" data-i18n="naze_a2_c3">🔎 子どもの数を目標に持つ部署が無いため、「減る見込み」に合わせる計画はあっても、「減り方を変える」手立てと同じ場で比べられていません。</span></summary>
+              <ol class="nz-steps">
+                <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>2</span><p class="rev-fact" data-i18n="naze_a2_c1">【事実】学校再編は教育委員会、東部のまちづくりと土地利用は都市政策部、子育てはこども未来部、企業立地は地域活性化営業部と、所管が分かれています。</p></li>
+              </ol>
+              <p class="nz-end nz-end--root"><span data-i18n="naze_end_root">🔴 真因：しくみを変えれば手が打てる</span></p></details></li>
+            <li><details><summary><span class="nz-n"><span data-i18n="naze_why">なぜ</span>1-B</span><span class="rev-view" data-i18n="naze_a2_cb2">🔎 指標が「人口の割合」だと、子どもが何人増えたかは分かりません。学校再編の判断と結びつけて使えない指標になっています。</span></summary>
+              <ol class="nz-steps">
+                <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>2</span><p class="rev-fact" data-i18n="naze_a2_c2">【事実】東部振興構想の成果の指標は生産年齢人口の割合で、2026年11月の中間見直し（案）でも、子どもの数を数える指標はありません（東部まちづくり審議会の会議資料）。</p></li>
+              </ol>
+              <p class="nz-end nz-end--root"><span data-i18n="naze_end_root">🔴 真因：しくみを変えれば手が打てる</span></p></details></li>
+            <li><details><summary><span class="nz-n"><span data-i18n="naze_why">なぜ</span>1-C</span><span class="rev-view" data-i18n="naze_a2_cc2">🔎 見直しの道は開かれていますが、「何人増えたら」「いつの時点で」見直すのかが決まっていないため、増やす取組が計画の中に入りません。</span></summary>
+              <ol class="nz-steps">
+                <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>2</span><p class="rev-fact" data-i18n="naze_a2_cc1">【事実】市は、東部振興構想の効果などで若い世帯の転入や児童生徒数の上昇が見られれば、将来の姿を見直す必要があるとしています（パブリックコメントへの市の考え方）。</p></li>
+              </ol>
+              <p class="nz-end nz-end--root"><span data-i18n="naze_end_root">🔴 真因：しくみを変えれば手が打てる</span></p></details></li>
           </ol>
         </div>
       </div>
+      <p class="nz-back rev-view"><b data-i18n="naze_back">「だから」で読み返す</b><span data-i18n-html="naze_a2_bk">子どもの数に目標を持つ部署も、見直しの条件も無かった。<strong>だから</strong>、増やす手立ては計画の外に置かれた。<strong>だから</strong>、前提を示して確かめ合う必要も生まれなかった。</span></p>
       <div class="nz-root"><span class="nz-root-l" data-i18n="naze_root_lbl">この道の真因</span><p data-i18n="naze_a2_r">子どもの数を「変えられない前提」として扱い、それを変える手段（住まい・交通・働く場）を持つ部署と一緒に考えるしくみが無かったこと。</p></div>
     </div>
   </section>
@@ -445,22 +513,44 @@
       <div class="nz-paths">
         <div class="nz-path">
           <p class="nz-path-h" data-i18n="naze_path1">起きた原因の道</p>
-          <ol class="nz-steps">
-            <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>1</span><p class="rev-fact" data-i18n="naze_a3_o1">【事実】第2期は、第1期のあとにさらに児童生徒数が減った場合に検討し、判断は第1期の状況を見て行うとされています（新たな学校づくり推進計画）。</p></li>
-            <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>2</span><p class="rev-fact" data-i18n="naze_a3_o2">【事実】パブリックコメントを受けて、市は小中一貫教育と第2期について「導入する」から「導入に向けて検討を進める」へ書き方を改めました。</p></li>
-            <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>3</span><p class="rev-view" data-i18n="naze_a3_o3">🔎 書き方は弱まりましたが、「どの数になったら」「何を見て」決めるのかは決まっていません。基準が無いまま子どもの数だけが減れば、第2期は検討の結果ではなく、成り行きで進みます。</p></li>
+          <ol class="nz-tree">
+            <li><details open><summary><span class="nz-n"><span data-i18n="naze_why">なぜ</span>1-A</span><span class="rev-view" data-i18n="naze_a3_o3">🔎 書き方は弱まりましたが、「どの数になったら」「何を見て」決めるのかは決まっていません。基準が無いまま子どもの数だけが減れば、第2期は検討の結果ではなく、成り行きで進みます。</span></summary>
+              <ol class="nz-steps">
+                <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>2</span><p class="rev-fact" data-i18n="naze_a3_o2">【事実】パブリックコメントを受けて、市は小中一貫教育と第2期について「導入する」から「導入に向けて検討を進める」へ書き方を改めました。</p></li>
+              </ol>
+              <p class="nz-end nz-end--root"><span data-i18n="naze_end_root">🔴 真因：しくみを変えれば手が打てる</span></p></details></li>
+            <li><details><summary><span class="nz-n"><span data-i18n="naze_why">なぜ</span>1-B</span><span class="rev-view" data-i18n="naze_a3_ob2">🔎 見るもの（人数・校舎・子どもの変化・意見）は挙がっていますが、それぞれがどの水準なら進むのか、どれを重く見るのかが決まっていません。</span></summary>
+              <ol class="nz-steps">
+                <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>2</span><p class="rev-fact" data-i18n="naze_a3_o1">【事実】市は、第2期の時期は児童生徒数の推移と校舎の状況を見て判断し、第1期のあとの子どもの変化などを検証したうえで、保護者や地域の意見を聴いて決めると答えています（パブリックコメントへの市の考え方）。</p></li>
+              </ol>
+              <p class="nz-end nz-end--root"><span data-i18n="naze_end_root">🔴 真因：しくみを変えれば手が打てる</span></p></details></li>
+            <li><details><summary><span class="nz-n"><span data-i18n="naze_why">なぜ</span>1-C</span><span class="rev-view" data-i18n="naze_a3_oc2">🔎 第2期の場所と形（篠岡小・中の敷地の小中一貫校）は先に描かれ、そこへ進む条件は後に残されました。</span></summary>
+              <ol class="nz-steps">
+                <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>2</span><p class="rev-fact" data-i18n="naze_a3_oc1">【事実】中学校は1校で受け入れられる生徒数まで減っていますが、市は将来の小中一貫教育を見すえて2校としました。一方、小学校は令和30年度まで適正規模を保てる見込みです（再編計画、パブリックコメントへの市の考え方）。</p></li>
+              </ol>
+              <p class="nz-end nz-end--root"><span data-i18n="naze_end_root">🔴 真因：しくみを変えれば手が打てる</span></p></details></li>
           </ol>
         </div>
         <div class="nz-path">
           <p class="nz-path-h" data-i18n="naze_path2">防げなかった原因の道（しくみ）</p>
-          <ol class="nz-steps">
-            <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>1</span><p class="rev-fact" data-i18n="naze_a3_c1">【事実】市の適正規模は1校12〜24学級で、国の標準（12〜18学級）より上の幅まで含みます。</p></li>
-            <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>2</span><p class="rev-view" data-i18n="naze_a3_c2">🔎 第1期を「規模を合わせる」ために行うと、第1期のあとに再び基準を下回ったとき、同じ理屈で次の統合が正当化されます。</p></li>
-            <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>3</span><p class="rev-fact" data-i18n="naze_a3_c3">【事実】令和8年8月に改訂された国の手引は、丁寧で対話的な議論と、結論を先送りにしない時間軸の両方を求めています。</p></li>
+          <ol class="nz-tree">
+            <li><details open><summary><span class="nz-n"><span data-i18n="naze_why">なぜ</span>1-A</span><span class="rev-view" data-i18n="naze_a3_c2">🔎 第1期を「規模を合わせる」ために行うと、第1期のあとに再び基準を下回ったとき、同じ理屈で次の統合が正当化されます。</span></summary>
+              <ol class="nz-steps">
+                <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>2</span><p class="rev-fact" data-i18n="naze_a3_c1">【事実】市の適正規模は1校12〜24学級で、国の標準（12〜18学級）より上の幅まで含みます。</p></li>
+              </ol>
+              <p class="nz-end nz-end--root"><span data-i18n="naze_end_root">🔴 真因：しくみを変えれば手が打てる</span></p></details></li>
+            <li><details><summary><span class="nz-n"><span data-i18n="naze_why">なぜ</span>1-B</span><span class="rev-view" data-i18n="naze_a3_c3">🔎 検証を行うことは示されていますが、いつ・だれが・どの項目で行い、住民にどう報告するのかは、公表資料では確かめられません。</span></summary>
+              <p class="nz-end nz-end--unk"><a href="review.html#rev-open" data-i18n="naze_end_unk">❓ 公表資料では確かめられない</a></p></details></li>
+            <li><details><summary><span class="nz-n"><span data-i18n="naze_why">なぜ</span>1-C</span><span class="rev-view" data-i18n="naze_a3_cc2">🔎 第2期を考える時に並べて比べる別の案が残っていないため、「進むか、待つか」だけの判断になります。</span></summary>
+              <ol class="nz-steps">
+                <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>2</span><p class="rev-fact" data-i18n="naze_a3_cc1">【事実】小規模特認校を求める意見に、市は、減少は特定の学校ではなく地区全体の課題なので、再編で適正規模に近づけると答えています（パブリックコメントへの市の考え方）。</p></li>
+              </ol>
+              <p class="nz-end nz-end--root"><span data-i18n="naze_end_root">🔴 真因：しくみを変えれば手が打てる</span></p></details></li>
           </ol>
         </div>
       </div>
-      <div class="nz-root"><span class="nz-root-l" data-i18n="naze_root_lbl">この道の真因</span><p data-i18n="naze_a3_r">第2期を子どもの数だけに結びつけ、第1期の成果を測って判断するしくみを計画に入れていないこと。</p></div>
+      <p class="nz-back rev-view"><b data-i18n="naze_back">「だから」で読み返す</b><span data-i18n-html="naze_a3_bk">検証の項目と水準も、比べる案も決めていなかった。<strong>だから</strong>、見るものは挙がっても線が引けない。<strong>だから</strong>、第2期に進む判断の基準が無い。</span></p>
+      <div class="nz-root"><span class="nz-root-l" data-i18n="naze_root_lbl">この道の真因</span><p data-i18n="naze_a3_r">第2期の判断に使う検証の項目・時期・水準と、比べる別の案を、計画の中で決めていないこと。</p></div>
     </div>
   </section>
 
@@ -471,21 +561,43 @@
       <div class="nz-paths">
         <div class="nz-path">
           <p class="nz-path-h" data-i18n="naze_path1">起きた原因の道</p>
-          <ol class="nz-steps">
-            <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>1</span><p class="rev-fact" data-i18n="naze_a4_o1">【事実】スクールバスの利用ガイドラインは説明会で配ると案内されたまま、申請の受付は令和8年8月30日〜9月30日に行われました。</p></li>
-            <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>2</span><p class="rev-fact" data-i18n="naze_a4_o2">【事実】閉校する施設の扱いは今後の検討とされ、市は体育館とグラウンドを地域の拠点として基本的に残し、校舎は原則解体する方向を示しています（パブリックコメントへの市の考え方）。</p></li>
-            <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>3</span><p class="rev-view" data-i18n="naze_a4_o3">🔎 最短の日程を先に固めたため、細かな点は「決まりしだい知らせる」順番になり、保護者は決まっていないことを前提に申請や準備をすることになりました。</p></li>
+          <ol class="nz-tree">
+            <li><details open><summary><span class="nz-n"><span data-i18n="naze_why">なぜ</span>1-A</span><span class="rev-view" data-i18n="naze_a4_o3">🔎 最短の日程を先に固めたため、細かな点は「決まりしだい知らせる」順番になり、保護者は決まっていないことを前提に申請や準備をすることになりました。</span></summary>
+              <ol class="nz-steps">
+                <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>2</span><p class="rev-fact" data-i18n="naze_a4_o1">【事実】スクールバスの利用ガイドラインは説明会で配ると案内されたまま、申請の受付は令和8年8月30日〜9月30日に行われました。</p></li>
+              </ol>
+              <p class="nz-end nz-end--root"><span data-i18n="naze_end_root">🔴 真因：しくみを変えれば手が打てる</span></p></details></li>
+            <li><details><summary><span class="nz-n"><span data-i18n="naze_why">なぜ</span>1-B</span><span class="rev-view" data-i18n="naze_a4_ob2">🔎 先生の数は学級の数をもとに国の法律と県の定数で決まり、市だけでは早く確定できません。</span></summary>
+              <ol class="nz-steps">
+                <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>2</span><p class="rev-fact" data-i18n="naze_a4_ob1">【事実】教職員は、令和9年度に向けて計画的に配置できるよう県と調整していると市は答えています（パブリックコメントへの市の考え方）。</p></li>
+              </ol>
+              <p class="nz-end nz-end--stop"><span data-i18n="naze_end_stop">⬜ ここで止める：市だけでは変えられない</span></p></details></li>
+            <li><details><summary><span class="nz-n"><span data-i18n="naze_why">なぜ</span>1-C</span><span class="rev-fact" data-i18n="naze_a4_o2">【事実】閉校する施設の扱いは今後の検討とされ、市は体育館とグラウンドを地域の拠点として基本的に残し、校舎は原則解体する方向を示しています（パブリックコメントへの市の考え方）。</span></summary>
+              <ol class="nz-steps">
+                <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>2</span><p class="rev-fact" data-i18n="naze_a4_oc2">【事実】市は、人口減少と厳しくなる財政のもとで公共施設の総量を減らす必要があり、全校を80年以内に建て替えるのは財政的にも厳しいと説明しています（パブリックコメントへの市の考え方）。</p></li>
+              </ol>
+              <p class="nz-end nz-end--root"><span data-i18n="naze_end_root">🔴 真因：しくみを変えれば手が打てる</span></p></details></li>
           </ol>
         </div>
         <div class="nz-path">
           <p class="nz-path-h" data-i18n="naze_path2">防げなかった原因の道（しくみ）</p>
-          <ol class="nz-steps">
-            <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>1</span><p class="rev-fact" data-i18n="naze_a4_c1">【事実】1学級の上限は35人で、学年の人数がこれを超えると学級が分かれます。市は市議会で「21〜25人程度のクラス替えが可能な学級規模」を確保する必要があると答えています。</p></li>
-            <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>2</span><p class="rev-view" data-i18n="naze_a4_c2">🔎 上限35人のもとでは、学年によって20人あまりの学級にも、上限いっぱいの学級にもなります。統合後の学年ごとの人数と学級数を、閉校を決める前に示して確かめる手順はとられていません。</p></li>
-            <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>3</span><p class="rev-view" data-i18n="naze_a4_c3">🔎 学級・人・通学・施設の検討がそれぞれの担当で別々の時期に進み、新しい学校の姿を一つにまとめて示す場がありませんでした。</p></li>
+          <ol class="nz-tree">
+            <li><details open><summary><span class="nz-n"><span data-i18n="naze_why">なぜ</span>1-A</span><span class="rev-view" data-i18n="naze_a4_c2">🔎 上限35人のもとでは、学年によって20人あまりの学級にも、上限いっぱいの学級にもなります。統合後の学年ごとの人数と学級数を、閉校を決める前に示して確かめる手順はとられていません。</span></summary>
+              <ol class="nz-steps">
+                <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>2</span><p class="rev-fact" data-i18n="naze_a4_c1">【事実】1学級の上限は35人で、学年の人数がこれを超えると学級が分かれます。市は市議会で「21〜25人程度のクラス替えが可能な学級規模」を確保する必要があると答えています。</p></li>
+              </ol>
+              <p class="nz-end nz-end--root"><span data-i18n="naze_end_root">🔴 真因：しくみを変えれば手が打てる</span></p></details></li>
+            <li><details><summary><span class="nz-n"><span data-i18n="naze_why">なぜ</span>1-B</span><span class="rev-view" data-i18n="naze_a4_c3">🔎 学級・人・通学・施設の検討がそれぞれの担当で別々の時期に進み、新しい学校の姿を一つにまとめて示す場がありませんでした。</span></summary>
+              <p class="nz-end nz-end--root"><span data-i18n="naze_end_root">🔴 真因：しくみを変えれば手が打てる</span></p></details></li>
+            <li><details><summary><span class="nz-n"><span data-i18n="naze_why">なぜ</span>1-C</span><span class="rev-view" data-i18n="naze_a4_cc2">🔎 両方の費用を並べて比べた資料は、公表資料では確かめられません。学校の姿を費用とあわせて考える材料が足りません。</span></summary>
+              <ol class="nz-steps">
+                <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>2</span><p class="rev-fact" data-i18n="naze_a4_cc1">【事実】再編する場合としない場合の経費を示すよう求める意見に、市は、必要な予算は確保に努めると答えています（パブリックコメントへの市の考え方）。</p></li>
+              </ol>
+              <p class="nz-end nz-end--unk"><a href="review.html#rev-open" data-i18n="naze_end_unk">❓ 公表資料では確かめられない</a></p></details></li>
           </ol>
         </div>
       </div>
+      <p class="nz-back rev-view"><b data-i18n="naze_back">「だから」で読み返す</b><span data-i18n-html="naze_a4_bk">学級・人・通学・施設をまとめて示す場が無く、日程が先に決まった。<strong>だから</strong>、細かな点は「決まりしだい」になった。<strong>だから</strong>、統合後の姿が閉校の決定より後回しになった。</span></p>
       <div class="nz-root"><span class="nz-root-l" data-i18n="naze_root_lbl">この道の真因</span><p data-i18n="naze_a4_r">日程を先に固め、新しい学校の姿（学級・人・通学・施設）をそろえて示してから決める手順が無かったこと。</p></div>
     </div>
   </section>
@@ -497,21 +609,47 @@
       <div class="nz-paths">
         <div class="nz-path">
           <p class="nz-path-h" data-i18n="naze_path1">起きた原因の道</p>
-          <ol class="nz-steps">
-            <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>1</span><p class="rev-fact" data-i18n="naze_a5_o1">【事実】市は、令和5年度に計画の検討を始め、令和6年度のタウンミーティング、令和7年度の「学校を考える会」・保護者等意見交換会・住民説明会で説明してきたとしています（パブリックコメントへの市の考え方）。</p></li>
-            <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>2</span><p class="rev-fact" data-i18n="naze_a5_o2">【事実】パブリックコメントには55名から142件の意見が寄せられ、論点の見出しで多かったのは「第1期再編の時期」「地域への説明」「学校再編の必要性」でした。意見を受けて変わったのは、考え方の説明の追記、スクールバスの安全対策、学校間の交流、第2期の書き方などです。</p></li>
-            <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>3</span><p class="rev-view" data-i18n="naze_a5_o3">🔎 いちばん多かった「時期」は変わりませんでした。意見を出す前に「変えられること・変えられないこと」が示されていないと、出した人には「聞いてもらえなかった」という受け止めが残ります。</p></li>
+          <ol class="nz-tree">
+            <li><details open><summary><span class="nz-n"><span data-i18n="naze_why">なぜ</span>1-A</span><span class="rev-view" data-i18n="naze_a5_oa3">🔎 「再編するかどうか」は理解済みとされたので、話し合いの対象は「どう進めるか」に限られました。理解の度合いを何で確かめたのかは示されていません。</span></summary>
+              <ol class="nz-steps">
+                <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>2</span><p class="rev-fact" data-i18n="naze_a5_oa2">【事実】市は、再編が避けては通れないことは多くの住民に理解されていて、心配の声は時期・スクールバス・心のケアなどにあるという認識を示しています（パブリックコメントへの市の考え方）。</p></li>
+                <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>3</span><p class="rev-fact" data-i18n="naze_a5_o1">【事実】市は、令和5年度に計画の検討を始め、令和6年度のタウンミーティング、令和7年度の「学校を考える会」・保護者等意見交換会・住民説明会で説明してきたとしています（パブリックコメントへの市の考え方）。</p></li>
+              </ol>
+              <p class="nz-end nz-end--root"><span data-i18n="naze_end_root">🔴 真因：しくみを変えれば手が打てる</span></p></details></li>
+            <li><details><summary><span class="nz-n"><span data-i18n="naze_why">なぜ</span>1-B</span><span class="rev-view" data-i18n="naze_a5_o3">🔎 いちばん多かった「時期」は変わりませんでした。意見を出す前に「変えられること・変えられないこと」が示されていないと、出した人には「聞いてもらえなかった」という受け止めが残ります。</span></summary>
+              <ol class="nz-steps">
+                <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>2</span><p class="rev-fact" data-i18n="naze_a5_o2">【事実】パブリックコメントには55名から142件の意見が寄せられ、論点の見出しで多かったのは「第1期再編の時期」「地域への説明」「学校再編の必要性」でした。意見を受けて変わったのは、考え方の説明の追記、スクールバスの安全対策、学校間の交流、第2期の書き方などです。</p></li>
+              </ol>
+              <p class="nz-end nz-end--root"><span data-i18n="naze_end_root">🔴 真因：しくみを変えれば手が打てる</span></p></details></li>
+            <li><details><summary><span class="nz-n"><span data-i18n="naze_why">なぜ</span>1-C</span><span class="rev-view" data-i18n="naze_a5_oc2">🔎 最初の会から案の意見募集まで半年です。住民が別の案を調べて持ち寄るには短く、示された案に意見を言う形になりました。</span></summary>
+              <ol class="nz-steps">
+                <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>2</span><p class="rev-fact" data-i18n="naze_a5_oc1">【事実】「学校を考える会」は令和7年5月10日に始まり、5回目が10月11日、計画案への意見募集は11月10日〜12月9日でした。</p></li>
+              </ol>
+              <p class="nz-end nz-end--root"><span data-i18n="naze_end_root">🔴 真因：しくみを変えれば手が打てる</span></p></details></li>
           </ol>
         </div>
         <div class="nz-path">
           <p class="nz-path-h" data-i18n="naze_path2">防げなかった原因の道（しくみ）</p>
-          <ol class="nz-steps">
-            <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>1</span><p class="rev-fact" data-i18n="naze_a5_c1">【事実】所管は教育委員会、都市政策部、こども未来部、地域活性化営業部などに分かれ、全体の調整は市長公室 秘書政策課が担います。予算と条例は市議会の議決を経ます。</p></li>
-            <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>2</span><p class="rev-view" data-i18n="naze_a5_c2">🔎 学校の話は教育委員会、まちの話は別の部署が受けるため、「学校がなくなったあとの地域」をまとめて話し合う場が、住民からは見えません。</p></li>
-            <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>3</span><p class="rev-fact" data-i18n="naze_a5_c3">【事実】令和8年8月に改訂された国の手引は「丁寧で対話的な議論」を新たに書き加え、市長部局も含めてまちづくりと一体で検討すること（総合化）を求めています。</p></li>
+          <ol class="nz-tree">
+            <li><details open><summary><span class="nz-n"><span data-i18n="naze_why">なぜ</span>1-A</span><span class="rev-view" data-i18n="naze_a5_c2">🔎 学校の話は教育委員会、まちの話は別の部署が受けるため、「学校がなくなったあとの地域」をまとめて話し合う場が、住民からは見えません。</span></summary>
+              <ol class="nz-steps">
+                <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>2</span><p class="rev-fact" data-i18n="naze_a5_c1">【事実】所管は教育委員会、都市政策部、こども未来部、地域活性化営業部などに分かれ、全体の調整は市長公室 秘書政策課が担います。予算と条例は市議会の議決を経ます。</p></li>
+              </ol>
+              <p class="nz-end nz-end--root"><span data-i18n="naze_end_root">🔴 真因：しくみを変えれば手が打てる</span></p></details></li>
+            <li><details><summary><span class="nz-n"><span data-i18n="naze_why">なぜ</span>1-B</span><span class="rev-view" data-i18n="naze_a5_cb2">🔎 どちらも再編することを前提にした事柄です。再編の時期や進め方を選ぶ問いは、公表資料では確かめられません。</span></summary>
+              <ol class="nz-steps">
+                <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>2</span><p class="rev-fact" data-i18n="naze_a5_c3">【事実】市がアンケートで住民などに聞いたのは、新しい学校名と、城山三丁目・四丁目の通学区域でした（再編計画）。</p></li>
+              </ol>
+              <p class="nz-end nz-end--root"><span data-i18n="naze_end_root">🔴 真因：しくみを変えれば手が打てる</span></p></details></li>
+            <li><details><summary><span class="nz-n"><span data-i18n="naze_why">なぜ</span>1-C</span><span class="rev-view" data-i18n="naze_a5_cc2">🔎 同じ論点をまとめるのは合理的ですが、一つ一つの意見に書かれた理由や代わりの案をどう検討したかは、読み取りにくくなっています。</span></summary>
+              <ol class="nz-steps">
+                <li><span class="nz-n"><span data-i18n="naze_why">なぜ</span>2</span><p class="rev-fact" data-i18n="naze_a5_cc1">【事実】意見への市の考え方143項目のうち、90項目は「No.○の回答のとおり」と前の回答を指しています（当サイトの集計）。</p></li>
+              </ol>
+              <p class="nz-end nz-end--root"><span data-i18n="naze_end_root">🔴 真因：しくみを変えれば手が打てる</span></p></details></li>
           </ol>
         </div>
       </div>
+      <p class="nz-back rev-view"><b data-i18n="naze_back">「だから」で読み返す</b><span data-i18n-html="naze_a5_bk">変えられる範囲を先に決めるしくみが無かった。<strong>だから</strong>、意見は決まった枠の中で受け止められた。<strong>だから</strong>、住民が変えられる余地が見えない。</span></p>
       <div class="nz-root"><span class="nz-root-l" data-i18n="naze_root_lbl">この道の真因</span><p data-i18n="naze_a5_r">意見募集を「説明と周知」の場として設計し、意見で変えられる範囲と判断の基準を先に示すしくみと、部署をまたいで受け止める窓口が無かったこと。</p></div>
     </div>
   </section>
@@ -534,19 +672,28 @@
           <p class="rev-view" data-i18n-html="naze_root_core">🔎 <strong>子どもの数を「変えられない前提」として受け入れ、その数に学校の数を合わせることを計画の目的にしたこと。</strong>そのため、教育の質の目標と物差し、次に進む判断の基準、まちづくりと一体の検討、住民が変えられる範囲を、計画の中に持つしくみがつくられませんでした。</p>
         </div>
       </div>
+      <h3 class="section-title sub" style="margin-top:1.6rem;" data-i18n="naze_com_h">いくつもの枝に共通して現れる要素</h3>
+      <ul class="nz-com">
+        <li><span data-i18n-html="naze_com1"><strong>測りやすい物差しへの偏り</strong>：学級の数が、教育の質や地域への影響の代わりになっている。</span> <a href="#why-purpose">①</a> <a href="#why-phase2">③</a> <a href="#why-design">④</a></li>
+        <li><span data-i18n-html="naze_com2"><strong>所管の分かれ</strong>：子どもの数・まち・学校・施設が、別々の部署で決まる。</span> <a href="#why-premise">②</a> <a href="#why-design">④</a> <a href="#why-process">⑤</a></li>
+        <li><span data-i18n-html="naze_com3"><strong>期限からの逆算</strong>：最短の日程が先にあり、中身がそれに合わせられる。</span> <a href="#why-purpose">①</a> <a href="#why-design">④</a></li>
+        <li><span data-i18n-html="naze_com4"><strong>検証の設計の不足</strong>：確かめるとは言っても、項目・時期・水準・報告が決まっていない。</span> <a href="#why-phase2">③</a> <a href="#why-design">④</a></li>
+        <li><span data-i18n-html="naze_com5"><strong>比べる案の不在</strong>：別の案や費用を、同じ物差しで並べていない。</span> <a href="#why-phase2">③</a> <a href="#why-design">④</a></li>
+      </ul>
     </div>
   </section>
 
   <section class="section section-alt" id="issues">
     <div class="container" style="max-width:900px;">
       <h2 class="section-title" data-i18n-html="naze_iss_h">これからの課題<small>Challenges Ahead</small></h2>
-      <p class="rev-view" data-i18n="naze_iss_lead">🔎 真因から見ると、これからの課題は次の5つです。どれも、第1期の実施（2027年4月）のあとでも取り組めます。</p>
+      <p class="rev-view" data-i18n="naze_iss_lead">🔎 真因から見ると、これからの課題は次の6つです。どれも、第1期の実施（2027年4月）のあとでも取り組めます。</p>
       <ol class="nz-list">
         <li data-i18n="naze_iss_1">再編の目的を「教育の質」に置き直し、学力・人間力・健康の目標と、それを確かめる物差しを決めること。</li>
         <li data-i18n="naze_iss_2">第2期に進むかどうかを、子どもの数だけでなく、第1期の成果で判断できるようにすること。</li>
         <li data-i18n="naze_iss_3">子どもの数を「変えられる数」として扱い、住まい・交通・働く場を受け持つ部署と同じ場で目標を持つこと。</li>
         <li data-i18n="naze_iss_4">統合後の学校の姿（学年ごとの人数と学級、先生と保健室、通学）と閉校後の施設を、学校ごとに具体的に示すこと。</li>
         <li data-i18n="naze_iss_5">住民の意見で変えられる範囲を先に示し、部署をまたいで受け止める場を持つこと。</li>
+        <li data-i18n="naze_iss_6">いくつもの案（小規模特認校や、費用の違いを含む）を、同じ物差しで比べて示すこと。</li>
       </ol>
     </div>
   </section>
@@ -563,6 +710,7 @@
         <div class="rev-idea"><p class="rev-idea-h" data-i18n="naze_s4_h">教育委員会と市長部局が同じ場で話し合う</p><p data-i18n-html="naze_s4_p">住まい・交通・働く場の担当と学校の担当が、同じ場で東部の将来を検討します。<a href="analysis.html#rev-p6">くわしく：同じ場で検討する →</a></p></div>
         <div class="rev-idea"><p class="rev-idea-h" data-i18n="naze_s5_h">統合後の学校の姿と閉校後の施設を、学校ごとに示す</p><p data-i18n-html="naze_s5_p">学年ごとの人数と学級数、先生と保健室の体制、施設の使い道を学校ごとにまとめ、移り変わりの数年は先生を厚くします。<a href="analysis.html#rev-m-p2">くわしく：先生を厚くする →</a> <a href="analysis.html#rev-p5">校舎を子育ての拠点に →</a></p></div>
         <div class="rev-idea"><p class="rev-idea-h" data-i18n="naze_s6_h">意見で変えられる範囲を先に示してから意見を募る</p><p data-i18n-html="naze_s6_p">意見募集の前に「変えられること・変えられないこと」と判断の基準を示し、結果として何が変わったかを論点ごとに返します。</p></div>
+        <div class="rev-idea"><p class="rev-idea-h" data-i18n="naze_s7_h">いくつかの案を、同じ表で比べて公表する</p><p data-i18n="naze_s7_p">第2期を考えるときは、「1校にまとめる」「2校のまま続ける」「小規模特認校を置く」などの案を、学び・通学・地域・費用の同じ項目で並べ、決める前に公表します。</p></div>
       </div>
     </div>
   </section>

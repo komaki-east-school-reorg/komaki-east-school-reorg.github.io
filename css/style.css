@@ -3142,6 +3142,8 @@ main section[id], main h2.section-title[id], #area-map { scroll-margin-top: calc
   .now-bar, .op-card, .pr-card, .faq-list, .faq-item, .xlinks { border: 1px solid CanvasText; }
   .rev-fact { border-left: 6px solid CanvasText; }
   .rev-view { border-left: 6px double CanvasText; }
+  .nz-tree > li { border-left: 2px solid CanvasText; }
+  .nz-end--root { border: 3px solid CanvasText; } .nz-end--stop { border: 1px solid CanvasText; } .nz-end--unk { border: 2px dashed CanvasText; }
   [aria-pressed="true"], [aria-current], .faq-q.open { outline: 2px solid Highlight; outline-offset: -2px; }
   .tts-reading { outline: 2px solid Highlight; }
   ::highlight(tts-sentence) { background: Highlight; color: HighlightText; }
@@ -3964,6 +3966,10 @@ html.has-share-sticky .to-top { bottom: calc(var(--share-sticky-h, 3.4rem) + .8r
 .sn-join { grid-column: 1 / -1; padding: .65rem 1rem; border-radius: var(--radius, 10px); background: var(--primary-dark); color: #fff; font-weight: 800; text-align: center; }
 .sn-warn { margin-top: 1rem; padding: .85rem 1rem; border: 1px solid var(--accent); border-radius: var(--radius, 10px); background: #fffaf0; }
 .sn-src { margin-top: .8rem; font-size: .82rem; color: var(--text-muted); }
+.sn-eg, .sn-alt ul { padding-left: 1.3rem; }
+.sn-eg li, .sn-alt li { line-height: 1.9; margin-bottom: .5rem; }
+#gunshi, #gunshi-school, .sn-alt { margin-top: 1.8rem; }
+.sn-alt .sn-fact { margin-top: .9rem; }
 .sn-quote { margin: 1.2rem 0 0; padding: 1rem 1.15rem; border: 1px solid var(--border, #cfd8d0); border-radius: var(--radius, 10px); background: #fffdf6; }
 .sn-quote figcaption { font-weight: 800; margin-bottom: .55rem; }
 .sn-quote blockquote { margin: 0; font-family: "Noto Serif JP", "Yu Mincho", "Hiragino Mincho ProN", serif; line-height: 1.95; }

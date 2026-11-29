@@ -7475,3 +7475,27 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
     document.addEventListener(ev, function () { if (cur && cur.scrolled) { cur = null; clear(); } }, true);
   });
 })();
+
+/* ===== NAZE TREE =====
+   なぜなぜ分析（naze.html）の枝をまとめて開く・閉じる。印刷のときはすべて開き、終わったら元に戻す。 */
+(function () {
+  var btn = document.getElementById('nz-all');
+  if (!btn) return;
+  var all = [].slice.call(document.querySelectorAll('.nz-tree details')), was = null;
+  btn.hidden = false;
+  function sync() { btn.setAttribute('aria-pressed', all.every(function (d) { return d.open; }) ? 'true' : 'false'); }
+  btn.addEventListener('click', function () {
+    var open = btn.getAttribute('aria-pressed') !== 'true';
+    all.forEach(function (d) { d.open = open; });
+    sync();
+  });
+  all.forEach(function (d) { d.addEventListener('toggle', sync); });
+  window.addEventListener('beforeprint', function () {
+    was = all.map(function (d) { return d.open; });
+    all.forEach(function (d) { d.open = true; });
+  });
+  window.addEventListener('afterprint', function () {
+    if (was) all.forEach(function (d, i) { d.open = was[i]; });
+    was = null;
+  });
+})();

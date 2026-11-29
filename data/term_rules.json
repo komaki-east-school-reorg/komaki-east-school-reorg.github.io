@@ -161,6 +161,22 @@
       "avoid": "Kouzouji|Kôzôji|Kōzōji|Kozo-ji|Sakasita|Fujiyamadaii|Takamori-dai|Ishio-dai|Iwanari-dai|Fujiyama-dai|Kitasato",
       "use": "Kozoji New Town / Sakashita / Fujiyamadai / Takamoridai / Ishiodai / Iwanaridai / Kitazato（北里）",
       "note": "春日井市の地名（高蔵寺ニュータウン・坂下・藤山台・高森台・石尾台・岩成台）。長音記号もハイフンも付けない。2026-11-07"
+    },
+    {
+      "id": "gakuen-ideas-latin",
+      "langs": [
+        "en",
+        "tl",
+        "pt",
+        "es",
+        "vi",
+        "id",
+        "tr",
+        "my"
+      ],
+      "avoid": "Shinogi[ -]Sue|Shinoki[ -]Sue|Sue[ -]Shiro|Suejo",
+      "use": "Shinogisue / Shinokisue Gakuen, Sueshiro Gakuen",
+      "note": "学園名の案（篠城陶学園・陶城学園。shinooka.html#gakuen-ideas）"
     }
   ]
 }
