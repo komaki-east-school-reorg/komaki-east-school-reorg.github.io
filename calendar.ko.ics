@@ -458,34 +458,6 @@ DESCRIPTION:이 예정은 뜻있는 주민들의 사이트가 정리한
 URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=ko
 END:VEVENT
 BEGIN:VEVENT
-UID:council-no5w3g-2026-11-29@komaki-east-school-reorg.github.io
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T000000Z
-SUMMARY:모모가오카 초등학교 학구 지역 협의회: 푸른 하
- 늘 시장(지역 협의회)
-DESCRIPTION:이 예정은 뜻있는 주민들의 사이트가 정리한 
- 것입니다. 정식 안내는 시에서 도착하는 서류로 확인
- 해 주세요.\n11月29日 9時00分～正午
-LOCATION:모모가오카 초등학교 및 녹도
-URL:https://www.city.komaki.aichi.jp/admin/soshiki/kenkouikigai/sasaeai/3
- /3_2/chiikikyougikaievent/52067.html
-END:VEVENT
-BEGIN:VEVENT
-UID:council-11dtac2-2026-11-29@komaki-east-school-reorg.github.io
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T050000Z
-DTEND:20261129T063000Z
-SUMMARY:오시로 초등학교 학구 지역 협의회: 보물찾기 오
- 리엔티어링 대회(지역 협의회)
-DESCRIPTION:이 예정은 뜻있는 주민들의 사이트가 정리한 
- 것입니다. 정식 안내는 시에서 도착하는 서류로 확인
- 해 주세요.\n11月29日 14時00分～15時30分
-LOCATION:오시로 초등학교와 그 주변 지역 및 녹도 (접수
- 는 오시로 초등학교)
-URL:https://www.city.komaki.aichi.jp/admin/soshiki/kenkouikigai/sasaeai/3
- /3_2/chiikikyougikaievent/52814.html
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-05-komaki-saihen@komaki-east-school-reorg.github.io
 DTSTAMP:20261205T000000Z
 DTSTART;VALUE=DATE:20261205

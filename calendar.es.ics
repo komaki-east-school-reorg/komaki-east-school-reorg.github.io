@@ -420,34 +420,6 @@ DESCRIPTION:Estas fechas las ha reunido un sitio vecinal. Confirme el avi
 URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=es
 END:VEVENT
 BEGIN:VEVENT
-UID:council-no5w3g-2026-11-29@komaki-east-school-reorg.github.io
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T000000Z
-SUMMARY:Consejo comunitario del distrito de la escuela primaria Momogaoka
- : mercado al aire libre (consejo comunitario)
-DESCRIPTION:Estas fechas las ha reunido un sitio vecinal. Confirme el avi
- so oficial en los documentos que le envíe el ayuntamiento.\n11月29日 
- 9時00分～正午
-LOCATION:Escuela primaria Momogaoka y sendero verde
-URL:https://www.city.komaki.aichi.jp/admin/soshiki/kenkouikigai/sasaeai/3
- /3_2/chiikikyougikaievent/52067.html
-END:VEVENT
-BEGIN:VEVENT
-UID:council-11dtac2-2026-11-29@komaki-east-school-reorg.github.io
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T050000Z
-DTEND:20261129T063000Z
-SUMMARY:Consejo comunitario del distrito de la escuela primaria Oshiro: e
- vento de orientación con búsqueda del tesoro (consejo comunitario)
-DESCRIPTION:Estas fechas las ha reunido un sitio vecinal. Confirme el avi
- so oficial en los documentos que le envíe el ayuntamiento.\n11月29日 
- 14時00分～15時30分
-LOCATION:Escuela primaria Oshiro\, alrededores y sendero verde (inscripci
- ón en la escuela primaria Oshiro)
-URL:https://www.city.komaki.aichi.jp/admin/soshiki/kenkouikigai/sasaeai/3
- /3_2/chiikikyougikaievent/52814.html
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-05-komaki-saihen@komaki-east-school-reorg.github.io
 DTSTAMP:20261205T000000Z
 DTSTART;VALUE=DATE:20261205

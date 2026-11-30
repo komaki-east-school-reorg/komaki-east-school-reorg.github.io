@@ -418,33 +418,6 @@ DESCRIPTION:这些日程由居民自发运营的网站整理。正式通
 URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=zh
 END:VEVENT
 BEGIN:VEVENT
-UID:council-no5w3g-2026-11-29@komaki-east-school-reorg.github.io
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T000000Z
-SUMMARY:桃之丘小学学区地区协议会：蓝天市场（地区协
- 议会）
-DESCRIPTION:这些日程由居民自发运营的网站整理。正式通
- 知请以市里寄送的文件为准。\n11月29日 9時00分～正午
-LOCATION:桃之丘小学及绿道
-URL:https://www.city.komaki.aichi.jp/admin/soshiki/kenkouikigai/sasaeai/3
- /3_2/chiikikyougikaievent/52067.html
-END:VEVENT
-BEGIN:VEVENT
-UID:council-11dtac2-2026-11-29@komaki-east-school-reorg.github.io
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T050000Z
-DTEND:20261129T063000Z
-SUMMARY:大城小学学区地区协议会：寻宝定向越野大赛（
- 地区协议会）
-DESCRIPTION:这些日程由居民自发运营的网站整理。正式通
- 知请以市里寄送的文件为准。\n11月29日 14時00分～15時30
- 分
-LOCATION:大城小学、周边地区及绿道（在大城小学接待报
- 到）
-URL:https://www.city.komaki.aichi.jp/admin/soshiki/kenkouikigai/sasaeai/3
- /3_2/chiikikyougikaievent/52814.html
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-05-komaki-saihen@komaki-east-school-reorg.github.io
 DTSTAMP:20261205T000000Z
 DTSTART;VALUE=DATE:20261205

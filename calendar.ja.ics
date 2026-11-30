@@ -462,34 +462,6 @@ DESCRIPTION:この予定は住民有志のサイトがまとめたもの
 URL:https://komaki-east-school-reorg.github.io/schedule.html
 END:VEVENT
 BEGIN:VEVENT
-UID:council-no5w3g-2026-11-29@komaki-east-school-reorg.github.io
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T000000Z
-SUMMARY:桃ヶ丘小学校区地域協議会 あおぞら市場（地域
- 協議会）
-DESCRIPTION:この予定は住民有志のサイトがまとめたもの
- です。正式な案内は市から届く書類でご確認ください
- 。\n11月29日 9時00分～正午
-LOCATION:桃ヶ丘小学校及び緑道
-URL:https://www.city.komaki.aichi.jp/admin/soshiki/kenkouikigai/sasaeai/3
- /3_2/chiikikyougikaievent/52067.html
-END:VEVENT
-BEGIN:VEVENT
-UID:council-11dtac2-2026-11-29@komaki-east-school-reorg.github.io
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T050000Z
-DTEND:20261129T063000Z
-SUMMARY:大城小学校区地域協議会 宝さがしオリエンテー
- リング大会（地域協議会）
-DESCRIPTION:この予定は住民有志のサイトがまとめたもの
- です。正式な案内は市から届く書類でご確認ください
- 。\n11月29日 14時00分～15時30分
-LOCATION:大城小学校とその周辺地域及び緑道（受付は大
- 城小学校）
-URL:https://www.city.komaki.aichi.jp/admin/soshiki/kenkouikigai/sasaeai/3
- /3_2/chiikikyougikaievent/52814.html
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-05-komaki-saihen@komaki-east-school-reorg.github.io
 DTSTAMP:20261205T000000Z
 DTSTART;VALUE=DATE:20261205

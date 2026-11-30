@@ -456,34 +456,6 @@ DESCRIPTION:Ang mga petsang ito ay tinipon ng isang site na pinapatakbo n
 URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=tl
 END:VEVENT
 BEGIN:VEVENT
-UID:council-no5w3g-2026-11-29@komaki-east-school-reorg.github.io
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T000000Z
-SUMMARY:Community Council ng Distrito ng Momogaoka Elementary School: Ope
- n-Air Market (konseho ng komunidad)
-DESCRIPTION:Ang mga petsang ito ay tinipon ng isang site na pinapatakbo n
- g mga residente. Tingnan ang mga dokumentong ipinadala ng lungsod para s
- a opisyal na abiso.\n11月29日 9時00分～正午
-LOCATION:Momogaoka Elementary School at Greenway
-URL:https://www.city.komaki.aichi.jp/admin/soshiki/kenkouikigai/sasaeai/3
- /3_2/chiikikyougikaievent/52067.html
-END:VEVENT
-BEGIN:VEVENT
-UID:council-11dtac2-2026-11-29@komaki-east-school-reorg.github.io
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T050000Z
-DTEND:20261129T063000Z
-SUMMARY:Community Council ng Distrito ng Oshiro Elementary School: Treasu
- re Hunt Orienteering Event (konseho ng komunidad)
-DESCRIPTION:Ang mga petsang ito ay tinipon ng isang site na pinapatakbo n
- g mga residente. Tingnan ang mga dokumentong ipinadala ng lungsod para s
- a opisyal na abiso.\n11月29日 14時00分～15時30分
-LOCATION:Oshiro Elementary School\, Paligid at Greenway (Registration sa 
- Oshiro Elementary School)
-URL:https://www.city.komaki.aichi.jp/admin/soshiki/kenkouikigai/sasaeai/3
- /3_2/chiikikyougikaievent/52814.html
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-05-komaki-saihen@komaki-east-school-reorg.github.io
 DTSTAMP:20261205T000000Z
 DTSTART;VALUE=DATE:20261205

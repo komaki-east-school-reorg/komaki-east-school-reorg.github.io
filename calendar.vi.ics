@@ -461,35 +461,6 @@ DESCRIPTION:Các mốc thời gian này do một trang do người dân l
 URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=vi
 END:VEVENT
 BEGIN:VEVENT
-UID:council-no5w3g-2026-11-29@komaki-east-school-reorg.github.io
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T000000Z
-SUMMARY:Hội đồng cộng đồng khu vực trường tiểu học Mom
- ogaoka: Chợ ngoài trời (hội đồng cộng đồng)
-DESCRIPTION:Các mốc thời gian này do một trang do người dân l
- ập tổng hợp. Hãy kiểm tra thông báo chính thức trong giấ
- y tờ thành phố gửi.\n11月29日 9時00分～正午
-LOCATION:Trường tiểu học Momogaoka và đường xanh
-URL:https://www.city.komaki.aichi.jp/admin/soshiki/kenkouikigai/sasaeai/3
- /3_2/chiikikyougikaievent/52067.html
-END:VEVENT
-BEGIN:VEVENT
-UID:council-11dtac2-2026-11-29@komaki-east-school-reorg.github.io
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T050000Z
-DTEND:20261129T063000Z
-SUMMARY:Hội đồng cộng đồng khu vực trường tiểu học Osh
- iro: Cuộc thi định hướng tìm kho báu (hội đồng cộng đ
- ồng)
-DESCRIPTION:Các mốc thời gian này do một trang do người dân l
- ập tổng hợp. Hãy kiểm tra thông báo chính thức trong giấ
- y tờ thành phố gửi.\n11月29日 14時00分～15時30分
-LOCATION:Trường tiểu học Oshiro\, khu vực xung quanh và đườ
- ng xanh (tiếp nhận tại trường tiểu học Oshiro)
-URL:https://www.city.komaki.aichi.jp/admin/soshiki/kenkouikigai/sasaeai/3
- /3_2/chiikikyougikaievent/52814.html
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-05-komaki-saihen@komaki-east-school-reorg.github.io
 DTSTAMP:20261205T000000Z
 DTSTART;VALUE=DATE:20261205

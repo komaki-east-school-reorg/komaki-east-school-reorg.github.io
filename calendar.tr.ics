@@ -457,34 +457,6 @@ DESCRIPTION:Bu tarihler bölge sakinlerinin yürüttüğü bir sitede der
 URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=tr
 END:VEVENT
 BEGIN:VEVENT
-UID:council-no5w3g-2026-11-29@komaki-east-school-reorg.github.io
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T000000Z
-SUMMARY:Momogaoka İlkokulu bölgesi mahalle konseyi: Açık hava pazarı
-  (bölge konseyi)
-DESCRIPTION:Bu tarihler bölge sakinlerinin yürüttüğü bir sitede der
- lenmiştir. Resmî duyuru için belediyenin gönderdiği belgelere bakı
- n.\n11月29日 9時00分～正午
-LOCATION:Momogaoka İlkokulu ve yeşil yol
-URL:https://www.city.komaki.aichi.jp/admin/soshiki/kenkouikigai/sasaeai/3
- /3_2/chiikikyougikaievent/52067.html
-END:VEVENT
-BEGIN:VEVENT
-UID:council-11dtac2-2026-11-29@komaki-east-school-reorg.github.io
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T050000Z
-DTEND:20261129T063000Z
-SUMMARY:Oshiro İlkokulu bölgesi mahalle konseyi: Hazine avı oryantirin
- g yarışması (bölge konseyi)
-DESCRIPTION:Bu tarihler bölge sakinlerinin yürüttüğü bir sitede der
- lenmiştir. Resmî duyuru için belediyenin gönderdiği belgelere bakı
- n.\n11月29日 14時00分～15時30分
-LOCATION:Oshiro İlkokulu\, çevresi ve yeşil yol (kayıt Oshiro İlkoku
- lu'nda)
-URL:https://www.city.komaki.aichi.jp/admin/soshiki/kenkouikigai/sasaeai/3
- /3_2/chiikikyougikaievent/52814.html
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-05-komaki-saihen@komaki-east-school-reorg.github.io
 DTSTAMP:20261205T000000Z
 DTSTART;VALUE=DATE:20261205

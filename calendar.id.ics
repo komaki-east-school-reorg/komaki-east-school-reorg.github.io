@@ -418,34 +418,6 @@ DESCRIPTION:Tanggal-tanggal ini dihimpun oleh situs yang dikelola warga.
 URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=id
 END:VEVENT
 BEGIN:VEVENT
-UID:council-no5w3g-2026-11-29@komaki-east-school-reorg.github.io
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T000000Z
-SUMMARY:Dewan komunitas wilayah SD Momogaoka: Pasar terbuka (dewan komuni
- tas)
-DESCRIPTION:Tanggal-tanggal ini dihimpun oleh situs yang dikelola warga. 
- Periksa dokumen yang dikirim pemerintah kota untuk pemberitahuan resmi.\
- n11月29日 9時00分～正午
-LOCATION:SD Momogaoka dan jalur hijau
-URL:https://www.city.komaki.aichi.jp/admin/soshiki/kenkouikigai/sasaeai/3
- /3_2/chiikikyougikaievent/52067.html
-END:VEVENT
-BEGIN:VEVENT
-UID:council-11dtac2-2026-11-29@komaki-east-school-reorg.github.io
-DTSTAMP:20261129T000000Z
-DTSTART:20261129T050000Z
-DTEND:20261129T063000Z
-SUMMARY:Dewan komunitas wilayah SD Oshiro: Lomba orienteering berburu har
- ta karun (dewan komunitas)
-DESCRIPTION:Tanggal-tanggal ini dihimpun oleh situs yang dikelola warga. 
- Periksa dokumen yang dikirim pemerintah kota untuk pemberitahuan resmi.\
- n11月29日 14時00分～15時30分
-LOCATION:SD Oshiro\, kawasan sekitarnya\, dan jalur hijau (pendaftaran di
-  SD Oshiro)
-URL:https://www.city.komaki.aichi.jp/admin/soshiki/kenkouikigai/sasaeai/3
- /3_2/chiikikyougikaievent/52814.html
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-05-komaki-saihen@komaki-east-school-reorg.github.io
 DTSTAMP:20261205T000000Z
 DTSTART;VALUE=DATE:20261205
