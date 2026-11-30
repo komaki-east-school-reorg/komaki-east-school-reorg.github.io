@@ -1,7 +1,68 @@
 {
- "description": "東部たんけんクイズ。o の先頭が正解（画面では並びをまぜる）。テーマ a 歴史 / b 桃花台のまち / c 祭りと伝統 / d 特産物 / e 自然と公園 / h 地名と読み方 / i 戦国と昔の村 / j 川・道・産業と目じるし / お店（f お店1 喫茶・カフェ / g お店2 パン・お菓子 / k お店3 ごはん処 / l お店4 農園・直売。id の頭の文字とテーマは一致しないことがある）。lv=easy はこのサイトのカードで答えを確かめられる問い。more が無い問いは src に出どころを書く",
- "ui": {"br_up": "{x} hakkında, bir adım daha zor", "br_same": "{x} hakkında bir soru daha", "br_down": "{x} hakkında daha kolay bir soru", "br_up0": "Bir adım daha", "br_same0": "Aynı konunun devamı", "br_down0": "Daha kolay bir soruyla toparlanalım", "br_revenge": "Rövanş! Daha önce yanlış yaptığın soru", "br_new": "Henüz denemediğin bir temaya", "type": "Sen bir “{x}” kâşifisin", "rec": "Sıradaki öneri: {x}", "review": "Yanlış soruyu kartında incele →", "page": "Quiz sayfasına git →", "level": "Zorluk {n} / 5", "map_go": "Bu temayı dene", "reset_ask": "Quiz kaydın silinsin mi?", "th_a": "Tarih", "th_b": "Tokadai Mahallesi", "th_c": "Festivaller ve gelenekler", "th_d": "Yöresel ürünler", "th_e": "Doğa ve parklar", "th_f": "Dükkânlar 1 (Kahvehaneler ve kafeler)", "th_g": "Dükkânlar 2 (Ekmek ve tatlı)", "th_h": "Yer adları ve okunuşları", "th_i": "Sengoku dönemi ve eski köyler", "th_j": "Nehirler, yollar, sanayi ve simgeler", "th_k": "Dükkânlar 3 (Lokantalar)", "th_l": "Dükkânlar 4 (Çiftlikler ve doğrudan satış)", "pl_okusa": "Okusa", "pl_oyama": "Oyama", "pl_noguchi": "Noguchi", "pl_kamisue": "Kamisue", "pl_takane": "Takane", "pl_ikenouchi": "Ikenouchi", "pl_hayashi": "Hayashi", "pl_tokadai": "Tokadai", "pl_shinooka": "Shinooka", "pl_kiln": "çömlekçilik", "pl_temple": "tapınaklar", "pl_rail": "demiryolu", "pl_festival": "festivaller", "pl_fruit": "meyve", "pl_chicken": "Nagoya Cochin", "pl_nature": "doğa", "pl_oldtimes": "eski günler", "pl_food": "yemek"},
-  "items": [
+ "description": "東部たんけんクイズ。o の先頭が正解（画面では並びをまぜる）。テーマ a 歴史 / b 桃花台のまち / c 祭りと伝統 / d 特産物 / e 自然と公園 / h 地名と読み方 / i 戦国と昔の村 / j 川・道・産業と目じるし / お店（f お店1 喫茶・カフェ / g お店2 パン・お菓子 / k お店3 ごはん処 / l お店4 農園・直売。id の頭の文字とテーマは一致しないことがある）。lv=easy はこのサイトのカードで答えを確かめられる問い。more が無い問いは src に出どころを書く 追加テーマ（2026-11-30）：m 地域クラブ / n 会社 / o 催し / p q r 郡誌1〜3 / s t 飛行船1・2 / u 医療と健康。more は「#id」（community.html）か「ページ#id」 追加テーマ（2026-11-30）：m 地域クラブ / n 会社 / o 催し / p q r 郡誌1〜3 / s t 飛行船1・2 / u 医療と健康。more は「#id」（community.html）か「ページ#id」 追加テーマ（2026-11-30）：m 地域クラブ / n 会社 / o 催し / p q r 郡誌1〜3 / s t 飛行船1・2 / u 医療と健康。more は「#id」（community.html）か「ページ#id」",
+ "ui": {
+  "br_up": "{x} hakkında, bir adım daha zor",
+  "br_same": "{x} hakkında bir soru daha",
+  "br_down": "{x} hakkında daha kolay bir soru",
+  "br_up0": "Bir adım daha",
+  "br_same0": "Aynı konunun devamı",
+  "br_down0": "Daha kolay bir soruyla toparlanalım",
+  "br_revenge": "Rövanş! Daha önce yanlış yaptığın soru",
+  "br_new": "Henüz denemediğin bir temaya",
+  "type": "Sen bir “{x}” kâşifisin",
+  "rec": "Sıradaki öneri: {x}",
+  "review": "Yanlış soruyu kartında incele →",
+  "page": "Quiz sayfasına git →",
+  "level": "Zorluk {n} / 5",
+  "map_go": "Bu temayı dene",
+  "reset_ask": "Quiz kaydın silinsin mi?",
+  "th_a": "Tarih",
+  "th_b": "Tokadai Mahallesi",
+  "th_c": "Festivaller ve gelenekler",
+  "th_d": "Yöresel ürünler",
+  "th_e": "Doğa ve parklar",
+  "th_f": "Dükkânlar 1 (Kahvehaneler ve kafeler)",
+  "th_g": "Dükkânlar 2 (Ekmek ve tatlı)",
+  "th_h": "Yer adları ve okunuşları",
+  "th_i": "Sengoku dönemi ve eski köyler",
+  "th_j": "Nehirler, yollar, sanayi ve simgeler",
+  "th_k": "Dükkânlar 3 (Lokantalar)",
+  "th_l": "Dükkânlar 4 (Çiftlikler ve doğrudan satış)",
+  "pl_okusa": "Okusa",
+  "pl_oyama": "Oyama",
+  "pl_noguchi": "Noguchi",
+  "pl_kamisue": "Kamisue",
+  "pl_takane": "Takane",
+  "pl_ikenouchi": "Ikenouchi",
+  "pl_hayashi": "Hayashi",
+  "pl_tokadai": "Tokadai",
+  "pl_shinooka": "Shinooka",
+  "pl_kiln": "çömlekçilik",
+  "pl_temple": "tapınaklar",
+  "pl_rail": "demiryolu",
+  "pl_festival": "festivaller",
+  "pl_fruit": "meyve",
+  "pl_chicken": "Nagoya Cochin",
+  "pl_nature": "doğa",
+  "pl_oldtimes": "eski günler",
+  "pl_food": "yemek",
+  "th_m": "Yerel kulüpler",
+  "th_n": "Şirketler ve üretim",
+  "th_o": "Etkinlikler",
+  "th_p": "İlçe tarihi 1 (eski köyler)",
+  "th_q": "İlçe tarihi 2 (tapınaklar)",
+  "th_r": "İlçe tarihi 3 (kaynaklar ve atlar)",
+  "th_s": "“Hikosen” 1 (Tokadai’nin öyküsü)",
+  "th_t": "“Hikosen” 2 (höyükler ve doğa)",
+  "th_u": "Tıp ve sağlık",
+  "pl_club": "kulüpler",
+  "pl_company": "yerel şirketler",
+  "pl_event": "etkinlikler",
+  "pl_county": "ilçe tarihi",
+  "pl_airship": "“Hikosen” dergisi",
+  "pl_health": "sağlık"
+ },
+ "items": [
   {
    "id": "a01",
    "theme": "a",
@@ -1507,6 +1568,1117 @@
     "Yoğurt"
    ],
    "src": "Lemon8 の投稿",
+   "lv": "hard"
+  },
+  {
+   "id": "m01",
+   "theme": "m",
+   "more": "clubs.html#schools",
+   "q": "Hikarigaoka Cherries hangi sporun takımı?",
+   "o": [
+    "Softbol",
+    "Futbol",
+    "Kendo"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "m02",
+   "theme": "m",
+   "more": "clubs.html#schools",
+   "q": "Komaki Tobukan’da ne öğrenilir?",
+   "o": [
+    "Kendo",
+    "Futbol",
+    "Davul"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "m03",
+   "theme": "m",
+   "more": "clubs.html#schools",
+   "q": "Oshiro İlkokulu bölümündeki Twins Komaki hangi sporu yapar?",
+   "o": [
+    "Beyzbol",
+    "Basketbol",
+    "Yüzme"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "m04",
+   "theme": "m",
+   "more": "clubs.html#wide",
+   "q": "Yerel grup Legame ne turnuvası düzenler?",
+   "o": [
+    "E-spor",
+    "Shogi",
+    "Maraton"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "m05",
+   "theme": "m",
+   "more": "clubs.html#schools",
+   "q": "Shinooka Ortaokulu salonunda hangi dövüş sanatı öğretilir?",
+   "o": [
+    "Taido",
+    "Sumo",
+    "Japon okçuluğu"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "m06",
+   "theme": "m",
+   "more": "clubs.html#schools",
+   "q": "Hikarigaoka Ortaokulu salonunda hangi dövüş sanatı öğretilir?",
+   "o": [
+    "Aikido",
+    "Sumo",
+    "Naginata"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "m07",
+   "theme": "m",
+   "more": "clubs.html#wide",
+   "q": "Takane’deki Encourage Komaki’de ne öğrenilir?",
+   "o": [
+    "Programlama",
+    "Koro",
+    "Dans"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "m08",
+   "theme": "m",
+   "more": null,
+   "q": "“Hikosen” dergisinde tanıtılan Peach Echo nasıl bir grup?",
+   "o": [
+    "Koro",
+    "Masa tenisi",
+    "Suluboya"
+   ],
+   "src": "情報誌「飛行船」129号",
+   "lv": "hard"
+  },
+  {
+   "id": "m09",
+   "theme": "m",
+   "more": null,
+   "q": "“Hikosen”de tanıtılan Tsuzumikko nasıl bir grup?",
+   "o": [
+    "Japon davulu",
+    "Komik öykü anlatımı",
+    "Yıldız gözlemi"
+   ],
+   "src": "情報誌「飛行船」107号",
+   "lv": "hard"
+  },
+  {
+   "id": "m10",
+   "theme": "m",
+   "more": null,
+   "q": "“Hikosen”deki “Sports Wellness” grubu ne yapar?",
+   "o": [
+    "Üfleme oku",
+    "Masa tenisi",
+    "Yüzme"
+   ],
+   "src": "情報誌「飛行船」110号",
+   "lv": "hard"
+  },
+  {
+   "id": "n01",
+   "theme": "n",
+   "more": null,
+   "q": "Okusa’daki Tamuraya Seika ne üretir?",
+   "o": [
+    "Şeker",
+    "Pirinç krakeri",
+    "Çikolata"
+   ],
+   "src": "田村屋製菓 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "n02",
+   "theme": "n",
+   "more": null,
+   "q": "Tamuraya’nın “Genkotsu”suna ne yoğrulur?",
+   "o": [
+    "Kavrulmuş soya unu",
+    "Matcha",
+    "Kakao"
+   ],
+   "src": "田村屋製菓 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "n03",
+   "theme": "n",
+   "more": null,
+   "q": "Eskiden Komaki’de olan Tokatei tatlıcısı hangi yerel meyveyle bilinirdi?",
+   "o": [
+    "Şeftali",
+    "Mandalina",
+    "Elma"
+   ],
+   "src": "号外NET 小牧市・犬山市（2022年）",
+   "lv": "hard"
+  },
+  {
+   "id": "n04",
+   "theme": "n",
+   "more": null,
+   "q": "Merkezi Okusa’da olan santec hangi teknolojide uzman?",
+   "o": [
+    "Işık",
+    "Ses",
+    "Su"
+   ],
+   "src": "santec 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "n05",
+   "theme": "n",
+   "more": null,
+   "q": "santec’in merkezi 2001’de Okusa’ya taşınmadan önce neredeydi?",
+   "o": [
+    "Kamisue",
+    "Hayashi",
+    "Noguchi"
+   ],
+   "src": "santec 公式サイト「沿革」",
+   "lv": "hard"
+  },
+  {
+   "id": "n06",
+   "theme": "n",
+   "more": null,
+   "q": "Merkezi Kamisue’de olan Houtoku ne üretir?",
+   "o": [
+    "Masa ve sandalye",
+    "Bisiklet",
+    "Müzik aleti"
+   ],
+   "src": "ホウトク 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "n07",
+   "theme": "n",
+   "more": null,
+   "q": "Okusa’daki New Grace pudinginde %100 hangi kuşun yumurtasını kullanır?",
+   "o": [
+    "Nagoya Cochin",
+    "Bıldırcın",
+    "Ördek"
+   ],
+   "src": "ニューグレース 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "n08",
+   "theme": "n",
+   "more": null,
+   "q": "Kamisue’deki Misuzu Industry 1962’de ne yaparak başladı?",
+   "o": [
+    "Ahşap kalıp",
+    "Saat",
+    "Kumaş"
+   ],
+   "src": "美鈴工業 公式サイト「沿革」",
+   "lv": "hard"
+  },
+  {
+   "id": "n09",
+   "theme": "n",
+   "more": null,
+   "q": "NGK (Niterra) grubunun Okusa fabrikası neyin parçalarını yapar?",
+   "o": [
+    "Araba bujisi",
+    "Televizyon",
+    "Saat"
+   ],
+   "src": "日特スパークテックWKS 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "n10",
+   "theme": "n",
+   "more": null,
+   "q": "NGK SPARK PLUG’ın “Tokadai-ryo” çalışan yurdu hangi bölgede?",
+   "o": [
+    "Shiroyama",
+    "Noguchi",
+    "Oyama"
+   ],
+   "src": "日本ゼネラルフードの求人案内、LIFULL HOME'S",
+   "lv": "hard"
+  },
+  {
+   "id": "o01",
+   "theme": "o",
+   "more": "legacy-music",
+   "q": "Tokadai Müzik Şenliği’ni sürdüren grup hangisi?",
+   "o": [
+    "Tokadai wo Kangaeru Kai",
+    "Oyama Nehri Koruyucuları",
+    "Komaki Korosu"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "o02",
+   "theme": "o",
+   "more": null,
+   "q": "Sue İlkokulu bölgesinin topluluk konseyi Aralık 2026’da ne düzenliyor?",
+   "o": [
+    "Uçurtma",
+    "Halat çekme",
+    "Sumo"
+   ],
+   "src": "小牧市 地域協議会のイベント案内",
+   "lv": "hard"
+  },
+  {
+   "id": "o03",
+   "theme": "o",
+   "more": "legacy-shiki",
+   "q": "2024 yazında Shiki-no-Mori’de aileler neyi gözlemledi?",
+   "o": [
+    "Böcekler ve bitkiler",
+    "Yıldızlar ve ay",
+    "Taşlar ve fosiller"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "o04",
+   "theme": "o",
+   "more": null,
+   "q": "Okusa pirinç tarlalarındaki “Bamboo Installation” eserleri neden yapılır?",
+   "o": [
+    "Bambu",
+    "Buz",
+    "Kâğıt"
+   ],
+   "src": "バンブーインスタレーション実行委員会の案内",
+   "lv": "hard"
+  },
+  {
+   "id": "o05",
+   "theme": "o",
+   "more": null,
+   "q": "2026’daki Okusa Bamboo Installation kaçıncıydı?",
+   "o": [
+    "33",
+    "3",
+    "63"
+   ],
+   "src": "バンブーインスタレーション実行委員会の案内",
+   "lv": "hard"
+  },
+  {
+   "id": "o06",
+   "theme": "o",
+   "more": null,
+   "q": "Aralık 2026’daki “Nikosai”nin yeri eskiden neydi?",
+   "o": [
+    "Peachliner deposu",
+    "Kale",
+    "Havaalanı"
+   ],
+   "src": "主催者（にこにこマルシェ）の案内",
+   "lv": "hard"
+  },
+  {
+   "id": "o07",
+   "theme": "o",
+   "more": null,
+   "q": "TOKADAI DANCE FESTIVAL nerede yapılır?",
+   "o": [
+    "Peare Tokadai",
+    "Fukugonji Tapınağı",
+    "Beyzbol stadyumu"
+   ],
+   "src": "主催者の案内、ピアーレ桃花台の案内",
+   "lv": "hard"
+  },
+  {
+   "id": "o08",
+   "theme": "o",
+   "more": null,
+   "q": "2026 sonbaharındaki yıldız gözlemi nerede yapıldı?",
+   "o": [
+    "Peare’nin çatı otoparkı",
+    "Su kulesinin üstü",
+    "Komaki Dağı’nın tepesi"
+   ],
+   "src": "こまき市民文化財団の案内",
+   "lv": "hard"
+  },
+  {
+   "id": "o09",
+   "theme": "o",
+   "more": null,
+   "q": "Momogaoka’daki “Aozora Pazarı”nda ne satılır?",
+   "o": [
+    "Yerel sebzeler",
+    "Eski pullar",
+    "Bisikletler"
+   ],
+   "src": "情報誌「飛行船」126号",
+   "lv": "hard"
+  },
+  {
+   "id": "o10",
+   "theme": "o",
+   "more": null,
+   "q": "Çocukların dükkân açtığı “Çocuk Pazarı” nerede yapılır?",
+   "o": [
+    "Oshiro Çocuk Merkezi",
+    "Beyzbol stadyumu",
+    "Fukugonji Tapınağı"
+   ],
+   "src": "情報誌「飛行船」126号・128号",
+   "lv": "hard"
+  },
+  {
+   "id": "p01",
+   "theme": "p",
+   "more": "history.html#hy-view",
+   "q": "İlçe tarihine göre Kamisue–Shimosue bölgesinin eski adı neydi?",
+   "o": [
+    "Sue-go",
+    "Toka-go",
+    "Oyama-go"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "p02",
+   "theme": "p",
+   "more": "history.html#hy-view",
+   "q": "İlçe tarihine göre Noguchi’deki Hakusan Dağı’ndan hangi kaleler görünürdü?",
+   "o": [
+    "Nagoya ve Inuyama",
+    "Osaka ve Himeji",
+    "Gifu ve Matsumoto"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "p03",
+   "theme": "p",
+   "more": "history.html#hy-view",
+   "q": "İlçe tarihine göre Hakusan Dağı’nın altında hangi göl var?",
+   "o": [
+    "Iruka Göleti",
+    "Biwa Gölü",
+    "Hamana Gölü"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "p04",
+   "theme": "p",
+   "more": "history.html#hy-view",
+   "q": "Edo döneminde Hakusan Dağı’na ne denirdi?",
+   "o": [
+    "Takagaishi",
+    "Tsurugaoka",
+    "Kamegaike"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "p05",
+   "theme": "p",
+   "more": "history.html#hy-castle",
+   "q": "İlçe tarihine göre Okusa Kalesi doğudan batıya yaklaşık kaç metreydi?",
+   "o": [
+    "220 m",
+    "22 m",
+    "2200 m"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "p06",
+   "theme": "p",
+   "more": "history.html#hy-castle",
+   "q": "İlçe tarihine göre Okusa Kalesi’ni kim yaptırdı?",
+   "o": [
+    "Nishio Doei",
+    "Ochiai Katsumasa",
+    "Oda Nobunaga"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "p07",
+   "theme": "p",
+   "more": "history.html#hy-castle",
+   "q": "İlçe tarihine göre Kamisue Kalesi’ni ilk kim yaptırdı?",
+   "o": [
+    "Ochiai Katsumasa",
+    "Nishio Doei",
+    "Tokugawa Ieyasu"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "p08",
+   "theme": "p",
+   "more": "history.html#hy-castle",
+   "q": "Okusa beyi nerenin Oda ailesine hizmet etti?",
+   "o": [
+    "Iwakura",
+    "Kiyosu",
+    "Gifu"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "p09",
+   "theme": "p",
+   "more": "history.html#hy-castle",
+   "q": "Kamisue’li Ochiai baba oğul Komaki–Nagakute Savaşı’nda ne yaptı?",
+   "o": [
+    "Ikeda ordusuna yol gösterdi",
+    "Kaleyi sattı",
+    "Köprü yaptı"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "p10",
+   "theme": "p",
+   "more": "history.html#gunshi",
+   "q": "Higashikasugai İlçe Tarihi hangi yıl yayımlandı?",
+   "o": [
+    "@y1923",
+    "@y1868",
+    "@y1955"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "q01",
+   "theme": "q",
+   "more": "history.html#hy-temple",
+   "q": "Fukugonji’nin “Kongosui” suyu, bir keşiş ne yaparken fışkırmış?",
+   "o": [
+    "Zazen yaparken",
+    "Pirinç dikerken",
+    "Balık tutarken"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "q02",
+   "theme": "q",
+   "more": "history.html#hy-temple",
+   "q": "Fukugonji’nin eski “zazen ağacı” hangi ağaçtı?",
+   "o": [
+    "Kiraz",
+    "Çam",
+    "Trabzon hurması"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "q03",
+   "theme": "q",
+   "more": "history.html#hy-temple",
+   "q": "İlçe tarihine göre Fukugonji’nin şube tapınakları kaçı aştı?",
+   "o": [
+    "130",
+    "13",
+    "1300"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "q04",
+   "theme": "q",
+   "more": "history.html#hy-temple",
+   "q": "Komaki–Nagakute Savaşı’nda Fukugonji’ye ne oldu?",
+   "o": [
+    "Yandı",
+    "Kale oldu",
+    "Oyama’ya taşındı"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "q05",
+   "theme": "q",
+   "more": "history.html#hy-temple",
+   "q": "Bir anlatıya göre Fukugonji’nin keresteleri hangi kaleye götürüldü?",
+   "o": [
+    "Futaebori",
+    "Oguchi",
+    "Iwakura"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "q06",
+   "theme": "q",
+   "more": "history.html#hy-oyama",
+   "q": "İlçe tarihine göre Oyama Dağı’ndaki Shofukuji hangi yıl yandı?",
+   "o": [
+    "@y1152",
+    "@y1582",
+    "@y1868"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "q07",
+   "theme": "q",
+   "more": "history.html#hy-oyama",
+   "q": "İlçe tarihine göre Shofukuji’de nasıl bir pagoda vardı?",
+   "o": [
+    "Beş katlı",
+    "Yedi katlı",
+    "Yoktu"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "q08",
+   "theme": "q",
+   "more": "history.html#hy-oyama",
+   "q": "İlçe tarihine göre Shofukuji’nin heykelleri hangi tapınakta?",
+   "o": [
+    "Koganji",
+    "Shounji",
+    "Fukugonji"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "q09",
+   "theme": "q",
+   "more": "history.html#hy-temple",
+   "q": "Okusa Hachimangu’da eskiden hangi atlı etkinlik yapılırdı?",
+   "o": [
+    "Yabusame (atlı okçuluk)",
+    "Bo-no-te",
+    "Mikomai"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "q10",
+   "theme": "q",
+   "more": "history.html#hy-temple",
+   "q": "Okusa Hachimangu’ya “birinci derece” hangi yıl verildi?",
+   "o": [
+    "@y1867",
+    "@y1584",
+    "@y1923"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "r01",
+   "theme": "r",
+   "more": "history.html#hy-mine",
+   "q": "Oyama’dan çıkan “Oyama-to” taşı ne için kullanılırdı?",
+   "o": [
+    "Bıçak bileme",
+    "Ateş yakma",
+    "Boyama"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "r02",
+   "theme": "r",
+   "more": "history.html#hy-mine",
+   "q": "1920’lerde Okusa’dan ne çıkarılırdı?",
+   "o": [
+    "Parlatma kumu",
+    "Altın",
+    "Tuz"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "r03",
+   "theme": "r",
+   "more": "history.html#hy-mine",
+   "q": "1920’lerde Shinooka Köyü’nde hangi yakıt çıkarılırdı?",
+   "o": [
+    "Linyit",
+    "Petrol",
+    "Doğal gaz"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "r04",
+   "theme": "r",
+   "more": "history.html#hy-horse",
+   "q": "Shinogi köyleri süslü atlar sunardı (Uma-no-to). İlk başta nereye giderlerdi?",
+   "o": [
+    "Atsuta Mabedi",
+    "Ise Mabedi",
+    "Meiji Mabedi"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "r05",
+   "theme": "r",
+   "more": "history.html#hy-horse",
+   "q": "1560’lardan itibaren atların gittiği tapınak hangisiydi?",
+   "o": [
+    "Ryusenji",
+    "Fukugonji",
+    "Oyama Tapınağı"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "r06",
+   "theme": "r",
+   "more": "history.html#hy-horse",
+   "q": "Uma-no-to’da üçüncü atı hangi köy verirdi?",
+   "o": [
+    "Okusa",
+    "Hayashi",
+    "Kamisue"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "r07",
+   "theme": "r",
+   "more": "history.html#hy-horse",
+   "q": "Uma-no-to alayının haykırışı neydi?",
+   "o": [
+    "Yoisa yoisa",
+    "Ei-ei-o",
+    "Soran"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "r08",
+   "theme": "r",
+   "more": "history.html#hy-horse",
+   "q": "Ayrılırken birbirlerine ne derlerdi?",
+   "o": [
+    "Abayo",
+    "Saraba",
+    "Gokigenyo"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "r09",
+   "theme": "r",
+   "more": "history.html#hy-horse",
+   "q": "Hangisi gerçekten atları süslerdi?",
+   "o": [
+    "Küçük kuş kafesi",
+    "Top",
+    "Altın gemi"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "r10",
+   "theme": "r",
+   "more": "history.html#hy-mine",
+   "q": "İlçe tarihine göre Oyama’dan çıkan yapı taşı hangisi?",
+   "o": [
+    "Granit porfir",
+    "Mermer",
+    "Kireç taşı"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "s01",
+   "theme": "s",
+   "more": "history.html#hikousen",
+   "q": "Tokadai’nin “Hikosen”i nedir?",
+   "o": [
+    "Yerel dergi",
+    "Lunapark",
+    "Otobüs lakabı"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "s02",
+   "theme": "s",
+   "more": "history.html#hikousen",
+   "q": "“Hikosen”in ilk sayısı hangi yıl çıktı?",
+   "o": [
+    "@y1988",
+    "@y1968",
+    "@y2008"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "s03",
+   "theme": "s",
+   "more": "history.html#hikousen",
+   "q": "Tokadai New Town’ın arazi çalışmaları hangi yıl başladı?",
+   "o": [
+    "@y1973",
+    "@y1953",
+    "@y1993"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "s04",
+   "theme": "s",
+   "more": "history.html#hikousen",
+   "q": "İlk Tokadai Şenliği hangi yıl yapıldı?",
+   "o": [
+    "@y1987",
+    "@y1967",
+    "@y2007"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "s05",
+   "theme": "s",
+   "more": "history.html#hy-plan",
+   "q": "Tokadai New Town’ın ilk planlanan nüfusu kaçtı?",
+   "o": [
+    "54000",
+    "5400",
+    "540000"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "s06",
+   "theme": "s",
+   "more": "history.html#hy-fair",
+   "q": "Urban Fair ’91’in maskotu Komakki hangi hayvandı?",
+   "o": [
+    "At",
+    "Tavuk",
+    "Sincap"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "s07",
+   "theme": "s",
+   "more": "history.html#hikousen",
+   "q": "Tokadai simgesindeki beş halka neyi oluşturur?",
+   "o": [
+    "Çiçek",
+    "Yıldız",
+    "Kuş"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "s08",
+   "theme": "s",
+   "more": "history.html#hy-green",
+   "q": "Tokadai’nin yeşil yollarının toplam uzunluğu ne kadar?",
+   "o": [
+    "8.6 km",
+    "0.8 km",
+    "86 km"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "s09",
+   "theme": "s",
+   "more": "history.html#hy-fair",
+   "q": "Urban Fair ’91’de nerenin gösterileri vardı?",
+   "o": [
+    "Las Vegas",
+    "Paris",
+    "Şanghay"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "s10",
+   "theme": "s",
+   "more": "history.html#hy-cochin",
+   "q": "İl tavuk çiftliği hangi yıl Okusa’ya taşındı ve Nagoya Cochin “evine” döndü?",
+   "o": [
+    "@y2023",
+    "@y1983",
+    "@y2003"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "t01",
+   "theme": "t",
+   "more": "history.html#hy-turtle",
+   "q": "Oyama Nehri’nde kaç tür kaplumbağa gözlemlendi?",
+   "o": [
+    "4",
+    "1",
+    "12"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "t02",
+   "theme": "t",
+   "more": "history.html#hy-squirrel",
+   "q": "Sincabın kemirdiği çam kozalağı neye benzer?",
+   "o": [
+    "Karides kızartması",
+    "Halka tatlısı",
+    "Pirinç topu"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "t03",
+   "theme": "t",
+   "more": "history.html#hy-kofun",
+   "q": "Komaki’nin en yüksek dağı hangisi?",
+   "o": [
+    "Tenkawa Dağı",
+    "Komaki Dağı",
+    "Hakusan Dağı"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "t04",
+   "theme": "t",
+   "more": "history.html#hy-kofun",
+   "q": "İyi korunmuş Kitashin’ike höyüğü nerede?",
+   "o": [
+    "Fureai-no-Mori",
+    "Tokadai Merkez Parkı",
+    "Beyzbol stadyumu"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "t05",
+   "theme": "t",
+   "more": "history.html#hy-kama",
+   "q": "Tokadai Merkez Parkı’na ne taşınıp korundu?",
+   "o": [
+    "Heian dönemi fırını",
+    "Kale kapısı",
+    "Buharlı lokomotif"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "t06",
+   "theme": "t",
+   "more": "history.html#hy-takane",
+   "q": "Takane Alanı ilin tarihî alanı. Aslında neydi?",
+   "o": [
+    "Bilinmiyor",
+    "Kale",
+    "Liman"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "t07",
+   "theme": "t",
+   "more": "history.html#hy-butterfly",
+   "q": "Sonbaharda Shiki-no-Mori’ye gelen gezgin kelebek hangisi?",
+   "o": [
+    "Asagimadara",
+    "Lahana kelebeği",
+    "Mavi kelebek"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "t08",
+   "theme": "t",
+   "more": "history.html#hy-kama",
+   "q": "Tokadai New Town içinde kaç fırın kazıldı?",
+   "o": [
+    "27",
+    "2",
+    "270"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "t09",
+   "theme": "t",
+   "more": "history.html#hy-dig",
+   "q": "Oyama tapınak kalıntılarının büyük kazısı hangi yıl başladı?",
+   "o": [
+    "@y1975",
+    "@y1928",
+    "@y2005"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "t10",
+   "theme": "t",
+   "more": "history.html#hy-cochin",
+   "q": "Shiki-no-Mori’nin küçük hayvanat bahçesindeki Komaki doğumlu tavuk hangisi?",
+   "o": [
+    "Nagoya Cochin",
+    "Chabo",
+    "İpek tavuğu"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "u01",
+   "theme": "u",
+   "more": null,
+   "q": "Smile Farm Tokadai’ye göre tıp ile neyin kaynağı birdir?",
+   "o": [
+    "Yemek",
+    "Müzik",
+    "Seyahat"
+   ],
+   "src": "スマイルファーム桃花台 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "u02",
+   "theme": "u",
+   "more": null,
+   "q": "Smile Farm Tokadai’nin ana kuruluşu nedir?",
+   "o": [
+    "Sağlık kuruluşu",
+    "Demiryolu şirketi",
+    "Üniversite"
+   ],
+   "src": "スマイルファーム桃花台 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "u03",
+   "theme": "u",
+   "more": null,
+   "q": "Smile Farm Tokadai hangi bölgede?",
+   "o": [
+    "Shinooka",
+    "Kamisue",
+    "Oyama"
+   ],
+   "src": "スマイルファーム桃花台 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "u04",
+   "theme": "u",
+   "more": null,
+   "q": "Tokadai Smile Clinic hangi bölgede?",
+   "o": [
+    "Shiroyama",
+    "Hayashi",
+    "Okusa"
+   ],
+   "src": "桃花台スマイルクリニック 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "u05",
+   "theme": "u",
+   "more": null,
+   "q": "Smile Clinic’in kuruluşu Tokadai’ye hangi yıl taşındı?",
+   "o": [
+    "@y2015",
+    "@y1985",
+    "@y1995"
+   ],
+   "src": "小牧商工会議所「きらっと」2025年8月号",
+   "lv": "hard"
+  },
+  {
+   "id": "u06",
+   "theme": "u",
+   "more": null,
+   "q": "Ochiai Kliniği hangi bölgede?",
+   "o": [
+    "Kamisue",
+    "Okusa",
+    "Hayashi"
+   ],
+   "src": "落合医院 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "u07",
+   "theme": "u",
+   "more": null,
+   "q": "Arai Dahiliye Kliniği hangi bölgede?",
+   "o": [
+    "Hikarigaoka",
+    "Kamisue",
+    "Okusa"
+   ],
+   "src": "新井内科クリニック 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "u08",
+   "theme": "u",
+   "more": null,
+   "q": "Takano KBB Kliniği hangi bölgede?",
+   "o": [
+    "Koga",
+    "Hayashi",
+    "Noguchi"
+   ],
+   "src": "小牧市医師会",
+   "lv": "hard"
+  },
+  {
+   "id": "u09",
+   "theme": "u",
+   "more": null,
+   "q": "Shiroyama Diş Kliniği hangi yıl açıldı?",
+   "o": [
+    "@y1996",
+    "@y1976",
+    "@y2016"
+   ],
+   "src": "城山歯科医院 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "u10",
+   "theme": "u",
+   "more": null,
+   "q": "Arai Dahiliye Kliniği hangi yıl açıldı?",
+   "o": [
+    "@y1990",
+    "@y1960",
+    "@y2020"
+   ],
+   "src": "新井内科クリニック 公式サイト",
    "lv": "hard"
   }
  ]

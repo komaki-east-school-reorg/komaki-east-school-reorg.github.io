@@ -1,7 +1,68 @@
 {
- "description": "東部たんけんクイズ。o の先頭が正解（画面では並びをまぜる）。テーマ a 歴史 / b 桃花台のまち / c 祭りと伝統 / d 特産物 / e 自然と公園 / h 地名と読み方 / i 戦国と昔の村 / j 川・道・産業と目じるし / お店（f お店1 喫茶・カフェ / g お店2 パン・お菓子 / k お店3 ごはん処 / l お店4 農園・直売。id の頭の文字とテーマは一致しないことがある）。lv=easy はこのサイトのカードで答えを確かめられる問い。more が無い問いは src に出どころを書く",
- "ui": {"br_up": "Thêm về {x}, khó hơn một bậc", "br_same": "Thêm một câu về {x}", "br_down": "Một câu dễ hơn về {x}", "br_up0": "Tiến thêm một bước", "br_same0": "Tiếp tục câu chuyện vừa rồi", "br_down0": "Thử lại với câu dễ hơn", "br_revenge": "Phục thù! Câu bạn từng trả lời sai", "br_new": "Sang chủ đề bạn chưa thử", "type": "Bạn là nhà thám hiểm “{x}”", "rec": "Gợi ý tiếp theo: {x}", "review": "Xem lại câu sai trên thẻ →", "page": "Đến trang câu đố →", "level": "Độ khó {n}/5", "map_go": "Thử chủ đề này", "reset_ask": "Xóa bản ghi câu đố của bạn?", "th_a": "Lịch sử", "th_b": "Khu phố Tokadai", "th_c": "Lễ hội và truyền thống", "th_d": "Đặc sản", "th_e": "Thiên nhiên và công viên", "th_f": "Cửa hàng 1 (Quán cà phê)", "th_g": "Cửa hàng 2 (Bánh mì và bánh kẹo)", "th_h": "Địa danh và cách đọc", "th_i": "Thời Chiến Quốc và làng xưa", "th_j": "Sông, đường, công nghiệp và địa điểm nổi bật", "th_k": "Cửa hàng 3 (Quán ăn)", "th_l": "Cửa hàng 4 (Nông trại và bán trực tiếp)", "pl_okusa": "Okusa", "pl_oyama": "Oyama", "pl_noguchi": "Noguchi", "pl_kamisue": "Kamisue", "pl_takane": "Takane", "pl_ikenouchi": "Ikenouchi", "pl_hayashi": "Hayashi", "pl_tokadai": "Tokadai", "pl_shinooka": "Shinooka", "pl_kiln": "đồ gốm", "pl_temple": "chùa và đền", "pl_rail": "đường sắt", "pl_festival": "lễ hội", "pl_fruit": "trái cây", "pl_chicken": "gà Nagoya Cochin", "pl_nature": "thiên nhiên", "pl_oldtimes": "chuyện xưa", "pl_food": "món ăn"},
-  "items": [
+ "description": "東部たんけんクイズ。o の先頭が正解（画面では並びをまぜる）。テーマ a 歴史 / b 桃花台のまち / c 祭りと伝統 / d 特産物 / e 自然と公園 / h 地名と読み方 / i 戦国と昔の村 / j 川・道・産業と目じるし / お店（f お店1 喫茶・カフェ / g お店2 パン・お菓子 / k お店3 ごはん処 / l お店4 農園・直売。id の頭の文字とテーマは一致しないことがある）。lv=easy はこのサイトのカードで答えを確かめられる問い。more が無い問いは src に出どころを書く 追加テーマ（2026-11-30）：m 地域クラブ / n 会社 / o 催し / p q r 郡誌1〜3 / s t 飛行船1・2 / u 医療と健康。more は「#id」（community.html）か「ページ#id」 追加テーマ（2026-11-30）：m 地域クラブ / n 会社 / o 催し / p q r 郡誌1〜3 / s t 飛行船1・2 / u 医療と健康。more は「#id」（community.html）か「ページ#id」 追加テーマ（2026-11-30）：m 地域クラブ / n 会社 / o 催し / p q r 郡誌1〜3 / s t 飛行船1・2 / u 医療と健康。more は「#id」（community.html）か「ページ#id」",
+ "ui": {
+  "br_up": "Thêm về {x}, khó hơn một bậc",
+  "br_same": "Thêm một câu về {x}",
+  "br_down": "Một câu dễ hơn về {x}",
+  "br_up0": "Tiến thêm một bước",
+  "br_same0": "Tiếp tục câu chuyện vừa rồi",
+  "br_down0": "Thử lại với câu dễ hơn",
+  "br_revenge": "Phục thù! Câu bạn từng trả lời sai",
+  "br_new": "Sang chủ đề bạn chưa thử",
+  "type": "Bạn là nhà thám hiểm “{x}”",
+  "rec": "Gợi ý tiếp theo: {x}",
+  "review": "Xem lại câu sai trên thẻ →",
+  "page": "Đến trang câu đố →",
+  "level": "Độ khó {n}/5",
+  "map_go": "Thử chủ đề này",
+  "reset_ask": "Xóa bản ghi câu đố của bạn?",
+  "th_a": "Lịch sử",
+  "th_b": "Khu phố Tokadai",
+  "th_c": "Lễ hội và truyền thống",
+  "th_d": "Đặc sản",
+  "th_e": "Thiên nhiên và công viên",
+  "th_f": "Cửa hàng 1 (Quán cà phê)",
+  "th_g": "Cửa hàng 2 (Bánh mì và bánh kẹo)",
+  "th_h": "Địa danh và cách đọc",
+  "th_i": "Thời Chiến Quốc và làng xưa",
+  "th_j": "Sông, đường, công nghiệp và địa điểm nổi bật",
+  "th_k": "Cửa hàng 3 (Quán ăn)",
+  "th_l": "Cửa hàng 4 (Nông trại và bán trực tiếp)",
+  "pl_okusa": "Okusa",
+  "pl_oyama": "Oyama",
+  "pl_noguchi": "Noguchi",
+  "pl_kamisue": "Kamisue",
+  "pl_takane": "Takane",
+  "pl_ikenouchi": "Ikenouchi",
+  "pl_hayashi": "Hayashi",
+  "pl_tokadai": "Tokadai",
+  "pl_shinooka": "Shinooka",
+  "pl_kiln": "đồ gốm",
+  "pl_temple": "chùa và đền",
+  "pl_rail": "đường sắt",
+  "pl_festival": "lễ hội",
+  "pl_fruit": "trái cây",
+  "pl_chicken": "gà Nagoya Cochin",
+  "pl_nature": "thiên nhiên",
+  "pl_oldtimes": "chuyện xưa",
+  "pl_food": "món ăn",
+  "th_m": "Câu lạc bộ địa phương",
+  "th_n": "Công ty và chế tạo",
+  "th_o": "Sự kiện cộng đồng",
+  "th_p": "Sử quận 1 (làng xưa)",
+  "th_q": "Sử quận 2 (đền chùa)",
+  "th_r": "Sử quận 3 (sản vật và ngựa)",
+  "th_s": "“Hikosen” 1 (chuyện Tokadai)",
+  "th_t": "“Hikosen” 2 (mộ cổ và thiên nhiên)",
+  "th_u": "Y tế và sức khỏe",
+  "pl_club": "câu lạc bộ",
+  "pl_company": "công ty địa phương",
+  "pl_event": "sự kiện",
+  "pl_county": "sử quận",
+  "pl_airship": "tạp chí “Hikosen”",
+  "pl_health": "sức khỏe"
+ },
+ "items": [
   {
    "id": "a01",
    "theme": "a",
@@ -1507,6 +1568,1117 @@
     "Sữa chua"
    ],
    "src": "Lemon8 の投稿",
+   "lv": "hard"
+  },
+  {
+   "id": "m01",
+   "theme": "m",
+   "more": "clubs.html#schools",
+   "q": "Hikarigaoka Cherries là đội môn gì?",
+   "o": [
+    "Bóng mềm",
+    "Bóng đá",
+    "Kiếm đạo"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "m02",
+   "theme": "m",
+   "more": "clubs.html#schools",
+   "q": "Có thể học gì ở Komaki Tobukan?",
+   "o": [
+    "Kiếm đạo",
+    "Bóng đá",
+    "Trống"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "m03",
+   "theme": "m",
+   "more": "clubs.html#schools",
+   "q": "Twins Komaki, ở mục Trường Tiểu học Oshiro, chơi môn gì?",
+   "o": [
+    "Bóng chày",
+    "Bóng rổ",
+    "Bơi"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "m04",
+   "theme": "m",
+   "more": "clubs.html#wide",
+   "q": "Nhóm địa phương Legame tổ chức giải gì?",
+   "o": [
+    "Thể thao điện tử",
+    "Cờ shogi",
+    "Marathon"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "m05",
+   "theme": "m",
+   "more": "clubs.html#schools",
+   "q": "Võ đường Trường THCS Shinooka dạy môn võ nào?",
+   "o": [
+    "Taido",
+    "Sumo",
+    "Cung đạo"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "m06",
+   "theme": "m",
+   "more": "clubs.html#schools",
+   "q": "Võ đường Trường THCS Hikarigaoka dạy môn võ nào?",
+   "o": [
+    "Aikido",
+    "Sumo",
+    "Naginata"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "m07",
+   "theme": "m",
+   "more": "clubs.html#wide",
+   "q": "Có thể học gì ở Encourage Komaki tại Takane?",
+   "o": [
+    "Lập trình",
+    "Hợp xướng",
+    "Nhảy"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "m08",
+   "theme": "m",
+   "more": null,
+   "q": "Peach Echo, được tạp chí “Hikosen” giới thiệu, là nhóm gì?",
+   "o": [
+    "Hợp xướng",
+    "Bóng bàn",
+    "Màu nước"
+   ],
+   "src": "情報誌「飛行船」129号",
+   "lv": "hard"
+  },
+  {
+   "id": "m09",
+   "theme": "m",
+   "more": null,
+   "q": "Tsuzumikko, được “Hikosen” giới thiệu, là nhóm gì?",
+   "o": [
+    "Trống Nhật",
+    "Kể chuyện hài",
+    "Ngắm sao"
+   ],
+   "src": "情報誌「飛行船」107号",
+   "lv": "hard"
+  },
+  {
+   "id": "m10",
+   "theme": "m",
+   "more": null,
+   "q": "Nhóm “Sports Wellness” trong “Hikosen” chơi môn gì?",
+   "o": [
+    "Thổi phi tiêu",
+    "Bóng bàn",
+    "Bơi"
+   ],
+   "src": "情報誌「飛行船」110号",
+   "lv": "hard"
+  },
+  {
+   "id": "n01",
+   "theme": "n",
+   "more": null,
+   "q": "Tamuraya Seika ở Okusa làm bánh kẹo gì?",
+   "o": [
+    "Kẹo",
+    "Bánh gạo",
+    "Sô-cô-la"
+   ],
+   "src": "田村屋製菓 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "n02",
+   "theme": "n",
+   "more": null,
+   "q": "Kẹo “Genkotsu” của Tamuraya được nhào với gì?",
+   "o": [
+    "Bột đậu nành rang",
+    "Matcha",
+    "Ca cao"
+   ],
+   "src": "田村屋製菓 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "n03",
+   "theme": "n",
+   "more": null,
+   "q": "Tiệm bánh kẹo Tokatei trước đây ở Komaki nổi tiếng với trái cây nào?",
+   "o": [
+    "Đào",
+    "Quýt",
+    "Táo"
+   ],
+   "src": "号外NET 小牧市・犬山市（2022年）",
+   "lv": "hard"
+  },
+  {
+   "id": "n04",
+   "theme": "n",
+   "more": null,
+   "q": "santec có trụ sở ở Okusa chuyên công nghệ gì?",
+   "o": [
+    "Ánh sáng",
+    "Âm thanh",
+    "Nước"
+   ],
+   "src": "santec 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "n05",
+   "theme": "n",
+   "more": null,
+   "q": "Trước khi chuyển đến Okusa năm 2001, santec đặt trụ sở ở đâu?",
+   "o": [
+    "Kamisue",
+    "Hayashi",
+    "Noguchi"
+   ],
+   "src": "santec 公式サイト「沿革」",
+   "lv": "hard"
+  },
+  {
+   "id": "n06",
+   "theme": "n",
+   "more": null,
+   "q": "Houtoku có trụ sở ở Kamisue làm gì?",
+   "o": [
+    "Bàn ghế",
+    "Xe đạp",
+    "Nhạc cụ"
+   ],
+   "src": "ホウトク 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "n07",
+   "theme": "n",
+   "more": null,
+   "q": "New Grace ở Okusa dùng 100% trứng của giống nào trong bánh pudding?",
+   "o": [
+    "Nagoya Cochin",
+    "Chim cút",
+    "Vịt"
+   ],
+   "src": "ニューグレース 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "n08",
+   "theme": "n",
+   "more": null,
+   "q": "Misuzu Industry ở Kamisue khởi đầu năm 1962 bằng việc làm gì?",
+   "o": [
+    "Khuôn gỗ",
+    "Đồng hồ",
+    "Vải"
+   ],
+   "src": "美鈴工業 公式サイト「沿革」",
+   "lv": "hard"
+  },
+  {
+   "id": "n09",
+   "theme": "n",
+   "more": null,
+   "q": "Nhà máy Okusa của tập đoàn NGK (Niterra) làm linh kiện của gì?",
+   "o": [
+    "Bugi ô tô",
+    "Tivi",
+    "Đồng hồ"
+   ],
+   "src": "日特スパークテックWKS 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "n10",
+   "theme": "n",
+   "more": null,
+   "q": "Ký túc xá nhân viên “Tokadai-ryo” của NGK SPARK PLUG ở khu nào?",
+   "o": [
+    "Shiroyama",
+    "Noguchi",
+    "Oyama"
+   ],
+   "src": "日本ゼネラルフードの求人案内、LIFULL HOME'S",
+   "lv": "hard"
+  },
+  {
+   "id": "o01",
+   "theme": "o",
+   "more": "legacy-music",
+   "q": "Nhóm nào duy trì Lễ hội Âm nhạc Tokadai?",
+   "o": [
+    "Tokadai wo Kangaeru Kai",
+    "Hội bảo vệ sông Oyama",
+    "Hợp xướng Komaki"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "o02",
+   "theme": "o",
+   "more": null,
+   "q": "Hội đồng cộng đồng khu Trường Tiểu học Sue tổ chức gì vào tháng 12/2026?",
+   "o": [
+    "Thả diều",
+    "Kéo co",
+    "Sumo"
+   ],
+   "src": "小牧市 地域協議会のイベント案内",
+   "lv": "hard"
+  },
+  {
+   "id": "o03",
+   "theme": "o",
+   "more": "legacy-shiki",
+   "q": "Hè 2024, các gia đình quan sát gì ở Shiki-no-Mori?",
+   "o": [
+    "Côn trùng và cây",
+    "Sao và trăng",
+    "Đá và hóa thạch"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "o04",
+   "theme": "o",
+   "more": null,
+   "q": "Tác phẩm “Bamboo Installation” trên ruộng Okusa làm bằng gì?",
+   "o": [
+    "Tre",
+    "Băng",
+    "Giấy"
+   ],
+   "src": "バンブーインスタレーション実行委員会の案内",
+   "lv": "hard"
+  },
+  {
+   "id": "o05",
+   "theme": "o",
+   "more": null,
+   "q": "Bamboo Installation ở Okusa năm 2026 là lần thứ mấy?",
+   "o": [
+    "33",
+    "3",
+    "63"
+   ],
+   "src": "バンブーインスタレーション実行委員会の案内",
+   "lv": "hard"
+  },
+  {
+   "id": "o06",
+   "theme": "o",
+   "more": null,
+   "q": "“Nikosai” tháng 12/2026 diễn ra trên khu đất trước đây là gì?",
+   "o": [
+    "Bãi xe Peachliner",
+    "Lâu đài",
+    "Sân bay"
+   ],
+   "src": "主催者（にこにこマルシェ）の案内",
+   "lv": "hard"
+  },
+  {
+   "id": "o07",
+   "theme": "o",
+   "more": null,
+   "q": "TOKADAI DANCE FESTIVAL tổ chức ở đâu?",
+   "o": [
+    "Peare Tokadai",
+    "Chùa Fukugonji",
+    "Sân bóng chày"
+   ],
+   "src": "主催者の案内、ピアーレ桃花台の案内",
+   "lv": "hard"
+  },
+  {
+   "id": "o08",
+   "theme": "o",
+   "more": null,
+   "q": "Buổi ngắm sao mùa thu 2026 tổ chức ở đâu?",
+   "o": [
+    "Bãi xe sân thượng Peare",
+    "Trên tháp nước",
+    "Đỉnh núi Komaki"
+   ],
+   "src": "こまき市民文化財団の案内",
+   "lv": "hard"
+  },
+  {
+   "id": "o09",
+   "theme": "o",
+   "more": null,
+   "q": "“Chợ Aozora” ở Momogaoka bán gì?",
+   "o": [
+    "Rau địa phương",
+    "Tem cũ",
+    "Xe đạp"
+   ],
+   "src": "情報誌「飛行船」126号",
+   "lv": "hard"
+  },
+  {
+   "id": "o10",
+   "theme": "o",
+   "more": null,
+   "q": "“Chợ Trẻ em”, nơi trẻ tự mở quầy, tổ chức ở đâu?",
+   "o": [
+    "Nhà thiếu nhi Oshiro",
+    "Sân bóng chày",
+    "Chùa Fukugonji"
+   ],
+   "src": "情報誌「飛行船」126号・128号",
+   "lv": "hard"
+  },
+  {
+   "id": "p01",
+   "theme": "p",
+   "more": "history.html#hy-view",
+   "q": "Theo sử quận, tên xưa của vùng Kamisue–Shimosue là gì?",
+   "o": [
+    "Sue-go",
+    "Toka-go",
+    "Oyama-go"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "p02",
+   "theme": "p",
+   "more": "history.html#hy-view",
+   "q": "Sử quận ghi rằng từ núi Hakusan ở Noguchi thấy được thành nào?",
+   "o": [
+    "Nagoya và Inuyama",
+    "Osaka và Himeji",
+    "Gifu và Matsumoto"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "p03",
+   "theme": "p",
+   "more": "history.html#hy-view",
+   "q": "Sử quận ghi rằng dưới chân núi Hakusan là hồ nào?",
+   "o": [
+    "Hồ Iruka",
+    "Hồ Biwa",
+    "Hồ Hamana"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "p04",
+   "theme": "p",
+   "more": "history.html#hy-view",
+   "q": "Thời Edo, núi Hakusan được gọi là gì?",
+   "o": [
+    "Takagaishi",
+    "Tsurugaoka",
+    "Kamegaike"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "p05",
+   "theme": "p",
+   "more": "history.html#hy-castle",
+   "q": "Theo sử quận, thành Okusa dài đông–tây khoảng bao nhiêu?",
+   "o": [
+    "220 m",
+    "22 m",
+    "2200 m"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "p06",
+   "theme": "p",
+   "more": "history.html#hy-castle",
+   "q": "Theo sử quận, ai xây thành Okusa?",
+   "o": [
+    "Nishio Doei",
+    "Ochiai Katsumasa",
+    "Oda Nobunaga"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "p07",
+   "theme": "p",
+   "more": "history.html#hy-castle",
+   "q": "Theo sử quận, ai xây thành Kamisue đầu tiên?",
+   "o": [
+    "Ochiai Katsumasa",
+    "Nishio Doei",
+    "Tokugawa Ieyasu"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "p08",
+   "theme": "p",
+   "more": "history.html#hy-castle",
+   "q": "Chúa thành Okusa phục vụ họ Oda ở đâu?",
+   "o": [
+    "Iwakura",
+    "Kiyosu",
+    "Gifu"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "p09",
+   "theme": "p",
+   "more": "history.html#hy-castle",
+   "q": "Cha con Ochiai ở Kamisue làm gì trong trận Komaki–Nagakute?",
+   "o": [
+    "Dẫn đường cho quân Ikeda",
+    "Bán thành",
+    "Xây cầu"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "p10",
+   "theme": "p",
+   "more": "history.html#gunshi",
+   "q": "Sách Lịch sử quận Higashikasugai ra đời năm nào?",
+   "o": [
+    "@y1923",
+    "@y1868",
+    "@y1955"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "q01",
+   "theme": "q",
+   "more": "history.html#hy-temple",
+   "q": "Tương truyền suối “Kongosui” ở Fukugonji phun lên khi nhà sư đang làm gì?",
+   "o": [
+    "Tọa thiền",
+    "Cấy lúa",
+    "Câu cá"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "q02",
+   "theme": "q",
+   "more": "history.html#hy-temple",
+   "q": "“Cây tọa thiền” xưa ở Fukugonji là cây gì?",
+   "o": [
+    "Anh đào",
+    "Thông",
+    "Hồng"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "q03",
+   "theme": "q",
+   "more": "history.html#hy-temple",
+   "q": "Theo sử quận, Fukugonji có hơn bao nhiêu chùa nhánh?",
+   "o": [
+    "130",
+    "13",
+    "1300"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "q04",
+   "theme": "q",
+   "more": "history.html#hy-temple",
+   "q": "Trong trận Komaki–Nagakute, Fukugonji ra sao?",
+   "o": [
+    "Bị cháy",
+    "Thành lâu đài",
+    "Dời đến Oyama"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "q05",
+   "theme": "q",
+   "more": "history.html#hy-temple",
+   "q": "Có thuyết nói gỗ của Fukugonji được chở đến đồn nào?",
+   "o": [
+    "Futaebori",
+    "Oguchi",
+    "Iwakura"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "q06",
+   "theme": "q",
+   "more": "history.html#hy-oyama",
+   "q": "Theo sử quận, chùa Shofukuji trên núi Oyama cháy năm nào?",
+   "o": [
+    "@y1152",
+    "@y1582",
+    "@y1868"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "q07",
+   "theme": "q",
+   "more": "history.html#hy-oyama",
+   "q": "Theo sử quận, Shofukuji từng có tháp gì?",
+   "o": [
+    "Tháp năm tầng",
+    "Tháp bảy tầng",
+    "Không có"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "q08",
+   "theme": "q",
+   "more": "history.html#hy-oyama",
+   "q": "Theo sử quận, tượng Phật của Shofukuji được giữ ở chùa nào?",
+   "o": [
+    "Koganji",
+    "Shounji",
+    "Fukugonji"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "q09",
+   "theme": "q",
+   "more": "history.html#hy-temple",
+   "q": "Okusa Hachimangu xưa có sự kiện cưỡi ngựa nào?",
+   "o": [
+    "Yabusame (cưỡi ngựa bắn cung)",
+    "Bo-no-te",
+    "Mikomai"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "q10",
+   "theme": "q",
+   "more": "history.html#hy-temple",
+   "q": "Okusa Hachimangu được phong “chính nhất vị” năm nào?",
+   "o": [
+    "@y1867",
+    "@y1584",
+    "@y1923"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "r01",
+   "theme": "r",
+   "more": "history.html#hy-mine",
+   "q": "Đá “Oyama-to” ở Oyama dùng để làm gì?",
+   "o": [
+    "Mài dao",
+    "Đánh lửa",
+    "Nhuộm"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "r02",
+   "theme": "r",
+   "more": "history.html#hy-mine",
+   "q": "Khoảng thập niên 1920, Okusa khai thác gì?",
+   "o": [
+    "Cát đánh bóng",
+    "Vàng",
+    "Muối"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "r03",
+   "theme": "r",
+   "more": "history.html#hy-mine",
+   "q": "Khoảng thập niên 1920, làng Shinooka khai thác nhiên liệu nào?",
+   "o": [
+    "Than non",
+    "Dầu mỏ",
+    "Khí tự nhiên"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "r04",
+   "theme": "r",
+   "more": "history.html#hy-horse",
+   "q": "Các làng Shinogi dâng ngựa trang trí (Uma-no-to). Ban đầu họ đi đâu?",
+   "o": [
+    "Đền Atsuta",
+    "Đền Ise",
+    "Đền Meiji"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "r05",
+   "theme": "r",
+   "more": "history.html#hy-horse",
+   "q": "Từ khoảng thập niên 1560, đích đến của ngựa là chùa nào?",
+   "o": [
+    "Ryusenji",
+    "Fukugonji",
+    "Chùa Oyama"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "r06",
+   "theme": "r",
+   "more": "history.html#hy-horse",
+   "q": "Làng nào đưa con ngựa thứ ba trong Uma-no-to?",
+   "o": [
+    "Okusa",
+    "Hayashi",
+    "Kamisue"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "r07",
+   "theme": "r",
+   "more": "history.html#hy-horse",
+   "q": "Tiếng hô của đoàn Uma-no-to là gì?",
+   "o": [
+    "Yoisa yoisa",
+    "Ei-ei-o",
+    "Soran"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "r08",
+   "theme": "r",
+   "more": "history.html#hy-horse",
+   "q": "Lúc chia tay họ nói gì?",
+   "o": [
+    "Abayo",
+    "Saraba",
+    "Gokigenyo"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "r09",
+   "theme": "r",
+   "more": "history.html#hy-horse",
+   "q": "Thứ nào thật sự dùng để trang trí ngựa?",
+   "o": [
+    "Lồng chim nhỏ",
+    "Đại bác",
+    "Thuyền vàng"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "r10",
+   "theme": "r",
+   "more": "history.html#hy-mine",
+   "q": "Theo sử quận, đá xây dựng nào lấy từ Oyama?",
+   "o": [
+    "Granit porphyr",
+    "Đá cẩm thạch",
+    "Đá vôi"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "s01",
+   "theme": "s",
+   "more": "history.html#hikousen",
+   "q": "“Hikosen” của Tokadai là gì?",
+   "o": [
+    "Tạp chí địa phương",
+    "Công viên giải trí",
+    "Biệt danh xe buýt"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "s02",
+   "theme": "s",
+   "more": "history.html#hikousen",
+   "q": "Số đầu tiên của “Hikosen” ra năm nào?",
+   "o": [
+    "@y1988",
+    "@y1968",
+    "@y2008"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "s03",
+   "theme": "s",
+   "more": "history.html#hikousen",
+   "q": "Công trình san nền Tokadai New Town bắt đầu năm nào?",
+   "o": [
+    "@y1973",
+    "@y1953",
+    "@y1993"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "s04",
+   "theme": "s",
+   "more": "history.html#hikousen",
+   "q": "Lễ hội Tokadai lần đầu tổ chức năm nào?",
+   "o": [
+    "@y1987",
+    "@y1967",
+    "@y2007"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "s05",
+   "theme": "s",
+   "more": "history.html#hy-plan",
+   "q": "Dân số dự kiến ban đầu của Tokadai New Town là bao nhiêu?",
+   "o": [
+    "54000",
+    "5400",
+    "540000"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "s06",
+   "theme": "s",
+   "more": "history.html#hy-fair",
+   "q": "Komakki, linh vật của Urban Fair ’91, là con gì?",
+   "o": [
+    "Ngựa",
+    "Gà",
+    "Sóc"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "s07",
+   "theme": "s",
+   "more": "history.html#hikousen",
+   "q": "Năm vòng tròn trong biểu tượng Tokadai tạo thành gì?",
+   "o": [
+    "Bông hoa",
+    "Ngôi sao",
+    "Con chim"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "s08",
+   "theme": "s",
+   "more": "history.html#hy-green",
+   "q": "Tổng chiều dài đường cây xanh Tokadai là bao nhiêu?",
+   "o": [
+    "8.6 km",
+    "0.8 km",
+    "86 km"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "s09",
+   "theme": "s",
+   "more": "history.html#hy-fair",
+   "q": "Urban Fair ’91 có màn diễn từ đâu?",
+   "o": [
+    "Las Vegas",
+    "Paris",
+    "Thượng Hải"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "s10",
+   "theme": "s",
+   "more": "history.html#hy-cochin",
+   "q": "Trại giống gà của tỉnh chuyển đến Okusa, đưa Nagoya Cochin “về quê” năm nào?",
+   "o": [
+    "@y2023",
+    "@y1983",
+    "@y2003"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "t01",
+   "theme": "t",
+   "more": "history.html#hy-turtle",
+   "q": "Đã quan sát được mấy loài rùa ở sông Oyama?",
+   "o": [
+    "4",
+    "1",
+    "12"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "t02",
+   "theme": "t",
+   "more": "history.html#hy-squirrel",
+   "q": "Quả thông bị sóc gặm trông giống gì?",
+   "o": [
+    "Tôm chiên",
+    "Bánh vòng",
+    "Cơm nắm"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "t03",
+   "theme": "t",
+   "more": "history.html#hy-kofun",
+   "q": "Núi cao nhất Komaki là núi nào?",
+   "o": [
+    "Núi Tenkawa",
+    "Núi Komaki",
+    "Núi Hakusan"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "t04",
+   "theme": "t",
+   "more": "history.html#hy-kofun",
+   "q": "Mộ cổ Kitashin’ike còn nguyên vẹn nằm ở đâu?",
+   "o": [
+    "Fureai-no-Mori",
+    "Công viên Trung tâm Tokadai",
+    "Sân bóng chày"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "t05",
+   "theme": "t",
+   "more": "history.html#hy-kama",
+   "q": "Thứ gì được dời về bảo tồn ở Công viên Trung tâm Tokadai?",
+   "o": [
+    "Lò gốm thời Heian",
+    "Cổng thành",
+    "Đầu máy hơi nước"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "t06",
+   "theme": "t",
+   "more": "history.html#hy-takane",
+   "q": "Di tích Takane là di tích lịch sử của tỉnh. Nó vốn là gì?",
+   "o": [
+    "Chưa rõ",
+    "Thành",
+    "Cảng"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "t07",
+   "theme": "t",
+   "more": "history.html#hy-butterfly",
+   "q": "Mùa thu, loài bướm bay xa nào đến Shiki-no-Mori?",
+   "o": [
+    "Asagimadara",
+    "Bướm cải trắng",
+    "Bướm xanh"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "t08",
+   "theme": "t",
+   "more": "history.html#hy-kama",
+   "q": "Có bao nhiêu lò cổ được khai quật trong Tokadai New Town?",
+   "o": [
+    "27",
+    "2",
+    "270"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "t09",
+   "theme": "t",
+   "more": "history.html#hy-dig",
+   "q": "Cuộc khai quật lớn ở di tích chùa Oyama bắt đầu năm nào?",
+   "o": [
+    "@y1975",
+    "@y1928",
+    "@y2005"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "t10",
+   "theme": "t",
+   "more": "history.html#hy-cochin",
+   "q": "Giống gà sinh ra ở Komaki sống ở vườn thú nhỏ Shiki-no-Mori là gì?",
+   "o": [
+    "Nagoya Cochin",
+    "Gà chabo",
+    "Gà ác"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "u01",
+   "theme": "u",
+   "more": null,
+   "q": "Phương châm của Smile Farm Tokadai: y học cùng nguồn với gì?",
+   "o": [
+    "Ăn uống",
+    "Âm nhạc",
+    "Du lịch"
+   ],
+   "src": "スマイルファーム桃花台 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "u02",
+   "theme": "u",
+   "more": null,
+   "q": "Đơn vị đứng sau Smile Farm Tokadai là gì?",
+   "o": [
+    "Pháp nhân y tế",
+    "Công ty đường sắt",
+    "Đại học"
+   ],
+   "src": "スマイルファーム桃花台 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "u03",
+   "theme": "u",
+   "more": null,
+   "q": "Smile Farm Tokadai ở khu nào?",
+   "o": [
+    "Shinooka",
+    "Kamisue",
+    "Oyama"
+   ],
+   "src": "スマイルファーム桃花台 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "u04",
+   "theme": "u",
+   "more": null,
+   "q": "Tokadai Smile Clinic ở khu nào?",
+   "o": [
+    "Shiroyama",
+    "Hayashi",
+    "Okusa"
+   ],
+   "src": "桃花台スマイルクリニック 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "u05",
+   "theme": "u",
+   "more": null,
+   "q": "Pháp nhân Smile Clinic chuyển đến Tokadai năm nào?",
+   "o": [
+    "@y2015",
+    "@y1985",
+    "@y1995"
+   ],
+   "src": "小牧商工会議所「きらっと」2025年8月号",
+   "lv": "hard"
+  },
+  {
+   "id": "u06",
+   "theme": "u",
+   "more": null,
+   "q": "Phòng khám Ochiai ở khu nào?",
+   "o": [
+    "Kamisue",
+    "Okusa",
+    "Hayashi"
+   ],
+   "src": "落合医院 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "u07",
+   "theme": "u",
+   "more": null,
+   "q": "Phòng khám nội Arai ở khu nào?",
+   "o": [
+    "Hikarigaoka",
+    "Kamisue",
+    "Okusa"
+   ],
+   "src": "新井内科クリニック 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "u08",
+   "theme": "u",
+   "more": null,
+   "q": "Phòng khám tai mũi họng Takano ở khu nào?",
+   "o": [
+    "Koga",
+    "Hayashi",
+    "Noguchi"
+   ],
+   "src": "小牧市医師会",
+   "lv": "hard"
+  },
+  {
+   "id": "u09",
+   "theme": "u",
+   "more": null,
+   "q": "Nha khoa Shiroyama mở cửa năm nào?",
+   "o": [
+    "@y1996",
+    "@y1976",
+    "@y2016"
+   ],
+   "src": "城山歯科医院 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "u10",
+   "theme": "u",
+   "more": null,
+   "q": "Phòng khám nội Arai mở cửa năm nào?",
+   "o": [
+    "@y1990",
+    "@y1960",
+    "@y2020"
+   ],
+   "src": "新井内科クリニック 公式サイト",
    "lv": "hard"
   }
  ]

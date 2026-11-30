@@ -1,7 +1,68 @@
 {
- "description": "東部たんけんクイズ。o の先頭が正解（画面では並びをまぜる）。テーマ a 歴史 / b 桃花台のまち / c 祭りと伝統 / d 特産物 / e 自然と公園 / h 地名と読み方 / i 戦国と昔の村 / j 川・道・産業と目じるし / お店（f お店1 喫茶・カフェ / g お店2 パン・お菓子 / k お店3 ごはん処 / l お店4 農園・直売。id の頭の文字とテーマは一致しないことがある）。lv=easy はこのサイトのカードで答えを確かめられる問い。more が無い問いは src に出どころを書く",
- "ui": {"br_up": "Tungkol pa sa {x}, mas mahirap nang kaunti", "br_same": "Isa pa tungkol sa {x}", "br_down": "Mas madali tungkol sa {x}", "br_up0": "Isang hakbang pa", "br_same0": "Karugtong ng parehong kuwento", "br_down0": "Bumawi tayo sa mas madali", "br_revenge": "Rematch! Tanong na nagkamali ka dati", "br_new": "Sa temang hindi mo pa nasusubukan", "type": "Isa kang “{x}” explorer", "rec": "Susubukan: {x}", "review": "Tingnan sa card ang tanong na namali →", "page": "Pumunta sa pahina ng quiz →", "level": "Hirap {n} sa 5", "map_go": "Subukan ang temang ito", "reset_ask": "Burahin ang tala mo sa quiz?", "th_a": "Kasaysayan", "th_b": "Bayan ng Tokadai", "th_c": "Pista at tradisyon", "th_d": "Lokal na produkto", "th_e": "Kalikasan at parke", "th_f": "Tindahan 1 (Coffee shop at café)", "th_g": "Tindahan 2 (Tinapay at matamis)", "th_h": "Pangalan ng lugar at pagbasa", "th_i": "Sengoku at mga lumang nayon", "th_j": "Ilog, daan, industriya at palatandaan", "th_k": "Tindahan 3 (Kainan)", "th_l": "Tindahan 4 (Bukid at direktang bentahan)", "pl_okusa": "Okusa", "pl_oyama": "Oyama", "pl_noguchi": "Noguchi", "pl_kamisue": "Kamisue", "pl_takane": "Takane", "pl_ikenouchi": "Ikenouchi", "pl_hayashi": "Hayashi", "pl_tokadai": "Tokadai", "pl_shinooka": "Shinooka", "pl_kiln": "palayok", "pl_temple": "templo at dambana", "pl_rail": "riles", "pl_festival": "pista", "pl_fruit": "prutas", "pl_chicken": "Nagoya Cochin", "pl_nature": "kalikasan", "pl_oldtimes": "noong unang panahon", "pl_food": "pagkain"},
-  "items": [
+ "description": "東部たんけんクイズ。o の先頭が正解（画面では並びをまぜる）。テーマ a 歴史 / b 桃花台のまち / c 祭りと伝統 / d 特産物 / e 自然と公園 / h 地名と読み方 / i 戦国と昔の村 / j 川・道・産業と目じるし / お店（f お店1 喫茶・カフェ / g お店2 パン・お菓子 / k お店3 ごはん処 / l お店4 農園・直売。id の頭の文字とテーマは一致しないことがある）。lv=easy はこのサイトのカードで答えを確かめられる問い。more が無い問いは src に出どころを書く 追加テーマ（2026-11-30）：m 地域クラブ / n 会社 / o 催し / p q r 郡誌1〜3 / s t 飛行船1・2 / u 医療と健康。more は「#id」（community.html）か「ページ#id」 追加テーマ（2026-11-30）：m 地域クラブ / n 会社 / o 催し / p q r 郡誌1〜3 / s t 飛行船1・2 / u 医療と健康。more は「#id」（community.html）か「ページ#id」 追加テーマ（2026-11-30）：m 地域クラブ / n 会社 / o 催し / p q r 郡誌1〜3 / s t 飛行船1・2 / u 医療と健康。more は「#id」（community.html）か「ページ#id」",
+ "ui": {
+  "br_up": "Tungkol pa sa {x}, mas mahirap nang kaunti",
+  "br_same": "Isa pa tungkol sa {x}",
+  "br_down": "Mas madali tungkol sa {x}",
+  "br_up0": "Isang hakbang pa",
+  "br_same0": "Karugtong ng parehong kuwento",
+  "br_down0": "Bumawi tayo sa mas madali",
+  "br_revenge": "Rematch! Tanong na nagkamali ka dati",
+  "br_new": "Sa temang hindi mo pa nasusubukan",
+  "type": "Isa kang “{x}” explorer",
+  "rec": "Susubukan: {x}",
+  "review": "Tingnan sa card ang tanong na namali →",
+  "page": "Pumunta sa pahina ng quiz →",
+  "level": "Hirap {n} sa 5",
+  "map_go": "Subukan ang temang ito",
+  "reset_ask": "Burahin ang tala mo sa quiz?",
+  "th_a": "Kasaysayan",
+  "th_b": "Bayan ng Tokadai",
+  "th_c": "Pista at tradisyon",
+  "th_d": "Lokal na produkto",
+  "th_e": "Kalikasan at parke",
+  "th_f": "Tindahan 1 (Coffee shop at café)",
+  "th_g": "Tindahan 2 (Tinapay at matamis)",
+  "th_h": "Pangalan ng lugar at pagbasa",
+  "th_i": "Sengoku at mga lumang nayon",
+  "th_j": "Ilog, daan, industriya at palatandaan",
+  "th_k": "Tindahan 3 (Kainan)",
+  "th_l": "Tindahan 4 (Bukid at direktang bentahan)",
+  "pl_okusa": "Okusa",
+  "pl_oyama": "Oyama",
+  "pl_noguchi": "Noguchi",
+  "pl_kamisue": "Kamisue",
+  "pl_takane": "Takane",
+  "pl_ikenouchi": "Ikenouchi",
+  "pl_hayashi": "Hayashi",
+  "pl_tokadai": "Tokadai",
+  "pl_shinooka": "Shinooka",
+  "pl_kiln": "palayok",
+  "pl_temple": "templo at dambana",
+  "pl_rail": "riles",
+  "pl_festival": "pista",
+  "pl_fruit": "prutas",
+  "pl_chicken": "Nagoya Cochin",
+  "pl_nature": "kalikasan",
+  "pl_oldtimes": "noong unang panahon",
+  "pl_food": "pagkain",
+  "th_m": "Mga lokal na club",
+  "th_n": "Mga kompanya at paggawa",
+  "th_o": "Mga kaganapan sa komunidad",
+  "th_p": "Kasaysayan ng county 1 (mga nayon)",
+  "th_q": "Kasaysayan ng county 2 (mga templo)",
+  "th_r": "Kasaysayan ng county 3 (yaman at kabayo)",
+  "th_s": "“Hikosen” 1 (kuwento ng Tokadai)",
+  "th_t": "“Hikosen” 2 (libingan at kalikasan)",
+  "th_u": "Medisina at kalusugan",
+  "pl_club": "mga club",
+  "pl_company": "mga lokal na kompanya",
+  "pl_event": "mga kaganapan",
+  "pl_county": "kasaysayan ng county",
+  "pl_airship": "magasing “Hikosen”",
+  "pl_health": "kalusugan"
+ },
+ "items": [
   {
    "id": "a01",
    "theme": "a",
@@ -1507,6 +1568,1117 @@
     "Yogurt"
    ],
    "src": "Lemon8 の投稿",
+   "lv": "hard"
+  },
+  {
+   "id": "m01",
+   "theme": "m",
+   "more": "clubs.html#schools",
+   "q": "Anong laro ng koponang Hikarigaoka Cherries?",
+   "o": [
+    "Softball",
+    "Soccer",
+    "Kendo"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "m02",
+   "theme": "m",
+   "more": "clubs.html#schools",
+   "q": "Ano ang matututuhan sa Komaki Tobukan?",
+   "o": [
+    "Kendo",
+    "Soccer",
+    "Tambol"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "m03",
+   "theme": "m",
+   "more": "clubs.html#schools",
+   "q": "Anong laro ng Twins Komaki, na nakalista sa Oshiro Elementary?",
+   "o": [
+    "Baseball",
+    "Basketball",
+    "Paglangoy"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "m04",
+   "theme": "m",
+   "more": "clubs.html#wide",
+   "q": "Anong paligsahan ang idinaraos ng lokal na grupong Legame?",
+   "o": [
+    "Esports",
+    "Shogi",
+    "Marathon"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "m05",
+   "theme": "m",
+   "more": "clubs.html#schools",
+   "q": "Anong martial art ang itinuturo sa Shinooka JHS?",
+   "o": [
+    "Taido",
+    "Sumo",
+    "Pamamana"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "m06",
+   "theme": "m",
+   "more": "clubs.html#schools",
+   "q": "Anong martial art ang itinuturo sa Hikarigaoka JHS?",
+   "o": [
+    "Aikido",
+    "Sumo",
+    "Naginata"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "m07",
+   "theme": "m",
+   "more": "clubs.html#wide",
+   "q": "Ano ang matututuhan sa Encourage Komaki sa Takane?",
+   "o": [
+    "Programming",
+    "Koro",
+    "Sayaw"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "m08",
+   "theme": "m",
+   "more": null,
+   "q": "Anong uri ng grupo ang Peach Echo na itinampok sa magasing “Hikosen”?",
+   "o": [
+    "Koro",
+    "Table tennis",
+    "Watercolor"
+   ],
+   "src": "情報誌「飛行船」129号",
+   "lv": "hard"
+  },
+  {
+   "id": "m09",
+   "theme": "m",
+   "more": null,
+   "q": "Anong uri ng grupo ang Tsuzumikko na itinampok sa “Hikosen”?",
+   "o": [
+    "Tambol na Hapones",
+    "Nakatatawang kuwento",
+    "Pagmamasid ng bituin"
+   ],
+   "src": "情報誌「飛行船」107号",
+   "lv": "hard"
+  },
+  {
+   "id": "m10",
+   "theme": "m",
+   "more": null,
+   "q": "Ano ang nilalaro ng grupong “Sports Wellness” sa “Hikosen”?",
+   "o": [
+    "Sumpit",
+    "Table tennis",
+    "Paglangoy"
+   ],
+   "src": "情報誌「飛行船」110号",
+   "lv": "hard"
+  },
+  {
+   "id": "n01",
+   "theme": "n",
+   "more": null,
+   "q": "Anong matamis ang gawa ng Tamuraya Seika sa Okusa?",
+   "o": [
+    "Kendi",
+    "Rice cracker",
+    "Tsokolate"
+   ],
+   "src": "田村屋製菓 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "n02",
+   "theme": "n",
+   "more": null,
+   "q": "Ano ang hinahalo sa “Genkotsu” ng Tamuraya?",
+   "o": [
+    "Harina ng sinangag na soya",
+    "Matcha",
+    "Cocoa"
+   ],
+   "src": "田村屋製菓 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "n03",
+   "theme": "n",
+   "more": null,
+   "q": "Sa anong lokal na prutas kilala ang dating tindahang Tokatei sa Komaki?",
+   "o": [
+    "Peach",
+    "Dalandan",
+    "Mansanas"
+   ],
+   "src": "号外NET 小牧市・犬山市（2022年）",
+   "lv": "hard"
+  },
+  {
+   "id": "n04",
+   "theme": "n",
+   "more": null,
+   "q": "Anong teknolohiya ang espesyalidad ng santec na nasa Okusa?",
+   "o": [
+    "Liwanag",
+    "Tunog",
+    "Tubig"
+   ],
+   "src": "santec 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "n05",
+   "theme": "n",
+   "more": null,
+   "q": "Saan ang punong tanggapan ng santec bago lumipat sa Okusa noong 2001?",
+   "o": [
+    "Kamisue",
+    "Hayashi",
+    "Noguchi"
+   ],
+   "src": "santec 公式サイト「沿革」",
+   "lv": "hard"
+  },
+  {
+   "id": "n06",
+   "theme": "n",
+   "more": null,
+   "q": "Ano ang ginagawa ng Houtoku na nasa Kamisue?",
+   "o": [
+    "Mesa at upuan",
+    "Bisikleta",
+    "Instrumento"
+   ],
+   "src": "ホウトク 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "n07",
+   "theme": "n",
+   "more": null,
+   "q": "Anong itlog ang 100% gamit ng New Grace sa Okusa sa puding nito?",
+   "o": [
+    "Nagoya Cochin",
+    "Pugo",
+    "Pato"
+   ],
+   "src": "ニューグレース 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "n08",
+   "theme": "n",
+   "more": null,
+   "q": "Ano ang unang ginawa ng Misuzu Industry sa Kamisue noong 1962?",
+   "o": [
+    "Hulmang kahoy",
+    "Orasan",
+    "Tela"
+   ],
+   "src": "美鈴工業 公式サイト「沿革」",
+   "lv": "hard"
+  },
+  {
+   "id": "n09",
+   "theme": "n",
+   "more": null,
+   "q": "Para sa ano ang mga piyesang gawa ng planta sa Okusa ng grupong NGK (Niterra)?",
+   "o": [
+    "Spark plug ng kotse",
+    "Telebisyon",
+    "Orasan"
+   ],
+   "src": "日特スパークテックWKS 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "n10",
+   "theme": "n",
+   "more": null,
+   "q": "Saang lugar ang dormitoryong “Tokadai-ryo” ng NGK SPARK PLUG?",
+   "o": [
+    "Shiroyama",
+    "Noguchi",
+    "Oyama"
+   ],
+   "src": "日本ゼネラルフードの求人案内、LIFULL HOME'S",
+   "lv": "hard"
+  },
+  {
+   "id": "o01",
+   "theme": "o",
+   "more": "legacy-music",
+   "q": "Aling grupo ang nagdaraos ng Tokadai Music Festival?",
+   "o": [
+    "Tokadai wo Kangaeru Kai",
+    "Tagapangalaga ng Ilog Oyama",
+    "Koro ng Komaki"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "o02",
+   "theme": "o",
+   "more": null,
+   "q": "Ano ang idaraos ng konseho ng komunidad sa lugar ng Sue Elementary sa Disyembre 2026?",
+   "o": [
+    "Pagpapalipad ng saranggola",
+    "Hilahang lubid",
+    "Sumo"
+   ],
+   "src": "小牧市 地域協議会のイベント案内",
+   "lv": "hard"
+  },
+  {
+   "id": "o03",
+   "theme": "o",
+   "more": "legacy-shiki",
+   "q": "Ano ang pinagmasdan ng mga pamilya sa Shiki-no-Mori noong tag-init 2024?",
+   "o": [
+    "Insekto at halaman",
+    "Bituin at buwan",
+    "Bato at fossil"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "o04",
+   "theme": "o",
+   "more": null,
+   "q": "Sa ano gawa ang “Bamboo Installation” sa palayan ng Okusa?",
+   "o": [
+    "Kawayan",
+    "Yelo",
+    "Papel"
+   ],
+   "src": "バンブーインスタレーション実行委員会の案内",
+   "lv": "hard"
+  },
+  {
+   "id": "o05",
+   "theme": "o",
+   "more": null,
+   "q": "Pang-ilan ang Bamboo Installation sa Okusa noong 2026?",
+   "o": [
+    "33",
+    "3",
+    "63"
+   ],
+   "src": "バンブーインスタレーション実行委員会の案内",
+   "lv": "hard"
+  },
+  {
+   "id": "o06",
+   "theme": "o",
+   "more": null,
+   "q": "Ano dati ang lugar ng “Nikosai” sa Disyembre 2026?",
+   "o": [
+    "Depot ng Peachliner",
+    "Kastilyo",
+    "Paliparan"
+   ],
+   "src": "主催者（にこにこマルシェ）の案内",
+   "lv": "hard"
+  },
+  {
+   "id": "o07",
+   "theme": "o",
+   "more": null,
+   "q": "Saan ginaganap ang TOKADAI DANCE FESTIVAL?",
+   "o": [
+    "Peare Tokadai",
+    "Templo ng Fukugonji",
+    "Baseball stadium"
+   ],
+   "src": "主催者の案内、ピアーレ桃花台の案内",
+   "lv": "hard"
+  },
+  {
+   "id": "o08",
+   "theme": "o",
+   "more": null,
+   "q": "Saan ginanap ang pagmamasid ng bituin noong taglagas 2026?",
+   "o": [
+    "Paradahan sa bubong ng Peare",
+    "Tore ng tubig",
+    "Tuktok ng Mt. Komaki"
+   ],
+   "src": "こまき市民文化財団の案内",
+   "lv": "hard"
+  },
+  {
+   "id": "o09",
+   "theme": "o",
+   "more": null,
+   "q": "Ano ang itinitinda sa “Aozora Market” ng Momogaoka?",
+   "o": [
+    "Lokal na gulay",
+    "Lumang selyo",
+    "Bisikleta"
+   ],
+   "src": "情報誌「飛行船」126号",
+   "lv": "hard"
+  },
+  {
+   "id": "o10",
+   "theme": "o",
+   "more": null,
+   "q": "Saan ginaganap ang “Kids’ Marché” na mga bata ang nagtitinda?",
+   "o": [
+    "Oshiro Children’s Center",
+    "Baseball stadium",
+    "Templo ng Fukugonji"
+   ],
+   "src": "情報誌「飛行船」126号・128号",
+   "lv": "hard"
+  },
+  {
+   "id": "p01",
+   "theme": "p",
+   "more": "history.html#hy-view",
+   "q": "Ayon sa kasaysayan ng county, ano ang dating pangalan ng Kamisue–Shimosue?",
+   "o": [
+    "Sue-go",
+    "Toka-go",
+    "Oyama-go"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "p02",
+   "theme": "p",
+   "more": "history.html#hy-view",
+   "q": "Aling mga kastilyo ang natatanaw daw mula sa Mt. Hakusan sa Noguchi?",
+   "o": [
+    "Nagoya at Inuyama",
+    "Osaka at Himeji",
+    "Gifu at Matsumoto"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "p03",
+   "theme": "p",
+   "more": "history.html#hy-view",
+   "q": "Aling lawa ang nasa ibaba ng Mt. Hakusan ayon dito?",
+   "o": [
+    "Lawa ng Iruka",
+    "Lawa ng Biwa",
+    "Lawa ng Hamana"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "p04",
+   "theme": "p",
+   "more": "history.html#hy-view",
+   "q": "Ano ang tawag sa Mt. Hakusan noong panahong Edo?",
+   "o": [
+    "Takagaishi",
+    "Tsurugaoka",
+    "Kamegaike"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "p05",
+   "theme": "p",
+   "more": "history.html#hy-castle",
+   "q": "Gaano kahaba ang Kastilyo ng Okusa mula silangan pakanluran?",
+   "o": [
+    "220 m",
+    "22 m",
+    "2200 m"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "p06",
+   "theme": "p",
+   "more": "history.html#hy-castle",
+   "q": "Sino ang nagtayo ng Kastilyo ng Okusa ayon sa kasaysayan ng county?",
+   "o": [
+    "Nishio Doei",
+    "Ochiai Katsumasa",
+    "Oda Nobunaga"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "p07",
+   "theme": "p",
+   "more": "history.html#hy-castle",
+   "q": "Sino ang unang nagtayo ng Kastilyo ng Kamisue?",
+   "o": [
+    "Ochiai Katsumasa",
+    "Nishio Doei",
+    "Tokugawa Ieyasu"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "p08",
+   "theme": "p",
+   "more": "history.html#hy-castle",
+   "q": "Taga-saan ang angkang Oda na pinaglingkuran ng panginoon ng Okusa?",
+   "o": [
+    "Iwakura",
+    "Kiyosu",
+    "Gifu"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "p09",
+   "theme": "p",
+   "more": "history.html#hy-castle",
+   "q": "Ano ang ginawa ng mag-amang Ochiai sa Labanan ng Komaki–Nagakute?",
+   "o": [
+    "Gumabay sa hukbo ni Ikeda",
+    "Ibinenta ang kastilyo",
+    "Nagtayo ng tulay"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "p10",
+   "theme": "p",
+   "more": "history.html#gunshi",
+   "q": "Anong taon inilathala ang Kasaysayan ng Higashikasugai County?",
+   "o": [
+    "@y1923",
+    "@y1868",
+    "@y1955"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "q01",
+   "theme": "q",
+   "more": "history.html#hy-temple",
+   "q": "Ayon sa alamat, ano ang ginagawa ng monghe nang bumukal ang “Kongosui” sa Fukugonji?",
+   "o": [
+    "Nag-zazen",
+    "Nagtatanim ng palay",
+    "Nangingisda"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "q02",
+   "theme": "q",
+   "more": "history.html#hy-temple",
+   "q": "Anong puno ang dating “punong zazen” ng Fukugonji?",
+   "o": [
+    "Cherry",
+    "Pino",
+    "Persimmon"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "q03",
+   "theme": "q",
+   "more": "history.html#hy-temple",
+   "q": "Ilang sangay na templo ang nalampasan ng Fukugonji?",
+   "o": [
+    "130",
+    "13",
+    "1300"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "q04",
+   "theme": "q",
+   "more": "history.html#hy-temple",
+   "q": "Ano ang nangyari sa Fukugonji sa Labanan ng Komaki–Nagakute?",
+   "o": [
+    "Nasunog",
+    "Naging kastilyo",
+    "Lumipat sa Oyama"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "q05",
+   "theme": "q",
+   "more": "history.html#hy-temple",
+   "q": "Ayon sa isang salaysay, saang kuta dinala ang kahoy ng Fukugonji?",
+   "o": [
+    "Futaebori",
+    "Oguchi",
+    "Iwakura"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "q06",
+   "theme": "q",
+   "more": "history.html#hy-oyama",
+   "q": "Anong taon nasunog ang Shofukuji sa Mt. Oyama ayon sa kasaysayan ng county?",
+   "o": [
+    "@y1152",
+    "@y1582",
+    "@y1868"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "q07",
+   "theme": "q",
+   "more": "history.html#hy-oyama",
+   "q": "Anong pagoda mayroon ang Shofukuji?",
+   "o": [
+    "Limang palapag",
+    "Pitong palapag",
+    "Wala"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "q08",
+   "theme": "q",
+   "more": "history.html#hy-oyama",
+   "q": "Aling templo ang nag-iingat ng mga estatwa ng Shofukuji?",
+   "o": [
+    "Koganji",
+    "Shounji",
+    "Fukugonji"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "q09",
+   "theme": "q",
+   "more": "history.html#hy-temple",
+   "q": "Anong paligsahang nakasakay sa kabayo ang ginagawa noon sa Okusa Hachimangu?",
+   "o": [
+    "Yabusame (pamamana sa kabayo)",
+    "Bo-no-te",
+    "Mikomai"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "q10",
+   "theme": "q",
+   "more": "history.html#hy-temple",
+   "q": "Anong taon binigyan ng unang ranggo ang Okusa Hachimangu?",
+   "o": [
+    "@y1867",
+    "@y1584",
+    "@y1923"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "r01",
+   "theme": "r",
+   "more": "history.html#hy-mine",
+   "q": "Para saan ang batong “Oyama-to” mula sa Oyama?",
+   "o": [
+    "Panghasa ng talim",
+    "Pansindi",
+    "Pangkulay"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "r02",
+   "theme": "r",
+   "more": "history.html#hy-mine",
+   "q": "Ano ang hinuhukay sa Okusa noong mga 1920?",
+   "o": [
+    "Buhanging pampakintab",
+    "Ginto",
+    "Asin"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "r03",
+   "theme": "r",
+   "more": "history.html#hy-mine",
+   "q": "Anong panggatong ang hinuhukay sa Nayon ng Shinooka noong mga 1920?",
+   "o": [
+    "Lignite",
+    "Langis",
+    "Natural gas"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "r04",
+   "theme": "r",
+   "more": "history.html#hy-horse",
+   "q": "Naghahandog ng pinalamutiang kabayo ang mga nayon ng Shinogi (Uma-no-to). Saan sila unang pumupunta?",
+   "o": [
+    "Dambana ng Atsuta",
+    "Dambana ng Ise",
+    "Dambana ng Meiji"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "r05",
+   "theme": "r",
+   "more": "history.html#hy-horse",
+   "q": "Mula mga 1560, aling templo ang naging destinasyon ng mga kabayo?",
+   "o": [
+    "Ryusenji",
+    "Fukugonji",
+    "Templo ng Oyama"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "r06",
+   "theme": "r",
+   "more": "history.html#hy-horse",
+   "q": "Aling nayon ang nagdala ng ikatlong kabayo sa Uma-no-to?",
+   "o": [
+    "Okusa",
+    "Hayashi",
+    "Kamisue"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "r07",
+   "theme": "r",
+   "more": "history.html#hy-horse",
+   "q": "Ano ang sigaw sa parada ng Uma-no-to?",
+   "o": [
+    "Yoisa yoisa",
+    "Ei-ei-o",
+    "Soran"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "r08",
+   "theme": "r",
+   "more": "history.html#hy-horse",
+   "q": "Ano ang sinasabi nila sa paghihiwalay?",
+   "o": [
+    "Abayo",
+    "Saraba",
+    "Gokigenyo"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "r09",
+   "theme": "r",
+   "more": "history.html#hy-horse",
+   "q": "Alin dito ang talagang palamuti ng kabayo?",
+   "o": [
+    "Hawlang may maliliit na ibon",
+    "Kanyon",
+    "Gintong barko"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "r10",
+   "theme": "r",
+   "more": "history.html#hy-mine",
+   "q": "Anong batong pantayo ang galing sa Oyama?",
+   "o": [
+    "Granite porphyry",
+    "Marmol",
+    "Apog"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "s01",
+   "theme": "s",
+   "more": "history.html#hikousen",
+   "q": "Ano ang “Hikosen” ng Tokadai?",
+   "o": [
+    "Lokal na magasin",
+    "Amusement park",
+    "Palayaw ng bus"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "s02",
+   "theme": "s",
+   "more": "history.html#hikousen",
+   "q": "Anong taon lumabas ang unang isyu ng “Hikosen”?",
+   "o": [
+    "@y1988",
+    "@y1968",
+    "@y2008"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "s03",
+   "theme": "s",
+   "more": "history.html#hikousen",
+   "q": "Anong taon nagsimula ang paghahanda ng lupa ng Tokadai New Town?",
+   "o": [
+    "@y1973",
+    "@y1953",
+    "@y1993"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "s04",
+   "theme": "s",
+   "more": "history.html#hikousen",
+   "q": "Anong taon ang unang Tokadai Festival?",
+   "o": [
+    "@y1987",
+    "@y1967",
+    "@y2007"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "s05",
+   "theme": "s",
+   "more": "history.html#hy-plan",
+   "q": "Ilan ang unang planong populasyon ng Tokadai New Town?",
+   "o": [
+    "54000",
+    "5400",
+    "540000"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "s06",
+   "theme": "s",
+   "more": "history.html#hy-fair",
+   "q": "Anong hayop si Komakki, maskot ng Urban Fair ’91?",
+   "o": [
+    "Kabayo",
+    "Manok",
+    "Squirrel"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "s07",
+   "theme": "s",
+   "more": "history.html#hikousen",
+   "q": "Ano ang nabubuo ng limang bilog sa simbolo ng Tokadai?",
+   "o": [
+    "Bulaklak",
+    "Bituin",
+    "Ibon"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "s08",
+   "theme": "s",
+   "more": "history.html#hy-green",
+   "q": "Gaano kahaba ang lahat ng luntiang daan ng Tokadai?",
+   "o": [
+    "8.6 km",
+    "0.8 km",
+    "86 km"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "s09",
+   "theme": "s",
+   "more": "history.html#hy-fair",
+   "q": "Taga-saan ang mga palabas sa Urban Fair ’91?",
+   "o": [
+    "Las Vegas",
+    "Paris",
+    "Shanghai"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "s10",
+   "theme": "s",
+   "more": "history.html#hy-cochin",
+   "q": "Anong taon lumipat sa Okusa ang manukan ng prefecture, na “pag-uwi” ng Nagoya Cochin?",
+   "o": [
+    "@y2023",
+    "@y1983",
+    "@y2003"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "t01",
+   "theme": "t",
+   "more": "history.html#hy-turtle",
+   "q": "Ilang uri ng pagong ang nakita sa Ilog Oyama?",
+   "o": [
+    "4",
+    "1",
+    "12"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "t02",
+   "theme": "t",
+   "more": "history.html#hy-squirrel",
+   "q": "Ano ang kamukha ng pine cone na nginatngat ng squirrel?",
+   "o": [
+    "Pritong hipon",
+    "Donut",
+    "Bola ng kanin"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "t03",
+   "theme": "t",
+   "more": "history.html#hy-kofun",
+   "q": "Alin ang pinakamataas na bundok sa Komaki?",
+   "o": [
+    "Mt. Tenkawa",
+    "Mt. Komaki",
+    "Mt. Hakusan"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "t04",
+   "theme": "t",
+   "more": "history.html#hy-kofun",
+   "q": "Nasaan ang maayos pang libingang Kitashin’ike?",
+   "o": [
+    "Fureai-no-Mori",
+    "Tokadai Central Park",
+    "Baseball stadium"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "t05",
+   "theme": "t",
+   "more": "history.html#hy-kama",
+   "q": "Ano ang inilipat at iniingatan sa Tokadai Central Park?",
+   "o": [
+    "Hurno ng panahong Heian",
+    "Tarangkahan ng kastilyo",
+    "Steam locomotive"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "t06",
+   "theme": "t",
+   "more": "history.html#hy-takane",
+   "q": "Makasaysayang pook ng prefecture ang Takane Site. Ano ito dati?",
+   "o": [
+    "Hindi pa alam",
+    "Kastilyo",
+    "Daungan"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "t07",
+   "theme": "t",
+   "more": "history.html#hy-butterfly",
+   "q": "Aling paruparong malayo ang lipad ang dumadalaw sa Shiki-no-Mori tuwing taglagas?",
+   "o": [
+    "Asagimadara",
+    "Puting paruparo",
+    "Asul na paruparo"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "t08",
+   "theme": "t",
+   "more": "history.html#hy-kama",
+   "q": "Ilang hurno ang hinukay sa loob ng Tokadai New Town?",
+   "o": [
+    "27",
+    "2",
+    "270"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "t09",
+   "theme": "t",
+   "more": "history.html#hy-dig",
+   "q": "Anong taon nagsimula ang malaking paghuhukay sa guho ng templo sa Oyama?",
+   "o": [
+    "@y1975",
+    "@y1928",
+    "@y2005"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "t10",
+   "theme": "t",
+   "more": "history.html#hy-cochin",
+   "q": "Aling manok na isinilang sa Komaki ang nasa munting zoo ng Shiki-no-Mori?",
+   "o": [
+    "Nagoya Cochin",
+    "Chabo",
+    "Silkie"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "u01",
+   "theme": "u",
+   "more": null,
+   "q": "Ayon sa Smile Farm Tokadai, iisa ang pinagmulan ng medisina at ng ano?",
+   "o": [
+    "Pagkain",
+    "Musika",
+    "Paglalakbay"
+   ],
+   "src": "スマイルファーム桃花台 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "u02",
+   "theme": "u",
+   "more": null,
+   "q": "Anong organisasyon ang nasa likod ng Smile Farm Tokadai?",
+   "o": [
+    "Medical corporation",
+    "Kompanya ng tren",
+    "Unibersidad"
+   ],
+   "src": "スマイルファーム桃花台 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "u03",
+   "theme": "u",
+   "more": null,
+   "q": "Saang lugar ang Smile Farm Tokadai?",
+   "o": [
+    "Shinooka",
+    "Kamisue",
+    "Oyama"
+   ],
+   "src": "スマイルファーム桃花台 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "u04",
+   "theme": "u",
+   "more": null,
+   "q": "Saang lugar ang Tokadai Smile Clinic?",
+   "o": [
+    "Shiroyama",
+    "Hayashi",
+    "Okusa"
+   ],
+   "src": "桃花台スマイルクリニック 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "u05",
+   "theme": "u",
+   "more": null,
+   "q": "Anong taon lumipat sa Tokadai ang korporasyon ng Smile Clinic?",
+   "o": [
+    "@y2015",
+    "@y1985",
+    "@y1995"
+   ],
+   "src": "小牧商工会議所「きらっと」2025年8月号",
+   "lv": "hard"
+  },
+  {
+   "id": "u06",
+   "theme": "u",
+   "more": null,
+   "q": "Saang lugar ang Ochiai Clinic?",
+   "o": [
+    "Kamisue",
+    "Okusa",
+    "Hayashi"
+   ],
+   "src": "落合医院 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "u07",
+   "theme": "u",
+   "more": null,
+   "q": "Saang lugar ang Arai Naika Clinic?",
+   "o": [
+    "Hikarigaoka",
+    "Kamisue",
+    "Okusa"
+   ],
+   "src": "新井内科クリニック 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "u08",
+   "theme": "u",
+   "more": null,
+   "q": "Saang lugar ang Takano ENT Clinic?",
+   "o": [
+    "Koga",
+    "Hayashi",
+    "Noguchi"
+   ],
+   "src": "小牧市医師会",
+   "lv": "hard"
+  },
+  {
+   "id": "u09",
+   "theme": "u",
+   "more": null,
+   "q": "Anong taon nagbukas ang Shiroyama Dental Clinic?",
+   "o": [
+    "@y1996",
+    "@y1976",
+    "@y2016"
+   ],
+   "src": "城山歯科医院 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "u10",
+   "theme": "u",
+   "more": null,
+   "q": "Anong taon nagbukas ang Arai Naika Clinic?",
+   "o": [
+    "@y1990",
+    "@y1960",
+    "@y2020"
+   ],
+   "src": "新井内科クリニック 公式サイト",
    "lv": "hard"
   }
  ]

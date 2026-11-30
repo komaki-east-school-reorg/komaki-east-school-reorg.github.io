@@ -158,6 +158,42 @@
     "tr": "bir lokanta",
     "my": "စားသောက်ဆိုင်"
    }
+  },
+  "company": {
+   "group": "B",
+   "name": {
+    "ja": "会社・工場",
+    "ja-kids": "会社や 工場",
+    "en": "a company or factory",
+    "pt": "uma empresa ou fábrica",
+    "vi": "công ty hoặc nhà máy",
+    "tl": "kompanya o pabrika",
+    "es": "una empresa o fábrica",
+    "zh": "公司或工厂",
+    "id": "perusahaan atau pabrik",
+    "ko": "회사나 공장",
+    "ne": "कम्पनी वा कारखाना",
+    "tr": "bir şirket ya da fabrika",
+    "my": "ကုမ္ပဏီ သို့မဟုတ် စက်ရုံ"
+   }
+  },
+  "clinic": {
+   "group": "B",
+   "name": {
+    "ja": "医院・クリニック",
+    "ja-kids": "おいしゃさん",
+    "en": "a medical or dental clinic",
+    "pt": "uma clínica",
+    "vi": "phòng khám",
+    "tl": "klinika",
+    "es": "una clínica",
+    "zh": "诊所",
+    "id": "klinik",
+    "ko": "의원·클리닉",
+    "ne": "क्लिनिक",
+    "tr": "bir klinik",
+    "my": "ဆေးခန်း"
+   }
   }
  },
  "facts": [
@@ -1148,6 +1184,319 @@
     "tr": "Kiki no Kamaza",
     "my": "Kiki no Kamaza"
    }
+  },
+  {
+   "id": "tamuraya",
+   "town": "okusa",
+   "kind": "company",
+   "theme": "n",
+   "rt": [
+    "okusa",
+    "company",
+    "food"
+   ],
+   "src": "田村屋製菓 公式サイト",
+   "name": {
+    "ja": "田村屋製菓",
+    "ja-kids": "田村屋製菓",
+    "en": "Tamuraya Seika",
+    "pt": "Tamuraya Seika",
+    "vi": "Tamuraya Seika",
+    "tl": "Tamuraya Seika",
+    "es": "Tamuraya Seika",
+    "zh": "田村屋制菓",
+    "id": "Tamuraya Seika",
+    "ko": "다무라야 제과",
+    "ne": "Tamuraya Seika",
+    "tr": "Tamuraya Seika",
+    "my": "Tamuraya Seika"
+   }
+  },
+  {
+   "id": "newgrace",
+   "town": "okusa",
+   "kind": "company",
+   "theme": "n",
+   "rt": [
+    "okusa",
+    "company",
+    "chicken"
+   ],
+   "src": "ニューグレース 公式サイト",
+   "name": {
+    "ja": "ニューグレース",
+    "ja-kids": "ニューグレース",
+    "en": "New Grace",
+    "pt": "New Grace",
+    "vi": "New Grace",
+    "tl": "New Grace",
+    "es": "New Grace",
+    "zh": "New Grace",
+    "id": "New Grace",
+    "ko": "뉴그레이스",
+    "ne": "New Grace",
+    "tr": "New Grace",
+    "my": "New Grace"
+   }
+  },
+  {
+   "id": "santec",
+   "town": "okusa",
+   "kind": "company",
+   "theme": "n",
+   "rt": [
+    "okusa",
+    "company"
+   ],
+   "src": "santec 公式サイト",
+   "name": {
+    "ja": "santec",
+    "ja-kids": "santec",
+    "en": "santec",
+    "pt": "santec",
+    "vi": "santec",
+    "tl": "santec",
+    "es": "santec",
+    "zh": "santec",
+    "id": "santec",
+    "ko": "santec",
+    "ne": "santec",
+    "tr": "santec",
+    "my": "santec"
+   }
+  },
+  {
+   "id": "houtoku",
+   "town": "kamisue",
+   "kind": "company",
+   "theme": "n",
+   "rt": [
+    "kamisue",
+    "company"
+   ],
+   "src": "ホウトク 公式サイト",
+   "name": {
+    "ja": "ホウトク",
+    "ja-kids": "ホウトク",
+    "en": "Houtoku",
+    "pt": "Houtoku",
+    "vi": "Houtoku",
+    "tl": "Houtoku",
+    "es": "Houtoku",
+    "zh": "Houtoku",
+    "id": "Houtoku",
+    "ko": "호토쿠",
+    "ne": "Houtoku",
+    "tr": "Houtoku",
+    "my": "Houtoku"
+   }
+  },
+  {
+   "id": "misuzu",
+   "town": "kamisue",
+   "kind": "company",
+   "theme": "n",
+   "rt": [
+    "kamisue",
+    "company"
+   ],
+   "src": "美鈴工業 公式サイト",
+   "name": {
+    "ja": "美鈴工業",
+    "ja-kids": "美鈴工業",
+    "en": "Misuzu Industry",
+    "pt": "Misuzu Industry",
+    "vi": "Misuzu Industry",
+    "tl": "Misuzu Industry",
+    "es": "Misuzu Industry",
+    "zh": "美铃工业",
+    "id": "Misuzu Industry",
+    "ko": "미스즈공업",
+    "ne": "Misuzu Industry",
+    "tr": "Misuzu Industry",
+    "my": "Misuzu Industry"
+   }
+  },
+  {
+   "id": "sparktec",
+   "town": "okusa",
+   "kind": "company",
+   "theme": "n",
+   "rt": [
+    "okusa",
+    "company"
+   ],
+   "src": "日特スパークテックWKS 公式サイト",
+   "name": {
+    "ja": "日特スパークテックWKS 大草工場",
+    "ja-kids": "日特スパークテックWKS 大草工場",
+    "en": "SparkTec WKS Okusa Plant",
+    "pt": "SparkTec WKS Okusa Plant",
+    "vi": "SparkTec WKS Okusa Plant",
+    "tl": "SparkTec WKS Okusa Plant",
+    "es": "SparkTec WKS Okusa Plant",
+    "zh": "日特SparkTec WKS大草工厂",
+    "id": "SparkTec WKS Okusa Plant",
+    "ko": "닛토쿠 스파크텍 WKS 오쿠사 공장",
+    "ne": "SparkTec WKS Okusa Plant",
+    "tr": "SparkTec WKS Okusa Plant",
+    "my": "SparkTec WKS Okusa Plant"
+   }
+  },
+  {
+   "id": "sinkoh",
+   "town": "okusa",
+   "kind": "company",
+   "theme": "n",
+   "rt": [
+    "okusa",
+    "company"
+   ],
+   "src": "シンコー 公式サイト",
+   "name": {
+    "ja": "シンコー",
+    "ja-kids": "シンコー",
+    "en": "Sinkoh",
+    "pt": "Sinkoh",
+    "vi": "Sinkoh",
+    "tl": "Sinkoh",
+    "es": "Sinkoh",
+    "zh": "Sinkoh",
+    "id": "Sinkoh",
+    "ko": "신코",
+    "ne": "Sinkoh",
+    "tr": "Sinkoh",
+    "my": "Sinkoh"
+   }
+  },
+  {
+   "id": "nidecm",
+   "town": "okusa",
+   "kind": "company",
+   "theme": "n",
+   "rt": [
+    "okusa",
+    "company"
+   ],
+   "src": "ニデックモビリティ 公式サイト",
+   "name": {
+    "ja": "ニデックモビリティ",
+    "ja-kids": "ニデックモビリティ",
+    "en": "Nidec Mobility",
+    "pt": "Nidec Mobility",
+    "vi": "Nidec Mobility",
+    "tl": "Nidec Mobility",
+    "es": "Nidec Mobility",
+    "zh": "Nidec Mobility",
+    "id": "Nidec Mobility",
+    "ko": "니덱 모빌리티",
+    "ne": "Nidec Mobility",
+    "tr": "Nidec Mobility",
+    "my": "Nidec Mobility"
+   }
+  },
+  {
+   "id": "ochiai",
+   "town": "kamisue",
+   "kind": "clinic",
+   "theme": "u",
+   "rt": [
+    "kamisue",
+    "health"
+   ],
+   "src": "落合医院 公式サイト",
+   "name": {
+    "ja": "落合医院",
+    "ja-kids": "落合医院",
+    "en": "Ochiai Clinic",
+    "pt": "Ochiai Clinic",
+    "vi": "Ochiai Clinic",
+    "tl": "Ochiai Clinic",
+    "es": "Ochiai Clinic",
+    "zh": "落合医院",
+    "id": "Ochiai Clinic",
+    "ko": "오치아이 의원",
+    "ne": "Ochiai Clinic",
+    "tr": "Ochiai Clinic",
+    "my": "Ochiai Clinic"
+   }
+  },
+  {
+   "id": "takano",
+   "town": "koga",
+   "kind": "clinic",
+   "theme": "u",
+   "rt": [
+    "health",
+    "tokadai"
+   ],
+   "src": "小牧市医師会",
+   "name": {
+    "ja": "高野耳鼻咽喉科",
+    "ja-kids": "高野耳鼻咽喉科",
+    "en": "Takano ENT Clinic",
+    "pt": "Takano ENT Clinic",
+    "vi": "Takano ENT Clinic",
+    "tl": "Takano ENT Clinic",
+    "es": "Takano ENT Clinic",
+    "zh": "高野耳鼻咽喉科",
+    "id": "Takano ENT Clinic",
+    "ko": "다카노 이비인후과",
+    "ne": "Takano ENT Clinic",
+    "tr": "Takano ENT Clinic",
+    "my": "Takano ENT Clinic"
+   }
+  },
+  {
+   "id": "smileclinic",
+   "town": "shiroyama",
+   "kind": "clinic",
+   "theme": "u",
+   "rt": [
+    "health",
+    "tokadai"
+   ],
+   "src": "桃花台スマイルクリニック 公式サイト",
+   "name": {
+    "ja": "桃花台スマイルクリニック",
+    "ja-kids": "桃花台スマイルクリニック",
+    "en": "Tokadai Smile Clinic",
+    "pt": "Tokadai Smile Clinic",
+    "vi": "Tokadai Smile Clinic",
+    "tl": "Tokadai Smile Clinic",
+    "es": "Tokadai Smile Clinic",
+    "zh": "桃花台Smile诊所",
+    "id": "Tokadai Smile Clinic",
+    "ko": "도카다이 스마일 클리닉",
+    "ne": "Tokadai Smile Clinic",
+    "tr": "Tokadai Smile Clinic",
+    "my": "Tokadai Smile Clinic"
+   }
+  },
+  {
+   "id": "arai",
+   "kind": "clinic",
+   "theme": "u",
+   "rt": [
+    "health",
+    "tokadai"
+   ],
+   "src": "新井内科クリニック 公式サイト",
+   "name": {
+    "ja": "新井内科クリニック",
+    "ja-kids": "新井内科クリニック",
+    "en": "Arai Naika Clinic",
+    "pt": "Arai Naika Clinic",
+    "vi": "Arai Naika Clinic",
+    "tl": "Arai Naika Clinic",
+    "es": "Arai Naika Clinic",
+    "zh": "新井内科诊所",
+    "id": "Arai Naika Clinic",
+    "ko": "아라이 내과 클리닉",
+    "ne": "Arai Naika Clinic",
+    "tr": "Arai Naika Clinic",
+    "my": "Arai Naika Clinic"
+   }
   }
  ],
  "years": [
@@ -1541,6 +1890,408 @@
     "ne": "कोमाकी वाइनरी खुल्यो",
     "tr": "Komaki Şaraphanesi açıldı",
     "my": "Komaki ဝိုင်ချက်စက်ရုံ ဖွင့်"
+   }
+  },
+  {
+   "id": "fair",
+   "y": 1991,
+   "theme": "s",
+   "rt": [
+    "airship",
+    "tokadai"
+   ],
+   "more": "history.html#hy-fair",
+   "name": {
+    "ja": "アーバンフェア’91",
+    "ja-kids": "アーバンフェア’91",
+    "en": "Urban Fair ’91",
+    "pt": "Urban Fair ’91",
+    "vi": "Urban Fair ’91",
+    "tl": "Urban Fair ’91",
+    "es": "Urban Fair ’91",
+    "zh": "Urban Fair ’91",
+    "id": "Urban Fair ’91",
+    "ko": "어번 페어 ’91",
+    "ne": "Urban Fair ’91",
+    "tr": "Urban Fair ’91",
+    "my": "Urban Fair ’91"
+   }
+  },
+  {
+   "id": "shofukuji_fire",
+   "y": 1152,
+   "theme": "q",
+   "rt": [
+    "oyama",
+    "temple",
+    "county"
+   ],
+   "more": "history.html#hy-oyama",
+   "name": {
+    "ja": "大山峰正福寺が焼ける（郡誌）",
+    "ja-kids": "大山の 正福寺が やける",
+    "en": "Shofukuji on Mt. Oyama burns",
+    "pt": "Incêndio do Shofukuji no monte Oyama",
+    "vi": "Chùa Shofukuji ở Oyama cháy",
+    "tl": "Nasunog ang Shofukuji sa Oyama",
+    "es": "Se quema el Shofukuji de Oyama",
+    "zh": "大山峰正福寺被烧毁",
+    "id": "Shofukuji di Oyama terbakar",
+    "ko": "오야마 쇼후쿠지 소실",
+    "ne": "Oyama को Shofukuji जल्यो",
+    "tr": "Oyama’daki Shofukuji yanar",
+    "my": "Oyama ရှိ Shofukuji မီးလောင်"
+   }
+  },
+  {
+   "id": "hachiman_rank",
+   "y": 1867,
+   "theme": "q",
+   "rt": [
+    "okusa",
+    "temple",
+    "county"
+   ],
+   "more": "history.html#hy-temple",
+   "name": {
+    "ja": "大久佐八幡宮が正一位になる",
+    "ja-kids": "大久佐八幡宮が 正一位に なる",
+    "en": "Okusa Hachimangu gets its first rank",
+    "pt": "Okusa Hachimangu recebe o primeiro grau",
+    "vi": "Okusa Hachimangu được phong hạng nhất",
+    "tl": "Binigyan ng unang ranggo ang Okusa Hachimangu",
+    "es": "Okusa Hachimangu recibe el primer rango",
+    "zh": "大久佐八幡宫获授正一位",
+    "id": "Okusa Hachimangu mendapat peringkat pertama",
+    "ko": "오쿠사 하치만구가 정일위를 받음",
+    "ne": "Okusa Hachimangu ले प्रथम दर्जा पायो",
+    "tr": "Okusa Hachimangu birinci derece alır",
+    "my": "Okusa Hachimangu ပထမအဆင့်ရ"
+   }
+  },
+  {
+   "id": "gunshi",
+   "y": 1923,
+   "theme": "p",
+   "rt": [
+    "county"
+   ],
+   "more": "history.html#gunshi",
+   "name": {
+    "ja": "『東春日井郡誌』が出る",
+    "ja-kids": "『東春日井郡誌』が 出る",
+    "en": "History of Higashikasugai County published",
+    "pt": "Publicação da história do condado",
+    "vi": "Xuất bản sử quận Higashikasugai",
+    "tl": "Inilathala ang kasaysayan ng county",
+    "es": "Se publica la historia del condado",
+    "zh": "《东春日井郡志》出版",
+    "id": "Sejarah kabupaten terbit",
+    "ko": "『히가시카스가이군지』 간행",
+    "ne": "जिल्ला इतिहास प्रकाशित",
+    "tr": "İlçe tarihi yayımlanır",
+    "my": "ခရိုင်သမိုင်း ထွက်ရှိ"
+   }
+  },
+  {
+   "id": "nt_start",
+   "y": 1973,
+   "theme": "s",
+   "rt": [
+    "airship",
+    "tokadai"
+   ],
+   "more": "history.html#hikousen",
+   "name": {
+    "ja": "桃花台の造成工事が始まる",
+    "ja-kids": "桃花台を つくる 工事が はじまる",
+    "en": "Land work for Tokadai New Town begins",
+    "pt": "Início das obras de Tokadai",
+    "vi": "Khởi công san nền Tokadai",
+    "tl": "Nagsimula ang paghahanda ng lupa sa Tokadai",
+    "es": "Empiezan las obras de Tokadai",
+    "zh": "桃花台开始平整工程",
+    "id": "Pembukaan lahan Tokadai dimulai",
+    "ko": "도카다이 조성 공사 시작",
+    "ne": "तोकादाइको जमिन तयारी सुरु",
+    "tr": "Tokadai arazi çalışmaları başlar",
+    "my": "Tokadai မြေပြင်လုပ်ငန်း စတင်"
+   }
+  },
+  {
+   "id": "matsuri1",
+   "y": 1987,
+   "theme": "s",
+   "rt": [
+    "airship",
+    "festival",
+    "tokadai"
+   ],
+   "more": "history.html#hikousen",
+   "name": {
+    "ja": "第1回 桃花台まつり",
+    "ja-kids": "1回目の 桃花台まつり",
+    "en": "First Tokadai Festival",
+    "pt": "Primeiro Festival de Tokadai",
+    "vi": "Lễ hội Tokadai lần đầu",
+    "tl": "Unang Tokadai Festival",
+    "es": "Primer Festival de Tokadai",
+    "zh": "第一届桃花台祭",
+    "id": "Festival Tokadai pertama",
+    "ko": "제1회 도카다이 축제",
+    "ne": "पहिलो तोकादाइ महोत्सव",
+    "tr": "İlk Tokadai Şenliği",
+    "my": "ပထမ Tokadai ပွဲတော်"
+   }
+  },
+  {
+   "id": "piesta",
+   "y": 2000,
+   "theme": "s",
+   "rt": [
+    "airship",
+    "tokadai"
+   ],
+   "more": "history.html#hikousen",
+   "name": {
+    "ja": "ピエスタが開店する",
+    "ja-kids": "ピエスタが できる",
+    "en": "Piesta opens",
+    "pt": "Abertura do Piesta",
+    "vi": "Piesta khai trương",
+    "tl": "Nagbukas ang Piesta",
+    "es": "Abre Piesta",
+    "zh": "Piesta开业",
+    "id": "Piesta dibuka",
+    "ko": "피에스타 개점",
+    "ne": "Piesta खुल्यो",
+    "tr": "Piesta açılır",
+    "my": "Piesta ဖွင့်"
+   }
+  },
+  {
+   "id": "henfarm",
+   "y": 2023,
+   "theme": "s",
+   "rt": [
+    "airship",
+    "chicken",
+    "okusa"
+   ],
+   "more": "history.html#hy-cochin",
+   "name": {
+    "ja": "愛知県の種鶏場が大草へ移る",
+    "ja-kids": "にわとりの しせつが 大草へ うつる",
+    "en": "Prefectural poultry farm moves to Okusa",
+    "pt": "Granja da província muda para Okusa",
+    "vi": "Trại giống gà của tỉnh chuyển đến Okusa",
+    "tl": "Lumipat sa Okusa ang manukan ng prefecture",
+    "es": "La granja de la prefectura se muda a Okusa",
+    "zh": "县种鸡场迁到大草",
+    "id": "Peternakan prefektur pindah ke Okusa",
+    "ko": "현 종계장이 오쿠사로 이전",
+    "ne": "प्रान्तको कुखुरा फार्म Okusa सर्‍यो",
+    "tr": "İl tavuk çiftliği Okusa’ya taşınır",
+    "my": "ခရိုင်ကြက်ခြံ Okusa သို့ပြောင်း"
+   }
+  },
+  {
+   "id": "dig",
+   "y": 1975,
+   "theme": "t",
+   "rt": [
+    "airship",
+    "oyama"
+   ],
+   "more": "history.html#hy-dig",
+   "name": {
+    "ja": "大山廃寺跡の発掘調査が始まる",
+    "ja-kids": "大山廃寺の 発くつが はじまる",
+    "en": "Excavation of the Oyama temple ruins begins",
+    "pt": "Início da escavação de Oyama",
+    "vi": "Bắt đầu khai quật di tích chùa Oyama",
+    "tl": "Nagsimula ang paghuhukay sa Oyama",
+    "es": "Empieza la excavación de Oyama",
+    "zh": "大山废寺遗址开始发掘",
+    "id": "Penggalian reruntuhan Oyama dimulai",
+    "ko": "오야마 폐사 터 발굴 시작",
+    "ne": "ओयामा मन्दिर उत्खनन सुरु",
+    "tr": "Oyama kazısı başlar",
+    "my": "Oyama တူးဖော်မှု စတင်"
+   }
+  },
+  {
+   "id": "tamuraya_y",
+   "y": 1949,
+   "theme": "n",
+   "rt": [
+    "company",
+    "okusa"
+   ],
+   "src": "田村屋製菓 公式サイト",
+   "name": {
+    "ja": "田村屋製菓が創立される",
+    "ja-kids": "田村屋製菓が できる",
+    "en": "Tamuraya Seika is founded",
+    "pt": "Fundação da Tamuraya Seika",
+    "vi": "Thành lập Tamuraya Seika",
+    "tl": "Itinatag ang Tamuraya Seika",
+    "es": "Se funda Tamuraya Seika",
+    "zh": "田村屋制菓创立",
+    "id": "Tamuraya Seika berdiri",
+    "ko": "다무라야 제과 창립",
+    "ne": "Tamuraya Seika स्थापना",
+    "tr": "Tamuraya Seika kurulur",
+    "my": "Tamuraya Seika တည်ထောင်"
+   }
+  },
+  {
+   "id": "ngk_y",
+   "y": 1962,
+   "theme": "n",
+   "rt": [
+    "company"
+   ],
+   "src": "日本特殊陶業 公式サイト「沿革」",
+   "name": {
+    "ja": "日本特殊陶業の小牧工場が操業を始める",
+    "ja-kids": "日本特殊陶業の 小牧工場が はじまる",
+    "en": "NGK SPARK PLUG’s Komaki plant starts",
+    "pt": "Início da fábrica da NGK em Komaki",
+    "vi": "Nhà máy Komaki của NGK hoạt động",
+    "tl": "Nagsimula ang planta ng NGK sa Komaki",
+    "es": "Arranca la planta de NGK en Komaki",
+    "zh": "日本特殊陶业小牧工厂投产",
+    "id": "Pabrik NGK Komaki mulai beroperasi",
+    "ko": "일본특수도업 고마키 공장 조업 시작",
+    "ne": "NGK को कोमाकी कारखाना सुरु",
+    "tr": "NGK Komaki fabrikası açılır",
+    "my": "NGK Komaki စက်ရုံ စတင်"
+   }
+  },
+  {
+   "id": "houtoku_y",
+   "y": 1968,
+   "theme": "n",
+   "rt": [
+    "company",
+    "kamisue"
+   ],
+   "src": "ホウトク 公式サイト「会社沿革」",
+   "name": {
+    "ja": "ホウトクが小牧工場を建てる",
+    "ja-kids": "ホウトクが 小牧工場を たてる",
+    "en": "Houtoku builds its Komaki plant",
+    "pt": "Houtoku constrói a fábrica de Komaki",
+    "vi": "Houtoku xây nhà máy Komaki",
+    "tl": "Itinayo ng Houtoku ang planta sa Komaki",
+    "es": "Houtoku construye su planta de Komaki",
+    "zh": "Houtoku建小牧工厂",
+    "id": "Houtoku membangun pabrik Komaki",
+    "ko": "호토쿠 고마키 공장 건설",
+    "ne": "Houtoku को कोमाकी कारखाना बन्यो",
+    "tr": "Houtoku Komaki fabrikasını kurar",
+    "my": "Houtoku Komaki စက်ရုံ ဆောက်"
+   }
+  },
+  {
+   "id": "santec_y",
+   "y": 2001,
+   "theme": "n",
+   "rt": [
+    "company",
+    "okusa"
+   ],
+   "src": "santec 公式サイト「沿革」",
+   "name": {
+    "ja": "santecが本社を大草へ移す",
+    "ja-kids": "santecが 大草へ うつる",
+    "en": "santec moves its head office to Okusa",
+    "pt": "santec muda a sede para Okusa",
+    "vi": "santec chuyển trụ sở đến Okusa",
+    "tl": "Lumipat ang santec sa Okusa",
+    "es": "santec traslada su sede a Okusa",
+    "zh": "santec总部迁到大草",
+    "id": "santec pindah ke Okusa",
+    "ko": "santec 본사 오쿠사 이전",
+    "ne": "santec Okusa सर्‍यो",
+    "tr": "santec merkezini Okusa’ya taşır",
+    "my": "santec Okusa သို့ပြောင်း"
+   }
+  },
+  {
+   "id": "techno_y",
+   "y": 2009,
+   "theme": "n",
+   "rt": [
+    "company",
+    "okusa"
+   ],
+   "src": "小牧市の産業の資料",
+   "name": {
+    "ja": "小牧テクノジャンクション工業団地ができる",
+    "ja-kids": "小牧テクノジャンクションが できる",
+    "en": "Komaki Techno Junction industrial park opens",
+    "pt": "Surge o parque industrial Komaki Techno Junction",
+    "vi": "Khu công nghiệp Komaki Techno Junction ra đời",
+    "tl": "Nabuo ang Komaki Techno Junction",
+    "es": "Nace el parque industrial Komaki Techno Junction",
+    "zh": "小牧Techno Junction工业园建成",
+    "id": "Kawasan industri Komaki Techno Junction dibuka",
+    "ko": "고마키 테크노정션 공업단지 조성",
+    "ne": "Komaki Techno Junction औद्योगिक क्षेत्र खुल्यो",
+    "tr": "Komaki Techno Junction sanayi bölgesi açılır",
+    "my": "Komaki Techno Junction စက်မှုဇုန် ဖွင့်"
+   }
+  },
+  {
+   "id": "arai_y",
+   "y": 1990,
+   "theme": "u",
+   "rt": [
+    "health",
+    "tokadai"
+   ],
+   "src": "新井内科クリニック 公式サイト",
+   "name": {
+    "ja": "新井内科クリニックが開業する",
+    "ja-kids": "新井内科が できる",
+    "en": "Arai Naika Clinic opens",
+    "pt": "Abertura da clínica Arai Naika",
+    "vi": "Phòng khám Arai Naika mở cửa",
+    "tl": "Nagbukas ang Arai Naika Clinic",
+    "es": "Abre la clínica Arai Naika",
+    "zh": "新井内科诊所开业",
+    "id": "Klinik Arai Naika dibuka",
+    "ko": "아라이 내과 클리닉 개업",
+    "ne": "Arai Naika क्लिनिक खुल्यो",
+    "tr": "Arai Naika Kliniği açılır",
+    "my": "Arai Naika ဆေးခန်း ဖွင့်"
+   }
+  },
+  {
+   "id": "smile_y",
+   "y": 2015,
+   "theme": "u",
+   "rt": [
+    "health",
+    "tokadai"
+   ],
+   "src": "小牧商工会議所「きらっと」2025年8月号",
+   "name": {
+    "ja": "スマイルクリニックの法人が桃花台へ移る",
+    "ja-kids": "スマイルクリニックが 桃花台へ うつる",
+    "en": "Smile Clinic moves to Tokadai",
+    "pt": "A Smile Clinic muda para Tokadai",
+    "vi": "Smile Clinic chuyển đến Tokadai",
+    "tl": "Lumipat ang Smile Clinic sa Tokadai",
+    "es": "Smile Clinic se muda a Tokadai",
+    "zh": "Smile诊所迁到桃花台",
+    "id": "Smile Clinic pindah ke Tokadai",
+    "ko": "스마일 클리닉 도카다이 이전",
+    "ne": "Smile Clinic तोकादाइ सर्‍यो",
+    "tr": "Smile Clinic Tokadai’ye taşınır",
+    "my": "Smile Clinic Tokadai သို့ပြောင်း"
    }
   }
  ],

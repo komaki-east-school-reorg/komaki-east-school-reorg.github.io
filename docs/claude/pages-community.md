@@ -66,3 +66,13 @@ The **地域の取組 section on `community.html`**, directly below the 地域�
 - **意見募集の囲み（`.kz-pubcom`）とトップの案内の行（index.html の `.kz-line`、`idx_kz_line`）は `data-expires="2026-12-27"`** で、最終日のあと自動で隠れる。審議会資料では意見募集は 11/27〜12/27 の「予定」。**正式な案内が出るまでスケジュール（events.json・schedule.html）には載せない。** 合図は市の「パブリックコメント実施状況（令和8年度）」のページ（`fetch_news.py` の `WATCH_PAGES`、スラッグ `admin-shisei-shisei-2-R8zyoukyou-index`、年度が変わったら `R9zyoukyou`）で、`site-facts.json` が `calendar` / `key_events` / `tobu_kousou` を指し、自動更新の起案プロンプトにも手順がある。期限は `data/ops_calendar.json` の `tobu-pubcom-open`（11/27）と `tobu-pubcom-close`（12/27）。
 - 地区計画の変更は別の手続き（2026年12月 公聴会 → 2027年6月 決定の予定、`comm_kz_tl_list`）。決まったら「案」を外す。「いま開けるもの／案で加わるもの」の対比（`.kz-compare`）は文字の入る図なので HTML＋CSS。
 - キーは `comm_kz_*`。中身を変えたら `ql_community_p`、analysis の `rev_e7_*` / `rev_p8_*` も確かめる。
+
+### 21テーマ210問への拡張（2026-11-30 ユーザー指示）
+
+お店と歴史にかたよっていたので、m 地域クラブと活動／n 会社とものづくり／o 催しと地域の取組／p・q・r 郡誌1〜3／s・t 飛行船1・2／u 医療と健康 の9テーマ各10問を足した（お店4つは合わせて40問のまま）。
+
+- **飛び先 `more` は「id」なら community.html、「ページ#id」ならそのページ**（`history.html#hy-fair`、`clubs.html#wide` など。`site_lint.py` の `quiz_more_ok` が実在を確かめる）。`history.html` のカードの id を変えない。
+- 会社・医院は**その会社・医院自身の公表**（または市・商工会議所・医師会の公表）で確かめたものだけ。推薦に見える書き方をしない。診療時間や従業員数のように変わりやすいことは問わない。個人の名前・住まいは書かない（日本特殊陶業は社員寮の所在だけ）。
+- **中日新聞・中部経済新聞は手がかりだけ**（どちらも robots.txt で AI の読み取りを断っている。記事を読みに行かない）。確かめるのは会社や団体の公表で。
+- 情報誌「飛行船」（tokadai-center.jp、100〜139号と30周年記念誌）は読んで書き直す。人物紹介の記事の個人名は使わない。
+- 組み立てる問題の種類に company（会社・工場）と clinic（医院）を足した。会社の移転や医院の閉院があるので、お店と同じく見直す。

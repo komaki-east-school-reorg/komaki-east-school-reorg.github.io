@@ -3987,6 +3987,7 @@ html.has-share-sticky .to-top { bottom: calc(var(--share-sticky-h, 3.4rem) + .8r
 .sn-tl li { display: grid; grid-template-columns: 6.6rem minmax(0, 1fr); gap: .7rem; padding: .5rem 0 .5rem .85rem; line-height: 1.75; }
 .sn-tl-y { font-weight: 800; color: var(--primary-dark); white-space: nowrap; }
 @media (max-width: 560px) { .sn-tl li { grid-template-columns: minmax(0, 1fr); gap: .1rem; } }
+.sn-tl + .leg-cards, .sn-src + .leg-cards { margin-top: 1.2rem; }
 .sn-card-link { margin-top: .5rem; font-weight: 700; }
 @media (max-width: 560px) { .sn-estates { grid-template-columns: minmax(0, 1fr); } }
 /* 新篠岡音頭の節（shinooka.html#ondo、2026-11-24） */

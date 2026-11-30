@@ -84,6 +84,7 @@
   "grade_ics_fail": "No se ha podido exportar el calendario",
   "group_east": "Grupo Este",
   "group_west": "Grupo Oeste",
+  "hy_h": "Leer los registros del este",
   "ics_add": "📅 Agregar al calendario",
   "ics_tbd": " (fecha por definir, {p})",
   "ics_tbd_desc": "La fecha aún no se ha anunciado. Se registró como el período anunciado ({p}). Actualice este evento cuando se conozca la fecha.",

@@ -536,6 +536,14 @@ def crosslink_balance():
     return out
 
 
+def quiz_more_ok(more, page):
+    """クイズの飛び先：「id」は community.html、「ページ#id」はそのページに実在すること（2026-11-30）。"""
+    if "#" not in more:
+        return f'id="{more}"' in page
+    p, i = more.split("#", 1)
+    return os.path.exists(p) and f'id="{i}"' in open(p, encoding="utf-8").read()
+
+
 def quiz_data():
     """東部たんけんクイズ：全言語で同じ問い、3択、飛び先が実在、テーマが均等、学校再編・行政の語が無い。"""
     out = []
@@ -555,7 +563,7 @@ def quiz_data():
                 out.append(f"{name} {x['id']}: 難易度の指定がおかしい")
             if not x.get("more") and not x.get("src"):
                 out.append(f"{name} {x['id']}: 飛び先も出どころも無い")
-            if x.get("more") and f'id="{x["more"]}"' not in page:
+            if x.get("more") and not quiz_more_ok(x["more"], page):
                 out.append(f"{name} {x['id']}: 飛び先 {x['more']} が無い")
             if re.search("再編|パブリックコメント|教育委員会|議会", x["q"] + "".join(x["o"])):
                 out.append(f"{name} {x['id']}: 学校再編・行政の語がある")
@@ -618,7 +626,7 @@ def quiz_gen_check(page=None):
             out.append(f"quiz_facts {x['id']}: 名前の訳が無い {miss}")
         if not x.get("more") and not x.get("src"):
             out.append(f"quiz_facts {x['id']}: 飛び先も出どころも無い")
-        if x.get("more") and f'id="{x["more"]}"' not in page:
+        if x.get("more") and not quiz_more_ok(x["more"], page):
             out.append(f"quiz_facts {x['id']}: 飛び先 {x['more']} が無い")
         if re.search("再編|パブリックコメント|教育委員会|議会|音頭", json.dumps(x.get("name"), ensure_ascii=False)):
             out.append(f"quiz_facts {x['id']}: 出さない話題の語がある")

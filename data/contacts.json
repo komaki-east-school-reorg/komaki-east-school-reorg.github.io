@@ -779,7 +779,8 @@
         "review.html",
         "analysis.html",
         "shinooka.html",
-        "naze.html"
+        "naze.html",
+        "history.html"
       ]
     },
     {
@@ -806,7 +807,8 @@
         "review.html",
         "analysis.html",
         "shinooka.html",
-        "naze.html"
+        "naze.html",
+        "history.html"
       ]
     },
     {
@@ -833,7 +835,8 @@
         "review.html",
         "analysis.html",
         "shinooka.html",
-        "naze.html"
+        "naze.html",
+        "history.html"
       ]
     },
     {
@@ -860,7 +863,8 @@
         "review.html",
         "analysis.html",
         "shinooka.html",
-        "naze.html"
+        "naze.html",
+        "history.html"
       ]
     },
     {
@@ -926,7 +930,8 @@
         "community.html",
         "review.html",
         "shinooka.html",
-        "naze.html"
+        "naze.html",
+        "history.html"
       ]
     },
     {
@@ -972,6 +977,35 @@
       },
       "shown_in": [
         "about.html"
+      ]
+    },
+    {
+      "id": "pref-bunkazai",
+      "level": "pref",
+      "name": "県民文化局　文化部　文化芸術課　文化財室　保護・普及グループ",
+      "tel": "052-954-6783",
+      "source": "https://www.pref.aichi.jp/soshiki/bunkazai/",
+      "probe": {
+        "kind": "pref_group",
+        "label": "保護・普及グループ"
+      },
+      "shown_in": [
+        "history.html"
+      ]
+    },
+    {
+      "id": "bunkacho",
+      "level": "nat",
+      "name": "文化庁（京都庁舎）",
+      "tel": "075-451-4111",
+      "source": "https://www.bunka.go.jp/",
+      "probe": {
+        "kind": "text",
+        "check_tel": true,
+        "match": "京都庁舎"
+      },
+      "shown_in": [
+        "history.html"
       ]
     }
   ]

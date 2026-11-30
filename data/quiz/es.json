@@ -1,7 +1,68 @@
 {
- "description": "東部たんけんクイズ。o の先頭が正解（画面では並びをまぜる）。テーマ a 歴史 / b 桃花台のまち / c 祭りと伝統 / d 特産物 / e 自然と公園 / h 地名と読み方 / i 戦国と昔の村 / j 川・道・産業と目じるし / お店（f お店1 喫茶・カフェ / g お店2 パン・お菓子 / k お店3 ごはん処 / l お店4 農園・直売。id の頭の文字とテーマは一致しないことがある）。lv=easy はこのサイトのカードで答えを確かめられる問い。more が無い問いは src に出どころを書く",
- "ui": {"br_up": "Más sobre {x}, un poco más difícil", "br_same": "Otra sobre {x}", "br_down": "Una más fácil sobre {x}", "br_up0": "Un paso más", "br_same0": "Seguimos con el mismo tema", "br_down0": "Retomemos con una más fácil", "br_revenge": "¡Revancha! Una que fallaste antes", "br_new": "Vamos a un tema nuevo", "type": "Eres explorador(a) de “{x}”", "rec": "Siguiente sugerencia: {x}", "review": "Revisa en su tarjeta la pregunta fallada →", "page": "Ir a la página del quiz →", "level": "Dificultad {n} de 5", "map_go": "Probar este tema", "reset_ask": "¿Borrar tu registro del quiz?", "th_a": "Historia", "th_b": "Barrio de Tokadai", "th_c": "Fiestas y tradiciones", "th_d": "Productos locales", "th_e": "Naturaleza y parques", "th_f": "Tiendas 1 (Cafeterías)", "th_g": "Tiendas 2 (Pan y dulces)", "th_h": "Nombres de lugares y lectura", "th_i": "Época Sengoku y pueblos antiguos", "th_j": "Ríos, caminos, industria y puntos de referencia", "th_k": "Tiendas 3 (Restaurantes)", "th_l": "Tiendas 4 (Granjas y venta directa)", "pl_okusa": "Okusa", "pl_oyama": "Oyama", "pl_noguchi": "Noguchi", "pl_kamisue": "Kamisue", "pl_takane": "Takane", "pl_ikenouchi": "Ikenouchi", "pl_hayashi": "Hayashi", "pl_tokadai": "Tokadai", "pl_shinooka": "Shinooka", "pl_kiln": "cerámica", "pl_temple": "templos y santuarios", "pl_rail": "el ferrocarril", "pl_festival": "fiestas", "pl_fruit": "frutas", "pl_chicken": "Nagoya Cochin", "pl_nature": "naturaleza", "pl_oldtimes": "los tiempos antiguos", "pl_food": "comida"},
-  "items": [
+ "description": "東部たんけんクイズ。o の先頭が正解（画面では並びをまぜる）。テーマ a 歴史 / b 桃花台のまち / c 祭りと伝統 / d 特産物 / e 自然と公園 / h 地名と読み方 / i 戦国と昔の村 / j 川・道・産業と目じるし / お店（f お店1 喫茶・カフェ / g お店2 パン・お菓子 / k お店3 ごはん処 / l お店4 農園・直売。id の頭の文字とテーマは一致しないことがある）。lv=easy はこのサイトのカードで答えを確かめられる問い。more が無い問いは src に出どころを書く 追加テーマ（2026-11-30）：m 地域クラブ / n 会社 / o 催し / p q r 郡誌1〜3 / s t 飛行船1・2 / u 医療と健康。more は「#id」（community.html）か「ページ#id」 追加テーマ（2026-11-30）：m 地域クラブ / n 会社 / o 催し / p q r 郡誌1〜3 / s t 飛行船1・2 / u 医療と健康。more は「#id」（community.html）か「ページ#id」 追加テーマ（2026-11-30）：m 地域クラブ / n 会社 / o 催し / p q r 郡誌1〜3 / s t 飛行船1・2 / u 医療と健康。more は「#id」（community.html）か「ページ#id」",
+ "ui": {
+  "br_up": "Más sobre {x}, un poco más difícil",
+  "br_same": "Otra sobre {x}",
+  "br_down": "Una más fácil sobre {x}",
+  "br_up0": "Un paso más",
+  "br_same0": "Seguimos con el mismo tema",
+  "br_down0": "Retomemos con una más fácil",
+  "br_revenge": "¡Revancha! Una que fallaste antes",
+  "br_new": "Vamos a un tema nuevo",
+  "type": "Eres explorador(a) de “{x}”",
+  "rec": "Siguiente sugerencia: {x}",
+  "review": "Revisa en su tarjeta la pregunta fallada →",
+  "page": "Ir a la página del quiz →",
+  "level": "Dificultad {n} de 5",
+  "map_go": "Probar este tema",
+  "reset_ask": "¿Borrar tu registro del quiz?",
+  "th_a": "Historia",
+  "th_b": "Barrio de Tokadai",
+  "th_c": "Fiestas y tradiciones",
+  "th_d": "Productos locales",
+  "th_e": "Naturaleza y parques",
+  "th_f": "Tiendas 1 (Cafeterías)",
+  "th_g": "Tiendas 2 (Pan y dulces)",
+  "th_h": "Nombres de lugares y lectura",
+  "th_i": "Época Sengoku y pueblos antiguos",
+  "th_j": "Ríos, caminos, industria y puntos de referencia",
+  "th_k": "Tiendas 3 (Restaurantes)",
+  "th_l": "Tiendas 4 (Granjas y venta directa)",
+  "pl_okusa": "Okusa",
+  "pl_oyama": "Oyama",
+  "pl_noguchi": "Noguchi",
+  "pl_kamisue": "Kamisue",
+  "pl_takane": "Takane",
+  "pl_ikenouchi": "Ikenouchi",
+  "pl_hayashi": "Hayashi",
+  "pl_tokadai": "Tokadai",
+  "pl_shinooka": "Shinooka",
+  "pl_kiln": "cerámica",
+  "pl_temple": "templos y santuarios",
+  "pl_rail": "el ferrocarril",
+  "pl_festival": "fiestas",
+  "pl_fruit": "frutas",
+  "pl_chicken": "Nagoya Cochin",
+  "pl_nature": "naturaleza",
+  "pl_oldtimes": "los tiempos antiguos",
+  "pl_food": "comida",
+  "th_m": "Clubes y actividades",
+  "th_n": "Empresas y fabricación",
+  "th_o": "Eventos de la comunidad",
+  "th_p": "Historia del condado 1 (aldeas)",
+  "th_q": "Historia del condado 2 (templos)",
+  "th_r": "Historia del condado 3 (recursos y caballos)",
+  "th_s": "“Hikosen” 1 (historia de Tokadai)",
+  "th_t": "“Hikosen” 2 (túmulos y naturaleza)",
+  "th_u": "Medicina y salud",
+  "pl_club": "clubes",
+  "pl_company": "empresas locales",
+  "pl_event": "eventos",
+  "pl_county": "historia del condado",
+  "pl_airship": "revista “Hikosen”",
+  "pl_health": "salud"
+ },
+ "items": [
   {
    "id": "a01",
    "theme": "a",
@@ -1507,6 +1568,1117 @@
     "Yogur"
    ],
    "src": "Lemon8 の投稿",
+   "lv": "hard"
+  },
+  {
+   "id": "m01",
+   "theme": "m",
+   "more": "clubs.html#schools",
+   "q": "¿De qué deporte es el equipo Hikarigaoka Cherries?",
+   "o": [
+    "Sóftbol",
+    "Fútbol",
+    "Kendo"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "m02",
+   "theme": "m",
+   "more": "clubs.html#schools",
+   "q": "¿Qué se aprende en Komaki Tobukan?",
+   "o": [
+    "Kendo",
+    "Fútbol",
+    "Tambor"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "m03",
+   "theme": "m",
+   "more": "clubs.html#schools",
+   "q": "¿Qué deporte practica Twins Komaki, en la lista de la primaria Oshiro?",
+   "o": [
+    "Béisbol",
+    "Básquetbol",
+    "Natación"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "m04",
+   "theme": "m",
+   "more": "clubs.html#wide",
+   "q": "¿De qué hace torneos el grupo local Legame?",
+   "o": [
+    "eSports",
+    "Shogi",
+    "Maratón"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "m05",
+   "theme": "m",
+   "more": "clubs.html#schools",
+   "q": "¿Qué arte marcial se enseña en la secundaria Shinooka?",
+   "o": [
+    "Taido",
+    "Sumo",
+    "Arco japonés"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "m06",
+   "theme": "m",
+   "more": "clubs.html#schools",
+   "q": "¿Qué arte marcial se enseña en la secundaria Hikarigaoka?",
+   "o": [
+    "Aikido",
+    "Sumo",
+    "Naginata"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "m07",
+   "theme": "m",
+   "more": "clubs.html#wide",
+   "q": "¿Qué se aprende en Encourage Komaki, en Takane?",
+   "o": [
+    "Programación",
+    "Canto coral",
+    "Baile"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "m08",
+   "theme": "m",
+   "more": null,
+   "q": "¿Qué tipo de grupo es Peach Echo, presentado en la revista “Hikosen”?",
+   "o": [
+    "Coro",
+    "Tenis de mesa",
+    "Acuarela"
+   ],
+   "src": "情報誌「飛行船」129号",
+   "lv": "hard"
+  },
+  {
+   "id": "m09",
+   "theme": "m",
+   "more": null,
+   "q": "¿Qué tipo de grupo es Tsuzumikko, presentado en “Hikosen”?",
+   "o": [
+    "Tambor japonés",
+    "Cuento cómico",
+    "Observación de estrellas"
+   ],
+   "src": "情報誌「飛行船」107号",
+   "lv": "hard"
+  },
+  {
+   "id": "m10",
+   "theme": "m",
+   "more": null,
+   "q": "¿Qué practica el grupo “Sports Wellness” presentado en “Hikosen”?",
+   "o": [
+    "Cerbatana",
+    "Tenis de mesa",
+    "Natación"
+   ],
+   "src": "情報誌「飛行船」110号",
+   "lv": "hard"
+  },
+  {
+   "id": "n01",
+   "theme": "n",
+   "more": null,
+   "q": "¿Qué dulces hace Tamuraya Seika, de Okusa?",
+   "o": [
+    "Caramelos",
+    "Galletas de arroz",
+    "Chocolate"
+   ],
+   "src": "田村屋製菓 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "n02",
+   "theme": "n",
+   "more": null,
+   "q": "¿Qué lleva la masa del “Genkotsu” de Tamuraya?",
+   "o": [
+    "Harina de soya tostada",
+    "Matcha",
+    "Cacao"
+   ],
+   "src": "田村屋製菓 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "n03",
+   "theme": "n",
+   "more": null,
+   "q": "¿Por qué fruta local era conocida la antigua dulcería Tokatei, de Komaki?",
+   "o": [
+    "Durazno",
+    "Mandarina",
+    "Manzana"
+   ],
+   "src": "号外NET 小牧市・犬山市（2022年）",
+   "lv": "hard"
+  },
+  {
+   "id": "n04",
+   "theme": "n",
+   "more": null,
+   "q": "¿En tecnología de qué se especializa santec, con sede en Okusa?",
+   "o": [
+    "Luz",
+    "Sonido",
+    "Agua"
+   ],
+   "src": "santec 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "n05",
+   "theme": "n",
+   "more": null,
+   "q": "¿Dónde estaba la sede de santec hasta mudarse a Okusa en 2001?",
+   "o": [
+    "Kamisue",
+    "Hayashi",
+    "Noguchi"
+   ],
+   "src": "santec 公式サイト「沿革」",
+   "lv": "hard"
+  },
+  {
+   "id": "n06",
+   "theme": "n",
+   "more": null,
+   "q": "¿Qué fabrica Houtoku, con sede en Kamisue?",
+   "o": [
+    "Mesas y sillas",
+    "Bicicletas",
+    "Instrumentos musicales"
+   ],
+   "src": "ホウトク 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "n07",
+   "theme": "n",
+   "more": null,
+   "q": "¿De qué ave son los huevos que New Grace, de Okusa, usa al 100% en su flan?",
+   "o": [
+    "Nagoya Cochin",
+    "Codorniz",
+    "Pato"
+   ],
+   "src": "ニューグレース 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "n08",
+   "theme": "n",
+   "more": null,
+   "q": "¿Qué empezó fabricando Misuzu Industry, de Kamisue, en 1962?",
+   "o": [
+    "Moldes de madera",
+    "Relojes",
+    "Tela"
+   ],
+   "src": "美鈴工業 公式サイト「沿革」",
+   "lv": "hard"
+  },
+  {
+   "id": "n09",
+   "theme": "n",
+   "more": null,
+   "q": "¿Para qué hace piezas la planta de Okusa del grupo NGK (Niterra)?",
+   "o": [
+    "Bujías de auto",
+    "Televisores",
+    "Relojes"
+   ],
+   "src": "日特スパークテックWKS 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "n10",
+   "theme": "n",
+   "more": null,
+   "q": "¿En qué zona está el dormitorio “Tokadai-ryo” de NGK SPARK PLUG?",
+   "o": [
+    "Shiroyama",
+    "Noguchi",
+    "Oyama"
+   ],
+   "src": "日本ゼネラルフードの求人案内、LIFULL HOME'S",
+   "lv": "hard"
+  },
+  {
+   "id": "o01",
+   "theme": "o",
+   "more": "legacy-music",
+   "q": "¿Qué grupo organiza el Festival de Música de Tokadai?",
+   "o": [
+    "Tokadai wo Kangaeru Kai",
+    "Guardianes del río Oyama",
+    "Coro de Komaki"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "o02",
+   "theme": "o",
+   "more": null,
+   "q": "¿Qué evento hará el consejo comunitario de la zona de la primaria Sue en diciembre de 2026?",
+   "o": [
+    "Cometas",
+    "Jalar la cuerda",
+    "Sumo"
+   ],
+   "src": "小牧市 地域協議会のイベント案内",
+   "lv": "hard"
+  },
+  {
+   "id": "o03",
+   "theme": "o",
+   "more": "legacy-shiki",
+   "q": "¿Qué observaron las familias en el verano de 2024 en Shiki-no-Mori?",
+   "o": [
+    "Insectos y plantas",
+    "Estrellas y luna",
+    "Piedras y fósiles"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "o04",
+   "theme": "o",
+   "more": null,
+   "q": "¿De qué son las obras de la “Bamboo Installation” en los arrozales de Okusa?",
+   "o": [
+    "Bambú",
+    "Hielo",
+    "Papel"
+   ],
+   "src": "バンブーインスタレーション実行委員会の案内",
+   "lv": "hard"
+  },
+  {
+   "id": "o05",
+   "theme": "o",
+   "more": null,
+   "q": "¿Qué edición fue la Bamboo Installation de Okusa en 2026?",
+   "o": [
+    "33",
+    "3",
+    "63"
+   ],
+   "src": "バンブーインスタレーション実行委員会の案内",
+   "lv": "hard"
+  },
+  {
+   "id": "o06",
+   "theme": "o",
+   "more": null,
+   "q": "¿En el terreno de qué antiguo lugar se hace el “Nikosai” de diciembre de 2026?",
+   "o": [
+    "Cochera del Peachliner",
+    "Castillo",
+    "Aeródromo"
+   ],
+   "src": "主催者（にこにこマルシェ）の案内",
+   "lv": "hard"
+  },
+  {
+   "id": "o07",
+   "theme": "o",
+   "more": null,
+   "q": "¿Dónde se hace el TOKADAI DANCE FESTIVAL?",
+   "o": [
+    "Peare Tokadai",
+    "Templo Fukugonji",
+    "Estadio de béisbol"
+   ],
+   "src": "主催者の案内、ピアーレ桃花台の案内",
+   "lv": "hard"
+  },
+  {
+   "id": "o08",
+   "theme": "o",
+   "more": null,
+   "q": "¿Dónde fue la observación de estrellas del otoño de 2026?",
+   "o": [
+    "Azotea del Peare",
+    "Torre de agua",
+    "Cima del monte Komaki"
+   ],
+   "src": "こまき市民文化財団の案内",
+   "lv": "hard"
+  },
+  {
+   "id": "o09",
+   "theme": "o",
+   "more": null,
+   "q": "¿Qué se vende en el “Mercado Aozora” de Momogaoka?",
+   "o": [
+    "Verduras locales",
+    "Sellos antiguos",
+    "Bicicletas"
+   ],
+   "src": "情報誌「飛行船」126号",
+   "lv": "hard"
+  },
+  {
+   "id": "o10",
+   "theme": "o",
+   "more": null,
+   "q": "¿Dónde es la “Feria de los Niños”, donde ellos ponen tiendas?",
+   "o": [
+    "Centro Infantil Oshiro",
+    "Estadio de béisbol",
+    "Templo Fukugonji"
+   ],
+   "src": "情報誌「飛行船」126号・128号",
+   "lv": "hard"
+  },
+  {
+   "id": "p01",
+   "theme": "p",
+   "more": "history.html#hy-view",
+   "q": "Según la historia del condado, ¿cuál era el antiguo nombre de la zona de Kamisue y Shimosue?",
+   "o": [
+    "Sue-go",
+    "Toka-go",
+    "Oyama-go"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "p02",
+   "theme": "p",
+   "more": "history.html#hy-view",
+   "q": "¿Qué castillos se veían desde el monte Hakusan, en Noguchi, según la obra?",
+   "o": [
+    "Nagoya e Inuyama",
+    "Osaka y Himeji",
+    "Gifu y Matsumoto"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "p03",
+   "theme": "p",
+   "more": "history.html#hy-view",
+   "q": "¿Qué lago queda al pie del monte Hakusan, según la obra?",
+   "o": [
+    "Lago Iruka",
+    "Lago Biwa",
+    "Lago Hamana"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "p04",
+   "theme": "p",
+   "more": "history.html#hy-view",
+   "q": "¿Cómo se llamaba el monte Hakusan en la época Edo?",
+   "o": [
+    "Takagaishi",
+    "Tsurugaoka",
+    "Kamegaike"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "p05",
+   "theme": "p",
+   "more": "history.html#hy-castle",
+   "q": "Según la obra, ¿cuánto medía el Castillo de Okusa de este a oeste?",
+   "o": [
+    "220 m",
+    "22 m",
+    "2200 m"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "p06",
+   "theme": "p",
+   "more": "history.html#hy-castle",
+   "q": "Según la obra, ¿quién construyó el Castillo de Okusa?",
+   "o": [
+    "Nishio Doei",
+    "Ochiai Katsumasa",
+    "Oda Nobunaga"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "p07",
+   "theme": "p",
+   "more": "history.html#hy-castle",
+   "q": "Según la obra, ¿quién construyó primero el Castillo de Kamisue?",
+   "o": [
+    "Ochiai Katsumasa",
+    "Nishio Doei",
+    "Tokugawa Ieyasu"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "p08",
+   "theme": "p",
+   "more": "history.html#hy-castle",
+   "q": "¿Al clan Oda de qué lugar servía el señor de Okusa?",
+   "o": [
+    "Iwakura",
+    "Kiyosu",
+    "Gifu"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "p09",
+   "theme": "p",
+   "more": "history.html#hy-castle",
+   "q": "¿Qué hicieron los Ochiai, padre e hijo, en la batalla de Komaki–Nagakute?",
+   "o": [
+    "Guiaron al ejército de Ikeda",
+    "Vendieron su castillo",
+    "Construyeron un puente"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "p10",
+   "theme": "p",
+   "more": "history.html#gunshi",
+   "q": "¿En qué año se publicó la Historia del Condado de Higashikasugai?",
+   "o": [
+    "@y1923",
+    "@y1868",
+    "@y1955"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "q01",
+   "theme": "q",
+   "more": "history.html#hy-temple",
+   "q": "Dice la leyenda que la fuente “Kongosui” del Fukugonji brotó mientras un monje…",
+   "o": [
+    "Hacía zazen",
+    "Plantaba arroz",
+    "Pescaba"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "q02",
+   "theme": "q",
+   "more": "history.html#hy-temple",
+   "q": "¿Qué árbol era el antiguo “árbol del zazen” del Fukugonji?",
+   "o": [
+    "Cerezo",
+    "Pino",
+    "Caqui"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "q03",
+   "theme": "q",
+   "more": "history.html#hy-temple",
+   "q": "Según la obra, ¿de cuántos templos filiales pasó el Fukugonji?",
+   "o": [
+    "130",
+    "13",
+    "1300"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "q04",
+   "theme": "q",
+   "more": "history.html#hy-temple",
+   "q": "¿Qué le pasó al Fukugonji en la batalla de Komaki–Nagakute?",
+   "o": [
+    "Se quemó",
+    "Se volvió castillo",
+    "Se mudó a Oyama"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "q05",
+   "theme": "q",
+   "more": "history.html#hy-temple",
+   "q": "Según una versión, ¿a qué fuerte llevaron la madera del Fukugonji?",
+   "o": [
+    "Futaebori",
+    "Oguchi",
+    "Iwakura"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "q06",
+   "theme": "q",
+   "more": "history.html#hy-oyama",
+   "q": "Según la obra, ¿en qué año se quemó el Shofukuji del monte Oyama?",
+   "o": [
+    "@y1152",
+    "@y1582",
+    "@y1868"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "q07",
+   "theme": "q",
+   "more": "history.html#hy-oyama",
+   "q": "¿Qué pagoda tenía el Shofukuji, según la obra?",
+   "o": [
+    "De cinco pisos",
+    "De siete pisos",
+    "Ninguna"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "q08",
+   "theme": "q",
+   "more": "history.html#hy-oyama",
+   "q": "¿Qué templo guarda las estatuas del Shofukuji, según la obra?",
+   "o": [
+    "Koganji",
+    "Shounji",
+    "Fukugonji"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "q09",
+   "theme": "q",
+   "more": "history.html#hy-temple",
+   "q": "¿Qué evento a caballo había en Okusa Hachimangu?",
+   "o": [
+    "Yabusame (arco a caballo)",
+    "Bo-no-te",
+    "Mikomai"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "q10",
+   "theme": "q",
+   "more": "history.html#hy-temple",
+   "q": "¿En qué año recibió Okusa Hachimangu el primer rango superior?",
+   "o": [
+    "@y1867",
+    "@y1584",
+    "@y1923"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "r01",
+   "theme": "r",
+   "more": "history.html#hy-mine",
+   "q": "¿Para qué servía la piedra “Oyama-to”, de Oyama?",
+   "o": [
+    "Afilar hojas",
+    "Hacer fuego",
+    "Teñir"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "r02",
+   "theme": "r",
+   "more": "history.html#hy-mine",
+   "q": "¿Qué se extraía en Okusa hacia 1920?",
+   "o": [
+    "Arena de pulir",
+    "Oro",
+    "Sal"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "r03",
+   "theme": "r",
+   "more": "history.html#hy-mine",
+   "q": "¿Qué combustible se extraía en la aldea de Shinooka hacia 1920?",
+   "o": [
+    "Lignito",
+    "Petróleo",
+    "Gas natural"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "r04",
+   "theme": "r",
+   "more": "history.html#hy-horse",
+   "q": "Las aldeas de Shinogi llevaban caballos adornados (Uma-no-to). ¿Adónde iban al principio?",
+   "o": [
+    "Santuario Atsuta",
+    "Santuario de Ise",
+    "Santuario Meiji"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "r05",
+   "theme": "r",
+   "more": "history.html#hy-horse",
+   "q": "Hacia 1560, ¿qué templo pasó a ser el destino de los caballos?",
+   "o": [
+    "Ryusenji",
+    "Fukugonji",
+    "Templo de Oyama"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "r06",
+   "theme": "r",
+   "more": "history.html#hy-horse",
+   "q": "¿Qué aldea llevaba el tercer caballo en el Uma-no-to?",
+   "o": [
+    "Okusa",
+    "Hayashi",
+    "Kamisue"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "r07",
+   "theme": "r",
+   "more": "history.html#hy-horse",
+   "q": "¿Qué gritaban en el desfile del Uma-no-to?",
+   "o": [
+    "Yoisa yoisa",
+    "Ei-ei-o",
+    "Soran"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "r08",
+   "theme": "r",
+   "more": "history.html#hy-horse",
+   "q": "¿Qué se decían al despedirse?",
+   "o": [
+    "Abayo",
+    "Saraba",
+    "Gokigenyo"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "r09",
+   "theme": "r",
+   "more": "history.html#hy-horse",
+   "q": "¿Cuál de estos adornaba de verdad los caballos?",
+   "o": [
+    "Jaula con pajaritos",
+    "Cañón",
+    "Barco dorado"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "r10",
+   "theme": "r",
+   "more": "history.html#hy-mine",
+   "q": "¿Qué piedra de construcción venía de Oyama, según la obra?",
+   "o": [
+    "Pórfido granítico",
+    "Mármol",
+    "Caliza"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "s01",
+   "theme": "s",
+   "more": "history.html#hikousen",
+   "q": "¿Qué es “Hikosen” en Tokadai?",
+   "o": [
+    "Una revista local",
+    "Un parque de diversiones",
+    "El apodo de un bus"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "s02",
+   "theme": "s",
+   "more": "history.html#hikousen",
+   "q": "¿En qué año salió el primer número de “Hikosen”?",
+   "o": [
+    "@y1988",
+    "@y1968",
+    "@y2008"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "s03",
+   "theme": "s",
+   "more": "history.html#hikousen",
+   "q": "¿En qué año empezaron las obras del terreno de Tokadai New Town?",
+   "o": [
+    "@y1973",
+    "@y1953",
+    "@y1993"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "s04",
+   "theme": "s",
+   "more": "history.html#hikousen",
+   "q": "¿En qué año fue el primer Festival de Tokadai?",
+   "o": [
+    "@y1987",
+    "@y1967",
+    "@y2007"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "s05",
+   "theme": "s",
+   "more": "history.html#hy-plan",
+   "q": "¿Cuál era la población prevista al inicio de Tokadai New Town?",
+   "o": [
+    "54000",
+    "5400",
+    "540000"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "s06",
+   "theme": "s",
+   "more": "history.html#hy-fair",
+   "q": "¿Qué animal era Komakki, mascota de la Urban Fair ’91?",
+   "o": [
+    "Un caballo",
+    "Una gallina",
+    "Una ardilla"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "s07",
+   "theme": "s",
+   "more": "history.html#hikousen",
+   "q": "¿Qué forman los cinco anillos del símbolo de Tokadai?",
+   "o": [
+    "Una flor",
+    "Una estrella",
+    "Un pájaro"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "s08",
+   "theme": "s",
+   "more": "history.html#hy-green",
+   "q": "¿Cuánto miden en total los caminos verdes de Tokadai?",
+   "o": [
+    "8.6 km",
+    "0.8 km",
+    "86 km"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "s09",
+   "theme": "s",
+   "more": "history.html#hy-fair",
+   "q": "¿De dónde eran los espectáculos de la Urban Fair ’91?",
+   "o": [
+    "Las Vegas",
+    "París",
+    "Shanghái"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "s10",
+   "theme": "s",
+   "more": "history.html#hy-cochin",
+   "q": "¿En qué año se mudó a Okusa la granja de la prefectura, con el “regreso a casa” del Nagoya Cochin?",
+   "o": [
+    "@y2023",
+    "@y1983",
+    "@y2003"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "t01",
+   "theme": "t",
+   "more": "history.html#hy-turtle",
+   "q": "¿Cuántos tipos de tortuga se han visto en el río Oyama?",
+   "o": [
+    "4",
+    "1",
+    "12"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "t02",
+   "theme": "t",
+   "more": "history.html#hy-squirrel",
+   "q": "¿A qué se parece una piña de pino roída por una ardilla?",
+   "o": [
+    "A un camarón empanizado",
+    "A una dona",
+    "A una bola de arroz"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "t03",
+   "theme": "t",
+   "more": "history.html#hy-kofun",
+   "q": "¿Cuál es la montaña más alta de Komaki?",
+   "o": [
+    "Monte Tenkawa",
+    "Monte Komaki",
+    "Monte Hakusan"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "t04",
+   "theme": "t",
+   "more": "history.html#hy-kofun",
+   "q": "¿Dónde está el túmulo Kitashin’ike, bien conservado?",
+   "o": [
+    "Fureai-no-Mori",
+    "Parque Central de Tokadai",
+    "Estadio de béisbol"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "t05",
+   "theme": "t",
+   "more": "history.html#hy-kama",
+   "q": "¿Qué se trasladó y conserva en el Parque Central de Tokadai?",
+   "o": [
+    "Un horno de la época Heian",
+    "Una puerta de castillo",
+    "Una locomotora de vapor"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "t06",
+   "theme": "t",
+   "more": "history.html#hy-takane",
+   "q": "El sitio de Takane es patrimonio histórico de la prefectura. ¿Qué era?",
+   "o": [
+    "No se sabe",
+    "Un castillo",
+    "Un puerto"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "t07",
+   "theme": "t",
+   "more": "history.html#hy-butterfly",
+   "q": "¿Qué mariposa viajera visita Shiki-no-Mori en otoño?",
+   "o": [
+    "Asagimadara",
+    "Mariposa de la col",
+    "Mariposa azul"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "t08",
+   "theme": "t",
+   "more": "history.html#hy-kama",
+   "q": "¿Cuántos hornos se excavaron dentro de Tokadai New Town?",
+   "o": [
+    "27",
+    "2",
+    "270"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "t09",
+   "theme": "t",
+   "more": "history.html#hy-dig",
+   "q": "¿En qué año empezó la gran excavación de las ruinas de Oyama?",
+   "o": [
+    "@y1975",
+    "@y1928",
+    "@y2005"
+   ],
+   "lv": "hard"
+  },
+  {
+   "id": "t10",
+   "theme": "t",
+   "more": "history.html#hy-cochin",
+   "q": "¿Qué gallina nacida en Komaki vive en el pequeño zoológico de Shiki-no-Mori?",
+   "o": [
+    "Nagoya Cochin",
+    "Chabo",
+    "Sedosa"
+   ],
+   "lv": "easy"
+  },
+  {
+   "id": "u01",
+   "theme": "u",
+   "more": null,
+   "q": "Según el lema de Smile Farm Tokadai, ¿con qué comparte origen la medicina?",
+   "o": [
+    "Con la comida",
+    "Con la música",
+    "Con los viajes"
+   ],
+   "src": "スマイルファーム桃花台 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "u02",
+   "theme": "u",
+   "more": null,
+   "q": "¿Qué entidad está detrás de Smile Farm Tokadai?",
+   "o": [
+    "Una corporación médica",
+    "Una ferroviaria",
+    "Una universidad"
+   ],
+   "src": "スマイルファーム桃花台 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "u03",
+   "theme": "u",
+   "more": null,
+   "q": "¿En qué zona está Smile Farm Tokadai?",
+   "o": [
+    "Shinooka",
+    "Kamisue",
+    "Oyama"
+   ],
+   "src": "スマイルファーム桃花台 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "u04",
+   "theme": "u",
+   "more": null,
+   "q": "¿En qué zona está Tokadai Smile Clinic?",
+   "o": [
+    "Shiroyama",
+    "Hayashi",
+    "Okusa"
+   ],
+   "src": "桃花台スマイルクリニック 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "u05",
+   "theme": "u",
+   "more": null,
+   "q": "¿En qué año se mudó a Tokadai la corporación de Smile Clinic?",
+   "o": [
+    "@y2015",
+    "@y1985",
+    "@y1995"
+   ],
+   "src": "小牧商工会議所「きらっと」2025年8月号",
+   "lv": "hard"
+  },
+  {
+   "id": "u06",
+   "theme": "u",
+   "more": null,
+   "q": "¿En qué zona está la Clínica Ochiai?",
+   "o": [
+    "Kamisue",
+    "Okusa",
+    "Hayashi"
+   ],
+   "src": "落合医院 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "u07",
+   "theme": "u",
+   "more": null,
+   "q": "¿En qué zona está la clínica Arai Naika?",
+   "o": [
+    "Hikarigaoka",
+    "Kamisue",
+    "Okusa"
+   ],
+   "src": "新井内科クリニック 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "u08",
+   "theme": "u",
+   "more": null,
+   "q": "¿En qué zona está la clínica de otorrino Takano?",
+   "o": [
+    "Koga",
+    "Hayashi",
+    "Noguchi"
+   ],
+   "src": "小牧市医師会",
+   "lv": "hard"
+  },
+  {
+   "id": "u09",
+   "theme": "u",
+   "more": null,
+   "q": "¿En qué año abrió la clínica dental Shiroyama?",
+   "o": [
+    "@y1996",
+    "@y1976",
+    "@y2016"
+   ],
+   "src": "城山歯科医院 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "u10",
+   "theme": "u",
+   "more": null,
+   "q": "¿En qué año abrió la clínica Arai Naika?",
+   "o": [
+    "@y1990",
+    "@y1960",
+    "@y2020"
+   ],
+   "src": "新井内科クリニック 公式サイト",
    "lv": "hard"
   }
  ]

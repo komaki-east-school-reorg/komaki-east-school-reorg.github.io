@@ -84,6 +84,7 @@
   "grade_ics_fail": "Takvim dışa aktarılamadı",
   "group_east": "Doğu Grubu",
   "group_west": "Batı Grubu",
+  "hy_h": "Doğunun Kayıtlarını Okumak",
   "ics_add": "📅 Takvime ekle",
   "ics_tbd": " (tarih belli değil, {p})",
   "ics_tbd_desc": "Tarih henüz açıklanmadı. Açıklanan dönem ({p}) olarak kaydedildi. Tarih belli olunca bu etkinliği güncelleyin.",
