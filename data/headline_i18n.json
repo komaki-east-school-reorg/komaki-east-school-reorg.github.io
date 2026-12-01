@@ -27,6 +27,19 @@
       "tr": "Shinooka bölgesinde okul yeniden yapılandırması",
       "my": "Shinooka ခရိုင်ရှိ ကျောင်းပြန်လည်ဖွဲ့စည်းမှု"
     },
+    "市民スポーツ大会（団体戦） 卓球部": {
+      "en": "Citizens' Sports Tournament (team event): Table Tennis Club",
+      "pt": "Torneio Esportivo dos Cidadãos (por equipes): Clube de Tênis de Mesa",
+      "vi": "Đại hội thể thao thị dân (thi đấu đồng đội): Câu lạc bộ bóng bàn",
+      "tl": "Citizens' Sports Tournament (team event): Table Tennis Club",
+      "es": "Torneo Deportivo Ciudadano (por equipos): Club de Tenis de Mesa",
+      "zh": "市民体育大会（团体赛）乒乓球部",
+      "id": "Turnamen Olahraga Warga (pertandingan beregu): Klub Tenis Meja",
+      "ko": "시민 스포츠 대회(단체전) 탁구부",
+      "ne": "नागरिक खेलकुद प्रतियोगिता (टोली प्रतियोगिता): टेबल टेनिस क्लब",
+      "tr": "Vatandaş Spor Turnuvası (takım müsabakası): Masa Tenisi Kulübü",
+      "my": "နိုင်ငံသားအားကစားပြိုင်ပွဲ (အသင်းလိုက်) - စားပွဲတင်တင်းနစ်ကလပ်"
+    },
     "あおぞら市場にて謎解き": {
       "en": "Puzzle-solving game at the Aozora Market",
       "pt": "Jogo de enigmas no Mercado Aozora",
@@ -53,18 +66,135 @@
       "tr": "İnsan Hakları Dersi",
       "my": "လူ့အခွင့်အရေး သင်ခန်းစာ"
     },
-    "【職業人体験】": {
-      "en": "[Career Experience]",
-      "pt": "[Experiência profissional]",
-      "vi": "[Trải nghiệm nghề nghiệp]",
-      "tl": "[Karanasan sa trabaho]",
-      "es": "[Experiencia laboral]",
-      "zh": "【职业体验】",
-      "id": "[Pengalaman bekerja]",
-      "ko": "[직업 체험]",
-      "ne": "[पेसा अनुभव]",
-      "tr": "[Meslek Deneyimi]",
-      "my": "[အလုပ်အကိုင် အတွေ့အကြုံ]"
+    "5年 算数 平均": {
+      "en": "5th grade math: averages",
+      "pt": "5º ano, matemática: média",
+      "vi": "Lớp 5, Toán: số trung bình",
+      "tl": "Grade 5, Math: average",
+      "es": "5.º grado, matemáticas: promedio",
+      "zh": "5年级 数学：平均数",
+      "id": "Kelas 5, Matematika: rata-rata",
+      "ko": "5학년 산수: 평균",
+      "ne": "कक्षा 5 गणित: औसत",
+      "tr": "5. sınıf matematik: ortalama",
+      "my": "အတန်း 5 သင်္ချာ - ပျမ်းမျှ"
+    },
+    "5年生 体育": {
+      "en": "5th grade P.E.",
+      "pt": "5º ano, educação física",
+      "vi": "Lớp 5, Thể dục",
+      "tl": "Grade 5, P.E.",
+      "es": "5.º grado, educación física",
+      "zh": "5年级 体育",
+      "id": "Kelas 5, Pendidikan Jasmani",
+      "ko": "5학년 체육",
+      "ne": "कक्षा 5 शारीरिक शिक्षा",
+      "tr": "5. sınıf beden eğitimi",
+      "my": "အတန်း 5 ကာယပညာ"
+    },
+    "修学旅行から帰ってきました": {
+      "en": "Back from the school trip",
+      "pt": "De volta da viagem escolar",
+      "vi": "Đã trở về từ chuyến tham quan học tập",
+      "tl": "Nakabalik na mula sa school trip",
+      "es": "De regreso del viaje escolar",
+      "zh": "修学旅行归来",
+      "id": "Kembali dari study tour",
+      "ko": "수학여행에서 돌아왔습니다",
+      "ne": "विद्यालयको शैक्षिक भ्रमणबाट फर्कियौं",
+      "tr": "Okul gezisinden döndük",
+      "my": "ကျောင်းလေ့လာရေးခရီးမှ ပြန်ရောက်ပါပြီ"
+    },
+    "美ら海水族館の方とのインタビュー学習": {
+      "en": "Interview lesson with staff of the Churaumi Aquarium",
+      "pt": "Aula de entrevista com funcionários do Aquário Churaumi",
+      "vi": "Bài học phỏng vấn nhân viên Thủy cung Churaumi",
+      "tl": "Interview lesson kasama ang staff ng Churaumi Aquarium",
+      "es": "Clase de entrevista con personal del Acuario Churaumi",
+      "zh": "采访美丽海水族馆工作人员的学习活动",
+      "id": "Pembelajaran wawancara dengan staf Akuarium Churaumi",
+      "ko": "추라우미 수족관 직원과의 인터뷰 학습",
+      "ne": "चुराउमी एक्वेरियमका कर्मचारीसँग अन्तर्वार्ता सिकाइ",
+      "tr": "Churaumi Akvaryumu çalışanıyla röportaj dersi",
+      "my": "Churaumi ရေအောက်သတ္တဝါပြတိုက်မှ ဝန်ထမ်းနှင့် အင်တာဗျူးသင်ခန်းစာ"
+    },
+    "11/30 今日の給食": {
+      "en": "11/30 Today's school lunch",
+      "pt": "30/11 Merenda de hoje",
+      "vi": "30/11 Bữa ăn trưa hôm nay",
+      "tl": "11/30 Tanghalian sa paaralan ngayon",
+      "es": "30/11 Almuerzo escolar de hoy",
+      "zh": "11/30 今天的午餐",
+      "id": "30/11 Makan siang sekolah hari ini",
+      "ko": "11/30 오늘의 급식",
+      "ne": "11/30 आजको विद्यालय खाजा",
+      "tr": "30/11 Bugünün okul yemeği",
+      "my": "11/30 ယနေ့ကျောင်းနေ့လည်စာ"
+    },
+    "11/30 理科：物のとけ方（５年生）": {
+      "en": "11/30 Science: how things dissolve (5th grade)",
+      "pt": "30/11 Ciências: como as substâncias se dissolvem (5º ano)",
+      "vi": "30/11 Khoa học: sự hòa tan của các chất (lớp 5)",
+      "tl": "11/30 Science: kung paano natutunaw ang mga bagay (Grade 5)",
+      "es": "30/11 Ciencias: cómo se disuelven las cosas (5.º grado)",
+      "zh": "11/30 理科：物质的溶解（5年级）",
+      "id": "30/11 IPA: cara benda larut (kelas 5)",
+      "ko": "11/30 과학: 물질이 녹는 방법(5학년)",
+      "ne": "11/30 विज्ञान: वस्तु घुल्ने तरिका (कक्षा 5)",
+      "tr": "30/11 Fen: maddelerin çözünmesi (5. sınıf)",
+      "my": "11/30 သိပ္ပံ - အရာဝတ္ထုများ ပျော်ဝင်ပုံ (အတန်း 5)"
+    },
+    "2年生：お話の作者になろう": {
+      "en": "2nd grade: Let's become story authors",
+      "pt": "2º ano: vamos ser autores de histórias",
+      "vi": "Lớp 2: Cùng làm tác giả của câu chuyện",
+      "tl": "Grade 2: Maging may-akda ng kuwento",
+      "es": "2.º grado: seamos autores de cuentos",
+      "zh": "2年级：来当故事的作者吧",
+      "id": "Kelas 2: Mari menjadi pengarang cerita",
+      "ko": "2학년: 이야기 작가가 되어 보자",
+      "ne": "कक्षा 2: कथाका लेखक बनौं",
+      "tr": "2. sınıf: Hikâye yazarı olalım",
+      "my": "အတန်း 2 - ပုံပြင်ရေးသူ ဖြစ်ကြစို့"
+    },
+    "３年生：漢字の意味": {
+      "en": "3rd grade: the meaning of kanji",
+      "pt": "3º ano: o significado dos kanji",
+      "vi": "Lớp 3: ý nghĩa của chữ Hán (kanji)",
+      "tl": "Grade 3: ang kahulugan ng kanji",
+      "es": "3.º grado: el significado de los kanji",
+      "zh": "3年级：汉字的意思",
+      "id": "Kelas 3: arti kanji",
+      "ko": "3학년: 한자의 뜻",
+      "ne": "कक्षा 3: कान्जीको अर्थ",
+      "tr": "3. sınıf: kanji'nin anlamı",
+      "my": "အတန်း 3 - ခန်ဂျီ၏ အဓိပ္ပာယ်"
+    },
+    "国語：秋の夕": {
+      "en": "Japanese: Autumn evening",
+      "pt": "Língua japonesa: entardecer de outono",
+      "vi": "Quốc ngữ (tiếng Nhật): Chiều thu",
+      "tl": "Japanese language: Gabi ng taglagas",
+      "es": "Lengua japonesa: atardecer de otoño",
+      "zh": "国语：秋天的傍晚",
+      "id": "Bahasa Jepang: Senja musim gugur",
+      "ko": "국어: 가을 저녁",
+      "ne": "जापानी भाषा: शरद ऋतुको साँझ",
+      "tr": "Japonca dersi: Sonbahar akşamı",
+      "my": "ဂျပန်စာ - ဆောင်းဦးညနေ"
+    },
+    "２年生 生活科 もっとなかよし町たんけん ～城山郵便局＆パンベルチーム～": {
+      "en": "2nd grade Life Studies, Town Exploration to Make Friends: Shiroyama Post Office & Team Pan Belle",
+      "pt": "2º ano, Estudos da Vida, exploração do bairro: Correio de Shiroyama e equipe Pan Belle",
+      "vi": "Lớp 2, môn Đời sống, khám phá phố phường: Bưu điện Shiroyama & nhóm Pan Belle",
+      "tl": "Grade 2 Life Studies, paggalugad sa bayan: Shiroyama Post Office at Team Pan Belle",
+      "es": "2.º grado, Estudio de la vida: exploración del barrio, Correo de Shiroyama y equipo Pan Belle",
+      "zh": "2年级 生活课 更加亲近的街区探访 ～城山邮局＆Pan Belle小组～",
+      "id": "Kelas 2 Studi Kehidupan, menjelajahi kota: Kantor Pos Shiroyama & tim Pan Belle",
+      "ko": "2학년 생활과 더 친해지는 마을 탐험 ~시로야마 우체국 & 팡 벨 팀~",
+      "ne": "कक्षा 2 जीवन अध्ययन, सहर अन्वेषण: सिरोयामा हुलाक कार्यालय र प्यान बेल टोली",
+      "tr": "2. sınıf Hayat Bilgisi, kasaba keşfi: Shiroyama Postanesi ve Pan Belle ekibi",
+      "my": "အတန်း 2 ဘဝလေ့လာရေး မြို့လည်လေ့လာခရီး - Shiroyama စာတိုက်နှင့် Pan Belle အဖွဲ့"
     },
     "ブロック交流会": {
       "en": "Block exchange meeting",
@@ -92,18 +222,18 @@
       "tr": "4. sınıf fen bilimleri: Havayı ısıtalım",
       "my": "ဆင့် 4 သိပ္ပံ - လေကို အပူပေးကြည့်ကြစို့"
     },
-    "４年生 学校公開日「環境学習会」": {
-      "en": "4th Grade Open School Day: Environmental Learning Session",
-      "pt": "4º ano, dia de escola aberta: encontro de aprendizado sobre meio ambiente",
-      "vi": "Lớp 4, ngày mở cửa trường: buổi học về môi trường",
-      "tl": "Grade 4, Araw ng Open School: Sesyon sa Pag-aaral tungkol sa Kapaligiran",
-      "es": "4.º grado, jornada de puertas abiertas: sesión de aprendizaje ambiental",
-      "zh": "四年级 学校开放日“环境学习会”",
-      "id": "Kelas 4, Hari Sekolah Terbuka: Sesi Belajar Lingkungan",
-      "ko": "4학년 학교 공개의 날 '환경 학습회'",
-      "ne": "कक्षा 4 विद्यालय खुला दिन: वातावरण सिकाइ सत्र",
-      "tr": "4. Sınıf Okul Açık Gün: Çevre Öğrenme Oturumu",
-      "my": "၄ တန်းအတန်း ကျောင်းဖွင့်ပွဲနေ့ - ပတ်ဝန်းကျင်လေ့လာရေးအစီအစဉ်"
+    "二年生：「もっとなかよしまちたんけん」で小牧市消防署東支署へ": {
+      "en": "2nd grade: Visiting the Komaki City Fire Department East Branch on the town exploration",
+      "pt": "2º ano: visita ao Posto Leste do Corpo de Bombeiros de Komaki na exploração do bairro",
+      "vi": "Lớp 2: Đến Chi nhánh Đông của Sở Cứu hỏa thành phố Komaki trong buổi khám phá phố phường",
+      "tl": "Grade 2: Pagbisita sa East Branch ng Komaki City Fire Department sa paggalugad ng bayan",
+      "es": "2.º grado: visita a la subestación Este de bomberos de Komaki durante la exploración del barrio",
+      "zh": "2年级：在“更加亲近的街区探访”中前往小牧市消防署东支署",
+      "id": "Kelas 2: Mengunjungi Cabang Timur Dinas Pemadam Kebakaran Kota Komaki dalam penjelajahan kota",
+      "ko": "2학년: '더 친해지는 마을 탐험'으로 고마키시 소방서 동지서 방문",
+      "ne": "कक्षा 2: सहर अन्वेषणमा कोमाकी नगर दमकल कार्यालयको पूर्वी शाखामा भ्रमण",
+      "tr": "2. sınıf: Kasaba keşfinde Komaki Şehri İtfaiye Doğu Şubesi'ne ziyaret",
+      "my": "အတန်း 2 - မြို့လည်လေ့လာခရီးတွင် Komaki မြို့မီးသတ်ဌာနခွဲ အရှေ့ဘက်သို့ သွားရောက်ခြင်း"
     },
     "30日 ～ゼロ０の日～": {
       "en": "The 30th: Zero Day",
@@ -130,97 +260,6 @@
       "ne": "स्कूल बस चढ्ने कार्यक्रम",
       "tr": "Okul servisine biniş etkinliği",
       "my": "ကျောင်းကားစီးနင်းခြင်း အစီအစဉ်"
-    },
-    "花の苗を植えました！": {
-      "en": "Flower seedlings planted!",
-      "pt": "Mudas de flores plantadas!",
-      "vi": "Đã trồng cây hoa con!",
-      "tl": "Naitanim na ang mga punla ng bulaklak!",
-      "es": "¡Se plantaron plántulas de flores!",
-      "zh": "花苗种好啦！",
-      "id": "Bibit bunga sudah ditanam!",
-      "ko": "꽃모종을 심었습니다!",
-      "ne": "फूलका बिरुवा रोपियो!",
-      "tr": "Çiçek fideleri dikildi!",
-      "my": "ပန်းပင်ပျိုးပင်များ စိုက်ပြီးပါပြီ!"
-    },
-    "【修学旅行】金閣寺見学": {
-      "en": "[School trip] Visiting Kinkaku-ji",
-      "pt": "[Viagem escolar] Visita ao Kinkaku-ji",
-      "vi": "[Chuyến tham quan học tập] Tham quan chùa Kinkaku-ji",
-      "tl": "[Field trip] Pagbisita sa Kinkaku-ji",
-      "es": "[Viaje escolar] Visita al Kinkaku-ji",
-      "zh": "【修学旅行】参观金阁寺",
-      "id": "[Study tour] Mengunjungi Kinkaku-ji",
-      "ko": "[수학여행] 킨카쿠지 견학",
-      "ne": "[शैक्षिक भ्रमण] किन्काकुजी भ्रमण",
-      "tr": "[Okul gezisi] Kinkaku-ji ziyareti",
-      "my": "[ကျောင်းလေ့လာရေးခရီး] Kinkaku-ji ဘုရားကို လေ့လာခြင်း"
-    },
-    "【修学旅行】金閣寺に到着": {
-      "en": "[School trip] Arrived at Kinkaku-ji",
-      "pt": "[Viagem escolar] Chegada ao Kinkaku-ji",
-      "vi": "[Chuyến tham quan học tập] Đã đến chùa Kinkaku-ji",
-      "tl": "[Field trip] Nakarating na sa Kinkaku-ji",
-      "es": "[Viaje escolar] Llegada al Kinkaku-ji",
-      "zh": "【修学旅行】抵达金阁寺",
-      "id": "[Study tour] Tiba di Kinkaku-ji",
-      "ko": "[수학여행] 킨카쿠지 도착",
-      "ne": "[शैक्षिक भ्रमण] किन्काकुजी पुगियो",
-      "tr": "[Okul gezisi] Kinkaku-ji'ye varıldı",
-      "my": "[ကျောင်းလေ့လာရေးခရီး] Kinkaku-ji ဘုရားသို့ ရောက်ရှိ"
-    },
-    "【修学旅行】多賀SA": {
-      "en": "[School trip] Taga Service Area",
-      "pt": "[Viagem escolar] Área de serviço de Taga",
-      "vi": "[Chuyến tham quan học tập] Trạm dừng chân Taga",
-      "tl": "[Field trip] Taga Service Area",
-      "es": "[Viaje escolar] Área de servicio de Taga",
-      "zh": "【修学旅行】多贺服务区",
-      "id": "[Study tour] Area istirahat Taga",
-      "ko": "[수학여행] 타가 휴게소",
-      "ne": "[शैक्षिक भ्रमण] तागा सेवा क्षेत्र",
-      "tr": "[Okul gezisi] Taga dinlenme tesisi",
-      "my": "[ကျောင်းလေ့လာရေးခရီး] Taga ဝန်ဆောင်မှုနေရာ"
-    },
-    "11/29 スクールバス体験乗車会": {
-      "en": "11/29 School Bus Trial Ride Event",
-      "pt": "29/11 Evento de experiência de viagem no ônibus escolar",
-      "vi": "29/11 Buổi trải nghiệm đi xe buýt trường học",
-      "tl": "11/29 Pagsubok na Sakay sa School Bus",
-      "es": "29/11 Evento de viaje de prueba en el bus escolar",
-      "zh": "11/29 校车试乘体验会",
-      "id": "29/11 Acara Uji Coba Naik Bus Sekolah",
-      "ko": "11/29 스쿨버스 체험 승차회",
-      "ne": "11/29 स्कुल बस परीक्षण सवारी कार्यक्रम",
-      "tr": "29/11 Okul Servisi Deneme Yolculuğu Etkinliği",
-      "my": "11/29 ကျောင်းကားစမ်းစီးခြင်း အစီအစဉ်"
-    },
-    "11/27 今日の給食": {
-      "en": "11/27 Today's School Lunch",
-      "pt": "27/11 Merenda escolar de hoje",
-      "vi": "27/11 Bữa ăn trưa ở trường hôm nay",
-      "tl": "11/27 Tanghalian sa Paaralan Ngayon",
-      "es": "27/11 El almuerzo escolar de hoy",
-      "zh": "11/27 今日午餐",
-      "id": "27/11 Makan Siang Sekolah Hari Ini",
-      "ko": "11/27 오늘의 급식",
-      "ne": "11/27 आजको विद्यालय खाजा",
-      "tr": "27/11 Bugünkü Okul Yemeği",
-      "my": "11/27 ဒီနေ့ကျောင်းနေ့လယ်စာ"
-    },
-    "４年生 楽しかったね☆": {
-      "en": "4th Grade: We Had Fun! ☆",
-      "pt": "4º ano: Foi divertido! ☆",
-      "vi": "Lớp 4: Thật vui nhé! ☆",
-      "tl": "Grade 4: Nag-enjoy tayo! ☆",
-      "es": "4.º grado: ¡Nos divertimos! ☆",
-      "zh": "四年级 玩得真开心☆",
-      "id": "Kelas 4: Seru sekali! ☆",
-      "ko": "4학년 즐거웠어요☆",
-      "ne": "४ कक्षा: रमाइलो भयो! ☆",
-      "tr": "4. Sınıf: Çok eğlendik! ☆",
-      "my": "တတိယတန်း ၄ တန်း - ပျော်စရာကောင်းခဲ့တယ်နော် ☆"
     },
     "雨の日の「ありがとう」": {
       "en": "“Thank You” on a Rainy Day",
@@ -300,45 +339,6 @@
       "tr": "3. sınıf mülakat çalışması",
       "my": "တတိယတန်း အင်တာဗျူးလေ့ကျင့်ခန်း"
     },
-    "国語：たぬきの糸ぐるま": {
-      "en": "Japanese Language: The Raccoon Dog's Spinning Wheel",
-      "pt": "Língua japonesa: A roca do tanuki",
-      "vi": "Quốc ngữ: Chiếc guồng quay sợi của chú lửng",
-      "tl": "Wikang Hapon: Ang Gulong ng Sinulid ng Tanuki",
-      "es": "Lengua japonesa: La rueca del tanuki",
-      "zh": "语文：狸猫的纺车",
-      "id": "Bahasa Jepang: Roda Pintal Sang Tanuki",
-      "ko": "국어: 너구리의 실감개",
-      "ne": "जापानी भाषा: तानुकीको धागो काट्ने चक्का",
-      "tr": "Japonca: Tanuki'nin İplik Çıkrığı",
-      "my": "ဂျပန်စာ: တာနူကီ၏ ချည်ငင်ဘီး"
-    },
-    "アミーゴ給食": {
-      "en": "Amigo school lunch",
-      "pt": "Merenda Amigo",
-      "vi": "Bữa trưa Amigo",
-      "tl": "Amigo school lunch",
-      "es": "Almuerzo escolar Amigo",
-      "zh": "阿米哥午餐",
-      "id": "Makan siang sekolah Amigo",
-      "ko": "아미고 급식",
-      "ne": "अमिगो विद्यालय खाना",
-      "tr": "Amigo okul yemeği",
-      "my": "Amigo ကျောင်းနေ့လည်စာ"
-    },
-    "花壇に花を植えました": {
-      "en": "We planted flowers in the flowerbed",
-      "pt": "Plantamos flores no canteiro",
-      "vi": "Chúng em đã trồng hoa vào bồn hoa",
-      "tl": "Nagtanim kami ng mga bulaklak sa flowerbed",
-      "es": "Plantamos flores en el parterre",
-      "zh": "在花坛里种上了花",
-      "id": "Kami menanam bunga di petak bunga",
-      "ko": "화단에 꽃을 심었습니다",
-      "ne": "फूलबारीमा फूल रोपियो",
-      "tr": "Çiçek tarhına çiçek diktik",
-      "my": "ပန်းခြံခင်းတွင် ပန်းများ စိုက်ခဲ့ကြသည်"
-    },
     "篠岡学区地域協議会 もちつき大会": {
       "en": "Shinooka District Community Council: Rice Cake Pounding Event",
       "pt": "Conselho Comunitário do Distrito de Shinooka: Evento de Preparo de Mochi",
@@ -390,6 +390,19 @@
       "ne": "सुए प्राथमिक विद्यालय",
       "tr": "Sue İlkokulu",
       "my": "Sue မူလတန်းကျောင်း"
+    },
+    "大にこにこ祭り 初開催！！！": {
+      "en": "First-ever Big Niko-Niko Festival!!!",
+      "pt": "Primeiro Grande Festival Niko-Niko!!!",
+      "vi": "Lần đầu tổ chức Lễ hội Đại Niko-Niko!!!",
+      "tl": "Unang Big Niko-Niko Festival!!!",
+      "es": "¡¡¡Primer Gran Festival Niko-Niko!!!",
+      "zh": "大笑嘻嘻节 首次举办！！！",
+      "id": "Festival Besar Niko-Niko pertama kali digelar!!!",
+      "ko": "대니코니코 축제 첫 개최!!!",
+      "ne": "ठूलो निको-निको उत्सव पहिलो पटक आयोजना!!!",
+      "tr": "Büyük Niko-Niko Şenliği ilk kez düzenleniyor!!!",
+      "my": "Niko-Niko ပွဲတော်ကြီး ပထမဆုံးအကြိမ် ကျင်းပခြင်း!!!"
     },
     "東部振興構想中間見直し(案)に関するパブリックコメント": {
       "en": "Public Comment on the Interim Review (Draft) of the Eastern District Development Vision",
@@ -533,19 +546,6 @@
       "ne": "पूर्वी क्षेत्र परीक्षण गतिविधि सहयोग",
       "tr": "Doğu bölgesi deneme etkinliklerine destek",
       "my": "အရှေ့ပိုင်းဒေသ စမ်းသပ်လုပ်ဆောင်ချက် အထောက်အပံ့"
-    },
-    "まちの編集室": {
-      "en": "Town Editing Room",
-      "pt": "Sala de edição da cidade",
-      "vi": "Phòng biên tập của thị trấn",
-      "tl": "Silid-patnugutan ng bayan",
-      "es": "Sala de edición del pueblo",
-      "zh": "城镇编辑室",
-      "id": "Ruang penyuntingan kota",
-      "ko": "마을 편집실",
-      "ne": "सहरको सम्पादन कक्ष",
-      "tr": "Kentin editörlük odası",
-      "my": "မြို့၏ တည်းဖြတ်ခန်း"
     },
     "第11回桃花台音楽まつり": {
       "en": "11th Tokadai Music Festival",
@@ -729,6 +729,19 @@
       "tr": "Tokadai",
       "my": "Tokadai"
     },
+    "尾張都市計画桃花台地区計画の変更の公聴会に関する公告": {
+      "en": "Public notice on the public hearing for the amendment of the Owari City Planning Tokadai District Plan",
+      "pt": "Aviso público sobre a audiência pública para alteração do Plano Distrital de Tokadai, do Planejamento Urbano de Owari",
+      "vi": "Thông báo công khai về buổi điều trần công chúng về việc thay đổi Quy hoạch khu vực Tokadai thuộc quy hoạch đô thị Owari",
+      "tl": "Pampublikong abiso tungkol sa public hearing para sa pagbabago ng Tokadai District Plan ng Owari City Planning",
+      "es": "Aviso público sobre la audiencia pública para la modificación del Plan Distrital de Tokadai del Planeamiento Urbano de Owari",
+      "zh": "关于尾张都市计划桃花台地区计划变更公听会的公告",
+      "id": "Pengumuman tentang dengar pendapat publik atas perubahan Rencana Distrik Tokadai dalam Perencanaan Kota Owari",
+      "ko": "오와리 도시계획 도카다이 지구계획 변경 공청회에 관한 공고",
+      "ne": "ओवारी सहर योजना तोकादाइ क्षेत्र योजना परिवर्तनको सार्वजनिक सुनुवाइबारे सूचना",
+      "tr": "Owari Kent Planlaması Tokadai Bölge Planı değişikliği kamuoyu dinleme toplantısına ilişkin duyuru",
+      "my": "Owari မြို့ပြစီမံကိန်း Tokadai ဒေသစီမံကိန်း ပြင်ဆင်ခြင်းဆိုင်ရာ ပြည်သူ့ကြားနာပွဲ ကြေညာချက်"
+    },
     "令和8年度第2回小牧市都市計画審議会": {
       "en": "2nd Komaki City Urban Planning Council, Reiwa 8 (FY2026)",
       "pt": "2ª Reunião do Conselho de Planejamento Urbano da Cidade de Komaki, Reiwa 8 (ano fiscal de 2026)",
@@ -807,19 +820,6 @@
       "tr": "Okusa",
       "my": "Okusa"
     },
-    "地区計画とは": {
-      "en": "What is a district plan?",
-      "pt": "O que é um plano distrital?",
-      "vi": "Quy hoạch khu vực là gì?",
-      "tl": "Ano ang district plan?",
-      "es": "¿Qué es un plan de distrito?",
-      "zh": "什么是地区规划",
-      "id": "Apa itu rencana kawasan?",
-      "ko": "지구계획이란",
-      "ne": "क्षेत्र योजना भनेको के हो?",
-      "tr": "Bölge planı nedir?",
-      "my": "ဒေသစီမံကိန်း ဆိုသည်မှာ"
-    },
     "第2回北里地区の学校を考える会": {
       "en": "2nd meeting on the schools of the Kitazato district",
       "pt": "2º encontro sobre as escolas do distrito de Kitazato",
@@ -845,19 +845,6 @@
       "ne": "किताजातो क्षेत्रका विद्यालय सम्बन्धी पहिलो छलफल समूह बैठक",
       "tr": "Kitazato Bölgesi Okulları Düşünme Grubu 1. toplantısı",
       "my": "Kitazato ဒေသ ကျောင်းများအကြောင်း စဉ်းစားသောအဖွဲ့ ပထမအကြိမ်"
-    },
-    "高蔵寺ニュータウン地区における学校統合に向けた基本方針(中間案)に対する市民意見公募(パブリックコメント)の結果": {
-      "en": "Results of the public comment period on the interim draft of the basic policy for school consolidation in the Kozoji New Town district",
-      "pt": "Resultado da consulta pública sobre o rascunho intermediário da política básica de integração escolar na região de Kozoji New Town",
-      "vi": "Kết quả lấy ý kiến người dân về dự thảo trung gian của chính sách cơ bản sáp nhập trường học tại khu vực Kozoji New Town",
-      "tl": "Resulta ng public comment sa interim draft ng pangunahing patakaran sa pagsasama-sama ng mga paaralan sa Kozoji New Town district",
-      "es": "Resultados de la consulta pública sobre el borrador intermedio de la política básica para la integración escolar en la zona de Kozoji New Town",
-      "zh": "高藏寺新城地区学校合并基本方针（中期草案）公众意见征集结果",
-      "id": "Hasil permintaan masukan publik atas rancangan sementara kebijakan dasar penggabungan sekolah di kawasan Kozoji New Town",
-      "ko": "고조지 뉴타운 지구 학교 통합 기본 방침(중간안)에 대한 시민 의견 공모(퍼블릭 코멘트) 결과",
-      "ne": "कोजोजी न्यू टाउन क्षेत्रमा विद्यालय एकीकरणको आधारभूत नीति (मध्यावधि मस्यौदा) माथि सार्वजनिक सुझाव सङ्कलनको नतिजा",
-      "tr": "Kozoji New Town bölgesinde okul birleştirme temel politikası (ara taslak) hakkında kamuoyu görüşü toplama sonuçları",
-      "my": "Kozoji New Town ဒေသ ကျောင်းပေါင်းစည်းရေး အခြေခံမူဝါဒ (ကြားကာလ မူကြမ်း) အပေါ် ပြည်သူ့အကြံပြုချက် ရယူမှု ရလဒ်"
     },
     "高蔵寺ニュータウン地区における学校統合に向けた基本方針": {
       "en": "Basic Policy for School Consolidation in the Kozoji New Town Area",
@@ -897,6 +884,19 @@
       "ne": "साकाशिता माध्यमिक विद्यालय क्षेत्रमा विद्यालय निर्माणबारे छलफल बैठक",
       "tr": "Sakashita Ortaokulu bölgesinde okul oluşturma görüşme toplantısı",
       "my": "Sakashita အလယ်တန်းကျောင်းဒေသ ကျောင်းတည်ဆောက်ရေး ဆွေးနွေးပွဲ"
+    },
+    "藤山台中学校区": {
+      "en": "Fujiyamadai Junior High School district",
+      "pt": "Distrito escolar da escola secundária de Fujiyamadai",
+      "vi": "Khu vực trường trung học cơ sở Fujiyamadai",
+      "tl": "Distrito ng Fujiyamadai Junior High School",
+      "es": "Zona escolar de la secundaria Fujiyamadai",
+      "zh": "藤山台中学学区",
+      "id": "Zona sekolah SMP Fujiyamadai",
+      "ko": "후지야마다이 중학교 학구",
+      "ne": "फुजियामादाइ मिडिल स्कुल क्षेत्र",
+      "tr": "Fujiyamadai Ortaokulu bölgesi",
+      "my": "Fujiyamadai အလယ်တန်းကျောင်း ဒေသ"
     }
   }
 }
