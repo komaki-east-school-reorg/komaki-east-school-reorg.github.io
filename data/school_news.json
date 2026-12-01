@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30T03:39:23Z",
+  "fetched_at": "2026-12-01T11:08:03Z",
   "source": "各校公式ホームページ（小牧市立学校）",
   "max_items": 3,
   "schools": [
@@ -13,8 +13,13 @@
         "zh": "桃陵中学"
       },
       "url": "https://www.komaki-aic.ed.jp/toryo-j/",
-      "latest_date": "2026-11-30",
+      "latest_date": "2026-12-01",
       "items": [
+        {
+          "title": "市民スポーツ大会（団体戦） 卓球部",
+          "date": "2026-12-01",
+          "url": "https://www.komaki-aic.ed.jp/toryo_j/weblog/136744538?tm=20261201175704"
+        },
         {
           "title": "あおぞら市場にて謎解き",
           "date": "2026-11-30",
@@ -24,11 +29,93 @@
           "title": "人権教室",
           "date": "2026-11-27",
           "url": "https://www.komaki-aic.ed.jp/toryo_j/weblog/136727893?tm=20261127161838"
+        }
+      ]
+    },
+    {
+      "slug": "hikarigaoka-e",
+      "level": "elem",
+      "names": {
+        "ja": "光ヶ丘小学校",
+        "ja_kids": "ひかりがおか小学校",
+        "en": "Hikarigaoka Elem. School",
+        "zh": "光之丘小学"
+      },
+      "url": "https://www.komaki-aic.ed.jp/hikarigaoka-e/",
+      "latest_date": "2026-12-01",
+      "items": [
+        {
+          "title": "5年 算数 平均",
+          "date": "2026-12-01",
+          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_e/weblog/136742903?tm=20261201150835"
         },
         {
-          "title": "【職業人体験】",
-          "date": "2026-11-27",
-          "url": "https://www.komaki-aic.ed.jp/toryo_j/weblog/136727308?tm=20261127165948"
+          "title": "5年生 体育",
+          "date": "2026-12-01",
+          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_e/weblog/136742834?tm=20261201150231"
+        },
+        {
+          "title": "修学旅行から帰ってきました",
+          "date": "2026-12-01",
+          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_e/weblog/136744665?tm=20261201174642"
+        }
+      ]
+    },
+    {
+      "slug": "sue-e",
+      "level": "elem",
+      "names": {
+        "ja": "陶小学校",
+        "ja_kids": "すえ小学校",
+        "en": "Sue Elem. School",
+        "zh": "陶小学"
+      },
+      "url": "https://www.komaki-aic.ed.jp/sue-e/",
+      "latest_date": "2026-11-30",
+      "items": [
+        {
+          "title": "美ら海水族館の方とのインタビュー学習",
+          "date": "2026-11-30",
+          "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136736897?tm=20261130170632"
+        },
+        {
+          "title": "11/30 今日の給食",
+          "date": "2026-11-30",
+          "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136734882?tm=20261130140828"
+        },
+        {
+          "title": "11/30 理科：物のとけ方（５年生）",
+          "date": "2026-11-30",
+          "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136734257?tm=20261130125901"
+        }
+      ]
+    },
+    {
+      "slug": "shinooka-e",
+      "level": "elem",
+      "names": {
+        "ja": "篠岡小学校",
+        "ja_kids": "しのおか小学校",
+        "en": "Shinooka Elem. School",
+        "zh": "篠冈小学"
+      },
+      "url": "https://www.komaki-aic.ed.jp/shinooka-e/",
+      "latest_date": "2026-11-30",
+      "items": [
+        {
+          "title": "2年生：お話の作者になろう",
+          "date": "2026-11-30",
+          "url": "https://www.komaki-aic.ed.jp/shinooka_e2/weblog/136737200?tm=20261130173712"
+        },
+        {
+          "title": "３年生：漢字の意味",
+          "date": "2026-11-30",
+          "url": "https://www.komaki-aic.ed.jp/shinooka_e2/weblog/136737169?tm=20261130173308"
+        },
+        {
+          "title": "国語：秋の夕",
+          "date": "2026-11-30",
+          "url": "https://www.komaki-aic.ed.jp/shinooka_e2/weblog/136737131?tm=20261130172855"
         }
       ]
     },
@@ -45,6 +132,11 @@
       "latest_date": "2026-11-30",
       "items": [
         {
+          "title": "２年生 生活科 もっとなかよし町たんけん ～城山郵便局＆パンベルチーム～",
+          "date": "2026-11-30",
+          "url": "https://www.komaki-aic.ed.jp/ohshiro_e/weblog/136736002?tm=20261130155352"
+        },
+        {
           "title": "ブロック交流会",
           "date": "2026-11-30",
           "url": "https://www.komaki-aic.ed.jp/ohshiro_e/weblog/136728142?tm=20261127163932"
@@ -53,11 +145,6 @@
           "title": "４年生 理科 空気をあたためてみよう",
           "date": "2026-11-30",
           "url": "https://www.komaki-aic.ed.jp/ohshiro_e/weblog/136720751?tm=20261126170157"
-        },
-        {
-          "title": "４年生 学校公開日「環境学習会」",
-          "date": "2026-11-19",
-          "url": "https://www.komaki-aic.ed.jp/ohshiro_e/weblog/136576107?tm=20261118165407"
         }
       ]
     },
@@ -74,6 +161,11 @@
       "latest_date": "2026-11-30",
       "items": [
         {
+          "title": "二年生：「もっとなかよしまちたんけん」で小牧市消防署東支署へ",
+          "date": "2026-11-30",
+          "url": "https://www.komaki-aic.ed.jp/momogaoka_e/weblog/136735707?tm=20261130150858"
+        },
+        {
           "title": "30日 ～ゼロ０の日～",
           "date": "2026-11-30",
           "url": "https://www.komaki-aic.ed.jp/momogaoka_e/weblog/136731882?tm=20261130084309"
@@ -82,69 +174,6 @@
           "title": "スクールバス乗車会",
           "date": "2026-11-29",
           "url": "https://www.komaki-aic.ed.jp/momogaoka_e/weblog/136731290?tm=20261129123855"
-        },
-        {
-          "title": "花の苗を植えました！",
-          "date": "2026-11-20",
-          "url": "https://www.komaki-aic.ed.jp/momogaoka_e/weblog/136587992?tm=20261120113254"
-        }
-      ]
-    },
-    {
-      "slug": "hikarigaoka-e",
-      "level": "elem",
-      "names": {
-        "ja": "光ヶ丘小学校",
-        "ja_kids": "ひかりがおか小学校",
-        "en": "Hikarigaoka Elem. School",
-        "zh": "光之丘小学"
-      },
-      "url": "https://www.komaki-aic.ed.jp/hikarigaoka-e/",
-      "latest_date": "2026-11-30",
-      "items": [
-        {
-          "title": "【修学旅行】金閣寺見学",
-          "date": "2026-11-30",
-          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_e/weblog/136733234?tm=20261130113604"
-        },
-        {
-          "title": "【修学旅行】金閣寺に到着",
-          "date": "2026-11-30",
-          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_e/weblog/136732767?tm=20261130104025"
-        },
-        {
-          "title": "【修学旅行】多賀SA",
-          "date": "2026-11-30",
-          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_e/weblog/136731951?tm=20261130085640"
-        }
-      ]
-    },
-    {
-      "slug": "sue-e",
-      "level": "elem",
-      "names": {
-        "ja": "陶小学校",
-        "ja_kids": "すえ小学校",
-        "en": "Sue Elem. School",
-        "zh": "陶小学"
-      },
-      "url": "https://www.komaki-aic.ed.jp/sue-e/",
-      "latest_date": "2026-11-29",
-      "items": [
-        {
-          "title": "11/29 スクールバス体験乗車会",
-          "date": "2026-11-29",
-          "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136731189?tm=20261129110543"
-        },
-        {
-          "title": "11/27 今日の給食",
-          "date": "2026-11-29",
-          "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136725933?tm=20261127133754"
-        },
-        {
-          "title": "４年生 楽しかったね☆",
-          "date": "2026-11-27",
-          "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136724732?tm=20261127120124"
         }
       ]
     },
@@ -203,35 +232,6 @@
           "title": "３年生 面接練習",
           "date": "2026-11-25",
           "url": "https://www.komaki-aic.ed.jp/shinooka_j/weblog/136606675?tm=20261125150743"
-        }
-      ]
-    },
-    {
-      "slug": "shinooka-e",
-      "level": "elem",
-      "names": {
-        "ja": "篠岡小学校",
-        "ja_kids": "しのおか小学校",
-        "en": "Shinooka Elem. School",
-        "zh": "篠冈小学"
-      },
-      "url": "https://www.komaki-aic.ed.jp/shinooka-e/",
-      "latest_date": "2026-11-27",
-      "items": [
-        {
-          "title": "国語：たぬきの糸ぐるま",
-          "date": "2026-11-27",
-          "url": "https://www.komaki-aic.ed.jp/shinooka_e2/weblog/136729617?tm=20261127195746"
-        },
-        {
-          "title": "アミーゴ給食",
-          "date": "2026-11-25",
-          "url": "https://www.komaki-aic.ed.jp/shinooka_e2/weblog/136608403?tm=20261125174037"
-        },
-        {
-          "title": "花壇に花を植えました",
-          "date": "2026-11-25",
-          "url": "https://www.komaki-aic.ed.jp/shinooka_e2/weblog/136608282?tm=20261125173031"
         }
       ]
     }
