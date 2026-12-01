@@ -4,6 +4,13 @@
   "window_days": 60,
   "items": [
     {
+      "kind": "report",
+      "title": "大にこにこ祭り 初開催！！！",
+      "date": "2026-12-05",
+      "from": "大にこにこ祭り",
+      "url": "https://www.city.komaki.aichi.jp/admin/soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/purattofo-mu/trial/reiwa8nenndo/51853.html"
+    },
+    {
       "kind": "info",
       "title": "東部振興構想中間見直し(案)に関するパブリックコメント",
       "date": "2026-11-27",
@@ -79,13 +86,6 @@
       "date": "2026-10-08",
       "from": "東部地域トライアル活動",
       "url": "https://www.city.komaki.aichi.jp/admin/soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/purattofo-mu/trial/37823.html"
-    },
-    {
-      "kind": "info",
-      "title": "まちの編集室",
-      "date": "2026-10-08",
-      "from": "東部地域トライアル活動",
-      "url": "https://www.city.komaki.aichi.jp/admin/soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/purattofo-mu/trial/reiwa8nenndo/52649.html"
     },
     {
       "kind": "event",

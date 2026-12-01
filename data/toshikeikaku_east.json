@@ -1,11 +1,11 @@
 {
   "description": "都市計画課の掲載のうち東部地域に関係するもの（自動生成・手編集不可）。.github/scripts/build_toshikeikaku.py が data/official_pages/toshikeikaku-1-*.txt から組み立てる。更新日の新しい順に5件。url は見出しから張る元の公式ページ（official_links.py の範囲の HTML だけ）。events は東部に関係するページの決まった日程（スケジュールに自動で載る）。",
   "source_label": "小牧市 都市政策部 都市計画課",
-  "matched": 17,
+  "matched": 18,
   "items": [
     {
       "title": "尾張都市計画桃花台地区計画の変更に関する公聴会の開催",
-      "updated_at": "2026-11-20",
+      "updated_at": "2026-12-01",
       "kind": "hearing",
       "in_title": true,
       "hits": [
@@ -13,6 +13,17 @@
       ],
       "slug": "toshikeikaku-1-kouchoukai-49694",
       "url": "https://www.city.komaki.aichi.jp/admin/soshiki/toshiseisakubu/toshikeikaku/1/kouchoukai/49694.html"
+    },
+    {
+      "title": "尾張都市計画桃花台地区計画の変更の公聴会に関する公告",
+      "updated_at": "2026-12-01",
+      "kind": "notice",
+      "in_title": true,
+      "hits": [
+        "桃花台"
+      ],
+      "slug": "toshikeikaku-1-denshikokuji-53166",
+      "url": "https://www.city.komaki.aichi.jp/admin/soshiki/toshiseisakubu/toshikeikaku/1/denshikokuji/53166.html"
     },
     {
       "title": "令和8年度第2回小牧市都市計画審議会",
@@ -47,19 +58,6 @@
       ],
       "slug": "toshikeikaku-1-2_1-tochiriyou-1-51943",
       "url": "https://www.city.komaki.aichi.jp/admin/soshiki/toshiseisakubu/toshikeikaku/1/2_1/tochiriyou/1/51943.html"
-    },
-    {
-      "title": "地区計画とは",
-      "updated_at": "2026-07-01",
-      "kind": "landuse",
-      "in_title": false,
-      "hits": [
-        "桃花台",
-        "大草",
-        "池之内"
-      ],
-      "slug": "toshikeikaku-1-2_1-tochiriyou-1-5945",
-      "url": "https://www.city.komaki.aichi.jp/admin/soshiki/toshiseisakubu/toshikeikaku/1/2_1/tochiriyou/1/5945.html"
     }
   ],
   "events": [
