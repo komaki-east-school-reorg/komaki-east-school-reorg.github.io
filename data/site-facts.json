@@ -284,11 +284,9 @@
       "targets": []
     },
     {
-      "slug_prefix": "admin-shisei-shisei-2-R8zyoukyou-index",
-      "topic": "市のパブリックコメント実施状況（令和8年度・広報広聴課・監視のみ）。「東部振興構想中間見直し（案）」の意見募集が載ったら、期間を確かめて予定に足す：data/events.json はキー＝最終日・\"start\"＝初日・12言語ラベル、schedule.html は .event-item（data-start＝初日、data-event-date＝最終日、sched_date<N>/sched_desc<N> を13辞書に）、status_digest の件数、community.html#tobu-kousou の囲み（comm_kz_pc_*）。東部振興構想以外の案件は学校再編に関係しなければ何もしない",
+      "slug_prefix": "admin-shisei-shisei-2-",
+      "topic": "市のパブリックコメント（広報広聴課・監視のみ。2026-12-02 から配下全体）。東部・市全体の計画・教育・子どもに関わる案件は build_pubcom.py が data/pubcom.json に自動で反映し、council.html#pubcom・スケジュール・カレンダー・トップの帯・更新履歴に自動で載るので、events.json や schedule.html に手で書かない。東部振興構想の案件の結果が公示されたら community.html#tobu-kousou の囲み（comm_kz_pc_*）を事実の書き方に直す",
       "targets": [
-        "calendar",
-        "key_events",
         "tobu_kousou"
       ]
     }

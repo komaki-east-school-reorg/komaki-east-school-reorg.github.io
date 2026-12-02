@@ -32,6 +32,7 @@ ISO = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 # js/main.js KomakiTokadaiEvents と同じ文字列（変えるときは両方）
 TAG = {"ja": "（住民有志）", "en": " (resident-run)", "pt": " (iniciativa de moradores)", "vi": " (do người dân tổ chức)", "tl": " (mga residente ang nagpapatakbo)", "es": " (iniciativa vecinal)", "zh": "（居民自发）", "id": " (inisiatif warga)", "ko": "(주민 주도)", "ne": " (बासिन्दा पहल)", "tr": " (bölge sakinleri girişimi)", "my": " (ဒေသခံဦးဆောင်)"}
 TAG_COUNCIL = {"ja": "（地域協議会）", "en": " (community council)", "pt": " (conselho comunitário)", "vi": " (hội đồng cộng đồng)", "tl": " (konseho ng komunidad)", "es": " (consejo comunitario)", "zh": "（地区协议会）", "id": " (dewan komunitas)", "ko": "(지역 협의회)", "ne": " (सामुदायिक परिषद्)", "tr": " (bölge konseyi)", "my": " (ဒေသဆိုင်ရာ ကောင်စီ)"}
+TAG_PUBCOM = {"ja": "（意見募集）", "en": " (public comments)", "pt": " (consulta pública)", "vi": " (lấy ý kiến)", "tl": " (pagtanggap ng opinyon)", "es": " (consulta pública)", "zh": "（征求意见）", "id": " (konsultasi publik)", "ko": "(의견 모집)", "ne": " (राय सङ्कलन)", "tr": " (görüş toplama)", "my": " (အကြံပြုချက် ကောက်ခံခြင်း)"}
 TAG_TOSHI = {
     "day": {"ja": "（都市計画）", "en": " (city planning)", "pt": " (planejamento urbano)", "vi": " (quy hoạch đô thị)", "tl": " (pagpaplano ng lungsod)", "es": " (planificación urbana)", "zh": "（城市规划）", "id": " (tata kota)", "ko": "(도시계획)", "ne": " (सहरी योजना)", "tr": " (şehir planlaması)", "my": " (မြို့ပြစီမံကိန်း)"},
     "viewing": {"ja": "（都市計画・案の閲覧）", "en": " (city planning: draft open for viewing)", "pt": " (planejamento urbano: consulta à proposta)", "vi": " (quy hoạch đô thị: công khai dự thảo)", "tl": " (pagpaplano ng lungsod: pagtingin sa draft)", "es": " (planificación urbana: consulta del borrador)", "zh": "（城市规划・草案公开查阅）", "id": " (tata kota: draf dapat dilihat)", "ko": "(도시계획・안 열람)", "ne": " (सहरी योजना: मस्यौदा अवलोकन)", "tr": " (şehir planlaması: taslak incelemeye açık)", "my": " (မြို့ပြစီမံကိန်း: မူကြမ်း ကြည့်ရှုခြင်း)"},
@@ -96,18 +97,25 @@ def auto_events(hl):
         if e.get("role") in TAG_TOSHI and ISO.match(e.get("date") or "") and (e["role"] == "day" or ISO.match(e.get("start") or "")):
             srcs.append({"title": e["title"], "place": "", "date_note": e.get("date_note") or "", "date": e["date"],
                          "start": e.get("start") or "", "role": e["role"], "kind": "toshi"})
+    for e in load("data/pubcom.json", {}).get("events", []):
+        if ISO.match(e.get("date") or "") and ISO.match(e.get("start") or ""):
+            srcs.append({"title": e["title"], "place": "", "date_note": "", "date": e["date"], "start": e["start"],
+                         "id": e.get("id") or "", "kind": "pubcom"})
     out = []
     for t in srcs:
-        tags = TAG_COUNCIL if t["kind"] == "council" else TAG_TOSHI[t["role"]] if t["kind"] == "toshi" else TAG
-        ev = {"start": t["start"], "span": True} if (t["kind"] == "toshi" and t["role"] != "day") else {"day": True}
-        if t["kind"] != "toshi":
+        tags = TAG_COUNCIL if t["kind"] == "council" else TAG_TOSHI[t["role"]] if t["kind"] == "toshi" else TAG_PUBCOM if t["kind"] == "pubcom" else TAG
+        ev = {"start": t["start"], "span": True} if ((t["kind"] == "toshi" and t["role"] != "day") or t["kind"] == "pubcom") else {"day": True}
+        if t["kind"] not in ("toshi", "pubcom"):
             ev["ics"] = {"times": times(t["date_note"]), "when": t["date_note"], "place": t["place"]}
             if t["kind"] == "council":
                 ev["ics"]["uid"] = council_uid(t.get("url") or t["title"], t["date"])
                 ev["ics"]["url"] = t.get("url") or ""
         h = hl.get(t["title"]) or {}
+        # 意見募集の題名の「〜に係る意見募集について」などはタグと重なるので日本語では外す（js/main.js の PUBCOM_TAIL と同じ）
+        ja = re.sub(r"\s*(に係る意見募集について|に関するパブリックコメント|に係るパブリックコメント|に対する意見募集)$", "", t["title"]) \
+            if t["kind"] == "pubcom" else t["title"]
         for l in tags:
-            ev[l] = (t["title"] if l == "ja" else (h.get(l) or t["title"])) + tags[l]
+            ev[l] = (ja if l == "ja" else (h.get(l) or t["title"])) + tags[l]
         out.append({"key": t["date"], "ev": ev, "src": t})
     return out
 
@@ -123,7 +131,10 @@ def merged_events():
     base = load("data/events.json", {}).get("events", {})
     hl = load("data/headline_i18n.json", {}).get("items", {})
     events = {k: (list(v) if isinstance(v, list) else [v]) for k, v in base.items()}
+    hand_pubcom = {e.get("pubcom") for v in events.values() for e in v if e and e.get("pubcom")}
     for x in auto_events(hl):
+        if x["src"]["kind"] == "pubcom" and x["src"]["id"] in hand_pubcom:
+            continue
         lst = events.get(x["key"], [])
         ns = names(x["src"]["title"])
         if any(e and e.get("ja") and any(e["ja"].startswith(n) for n in ns) for e in lst):

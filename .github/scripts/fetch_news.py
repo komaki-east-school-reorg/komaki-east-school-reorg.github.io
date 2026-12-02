@@ -50,13 +50,18 @@ WATCH_INDEXES = [
 # 新しい号が出るとこのページが変わるので、それが「議会審議のページを更新する合図」になる。
 WATCH_PAGES.append(BASE_DOMAIN + "/admin/soshiki/gikai/giji/2/2/51603.html")
 
-# --- 監視のみ行うページ（パブリックコメントの実施状況：広報広聴課の所管） ---
-# 2026-11-15 追加（ユーザー指示）。東部振興構想中間見直し（案）の意見募集（審議会資料では
-# 11/27〜12/27 の予定）が正式に案内されたら、スケジュールに載せるための合図にする。
-# 取るのは年度の一覧ページ1枚だけ（個々の案件のページまでは降りない）。題名の一覧が変われば
-# 検知 Issue が立ち、site-facts.json が calendar / key_events / tobu_kousou を指す。
-# 年度が変わったら R9zyoukyou に直す（data/ops_calendar.json の tobu-pubcom-close に書いてある）。
-WATCH_PAGES.append(BASE_DOMAIN + "/admin/shisei/shisei/2/R8zyoukyou/index.html")
+# --- 監視のみ行うページ（パブリックコメント：広報広聴課の所管） ---
+# 2026-11-15 に令和8年度の一覧1枚だけを見始め、2026-12-02（ユーザー指示）で配下全体を毎日見るようにした。
+# council.html#pubcom の「パブリックコメント（意見募集）」の元。本文スナップショットから
+# build_pubcom.py が東部・市全体の計画・教育・子どもに関わる案件を拾い、スケジュールにも載せる。
+# 毎日見るのは、最上位の索引と「いちばん新しい年度」の索引とその記事（1年度で10件前後）だけ。
+# 年度の索引の名前は不規則（令和5年度が R3zyoukyou_2 など）なので、リンクの文字「令和N年度」の
+# N が最大のものを選ぶ（PUBCOM_INDEX の扱いは下の巡回の中）。年度替わりの手作業は要らない。
+# 過去の年度は日曜の WATCH_DEEP で回る。
+PUBCOM_BASE = BASE_DOMAIN + "/admin/shisei/shisei/2/"
+PUBCOM_INDEX = PUBCOM_BASE + "index.html"
+PUBCOM_MAX_PAGES = 30   # 1年度の記事の上限（いまは10件前後）
+WATCH_INDEXES.append(PUBCOM_INDEX)
 
 # --- 監視のみ行うページ（東部まちづくり：東部まちづくり推進室の所管） ---
 # 2026-09-13 追加（ユーザー指示）。学校再編とは所管課が違うので news.json の
@@ -114,7 +119,7 @@ TOSHI_DAILY = [
 for _u, _p, _d in TOSHI_DAILY:
     WATCH_INDEXES.append(_u)
     WATCH_TAIL_INDEXES[_u] = (_p, _d)
-WATCH_SUBTREES += (TOSHI_BASE,)
+WATCH_SUBTREES += (TOSHI_BASE, PUBCOM_BASE)
 
 # 市サーバへの負荷配慮: リクエスト間に必ずこの秒数（＋ゆらぎ）待つ
 REQUEST_WAIT_MIN = 3.0
@@ -451,7 +456,7 @@ def main():
     if not WATCH_DEEP:
         keep_slugs |= {f for f in os.listdir(SNAPSHOT_DIR)
                        if f.startswith(tuple(url_to_slug(b + "x").rsplit("-", 1)[0] + "-"
-                                             for b in (TOBU_BASE, TOSHI_BASE)))}
+                                             for b in (TOBU_BASE, TOSHI_BASE, PUBCOM_BASE)))}
     while watch_indexes:
         index_url, depth = watch_indexes.pop(0)
         watch_urls.add(index_url)
@@ -478,6 +483,16 @@ def main():
             subs = subs[-n_dirs:] if n_dirs else []
         if not WATCH_DEEP and index_url in TOSHI_NO_DESCEND:
             subs = []
+        # パブリックコメントの最上位の索引：浅い日は「令和N年度」の N が最大の年度だけ辿る
+        if index_url == PUBCOM_INDEX and not WATCH_DEEP:
+            years = []
+            for m in re.finditer(r'<li class="dir">\s*<a href="([^"]+)">([^<]*)</a>', index_html):
+                y = re.search(r"令和(\d+)年度", m.group(2))
+                if y:
+                    years.append((int(y.group(1)), normalize_url(m.group(1).strip(), index_url)))
+            subs = [max(years)[1]] if years else subs[-1:]
+        if index_url.startswith(PUBCOM_BASE) and index_url != PUBCOM_INDEX:
+            pages = pages[:PUBCOM_MAX_PAGES]
         watch_urls.update(pages)
         # 下位インデックス（<li class="dir">）も同じ木の中なら辿る。
         # 市がフォルダを増やしても取りこぼさないため、URL は決め打ちしない。

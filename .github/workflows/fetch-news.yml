@@ -97,6 +97,11 @@ jobs:
       - name: Build eastern-district city-planning list
         run: python3 .github/scripts/build_toshikeikaku.py
 
+      # 市のパブリックコメントのうち、東部・市全体の計画・教育・子どもに関わるもの（council.html#pubcom と
+      # スケジュール。2026-12-02）。これも市サーバへは行かず、直前の fetch_news.py のスナップショットを読むだけ。
+      - name: Build public comment list
+        run: python3 .github/scripts/build_pubcom.py
+
       # 小牧市の、篠岡地区以外の地区の学校再編の掲載（about.html「ほかの地区や、となりのまちでは？」。2026-11-07）。
       # これも市サーバへは行かず、直前の fetch_news.py のスナップショットを読むだけ。
       - name: Build nearby-district list (Komaki)
@@ -250,7 +255,7 @@ jobs:
         id: report
         if: steps.fetch.outputs.changed == 'true' || steps.newsletters.outputs.changed == 'true'
         run: |
-          git add data/news.json data/official_pages ':!data/official_pages/kasugai' data/community_events.json data/tobu_actions.json data/toshikeikaku_east.json data/nearby_komaki.json data/site-updates.json feed.xml calendar.*.ics
+          git add data/news.json data/official_pages ':!data/official_pages/kasugai' data/community_events.json data/tobu_actions.json data/toshikeikaku_east.json data/pubcom.json data/nearby_komaki.json data/site-updates.json feed.xml calendar.*.ics
           if git diff --staged --quiet -- data/official_pages; then
             echo "pages_changed=false" >> "$GITHUB_OUTPUT"
           else
@@ -428,6 +433,11 @@ jobs:
                東部に関係する掲載は build_toshikeikaku.py が data/toshikeikaku_east.json に自動で反映し
                review.html に出るので、手で書き足してはいけない。学校再編そのものの事実が書かれていた
                場合にかぎり、通常どおり扱う
+            2-e. **変更が data/official_pages/admin-shisei-shisei-2-* なら、それは市のパブリックコメントのページ（監視のみ）**。
+               東部・市全体の計画・教育・子どもに関わる案件は build_pubcom.py が data/pubcom.json に自動で反映し、
+               council.html#pubcom とスケジュール・カレンダー・トップの帯・更新履歴へ自動で載る。events.json や
+               schedule.html に同じ意見募集を書くと二重になるので書かないこと（例外は手書き済みの東部振興構想の1件で、
+               events.json の "pubcom": "53096" が自動の分を止めている）
             3. data/site-facts.json で影響しうるサイト内の箇所を確認する
             4. CLAUDE.md のルール（特に日付連動の自動表示・属性の使い分け）を読む。詳細は CLAUDE.md 末尾の索引にある docs/claude/ の各ファイル（地域の取組は pages-community.md、外部リンクは links.md、自動取得は pipelines.md）
             5. サイトのデータを更新すべきか判断し、必要な場合のみ次のファイルだけを編集する:
@@ -448,12 +458,9 @@ jobs:
                  東部地域（篠岡地区5校区の協議会、または会場が東部）の催しは、build_community_events.py と
                  js/main.js が「地域の取組」・スケジュール・カレンダー・トップの帯・更新履歴へ自動で載せる。
                  events.json や schedule.html に同じ催しを書くと二重になるので書かないこと
-               - **東部振興構想中間見直し（案）のパブリックコメント**（スナップショットが
-                 admin-shisei-shisei-2-R8zyoukyou-index か toubumachidukuri-* で、その意見募集の案内が載ったとき）：
-                 期間を出典で確かめ、data/events.json に1件（キー＝最終日、"start"＝初日、12言語）と schedule.html の
-                 主要イベント一覧に .event-item（data-start＝初日、data-event-date＝最終日）を足す。community.html の
-                 #tobu-kousou の囲み（comm_kz_pc_h / comm_kz_pc_p / comm_kz_pc_note）は「予定」を事実の書き方に直す。
-                 案内がまだ載っていなければ何も足さない。東部振興構想以外の案件は扱わない
+               - **パブリックコメントの予定は手で足さない**：build_pubcom.py が自動で載せる（2026-12-02 から）。
+                 東部振興構想の案件の結果が公示されたら、community.html の #tobu-kousou の囲み
+                 （comm_kz_pc_h / comm_kz_pc_p / comm_kz_pc_note）を事実の書き方に直すことだけ扱う
             6. **サイトの状況が動く変更なら、トップ冒頭「いまの状況」枠を必ず更新する**
                - data/i18n/*.json の now_text … 全12言語＋ja-kids を更新する。書く順は
                  「済んだこと（日付を確かめ、過去だと分かる書き方で）→ いまの状態・何をしているか → 近い先の予定」

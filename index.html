@@ -221,8 +221,11 @@
         <span class="now-label" data-i18n="now_label">📌 いまの状況</span>
         <div class="now-body">
           <span class="now-text" data-i18n-html="now_text"><span data-past="2026-09-30">スクールバスの申請書類の受付は、9月30日で締め切られました。</span>いまは<strong>第1期再編（しのおか学園の開校）に向けた準備</strong>の段階です。<span data-until="2026-12-31">11〜12月頃には、スクールバスの体験乗車会が予定されています。</span></span>
+          <!-- NOW AUTO（js/main.js）が毎日組み立てる自動の行の文型（2026-12-02 ユーザー指示）。予定データから
+               「最近済んだこと／いま期間中のこと／次の予定」をこの下に描き、時点を今日の日付にする -->
+          <span id="now-auto-strings" hidden><span data-nk="done_a" data-i18n="now_auto_done_a">{date}に「{name}」が行われました。</span><span data-nk="done_b" data-i18n="now_auto_done_b">「{name}」は{date}に終わりました。</span><span data-nk="open_a" data-i18n="now_auto_open_a">「{name}」は{date}まで（{left}）。</span><span data-nk="open_b" data-i18n="now_auto_open_b">いま「{name}」の期間中です（{date}まで・{left}）。</span><span data-nk="next_a" data-i18n="now_auto_next_a">次の予定は{date}の「{name}」です（{left}）。</span><span data-nk="next_b" data-i18n="now_auto_next_b">{date}に「{name}」があります（{left}）。</span><span data-nk="today_ev" data-i18n="now_auto_today_ev">きょうは「{name}」の日です。</span><span data-nk="asof" data-i18n="now_asof_day">{date}時点</span><span data-nk="days" data-i18n="cd_days">あと{n}日</span><span data-nk="today" data-i18n="cd_today">今日</span><span data-nk="tomorrow" data-i18n="cd_tomorrow">明日</span></span>
           <span class="now-meta">
-            <span data-i18n="now_asof">2026年11月時点</span>
+            <span data-i18n="now_asof">2026年12月時点</span>
             ・<a href="#status" class="now-more" data-i18n="now_more">現在の状況をくわしく見る →</a>
           </span>
         </div>
@@ -247,7 +250,8 @@
           <div class="upcoming-label" data-i18n="upcoming_label">📅 今後のスケジュール</div>
           <img class="upcoming-ill" src="img/illust/upcoming-chalk.svg" alt="" width="160" height="120" loading="lazy">
         </div>
-        <div class="upcoming-list">
+        <!-- 2026-12-02 ユーザー指示：最大20件。枠の高さは固定で、この一覧だけがスクロールする（キーボードでも動かせるよう tabindex） -->
+        <div class="upcoming-list" tabindex="0" role="region" data-i18n-aria="upcoming_label" aria-label="📅 今後のスケジュール">
           <!-- 次の予定まであと◯日（NEXT COUNTDOWN in js/main.js）。data/events.json のうち
                "day": true（その日に行われると決まっている予定）だけを数える。
                同じ日付の .upcoming-item があればそこに札を付け、無ければこの行を出す。 -->
@@ -367,7 +371,7 @@
         <div class="card">
           <img class="card-ill" src="img/illust/vote.svg" alt="" width="160" height="120" loading="lazy" decoding="async">
           <h3 data-i18n="ql_council_h">議会での審議</h3>
-          <p data-i18n="ql_council_p">令和8年の定例会をまとめています。第1回（3月）は学校設置条例の改正と請願、第2回（6月）は小規模校の扱いと閉校後の校舎の活用、第3回（9月）は再編の延期を求める請願の不採択、先生の数を増やす意見書、通学路の安全、陶小学校の跡地です。教育の質にかかわる答弁の整理、議会への意見の伝え方、問い合わせ先も載せています。</p>
+          <p data-i18n="ql_council_p">令和8年の定例会をまとめています。第1回（3月）は学校設置条例の改正と請願、第2回（6月）は小規模校の扱いと閉校後の校舎の活用、第3回（9月）は再編の延期を求める請願の不採択、先生の数を増やす意見書、通学路の安全、陶小学校の跡地です。教育の質にかかわる答弁の整理、議会への意見の伝え方、市のパブリックコメント（意見募集）の一覧、問い合わせ先も載せています。</p>
           <a href="council.html" class="card-link" data-i18n="ql_council_link">審議内容を見る →</a>
         </div>
         <div class="card">

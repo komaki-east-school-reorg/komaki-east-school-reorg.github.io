@@ -832,6 +832,40 @@ DESCRIPTION:ရက်စွဲကို မကြေညာရသေးပ
 URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=my
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-28-2-komaki-saihen@komaki-east-school-reorg.github.io
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261229
+SUMMARY:小牧市まちづくり推進計画第3次基本計画（案）
+ に係る意見募集について (အကြံပြုချက် က
+ ောက်ခံခြင်း)
+DESCRIPTION:ဤရက်စွဲများကို ဒေသခံမ
+ ျား လုပ်ဆောင်သော ဝဘ်ဆိုက်
+ မှ စုစည်းထားခြင်း ဖြစ်သည်
+ ။ တရားဝင် အကြောင်းကြားချက
+ ်ကို မြို့တော်မှ ပေးပို့သ
+ ော စာရွက်စာတမ်းများဖြင့် 
+ စစ်ဆေးပါ။
+URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=my
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-28-3-komaki-saihen@komaki-east-school-reorg.github.io
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261229
+SUMMARY:第2次小牧市教育大綱及び第2次小牧市教育振興基
+ 本計画（案）に係る意見募集について (အကြံပြ
+ ုချက် ကောက်ခံခြင်း)
+DESCRIPTION:ဤရက်စွဲများကို ဒေသခံမ
+ ျား လုပ်ဆောင်သော ဝဘ်ဆိုက်
+ မှ စုစည်းထားခြင်း ဖြစ်သည်
+ ။ တရားဝင် အကြောင်းကြားချက
+ ်ကို မြို့တော်မှ ပေးပို့သ
+ ော စာရွက်စာတမ်းများဖြင့် 
+ စစ်ဆေးပါ။
+URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=my
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-31-komaki-saihen@komaki-east-school-reorg.github.io
 DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20261201

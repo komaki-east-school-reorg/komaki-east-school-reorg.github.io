@@ -4,6 +4,44 @@
     {
       "date": "2026-12-03",
       "type": "feature",
+      "ja": "議会審議のページにパブリックコメント（意見募集）のコーナーを新設",
+      "en": "New Public Comments corner on the council page, linked to the schedule",
+      "link": "council.html#pubcom"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "feature",
+      "ja": "いまの状況を毎日自動で更新、今後のスケジュールは20件まで表示",
+      "en": "“Where things stand” now refreshes daily; the upcoming bar shows up to 20 items",
+      "link": "index.html"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "content",
+      "ja": "「東部振興構想中間見直し(案)」の意見募集を掲載",
+      "en": "Public comment period listed on the council page and schedule",
+      "link": "council.html#pubcom",
+      "auto_key": "pubcom:53096"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "content",
+      "ja": "「第2次小牧市教育大綱及び第2次小牧市教育振興基本計画（案）」の意見募集を掲載",
+      "en": "Public comment period listed on the council page and schedule",
+      "link": "council.html#pubcom",
+      "auto_key": "pubcom:53093"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "content",
+      "ja": "「小牧市まちづくり推進計画第3次基本計画（案）」の意見募集を掲載",
+      "en": "Public comment period listed on the council page and schedule",
+      "link": "council.html#pubcom",
+      "auto_key": "pubcom:53074"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "feature",
       "ja": "クイズの「かんたん」を地域のレガシーに絞り、記録をどのページでも消去可に",
       "en": "Quiz: “Easy” now covers the Local Legacy cards only; clear your record on any page",
       "link": "community.html#east-quiz-h"

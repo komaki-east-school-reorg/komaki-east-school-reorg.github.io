@@ -34,7 +34,8 @@ LANGS = ["ja", "en", "pt", "vi", "tl", "es", "zh", "id", "ko", "ne", "tr", "my"]
 PARTIAL_LANGS = []
 
 # events.json の各予定に、言語ラベル以外に書いてよいキー（check 2）。
-EVENT_META = ("day", "start", "until")
+# "pubcom" はパブリックコメントの案件のページID（2026-12-02）。同じ案件を build_pubcom.py が自動で足すのを止める印
+EVENT_META = ("day", "start", "until", "pubcom")
 ALLOWED = {"data/events.json", "data/site-updates.json", "index.html", "schedule.html", "community.html"} | {
     f"data/i18n/{l}.json" for l in LANGS + PARTIAL_LANGS + ["ja-kids"]
 }
@@ -85,6 +86,9 @@ PERMITTED_LINKS = ("303/index.html", "sasaeai/3/3_2/index.html",
                    "tobumachidukurisingikai/index.html",
                    "purattofo-mu/38222.html",
                    "toshikeikaku/1/index.html",
+                   # パブリックコメントの索引（2026-12-02 ユーザー指示）。council.html#pubcom の出典行だけ
+                   # （URL は js/main.js の PUBCOM）。配下の年度の索引・案件のページへは自動の一覧の直リンクだけ（official_links.py）
+                   "shisei/shisei/2/index.html",
                    "jp/shigikai/index.html",
                    "jp/shigikai/houkoku/43556.html",
                    "kyoiku/bunkazai/52305.html",
@@ -122,6 +126,7 @@ PERMITTED_LINKS = ("303/index.html", "sasaeai/3/3_2/index.html",
 # council.html の出典欄の下だけに置く。配下の会議録・個別記事・PDF は不可のまま。
 CITY_PAGE_ONLY = {"purattofo-mu/38222.html": ("community.html",),
                   "toshikeikaku/1/index.html": ("community.html", "js/main.js"),
+                  "shisei/shisei/2/index.html": ("council.html", "js/main.js"),
                   "jp/shigikai/index.html": ("council.html",),
                   "jp/shigikai/houkoku/43556.html": ("council.html",),
                   # 8つ目＝こまき歴史発見館（文化財課、ラピオ4階。2026-10-31 ユーザー指示）。
@@ -167,6 +172,7 @@ CITY_PATHS = {
     "/admin/soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/index.html",
     "/admin/soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/purattofo-mu/38222.html",
     "/admin/soshiki/toshiseisakubu/toshikeikaku/1/index.html",
+    "/admin/shisei/shisei/2/index.html",
     "/shigikai/index.html",
     "/shigikai/houkoku/43556.html",
     "/admin/soshiki/kyoiku/bunkazai/52305.html",

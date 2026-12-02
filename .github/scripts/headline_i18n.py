@@ -80,6 +80,8 @@ def current_headlines():
             add(h)               # 該当した地名
     for ev in load("data/toshikeikaku_east.json", {}).get("events", []):
         add(ev.get("title"))     # スケジュールに自動で載る日程
+    for it in load("data/pubcom.json", {}).get("items", []):
+        add(it.get("title"))     # council.html「パブリックコメント（意見募集）」とスケジュール（2026-12-02）
     for it in load("data/nearby_komaki.json", {}).get("items", []):
         add(it.get("title"))     # about.html「ほかの地区や、となりのまちでは？」の小牧市のほかの地区
     for it in load("data/kasugai_reorg.json", {}).get("items", [])[:5]:

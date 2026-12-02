@@ -576,6 +576,30 @@ DESCRIPTION:Ngày cụ thể chưa được công bố. Sự kiện đư
 URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=vi
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-28-2-komaki-saihen@komaki-east-school-reorg.github.io
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261229
+SUMMARY:小牧市まちづくり推進計画第3次基本計画（案）
+ に係る意見募集について (lấy ý kiến)
+DESCRIPTION:Các mốc thời gian này do một trang do người dân l
+ ập tổng hợp. Hãy kiểm tra thông báo chính thức trong giấ
+ y tờ thành phố gửi.
+URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=vi
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-28-3-komaki-saihen@komaki-east-school-reorg.github.io
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261229
+SUMMARY:第2次小牧市教育大綱及び第2次小牧市教育振興基
+ 本計画（案）に係る意見募集について (lấy ý kiến)
+DESCRIPTION:Các mốc thời gian này do một trang do người dân l
+ ập tổng hợp. Hãy kiểm tra thông báo chính thức trong giấ
+ y tờ thành phố gửi.
+URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=vi
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-31-komaki-saihen@komaki-east-school-reorg.github.io
 DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20261201

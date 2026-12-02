@@ -4023,3 +4023,41 @@ html:lang(ja) .sn-gist { display: none; }
 @media (min-width: 561px) {
   .op-card, .pr-card { align-items: flex-start; }
 }
+
+/* ===== パブリックコメント（council.html#pubcom、2026-12-02）=====
+   状態のマーク（募集中・これから・終了）と理由のマーク（東部・まちづくり・教育・子ども）。一覧の形は .tobu-list を使い回す */
+.pc-state { display: inline-block; padding: 0 .5rem; border-radius: var(--radius-pill); font-size: .74rem; font-weight: 700; line-height: 1.6; white-space: nowrap; }
+.pc-state--open { background: var(--accent); color: var(--primary-dark); }
+.pc-state--soon { background: #e8f0ea; color: var(--primary); border: 1px solid var(--primary); }
+.pc-state--closed { background: #ececec; color: #555; }
+.pc-item--closed .tobu-title { color: var(--text-muted); }
+.pc-tags { display: flex; flex-wrap: wrap; gap: .3rem; margin-top: .3rem; }
+.pc-tag { display: inline-block; padding: 0 .45rem; border: 1px solid var(--border, #cfd8d2); border-radius: var(--radius-pill); font-size: .72rem; color: var(--text-muted); }
+.pc-tag--east { border-color: var(--primary); color: var(--primary); font-weight: 700; }
+@media (forced-colors: active) { .pc-state { border: 1px solid CanvasText; } .pc-state--open { outline: 2px solid Highlight; } }
+
+/* ===== 「今後のスケジュール」の帯：最大20件、枠は固定で中身だけスクロール（2026-12-02 ユーザー指示）=====
+   1件1行の縦の一覧にして、約5件分の高さで止める。下端の薄い影で続きがあることを示す。印刷では全部出す。 */
+.upcoming-list {
+  flex-direction: column; flex-wrap: nowrap; align-self: stretch;
+  max-height: 10.4rem; overflow-y: auto; overscroll-behavior: contain;
+  scrollbar-width: thin; scrollbar-color: rgba(240,232,192,.45) transparent;
+  -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 1.2rem), transparent);
+  mask-image: linear-gradient(to bottom, #000 calc(100% - 1.2rem), transparent);
+  padding-bottom: .9rem;
+}
+.upcoming-list:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.upcoming-list .upcoming-item { padding: .22rem .9rem; }
+.upcoming-list .upcoming-date { min-width: 9.5em; }
+@media (max-width: 768px) {
+  .upcoming-list { max-height: 14rem; }
+  .upcoming-list .upcoming-item { padding: .4rem 0; }
+  .upcoming-list .upcoming-date { min-width: 0; }
+}
+@media print { .upcoming-list { max-height: none; overflow: visible; -webkit-mask-image: none; mask-image: none; } }
+@media (forced-colors: active) { .upcoming-list { border: 1px solid CanvasText; -webkit-mask-image: none; mask-image: none; } }
+
+/* いまの状況の自動の行（NOW AUTO、2026-12-02）。手書きの本文の下に、少し小さく */
+.now-auto { display: block; margin-top: .35rem; font-size: .92em; }
+.now-auto b { font-weight: 700; }
+.now-auto[hidden] { display: none; }

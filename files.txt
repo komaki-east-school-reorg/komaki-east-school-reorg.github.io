@@ -68,6 +68,7 @@ data/i18n/ja.json           日本語（デフォルト言語）の翻訳テキ�
 data/tobu_actions.json      東部まちづくりの取組（自動生成・手編集不可）。community.htmlとindex.htmlの「地域の取組」欄の下半分が実行時にfetchして描画。
 data/child_estimate.json 東部地域の0〜17歳の推定の係数（自動生成・手編集不可）。index.htmlの「いまの状況」の下の枠が実行時にfetchし、閲覧日の推定値を小数第1位まで計算して表示。
 data/official_pages/population/ 市の人口統計（指定区別年齢別男女別人口統計表・人口世帯表）のうち東部の町字の行（自動取得・手編集不可・古いものも消さない）。
+data/pubcom.json      市のパブリックコメント（意見募集）のうち東部・市全体の計画・教育・子どもに関わるもの（自動生成・手編集不可、2026-12-02）。council.html#pubcom が描画し、募集期間はスケジュール・カレンダー・トップの帯にも自動で載る。
 data/toshikeikaku_east.json 都市計画課の掲載のうち東部に関係するもの（自動生成・手編集不可）。community.htmlの「都市計画の動き（東部地域）」が実行時にfetchして描画。決まった日程（events）はスケジュール・カレンダー・トップの帯にも自動で載る。
 data/nearby_komaki.json 小牧市の篠岡地区以外の地区の学校再編の掲載（自動生成・手編集不可）。about.htmlの「近隣他地区の状況」が実行時にfetchして描画。build_nearby_komaki.pyが作る。
 data/kasugai_reorg.json 春日井市「小中学校の適正規模等について」の配下ページの一覧（自動生成・手編集不可）。about.htmlの「近隣他地区の状況」が実行時にfetchして描画。fetch_kasugai.pyが毎日作る。
@@ -129,6 +130,7 @@ sitemap.xml                 全11ページのサイトマップ。各URLに12言
 .github/scripts/build_tobu_actions.py 東部まちづくりの取組一覧（tobu_actions.json）をスナップショットから組み立てるスクリプト。市サーバへのアクセスなし。fetch_news.pyの【あと】に実行すること。
 .github/scripts/fetch_population.py 市の人口統計の索引を見て、新しい表が出たときだけ東部の行を取り出して data/official_pages/population/ に保存するスクリプト。
 .github/scripts/build_child_estimate.py population/ の保存データから child_estimate.json を作るスクリプト（市サーバへのアクセスなし、--check あり）。fetch_population.pyの【あと】に実行すること。
+.github/scripts/build_pubcom.py 市のパブリックコメントのスナップショット（admin-shisei-shisei-2-*）から pubcom.json を組み立てるスクリプト。市サーバへのアクセスなし。fetch_news.pyの【あと】に実行すること。
 .github/scripts/build_toshikeikaku.py 都市計画課のスナップショットから東部に関係する掲載（toshikeikaku_east.json）を組み立てるスクリプト。市サーバへのアクセスなし。fetch_news.pyの【あと】に実行すること。
 .github/scripts/build_nearby_komaki.py 小牧市の篠岡地区以外の地区の学校再編の掲載（nearby_komaki.json）をスナップショットから組み立てる。市サーバへのアクセスなし。--check あり（auto_gates.py check 14b）。
 .github/scripts/fetch_kasugai.py 春日井市「小中学校の適正規模等について」の索引と配下を毎日取得し、スナップショットと kasugai_reorg.json を書く。3〜5秒あける。

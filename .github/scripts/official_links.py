@@ -2,7 +2,7 @@
 """
 自動取得の一覧の見出しから公式ページへ張る直リンクの許可範囲（2026-11-27 ユーザー指示）。
 
-地域協議会のイベント・東部まちづくりの動き・都市計画の動き（東部地域）・小牧市のほかの地区・
+地域協議会のイベント・東部まちづくりの動き・都市計画の動き（東部地域）・パブリックコメント・小牧市のほかの地区・
 春日井市の一覧は、見出しから元の公式ページ（HTML だけ）へ直接リンクする。URL は自動生成の
 JSON の "url" にだけ置き、HTML・辞書・js/main.js には書かない。PDF へは今までどおり張らない。
 
@@ -22,6 +22,7 @@ ARTICLE_SCOPES = {
     "data/toshikeikaku_east.json": (CITY, "/admin/soshiki/toshiseisakubu/toshikeikaku/1/"),
     "data/nearby_komaki.json": (CITY, "/admin/soshiki/kyoiku/kyouikusoumu/303/719/"),
     "data/kasugai_reorg.json": (KASUGAI, "/kosodate/kyouiku/school/1009208/"),
+    "data/pubcom.json": (CITY, "/admin/shisei/shisei/2/"),   # パブリックコメント（2026-12-02）
 }
 
 _URL_RE = re.compile(r"^https://([^/?#]+)(/[^?#\s\"'<>]*)$")

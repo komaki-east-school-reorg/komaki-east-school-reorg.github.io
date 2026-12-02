@@ -644,6 +644,11 @@ window.KomakiTokadaiEvents = (function () {
     viewing: {ja:'（都市計画・案の閲覧）', en:' (city planning: draft open for viewing)', pt:' (planejamento urbano: consulta à proposta)', vi:' (quy hoạch đô thị: công khai dự thảo)', tl:' (pagpaplano ng lungsod: pagtingin sa draft)', es:' (planificación urbana: consulta del borrador)', zh:'（城市规划・草案公开查阅）', id:' (tata kota: draf dapat dilihat)', ko:'(도시계획・안 열람)', ne:' (सहरी योजना: मस्यौदा अवलोकन)', tr:' (şehir planlaması: taslak incelemeye açık)', my:' (မြို့ပြစီမံကိန်း: မူကြမ်း ကြည့်ရှုခြင်း)'},
     pubcom:  {ja:'（都市計画・意見募集）', en:' (city planning: public comments)', pt:' (planejamento urbano: consulta pública)', vi:' (quy hoạch đô thị: lấy ý kiến)', tl:' (pagpaplano ng lungsod: pagtanggap ng opinyon)', es:' (planificación urbana: consulta pública)', zh:'（城市规划・征求意见）', id:' (tata kota: konsultasi publik)', ko:'(도시계획・의견 모집)', ne:' (सहरी योजना: राय सङ्कलन)', tr:' (şehir planlaması: görüş toplama)', my:' (မြို့ပြစီမံကိန်း: အကြံပြုချက် ကောက်ခံခြင်း)'}
   };
+  /* パブリックコメント（意見募集）のピックアップ（2026-12-02 ユーザー指示）。data/pubcom.json の events
+     （毎日自動生成）。src.kind が 'pubcom'。募集期間を span: true の期間として足す。
+     events.json に同じ案件の手書きの予定（"pubcom": "<ページID>"）があれば KomakiEvents() が足さない。 */
+  var TAG_PUBCOM = {ja:'（意見募集）', en:' (public comments)', pt:' (consulta pública)', vi:' (lấy ý kiến)', tl:' (pagtanggap ng opinyon)', es:' (consulta pública)', zh:'（征求意见）', id:' (konsultasi publik)', ko:'(의견 모집)', ne:' (राय सङ्कलन)', tr:' (görüş toplama)', my:' (အကြံပြုချက် ကောက်ခံခြင်း)'};
+  var PUBCOM_TAIL = /\s*(に係る意見募集について|に関するパブリックコメント|に係るパブリックコメント|に対する意見募集)$/;   // build_calendar.py と同じ
   var ISO = /^\d{4}-\d{2}-\d{2}$/;
   var p = null;
   function getJson(url) {
@@ -655,7 +660,8 @@ window.KomakiTokadaiEvents = (function () {
         getJson('./data/tobu_actions.json'),
         getJson('./data/community_events.json'),
         window.KomakiHeadline.load(),
-        getJson('./data/toshikeikaku_east.json')
+        getJson('./data/toshikeikaku_east.json'),
+        getJson('./data/pubcom.json')
       ]).then(function (res) {
         var map = res[2] || {};
         var tokadai = ((res[0] && res[0].items) || []).filter(function (t) {
@@ -673,12 +679,17 @@ window.KomakiTokadaiEvents = (function () {
         }).map(function (e) {
           return {title: e.title, place: '', date_note: e.date_note || '', date: e.date, start: e.start || '', role: e.role, url: e.url || '', kind: 'toshi'};
         });
-        return tokadai.concat(council, toshi).map(function (t) {
-          var tags = t.kind === 'council' ? TAG_COUNCIL : t.kind === 'toshi' ? TAG_TOSHI[t.role] : TAG;
-          var ev = t.kind === 'toshi' && t.role !== 'day' ? {start: t.start, span: true} : {day: true};
+        var pubcom = ((res[4] && res[4].events) || []).filter(function (e) {
+          return ISO.test(e.date || '') && ISO.test(e.start || '');
+        }).map(function (e) {
+          return {title: e.title, place: '', date_note: '', date: e.date, start: e.start, id: e.id, url: e.url || '', kind: 'pubcom'};
+        });
+        return tokadai.concat(council, toshi, pubcom).map(function (t) {
+          var tags = t.kind === 'council' ? TAG_COUNCIL : t.kind === 'toshi' ? TAG_TOSHI[t.role] : t.kind === 'pubcom' ? TAG_PUBCOM : TAG;
+          var ev = (t.kind === 'toshi' && t.role !== 'day') || t.kind === 'pubcom' ? {start: t.start, span: true} : {day: true};
           // 「📅 カレンダーに追加」（KomakiIcs.entry）用の付帯情報。地域協議会の催しは community.html の
           // 各行と同じ UID にして、どちらから取り込んでも二重にならないようにする。時刻は読めたときだけ。
-          if (t.kind !== 'toshi') {
+          if (t.kind !== 'toshi' && t.kind !== 'pubcom') {
             ev.ics = {times: window.KomakiJaWhen.times(t.date_note), when: t.date_note, place: t.place};
             if (t.kind === 'council') {
               ev.ics.uid = window.KomakiIcs.councilUid(t.url || t.title, t.date);
@@ -687,7 +698,9 @@ window.KomakiTokadaiEvents = (function () {
           }
           Object.keys(tags).forEach(function (l) {
             var h = map[t.title];
-            ev[l] = (l === 'ja' ? t.title : ((h && h[l]) || t.title)) + tags[l];
+            // 意見募集の題名は「〜に係る意見募集について」などで終わり、タグ「（意見募集）」と重なるので日本語では外す
+            var ja = t.kind === 'pubcom' ? t.title.replace(PUBCOM_TAIL, '') : t.title;
+            ev[l] = (l === 'ja' ? ja : ((h && h[l]) || t.title)) + tags[l];
           });
           return {key: t.date, ev: ev, src: t};
         });
@@ -698,6 +711,7 @@ window.KomakiTokadaiEvents = (function () {
   get.TAG = TAG;
   get.TAG_COUNCIL = TAG_COUNCIL;
   get.TAG_TOSHI = TAG_TOSHI;
+  get.TAG_PUBCOM = TAG_PUBCOM;
   // 照合用の題名の候補：そのまま／先頭の「◯◯地域協議会 」を外したもの
   get.names = function (title) {
     var t = String(title || ''), short = t.replace(/^\S*地域協議会\s+/, '');
@@ -710,9 +724,14 @@ window.KomakiEvents = function () {
     fetch('./data/events.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }),
     window.KomakiTokadaiEvents().catch(function () { return []; })
   ]).then(function (res) {
-    var events = {}, base = (res[0] && res[0].events) || {}, extra = [];
-    Object.keys(base).forEach(function (k) { events[k] = base[k]; });
+    var events = {}, base = (res[0] && res[0].events) || {}, extra = [], handPubcom = {};
+    Object.keys(base).forEach(function (k) {
+      events[k] = base[k];
+      (Array.isArray(base[k]) ? base[k] : [base[k]]).forEach(function (e) { if (e && e.pubcom) handPubcom[e.pubcom] = true; });
+    });
     res[1].forEach(function (x) {
+      // 手書きの予定に同じ意見募集（"pubcom": "<ページID>"）があれば、自動の分は足さない
+      if (x.src.kind === 'pubcom' && handPubcom[x.src.id]) return;
       var list = events[x.key] ? (Array.isArray(events[x.key]) ? events[x.key].slice() : [events[x.key]]) : [];
       // 協議会の催しは、手書き側が協議会名の前置きを外した題名で書いていることがある
       // （「光ヶ丘小学校区地域協議会 新学校区交流 …」→「新学校区交流 …（地域協議会）」）ので両方で照らす
@@ -1297,6 +1316,21 @@ window.KomakiGrade = (function () {
     tr:'Belediyenin Şehir Planlama Bölümü’nün doğu bölgesiyle ilgili duyurduğu tarih. Bkz. {a}şehir planlaması gelişmeleri (doğu bölgesi){/a}.',
     my:'မြို့တော်၏ မြို့ပြစီမံကိန်းဌာနက ထုတ်ပြန်ထားသော အရှေ့ပိုင်းဒေသနှင့် သက်ဆိုင်သည့် ရက်စွဲ။ {a}မြို့ပြစီမံကိန်း လှုပ်ရှားမှုများ (အရှေ့ပိုင်း){/a} ကြည့်ပါ။'
   };
+  // パブリックコメント（意見募集）の募集期間（2026-12-02 追加）の本文。
+  var BODY_PUBCOM = {
+    ja:'市が意見を募集している計画などです（東部・まちづくり・教育・子どもに関わるもの）。詳しくは{a}パブリックコメント（意見募集）{/a}をご覧ください。',
+    en:'A city plan or similar open for public comments (related to the east, town planning, education or children). See {a}public comments{/a}.',
+    pt:'Plano ou similar da prefeitura aberto a opiniões (ligado à zona leste, ao planejamento da cidade, à educação ou às crianças). Ver {a}consultas públicas{/a}.',
+    vi:'Kế hoạch… mà thành phố đang lấy ý kiến (liên quan đến khu vực phía Đông, phát triển đô thị, giáo dục hoặc trẻ em). Xem {a}lấy ý kiến công chúng{/a}.',
+    tl:'Plano ng lungsod na bukas sa mga opinyon (tungkol sa silangan, pagpaplano ng bayan, edukasyon o mga bata). Tingnan ang {a}public comment{/a}.',
+    es:'Plan u otro documento municipal abierto a opiniones (relacionado con la zona este, el desarrollo de la ciudad, la educación o la niñez). Véase {a}consultas públicas{/a}.',
+    zh:'市里正在征求意见的计划等（与东部、城市建设、教育、儿童有关）。详情请见{a}征求意见（公众意见征集）{/a}。',
+    id:'Rencana kota yang sedang dibuka untuk pendapat publik (terkait wilayah timur, pembangunan kota, pendidikan, atau anak). Lihat {a}konsultasi publik{/a}.',
+    ko:'시가 의견을 모집하고 있는 계획 등입니다(동부・마을 만들기・교육・어린이와 관련된 것). 자세한 내용은 {a}퍼블릭 코멘트(의견 모집){/a}를 참고해 주세요.',
+    ne:'नगरले राय सङ्कलन गरिरहेको योजना आदि (पूर्वी क्षेत्र, सहर विकास, शिक्षा वा बालबालिकासँग सम्बन्धित)। हेर्नुहोस् {a}सार्वजनिक राय सङ्कलन{/a}।',
+    tr:'Belediyenin görüş topladığı bir plan vb. (doğu bölgesi, şehir gelişimi, eğitim veya çocuklarla ilgili). Bkz. {a}kamuoyu görüşü{/a}.',
+    my:'မြို့တော်က အကြံပြုချက် ကောက်ခံနေသော စီမံကိန်းစသည် (အရှေ့ပိုင်း၊ မြို့ပြဖွံ့ဖြိုးရေး၊ ပညာရေး သို့မဟုတ် ကလေးများနှင့် သက်ဆိုင်သည်)။ {a}အများပြည်သူ အကြံပြုချက်{/a} ကြည့်ပါ။'
+  };
   var MY_DIGITS = '၀၁၂၃၄၅၆၇၈၉';
   var extra = null;
   function fmtDay(k, lang) {
@@ -1328,7 +1362,7 @@ window.KomakiGrade = (function () {
         var t = x.src, key = x.key;
         // 終わった地域の取組（桃花台を考える会・地域協議会の催し）は一覧に出さない（2026-11-05 ユーザー指示）。
         // 都市計画の日程は地域の取組ではないので、終わっても残す。
-        if (t.kind !== 'toshi' && key < today) return;
+        if (t.kind !== 'toshi' && t.kind !== 'pubcom' && key < today) return;
         var list = listFor(key.slice(0, 4));
         if (!list) return;
         var start = t.start || key;   // 期間（都市計画の閲覧・意見募集）は始まりの日から
@@ -1339,17 +1373,17 @@ window.KomakiGrade = (function () {
         var place = t.place ? window.KomakiHeadline.text(map, t.place) : '';
         var when = lang === 'ja' ? (t.date_note || '') : window.KomakiJaWhen(t.date_note || '', lang, {timeOnly: true});
         var line = [place, when].filter(Boolean).join(lang === 'ja' || lang === 'zh' ? '　' : ' · ');
-        var isCouncil = t.kind === 'council', isToshi = t.kind === 'toshi';
-        var bodies = isCouncil ? BODY_COUNCIL : isToshi ? BODY_TOSHI : BODY;
-        var href = isToshi ? 'community.html#toshikeikaku' : 'community.html#community-actions';
+        var isCouncil = t.kind === 'council', isToshi = t.kind === 'toshi', isPubcom = t.kind === 'pubcom';
+        var bodies = isCouncil ? BODY_COUNCIL : isToshi ? BODY_TOSHI : isPubcom ? BODY_PUBCOM : BODY;
+        var href = isToshi ? 'community.html#toshikeikaku' : isPubcom ? 'council.html#pubcom' : 'community.html#community-actions';
         var body = (bodies[lang] || bodies.en).replace('{a}', '<a href="' + href + '">').replace('{/a}', '</a>');
-        var tags = isCouncil ? window.KomakiTokadaiEvents.TAG_COUNCIL : isToshi ? window.KomakiTokadaiEvents.TAG_TOSHI[t.role] : window.KomakiTokadaiEvents.TAG;
+        var tags = isCouncil ? window.KomakiTokadaiEvents.TAG_COUNCIL : isToshi ? window.KomakiTokadaiEvents.TAG_TOSHI[t.role] : isPubcom ? window.KomakiTokadaiEvents.TAG_PUBCOM : window.KomakiTokadaiEvents.TAG;
         var tag = tags[lang] || tags.en;
         var item = document.createElement('div');
         item.className = 'event-item ' + state;
         item.setAttribute('data-start', start);
         item.setAttribute('data-event-date', key);
-        item.setAttribute('data-auto', isCouncil ? 'council' : isToshi ? 'toshi' : 'tokadai');
+        item.setAttribute('data-auto', isCouncil ? 'council' : isToshi ? 'toshi' : isPubcom ? 'pubcom' : 'tokadai');
         // 「📅 カレンダーに追加」（KomakiIcs.attach）が読む印。何件目かはその日の予定の並びで決まる
         var same = allEvents[key];
         var at = (Array.isArray(same) ? same : [same]).indexOf(x.ev);
@@ -1627,7 +1661,7 @@ window.KomakiGrade = (function () {
    元データはカレンダーと同じ KomakiEvents()（data/events.json＋自動で足す催し）。schedule.html の一覧と
    events.json の食い違いは auto_gates.py の check 9 が止める。
    ・終わっていない予定（キーの日付が今日以降。何日か続く予定は最終日 "until" が今日以降＝期間中は出し続ける）を、
-     始まる日（"start" があればそれ）の順に MAX 件まで。
+     始まる日（"start" があればそれ）の順に MAX（20）件まで。帯の枠は固定で、中身だけスクロール。
      いちばん近い "day": true の予定は、MAX からはみ出しても必ず入れる（「あと◯日」の札が付く先）。
    ・日付は ja で「10月12日（月）」。他の言語は Intl で同じ情報（月・日・曜日）を出す。
      月単位・期間の予定（"day" の無いもの）は曜日を作らず「10月」「11月〜12月」と月だけを出す。
@@ -1635,9 +1669,12 @@ window.KomakiGrade = (function () {
    ・帯の最後の第1期再編（手書き。data-event-key）と同じ日の予定は描かない（二重になるため）。
    ・札「あと◯日」は日の決まった予定にだけ、DATE COUNTDOWN が data-countdown を見て付ける。 */
 (function () {
+  // 日付の表記（ja「10月12日（月）」、他は Intl）を NOW AUTO（いまの状況の自動の行）と共有する
+  window.KomakiDayLabel = function (k, lang) { return dayLabel(k, lang, new Date().getFullYear()); };
   var box = document.getElementById('upcoming-auto');
   if (!box) return;
-  var MAX = 5;
+  // 2026-12-02 ユーザー指示：最大20件。帯の枠の高さは固定で、中身（.upcoming-list）だけがスクロールする（css/style.css）
+  var MAX = 20;
   var LOCALE = {ja:'ja-JP', en:'en-US', pt:'pt-BR', vi:'vi-VN', tl:'fil-PH', es:'es-419', zh:'zh-Hans-CN', id:'id-ID', ko:'ko-KR', ne:'ne-NP', tr:'tr-TR', my:'my-MM'};
   var WD = '日月火水木金土';
   var skip = {};
@@ -1742,6 +1779,87 @@ window.KomakiGrade = (function () {
   }
   prune();
   document.addEventListener('komaki:i18n-applied', prune);
+})();
+
+/* ===== NOW AUTO（index.html「いまの状況」の自動の行。2026-12-02 ユーザー指示） =====
+   「いまの状況は常に最新の情報で。前日とまったく同じ内容は載せない」。手書きの now_text（いまの状態の核）の
+   下に、予定データ（KomakiEvents()＝events.json＋自動の催し＋都市計画＋パブリックコメント）から毎日組み立てる。
+     ① 最近済んだこと：きのうまでの7日以内に終わった予定（日の決まったもの・期間）を最大2件、過去の書き方で
+     ② いま期間中のこと：始まりと終わりの日が決まった期間（意見募集など）で、今日が期間内のものを最大2件と締切
+     ③ 次の予定：いちばん近い "day": true の予定と「あと◯日」
+   文型は辞書の now_auto_*（各2通り）を日付で交互に使い、同じ種類の件が多いときは日ごとに順番をずらす。
+   時点（now_asof_day）は今日の日付まで入るので、前日と同じ文面にはならない。AI は使わない（ユーザー回答）。
+   辞書の文型は index.html の隠し要素 #now-auto-strings にある（main.js は辞書を直接読めないため）。 */
+(function () {
+  var body = document.querySelector('.now-body');
+  var strings = document.getElementById('now-auto-strings');
+  if (!body || !strings || !window.KomakiEvents) return;
+  var line = document.createElement('span');
+  line.className = 'now-auto';
+  var meta = body.querySelector('.now-meta');
+  body.insertBefore(line, meta);
+  var events = null;
+
+  function iso(d) { return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
+  function toDate(k) { var p = k.split('-'); return new Date(+p[0], +p[1] - 1, +p[2]); }
+  function str(k) { var n = strings.querySelector('[data-nk="' + k + '"]'); return n ? n.textContent : ''; }
+  function esc(v) { return String(v == null ? '' : v).replace(/[&<>"]/g, function (c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function left(days) {
+    if (days === 0) return str('today');
+    if (days === 1) return str('tomorrow');
+    return str('days').replace('{n}', String(days));
+  }
+  function fill(tpl, o) {
+    return tpl.replace(/\{(\w+)\}/g, function (m, k) { return o[k] != null ? '<b>' + esc(o[k]) + '</b>' : m; });
+  }
+  // 同じ種類の件が多いときは、日ごとに先頭をずらす（毎日同じ件だけが出ないように）
+  function rotate(arr, n) { if (!arr.length) return arr; var r = n % arr.length; return arr.slice(r).concat(arr.slice(0, r)); }
+
+  function render() {
+    if (!events) return;
+    var lang = window.KomakiLang();
+    var kids = lang === 'ja' && document.documentElement.classList.contains('kids-mode');
+    var t = new Date(); t.setHours(0, 0, 0, 0);
+    var today = iso(t), day = Math.round(t.getTime() / 864e5), v = day % 2 === 0 ? 'a' : 'b';
+    var weekAgo = iso(new Date(t.getTime() - 7 * 864e5));
+    var label = function (ev) { return kids ? ev.ja : (ev[lang] || ev.en || ev.ja || ''); };
+    var fmt = function (k) { return window.KomakiDayLabel ? window.KomakiDayLabel(k, lang) : k; };
+    var done = [], open = [], next = null;
+    Object.keys(events).forEach(function (k) {
+      (Array.isArray(events[k]) ? events[k] : [events[k]]).forEach(function (ev) {
+        if (!ev) return;
+        var isDay = ev.day === true, isSpan = ev.span === true || (isDay && ev.until && ev.until > k);
+        if (!isDay && !isSpan) return;   // 月単位の予定（仮の日付）は使わない
+        var start = isDay ? k : (ev.start || k), end = isDay && ev.until && ev.until > k ? ev.until : k;
+        if (end < today && end >= weekAgo) done.push({ev: ev, end: end});
+        else if (isSpan && start <= today && end >= today) open.push({ev: ev, end: end});
+        else if (isDay && start > today && (!next || start < next.start)) next = {ev: ev, start: start};
+        else if (isDay && start === today && !isSpan) open.push({ev: ev, end: end, today: true});
+      });
+    });
+    done.sort(function (a, b) { return a.end < b.end ? 1 : -1; });
+    open.sort(function (a, b) { return a.end < b.end ? -1 : 1; });
+    var parts = [];
+    rotate(done, day).slice(0, 2).forEach(function (x) {
+      parts.push(fill(str('done_' + v), {name: label(x.ev), date: fmt(x.end)}));
+    });
+    rotate(open, day).slice(0, 2).forEach(function (x) {
+      var days = Math.round((toDate(x.end) - t) / 864e5);
+      parts.push(x.today ? fill(str('today_ev'), {name: label(x.ev)})
+        : fill(str('open_' + v), {name: label(x.ev), date: fmt(x.end), left: left(days)}));
+    });
+    if (next) {
+      var dn = Math.round((toDate(next.start) - t) / 864e5);
+      parts.push(fill(str('next_' + v), {name: label(next.ev), date: fmt(next.start), left: left(dn)}));
+    }
+    line.innerHTML = parts.join(lang === 'ja' || lang === 'zh' ? '' : ' ');
+    line.hidden = !parts.length;
+    // 時点も今日の日付まで（JavaScript が動かないときは辞書の now_asof＝月だけのまま）
+    var asof = body.querySelector('[data-i18n="now_asof"]');
+    if (asof && str('asof')) asof.textContent = str('asof').replace('{date}', fmt(today));
+  }
+  window.KomakiEvents().then(function (r) { events = r.events || {}; render(); }).catch(function () {});
+  document.addEventListener('komaki:i18n-applied', render);
 })();
 
 /* ===== DATED TEXT（日付を過ぎた文・カードを外す。2026-11-07、日次アイデア 11/3） =====
@@ -5365,7 +5483,7 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
   var tobuP = window.KomakiTokadaiEvents()
     .then(function (list) {
       // 都市計画の日程（kind 'toshi'）は地域の催しではないので、この欄には出さない（review.html に出る）
-      return list.filter(function (x) { return x.src.kind !== 'toshi'; })
+      return list.filter(function (x) { return x.src.kind !== 'toshi' && x.src.kind !== 'pubcom'; })
         .map(function (x) { return x.src.kind === 'council' ? fromCouncil(x.src) : fromTobu(x.src); });
     })
     .catch(function () { return []; });
@@ -5702,6 +5820,88 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
     });
 })();
 
+/* ===== PUBCOM（council.html#pubcom「パブリックコメント（意見募集）」。2026-12-02 ユーザー指示）=====
+   市のパブリックコメント（admin/shisei/shisei/2/ 配下）のうち、東部・市全体の計画・教育・子どもに
+   関わる案件を並べる。data/pubcom.json は .github/scripts/build_pubcom.py が毎日の取得結果から
+   組み立てる生成物で、手編集しない。募集中か終わったかは、期間と今日の日付からここで決める。
+   【事実の欄】案件の題名・期間・担当課だけで、当サイトの見方（🔎・💡）は書かない。
+   見出しは元の公式ページへ直リンク（url は official_links.py の範囲だけ）。出典の行は許可URLの索引。
+   題名は日本語以外で data/headline_i18n.json の訳に置き換える。担当課は日本語のまま（部署名の決まり）。 */
+(function () {
+  var container = document.getElementById('pubcom-container');
+  if (!container) return;
+  var SOURCE_URL = 'https://www.city.komaki.aichi.jp/admin/shisei/shisei/2/index.html';
+  var _l = window.KomakiLang();
+  var T = {
+    open:   {ja:'募集中', en:'Open now', pt:'Aberta', vi:'Đang lấy ý kiến', tl:'Bukas ngayon', es:'Abierta', zh:'征集中', id:'Sedang dibuka', ko:'모집 중', ne:'खुला छ', tr:'Açık', my:'ကောက်ခံနေဆဲ'},
+    soon:   {ja:'これから', en:'Coming up', pt:'Em breve', vi:'Sắp tới', tl:'Paparating', es:'Próximamente', zh:'即将开始', id:'Segera', ko:'예정', ne:'आउँदै', tr:'Yakında', my:'လာမည်'},
+    closed: {ja:'終了', en:'Closed', pt:'Encerrada', vi:'Đã kết thúc', tl:'Sarado na', es:'Cerrada', zh:'已结束', id:'Selesai', ko:'종료', ne:'सकियो', tr:'Kapandı', my:'ပြီးဆုံး'},
+    result: {ja:'結果を公表', en:'Results published', pt:'Resultado publicado', vi:'Đã công bố kết quả', tl:'May resulta na', es:'Resultados publicados', zh:'已公布结果', id:'Hasil diumumkan', ko:'결과 공표', ne:'नतिजा सार्वजनिक', tr:'Sonuç açıklandı', my:'ရလဒ် ထုတ်ပြန်ပြီး'},
+    period: {ja:'募集期間', en:'Period', pt:'Período', vi:'Thời gian', tl:'Panahon', es:'Plazo', zh:'征集期间', id:'Periode', ko:'모집 기간', ne:'अवधि', tr:'Süre', my:'ကာလ'},
+    dept:   {ja:'担当', en:'Office', pt:'Setor', vi:'Bộ phận', tl:'Tanggapan', es:'Oficina', zh:'负责部门', id:'Bagian', ko:'담당', ne:'शाखा', tr:'Birim', my:'တာဝန်ခံ'},
+    east:   {ja:'東部', en:'East', pt:'Zona leste', vi:'Phía Đông', tl:'Silangan', es:'Zona este', zh:'东部', id:'Timur', ko:'동부', ne:'पूर्व', tr:'Doğu', my:'အရှေ့ပိုင်း'},
+    city:   {ja:'まちづくり', en:'Town planning', pt:'Cidade', vi:'Phát triển đô thị', tl:'Pagpaplano ng bayan', es:'Ciudad', zh:'城市建设', id:'Pembangunan kota', ko:'마을 만들기', ne:'सहर विकास', tr:'Şehir', my:'မြို့ပြ'},
+    edu:    {ja:'教育・子ども', en:'Education & children', pt:'Educação e crianças', vi:'Giáo dục & trẻ em', tl:'Edukasyon at bata', es:'Educación y niñez', zh:'教育・儿童', id:'Pendidikan & anak', ko:'교육・어린이', ne:'शिक्षा र बालबालिका', tr:'Eğitim ve çocuklar', my:'ပညာရေးနှင့် ကလေး'},
+    source: {ja:'出典', en:'Source', pt:'Fonte', vi:'Nguồn', tl:'Pinagkunan', es:'Fuente', zh:'来源', id:'Sumber', ko:'출처', ne:'स्रोत', tr:'Kaynak', my:'ရင်းမြစ်'},
+    srcname:{ja:'小牧市「パブリックコメント」', en:'Komaki City “Public Comments” (Japanese)', pt:'Prefeitura de Komaki “Public Comments” (em japonês)', vi:'Thành phố Komaki “Public Comments” (tiếng Nhật)', tl:'Lungsod ng Komaki “Public Comments” (Hapon)', es:'Municipio de Komaki “Public Comments” (en japonés)', zh:'小牧市“公众意见征集”（日文）', id:'Kota Komaki “Public Comments” (bahasa Jepang)', ko:'고마키시 「퍼블릭 코멘트」(일본어)', ne:'कोमाकी नगर “Public Comments” (जापानी)', tr:'Komaki Belediyesi “Public Comments” (Japonca)', my:'Komaki မြို့ “Public Comments” (ဂျပန်)'},
+    empty:  {ja:'いま、該当する意見募集は見つかっていません。', en:'No matching public comment periods at the moment.', pt:'No momento, não há consultas correspondentes.', vi:'Hiện chưa có đợt lấy ý kiến phù hợp.', tl:'Wala pang katugmang public comment sa ngayon.', es:'Por ahora no hay consultas que correspondan.', zh:'目前没有相关的意见征集。', id:'Saat ini belum ada konsultasi yang sesuai.', ko:'지금은 해당하는 의견 모집이 없습니다.', ne:'अहिले मिल्ने राय सङ्कलन छैन।', tr:'Şu anda uygun bir görüş toplama yok.', my:'ယခု ကိုက်ညီသော အကြံပြုချက် ကောက်ခံမှု မရှိပါ။'},
+    error:  {ja:'意見募集の一覧を取得できませんでした。', en:'Could not load the public comment list.', pt:'Não foi possível carregar a lista.', vi:'Không tải được danh sách.', tl:'Hindi ma-load ang listahan.', es:'No se pudo cargar la lista.', zh:'无法加载意见征集列表。', id:'Gagal memuat daftar.', ko:'의견 모집 목록을 가져오지 못했습니다.', ne:'सूची लोड गर्न सकिएन।', tr:'Liste yüklenemedi.', my:'စာရင်းကို မဖွင့်နိုင်ပါ။'}
+  };
+  function tt(k) { return T[k][_l] || T[k].en; }
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) {
+      return {'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c];
+    });
+  }
+  function fmtDate(iso) {
+    var d = new Date(iso + 'T00:00:00');
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(iso || '') || isNaN(d)) return iso || '';
+    return d.toLocaleDateString(_l === 'ja' ? 'ja-JP' : (_l === 'es' ? 'es-419' : _l),
+      {year: 'numeric', month: _l === 'ja' ? 'long' : 'short', day: 'numeric'});
+  }
+  function today() {
+    var d = new Date();
+    return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+  }
+  var dash = (_l === 'ja' || _l === 'zh') ? '〜' : ' – ', colon = (_l === 'ja' || _l === 'zh') ? '：' : ': ';
+
+  function row(it, now) {
+    var st = it.end < now ? 'closed' : it.start > now ? 'soon' : 'open';
+    var marks = (it.reasons || []).map(function (r) { return T[r] ? '<span class="pc-tag pc-tag--' + r + '">' + esc(tt(r)) + '</span>' : ''; }).join('');
+    return '<li class="tobu-item pc-item pc-item--' + st + '"' + (st !== 'closed' ? ' data-countdown="' + esc(it.end) + '"' : '') + '>' +
+             '<div class="tobu-head">' +
+               '<span class="pc-state pc-state--' + st + '">' + esc(tt(st)) + '</span>' +
+               window.KomakiTitleLink('tobu-title', it.title || '', it.url) +
+               (it.result ? '<span class="school-badge">' + esc(tt('result')) + '</span>' : '') +
+             '</div>' +
+             '<span class="tobu-from"><span class="tobu-label">' + esc(tt('period')) + '</span>' + esc(fmtDate(it.start) + dash + fmtDate(it.end)) + '</span>' +
+             (it.dept ? '<span class="tobu-from"><span class="tobu-label">' + esc(tt('dept')) + '</span><span lang="ja" translate="no">' + esc(it.dept) + '</span></span>' : '') +
+             (marks ? '<span class="pc-tags">' + marks + '</span>' : '') +
+           '</li>';
+  }
+
+  fetch('./data/pubcom.json')
+    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function (data) {
+      var now = today();
+      // 募集中・これからを上に、その下に終わったもの（どちらも募集の終わりが遅い順＝JSON の並び）
+      var items = (data.items || []).slice().sort(function (a, b) {
+        var ca = a.end < now ? 1 : 0, cb = b.end < now ? 1 : 0;
+        return ca - cb;
+      });
+      var html = items.length
+        ? '<ul class="tobu-list">' + items.map(function (it) { return row(it, now); }).join('') + '</ul>'
+        : '<p class="school-empty">' + tt('empty') + '</p>';
+      html += '<div class="tobu-source">' + tt('source') + colon +
+              '<a href="' + SOURCE_URL + '" target="_blank" rel="noopener">' + esc(tt('srcname')) + '</a></div>';
+      container.innerHTML = html;
+      window.KomakiHeadline.apply(container);   // 題名を表示言語に
+    })
+    .catch(function () {
+      container.innerHTML = '<p class="official-news-error">' + tt('error') + '</p>';
+    });
+})();
+
 /* ===== NEARBY KOMAKI（about.html#nearby「ほかの地区や、となりのまちでは？」の小牧市のほかの地区の一覧）=====
    2026-11-07 追加（ユーザー指示「随時更新されるように」）。data/nearby_komaki.json は
    .github/scripts/build_nearby_komaki.py が fetch_news.py のスナップショット（303-719-<地区>-*）から
@@ -5866,6 +6066,7 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
     'community-events-container': 'city',
     'tobu-actions-container': 'city',
     'toshikeikaku-container': 'city',
+    'pubcom-container': 'city',
     'kasugai-container': 'kasugai',
     'nearby-komaki-container': 'city',
     'school-news-container': 'schools'
