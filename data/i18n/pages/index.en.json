@@ -190,6 +190,7 @@
   "quiz_next": "Next question",
   "quiz_normal": "Normal",
   "quiz_normal_note": "Questions from all themes.",
+  "quiz_reset": "Erase record",
   "quiz_result": "You got {c} out of {n}",
   "quiz_retry": "Next 5 questions",
   "quiz_right": "Correct!",

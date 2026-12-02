@@ -190,6 +190,7 @@
   "quiz_next": "次の問題",
   "quiz_normal": "ふつう",
   "quiz_normal_note": "すべてのテーマから出題します。",
+  "quiz_reset": "記録を消す",
   "quiz_result": "{n}問中{c}問正解でした",
   "quiz_retry": "次の5問",
   "quiz_right": "正解！",

@@ -559,7 +559,9 @@ def quiz_data():
         for x in items:
             if len(x["o"]) != 3 or len(set(x["o"])) != 3:
                 out.append(f"{name} {x['id']}: 選択肢が3つでない")
-            if x.get("lv") not in ("easy", "hard") or (x.get("lv") == "easy" and not x.get("more")):
+            # かんたん＝「地域のレガシー」（legacy-*）のカードで確かめられる問いだけ。normal は「ふつう」でだけ出る（2026-12-02）
+            if x.get("lv") not in ("easy", "normal", "hard") or (x.get("lv") == "easy" and not str(x.get("more") or "").startswith("legacy-")) \
+                    or (x.get("lv") == "normal" and not x.get("more")):
                 out.append(f"{name} {x['id']}: 難易度の指定がおかしい")
             if not x.get("more") and not x.get("src"):
                 out.append(f"{name} {x['id']}: 飛び先も出どころも無い")
@@ -572,7 +574,8 @@ def quiz_data():
         themes[th] = themes.get(th, 0) + 1
     # お店1〜4（f・g・k・l）は中身で分けるので数が違ってよく、合わせて40問。ほかのテーマは同じ数にそろえる
     shop = sum(themes.get(t, 0) for t in "fgkl")
-    rest = {t: n for t, n in themes.items() if t not in "fgkl"}
+    # q・r（郡誌2・3）は 2026-12-02 のユーザー指示で大山峰正福寺・馬の塔の問いを外したので、数をそろえない
+    rest = {t: n for t, n in themes.items() if t not in "fglkqr"}
     if len(set(rest.values())) > 1 or (rest and shop != 4 * next(iter(rest.values()))):
         out.append(f"テーマの問題数がそろっていない {themes}")
     # つながり（data/quiz_meta.json）：全問に難しさと道があり、道は かんたん→むずかしい の順
@@ -591,7 +594,7 @@ def quiz_data():
         out.append(f"quiz_meta.json: どの道にも入っていない問い {sorted(set(ja) - joined)}")
     for i, x in ja.items():
         d = meta["d"].get(i, 0)
-        if (x["lv"] == "easy" and not 1 <= d <= 3) or (x["lv"] == "hard" and not 3 <= d <= 5):
+        if (x["lv"] == "easy" and not 1 <= d <= 3) or (x["lv"] == "normal" and not 2 <= d <= 4) or (x["lv"] == "hard" and not 3 <= d <= 5):
             out.append(f"quiz_meta.json: {i} の難しさ {d} が lv と合わない")
     # 画面の文言（ui）は13言語で同じキー
     uis = {os.path.basename(f): set(json.load(open(f, encoding="utf-8")).get("ui", {})) for f in glob.glob("data/quiz/*.json")}

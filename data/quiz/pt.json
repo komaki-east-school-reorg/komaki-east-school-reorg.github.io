@@ -51,7 +51,7 @@
   "th_o": "Eventos da comunidade",
   "th_p": "História do condado 1 (aldeias)",
   "th_q": "História do condado 2 (templos)",
-  "th_r": "História do condado 3 (recursos e cavalos)",
+  "th_r": "História do condado 3 (recursos da montanha)",
   "th_s": "“Hikosen” 1 (história de Tokadai)",
   "th_t": "“Hikosen” 2 (túmulos e natureza)",
   "th_u": "Medicina e saúde",
@@ -1580,7 +1580,7 @@
     "Futebol",
     "Kendo"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "m02",
@@ -1592,7 +1592,7 @@
     "Futebol",
     "Tambor"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "m03",
@@ -1604,7 +1604,7 @@
     "Basquete",
     "Natação"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "m04",
@@ -1616,7 +1616,7 @@
     "Shogi",
     "Maratona"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "m05",
@@ -1628,7 +1628,7 @@
     "Sumô",
     "Arco japonês"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "m06",
@@ -1640,7 +1640,7 @@
     "Sumô",
     "Naginata"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "m07",
@@ -1652,7 +1652,7 @@
     "Canto coral",
     "Dança"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "m08",
@@ -1961,7 +1961,7 @@
     "Toka-go",
     "Oyama-go"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "p02",
@@ -1973,7 +1973,7 @@
     "Osaka e Himeji",
     "Gifu e Matsumoto"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "p03",
@@ -1985,7 +1985,7 @@
     "Lago Biwa",
     "Lago Hamana"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "p04",
@@ -1997,7 +1997,7 @@
     "Tsurugaoka",
     "Kamegaike"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "p05",
@@ -2069,7 +2069,7 @@
     "@y1868",
     "@y1955"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "q01",
@@ -2081,7 +2081,7 @@
     "Plantava arroz",
     "Pescava"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "q02",
@@ -2093,7 +2093,7 @@
     "Pinheiro",
     "Caquizeiro"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "q03",
@@ -2105,7 +2105,7 @@
     "13",
     "1300"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "q04",
@@ -2117,7 +2117,7 @@
     "Virou castelo",
     "Mudou para Oyama"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "q05",
@@ -2128,42 +2128,6 @@
     "Futaebori",
     "Oguchi",
     "Iwakura"
-   ],
-   "lv": "hard"
-  },
-  {
-   "id": "q06",
-   "theme": "q",
-   "more": "history.html#hy-oyama",
-   "q": "Segundo a obra, em que ano o Shofukuji do monte Oyama pegou fogo?",
-   "o": [
-    "@y1152",
-    "@y1582",
-    "@y1868"
-   ],
-   "lv": "easy"
-  },
-  {
-   "id": "q07",
-   "theme": "q",
-   "more": "history.html#hy-oyama",
-   "q": "Que pagode tinha o Shofukuji, segundo a obra?",
-   "o": [
-    "De cinco andares",
-    "De sete andares",
-    "Nenhum"
-   ],
-   "lv": "hard"
-  },
-  {
-   "id": "q08",
-   "theme": "q",
-   "more": "history.html#hy-oyama",
-   "q": "Que templo guarda as estátuas do Shofukuji, segundo a obra?",
-   "o": [
-    "Koganji",
-    "Shounji",
-    "Fukugonji"
    ],
    "lv": "hard"
   },
@@ -2201,7 +2165,7 @@
     "Fazer fogo",
     "Tingir"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "r02",
@@ -2213,7 +2177,7 @@
     "Ouro",
     "Sal"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "r03",
@@ -2225,79 +2189,7 @@
     "Petróleo",
     "Gás natural"
    ],
-   "lv": "easy"
-  },
-  {
-   "id": "r04",
-   "theme": "r",
-   "more": "history.html#hy-horse",
-   "q": "As aldeias de Shinogi levavam cavalos enfeitados (Uma-no-to). Aonde iam no início?",
-   "o": [
-    "Santuário Atsuta",
-    "Santuário de Ise",
-    "Santuário Meiji"
-   ],
-   "lv": "easy"
-  },
-  {
-   "id": "r05",
-   "theme": "r",
-   "more": "history.html#hy-horse",
-   "q": "Por volta de 1560, que templo virou o destino dos cavalos?",
-   "o": [
-    "Ryusenji",
-    "Fukugonji",
-    "Templo de Oyama"
-   ],
-   "lv": "hard"
-  },
-  {
-   "id": "r06",
-   "theme": "r",
-   "more": "history.html#hy-horse",
-   "q": "Que aldeia levava o terceiro cavalo no Uma-no-to?",
-   "o": [
-    "Okusa",
-    "Hayashi",
-    "Kamisue"
-   ],
-   "lv": "hard"
-  },
-  {
-   "id": "r07",
-   "theme": "r",
-   "more": "history.html#hy-horse",
-   "q": "Qual era o grito do cortejo Uma-no-to?",
-   "o": [
-    "Yoisa yoisa",
-    "Ei-ei-o",
-    "Soran"
-   ],
-   "lv": "hard"
-  },
-  {
-   "id": "r08",
-   "theme": "r",
-   "more": "history.html#hy-horse",
-   "q": "O que diziam ao se despedir?",
-   "o": [
-    "Abayo",
-    "Saraba",
-    "Gokigenyo"
-   ],
-   "lv": "hard"
-  },
-  {
-   "id": "r09",
-   "theme": "r",
-   "more": "history.html#hy-horse",
-   "q": "Qual destes enfeitava mesmo os cavalos?",
-   "o": [
-    "Gaiola com passarinhos",
-    "Canhão",
-    "Navio dourado"
-   ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "r10",
@@ -2321,7 +2213,7 @@
     "Um parque de diversões",
     "Um apelido de ônibus"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "s02",
@@ -2333,7 +2225,7 @@
     "@y1968",
     "@y2008"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "s03",
@@ -2345,7 +2237,7 @@
     "@y1953",
     "@y1993"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "s04",
@@ -2357,7 +2249,7 @@
     "@y1967",
     "@y2007"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "s05",
@@ -2381,7 +2273,7 @@
     "Galinha",
     "Esquilo"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "s07",
@@ -2393,7 +2285,7 @@
     "Uma estrela",
     "Um pássaro"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "s08",
@@ -2405,7 +2297,7 @@
     "0.8 km",
     "86 km"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "s09",
@@ -2441,7 +2333,7 @@
     "1",
     "12"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "t02",
@@ -2453,7 +2345,7 @@
     "Rosquinha",
     "Bolinho de arroz"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "t03",
@@ -2465,7 +2357,7 @@
     "Monte Komaki",
     "Monte Hakusan"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "t04",
@@ -2477,7 +2369,7 @@
     "Parque Central de Tokadai",
     "Estádio de beisebol"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "t05",
@@ -2489,7 +2381,7 @@
     "Um portão de castelo",
     "Uma locomotiva a vapor"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "t06",
@@ -2513,7 +2405,7 @@
     "Borboleta-da-couve",
     "Borboleta-azul"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "t08",
@@ -2549,7 +2441,7 @@
     "Chabo",
     "Sedosa"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "u01",

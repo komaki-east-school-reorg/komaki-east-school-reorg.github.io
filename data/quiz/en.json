@@ -51,7 +51,7 @@
   "th_o": "Events & Community Efforts",
   "th_p": "County History 1 (Old Villages)",
   "th_q": "County History 2 (Temples & Legends)",
-  "th_r": "County History 3 (Resources & Horses)",
+  "th_r": "County History 3 (Mountain Resources)",
   "th_s": "“Hikosen” 1 (Tokadai’s Story)",
   "th_t": "“Hikosen” 2 (Tombs & Nature)",
   "th_u": "Medicine & Health",
@@ -1580,7 +1580,7 @@
     "Soccer",
     "Kendo"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "m02",
@@ -1592,7 +1592,7 @@
     "Soccer",
     "Drumming"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "m03",
@@ -1604,7 +1604,7 @@
     "Basketball",
     "Swimming"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "m04",
@@ -1616,7 +1616,7 @@
     "Shogi",
     "Marathon"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "m05",
@@ -1628,7 +1628,7 @@
     "Sumo",
     "Japanese archery"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "m06",
@@ -1640,7 +1640,7 @@
     "Sumo",
     "Naginata"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "m07",
@@ -1652,7 +1652,7 @@
     "Choral singing",
     "Dance"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "m08",
@@ -1961,7 +1961,7 @@
     "Toka-go",
     "Oyama-go"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "p02",
@@ -1973,7 +1973,7 @@
     "Osaka and Himeji",
     "Gifu and Matsumoto"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "p03",
@@ -1985,7 +1985,7 @@
     "Lake Biwa",
     "Lake Hamana"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "p04",
@@ -1997,7 +1997,7 @@
     "Tsurugaoka",
     "Kamegaike"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "p05",
@@ -2069,7 +2069,7 @@
     "@y1868",
     "@y1955"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "q01",
@@ -2081,7 +2081,7 @@
     "Planting rice",
     "Fishing"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "q02",
@@ -2093,7 +2093,7 @@
     "Pine",
     "Persimmon"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "q03",
@@ -2105,7 +2105,7 @@
     "13",
     "1300"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "q04",
@@ -2117,7 +2117,7 @@
     "It became a castle",
     "It moved to Oyama"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "q05",
@@ -2128,42 +2128,6 @@
     "Futaebori",
     "Oguchi",
     "Iwakura"
-   ],
-   "lv": "hard"
-  },
-  {
-   "id": "q06",
-   "theme": "q",
-   "more": "history.html#hy-oyama",
-   "q": "According to the county history, in what year did Shofukuji on Mt. Oyama burn?",
-   "o": [
-    "@y1152",
-    "@y1582",
-    "@y1868"
-   ],
-   "lv": "easy"
-  },
-  {
-   "id": "q07",
-   "theme": "q",
-   "more": "history.html#hy-oyama",
-   "q": "What pagoda did Shofukuji have, according to the county history?",
-   "o": [
-    "Five-story",
-    "Seven-story",
-    "None"
-   ],
-   "lv": "hard"
-  },
-  {
-   "id": "q08",
-   "theme": "q",
-   "more": "history.html#hy-oyama",
-   "q": "Which temple keeps Shofukuji’s Buddhist statues, according to the county history?",
-   "o": [
-    "Koganji",
-    "Shounji",
-    "Fukugonji"
    ],
    "lv": "hard"
   },
@@ -2201,7 +2165,7 @@
     "Making fire",
     "Dyeing"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "r02",
@@ -2213,7 +2177,7 @@
     "Gold",
     "Salt"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "r03",
@@ -2225,79 +2189,7 @@
     "Oil",
     "Natural gas"
    ],
-   "lv": "easy"
-  },
-  {
-   "id": "r04",
-   "theme": "r",
-   "more": "history.html#hy-horse",
-   "q": "The Shinogi villages paraded decorated horses (Uma-no-to). Where did they first go?",
-   "o": [
-    "Atsuta Shrine",
-    "Ise Shrine",
-    "Meiji Shrine"
-   ],
-   "lv": "easy"
-  },
-  {
-   "id": "r05",
-   "theme": "r",
-   "more": "history.html#hy-horse",
-   "q": "From about the 1560s, which temple became the horses’ destination?",
-   "o": [
-    "Ryusenji",
-    "Fukugonji",
-    "Oyama Temple"
-   ],
-   "lv": "hard"
-  },
-  {
-   "id": "r06",
-   "theme": "r",
-   "more": "history.html#hy-horse",
-   "q": "Which village provided the third horse in Uma-no-to?",
-   "o": [
-    "Okusa",
-    "Hayashi",
-    "Kamisue"
-   ],
-   "lv": "hard"
-  },
-  {
-   "id": "r07",
-   "theme": "r",
-   "more": "history.html#hy-horse",
-   "q": "What did people chant in the Uma-no-to parade?",
-   "o": [
-    "Yoisa yoisa",
-    "Ei-ei-o",
-    "Soran"
-   ],
-   "lv": "hard"
-  },
-  {
-   "id": "r08",
-   "theme": "r",
-   "more": "history.html#hy-horse",
-   "q": "What did they call to one another on parting?",
-   "o": [
-    "Abayo",
-    "Saraba",
-    "Gokigenyo"
-   ],
-   "lv": "hard"
-  },
-  {
-   "id": "r09",
-   "theme": "r",
-   "more": "history.html#hy-horse",
-   "q": "Which of these really decorated the horses?",
-   "o": [
-    "A cage with small birds",
-    "A cannon",
-    "A golden ship"
-   ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "r10",
@@ -2321,7 +2213,7 @@
     "An amusement park",
     "A bus nickname"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "s02",
@@ -2333,7 +2225,7 @@
     "@y1968",
     "@y2008"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "s03",
@@ -2345,7 +2237,7 @@
     "@y1953",
     "@y1993"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "s04",
@@ -2357,7 +2249,7 @@
     "@y1967",
     "@y2007"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "s05",
@@ -2381,7 +2273,7 @@
     "A chicken",
     "A squirrel"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "s07",
@@ -2393,7 +2285,7 @@
     "A star",
     "A bird"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "s08",
@@ -2405,7 +2297,7 @@
     "0.8 km",
     "86 km"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "s09",
@@ -2441,7 +2333,7 @@
     "1",
     "12"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "t02",
@@ -2453,7 +2345,7 @@
     "A donut",
     "A rice ball"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "t03",
@@ -2465,7 +2357,7 @@
     "Mt. Komaki",
     "Mt. Hakusan"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "t04",
@@ -2477,7 +2369,7 @@
     "Tokadai Central Park",
     "The city ballpark"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "t05",
@@ -2489,7 +2381,7 @@
     "A castle gate",
     "A steam locomotive"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "t06",
@@ -2513,7 +2405,7 @@
     "Cabbage white",
     "Blue butterfly"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "t08",
@@ -2549,7 +2441,7 @@
     "Chabo bantam",
     "Silkie"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "u01",

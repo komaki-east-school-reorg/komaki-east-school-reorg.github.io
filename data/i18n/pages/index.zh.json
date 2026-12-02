@@ -190,6 +190,7 @@
   "quiz_next": "下一题",
   "quiz_normal": "普通",
   "quiz_normal_note": "从所有主题出题。",
+  "quiz_reset": "清除记录",
   "quiz_result": "{n}题中答对了{c}题",
   "quiz_retry": "下5题",
   "quiz_right": "答对了！",

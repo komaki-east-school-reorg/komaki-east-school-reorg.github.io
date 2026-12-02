@@ -1918,32 +1918,6 @@
    }
   },
   {
-   "id": "shofukuji_fire",
-   "y": 1152,
-   "theme": "q",
-   "rt": [
-    "oyama",
-    "temple",
-    "county"
-   ],
-   "more": "history.html#hy-oyama",
-   "name": {
-    "ja": "大山峰正福寺が焼ける（郡誌）",
-    "ja-kids": "大山の 正福寺が やける",
-    "en": "Shofukuji on Mt. Oyama burns",
-    "pt": "Incêndio do Shofukuji no monte Oyama",
-    "vi": "Chùa Shofukuji ở Oyama cháy",
-    "tl": "Nasunog ang Shofukuji sa Oyama",
-    "es": "Se quema el Shofukuji de Oyama",
-    "zh": "大山峰正福寺被烧毁",
-    "id": "Shofukuji di Oyama terbakar",
-    "ko": "오야마 쇼후쿠지 소실",
-    "ne": "Oyama को Shofukuji जल्यो",
-    "tr": "Oyama’daki Shofukuji yanar",
-    "my": "Oyama ရှိ Shofukuji မီးလောင်"
-   }
-  },
-  {
    "id": "hachiman_rank",
    "y": 1867,
    "theme": "q",

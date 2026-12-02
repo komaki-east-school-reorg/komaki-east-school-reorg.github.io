@@ -51,7 +51,7 @@
   "th_o": "Mga kaganapan sa komunidad",
   "th_p": "Kasaysayan ng county 1 (mga nayon)",
   "th_q": "Kasaysayan ng county 2 (mga templo)",
-  "th_r": "Kasaysayan ng county 3 (yaman at kabayo)",
+  "th_r": "Kasaysayan ng county 3 (yaman ng bundok)",
   "th_s": "“Hikosen” 1 (kuwento ng Tokadai)",
   "th_t": "“Hikosen” 2 (libingan at kalikasan)",
   "th_u": "Medisina at kalusugan",
@@ -1580,7 +1580,7 @@
     "Soccer",
     "Kendo"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "m02",
@@ -1592,7 +1592,7 @@
     "Soccer",
     "Tambol"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "m03",
@@ -1604,7 +1604,7 @@
     "Basketball",
     "Paglangoy"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "m04",
@@ -1616,7 +1616,7 @@
     "Shogi",
     "Marathon"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "m05",
@@ -1628,7 +1628,7 @@
     "Sumo",
     "Pamamana"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "m06",
@@ -1640,7 +1640,7 @@
     "Sumo",
     "Naginata"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "m07",
@@ -1652,7 +1652,7 @@
     "Koro",
     "Sayaw"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "m08",
@@ -1961,7 +1961,7 @@
     "Toka-go",
     "Oyama-go"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "p02",
@@ -1973,7 +1973,7 @@
     "Osaka at Himeji",
     "Gifu at Matsumoto"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "p03",
@@ -1985,7 +1985,7 @@
     "Lawa ng Biwa",
     "Lawa ng Hamana"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "p04",
@@ -1997,7 +1997,7 @@
     "Tsurugaoka",
     "Kamegaike"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "p05",
@@ -2069,7 +2069,7 @@
     "@y1868",
     "@y1955"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "q01",
@@ -2081,7 +2081,7 @@
     "Nagtatanim ng palay",
     "Nangingisda"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "q02",
@@ -2093,7 +2093,7 @@
     "Pino",
     "Persimmon"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "q03",
@@ -2105,7 +2105,7 @@
     "13",
     "1300"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "q04",
@@ -2117,7 +2117,7 @@
     "Naging kastilyo",
     "Lumipat sa Oyama"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "q05",
@@ -2128,42 +2128,6 @@
     "Futaebori",
     "Oguchi",
     "Iwakura"
-   ],
-   "lv": "hard"
-  },
-  {
-   "id": "q06",
-   "theme": "q",
-   "more": "history.html#hy-oyama",
-   "q": "Anong taon nasunog ang Shofukuji sa Mt. Oyama ayon sa kasaysayan ng county?",
-   "o": [
-    "@y1152",
-    "@y1582",
-    "@y1868"
-   ],
-   "lv": "easy"
-  },
-  {
-   "id": "q07",
-   "theme": "q",
-   "more": "history.html#hy-oyama",
-   "q": "Anong pagoda mayroon ang Shofukuji?",
-   "o": [
-    "Limang palapag",
-    "Pitong palapag",
-    "Wala"
-   ],
-   "lv": "hard"
-  },
-  {
-   "id": "q08",
-   "theme": "q",
-   "more": "history.html#hy-oyama",
-   "q": "Aling templo ang nag-iingat ng mga estatwa ng Shofukuji?",
-   "o": [
-    "Koganji",
-    "Shounji",
-    "Fukugonji"
    ],
    "lv": "hard"
   },
@@ -2201,7 +2165,7 @@
     "Pansindi",
     "Pangkulay"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "r02",
@@ -2213,7 +2177,7 @@
     "Ginto",
     "Asin"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "r03",
@@ -2225,79 +2189,7 @@
     "Langis",
     "Natural gas"
    ],
-   "lv": "easy"
-  },
-  {
-   "id": "r04",
-   "theme": "r",
-   "more": "history.html#hy-horse",
-   "q": "Naghahandog ng pinalamutiang kabayo ang mga nayon ng Shinogi (Uma-no-to). Saan sila unang pumupunta?",
-   "o": [
-    "Dambana ng Atsuta",
-    "Dambana ng Ise",
-    "Dambana ng Meiji"
-   ],
-   "lv": "easy"
-  },
-  {
-   "id": "r05",
-   "theme": "r",
-   "more": "history.html#hy-horse",
-   "q": "Mula mga 1560, aling templo ang naging destinasyon ng mga kabayo?",
-   "o": [
-    "Ryusenji",
-    "Fukugonji",
-    "Templo ng Oyama"
-   ],
-   "lv": "hard"
-  },
-  {
-   "id": "r06",
-   "theme": "r",
-   "more": "history.html#hy-horse",
-   "q": "Aling nayon ang nagdala ng ikatlong kabayo sa Uma-no-to?",
-   "o": [
-    "Okusa",
-    "Hayashi",
-    "Kamisue"
-   ],
-   "lv": "hard"
-  },
-  {
-   "id": "r07",
-   "theme": "r",
-   "more": "history.html#hy-horse",
-   "q": "Ano ang sigaw sa parada ng Uma-no-to?",
-   "o": [
-    "Yoisa yoisa",
-    "Ei-ei-o",
-    "Soran"
-   ],
-   "lv": "hard"
-  },
-  {
-   "id": "r08",
-   "theme": "r",
-   "more": "history.html#hy-horse",
-   "q": "Ano ang sinasabi nila sa paghihiwalay?",
-   "o": [
-    "Abayo",
-    "Saraba",
-    "Gokigenyo"
-   ],
-   "lv": "hard"
-  },
-  {
-   "id": "r09",
-   "theme": "r",
-   "more": "history.html#hy-horse",
-   "q": "Alin dito ang talagang palamuti ng kabayo?",
-   "o": [
-    "Hawlang may maliliit na ibon",
-    "Kanyon",
-    "Gintong barko"
-   ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "r10",
@@ -2321,7 +2213,7 @@
     "Amusement park",
     "Palayaw ng bus"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "s02",
@@ -2333,7 +2225,7 @@
     "@y1968",
     "@y2008"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "s03",
@@ -2345,7 +2237,7 @@
     "@y1953",
     "@y1993"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "s04",
@@ -2357,7 +2249,7 @@
     "@y1967",
     "@y2007"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "s05",
@@ -2381,7 +2273,7 @@
     "Manok",
     "Squirrel"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "s07",
@@ -2393,7 +2285,7 @@
     "Bituin",
     "Ibon"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "s08",
@@ -2405,7 +2297,7 @@
     "0.8 km",
     "86 km"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "s09",
@@ -2441,7 +2333,7 @@
     "1",
     "12"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "t02",
@@ -2453,7 +2345,7 @@
     "Donut",
     "Bola ng kanin"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "t03",
@@ -2465,7 +2357,7 @@
     "Mt. Komaki",
     "Mt. Hakusan"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "t04",
@@ -2477,7 +2369,7 @@
     "Tokadai Central Park",
     "Baseball stadium"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "t05",
@@ -2489,7 +2381,7 @@
     "Tarangkahan ng kastilyo",
     "Steam locomotive"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "t06",
@@ -2513,7 +2405,7 @@
     "Puting paruparo",
     "Asul na paruparo"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "t08",
@@ -2549,7 +2441,7 @@
     "Chabo",
     "Silkie"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "u01",

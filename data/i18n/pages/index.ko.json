@@ -190,6 +190,7 @@
   "quiz_next": "다음 문제",
   "quiz_normal": "보통",
   "quiz_normal_note": "모든 주제에서 출제합니다.",
+  "quiz_reset": "기록 지우기",
   "quiz_result": "{n}문제 중 {c}문제 정답",
   "quiz_retry": "다음 5문제",
   "quiz_right": "정답!",

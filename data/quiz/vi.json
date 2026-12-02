@@ -51,7 +51,7 @@
   "th_o": "Sự kiện cộng đồng",
   "th_p": "Sử quận 1 (làng xưa)",
   "th_q": "Sử quận 2 (đền chùa)",
-  "th_r": "Sử quận 3 (sản vật và ngựa)",
+  "th_r": "Sử quận 3 (sản vật núi)",
   "th_s": "“Hikosen” 1 (chuyện Tokadai)",
   "th_t": "“Hikosen” 2 (mộ cổ và thiên nhiên)",
   "th_u": "Y tế và sức khỏe",
@@ -1580,7 +1580,7 @@
     "Bóng đá",
     "Kiếm đạo"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "m02",
@@ -1592,7 +1592,7 @@
     "Bóng đá",
     "Trống"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "m03",
@@ -1604,7 +1604,7 @@
     "Bóng rổ",
     "Bơi"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "m04",
@@ -1616,7 +1616,7 @@
     "Cờ shogi",
     "Marathon"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "m05",
@@ -1628,7 +1628,7 @@
     "Sumo",
     "Cung đạo"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "m06",
@@ -1640,7 +1640,7 @@
     "Sumo",
     "Naginata"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "m07",
@@ -1652,7 +1652,7 @@
     "Hợp xướng",
     "Nhảy"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "m08",
@@ -1961,7 +1961,7 @@
     "Toka-go",
     "Oyama-go"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "p02",
@@ -1973,7 +1973,7 @@
     "Osaka và Himeji",
     "Gifu và Matsumoto"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "p03",
@@ -1985,7 +1985,7 @@
     "Hồ Biwa",
     "Hồ Hamana"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "p04",
@@ -1997,7 +1997,7 @@
     "Tsurugaoka",
     "Kamegaike"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "p05",
@@ -2069,7 +2069,7 @@
     "@y1868",
     "@y1955"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "q01",
@@ -2081,7 +2081,7 @@
     "Cấy lúa",
     "Câu cá"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "q02",
@@ -2093,7 +2093,7 @@
     "Thông",
     "Hồng"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "q03",
@@ -2105,7 +2105,7 @@
     "13",
     "1300"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "q04",
@@ -2117,7 +2117,7 @@
     "Thành lâu đài",
     "Dời đến Oyama"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "q05",
@@ -2128,42 +2128,6 @@
     "Futaebori",
     "Oguchi",
     "Iwakura"
-   ],
-   "lv": "hard"
-  },
-  {
-   "id": "q06",
-   "theme": "q",
-   "more": "history.html#hy-oyama",
-   "q": "Theo sử quận, chùa Shofukuji trên núi Oyama cháy năm nào?",
-   "o": [
-    "@y1152",
-    "@y1582",
-    "@y1868"
-   ],
-   "lv": "easy"
-  },
-  {
-   "id": "q07",
-   "theme": "q",
-   "more": "history.html#hy-oyama",
-   "q": "Theo sử quận, Shofukuji từng có tháp gì?",
-   "o": [
-    "Tháp năm tầng",
-    "Tháp bảy tầng",
-    "Không có"
-   ],
-   "lv": "hard"
-  },
-  {
-   "id": "q08",
-   "theme": "q",
-   "more": "history.html#hy-oyama",
-   "q": "Theo sử quận, tượng Phật của Shofukuji được giữ ở chùa nào?",
-   "o": [
-    "Koganji",
-    "Shounji",
-    "Fukugonji"
    ],
    "lv": "hard"
   },
@@ -2201,7 +2165,7 @@
     "Đánh lửa",
     "Nhuộm"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "r02",
@@ -2213,7 +2177,7 @@
     "Vàng",
     "Muối"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "r03",
@@ -2225,79 +2189,7 @@
     "Dầu mỏ",
     "Khí tự nhiên"
    ],
-   "lv": "easy"
-  },
-  {
-   "id": "r04",
-   "theme": "r",
-   "more": "history.html#hy-horse",
-   "q": "Các làng Shinogi dâng ngựa trang trí (Uma-no-to). Ban đầu họ đi đâu?",
-   "o": [
-    "Đền Atsuta",
-    "Đền Ise",
-    "Đền Meiji"
-   ],
-   "lv": "easy"
-  },
-  {
-   "id": "r05",
-   "theme": "r",
-   "more": "history.html#hy-horse",
-   "q": "Từ khoảng thập niên 1560, đích đến của ngựa là chùa nào?",
-   "o": [
-    "Ryusenji",
-    "Fukugonji",
-    "Chùa Oyama"
-   ],
-   "lv": "hard"
-  },
-  {
-   "id": "r06",
-   "theme": "r",
-   "more": "history.html#hy-horse",
-   "q": "Làng nào đưa con ngựa thứ ba trong Uma-no-to?",
-   "o": [
-    "Okusa",
-    "Hayashi",
-    "Kamisue"
-   ],
-   "lv": "hard"
-  },
-  {
-   "id": "r07",
-   "theme": "r",
-   "more": "history.html#hy-horse",
-   "q": "Tiếng hô của đoàn Uma-no-to là gì?",
-   "o": [
-    "Yoisa yoisa",
-    "Ei-ei-o",
-    "Soran"
-   ],
-   "lv": "hard"
-  },
-  {
-   "id": "r08",
-   "theme": "r",
-   "more": "history.html#hy-horse",
-   "q": "Lúc chia tay họ nói gì?",
-   "o": [
-    "Abayo",
-    "Saraba",
-    "Gokigenyo"
-   ],
-   "lv": "hard"
-  },
-  {
-   "id": "r09",
-   "theme": "r",
-   "more": "history.html#hy-horse",
-   "q": "Thứ nào thật sự dùng để trang trí ngựa?",
-   "o": [
-    "Lồng chim nhỏ",
-    "Đại bác",
-    "Thuyền vàng"
-   ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "r10",
@@ -2321,7 +2213,7 @@
     "Công viên giải trí",
     "Biệt danh xe buýt"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "s02",
@@ -2333,7 +2225,7 @@
     "@y1968",
     "@y2008"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "s03",
@@ -2345,7 +2237,7 @@
     "@y1953",
     "@y1993"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "s04",
@@ -2357,7 +2249,7 @@
     "@y1967",
     "@y2007"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "s05",
@@ -2381,7 +2273,7 @@
     "Gà",
     "Sóc"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "s07",
@@ -2393,7 +2285,7 @@
     "Ngôi sao",
     "Con chim"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "s08",
@@ -2405,7 +2297,7 @@
     "0.8 km",
     "86 km"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "s09",
@@ -2441,7 +2333,7 @@
     "1",
     "12"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "t02",
@@ -2453,7 +2345,7 @@
     "Bánh vòng",
     "Cơm nắm"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "t03",
@@ -2465,7 +2357,7 @@
     "Núi Komaki",
     "Núi Hakusan"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "t04",
@@ -2477,7 +2369,7 @@
     "Công viên Trung tâm Tokadai",
     "Sân bóng chày"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "t05",
@@ -2489,7 +2381,7 @@
     "Cổng thành",
     "Đầu máy hơi nước"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "t06",
@@ -2513,7 +2405,7 @@
     "Bướm cải trắng",
     "Bướm xanh"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "t08",
@@ -2549,7 +2441,7 @@
     "Gà chabo",
     "Gà ác"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "u01",

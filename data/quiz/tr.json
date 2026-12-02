@@ -51,7 +51,7 @@
   "th_o": "Etkinlikler",
   "th_p": "İlçe tarihi 1 (eski köyler)",
   "th_q": "İlçe tarihi 2 (tapınaklar)",
-  "th_r": "İlçe tarihi 3 (kaynaklar ve atlar)",
+  "th_r": "İlçe tarihi 3 (dağın kaynakları)",
   "th_s": "“Hikosen” 1 (Tokadai’nin öyküsü)",
   "th_t": "“Hikosen” 2 (höyükler ve doğa)",
   "th_u": "Tıp ve sağlık",
@@ -1580,7 +1580,7 @@
     "Futbol",
     "Kendo"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "m02",
@@ -1592,7 +1592,7 @@
     "Futbol",
     "Davul"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "m03",
@@ -1604,7 +1604,7 @@
     "Basketbol",
     "Yüzme"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "m04",
@@ -1616,7 +1616,7 @@
     "Shogi",
     "Maraton"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "m05",
@@ -1628,7 +1628,7 @@
     "Sumo",
     "Japon okçuluğu"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "m06",
@@ -1640,7 +1640,7 @@
     "Sumo",
     "Naginata"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "m07",
@@ -1652,7 +1652,7 @@
     "Koro",
     "Dans"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "m08",
@@ -1961,7 +1961,7 @@
     "Toka-go",
     "Oyama-go"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "p02",
@@ -1973,7 +1973,7 @@
     "Osaka ve Himeji",
     "Gifu ve Matsumoto"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "p03",
@@ -1985,7 +1985,7 @@
     "Biwa Gölü",
     "Hamana Gölü"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "p04",
@@ -1997,7 +1997,7 @@
     "Tsurugaoka",
     "Kamegaike"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "p05",
@@ -2069,7 +2069,7 @@
     "@y1868",
     "@y1955"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "q01",
@@ -2081,7 +2081,7 @@
     "Pirinç dikerken",
     "Balık tutarken"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "q02",
@@ -2093,7 +2093,7 @@
     "Çam",
     "Trabzon hurması"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "q03",
@@ -2105,7 +2105,7 @@
     "13",
     "1300"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "q04",
@@ -2117,7 +2117,7 @@
     "Kale oldu",
     "Oyama’ya taşındı"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "q05",
@@ -2128,42 +2128,6 @@
     "Futaebori",
     "Oguchi",
     "Iwakura"
-   ],
-   "lv": "hard"
-  },
-  {
-   "id": "q06",
-   "theme": "q",
-   "more": "history.html#hy-oyama",
-   "q": "İlçe tarihine göre Oyama Dağı’ndaki Shofukuji hangi yıl yandı?",
-   "o": [
-    "@y1152",
-    "@y1582",
-    "@y1868"
-   ],
-   "lv": "easy"
-  },
-  {
-   "id": "q07",
-   "theme": "q",
-   "more": "history.html#hy-oyama",
-   "q": "İlçe tarihine göre Shofukuji’de nasıl bir pagoda vardı?",
-   "o": [
-    "Beş katlı",
-    "Yedi katlı",
-    "Yoktu"
-   ],
-   "lv": "hard"
-  },
-  {
-   "id": "q08",
-   "theme": "q",
-   "more": "history.html#hy-oyama",
-   "q": "İlçe tarihine göre Shofukuji’nin heykelleri hangi tapınakta?",
-   "o": [
-    "Koganji",
-    "Shounji",
-    "Fukugonji"
    ],
    "lv": "hard"
   },
@@ -2201,7 +2165,7 @@
     "Ateş yakma",
     "Boyama"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "r02",
@@ -2213,7 +2177,7 @@
     "Altın",
     "Tuz"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "r03",
@@ -2225,79 +2189,7 @@
     "Petrol",
     "Doğal gaz"
    ],
-   "lv": "easy"
-  },
-  {
-   "id": "r04",
-   "theme": "r",
-   "more": "history.html#hy-horse",
-   "q": "Shinogi köyleri süslü atlar sunardı (Uma-no-to). İlk başta nereye giderlerdi?",
-   "o": [
-    "Atsuta Mabedi",
-    "Ise Mabedi",
-    "Meiji Mabedi"
-   ],
-   "lv": "easy"
-  },
-  {
-   "id": "r05",
-   "theme": "r",
-   "more": "history.html#hy-horse",
-   "q": "1560’lardan itibaren atların gittiği tapınak hangisiydi?",
-   "o": [
-    "Ryusenji",
-    "Fukugonji",
-    "Oyama Tapınağı"
-   ],
-   "lv": "hard"
-  },
-  {
-   "id": "r06",
-   "theme": "r",
-   "more": "history.html#hy-horse",
-   "q": "Uma-no-to’da üçüncü atı hangi köy verirdi?",
-   "o": [
-    "Okusa",
-    "Hayashi",
-    "Kamisue"
-   ],
-   "lv": "hard"
-  },
-  {
-   "id": "r07",
-   "theme": "r",
-   "more": "history.html#hy-horse",
-   "q": "Uma-no-to alayının haykırışı neydi?",
-   "o": [
-    "Yoisa yoisa",
-    "Ei-ei-o",
-    "Soran"
-   ],
-   "lv": "hard"
-  },
-  {
-   "id": "r08",
-   "theme": "r",
-   "more": "history.html#hy-horse",
-   "q": "Ayrılırken birbirlerine ne derlerdi?",
-   "o": [
-    "Abayo",
-    "Saraba",
-    "Gokigenyo"
-   ],
-   "lv": "hard"
-  },
-  {
-   "id": "r09",
-   "theme": "r",
-   "more": "history.html#hy-horse",
-   "q": "Hangisi gerçekten atları süslerdi?",
-   "o": [
-    "Küçük kuş kafesi",
-    "Top",
-    "Altın gemi"
-   ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "r10",
@@ -2321,7 +2213,7 @@
     "Lunapark",
     "Otobüs lakabı"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "s02",
@@ -2333,7 +2225,7 @@
     "@y1968",
     "@y2008"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "s03",
@@ -2345,7 +2237,7 @@
     "@y1953",
     "@y1993"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "s04",
@@ -2357,7 +2249,7 @@
     "@y1967",
     "@y2007"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "s05",
@@ -2381,7 +2273,7 @@
     "Tavuk",
     "Sincap"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "s07",
@@ -2393,7 +2285,7 @@
     "Yıldız",
     "Kuş"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "s08",
@@ -2405,7 +2297,7 @@
     "0.8 km",
     "86 km"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "s09",
@@ -2441,7 +2333,7 @@
     "1",
     "12"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "t02",
@@ -2453,7 +2345,7 @@
     "Halka tatlısı",
     "Pirinç topu"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "t03",
@@ -2465,7 +2357,7 @@
     "Komaki Dağı",
     "Hakusan Dağı"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "t04",
@@ -2477,7 +2369,7 @@
     "Tokadai Merkez Parkı",
     "Beyzbol stadyumu"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "t05",
@@ -2489,7 +2381,7 @@
     "Kale kapısı",
     "Buharlı lokomotif"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "t06",
@@ -2513,7 +2405,7 @@
     "Lahana kelebeği",
     "Mavi kelebek"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "t08",
@@ -2549,7 +2441,7 @@
     "Chabo",
     "İpek tavuğu"
    ],
-   "lv": "easy"
+   "lv": "normal"
   },
   {
    "id": "u01",

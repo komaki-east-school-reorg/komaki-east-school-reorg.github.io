@@ -32,10 +32,14 @@
     }
     function one(arr, rand) { return arr.length ? arr[Math.floor(rand() * arr.length)] : null; }
     function make(id, c, q, opts, used, d, extraRt) {
-      var easy = used.every(function (f) { return !!f.more; });
-      var it = { id: id, gen: true, theme: c.theme, q: q, o: opts, lv: easy ? 'easy' : 'hard',
-        d: easy ? clamp(d, 1, 3) : clamp(d, 3, 5), routes: (c.rt || []).concat(extraRt || []) };
-      if (easy || !c.src) it.more = c.more || null; else it.src = c.src;
+      // かんたん＝「地域のレガシー」のカード（legacy-*）だけで確かめられる問い（2026-12-02 ユーザー指示）。
+      // ほかのページのカードで確かめられる問いは「ふつう」でだけ出す（lv: normal）
+      var onCard = used.every(function (f) { return !!f.more; });
+      var easy = onCard && used.every(function (f) { return String(f.more).indexOf('legacy-') === 0; });
+      var lv = easy ? 'easy' : onCard ? 'normal' : 'hard';
+      var it = { id: id, gen: true, theme: c.theme, q: q, o: opts, lv: lv,
+        d: lv === 'easy' ? clamp(d, 1, 3) : lv === 'normal' ? clamp(d, 2, 4) : clamp(d, 3, 5), routes: (c.rt || []).concat(extraRt || []) };
+      if (onCard || !c.src) it.more = c.more || null; else it.src = c.src;
       return it;
     }
     var withTown = facts.filter(function (f) { return f.town; });
@@ -128,7 +132,7 @@
     function diff(id) {
       if (byId[id].d) return byId[id].d;
       var d = meta && meta.d && meta.d[id];
-      return d || (byId[id].lv === 'easy' ? 2 : 4);
+      return d || (byId[id].lv === 'easy' ? 2 : byId[id].lv === 'normal' ? 3 : 4);
     }
     /* 組み立てた問題を候補に足す／いらなくなったものを外す（手書きの問いは外さない） */
     function add(list) {
@@ -398,6 +402,8 @@
       b.setAttribute('aria-pressed', mode === m ? 'true' : 'false');
       row.appendChild(b);
     });
+    // 専用ページ以外でも記録を消せるように（専用ページはマップの下にあるので出さない）。記録が無いときは出さない
+    if (!isPage && hasRecord() && t('reset')) row.appendChild(btn(t('reset'), 'east-quiz-reset', resetRecord));
     modeBox.appendChild(row);
     modeBox.appendChild(el('p', 'east-quiz-mode-note', t('note_' + mode)));
   }
@@ -509,6 +515,19 @@
       }));
     }
   }
+  /* 記録を消す（専用ページのマップの下と、トップ・community.html の枠の難易度の行。2026-12-02 ユーザー指示） */
+  function hasRecord() {
+    return state.rounds > 0 || Object.keys(state.seen).length > 0;
+  }
+  function resetRecord() {
+    if (!window.confirm(ui.reset_ask || '')) return;
+    try { localStorage.removeItem(KEY); } catch (e) {}
+    var fresh = blank();
+    Object.keys(state).forEach(function (k) { delete state[k]; });
+    Object.keys(fresh).forEach(function (k) { state[k] = fresh[k]; });
+    focus = null; rec = null; newRound(); draw(); drawMap();
+    if (window.KomakiCount) window.KomakiCount('quiz/reset');
+  }
   /* 専用ページの「テーマの制覇マップ」 */
   function drawMap() {
     if (!isPage || !engine) return;
@@ -536,15 +555,7 @@
     var reset = mapBox.querySelector('.quiz-reset');
     if (reset && !reset.dataset.bound) {
       reset.dataset.bound = '1';
-      reset.addEventListener('click', function () {
-        if (!window.confirm(ui.reset_ask || '')) return;
-        try { localStorage.removeItem(KEY); } catch (e) {}
-        var fresh = blank();
-        Object.keys(state).forEach(function (k) { delete state[k]; });
-        Object.keys(fresh).forEach(function (k) { state[k] = fresh[k]; });
-        focus = null; rec = null; newRound(); draw(); drawMap();
-        if (window.KomakiCount) window.KomakiCount('quiz/reset');
-      });
+      reset.addEventListener('click', resetRecord);
     }
     mapBox.hidden = false;
   }
