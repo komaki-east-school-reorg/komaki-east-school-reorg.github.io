@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T11:08:03Z",
+  "fetched_at": "2026-12-02T17:40:44Z",
   "source": "各校公式ホームページ（小牧市立学校）",
   "max_items": 3,
   "schools": [
@@ -13,22 +13,138 @@
         "zh": "桃陵中学"
       },
       "url": "https://www.komaki-aic.ed.jp/toryo-j/",
-      "latest_date": "2026-12-01",
+      "latest_date": "2026-12-02",
       "items": [
+        {
+          "title": "美術作品",
+          "date": "2026-12-02",
+          "url": "https://www.komaki-aic.ed.jp/toryo_j/weblog/136732626?tm=20261202153347"
+        },
+        {
+          "title": "３年生体育",
+          "date": "2026-12-02",
+          "url": "https://www.komaki-aic.ed.jp/toryo_j/weblog/136746409?tm=20261202103213"
+        },
         {
           "title": "市民スポーツ大会（団体戦） 卓球部",
           "date": "2026-12-01",
           "url": "https://www.komaki-aic.ed.jp/toryo_j/weblog/136744538?tm=20261201175704"
+        }
+      ]
+    },
+    {
+      "slug": "sue-e",
+      "level": "elem",
+      "names": {
+        "ja": "陶小学校",
+        "ja_kids": "すえ小学校",
+        "en": "Sue Elem. School",
+        "zh": "陶小学"
+      },
+      "url": "https://www.komaki-aic.ed.jp/sue-e/",
+      "latest_date": "2026-12-02",
+      "items": [
+        {
+          "title": "12/2 今日の給食",
+          "date": "2026-12-02",
+          "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136749769?tm=20261202135929"
         },
         {
-          "title": "あおぞら市場にて謎解き",
-          "date": "2026-11-30",
-          "url": "https://www.komaki-aic.ed.jp/toryo_j/weblog/136732418?tm=20261130095642"
+          "title": "12/1 今日の給食",
+          "date": "2026-12-02",
+          "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136741996?tm=20261201135842"
         },
         {
-          "title": "人権教室",
-          "date": "2026-11-27",
-          "url": "https://www.komaki-aic.ed.jp/toryo_j/weblog/136727893?tm=20261127161838"
+          "title": "12/1 保育園の子たちとの交流会（１年生）",
+          "date": "2026-12-02",
+          "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136749728?tm=20261202135618"
+        }
+      ]
+    },
+    {
+      "slug": "shinooka-j",
+      "level": "jhs",
+      "names": {
+        "ja": "篠岡中学校",
+        "ja_kids": "しのおか中学校",
+        "en": "Shinooka Junior High",
+        "zh": "篠冈中学"
+      },
+      "url": "https://www.komaki-aic.ed.jp/shinooka-j/",
+      "latest_date": "2026-12-02",
+      "items": [
+        {
+          "title": "２年生 職業人体験 事前訪問",
+          "date": "2026-12-02",
+          "url": "https://www.komaki-aic.ed.jp/shinooka_j/weblog/136753091?tm=20261202190559"
+        },
+        {
+          "title": "１年生 懇談会１日目",
+          "date": "2026-12-02",
+          "url": "https://www.komaki-aic.ed.jp/shinooka_j/weblog/136751075?tm=20261202153631"
+        },
+        {
+          "title": "１年生 上方講談コラボ授業",
+          "date": "2026-12-02",
+          "url": "https://www.komaki-aic.ed.jp/shinooka_j/weblog/136746528?tm=20261202094043"
+        }
+      ]
+    },
+    {
+      "slug": "shinooka-e",
+      "level": "elem",
+      "names": {
+        "ja": "篠岡小学校",
+        "ja_kids": "しのおか小学校",
+        "en": "Shinooka Elem. School",
+        "zh": "篠冈小学"
+      },
+      "url": "https://www.komaki-aic.ed.jp/shinooka-e/",
+      "latest_date": "2026-12-02",
+      "items": [
+        {
+          "title": "総合：豆腐作り",
+          "date": "2026-12-02",
+          "url": "https://www.komaki-aic.ed.jp/shinooka_e2/weblog/136752752?tm=20261202181311"
+        },
+        {
+          "title": "今回のしのキッズは",
+          "date": "2026-12-02",
+          "url": "https://www.komaki-aic.ed.jp/shinooka_e2/weblog/136746512?tm=20261202093936"
+        },
+        {
+          "title": "社会：消防署見学",
+          "date": "2026-12-01",
+          "url": "https://www.komaki-aic.ed.jp/shinooka_e2/weblog/136745529?tm=20261201204956"
+        }
+      ]
+    },
+    {
+      "slug": "ohshiro-e",
+      "level": "elem",
+      "names": {
+        "ja": "大城小学校",
+        "ja_kids": "おおしろ小学校",
+        "en": "Oshiro Elem. School",
+        "zh": "大城小学"
+      },
+      "url": "https://www.komaki-aic.ed.jp/ohshiro-e/",
+      "latest_date": "2026-12-02",
+      "items": [
+        {
+          "title": "【３年生】４年生にオススメの一冊しょうかい",
+          "date": "2026-12-02",
+          "url": "https://www.komaki-aic.ed.jp/ohshiro_e/weblog/136753165?tm=20261202192450"
+        },
+        {
+          "title": "夢の教室（５年生）",
+          "date": "2026-12-02",
+          "url": "https://www.komaki-aic.ed.jp/ohshiro_e/weblog/136753299?tm=20261202195822"
+        },
+        {
+          "title": "自国の文化を調べよう",
+          "date": "2026-12-02",
+          "url": "https://www.komaki-aic.ed.jp/ohshiro_e/weblog/136751966?tm=20261202164858"
         }
       ]
     },
@@ -58,93 +174,6 @@
           "title": "修学旅行から帰ってきました",
           "date": "2026-12-01",
           "url": "https://www.komaki-aic.ed.jp/hikarigaoka_e/weblog/136744665?tm=20261201174642"
-        }
-      ]
-    },
-    {
-      "slug": "sue-e",
-      "level": "elem",
-      "names": {
-        "ja": "陶小学校",
-        "ja_kids": "すえ小学校",
-        "en": "Sue Elem. School",
-        "zh": "陶小学"
-      },
-      "url": "https://www.komaki-aic.ed.jp/sue-e/",
-      "latest_date": "2026-11-30",
-      "items": [
-        {
-          "title": "美ら海水族館の方とのインタビュー学習",
-          "date": "2026-11-30",
-          "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136736897?tm=20261130170632"
-        },
-        {
-          "title": "11/30 今日の給食",
-          "date": "2026-11-30",
-          "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136734882?tm=20261130140828"
-        },
-        {
-          "title": "11/30 理科：物のとけ方（５年生）",
-          "date": "2026-11-30",
-          "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136734257?tm=20261130125901"
-        }
-      ]
-    },
-    {
-      "slug": "shinooka-e",
-      "level": "elem",
-      "names": {
-        "ja": "篠岡小学校",
-        "ja_kids": "しのおか小学校",
-        "en": "Shinooka Elem. School",
-        "zh": "篠冈小学"
-      },
-      "url": "https://www.komaki-aic.ed.jp/shinooka-e/",
-      "latest_date": "2026-11-30",
-      "items": [
-        {
-          "title": "2年生：お話の作者になろう",
-          "date": "2026-11-30",
-          "url": "https://www.komaki-aic.ed.jp/shinooka_e2/weblog/136737200?tm=20261130173712"
-        },
-        {
-          "title": "３年生：漢字の意味",
-          "date": "2026-11-30",
-          "url": "https://www.komaki-aic.ed.jp/shinooka_e2/weblog/136737169?tm=20261130173308"
-        },
-        {
-          "title": "国語：秋の夕",
-          "date": "2026-11-30",
-          "url": "https://www.komaki-aic.ed.jp/shinooka_e2/weblog/136737131?tm=20261130172855"
-        }
-      ]
-    },
-    {
-      "slug": "ohshiro-e",
-      "level": "elem",
-      "names": {
-        "ja": "大城小学校",
-        "ja_kids": "おおしろ小学校",
-        "en": "Oshiro Elem. School",
-        "zh": "大城小学"
-      },
-      "url": "https://www.komaki-aic.ed.jp/ohshiro-e/",
-      "latest_date": "2026-11-30",
-      "items": [
-        {
-          "title": "２年生 生活科 もっとなかよし町たんけん ～城山郵便局＆パンベルチーム～",
-          "date": "2026-11-30",
-          "url": "https://www.komaki-aic.ed.jp/ohshiro_e/weblog/136736002?tm=20261130155352"
-        },
-        {
-          "title": "ブロック交流会",
-          "date": "2026-11-30",
-          "url": "https://www.komaki-aic.ed.jp/ohshiro_e/weblog/136728142?tm=20261127163932"
-        },
-        {
-          "title": "４年生 理科 空気をあたためてみよう",
-          "date": "2026-11-30",
-          "url": "https://www.komaki-aic.ed.jp/ohshiro_e/weblog/136720751?tm=20261126170157"
         }
       ]
     },
@@ -203,35 +232,6 @@
           "title": "全尾張中学軟式野球大会 １回戦突破",
           "date": "2026-11-21",
           "url": "https://www.komaki-aic.ed.jp/hikarigaoka_j/weblog/136594509?tm=20261121121040"
-        }
-      ]
-    },
-    {
-      "slug": "shinooka-j",
-      "level": "jhs",
-      "names": {
-        "ja": "篠岡中学校",
-        "ja_kids": "しのおか中学校",
-        "en": "Shinooka Junior High",
-        "zh": "篠冈中学"
-      },
-      "url": "https://www.komaki-aic.ed.jp/shinooka-j/",
-      "latest_date": "2026-11-27",
-      "items": [
-        {
-          "title": "１年生プレ登校",
-          "date": "2026-11-27",
-          "url": "https://www.komaki-aic.ed.jp/shinooka_j/weblog/136728552?tm=20261127171350"
-        },
-        {
-          "title": "2年生 プレ登校",
-          "date": "2026-11-27",
-          "url": "https://www.komaki-aic.ed.jp/shinooka_j/weblog/136724388?tm=20261127113411"
-        },
-        {
-          "title": "３年生 面接練習",
-          "date": "2026-11-25",
-          "url": "https://www.komaki-aic.ed.jp/shinooka_j/weblog/136606675?tm=20261125150743"
         }
       ]
     }
