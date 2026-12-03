@@ -211,19 +211,20 @@
     </div>
   </section>
 
-  <!-- NOW STATUS（いまの状況。随時更新する欄 — 内容が動いたら now_text と now_asof を13辞書で更新する。
-       書き方は「済んだこと（日付を確かめ、過去と分かる形で）→ いまの状態 → 近い先の予定」。
-       日付に触れる部分は <span data-past="…"> / <span data-until="…"> で囲む（auto_gates check 10）。
-       data-until の期限が過ぎた部分は js/main.js の NOW BAR が画面から外す） -->
+  <!-- NOW STATUS（いまの状況。学校再編の話題だけの1段落。2026-12-03 ユーザー指示）
+       手書きの now_text は「いま学校再編がどんな段階か」の核だけ。段階が変わったら now_text と now_asof を13辞書で更新する。
+       日付に触れる文を書くときは <span data-past="…"> / <span data-until="…"> で囲む（auto_gates check 10。
+       data-until の期限が過ぎた部分は js/main.js の NOW BAR が画面から外す）。
+       近い予定・済んだ予定・開校までの日数は、NOW AUTO が events.json の "reorg": true の予定から毎日組み立てて、同じ段落の続きに足す -->
   <section class="now-bar">
     <div class="container">
       <div class="now-inner">
         <span class="now-label" data-i18n="now_label">📌 いまの状況</span>
         <div class="now-body">
-          <span class="now-text" data-i18n-html="now_text"><span data-past="2026-09-30">スクールバスの申請書類の受付は、9月30日で締め切られました。</span>いまは<strong>第1期再編（しのおか学園の開校）に向けた準備</strong>の段階です。<span data-until="2026-12-31">11〜12月頃には、スクールバスの体験乗車会が予定されています。</span></span>
-          <!-- NOW AUTO（js/main.js）が毎日組み立てる自動の行の文型（2026-12-02 ユーザー指示）。予定データから
-               「最近済んだこと／いま期間中のこと／次の予定」をこの下に描き、時点を今日の日付にする -->
-          <span id="now-auto-strings" hidden><span data-nk="done_a" data-i18n="now_auto_done_a">{date}に「{name}」が行われました。</span><span data-nk="done_b" data-i18n="now_auto_done_b">「{name}」は{date}に終わりました。</span><span data-nk="open_a" data-i18n="now_auto_open_a">「{name}」は{date}まで（{left}）。</span><span data-nk="open_b" data-i18n="now_auto_open_b">いま「{name}」の期間中です（{date}まで・{left}）。</span><span data-nk="next_a" data-i18n="now_auto_next_a">次の予定は{date}の「{name}」です（{left}）。</span><span data-nk="next_b" data-i18n="now_auto_next_b">{date}に「{name}」があります（{left}）。</span><span data-nk="today_ev" data-i18n="now_auto_today_ev">きょうは「{name}」の日です。</span><span data-nk="asof" data-i18n="now_asof_day">{date}時点</span><span data-nk="days" data-i18n="cd_days">あと{n}日</span><span data-nk="today" data-i18n="cd_today">今日</span><span data-nk="tomorrow" data-i18n="cd_tomorrow">明日</span></span>
+          <span class="now-text" data-i18n-html="now_text">いまは<strong>第1期再編（しのおか学園の開校）に向けた準備</strong>の段階です。</span>
+          <!-- NOW AUTO（js/main.js）が毎日組み立てる自動の文の文型（2026-12-02、12-03 に作り直し）。学校再編の予定から
+               「開校まであと◯日／最近済んだこと／いまの時期の予定／次の予定」を now_text の直後に足し、時点を今日の日付にする -->
+          <span id="now-auto-strings" hidden><span data-nk="done_a" data-i18n="now_auto_done_a">{date}に「{name}」が行われました。</span><span data-nk="done_b" data-i18n="now_auto_done_b">「{name}」は{date}に終わりました。</span><span data-nk="open_a" data-i18n="now_auto_open_a">「{name}」は{date}まで（{left}）。</span><span data-nk="open_b" data-i18n="now_auto_open_b">いま「{name}」の期間中です（{date}まで・{left}）。</span><span data-nk="next_a" data-i18n="now_auto_next_a">次の予定は{date}の「{name}」です（{left}）。</span><span data-nk="next_b" data-i18n="now_auto_next_b">{date}に「{name}」があります（{left}）。</span><span data-nk="today_ev" data-i18n="now_auto_today_ev">きょうは「{name}」の日です。</span><span data-nk="count_a" data-i18n="now_auto_count_a">開校まで、あと{n}日です。</span><span data-nk="count_b" data-i18n="now_auto_count_b">第1期再編まで、あと{n}日です。</span><span data-nk="month_a" data-i18n="now_auto_month_a">{date}には「{name}」が予定されています。</span><span data-nk="month_b" data-i18n="now_auto_month_b">「{name}」は{date}の予定です。</span><span data-nk="asof" data-i18n="now_asof_day">{date}時点</span><span data-nk="days" data-i18n="cd_days">あと{n}日</span><span data-nk="today" data-i18n="cd_today">今日</span><span data-nk="tomorrow" data-i18n="cd_tomorrow">明日</span></span>
           <span class="now-meta">
             <span data-i18n="now_asof">2026年12月時点</span>
             ・<a href="#status" class="now-more" data-i18n="now_more">現在の状況をくわしく見る →</a>

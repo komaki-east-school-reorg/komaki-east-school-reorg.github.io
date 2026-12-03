@@ -35,7 +35,8 @@ PARTIAL_LANGS = []
 
 # events.json の各予定に、言語ラベル以外に書いてよいキー（check 2）。
 # "pubcom" はパブリックコメントの案件のページID（2026-12-02）。同じ案件を build_pubcom.py が自動で足すのを止める印
-EVENT_META = ("day", "start", "until", "pubcom")
+# "reorg" は学校再編・閉校・新しい学校区に直接かかわる予定の印（2026-12-03）。トップ「いまの状況」の自動の文（NOW AUTO）はこの印の予定だけを使う
+EVENT_META = ("day", "start", "until", "pubcom", "reorg")
 ALLOWED = {"data/events.json", "data/site-updates.json", "index.html", "schedule.html", "community.html"} | {
     f"data/i18n/{l}.json" for l in LANGS + PARTIAL_LANGS + ["ja-kids"]
 }
@@ -446,6 +447,8 @@ def main():
                         fail(f"events.json: {date} の要素がオブジェクトでない")
                     elif "day" in labels and labels["day"] is not True:
                         fail(f"events.json: {date} の day は true だけを書く（日が決まっていない予定には付けない）")
+                    elif "reorg" in labels and labels["reorg"] is not True:
+                        fail(f"events.json: {date} の reorg は true だけを書く（学校再編にかかわらない予定には付けない）")
                     # "start" は任意で、月単位・期間の予定の始まり（トップの帯が「11月〜12月」と出すため）。
                     elif "start" in labels and not (isinstance(labels["start"], str)
                                                     and re.match(r"^\d{4}-\d{2}-\d{2}$", labels["start"])

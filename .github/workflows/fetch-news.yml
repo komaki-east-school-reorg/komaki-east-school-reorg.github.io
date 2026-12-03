@@ -441,7 +441,8 @@ jobs:
             3. data/site-facts.json で影響しうるサイト内の箇所を確認する
             4. CLAUDE.md のルール（特に日付連動の自動表示・属性の使い分け）を読む。詳細は CLAUDE.md 末尾の索引にある docs/claude/ の各ファイル（地域の取組は pages-community.md、外部リンクは links.md、自動取得は pipelines.md）
             5. サイトのデータを更新すべきか判断し、必要な場合のみ次のファイルだけを編集する:
-               - data/events.json … カレンダー。日付キー YYYY-MM-DD、12言語（ja,en,pt,vi,tl,es,zh,id,ko,ne,tr,my）すべて必須
+               - data/events.json … カレンダー。日付キー YYYY-MM-DD、12言語（ja,en,pt,vi,tl,es,zh,id,ko,ne,tr,my）すべて必須。
+                 学校再編・閉校・新しい学校区に直接かかわる予定には "reorg": true を付ける（トップ「いまの状況」の自動の文はこの印の予定だけを使う）
                  （1日に複数の予定があるときは、その日付の値をオブジェクトの配列にする）
                  （その日に行われると決まっている予定だけ "day": true を足す。月単位・期間の予定には付けない。
                    トップの「次の予定まであと◯日」はこの印の予定だけを数える）
@@ -461,8 +462,11 @@ jobs:
                - **パブリックコメントの予定は手で足さない**：build_pubcom.py が自動で載せる（2026-12-02 から）。
                  東部振興構想の案件の結果が公示されたら、community.html の #tobu-kousou の囲み
                  （comm_kz_pc_h / comm_kz_pc_p / comm_kz_pc_note）を事実の書き方に直すことだけ扱う
-            6. **サイトの状況が動く変更なら、トップ冒頭「いまの状況」枠を必ず更新する**
-               - data/i18n/*.json の now_text … 全12言語＋ja-kids を更新する。書く順は
+            6. **学校再編の段階が動く変更なら、トップ冒頭「いまの状況」枠の now_text を更新する**
+               - now_text は学校再編の話題だけで、「いまどんな段階か」の核を日付を含めない一文で書く（2026-12-03）。
+                 近い予定・済んだ予定・開校までの日数は画面側が events.json の "reorg": true の予定から毎日自動で足すので、
+                 now_text に書かない。日程が足されただけなら now_text には触らず、events.json に "reorg": true を付けて足す
+               - data/i18n/*.json の now_text … 全12言語＋ja-kids を更新する。どうしても日付に触れる文を書くときの順は
                  「済んだこと（日付を確かめ、過去だと分かる書き方で）→ いまの状態・何をしているか → 近い先の予定」
                  （ja-kids は小学3年生レベルのやさしい日本語。CONTRIBUTING.txt 5・6 参照）
                  **日付に触れる部分は必ず印で囲む**：済んだことは <span data-past="YYYY-MM-DD">…</span>、

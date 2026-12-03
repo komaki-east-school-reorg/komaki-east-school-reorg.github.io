@@ -1661,7 +1661,10 @@ window.KomakiGrade = (function () {
    元データはカレンダーと同じ KomakiEvents()（data/events.json＋自動で足す催し）。schedule.html の一覧と
    events.json の食い違いは auto_gates.py の check 9 が止める。
    ・終わっていない予定（キーの日付が今日以降。何日か続く予定は最終日 "until" が今日以降＝期間中は出し続ける）を、
-     始まる日（"start" があればそれ）の順に MAX（20）件まで。帯の枠は固定で、中身だけスクロール。
+     MAX（20）件まで。帯の枠は固定で、中身だけスクロール。
+     並びは、開催日まで決まっている予定（"day": true と、始まりと終わりの日が決まった "span": true の期間）を先に、
+     その日付の順で。月単位の予定（日が決まっていないもの）はその後ろに、始まる月の順で（2026-12-03 ユーザー指示
+     「日付まで決まっているものは優先上位に」）。
      いちばん近い "day": true の予定は、MAX からはみ出しても必ず入れる（「あと◯日」の札が付く先）。
    ・日付は ja で「10月12日（月）」。他の言語は Intl で同じ情報（月・日・曜日）を出す。
      月単位・期間の予定（"day" の無いもの）は曜日を作らず「10月」「11月〜12月」と月だけを出す。
@@ -1671,6 +1674,7 @@ window.KomakiGrade = (function () {
 (function () {
   // 日付の表記（ja「10月12日（月）」、他は Intl）を NOW AUTO（いまの状況の自動の行）と共有する
   window.KomakiDayLabel = function (k, lang) { return dayLabel(k, lang, new Date().getFullYear()); };
+  window.KomakiMonthLabel = function (a, b, lang) { return monthLabel(a, b, lang, new Date().getFullYear()); };
   var box = document.getElementById('upcoming-auto');
   if (!box) return;
   // 2026-12-02 ユーザー指示：最大20件。帯の枠の高さは固定で、中身（.upcoming-list）だけがスクロールする（css/style.css）
@@ -1748,10 +1752,15 @@ window.KomakiGrade = (function () {
         // 何日か続く予定は最終日（"until"）まで帯に出し続ける（2026-11-15 ユーザー指示）
         var last = ev.day === true && ev.until && ev.until > k ? ev.until : k;
         if (last < today) return;
-        all.push({key: k, ev: ev, today: today, idx: (Array.isArray(events[k]) ? events[k].indexOf(ev) : 0), sort: (ev.day === true ? k : (ev.start || k))});
+        // 開催日まで決まっている予定（dated）を先に並べる（2026-12-03 ユーザー指示）
+        var dated = ev.day === true || ev.span === true;
+        all.push({key: k, ev: ev, today: today, idx: (Array.isArray(events[k]) ? events[k].indexOf(ev) : 0), dated: dated, sort: (ev.day === true ? k : (ev.start || k))});
       });
     });
-    all.sort(function (a, b) { return a.sort < b.sort ? -1 : a.sort > b.sort ? 1 : (a.key < b.key ? -1 : a.key > b.key ? 1 : 0); });
+    all.sort(function (a, b) {
+      if (a.dated !== b.dated) return a.dated ? -1 : 1;
+      return a.sort < b.sort ? -1 : a.sort > b.sort ? 1 : (a.key < b.key ? -1 : a.key > b.key ? 1 : 0);
+    });
     var pick = all.slice(0, MAX);
     var nextDay = all.filter(function (x) { return x.ev.day === true && x.key >= today; })[0];
     if (nextDay && pick.indexOf(nextDay) === -1) pick.push(nextDay);
@@ -1781,24 +1790,31 @@ window.KomakiGrade = (function () {
   document.addEventListener('komaki:i18n-applied', prune);
 })();
 
-/* ===== NOW AUTO（index.html「いまの状況」の自動の行。2026-12-02 ユーザー指示） =====
-   「いまの状況は常に最新の情報で。前日とまったく同じ内容は載せない」。手書きの now_text（いまの状態の核）の
-   下に、予定データ（KomakiEvents()＝events.json＋自動の催し＋都市計画＋パブリックコメント）から毎日組み立てる。
-     ① 最近済んだこと：きのうまでの7日以内に終わった予定（日の決まったもの・期間）を最大2件、過去の書き方で
-     ② いま期間中のこと：始まりと終わりの日が決まった期間（意見募集など）で、今日が期間内のものを最大2件と締切
-     ③ 次の予定：いちばん近い "day": true の予定と「あと◯日」
-   文型は辞書の now_auto_*（各2通り）を日付で交互に使い、同じ種類の件が多いときは日ごとに順番をずらす。
-   時点（now_asof_day）は今日の日付まで入るので、前日と同じ文面にはならない。AI は使わない（ユーザー回答）。
+/* ===== NOW AUTO（index.html「いまの状況」の自動の文。2026-12-02 ユーザー指示、12-03 に作り直し） =====
+   12-02「いまの状況は常に最新の情報で。前日とまったく同じ内容は載せない」
+   12-03「学校再編に関する話題だけ1パラグラフでまとめて毎日文面が変わるように」
+   手書きの now_text（いまどんな段階かの核）の直後に、同じ段落の続きとして文をつなげる。
+   使う予定は events.json の "reorg": true（学校再編・閉校・新しい学校区に直接かかわるもの。お別れの催しを含む）だけ。
+   自動で足される催し・都市計画・パブリックコメントは印が無いので出ない。
+     ① 開校までのカウントダウン：帯の手書きの第1期再編（.upcoming-item[data-event-key]）の日まで。過ぎたら出さない
+     ② 最近済んだこと：きのうまでの7日以内に終わった日の決まった予定を最大2件、過去の書き方で
+     ③ いまの時期のこと：今日がその日の予定（最大2件）と、月単位の予定（"start"〜キーの月）で今日がその間にあるもの
+        1件（同じ月の予定が並ぶと「12月には…。12月には…。」と続くので、1日1件にして日ごとに入れ替える）
+     ④ 次の予定：いちばん近い "day": true の予定と「あと◯日」
+   文型は辞書の now_auto_*（各2通り）を日付の偶奇で交互に使い、同じ種類の件が多いときは日ごとに順番をずらす。
+   カウントダウンの日数と時点（now_asof_day）が毎日変わるので、前日と同じ文面にはならない。AI は使わない。
    辞書の文型は index.html の隠し要素 #now-auto-strings にある（main.js は辞書を直接読めないため）。 */
 (function () {
   var body = document.querySelector('.now-body');
+  var text = body && body.querySelector('.now-text');
   var strings = document.getElementById('now-auto-strings');
-  if (!body || !strings || !window.KomakiEvents) return;
+  if (!body || !text || !strings || !window.KomakiEvents) return;
   var line = document.createElement('span');
   line.className = 'now-auto';
-  var meta = body.querySelector('.now-meta');
-  body.insertBefore(line, meta);
+  text.parentNode.insertBefore(line, text.nextSibling);
   var events = null;
+  var openEl = document.querySelector('.upcoming-item[data-event-key]');
+  var openKey = openEl ? openEl.getAttribute('data-event-key') : '';
 
   function iso(d) { return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
   function toDate(k) { var p = k.split('-'); return new Date(+p[0], +p[1] - 1, +p[2]); }
@@ -1814,6 +1830,7 @@ window.KomakiGrade = (function () {
   }
   // 同じ種類の件が多いときは、日ごとに先頭をずらす（毎日同じ件だけが出ないように）
   function rotate(arr, n) { if (!arr.length) return arr; var r = n % arr.length; return arr.slice(r).concat(arr.slice(0, r)); }
+  function monthStart(k) { return k.slice(0, 8) + '01'; }
 
   function render() {
     if (!events) return;
@@ -1824,35 +1841,47 @@ window.KomakiGrade = (function () {
     var weekAgo = iso(new Date(t.getTime() - 7 * 864e5));
     var label = function (ev) { return kids ? ev.ja : (ev[lang] || ev.en || ev.ja || ''); };
     var fmt = function (k) { return window.KomakiDayLabel ? window.KomakiDayLabel(k, lang) : k; };
-    var done = [], open = [], next = null;
+    var fmtMonth = function (a, b) { return window.KomakiMonthLabel ? window.KomakiMonthLabel(a, b, lang) : b; };
+    var done = [], now = [], next = null;
     Object.keys(events).forEach(function (k) {
       (Array.isArray(events[k]) ? events[k] : [events[k]]).forEach(function (ev) {
-        if (!ev) return;
-        var isDay = ev.day === true, isSpan = ev.span === true || (isDay && ev.until && ev.until > k);
-        if (!isDay && !isSpan) return;   // 月単位の予定（仮の日付）は使わない
-        var start = isDay ? k : (ev.start || k), end = isDay && ev.until && ev.until > k ? ev.until : k;
-        if (end < today && end >= weekAgo) done.push({ev: ev, end: end});
-        else if (isSpan && start <= today && end >= today) open.push({ev: ev, end: end});
-        else if (isDay && start > today && (!next || start < next.start)) next = {ev: ev, start: start};
-        else if (isDay && start === today && !isSpan) open.push({ev: ev, end: end, today: true});
+        if (!ev || ev.reorg !== true || k === openKey) return;
+        if (ev.day === true) {
+          var end = ev.until && ev.until > k ? ev.until : k;
+          if (end < today && end >= weekAgo) done.push({ev: ev, end: end});
+          else if (k <= today && end >= today) now.push({ev: ev, today: true});
+          else if (k > today && (!next || k < next.start)) next = {ev: ev, start: k};
+        } else if (k >= today && monthStart(ev.start || k) <= today) {
+          // 月単位の予定：始まる月の1日からキーの日（月末）までを「いまの時期」とする
+          // すでに始まった月は出さず、今月から書く（12月に「11月〜12月には」と出さないため）
+          var from = ev.start || k;
+          if (monthStart(from) < monthStart(today)) from = monthStart(today);
+          now.push({ev: ev, from: from, to: k});
+        }
       });
     });
     done.sort(function (a, b) { return a.end < b.end ? 1 : -1; });
-    open.sort(function (a, b) { return a.end < b.end ? -1 : 1; });
+    now.sort(function (a, b) { return (a.to || today) < (b.to || today) ? -1 : 1; });
     var parts = [];
+    if (openKey && openKey > today) {
+      var dc = Math.round((toDate(openKey) - t) / 864e5);
+      parts.push(fill(str('count_' + v), {n: String(dc)}));
+    }
     rotate(done, day).slice(0, 2).forEach(function (x) {
       parts.push(fill(str('done_' + v), {name: label(x.ev), date: fmt(x.end)}));
     });
-    rotate(open, day).slice(0, 2).forEach(function (x) {
-      var days = Math.round((toDate(x.end) - t) / 864e5);
-      parts.push(x.today ? fill(str('today_ev'), {name: label(x.ev)})
-        : fill(str('open_' + v), {name: label(x.ev), date: fmt(x.end), left: left(days)}));
+    now.filter(function (x) { return x.today; }).slice(0, 2).forEach(function (x) {
+      parts.push(fill(str('today_ev'), {name: label(x.ev)}));
+    });
+    rotate(now.filter(function (x) { return !x.today; }), day).slice(0, 1).forEach(function (x) {
+      parts.push(fill(str('month_' + v), {name: label(x.ev), date: fmtMonth(x.from, x.to)}));
     });
     if (next) {
       var dn = Math.round((toDate(next.start) - t) / 864e5);
       parts.push(fill(str('next_' + v), {name: label(next.ev), date: fmt(next.start), left: left(dn)}));
     }
-    line.innerHTML = parts.join(lang === 'ja' || lang === 'zh' ? '' : ' ');
+    var sep = lang === 'ja' || lang === 'zh' ? '' : ' ';
+    line.innerHTML = parts.length ? sep + parts.join(sep) : '';
     line.hidden = !parts.length;
     // 時点も今日の日付まで（JavaScript が動かないときは辞書の now_asof＝月だけのまま）
     var asof = body.querySelector('[data-i18n="now_asof"]');

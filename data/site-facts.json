@@ -3,7 +3,7 @@
   "site_targets": {
     "now_bar": {
       "file": "index.html / data/i18n/*.json",
-      "notes": "トップ冒頭「いまの状況」枠。随時更新する。now_text は「済んだこと（過去と分かる書き方・data-past）→ いまの状態 → 近い先の予定（data-until）」の順、now_asof はその基準月。状況が動いたら必ず更新する（全言語）"
+      "notes": "トップ冒頭「いまの状況」枠。学校再編の話題だけの1段落（2026-12-03）。now_text は「いま学校再編がどんな段階か」の核（日付を含めない一文）だけを書き、段階が変わったら全言語で書き直す。近い予定・済んだ予定・開校までの日数は js/main.js の NOW AUTO が events.json の \"reorg\": true の予定から毎日足すので now_text に書かない。now_asof はその基準月"
     },
     "calendar": {
       "file": "data/events.json",

@@ -4057,7 +4057,8 @@ html:lang(ja) .sn-gist { display: none; }
 @media print { .upcoming-list { max-height: none; overflow: visible; -webkit-mask-image: none; mask-image: none; } }
 @media (forced-colors: active) { .upcoming-list { border: 1px solid CanvasText; -webkit-mask-image: none; mask-image: none; } }
 
-/* いまの状況の自動の行（NOW AUTO、2026-12-02）。手書きの本文の下に、少し小さく */
-.now-auto { display: block; margin-top: .35rem; font-size: .92em; }
+/* いまの状況の自動の文（NOW AUTO、2026-12-02、12-03 に作り直し）。手書きの本文の直後に、同じ段落の続きとして */
+.now-auto { display: inline; font-size: .96rem; line-height: 1.7; color: var(--text); }
+@media (max-width: 768px) { .now-auto { font-size: .9rem; } }
 .now-auto b { font-weight: 700; }
 .now-auto[hidden] { display: none; }
