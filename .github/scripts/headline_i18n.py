@@ -27,7 +27,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import term_rules  # noqa: E402  訳語のゆれの規則（data/term_rules.json）
 
 TERM_RULES = term_rules.load_rules()
-LANGS = ["en", "pt", "vi", "tl", "es", "zh", "id", "ko", "ne", "tr", "my"]
+LANGS = ["en", "pt", "vi", "tl", "es", "zh", "id", "ko", "ne", "tr", "my", "ur", "th"]
 STORE = "data/headline_i18n.json"
 PENDING = "auto_i18n/pending.json"
 DRAFT = "auto_i18n/translations.json"

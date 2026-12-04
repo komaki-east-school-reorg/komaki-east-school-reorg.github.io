@@ -2,13 +2,21 @@
 (function () {
   'use strict';
 
-  var LANGS = ['ja', 'en', 'pt', 'vi', 'tl', 'es', 'zh', 'id', 'ko', 'ne', 'tr', 'my'];
+  var LANGS = ['ja', 'en', 'pt', 'vi', 'tl', 'es', 'zh', 'id', 'ko', 'ne', 'tr', 'my', 'ur', 'th'];
   var DEFAULT = 'ja';
   var BRIDGE = 'en';   // 未翻訳キーの中継言語。ja へ直接落とさず英語を挟む
   // 全キーが揃っていない言語。ページ上部に「一部は英語表示」の断りを出す。
   // 2026-08-13 に tr / my、2026-09-18 に ko / ne が全キー揃ったため空にした。
   // 新しく部分翻訳の言語を足したときだけ、ここにコードを入れる。
-  var PARTIAL = [];
+  // 2026-12-04 にウルドゥー語（ur）・タイ語（th）を追加。全キーが揃うまでここに置く。
+  var PARTIAL = ['ur', 'th'];
+  // 右から左へ書く言語（2026-12-04 ウルドゥー語の追加で導入。画面全体を左右反転する）。
+  // <html dir="rtl"> は辞書を待たずにここで同期的に付ける（body が見える前に向きを確定させるため）。
+  // 向きの規則は css/style.css の「右から左（RTL）」のブロック。
+  var RTL = ['ur'];
+  function applyDir(lang) {
+    document.documentElement.dir = RTL.indexOf(lang) !== -1 ? 'rtl' : 'ltr';
+  }
   var BASE = './data/i18n/';
   var PAGE_BASE = BASE + 'pages/';
   var SAFETY_MS = 1000;
@@ -130,6 +138,14 @@
     } catch (e) {}
   })();
 
+  // 右から左の言語なら、辞書を待たずに向きを確定させる（body が見える前に）。
+  (function earlyDir() {
+    try {
+      var saved = localStorage.getItem('komaki_lang');
+      applyDir(langFromUrl() || (LANGS.indexOf(saved) !== -1 ? saved : DEFAULT));
+    } catch (e) {}
+  })();
+
   var AUTO_MSG = {
     en: 'Showing this page in English, based on your browser settings.',
     pt: 'Esta página está em português, conforme as configurações do seu navegador.',
@@ -141,9 +157,9 @@
     ko: '브라우저 설정에 따라 이 페이지를 한국어로 표시하고 있습니다.',
     ne: 'तपाईंको ब्राउजर सेटिङअनुसार यो पृष्ठ नेपालीमा देखाइएको छ।',
     tr: 'Bu sayfa, tarayıcı ayarlarınıza göre Türkçe gösteriliyor.',
-    my: 'သင့်ဘရောက်ဇာ ဆက်တင်အရ ဤစာမျက်နှာကို မြန်မာဘာသာဖြင့် ပြသထားသည်။'
+    my: 'သင့်ဘရောက်ဇာ ဆက်တင်အရ ဤစာမျက်နှာကို မြန်မာဘာသာဖြင့် ပြသထားသည်။', ur: 'یہ صفحہ آپ کے براؤزر کی ترتیبات کے مطابق اردو میں دکھایا جا رہا ہے۔', th: 'หน้านี้แสดงเป็นภาษาไทยตามการตั้งค่าเบราว์เซอร์ของคุณ'
   };
-  var AUTO_CLOSE = {en: 'Close', pt: 'Fechar', vi: 'Đóng', tl: 'Isara', es: 'Cerrar', zh: '关闭', id: 'Tutup', ko: '닫기', ne: 'बन्द गर्नुहोस्', tr: 'Kapat', my: 'ပိတ်ရန်'};
+  var AUTO_CLOSE = {en: 'Close', pt: 'Fechar', vi: 'Đóng', tl: 'Isara', es: 'Cerrar', zh: '关闭', id: 'Tutup', ko: '닫기', ne: 'बन्द गर्नुहोस्', tr: 'Kapat', my: 'ပိတ်ရန်', ur: 'بند کریں', th: 'ปิด'};
 
   function showAutoLangNotice(lang) {
     if (!_autoLang || lang !== _autoLang || document.getElementById('i18n-auto-notice')) return;
@@ -329,14 +345,26 @@
     renderOrig();
   }
 
+  var _fallbackKeys = {};
+  function markFallback(el, key, lang) {
+    if (_fallbackKeys[key] && lang !== DEFAULT) {
+      el.setAttribute('lang', 'en');
+      if (RTL.indexOf(lang) !== -1) el.setAttribute('dir', 'ltr');
+      el.setAttribute('data-i18n-fb', '');
+    } else if (el.hasAttribute('data-i18n-fb')) {
+      el.removeAttribute('lang'); el.removeAttribute('dir'); el.removeAttribute('data-i18n-fb');
+    }
+  }
+
   function applyDict(dict, lang) {
+    if (lang === DEFAULT) _fallbackKeys = {};
     document.querySelectorAll('[data-i18n]').forEach(function (el) {
       var key = el.dataset.i18n;
-      if (dict[key] != null) el.textContent = dict[key];
+      if (dict[key] != null) { el.textContent = dict[key]; markFallback(el, key, lang); }
     });
     document.querySelectorAll('[data-i18n-html]').forEach(function (el) {
       var key = el.dataset.i18nHtml;
-      if (dict[key] != null) el.innerHTML = dict[key];
+      if (dict[key] != null) { el.innerHTML = dict[key]; markFallback(el, key, lang); }
     });
     document.querySelectorAll('[data-i18n-aria]').forEach(function (el) {
       var key = el.dataset.i18nAria;
@@ -351,8 +379,9 @@
       sel.value = lang;
     });
 
-    var langAttr = { ja: 'ja', en: 'en', pt: 'pt-BR', vi: 'vi', tl: 'tl', es: 'es-419', zh: 'zh-Hans', id: 'id', ko: 'ko', ne: 'ne', tr: 'tr', my: 'my' };
+    var langAttr = { ja: 'ja', en: 'en', pt: 'pt-BR', vi: 'vi', tl: 'tl', es: 'es-419', zh: 'zh-Hans', id: 'id', ko: 'ko', ne: 'ne', tr: 'tr', my: 'my', ur: 'ur', th: 'th' };
     document.documentElement.lang = langAttr[lang] || lang;
+    applyDir(lang);
 
     var pageId = PAGE_ID;
     var titleKey = 'meta_title_' + pageId;
@@ -400,7 +429,7 @@
   // ・og:locale は Facebook の書式（es は中南米の es_LA）。og:image:alt / twitter:image:alt は辞書の og_image_alt。
   // FAQPage・パンくずと同じく静的に書かない（辞書と黙って食い違うため）。静的な head には日本語の値がある。
   var OG_LOCALE = { ja: 'ja_JP', en: 'en_US', pt: 'pt_BR', vi: 'vi_VN', tl: 'tl_PH', es: 'es_LA', zh: 'zh_CN',
-                    id: 'id_ID', ko: 'ko_KR', ne: 'ne_NP', tr: 'tr_TR', my: 'my_MM' };
+                    id: 'id_ID', ko: 'ko_KR', ne: 'ne_NP', tr: 'tr_TR', my: 'my_MM', ur: 'ur_PK', th: 'th_TH' };
   function applyPageMeta(dict, lang) {
     var loc = document.querySelector('meta[property="og:locale"]');
     if (loc && OG_LOCALE[lang]) loc.setAttribute('content', OG_LOCALE[lang]);
@@ -419,7 +448,7 @@
     }
     var origin;
     try { origin = new URL(_canonicalBase).origin + '/'; } catch (e) { return; }
-    var langAttrMap = { ja: 'ja', en: 'en', pt: 'pt-BR', vi: 'vi', tl: 'tl', es: 'es-419', zh: 'zh-Hans', id: 'id', ko: 'ko', ne: 'ne', tr: 'tr', my: 'my' };
+    var langAttrMap = { ja: 'ja', en: 'en', pt: 'pt-BR', vi: 'vi', tl: 'tl', es: 'es-419', zh: 'zh-Hans', id: 'id', ko: 'ko', ne: 'ne', tr: 'tr', my: 'my', ur: 'ur', th: 'th' };
     var payload = {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
@@ -505,7 +534,7 @@
     }
     if (!items.length) { if (existing) existing.remove(); return; }
 
-    var langAttrMap = { ja: 'ja', en: 'en', pt: 'pt-BR', vi: 'vi', tl: 'tl', es: 'es-419', zh: 'zh-Hans', id: 'id', ko: 'ko', ne: 'ne', tr: 'tr', my: 'my' };
+    var langAttrMap = { ja: 'ja', en: 'en', pt: 'pt-BR', vi: 'vi', tl: 'tl', es: 'es-419', zh: 'zh-Hans', id: 'id', ko: 'ko', ne: 'ne', tr: 'tr', my: 'my', ur: 'ur', th: 'th' };
     var payload = {
       '@context': 'https://schema.org',
       '@type': 'FAQPage',
@@ -546,7 +575,7 @@
     ko: '이 페이지의 번역은 아직 진행 중입니다. 번역되지 않은 부분은 영어로 표시됩니다.',
     ne: 'यस पृष्ठको अनुवाद अझै चलिरहेको छ। अनुवाद नभएका भाग अङ्ग्रेजीमा देखिन्छन्।',
     tr: 'Bu sayfanın çevirisi henüz tamamlanmadı. Çevrilmemiş bölümler İngilizce olarak gösterilir.',
-    my: 'ဤစာမျက်နှာ၏ ဘာသာပြန်ဆိုမှု မပြီးမြောက်သေးပါ။ ဘာသာမပြန်ရသေးသော အပိုင်းများကို အင်္ဂလိပ်ဘာသာဖြင့် ဖော်ပြထားပါသည်။',
+    my: 'ဤစာမျက်နှာ၏ ဘာသာပြန်ဆိုမှု မပြီးမြောက်သေးပါ။ ဘာသာမပြန်ရသေးသော အပိုင်းများကို အင်္ဂလိပ်ဘာသာဖြင့် ဖော်ပြထားပါသည်။', ur: 'اس صفحے کا ترجمہ ابھی جاری ہے۔ جن حصوں کا ترجمہ نہیں ہوا وہ انگریزی میں دکھائے جاتے ہیں۔', th: 'การแปลหน้านี้ยังไม่เสร็จสมบูรณ์ ส่วนที่ยังไม่ได้แปลจะแสดงเป็นภาษาอังกฤษ',
     _: 'Translation of this page is still in progress. Untranslated parts are shown in English.'
   };
 
@@ -646,6 +675,12 @@
       //   そのまま書かれているので、表示は従来と同じ日本語に落ちる。
       Promise.all([fetchDict(BRIDGE), fetchDict(lang)])
         .then(function (results) {
+          // 部分翻訳の言語で英語に落ちたキー。その要素には lang="en"（右から左の言語では dir="ltr" も）を
+          // 付けて、読み上げ・字の選び方・文の向きを英語として扱わせる（2026-12-04 ur / th の追加で導入）。
+          _fallbackKeys = {};
+          if (PARTIAL.indexOf(lang) !== -1) {
+            Object.keys(results[0]).forEach(function (k) { if (!(k in results[1])) _fallbackKeys[k] = 1; });
+          }
           applyNow(applyTemporal(Object.assign({}, results[0], results[1])), lang);
         })
         .catch(function () {

@@ -18,7 +18,7 @@ import json
 import re
 import sys
 
-LANGS = ["ja", "en", "pt", "vi", "tl", "es", "zh", "id", "ko", "ne", "tr", "my"]
+LANGS = ["ja", "en", "pt", "vi", "tl", "es", "zh", "id", "ko", "ne", "tr", "my", "ur", "th"]
 # i18n.js と同じ lang 属性（es は中南米スペイン語）
 LANG_ATTR = {"es": "es-419", "pt": "pt-BR", "zh": "zh-Hans"}
 THEME = "#1b3826"        # --primary-dark（ヘッダの帯）

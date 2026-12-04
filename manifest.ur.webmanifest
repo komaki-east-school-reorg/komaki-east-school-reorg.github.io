@@ -1,0 +1,33 @@
+{
+  "name": "کوماکی مشرقی اسکول تنظیمِ نو کا منصوبہ – کمیونٹی معلوماتی میڈیا (غیر سرکاری)",
+  "short_name": "اسکول تنظیمِ نو گائیڈ",
+  "description": "ایک کمیونٹی معلوماتی میڈیا جو سرکاری ذرائع کی بنیاد پر مالی سال 2027 کے لیے متوقع کوماکی مشرقی (شینوؤکا) اسکول تنظیمِ نو کے منصوبے کی آسان معلومات دیتا ہے۔",
+  "lang": "ur",
+  "dir": "ltr",
+  "start_url": "/?lang=ur",
+  "scope": "/",
+  "id": "/",
+  "display": "standalone",
+  "theme_color": "#1b3826",
+  "background_color": "#2e5c3a",
+  "icons": [
+    {
+      "src": "/img/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/img/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

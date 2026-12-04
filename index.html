@@ -44,6 +44,8 @@
   <link rel="alternate" hreflang="ne" href="https://komaki-east-school-reorg.github.io/?lang=ne">
   <link rel="alternate" hreflang="tr" href="https://komaki-east-school-reorg.github.io/?lang=tr">
   <link rel="alternate" hreflang="my" href="https://komaki-east-school-reorg.github.io/?lang=my">
+  <link rel="alternate" hreflang="ur" href="https://komaki-east-school-reorg.github.io/?lang=ur">
+  <link rel="alternate" hreflang="th" href="https://komaki-east-school-reorg.github.io/?lang=th">
   <link rel="alternate" hreflang="x-default" href="https://komaki-east-school-reorg.github.io/">
   <script type="application/ld+json">
   {
@@ -146,6 +148,8 @@
           <option value="ne">🇳🇵 नेपाली</option>
           <option value="tr">🇹🇷 Türkçe</option>
           <option value="my">🇲🇲 မြန်မာ</option>
+          <option value="ur">🇵🇰 اردو</option>
+          <option value="th">🇹🇭 ไทย</option>
         </select>
         </span>
       </div>
@@ -251,24 +255,42 @@
           <div class="upcoming-label" data-i18n="upcoming_label">📅 今後のスケジュール</div>
           <img class="upcoming-ill" src="img/illust/upcoming-chalk.svg" alt="" width="160" height="120" loading="lazy">
         </div>
-        <!-- 2026-12-02 ユーザー指示：最大20件。枠の高さは固定で、この一覧だけがスクロールする（キーボードでも動かせるよう tabindex） -->
-        <div class="upcoming-list" tabindex="0" role="region" data-i18n-aria="upcoming_label" aria-label="📅 今後のスケジュール">
-          <!-- 次の予定まであと◯日（NEXT COUNTDOWN in js/main.js）。data/events.json のうち
-               "day": true（その日に行われると決まっている予定）だけを数える。
-               同じ日付の .upcoming-item があればそこに札を付け、無ければこの行を出す。 -->
-          <div class="upcoming-item upcoming-next" id="next-countdown" hidden>
-            <span class="upcoming-countdown"></span>
-            <span class="upcoming-date"></span>
-            <span class="upcoming-name"></span>
+        <!-- 2026-12-05 ユーザー指示：ジャンルごとに欄を分け、それぞれ優先上位から最大20件。
+             欄ごとに枠の高さは固定で、一覧だけがスクロールする（キーボードでも動かせるよう tabindex）。
+             ジャンルは js/main.js の UPCOMING BAR が予定データから決める（学校再編＝"reorg": true、
+             まちの計画・意見募集＝都市計画・パブリックコメント、地域の催し＝それ以外）。 -->
+        <div class="upcoming-groups">
+          <div class="upcoming-group" data-genre="reorg">
+            <div class="upcoming-group-h" data-i18n="upcoming_g_reorg">🏫 学校再編</div>
+            <div class="upcoming-list" tabindex="0" role="region" data-i18n-aria="upcoming_g_reorg" aria-label="🏫 学校再編">
+              <!-- 次の予定まであと◯日（NEXT COUNTDOWN in js/main.js）。UPCOMING BAR が描くときは出さない。 -->
+              <div class="upcoming-item upcoming-next" id="next-countdown" hidden>
+                <span class="upcoming-countdown"></span>
+                <span class="upcoming-date"></span>
+                <span class="upcoming-name"></span>
+              </div>
+              <span id="countdown-strings" hidden><span data-ck="days" data-i18n="cd_days">あと{n}日</span><span data-ck="today" data-i18n="cd_today">今日</span><span data-ck="tomorrow" data-i18n="cd_tomorrow">明日</span></span>
+              <!-- ここに js/main.js の UPCOMING BAR が data/events.json（＋自動で足す催し）から
+                   近い予定を描く。スケジュールページ・カレンダーと同じ元データなので、ここに予定を手で書かないこと。
+                   JavaScript が動かないときは下の第1期再編だけが出る。 -->
+              <div id="upcoming-auto-reorg" class="upcoming-auto"></div>
+              <div class="upcoming-item upcoming-item--future" data-expires="2027-04-30" data-event-key="2027-04-01" data-ev="2027-04-01|0">
+                <span class="upcoming-date" data-i18n="upcoming_date8">2027年4月</span>
+                <a class="upcoming-link" href="schedule.html#ev-2027-04-01-28"><span class="upcoming-name" data-i18n="upcoming_name8">第1期再編 実施</span></a>
+              </div>
+            </div>
           </div>
-          <span id="countdown-strings" hidden><span data-ck="days" data-i18n="cd_days">あと{n}日</span><span data-ck="today" data-i18n="cd_today">今日</span><span data-ck="tomorrow" data-i18n="cd_tomorrow">明日</span></span>
-          <!-- ここに js/main.js の UPCOMING BAR が data/events.json（＋自動で足す催し）から
-               近い予定を描く。スケジュールページ・カレンダーと同じ元データなので、ここに予定を手で書かないこと。
-               JavaScript が動かないときは下の第1期再編だけが出る。 -->
-          <div id="upcoming-auto" class="upcoming-auto"></div>
-          <div class="upcoming-item upcoming-item--future" data-expires="2027-04-30" data-event-key="2027-04-01" data-ev="2027-04-01|0">
-            <span class="upcoming-date" data-i18n="upcoming_date8">2027年4月</span>
-            <a class="upcoming-link" href="schedule.html#ev-2027-04-01-28"><span class="upcoming-name" data-i18n="upcoming_name8">第1期再編 実施</span></a>
+          <div class="upcoming-group" data-genre="local" hidden>
+            <div class="upcoming-group-h" data-i18n="upcoming_g_local">🎪 地域の催し</div>
+            <div class="upcoming-list" tabindex="0" role="region" data-i18n-aria="upcoming_g_local" aria-label="🎪 地域の催し">
+              <div id="upcoming-auto-local" class="upcoming-auto"></div>
+            </div>
+          </div>
+          <div class="upcoming-group" data-genre="plan" hidden>
+            <div class="upcoming-group-h" data-i18n="upcoming_g_plan">🏛 まちの計画・意見募集</div>
+            <div class="upcoming-list" tabindex="0" role="region" data-i18n-aria="upcoming_g_plan" aria-label="🏛 まちの計画・意見募集">
+              <div id="upcoming-auto-plan" class="upcoming-auto"></div>
+            </div>
           </div>
         </div>
         <a href="schedule.html" class="upcoming-more" data-i18n="upcoming_more">詳細 →</a>
@@ -407,7 +429,7 @@
       <div class="info-box" style="margin-top:1.6rem;">
         <strong data-i18n="contacts_guide_h">📞 担当部署に直接たずねる</strong>
         <p style="margin:.5rem 0 .6rem;" data-i18n="contacts_guide_p">このサイトは市の公式サイトではありません。制度そのものについては、担当の部署にたずねるのが確実です。連絡先は次のページに載せています。</p>
-        <ul style="margin:0; padding-left:1.2rem;">
+        <ul style="margin:0; padding-inline-start:1.2rem;">
           <li><a href="about.html#contact" data-i18n="contacts_guide_l1">学校再編について（市 教育総務課 学校再編推進係）</a></li>
           <li><a href="bus.html#contact" data-i18n="contacts_guide_l5">スクールバスについて（市 教育総務課と運行事業者）</a></li>
           <li><a href="council.html#contact" data-i18n="contacts_guide_l6">市議会の傍聴・請願について（市議会 議会事務局）</a></li>

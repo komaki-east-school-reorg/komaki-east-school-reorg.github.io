@@ -42,6 +42,8 @@
   <link rel="alternate" hreflang="ne" href="https://komaki-east-school-reorg.github.io/community.html?lang=ne">
   <link rel="alternate" hreflang="tr" href="https://komaki-east-school-reorg.github.io/community.html?lang=tr">
   <link rel="alternate" hreflang="my" href="https://komaki-east-school-reorg.github.io/community.html?lang=my">
+  <link rel="alternate" hreflang="ur" href="https://komaki-east-school-reorg.github.io/community.html?lang=ur">
+  <link rel="alternate" hreflang="th" href="https://komaki-east-school-reorg.github.io/community.html?lang=th">
   <link rel="alternate" hreflang="x-default" href="https://komaki-east-school-reorg.github.io/community.html">
   <style>
     .comm-card {
@@ -69,7 +71,7 @@
       margin: .6rem 0 0;
     }
     .comm-card ul li {
-      padding: .35rem 0 .35rem 1.3rem;
+      padding-block: .35rem .35rem; padding-inline: 1.3rem 0;
       position: relative;
       font-size: .92rem;
       color: var(--text-muted);
@@ -79,7 +81,7 @@
     .comm-card ul li::before {
       content: "▶";
       position: absolute;
-      left: 0;
+      inset-inline-start: 0;
       color: var(--accent);
       font-size: .72rem;
       top: .5rem;
@@ -95,7 +97,7 @@
       background: var(--primary);
       color: #fff;
       padding: .6rem 1rem;
-      text-align: left;
+      text-align: start;
       font-family: var(--heading-font);
       font-weight: 700;
     }
@@ -113,7 +115,7 @@
       padding: .15rem .6rem;
       border-radius: var(--radius-pill);
       font-family: var(--heading-font);
-      margin-right: .4rem;
+      margin-inline-end: .4rem;
       vertical-align: middle;
     }
     .change-tag--change { background: #fde8e6; color: #8b1e18; }
@@ -121,11 +123,11 @@
     .change-tag--tbd    { background: #fff3cd; color: #7a5800; }
 
     .qa-block {
-      border-left: 4px solid var(--accent);
+      border-inline-start: 4px solid var(--accent);
       padding: .8rem 1rem;
       margin-bottom: 1rem;
       background: var(--accent-light);
-      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      border-start-start-radius: 0; border-start-end-radius: var(--radius-sm); border-end-end-radius: var(--radius-sm); border-end-start-radius: 0;
     }
     .qa-block:last-child { margin-bottom: 0; }
     .qa-q {
@@ -171,8 +173,8 @@
 
     .consider-box {
       background: var(--primary-light);
-      border-left: 4px solid var(--primary);
-      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      border-inline-start: 4px solid var(--primary);
+      border-start-start-radius: 0; border-start-end-radius: var(--radius-sm); border-end-end-radius: var(--radius-sm); border-end-start-radius: 0;
       padding: 1rem 1.2rem;
       margin-bottom: 1rem;
       font-size: .92rem;
@@ -299,6 +301,8 @@
           <option value="ne">🇳🇵 नेपाली</option>
           <option value="tr">🇹🇷 Türkçe</option>
           <option value="my">🇲🇲 မြန်မာ</option>
+          <option value="ur">🇵🇰 اردو</option>
+          <option value="th">🇹🇭 ไทย</option>
         </select>
         </span>
       </div>

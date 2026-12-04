@@ -76,7 +76,7 @@ def head(ja):
         "- 当サイトの見解（🔎 検証・💡 提案）を載せているのは review.html・analysis.html・naze.html と、shinooka.html の見解の節だけです。"
         "【事実】と 🔎・💡 の印で書き分けています。引用するときは、事実と当サイトの見解を区別してください。",
         "- 個人名・政党名は載せていません。計画の決定や最新の日程は、市の公表で確かめてください。",
-        "- 12言語で読めます（URL に ?lang=en / pt / vi / tl / es / zh / id / ko / ne / tr / my）。この案内と本文は日本語です。",
+        "- 14言語で読めます（URL に ?lang=en / pt / vi / tl / es / zh / id / ko / ne / tr / my / ur / th。ur・th は一部が英語）。この案内と本文は日本語です。",
         f"- 最新の動き：Atom フィード {ORIGIN}feed.xml 、予定：{ORIGIN}calendar.ja.ics 、全文：{ORIGIN}{OUT_FULL}",
         "",
     ]

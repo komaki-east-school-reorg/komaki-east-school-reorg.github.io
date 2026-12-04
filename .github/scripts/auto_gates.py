@@ -26,12 +26,13 @@ import re
 import subprocess
 import sys
 
-# events.json のイベントラベルに必須の言語（この12言語が揃っていないと不合格）。
-# tr / my は 2026-08-13 に全キー翻訳が揃ったので必須に含めた。
-LANGS = ["ja", "en", "pt", "vi", "tl", "es", "zh", "id", "ko", "ne", "tr", "my"]
-# 翻訳が部分的な言語（現在なし。2026-09-18 に ko / ne の全キー翻訳が揃った）。新たに部分翻訳の言語を足すときは、
-# i18n.js の PARTIAL と揃えてここに入れ、events.json のラベル必須対象から外す。
-PARTIAL_LANGS = []
+# events.json のイベントラベルに必須の言語（この14言語が揃っていないと不合格）。
+# tr / my は 2026-08-13 に全キー翻訳が揃ったので必須に含めた。ur / th（2026-12-04 追加）は
+# 辞書が部分翻訳でも、予定のラベルは最初から全件訳してあるので必須に含める（ko / ne のときと同じ）。
+LANGS = ["ja", "en", "pt", "vi", "tl", "es", "zh", "id", "ko", "ne", "tr", "my", "ur", "th"]
+# 翻訳が部分的な言語（2026-12-04 に ur / th を追加。2026-09-18 に ko / ne の全キー翻訳が揃った）。
+# 新たに部分翻訳の言語を足すときは、i18n.js の PARTIAL と揃えてここに入れる。全キー揃ったら外す。
+PARTIAL_LANGS = ["ur", "th"]
 
 # events.json の各予定に、言語ラベル以外に書いてよいキー（check 2）。
 # "pubcom" はパブリックコメントの案件のページID（2026-12-02）。同じ案件を build_pubcom.py が自動で足すのを止める印
@@ -1034,11 +1035,11 @@ def main():
     # 2026-10-11 追加。sitemap.xml と files.txt は手で保守していて、ページを足したときに
     # 片方だけ忘れると、検索エンジンにそのページ（と12言語の版）が伝わらない。
     # sitemap に載せないのは移動案内の voices.html と 404.html だけ。
-    # 各 <url> の hreflang は12言語＋x-default の13本で、URL は ?lang= の規則どおりか。
+    # 各 <url> の hreflang は14言語＋x-default の15本で、URL は ?lang= の規則どおりか。
     SITEMAP_EXCLUDE = {"voices.html", "404.html"}
     HREFLANG = {"ja": "", "en": "en", "pt-BR": "pt", "vi": "vi", "tl": "tl", "es": "es",
                 "zh-Hans": "zh", "id": "id", "ko": "ko", "ne": "ne", "tr": "tr", "my": "my",
-                "x-default": ""}
+                "ur": "ur", "th": "th", "x-default": ""}
     SITE = "https://komaki-east-school-reorg.github.io/"
     sm_problems = []
     pages_ = set(glob.glob("*.html"))

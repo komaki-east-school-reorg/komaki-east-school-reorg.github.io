@@ -28,7 +28,7 @@ except ImportError:
 
 BASE = "https://komaki-east-school-reorg.github.io/"
 OUT_DIR = "qr"
-LANGS = ["ja", "en", "pt", "vi", "tl", "es", "zh", "id", "ko", "ne", "tr", "my"]
+LANGS = ["ja", "en", "pt", "vi", "tl", "es", "zh", "id", "ko", "ne", "tr", "my", "ur", "th"]
 # 2026-10-11 から全ページの共有欄の「QR」ボタンで使う
 # （チラシ・掲示・発表スライドに貼れるように）。canonical と同じ並び。index は素のディレクトリ URL が正規形。
 # ページを足したら、ここと js/main.js SHARE BUTTONS の QR_PAGES の両方に足すこと。

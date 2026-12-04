@@ -42,6 +42,8 @@
   <link rel="alternate" hreflang="ne" href="https://komaki-east-school-reorg.github.io/clubs.html?lang=ne">
   <link rel="alternate" hreflang="tr" href="https://komaki-east-school-reorg.github.io/clubs.html?lang=tr">
   <link rel="alternate" hreflang="my" href="https://komaki-east-school-reorg.github.io/clubs.html?lang=my">
+  <link rel="alternate" hreflang="ur" href="https://komaki-east-school-reorg.github.io/clubs.html?lang=ur">
+  <link rel="alternate" hreflang="th" href="https://komaki-east-school-reorg.github.io/clubs.html?lang=th">
   <link rel="alternate" hreflang="x-default" href="https://komaki-east-school-reorg.github.io/clubs.html">
   <style>
     /* ===== PAGE-SPECIFIC STYLES ===== */
@@ -94,7 +96,7 @@
       background: var(--primary);
       color: #fff;
       padding: .55rem .8rem;
-      text-align: left;
+      text-align: start;
       font-family: var(--heading-font);
       font-weight: 700;
     }
@@ -132,7 +134,7 @@
 
     .point-list { list-style: none; padding: 0; }
     .point-list li {
-      padding: .4rem 0 .4rem 1.4rem;
+      padding-block: .4rem .4rem; padding-inline: 1.4rem 0;
       position: relative;
       font-size: .92rem;
       border-bottom: 1px dashed var(--border);
@@ -141,16 +143,16 @@
     .point-list li::before {
       content: "▶";
       position: absolute;
-      left: 0;
+      inset-inline-start: 0;
       color: var(--accent);
       font-size: .75rem;
       top: .55rem;
     }
 
     .quote-block {
-      border-left: 4px solid var(--accent);
+      border-inline-start: 4px solid var(--accent);
       background: var(--accent-light);
-      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      border-start-start-radius: 0; border-start-end-radius: var(--radius-sm); border-end-end-radius: var(--radius-sm); border-end-start-radius: 0;
       padding: .8rem 1rem;
       font-size: .9rem;
       margin-top: .9rem;
@@ -171,7 +173,7 @@
       margin-top: 2rem;
     }
     .source-box a { color: var(--primary); font-weight: 700; }
-    .source-box ul { margin: .5rem 0 .5rem 1.1rem; }
+    .source-box ul { margin-block: .5rem .5rem; margin-inline: 1.1rem 0; }
     .source-box li { margin-bottom: .25rem; }
 
     @media (max-width: 640px) {
@@ -275,6 +277,8 @@
           <option value="ne">🇳🇵 नेपाली</option>
           <option value="tr">🇹🇷 Türkçe</option>
           <option value="my">🇲🇲 မြန်မာ</option>
+          <option value="ur">🇵🇰 اردو</option>
+          <option value="th">🇹🇭 ไทย</option>
         </select>
         </span>
       </div>

@@ -42,6 +42,8 @@
   <link rel="alternate" hreflang="ne" href="https://komaki-east-school-reorg.github.io/council.html?lang=ne">
   <link rel="alternate" hreflang="tr" href="https://komaki-east-school-reorg.github.io/council.html?lang=tr">
   <link rel="alternate" hreflang="my" href="https://komaki-east-school-reorg.github.io/council.html?lang=my">
+  <link rel="alternate" hreflang="ur" href="https://komaki-east-school-reorg.github.io/council.html?lang=ur">
+  <link rel="alternate" hreflang="th" href="https://komaki-east-school-reorg.github.io/council.html?lang=th">
   <link rel="alternate" hreflang="x-default" href="https://komaki-east-school-reorg.github.io/council.html">
   <style>
     /* ===== PAGE-SPECIFIC STYLES ===== */
@@ -70,7 +72,7 @@
       border-radius: var(--radius-pill);
       font-family: var(--heading-font);
       vertical-align: middle;
-      margin-left: .4rem;
+      margin-inline-start: .4rem;
     }
     .result-badge--pass  { background: #d4f0da; color: #1a5c2a; }
     .result-badge--fail  { background: #fde8e6; color: #8b1e18; }
@@ -105,11 +107,11 @@
 
     /* 質疑応答ブロック */
     .qa-block {
-      border-left: 4px solid var(--accent);
+      border-inline-start: 4px solid var(--accent);
       padding: .8rem 1rem;
       margin-bottom: 1rem;
       background: var(--accent-light);
-      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      border-start-start-radius: 0; border-start-end-radius: var(--radius-sm); border-end-end-radius: var(--radius-sm); border-end-start-radius: 0;
     }
     .qa-block:last-child { margin-bottom: 0; }
     .qa-q {
@@ -164,7 +166,7 @@
       background: var(--primary);
       color: #fff;
       padding: .55rem .8rem;
-      text-align: left;
+      text-align: start;
       font-family: var(--heading-font);
       font-weight: 700;
     }
@@ -180,13 +182,13 @@
     /* タイムライン */
     .council-timeline {
       position: relative;
-      padding-left: 1.6rem;
+      padding-inline-start: 1.6rem;
       margin-bottom: 1rem;
     }
     .council-timeline::before {
       content: "";
       position: absolute;
-      left: .5rem;
+      inset-inline-start: .5rem;
       top: .5rem;
       bottom: .5rem;
       width: 3px;
@@ -200,7 +202,7 @@
     .tl-item::before {
       content: "";
       position: absolute;
-      left: -1.2rem;
+      inset-inline-start: -1.2rem;
       top: .45rem;
       width: 11px;
       height: 11px;
@@ -227,7 +229,7 @@
       padding: 0;
     }
     .point-list li {
-      padding: .4rem 0 .4rem 1.4rem;
+      padding-block: .4rem .4rem; padding-inline: 1.4rem 0;
       position: relative;
       font-size: .92rem;
       border-bottom: 1px dashed var(--border);
@@ -236,7 +238,7 @@
     .point-list li::before {
       content: "▶";
       position: absolute;
-      left: 0;
+      inset-inline-start: 0;
       color: var(--accent);
       font-size: .75rem;
       top: .55rem;
@@ -356,6 +358,8 @@
           <option value="ne">🇳🇵 नेपाली</option>
           <option value="tr">🇹🇷 Türkçe</option>
           <option value="my">🇲🇲 မြန်မာ</option>
+          <option value="ur">🇵🇰 اردو</option>
+          <option value="th">🇹🇭 ไทย</option>
         </select>
         </span>
       </div>
@@ -513,7 +517,7 @@
       </div>
 
       <!-- パブコメへの言及 -->
-      <div class="council-card" style="border-left:5px solid var(--against-color);">
+      <div class="council-card" style="border-inline-start:5px solid var(--against-color);">
         <div class="council-card-title" style="color:var(--against-color);" data-i18n-html="council_warn_title">⚠️ 一般質問で見えてきた論点：パブリックコメントの受け止め方</div>
         <p style="font-size:.92rem;" data-i18n-html="council_warn_p">一般質問では、パブリックコメントの意見のうち<strong>計画の「見直し・中止」を求めるものの割合が高い</strong>ことが指摘され、市の対応が十分かどうかが問われました。市は「丁寧に対応してきた」「情報公開を尽くして進める」と答え、計画を進める姿勢を変えませんでした。</p>
         <div style="margin-top:.8rem;">
@@ -575,7 +579,7 @@
       <!-- ============================
            ポイントまとめ
            ============================ -->
-      <div class="council-card" style="background:var(--accent-light); border-color:var(--accent); border-left:5px solid var(--accent);">
+      <div class="council-card" style="background:var(--accent-light); border-color:var(--accent); border-inline-start:5px solid var(--accent);">
         <div class="council-card-title" data-i18n="council_summary_title">
           📌 この定例会のポイントまとめ
         </div>
@@ -726,7 +730,7 @@
       <h2 class="section-title ill-h ill-h--teacher" id="council-quality" style="margin-top:2.5rem; margin-bottom:1.2rem;" data-i18n-html="council_quality_h">教育の質に関わる答弁<small>Answers on the Quality of Education</small></h2>
       <div class="council-card">
         <p style="font-size:.92rem; margin-bottom:.8rem;" data-i18n="council_quality_lead">このページの答弁と報告のうち、子どもの学びや育ちにかかわるものを4つに整理します。このページで紹介した答弁から、要点を抜き出したものです。</p>
-        <ul style="font-size:.92rem; line-height:1.85; padding-left:1.2rem; margin:0;">
+        <ul style="font-size:.92rem; line-height:1.85; padding-inline-start:1.2rem; margin:0;">
           <li data-i18n-html="council_quality_l1"><strong>学級の大きさ：</strong>第1回定例会の一般質問で、市は、子どもたちが多様な仲間と切磋琢磨できる環境のために、21〜25人程度でクラス替えができる学級規模を確保する必要があると答えました。<a href="#council-gq2">答弁を見る ↑</a></li>
           <li data-i18n-html="council_quality_l2"><strong>不登校の子どもへの支援：</strong>第2回定例会の一般質問で、市は、不登校の児童生徒を支える総合教育支援センターの開設を検討しており、閉校後の校舎もその候補の一つだと答えました。方針はまだ決まっていません。<a href="#council-r2q3">答弁を見る ↑</a></li>
           <li data-i18n-html="council_quality_l3"><strong>小中一貫教育：</strong>文教建設委員会は岡山県総社市の義務教育学校を調べ、小牧市も小中一貫型の小学校・中学校の設立を見据えているので、学校・PTA・保護者・地域が一体となって話し合いを重ねる必要がある、とまとめています。<a href="#council-visit">報告を見る ↑</a></li>

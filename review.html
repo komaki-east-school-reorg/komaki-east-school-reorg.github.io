@@ -42,6 +42,8 @@
   <link rel="alternate" hreflang="ne" href="https://komaki-east-school-reorg.github.io/review.html?lang=ne">
   <link rel="alternate" hreflang="tr" href="https://komaki-east-school-reorg.github.io/review.html?lang=tr">
   <link rel="alternate" hreflang="my" href="https://komaki-east-school-reorg.github.io/review.html?lang=my">
+  <link rel="alternate" hreflang="ur" href="https://komaki-east-school-reorg.github.io/review.html?lang=ur">
+  <link rel="alternate" hreflang="th" href="https://komaki-east-school-reorg.github.io/review.html?lang=th">
   <link rel="alternate" hreflang="x-default" href="https://komaki-east-school-reorg.github.io/review.html">
   <style>
     /* ===== PAGE-SPECIFIC STYLES =====
@@ -64,9 +66,9 @@
       margin-bottom: .8rem;
       line-height: 1.5;
     }
-    .rev-fact, .rev-view { font-size: .93rem; line-height: 1.85; padding-left: .9rem; }
-    .rev-fact { border-left: 4px solid var(--neutral-color); margin-bottom: .9rem; }
-    .rev-view { border-left: 4px solid var(--accent); }
+    .rev-fact, .rev-view { font-size: .93rem; line-height: 1.85; padding-inline-start: .9rem; }
+    .rev-fact { border-inline-start: 4px solid var(--neutral-color); margin-bottom: .9rem; }
+    .rev-view { border-inline-start: 4px solid var(--accent); }
     .rev-idea p { font-size: .93rem; line-height: 1.85; }
     .rev-subh {
       font-family: var(--heading-font);
@@ -81,15 +83,15 @@
     .ask-pic { flex: none; width: 160px; height: auto; }
     .ask-flow { list-style: none; margin: 0 0 1.6rem; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem .4rem; align-items: center; }
     .ask-flow li { background: var(--white); border: 2px solid var(--primary); border-radius: 999px; padding: .35rem .9rem; font-weight: 700; font-size: .9rem; color: var(--primary); }
-    .ask-flow li + li::before { content: "→"; margin: 0 .45rem 0 -.1rem; color: inherit; opacity: .75; }
+    .ask-flow li + li::before { content: "→"; margin-block: 0 0; margin-inline: -.1rem .45rem; color: inherit; opacity: .75; }
     .ask-flow li:last-child { background: var(--primary); color: var(--white); }
     .ask-flow li + li { position: relative; }
     .ask-list { list-style: none; margin: 0 0 1.6rem; padding: 0; counter-reset: ask; display: grid; gap: .8rem; }
     .ask-list--cont { counter-reset: ask 28; }
     .ask-list--pref { counter-reset: ask 40; }
     .ask-list--nat { counter-reset: ask 47; }
-    .ask-item { counter-increment: ask; position: relative; background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: .9rem 1rem .9rem 3.6rem; }
-    .ask-item::before { content: "Q" counter(ask); position: absolute; left: .8rem; top: .85rem; min-width: 2.2rem; height: 2.2rem; border-radius: 999px; background: var(--accent); color: var(--primary-dark); font-weight: 800; font-size: .82rem; display: flex; align-items: center; justify-content: center; }
+    .ask-item { counter-increment: ask; position: relative; background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-sm); padding-block: .9rem .9rem; padding-inline: 3.6rem 1rem; }
+    .ask-item::before { content: "Q" counter(ask); position: absolute; inset-inline-start: .8rem; top: .85rem; min-width: 2.2rem; height: 2.2rem; border-radius: 999px; background: var(--accent); color: var(--primary-dark); font-weight: 800; font-size: .82rem; display: flex; align-items: center; justify-content: center; }
     .ask-q { margin: 0 0 .5rem; font-weight: 700; line-height: 1.7; }
     .ask-meta { margin: 0; display: flex; flex-wrap: wrap; gap: .4rem .9rem; align-items: center; font-size: .85rem; }
     .ask-to { display: inline-flex; flex-wrap: wrap; gap: .1rem .5rem; background: #e6f0e8; border-radius: 6px; padding: .15rem .6rem; }
@@ -100,12 +102,12 @@
       .ask-pic { width: 120px; }
     }
     .rev-open-note { margin: 1.2rem 0 0; padding: .8rem 1rem; border: 1.5px dashed var(--border); border-radius: var(--radius-sm); font-size: .92rem; line-height: 1.8; }
-    .rev-open { margin: 0; padding-left: 1.2rem; }
+    .rev-open { margin: 0; padding-inline-start: 1.2rem; }
     .rev-open li { font-size: .93rem; line-height: 1.9; margin-bottom: .3rem; }
     /* 冒頭の要点・節の橋渡し・論点と担当の対応表（2026-10-30） */
-    .rev-summary { margin-top: 1.2rem; background: var(--white); border: 1.5px solid var(--border); border-left: 5px solid var(--primary); border-radius: var(--radius-sm); padding: .9rem 1.2rem; }
+    .rev-summary { margin-top: 1.2rem; background: var(--white); border: 1.5px solid var(--border); border-inline-start: 5px solid var(--primary); border-radius: var(--radius-sm); padding: .9rem 1.2rem; }
     .rev-summary-h { font-family: var(--heading-font); font-weight: 800; color: var(--primary-dark); margin: 0 0 .4rem; }
-    .rev-summary ol { margin: 0; padding-left: 1.3rem; }
+    .rev-summary ol { margin: 0; padding-inline-start: 1.3rem; }
     .rev-summary li { font-size: .93rem; line-height: 1.8; margin-bottom: .25rem; }
     .rev-bridge { margin-top: 1.4rem; padding: .8rem 1rem; background: var(--primary-light); border-radius: var(--radius-sm); font-size: .93rem; line-height: 1.8; }
     .rev-map { margin-bottom: .5rem; }
@@ -119,7 +121,7 @@
     }
     /* 深掘り検証（analysis.html）への案内（2026-10-30） */
     .rev-deep-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(17rem, 100%), 1fr)); gap: .6rem; }
-    .rev-deep-list a { display: block; padding: .7rem 1rem; background: var(--white); border: 1.5px solid var(--border); border-left: 5px solid var(--accent); border-radius: var(--radius-sm); font-weight: 700; color: var(--primary-dark); text-decoration: none; line-height: 1.5; }
+    .rev-deep-list a { display: block; padding: .7rem 1rem; background: var(--white); border: 1.5px solid var(--border); border-inline-start: 5px solid var(--accent); border-radius: var(--radius-sm); font-weight: 700; color: var(--primary-dark); text-decoration: none; line-height: 1.5; }
     .rev-deep-list a:hover, .rev-deep-list a:focus-visible { background: var(--primary-light); }
     /* 節が8つあり長いページなので、冒頭に行き先の一覧を置く */
     /* ===== 2ページを1つの読み物に（2026-10-31 ユーザー指示）=====
@@ -130,12 +132,12 @@
     .rev-tabs a { flex: 1 1 12rem; text-align: center; padding: .55rem 1rem; border-radius: 999px; font-weight: 800; text-decoration: none; color: var(--white); border: 2px solid rgba(255,255,255,.35); line-height: 1.4; }
     .rev-tabs a:hover, .rev-tabs a:focus-visible { background: rgba(255,255,255,.12); }
     .rev-tabs a[aria-current="page"] { background: var(--accent); border-color: var(--accent); color: var(--primary-dark); }
-    .rev-pic { float: right; width: 8.5rem; height: auto; margin: -.3rem 0 .4rem 1rem; }
+    .rev-pic { float: inline-end; width: 8.5rem; height: auto; margin-block: -.3rem .4rem; margin-inline: 1rem 0; }
     .rev-core-card { overflow: hidden; scroll-margin-top: calc(var(--header-h, 70px) + 1rem); border-radius: 18px; }
     .rev-core-card .rev-card-h, .rev-core-card .rev-idea-h { display: flex; gap: .55rem; align-items: baseline; }
     .rev-num { flex: none; display: inline-grid; place-items: center; min-width: 1.9rem; height: 1.9rem; border-radius: 999px; background: var(--accent); color: var(--primary-dark); font-size: .95rem; }
     .rev-idea .rev-num { background: var(--accent-light); border: 2px solid var(--accent); }
-    .rev-more { clear: both; margin: .8rem 0 0; text-align: right; }
+    .rev-more { clear: both; margin: .8rem 0 0; text-align: end; }
     .rev-more a { font-weight: 800; }
     .rev-cp-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(19rem, 100%), 1fr)); gap: 0 1.4rem; }
     .rev-cp-col .rev-pic { width: 6.5rem; }
@@ -149,9 +151,9 @@
     .rev-gpic { width: 5rem; height: auto; }
     .rev-steps { list-style: none; margin: .6rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(10rem, 100%), 1fr)); gap: .8rem; counter-reset: step; }
     .rev-steps li { counter-increment: step; position: relative; background: var(--bg); border-radius: 18px; padding: .6rem .9rem .9rem; text-align: center; }
-    .rev-steps li::before { content: counter(step); position: absolute; top: .5rem; left: .6rem; width: 1.6rem; height: 1.6rem; border-radius: 999px; background: var(--primary); color: var(--white); font-weight: 800; display: grid; place-items: center; font-size: .85rem; }
+    .rev-steps li::before { content: counter(step); position: absolute; top: .5rem; inset-inline-start: .6rem; width: 1.6rem; height: 1.6rem; border-radius: 999px; background: var(--primary); color: var(--white); font-weight: 800; display: grid; place-items: center; font-size: .85rem; }
     .rev-step-pic { width: 8rem; height: auto; }
-    .rev-steps p { margin: .2rem 0 0; font-size: .9rem; line-height: 1.75; text-align: left; }
+    .rev-steps p { margin: .2rem 0 0; font-size: .9rem; line-height: 1.75; text-align: start; }
     .rev-guide-h { font-family: var(--heading-font); font-weight: 800; color: var(--primary-dark); margin: 1.4rem 0 .5rem; }
     .rev-guide { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(15rem, 100%), 1fr)); gap: .9rem; }
     .rev-guide-part { background: var(--white); border: 2px solid var(--border); border-radius: 18px; padding: .9rem 1.1rem; }
@@ -159,7 +161,7 @@
     .rev-guide-n { margin: 0; font-size: .82rem; font-weight: 700; color: var(--text-muted); }
     .rev-guide-t { margin: .1rem 0; font-family: var(--heading-font); font-weight: 800; font-size: 1.08rem; }
     .rev-guide-refs { margin: 0 0 .5rem; font-size: .82rem; color: var(--text-muted); }
-    .rev-guide ul { margin: 0; padding-left: 1.1rem; }
+    .rev-guide ul { margin: 0; padding-inline-start: 1.1rem; }
     .rev-guide li { font-size: .9rem; line-height: 1.7; margin-bottom: .2rem; }
     .rev-guide-end { margin: .8rem 0 0; font-size: .9rem; }
     .rev-part { margin: 0 0 .8rem; display: inline-flex; flex-wrap: wrap; gap: .2rem .6rem; align-items: baseline; background: var(--primary); color: var(--white); border-radius: 999px; padding: .35rem 1rem; font-size: .9rem; }
@@ -176,7 +178,7 @@
     @media (prefers-reduced-motion: reduce) { .rev-card:target, .rev-idea:target { animation: none; } }
     .rev-card, .rev-idea { scroll-margin-top: calc(var(--header-h, 70px) + 1rem); }
     .rev-compare { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(17rem, 100%), 1fr)); gap: .9rem; margin: 0 0 .9rem; }
-    .rev-compare-fact { display: flex; gap: .8rem; align-items: center; background: var(--white); border: 2px solid var(--border); border-left: 5px solid var(--neutral-color); border-radius: 18px; padding: .8rem 1rem; }
+    .rev-compare-fact { display: flex; gap: .8rem; align-items: center; background: var(--white); border: 2px solid var(--border); border-inline-start: 5px solid var(--neutral-color); border-radius: 18px; padding: .8rem 1rem; }
     .rev-compare-fact .rev-pic { float: none; margin: 0; width: 7.5rem; flex: none; }
     .rev-compare-fact p { margin: 0; font-size: .9rem; line-height: 1.7; }
     .rev-compare-fact strong { font-size: 1.15rem; color: var(--primary-dark); }
@@ -297,6 +299,8 @@
           <option value="ne">🇳🇵 नेपाली</option>
           <option value="tr">🇹🇷 Türkçe</option>
           <option value="my">🇲🇲 မြန်မာ</option>
+          <option value="ur">🇵🇰 اردو</option>
+          <option value="th">🇹🇭 ไทย</option>
         </select>
         </span>
       </div>

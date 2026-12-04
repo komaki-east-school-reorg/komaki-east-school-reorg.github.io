@@ -1,0 +1,33 @@
+{
+  "name": "แผนปรับโครงสร้างโรงเรียนโคมากิฝั่งตะวันออก – สื่อข้อมูลชุมชน (ไม่เป็นทางการ)",
+  "short_name": "คู่มือปรับโครงสร้างโรงเรียน",
+  "description": "สื่อข้อมูลชุมชนที่ให้ข้อมูลเข้าใจง่ายเรื่องแผนปรับโครงสร้างโรงเรียนโคมากิฝั่งตะวันออก (ชิโนโอกะ) ที่กำหนดไว้ในปีงบประมาณ 2027 โดยอ้างอิงแหล่งข้อมูลทางการ",
+  "lang": "th",
+  "dir": "ltr",
+  "start_url": "/?lang=th",
+  "scope": "/",
+  "id": "/",
+  "display": "standalone",
+  "theme_color": "#1b3826",
+  "background_color": "#2e5c3a",
+  "icons": [
+    {
+      "src": "/img/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/img/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

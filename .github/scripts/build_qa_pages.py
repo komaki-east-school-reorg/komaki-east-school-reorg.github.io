@@ -34,6 +34,7 @@ OUT_DIR = "qa"
 SITE_NAME = "小牧市東部（篠岡地区）学校再編ナビ"
 HREFLANG = [("ja", ""), ("en", "en"), ("pt-BR", "pt"), ("vi", "vi"), ("tl", "tl"), ("es", "es"),
             ("zh-Hans", "zh"), ("id", "id"), ("ko", "ko"), ("ne", "ne"), ("tr", "tr"), ("my", "my"),
+            ("ur", "ur"), ("th", "th"),
             ("x-default", "")]
 
 # もとのページ、質問のキーの頭、パンくずに出すページ名のキー、ページ冒頭の挿絵

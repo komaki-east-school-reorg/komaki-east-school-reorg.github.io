@@ -28,7 +28,7 @@ from html.parser import HTMLParser
 
 I18N = "data/i18n"
 OUT = "data/search"
-LANGS = ["ja", "ja-kids", "en", "pt", "vi", "tl", "es", "zh", "id", "ko", "ne", "tr", "my"]
+LANGS = ["ja", "ja-kids", "en", "pt", "vi", "tl", "es", "zh", "id", "ko", "ne", "tr", "my", "ur", "th"]
 SKIP_PAGES = {"voices.html", "404.html"}
 PAGE_LABEL = {"index": "nav_home", "about": "nav_about", "schedule": "nav_schedule", "faq": "nav_faq",
               "council": "nav_council", "community": "nav_community", "map": "nav_map",

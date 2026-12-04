@@ -37,7 +37,7 @@
    i18n.js が localStorage を書き終える前にこのファイルの各ブロック
    （公式ニュース・学校HP更新・更新履歴・カレンダー）が正しい言語で描けるようにするため。 */
 window.KomakiLang = (function () {
-  const LANGS = ['ja', 'en', 'pt', 'vi', 'tl', 'es', 'zh', 'id', 'ko', 'ne', 'tr', 'my'];
+  const LANGS = ['ja', 'en', 'pt', 'vi', 'tl', 'es', 'zh', 'id', 'ko', 'ne', 'tr', 'my', 'ur', 'th'];
   return function getLang() {
     try {
       const q = new URLSearchParams(location.search).get('lang');
@@ -254,8 +254,8 @@ window.KomakiCount = (function () {
    ・日付も時刻も読めなければ原文を返す（欠測より原文のほうがまし）。 */
 window.KomakiJaWhen = (function () {
   var DOORS = {en: 'doors open', pt: 'abertura', vi: 'mở cửa', tl: 'bukas ang pinto', es: 'apertura de puertas',
-               zh: '入场', id: 'pintu dibuka', ko: '개장', ne: 'ढोका खुल्ने', tr: 'kapılar açılır', my: 'တံခါးဖွင့်'};
-  var LOCALE = {tl: 'fil'};
+               zh: '入场', id: 'pintu dibuka', ko: '개장', ne: 'ढोका खुल्ने', tr: 'kapılar açılır', my: 'တံခါးဖွင့်', ur: 'دروازے کھلنے کا وقت', th: 'ประตูเปิด'};
+  var LOCALE = {tl: 'fil', th: 'th-TH-u-ca-gregory'};
   function hm(h, m) { return h + ':' + ('0' + (m || 0)).slice(-2); }
   return function (text, lang, opts) {
     opts = opts || {};
@@ -438,7 +438,7 @@ window.KomakiIcs = (function () {
     if (lang === 'ja' || lang === 'zh') {   // zh も「2026年11月〜12月」（Intl だと「2026/12」になる）
       return pa[0] + '年' + (+pa[1]) + '月' + (sameM ? '' : '〜' + (sameY ? '' : pb[0] + '年') + (+pb[1]) + '月');
     }
-    var loc = {es: 'es-419', tl: 'fil'}[lang] || lang;
+    var loc = {es: 'es-419', tl: 'fil', th: 'th-TH-u-ca-gregory'}[lang] || lang;
     function f(p, y) {
       // ko は long で「2026년 12월」（numeric だと「2026. 12.」になる）
       var o = {month: lang === 'ko' ? 'long' : 'short'};
@@ -630,24 +630,24 @@ window.KomakiHeadline = (function () {
    あれば（ja のラベルが題名で始まるもの）足さない — 手で書いた項目が優先。
    カレンダー・.ics・「あと◯日」・スケジュール一覧・トップの件数がこれを使う。 */
 window.KomakiTokadaiEvents = (function () {
-  var TAG = {ja:'（住民有志）', en:' (resident-run)', pt:' (iniciativa de moradores)', vi:' (do người dân tổ chức)', tl:' (mga residente ang nagpapatakbo)', es:' (iniciativa vecinal)', zh:'（居民自发）', id:' (inisiatif warga)', ko:'(주민 주도)', ne:' (बासिन्दा पहल)', tr:' (bölge sakinleri girişimi)', my:' (ဒေသခံဦးဆောင်)'};
+  var TAG = {ja:'（住民有志）', en:' (resident-run)', pt:' (iniciativa de moradores)', vi:' (do người dân tổ chức)', tl:' (mga residente ang nagpapatakbo)', es:' (iniciativa vecinal)', zh:'（居民自发）', id:' (inisiatif warga)', ko:'(주민 주도)', ne:' (बासिन्दा पहल)', tr:' (bölge sakinleri girişimi)', my:' (ဒေသခံဦးဆောင်)', ur:' (مقامی رہائشیوں کے زیرِ انتظام)', th:' (จัดโดยผู้อยู่อาศัย)'};
   /* 地域協議会の催し（2026-10-05 ユーザー指示）。data/community_events.json（毎日自動生成）のうち
      東部地域（shinooka: true）で日付の読めたものも、同じ形でスケジュールへ足す。src.kind が 'council'。 */
-  var TAG_COUNCIL = {ja:'（地域協議会）', en:' (community council)', pt:' (conselho comunitário)', vi:' (hội đồng cộng đồng)', tl:' (konseho ng komunidad)', es:' (consejo comunitario)', zh:'（地区协议会）', id:' (dewan komunitas)', ko:'(지역 협의회)', ne:' (सामुदायिक परिषद्)', tr:' (bölge konseyi)', my:' (ဒေသဆိုင်ရာ ကောင်စီ)'};
+  var TAG_COUNCIL = {ja:'（地域協議会）', en:' (community council)', pt:' (conselho comunitário)', vi:' (hội đồng cộng đồng)', tl:' (konseho ng komunidad)', es:' (consejo comunitario)', zh:'（地区协议会）', id:' (dewan komunitas)', ko:'(지역 협의회)', ne:' (सामुदायिक परिषद्)', tr:' (bölge konseyi)', my:' (ဒေသဆိုင်ရာ ကောင်စီ)', ur:' (کمیونٹی کونسل)', th:' (สภาชุมชน)'};
   /* 都市計画の動き（東部地域）の決まった日程（2026-10-18 ユーザー指示）。data/toshikeikaku_east.json の
      events（毎日自動生成）。src.kind が 'toshi'。role が day＝1日の予定（審議会・公聴会の開催日）、
      viewing＝案の閲覧・縦覧期間、pubcom＝意見募集期間。期間は events.json の月単位の予定と同じく
      キー＝終わりの日・start＝始まりの日で、"day" を付けない（.ics の日カード・「あと◯日」には入らない）。
      span: true は「始まりと終わりの日が決まった期間」の印で、帯と一覧が日付まで出すのに使う。 */
   var TAG_TOSHI = {
-    day:     {ja:'（都市計画）', en:' (city planning)', pt:' (planejamento urbano)', vi:' (quy hoạch đô thị)', tl:' (pagpaplano ng lungsod)', es:' (planificación urbana)', zh:'（城市规划）', id:' (tata kota)', ko:'(도시계획)', ne:' (सहरी योजना)', tr:' (şehir planlaması)', my:' (မြို့ပြစီမံကိန်း)'},
-    viewing: {ja:'（都市計画・案の閲覧）', en:' (city planning: draft open for viewing)', pt:' (planejamento urbano: consulta à proposta)', vi:' (quy hoạch đô thị: công khai dự thảo)', tl:' (pagpaplano ng lungsod: pagtingin sa draft)', es:' (planificación urbana: consulta del borrador)', zh:'（城市规划・草案公开查阅）', id:' (tata kota: draf dapat dilihat)', ko:'(도시계획・안 열람)', ne:' (सहरी योजना: मस्यौदा अवलोकन)', tr:' (şehir planlaması: taslak incelemeye açık)', my:' (မြို့ပြစီမံကိန်း: မူကြမ်း ကြည့်ရှုခြင်း)'},
-    pubcom:  {ja:'（都市計画・意見募集）', en:' (city planning: public comments)', pt:' (planejamento urbano: consulta pública)', vi:' (quy hoạch đô thị: lấy ý kiến)', tl:' (pagpaplano ng lungsod: pagtanggap ng opinyon)', es:' (planificación urbana: consulta pública)', zh:'（城市规划・征求意见）', id:' (tata kota: konsultasi publik)', ko:'(도시계획・의견 모집)', ne:' (सहरी योजना: राय सङ्कलन)', tr:' (şehir planlaması: görüş toplama)', my:' (မြို့ပြစီမံကိန်း: အကြံပြုချက် ကောက်ခံခြင်း)'}
+    day:     {ja:'（都市計画）', en:' (city planning)', pt:' (planejamento urbano)', vi:' (quy hoạch đô thị)', tl:' (pagpaplano ng lungsod)', es:' (planificación urbana)', zh:'（城市规划）', id:' (tata kota)', ko:'(도시계획)', ne:' (सहरी योजना)', tr:' (şehir planlaması)', my:' (မြို့ပြစီမံကိန်း)', ur:' (شہری منصوبہ بندی)', th:' (ผังเมือง)'},
+    viewing: {ja:'（都市計画・案の閲覧）', en:' (city planning: draft open for viewing)', pt:' (planejamento urbano: consulta à proposta)', vi:' (quy hoạch đô thị: công khai dự thảo)', tl:' (pagpaplano ng lungsod: pagtingin sa draft)', es:' (planificación urbana: consulta del borrador)', zh:'（城市规划・草案公开查阅）', id:' (tata kota: draf dapat dilihat)', ko:'(도시계획・안 열람)', ne:' (सहरी योजना: मस्यौदा अवलोकन)', tr:' (şehir planlaması: taslak incelemeye açık)', my:' (မြို့ပြစီမံကိန်း: မူကြမ်း ကြည့်ရှုခြင်း)', ur:' (شہری منصوبہ بندی: مسودہ دیکھنے کے لیے دستیاب)', th:' (ผังเมือง: เปิดให้ดูร่าง)'},
+    pubcom:  {ja:'（都市計画・意見募集）', en:' (city planning: public comments)', pt:' (planejamento urbano: consulta pública)', vi:' (quy hoạch đô thị: lấy ý kiến)', tl:' (pagpaplano ng lungsod: pagtanggap ng opinyon)', es:' (planificación urbana: consulta pública)', zh:'（城市规划・征求意见）', id:' (tata kota: konsultasi publik)', ko:'(도시계획・의견 모집)', ne:' (सहरी योजना: राय सङ्कलन)', tr:' (şehir planlaması: görüş toplama)', my:' (မြို့ပြစီမံကိန်း: အကြံပြုချက် ကောက်ခံခြင်း)', ur:' (شہری منصوبہ بندی: عوامی رائے)', th:' (ผังเมือง: รับฟังความคิดเห็น)'}
   };
   /* パブリックコメント（意見募集）のピックアップ（2026-12-02 ユーザー指示）。data/pubcom.json の events
      （毎日自動生成）。src.kind が 'pubcom'。募集期間を span: true の期間として足す。
      events.json に同じ案件の手書きの予定（"pubcom": "<ページID>"）があれば KomakiEvents() が足さない。 */
-  var TAG_PUBCOM = {ja:'（意見募集）', en:' (public comments)', pt:' (consulta pública)', vi:' (lấy ý kiến)', tl:' (pagtanggap ng opinyon)', es:' (consulta pública)', zh:'（征求意见）', id:' (konsultasi publik)', ko:'(의견 모집)', ne:' (राय सङ्कलन)', tr:' (görüş toplama)', my:' (အကြံပြုချက် ကောက်ခံခြင်း)'};
+  var TAG_PUBCOM = {ja:'（意見募集）', en:' (public comments)', pt:' (consulta pública)', vi:' (lấy ý kiến)', tl:' (pagtanggap ng opinyon)', es:' (consulta pública)', zh:'（征求意见）', id:' (konsultasi publik)', ko:'(의견 모집)', ne:' (राय सङ्कलन)', tr:' (görüş toplama)', my:' (အကြံပြုချက် ကောက်ခံခြင်း)', ur:' (عوامی رائے)', th:' (รับฟังความคิดเห็น)'};
   var PUBCOM_TAIL = /\s*(に係る意見募集について|に関するパブリックコメント|に係るパブリックコメント|に対する意見募集)$/;   // build_calendar.py と同じ
   var ISO = /^\d{4}-\d{2}-\d{2}$/;
   var p = null;
@@ -702,6 +702,8 @@ window.KomakiTokadaiEvents = (function () {
             var ja = t.kind === 'pubcom' ? t.title.replace(PUBCOM_TAIL, '') : t.title;
             ev[l] = (l === 'ja' ? ja : ((h && h[l]) || t.title)) + tags[l];
           });
+          // ジャンル（UPCOMING BAR の欄分け）に使う。列挙されない印にして、言語キーを回す処理に混ぜない
+          try { Object.defineProperty(ev, '_kind', {value: t.kind}); } catch (e) {}
           return {key: t.date, ev: ev, src: t};
         });
       });
@@ -1231,7 +1233,7 @@ window.KomakiGrade = (function () {
   // そこで、辞書が当たるたび（komaki:i18n-applied）に付け直す。
   // 札の文言。辞書（event_status_*）と同じ値。main.js からは辞書を読めないのでここに持つ —
   // 辞書を直したらここも直すこと。
-  var ST = {ja:['完了','進行中','予定'], kids:['おわった','じゅんびちゅう','予定'], en:['Done','In progress','Planned'], pt:['Concluído','Em andamento','Previsto'], vi:['Hoàn thành','Đang tiến hành','Dự kiến'], tl:['Tapos','Isinasagawa','Nakatakda'], es:['Hecho','En curso','Previsto'], zh:['已完成','进行中','计划'], id:['Selesai','Berlangsung','Rencana'], ko:['완료','진행 중','예정'], ne:['सम्पन्न','चलिरहेको','योजनामा'], tr:['Tamamlandı','Devam ediyor','Planlanan'], my:['ပြီးစီး','ဆောင်ရွက်ဆဲ','စီစဉ်ထား']};
+  var ST = {ja:['完了','進行中','予定'], kids:['おわった','じゅんびちゅう','予定'], en:['Done','In progress','Planned'], pt:['Concluído','Em andamento','Previsto'], vi:['Hoàn thành','Đang tiến hành','Dự kiến'], tl:['Tapos','Isinasagawa','Nakatakda'], es:['Hecho','En curso','Previsto'], zh:['已完成','进行中','计划'], id:['Selesai','Berlangsung','Rencana'], ko:['완료','진행 중','예정'], ne:['सम्पन्न','चलिरहेको','योजनामा'], tr:['Tamamlandı','Devam ediyor','Planlanan'], my:['ပြီးစီး','ဆောင်ရွက်ဆဲ','စီစဉ်ထား'], ur:['مکمل','جاری','متوقع'], th:['เสร็จแล้ว','กำลังดำเนินการ','กำหนดการ']};
   window.KomakiEventStatus = function (state) {
     var lang = window.KomakiLang();
     var kids = lang === 'ja' && document.documentElement.classList.contains('kids-mode');
@@ -1271,7 +1273,7 @@ window.KomakiGrade = (function () {
   var hasList = !!document.querySelector('.event-list');
   var digest = document.querySelector('[data-i18n-html="status_digest"]');
   if (!hasList && !digest) return;
-  var LOCALE = {ja:'ja-JP', en:'en-US', pt:'pt-BR', vi:'vi-VN', tl:'fil-PH', es:'es-419', zh:'zh-Hans-CN', id:'id-ID', ko:'ko-KR', ne:'ne-NP', tr:'tr-TR', my:'my-MM'};
+  var LOCALE = {ja:'ja-JP', en:'en-US', pt:'pt-BR', vi:'vi-VN', tl:'fil-PH', es:'es-419', zh:'zh-Hans-CN', id:'id-ID', ko:'ko-KR', ne:'ne-NP', tr:'tr-TR', my:'my-MM', ur:'ur-PK', th:'th-TH-u-ca-gregory'};
   var BODY = {
     ja:'桃花台を考える会（市民活動団体）が、市の東部まちづくり推進室との協働提案事業として開く催しです。詳しくは{a}地域の取組{/a}をご覧ください。',
     en:'Run by 桃花台を考える会, a citizens’ group, as a joint proposal project with the city’s Eastern District Development Office. See {a}community efforts{/a}.',
@@ -1284,7 +1286,7 @@ window.KomakiGrade = (function () {
     ko:'시민 활동 단체 「桃花台を考える会」가 시의 동부 마을만들기 추진실과의 협동 제안 사업으로 여는 행사입니다. 자세한 내용은 {a}지역의 활동{/a}을 참고해 주세요.',
     ne:'नागरिक समूह “桃花台を考える会” ले नगरको पूर्वी क्षेत्र विकास कार्यालयसँगको सहकार्य प्रस्ताव परियोजनाका रूपमा गर्ने कार्यक्रम। हेर्नुहोस् {a}सामुदायिक गतिविधि{/a}।',
     tr:'Vatandaş grubu “桃花台を考える会” tarafından, belediyenin Doğu Bölgesi Kalkınma Ofisi ile ortak öneri projesi olarak düzenlenir. Bkz. {a}bölgedeki girişimler{/a}.',
-    my:'ပြည်သူ့အဖွဲ့ “桃花台を考える会” က မြို့တော်၏ အရှေ့ပိုင်း မြို့ပြဖွံ့ဖြိုးရေးရုံးနှင့် ပူးပေါင်းအဆိုပြု စီမံကိန်းအဖြစ် ကျင်းပသည်။ {a}ဒေသတွင်း လှုပ်ရှားမှုများ{/a} ကြည့်ပါ။'
+    my:'ပြည်သူ့အဖွဲ့ “桃花台を考える会” က မြို့တော်၏ အရှေ့ပိုင်း မြို့ပြဖွံ့ဖြိုးရေးရုံးနှင့် ပူးပေါင်းအဆိုပြု စီမံကိန်းအဖြစ် ကျင်းပသည်။ {a}ဒေသတွင်း လှုပ်ရှားမှုများ{/a} ကြည့်ပါ။', ur:'یہ تقریب شہری گروپ 桃花台を考える会 شہر کے مشرقی علاقے کی ترقی کے دفتر کے ساتھ مشترکہ تجویزی منصوبے کے طور پر منعقد کرتا ہے۔ دیکھیں {a}علاقے کی سرگرمیاں{/a}۔', th:'จัดโดยกลุ่มพลเมือง 桃花台を考える会 ในฐานะโครงการเสนอความร่วมมือกับสำนักงานพัฒนาเขตตะวันออกของเมือง ดู {a}กิจกรรมในชุมชน{/a}'
   };
   // 地域協議会の催し（2026-10-05 追加）の本文。
   var BODY_COUNCIL = {
@@ -1299,7 +1301,7 @@ window.KomakiGrade = (function () {
     ko:'지역 협의회가 여는 행사로, 시의 지역 협의회 행사 안내에 실려 있습니다. 자세한 내용은 {a}지역의 활동{/a}을 참고해 주세요.',
     ne:'सामुदायिक परिषद्ले गर्ने कार्यक्रम, नगरको सामुदायिक परिषद् कार्यक्रम सूचनामा राखिएको। हेर्नुहोस् {a}सामुदायिक गतिविधि{/a}।',
     tr:'Bir bölge konseyi tarafından düzenlenir ve belediyenin bölge konseyi etkinlik rehberinde yer alır. Bkz. {a}bölgedeki girişimler{/a}.',
-    my:'ဒေသဆိုင်ရာ ကောင်စီက ကျင်းပပြီး မြို့တော်၏ ဒေသဆိုင်ရာ ကောင်စီ ပွဲလမ်းသတင်းတွင် ဖော်ပြထားသည်။ {a}ဒေသတွင်း လှုပ်ရှားမှုများ{/a} ကြည့်ပါ။'
+    my:'ဒေသဆိုင်ရာ ကောင်စီက ကျင်းပပြီး မြို့တော်၏ ဒေသဆိုင်ရာ ကောင်စီ ပွဲလမ်းသတင်းတွင် ဖော်ပြထားသည်။ {a}ဒေသတွင်း လှုပ်ရှားမှုများ{/a} ကြည့်ပါ။', ur:'یہ تقریب ایک کمیونٹی کونسل منعقد کرتی ہے اور شہر کی کمیونٹی کونسل تقریبات کی رہنمائی میں درج ہے۔ دیکھیں {a}علاقے کی سرگرمیاں{/a}۔', th:'จัดโดยสภาชุมชน และอยู่ในรายการกิจกรรมของสภาชุมชนของเมือง ดู {a}กิจกรรมในชุมชน{/a}'
   };
   // 都市計画の動き（東部地域）の日程（2026-10-18 追加）の本文。
   var BODY_TOSHI = {
@@ -1314,7 +1316,7 @@ window.KomakiGrade = (function () {
     ko:'시의 도시계획과가 공표한, 동부 지역과 관련된 일정입니다. 자세한 내용은 {a}도시계획 동향(동부 지역){/a}을 참고해 주세요.',
     ne:'नगरको सहरी योजना शाखाले सार्वजनिक गरेको, पूर्वी क्षेत्रसँग सम्बन्धित मिति। हेर्नुहोस् {a}सहरी योजनाका गतिविधि (पूर्वी क्षेत्र){/a}।',
     tr:'Belediyenin Şehir Planlama Bölümü’nün doğu bölgesiyle ilgili duyurduğu tarih. Bkz. {a}şehir planlaması gelişmeleri (doğu bölgesi){/a}.',
-    my:'မြို့တော်၏ မြို့ပြစီမံကိန်းဌာနက ထုတ်ပြန်ထားသော အရှေ့ပိုင်းဒေသနှင့် သက်ဆိုင်သည့် ရက်စွဲ။ {a}မြို့ပြစီမံကိန်း လှုပ်ရှားမှုများ (အရှေ့ပိုင်း){/a} ကြည့်ပါ။'
+    my:'မြို့တော်၏ မြို့ပြစီမံကိန်းဌာနက ထုတ်ပြန်ထားသော အရှေ့ပိုင်းဒေသနှင့် သက်ဆိုင်သည့် ရက်စွဲ။ {a}မြို့ပြစီမံကိန်း လှုပ်ရှားမှုများ (အရှေ့ပိုင်း){/a} ကြည့်ပါ။', ur:'مشرقی علاقے سے متعلق معاملے کے لیے شہر کے شعبۂ شہری منصوبہ بندی کی شائع کردہ تاریخ۔ دیکھیں {a}شہری منصوبہ بندی کی تازہ معلومات (مشرقی علاقہ){/a}۔', th:'วันที่ที่ฝ่ายผังเมืองของเมืองประกาศสำหรับเรื่องที่เกี่ยวกับเขตตะวันออก ดู {a}ความเคลื่อนไหวด้านผังเมือง (เขตตะวันออก){/a}'
   };
   // パブリックコメント（意見募集）の募集期間（2026-12-02 追加）の本文。
   var BODY_PUBCOM = {
@@ -1329,7 +1331,7 @@ window.KomakiGrade = (function () {
     ko:'시가 의견을 모집하고 있는 계획 등입니다(동부・마을 만들기・교육・어린이와 관련된 것). 자세한 내용은 {a}퍼블릭 코멘트(의견 모집){/a}를 참고해 주세요.',
     ne:'नगरले राय सङ्कलन गरिरहेको योजना आदि (पूर्वी क्षेत्र, सहर विकास, शिक्षा वा बालबालिकासँग सम्बन्धित)। हेर्नुहोस् {a}सार्वजनिक राय सङ्कलन{/a}।',
     tr:'Belediyenin görüş topladığı bir plan vb. (doğu bölgesi, şehir gelişimi, eğitim veya çocuklarla ilgili). Bkz. {a}kamuoyu görüşü{/a}.',
-    my:'မြို့တော်က အကြံပြုချက် ကောက်ခံနေသော စီမံကိန်းစသည် (အရှေ့ပိုင်း၊ မြို့ပြဖွံ့ဖြိုးရေး၊ ပညာရေး သို့မဟုတ် ကလေးများနှင့် သက်ဆိုင်သည်)။ {a}အများပြည်သူ အကြံပြုချက်{/a} ကြည့်ပါ။'
+    my:'မြို့တော်က အကြံပြုချက် ကောက်ခံနေသော စီမံကိန်းစသည် (အရှေ့ပိုင်း၊ မြို့ပြဖွံ့ဖြိုးရေး၊ ပညာရေး သို့မဟုတ် ကလေးများနှင့် သက်ဆိုင်သည်)။ {a}အများပြည်သူ အကြံပြုချက်{/a} ကြည့်ပါ။', ur:'شہر کا کوئی منصوبہ وغیرہ جس پر عوامی رائے لی جا رہی ہے (مشرقی علاقہ، شہری ترقی، تعلیم یا بچوں سے متعلق)۔ دیکھیں {a}عوامی رائے{/a}۔', th:'แผนหรือเรื่องอื่นของเมืองที่เปิดรับฟังความคิดเห็น (เกี่ยวกับเขตตะวันออก การพัฒนาเมือง การศึกษา หรือเด็ก) ดู {a}การรับฟังความคิดเห็นสาธารณะ{/a}'
   };
   var MY_DIGITS = '၀၁၂၃၄၅၆၇၈၉';
   var extra = null;
@@ -1593,9 +1595,9 @@ window.KomakiGrade = (function () {
   var strings = document.getElementById('countdown-strings');
   if (!row || !strings) return;
   // 帯を UPCOMING BAR が予定データから描くときは、いちばん近い予定が必ず帯に入るので、この行は出さない
-  if (document.getElementById('upcoming-auto')) return;
+  if (document.querySelector('.upcoming-auto')) return;
   var bar = row.closest('.upcoming-bar');
-  var LOCALE_MAP = { ja: 'ja-JP', en: 'en-US', pt: 'pt-BR', vi: 'vi-VN', tl: 'fil-PH', es: 'es-419', zh: 'zh-Hans-CN', id: 'id-ID', ko: 'ko-KR', ne: 'ne-NP', tr: 'tr-TR', my: 'my-MM' };
+  var LOCALE_MAP = { ja: 'ja-JP', en: 'en-US', pt: 'pt-BR', vi: 'vi-VN', tl: 'fil-PH', es: 'es-419', zh: 'zh-Hans-CN', id: 'id-ID', ko: 'ko-KR', ne: 'ne-NP', tr: 'tr-TR', my: 'my-MM', ur: 'ur-PK', th: 'th-TH-u-ca-gregory' };
   var next = null;   // { key: 'YYYY-MM-DD', days: n, list: [ev, …] }
 
   function str(k) {
@@ -1670,16 +1672,29 @@ window.KomakiGrade = (function () {
      月単位・期間の予定（"day" の無いもの）は曜日を作らず「10月」「11月〜12月」と月だけを出す。
      今年でない日付には年を付ける。
    ・帯の最後の第1期再編（手書き。data-event-key）と同じ日の予定は描かない（二重になるため）。
-   ・札「あと◯日」は日の決まった予定にだけ、DATE COUNTDOWN が data-countdown を見て付ける。 */
+   ・札「あと◯日」は日の決まった予定にだけ、DATE COUNTDOWN が data-countdown を見て付ける。
+   ・2026-12-05 ユーザー指示：ジャンルごとに欄を分け、それぞれ上の並びで最大20件（欄ごとにスクロール）。
+     ジャンルは3つ：学校再編（"reorg": true）／まちの計画・意見募集（都市計画・パブリックコメントの自動の催しと、
+     events.json の "pubcom" の付いた予定）／地域の催し（それ以外：住民有志・地域協議会・神社仏閣・財団など）。
+     いちばん近い "day": true の予定を必ず入れる決まりは欄ごとに守る。予定の無い欄は出さない。 */
 (function () {
   // 日付の表記（ja「10月12日（月）」、他は Intl）を NOW AUTO（いまの状況の自動の行）と共有する
   window.KomakiDayLabel = function (k, lang) { return dayLabel(k, lang, new Date().getFullYear()); };
   window.KomakiMonthLabel = function (a, b, lang) { return monthLabel(a, b, lang, new Date().getFullYear()); };
-  var box = document.getElementById('upcoming-auto');
-  if (!box) return;
+  var boxes = {
+    reorg: document.getElementById('upcoming-auto-reorg'),
+    local: document.getElementById('upcoming-auto-local'),
+    plan: document.getElementById('upcoming-auto-plan')
+  };
+  if (!boxes.reorg) return;
+  function genre(ev) {
+    if (ev.reorg === true) return 'reorg';
+    if (ev._kind === 'toshi' || ev._kind === 'pubcom' || ev.pubcom) return 'plan';
+    return 'local';
+  }
   // 2026-12-02 ユーザー指示：最大20件。帯の枠の高さは固定で、中身（.upcoming-list）だけがスクロールする（css/style.css）
   var MAX = 20;
-  var LOCALE = {ja:'ja-JP', en:'en-US', pt:'pt-BR', vi:'vi-VN', tl:'fil-PH', es:'es-419', zh:'zh-Hans-CN', id:'id-ID', ko:'ko-KR', ne:'ne-NP', tr:'tr-TR', my:'my-MM'};
+  var LOCALE = {ja:'ja-JP', en:'en-US', pt:'pt-BR', vi:'vi-VN', tl:'fil-PH', es:'es-419', zh:'zh-Hans-CN', id:'id-ID', ko:'ko-KR', ne:'ne-NP', tr:'tr-TR', my:'my-MM', ur:'ur-PK', th:'th-TH-u-ca-gregory'};
   var WD = '日月火水木金土';
   var skip = {};
   document.querySelectorAll('.upcoming-item[data-event-key]').forEach(function (n) { skip[n.getAttribute('data-event-key')] = true; });
@@ -1713,10 +1728,19 @@ window.KomakiGrade = (function () {
 
   function render() {
     if (!items) return;
+    Object.keys(boxes).forEach(function (g) {
+      var box = boxes[g];
+      if (!box) return;
+      renderBox(box, items[g] || []);
+      var group = box.closest('.upcoming-group');
+      if (group && g !== 'reorg') group.hidden = !(items[g] || []).length;
+    });
+  }
+  function renderBox(box, list) {
     var lang = window.KomakiLang();
     var kids = lang === 'ja' && document.documentElement.classList.contains('kids-mode');
     var thisYear = new Date().getFullYear();
-    box.innerHTML = items.map(function (it) {
+    box.innerHTML = list.map(function (it) {
       var ev = it.ev;
       var name = kids ? ev.ja : (ev[lang] || ev.en || ev.ja || '');
       // span: true（都市計画の閲覧・意見募集の期間）は始まりと終わりの日が決まっているので日付まで出す
@@ -1737,7 +1761,7 @@ window.KomakiGrade = (function () {
              '</div>';
     }).join('');
     var bar = box.closest('.upcoming-bar');
-    if (bar && items.length) bar.style.display = '';
+    if (bar && list.length) bar.style.display = '';
     window.KomakiIcs.attach(box);   // 「📅」（帯ではアイコンだけ）
   }
 
@@ -1761,10 +1785,14 @@ window.KomakiGrade = (function () {
       if (a.dated !== b.dated) return a.dated ? -1 : 1;
       return a.sort < b.sort ? -1 : a.sort > b.sort ? 1 : (a.key < b.key ? -1 : a.key > b.key ? 1 : 0);
     });
-    var pick = all.slice(0, MAX);
-    var nextDay = all.filter(function (x) { return x.ev.day === true && x.key >= today; })[0];
-    if (nextDay && pick.indexOf(nextDay) === -1) pick.push(nextDay);
-    items = pick;
+    items = {};
+    Object.keys(boxes).forEach(function (g) {
+      var mine = all.filter(function (x) { return genre(x.ev) === g; });
+      var pick = mine.slice(0, MAX);
+      var nextDay = mine.filter(function (x) { return x.ev.day === true && x.key >= today; })[0];
+      if (nextDay && pick.indexOf(nextDay) === -1) pick.push(nextDay);
+      items[g] = pick;
+    });
     render();
   }).catch(function () {});
   document.addEventListener('komaki:i18n-applied', render);
@@ -1967,7 +1995,7 @@ window.KomakiGrade = (function () {
 (function () {
   var box = document.getElementById('child-estimate');
   if (!box) return;
-  var LOCALE = {ja:'ja-JP', en:'en-US', pt:'pt-BR', vi:'vi-VN', tl:'fil-PH', es:'es-419', zh:'zh-Hans-CN', id:'id-ID', ko:'ko-KR', ne:'ne-NP', tr:'tr-TR', my:'my-MM'};
+  var LOCALE = {ja:'ja-JP', en:'en-US', pt:'pt-BR', vi:'vi-VN', tl:'fil-PH', es:'es-419', zh:'zh-Hans-CN', id:'id-ID', ko:'ko-KR', ne:'ne-NP', tr:'tr-TR', my:'my-MM', ur:'ur-PK', th:'th-TH-u-ca-gregory'};
   var data = null;
   function tpl(k) {
     var n = box.querySelector('[data-ce="' + k + '"]');
@@ -2080,7 +2108,8 @@ window.KomakiGrade = (function () {
     es: ['en {n} días', 'hoy', 'mañana'], zh: ['还有{n}天', '今天', '明天'],
     id: ['{n} hari lagi', 'hari ini', 'besok'], ko: ['{n}일 남음', '오늘', '내일'],
     ne: ['{n} दिन बाँकी', 'आज', 'भोलि'], tr: ['{n} gün kaldı', 'bugün', 'yarın'],
-    my: ['နောက် {n} ရက်', 'ယနေ့', 'မနက်ဖြန်']
+    my: ['နောက် {n} ရက်', 'ယနေ့', 'မနက်ဖြန်'],
+    ur: ['{n} دن باقی', 'آج', 'کل'], th: ['อีก {n} วัน', 'วันนี้', 'พรุ่งนี้']
   };
   // 札を入れる場所。.event-date / .status-content は辞書が当たるたびに中身ごと書き換わるので、
   // komaki:i18n-applied のたびに付け直す。
@@ -2187,12 +2216,12 @@ window.KomakiGrade = (function () {
     return;
   }
 
-  var LOCALE_MAP = { ja: 'ja-JP', en: 'en-US', pt: 'pt-BR', vi: 'vi-VN', tl: 'fil-PH', es: 'es-419', zh: 'zh-Hans-CN', id: 'id-ID', ko: 'ko-KR', ne: 'ne-NP', tr: 'tr-TR', my: 'my-MM' };
+  var LOCALE_MAP = { ja: 'ja-JP', en: 'en-US', pt: 'pt-BR', vi: 'vi-VN', tl: 'fil-PH', es: 'es-419', zh: 'zh-Hans-CN', id: 'id-ID', ko: 'ko-KR', ne: 'ne-NP', tr: 'tr-TR', my: 'my-MM', ur: 'ur-PK', th: 'th-TH-u-ca-gregory' };
   // 「最終更新: {date}」のラベル（main.js 内で言語管理：既存カレンダーと同じ方式）
   var LABEL = {
     ja: '最終更新: {d}', en: 'Last updated: {d}', pt: 'Última atualização: {d}', vi: 'Cập nhật lần cuối: {d}',
     tl: 'Huling na-update: {d}', es: 'Última actualización: {d}', zh: '最后更新：{d}', id: 'Terakhir diperbarui: {d}',
-    ko: '최종 업데이트: {d}', ne: 'अन्तिम अद्यावधिक: {d}', tr: 'Son güncelleme: {d}', my: 'နောက်ဆုံး ပြင်ဆင်သည့်ရက်- {d}'
+    ko: '최종 업데이트: {d}', ne: 'अन्तिम अद्यावधिक: {d}', tr: 'Son güncelleme: {d}', my: 'နောက်ဆုံး ပြင်ဆင်သည့်ရက်- {d}', ur: 'آخری تازہ کاری: {d}', th: 'อัปเดตล่าสุด: {d}'
   };
   var KIDS_LABEL_JA = 'さいごに 直した日: {d}';
 
@@ -2679,13 +2708,13 @@ window.KomakiGrade = (function () {
 
   var _nl = window.KomakiLang();
   var _nt = {
-    no_items: {ja:'直近{d}日以内に更新された情報はありません。', en:'No updates found in the past {d} days.', pt:'Nenhuma atualização nos últimos {d} dias.', vi:'Không có cập nhật trong {d} ngày qua.', tl:'Walang mga update sa nakalipas na {d} araw.', es:'No hay actualizaciones en los últimos {d} días.', zh:'近{d}天内暂无更新。', id:'Tidak ada pembaruan dalam {d} hari terakhir.', ko:'최근 {d}일 이내에 갱신된 정보가 없습니다.', ne:'पछिल्लो {d} दिनमा कुनै अद्यावधिक छैन।', tr:'Son {d} günde güncelleme yok.', my:'ပြီးခဲ့သည့် {d} ရက်အတွင်း အပ်ဒိတ် မရှိပါ။'},
-    see_all:  {ja:'公式サイトで全ての情報を確認する →', en:'View all on the official site →', pt:'Ver tudo no site oficial →', vi:'Xem tất cả trên trang chính thức →', tl:'Tingnan ang lahat sa opisyal na site →', es:'Ver todo en el sitio oficial →', zh:'在官方网站查看全部信息 →', id:'Lihat semua di situs resmi →', ko:'공식 사이트에서 모든 정보 보기 →', ne:'आधिकारिक साइटमा सबै जानकारी हेर्नुहोस् →', tr:'Tümünü resmî sitede görün →', my:'တရားဝင်ဆိုက်တွင် အားလုံး ကြည့်ရန် →'},
-    showing:  {ja:'直近{d}日以内に更新されたページを表示しています', en:'Showing pages updated in the past {d} days', pt:'Exibindo páginas atualizadas nos últimos {d} dias', vi:'Hiển thị các trang cập nhật trong {d} ngày qua', tl:'Ipinapakita ang mga pahinang na-update sa nakalipas na {d} araw', es:'Mostrando páginas actualizadas en los últimos {d} días', zh:'显示近{d}天内更新的页面', id:'Menampilkan halaman yang diperbarui dalam {d} hari terakhir', ko:'최근 {d}일 이내에 갱신된 페이지를 표시하고 있습니다', ne:'पछिल्लो {d} दिनमा अद्यावधिक भएका पृष्ठहरू देखाइँदै छ', tr:'Son {d} günde güncellenen sayfalar', my:'ပြီးခဲ့သည့် {d} ရက်အတွင်း အပ်ဒိတ်လုပ်ထားသော စာမျက်နှာများ'},
-    updated:  {ja:' 更新', en:' updated', pt:' atualizado', vi:' cập nhật', tl:' na-update', es:' actualizado', zh:' 更新', id:' diperbarui', ko:' 갱신', ne:' अद्यावधिक', tr:' güncellendi', my:' အပ်ဒိတ်'},
-    error:    {ja:'情報の取得に失敗しました。', en:'Failed to load information.', pt:'Falha ao carregar as informações.', vi:'Không tải được thông tin.', tl:'Nabigo ang pag-load ng impormasyon.', es:'Error al cargar la información.', zh:'信息加载失败。', id:'Gagal memuat informasi.', ko:'정보를 불러오지 못했습니다.', ne:'जानकारी लोड गर्न सकिएन।', tr:'Bilgiler yüklenemedi.', my:'အချက်အလက် မဖွင့်နိုင်ပါ။'},
-    official: {ja:'公式サイト', en:'official website', pt:'site oficial', vi:'trang chính thức', tl:'opisyal na site', es:'sitio oficial', zh:'官方网站', id:'situs resmi', ko:'공식 사이트', ne:'आधिकारिक साइट', tr:'resmî site', my:'တရားဝင်ဆိုက်'},
-    check:    {ja:'をご確認ください。', en:'.', pt:'.', vi:'.', tl:'.', es:'.', zh:'。', id:'.', ko:'를 확인해 주세요.', ne:' हेर्नुहोस्।', tr:'.', my:'။'},
+    no_items: {ja:'直近{d}日以内に更新された情報はありません。', en:'No updates found in the past {d} days.', pt:'Nenhuma atualização nos últimos {d} dias.', vi:'Không có cập nhật trong {d} ngày qua.', tl:'Walang mga update sa nakalipas na {d} araw.', es:'No hay actualizaciones en los últimos {d} días.', zh:'近{d}天内暂无更新。', id:'Tidak ada pembaruan dalam {d} hari terakhir.', ko:'최근 {d}일 이내에 갱신된 정보가 없습니다.', ne:'पछिल्लो {d} दिनमा कुनै अद्यावधिक छैन।', tr:'Son {d} günde güncelleme yok.', my:'ပြီးခဲ့သည့် {d} ရက်အတွင်း အပ်ဒိတ် မရှိပါ။', ur:'پچھلے {d} دنوں میں کوئی تازہ معلومات نہیں ملی۔', th:'ไม่มีข้อมูลที่อัปเดตในช่วง {d} วันที่ผ่านมา'},
+    see_all:  {ja:'公式サイトで全ての情報を確認する →', en:'View all on the official site →', pt:'Ver tudo no site oficial →', vi:'Xem tất cả trên trang chính thức →', tl:'Tingnan ang lahat sa opisyal na site →', es:'Ver todo en el sitio oficial →', zh:'在官方网站查看全部信息 →', id:'Lihat semua di situs resmi →', ko:'공식 사이트에서 모든 정보 보기 →', ne:'आधिकारिक साइटमा सबै जानकारी हेर्नुहोस् →', tr:'Tümünü resmî sitede görün →', my:'တရားဝင်ဆိုက်တွင် အားလုံး ကြည့်ရန် →', ur:'سرکاری ویب سائٹ پر سب دیکھیں ←', th:'ดูทั้งหมดในเว็บไซต์ทางการ →'},
+    showing:  {ja:'直近{d}日以内に更新されたページを表示しています', en:'Showing pages updated in the past {d} days', pt:'Exibindo páginas atualizadas nos últimos {d} dias', vi:'Hiển thị các trang cập nhật trong {d} ngày qua', tl:'Ipinapakita ang mga pahinang na-update sa nakalipas na {d} araw', es:'Mostrando páginas actualizadas en los últimos {d} días', zh:'显示近{d}天内更新的页面', id:'Menampilkan halaman yang diperbarui dalam {d} hari terakhir', ko:'최근 {d}일 이내에 갱신된 페이지를 표시하고 있습니다', ne:'पछिल्लो {d} दिनमा अद्यावधिक भएका पृष्ठहरू देखाइँदै छ', tr:'Son {d} günde güncellenen sayfalar', my:'ပြီးခဲ့သည့် {d} ရက်အတွင်း အပ်ဒိတ်လုပ်ထားသော စာမျက်နှာများ', ur:'پچھلے {d} دنوں میں تازہ کیے گئے صفحات دکھائے جا رہے ہیں', th:'แสดงหน้าที่อัปเดตในช่วง {d} วันที่ผ่านมา'},
+    updated:  {ja:' 更新', en:' updated', pt:' atualizado', vi:' cập nhật', tl:' na-update', es:' actualizado', zh:' 更新', id:' diperbarui', ko:' 갱신', ne:' अद्यावधिक', tr:' güncellendi', my:' အပ်ဒိတ်', ur:' تازہ کاری', th:' อัปเดต'},
+    error:    {ja:'情報の取得に失敗しました。', en:'Failed to load information.', pt:'Falha ao carregar as informações.', vi:'Không tải được thông tin.', tl:'Nabigo ang pag-load ng impormasyon.', es:'Error al cargar la información.', zh:'信息加载失败。', id:'Gagal memuat informasi.', ko:'정보를 불러오지 못했습니다.', ne:'जानकारी लोड गर्न सकिएन।', tr:'Bilgiler yüklenemedi.', my:'အချက်အလက် မဖွင့်နိုင်ပါ။', ur:'معلومات لوڈ نہیں ہو سکیں۔', th:'โหลดข้อมูลไม่สำเร็จ โปรดดู'},
+    official: {ja:'公式サイト', en:'official website', pt:'site oficial', vi:'trang chính thức', tl:'opisyal na site', es:'sitio oficial', zh:'官方网站', id:'situs resmi', ko:'공식 사이트', ne:'आधिकारिक साइट', tr:'resmî site', my:'တရားဝင်ဆိုက်', ur:'سرکاری ویب سائٹ', th:'เว็บไซต์ทางการ'},
+    check:    {ja:'をご確認ください。', en:'.', pt:'.', vi:'.', tl:'.', es:'.', zh:'。', id:'.', ko:'를 확인해 주세요.', ne:' हेर्नुहोस्।', tr:'.', my:'။', ur:' دیکھیں۔', th:' '},
   };
   function nEsc(s) {
     return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) {
@@ -2708,7 +2737,7 @@ window.KomakiGrade = (function () {
     if (!iso) return nEsc(t || '');
     var d = new Date(iso + 'T00:00:00');
     if (isNaN(d)) return nEsc(t || '');
-    return d.toLocaleDateString(_nl === 'ja' ? 'ja-JP' : _nl,
+    return d.toLocaleDateString(_nl === 'ja' ? 'ja-JP' : _nl === 'th' ? 'th-TH-u-ca-gregory' : _nl,
       {year: 'numeric', month: _nl === 'ja' ? 'long' : 'short', day: 'numeric'});
   }
 
@@ -2776,13 +2805,13 @@ window.KomakiGrade = (function () {
   try { _sk = localStorage.getItem('komaki_kids') === '1'; } catch (e) {}
 
   var _st = {
-    elem:    {ja:'小学校', en:'Elementary', pt:'Primária', vi:'Tiểu học', tl:'Elementarya', es:'Primaria', zh:'小学', id:'SD', ko:'초등학교', ne:'प्राथमिक विद्यालय', tr:'İlkokul', my:'မူလတန်း'},
-    jhs:     {ja:'中学校', en:'Junior High', pt:'Ginásio', vi:'THCS', tl:'Junior High', es:'Secundaria', zh:'中学', id:'SMP', ko:'중학교', ne:'निम्न माध्यमिक विद्यालय', tr:'Ortaokul', my:'အလယ်တန်း'},
-    is_new:  {ja:'新着',   en:'NEW', pt:'NOVO', vi:'MỚI', tl:'BAGO', es:'NUEVO', zh:'最新', id:'BARU', ko:'새 글', ne:'नयाँ', tr:'YENİ', my:'အသစ်'},
-    updated: {ja:'最終更新 ', en:'Updated ', pt:'Atualizado ', vi:'Cập nhật ', tl:'Na-update ', es:'Actualizado ', zh:'最后更新 ', id:'Diperbarui ', ko:'최종 업데이트 ', ne:'अन्तिम अद्यावधिक ', tr:'Güncellendi ', my:'အပ်ဒိတ် '},
-    visit:   {ja:'学校ホームページを見る →', en:'Visit school website →', pt:'Ver site da escola →', vi:'Xem trang trường →', tl:'Bisitahin ang website →', es:'Ver sitio de la escuela →', zh:'访问学校网站 →', id:'Kunjungi situs sekolah →', ko:'학교 홈페이지 보기 →', ne:'विद्यालयको वेबसाइट हेर्नुहोस् →', tr:'Okul web sitesini ziyaret et →', my:'ကျောင်းဝဘ်ဆိုက်သို့ →'},
-    empty:   {ja:'新着記事を取得できませんでした。', en:'No articles could be retrieved.', pt:'Não foi possível obter artigos.', vi:'Không lấy được bài viết.', tl:'Walang nakuhang artikulo.', es:'No se pudieron obtener artículos.', zh:'未能获取文章。', id:'Tidak ada artikel yang diperoleh.', ko:'새 글을 가져오지 못했습니다.', ne:'नयाँ लेख प्राप्त गर्न सकिएन।', tr:'Yazı alınamadı.', my:'ဆောင်းပါး မရရှိပါ။'},
-    error:   {ja:'学校ホームページの情報を取得できませんでした。', en:'Could not load school website updates.', pt:'Não foi possível carregar as atualizações.', vi:'Không tải được cập nhật từ trang trường.', tl:'Hindi ma-load ang mga update.', es:'No se pudieron cargar las actualizaciones.', zh:'无法加载学校网站更新。', id:'Gagal memuat pembaruan situs sekolah.', ko:'학교 홈페이지 정보를 가져오지 못했습니다.', ne:'विद्यालयको वेबसाइटको जानकारी लोड गर्न सकिएन।', tr:'Okul sitesi güncellemeleri yüklenemedi.', my:'ကျောင်းဝဘ်ဆိုက် အပ်ဒိတ်များ မဖွင့်နိုင်ပါ။'}
+    elem:    {ja:'小学校', en:'Elementary', pt:'Primária', vi:'Tiểu học', tl:'Elementarya', es:'Primaria', zh:'小学', id:'SD', ko:'초등학교', ne:'प्राथमिक विद्यालय', tr:'İlkokul', my:'မူလတန်း', ur:'پرائمری', th:'ประถม'},
+    jhs:     {ja:'中学校', en:'Junior High', pt:'Ginásio', vi:'THCS', tl:'Junior High', es:'Secundaria', zh:'中学', id:'SMP', ko:'중학교', ne:'निम्न माध्यमिक विद्यालय', tr:'Ortaokul', my:'အလယ်တန်း', ur:'مڈل اسکول', th:'มัธยมต้น'},
+    is_new:  {ja:'新着',   en:'NEW', pt:'NOVO', vi:'MỚI', tl:'BAGO', es:'NUEVO', zh:'最新', id:'BARU', ko:'새 글', ne:'नयाँ', tr:'YENİ', my:'အသစ်', ur:'نیا', th:'ใหม่'},
+    updated: {ja:'最終更新 ', en:'Updated ', pt:'Atualizado ', vi:'Cập nhật ', tl:'Na-update ', es:'Actualizado ', zh:'最后更新 ', id:'Diperbarui ', ko:'최종 업데이트 ', ne:'अन्तिम अद्यावधिक ', tr:'Güncellendi ', my:'အပ်ဒိတ် ', ur:'تازہ کاری ', th:'อัปเดต '},
+    visit:   {ja:'学校ホームページを見る →', en:'Visit school website →', pt:'Ver site da escola →', vi:'Xem trang trường →', tl:'Bisitahin ang website →', es:'Ver sitio de la escuela →', zh:'访问学校网站 →', id:'Kunjungi situs sekolah →', ko:'학교 홈페이지 보기 →', ne:'विद्यालयको वेबसाइट हेर्नुहोस् →', tr:'Okul web sitesini ziyaret et →', my:'ကျောင်းဝဘ်ဆိုက်သို့ →', ur:'اسکول کی ویب سائٹ دیکھیں ←', th:'ดูเว็บไซต์โรงเรียน →'},
+    empty:   {ja:'新着記事を取得できませんでした。', en:'No articles could be retrieved.', pt:'Não foi possível obter artigos.', vi:'Không lấy được bài viết.', tl:'Walang nakuhang artikulo.', es:'No se pudieron obtener artículos.', zh:'未能获取文章。', id:'Tidak ada artikel yang diperoleh.', ko:'새 글을 가져오지 못했습니다.', ne:'नयाँ लेख प्राप्त गर्न सकिएन।', tr:'Yazı alınamadı.', my:'ဆောင်းပါး မရရှိပါ။', ur:'کوئی مضمون حاصل نہیں ہو سکا۔', th:'ดึงบทความไม่ได้'},
+    error:   {ja:'学校ホームページの情報を取得できませんでした。', en:'Could not load school website updates.', pt:'Não foi possível carregar as atualizações.', vi:'Không tải được cập nhật từ trang trường.', tl:'Hindi ma-load ang mga update.', es:'No se pudieron cargar las actualizaciones.', zh:'无法加载学校网站更新。', id:'Gagal memuat pembaruan situs sekolah.', ko:'학교 홈페이지 정보를 가져오지 못했습니다.', ne:'विद्यालयको वेबसाइटको जानकारी लोड गर्न सकिएन।', tr:'Okul sitesi güncellemeleri yüklenemedi.', my:'ကျောင်းဝဘ်ဆိုက် အပ်ဒိတ်များ မဖွင့်နိုင်ပါ။', ur:'اسکول کی ویب سائٹ کی تازہ معلومات لوڈ نہیں ہو سکیں۔', th:'โหลดข้อมูลอัปเดตจากเว็บไซต์โรงเรียนไม่สำเร็จ'}
   };
   function str(key) { return _st[key][_sl] || _st[key]['en'] || _st[key]['ja']; }
 
@@ -2797,7 +2826,7 @@ window.KomakiGrade = (function () {
     if (!p) return iso || '';
     var d = new Date(+p[1], +p[2] - 1, +p[3]);
     try {
-      return d.toLocaleDateString(_sl === 'ja' ? 'ja-JP' : _sl, {year: 'numeric', month: 'short', day: 'numeric'});
+      return d.toLocaleDateString(_sl === 'ja' ? 'ja-JP' : _sl === 'th' ? 'th-TH-u-ca-gregory' : _sl, {year: 'numeric', month: 'short', day: 'numeric'});
     } catch (e) { return iso; }
   }
 
@@ -2872,18 +2901,18 @@ window.KomakiGrade = (function () {
   var MAX_ITEMS = 6;   // トップの表示件数。data/site-updates.json 側は全履歴を保持する
 
   var _ul = window.KomakiLang();
-  var _loc = _ul === 'ja' ? 'ja-JP' : (_ul === 'es' ? 'es-419' : _ul);
+  var _loc = _ul === 'ja' ? 'ja-JP' : (_ul === 'es' ? 'es-419' : _ul === 'th' ? 'th-TH-u-ca-gregory' : _ul);
 
   var _ut = {
-    open_all:  {ja:'すべての月を開く', en:'Expand all months', pt:'Abrir todos os meses', vi:'Mở tất cả các tháng', tl:'Buksan ang lahat ng buwan', es:'Abrir todos los meses', zh:'展开全部月份', id:'Buka semua bulan', ko:'모든 달 펼치기', ne:'सबै महिना खोल्नुहोस्', tr:'Tüm ayları aç', my:'လအားလုံး ဖွင့်ရန်'},
-    close_all: {ja:'すべての月を閉じる', en:'Collapse all months', pt:'Fechar todos os meses', vi:'Thu gọn tất cả các tháng', tl:'Isara ang lahat ng buwan', es:'Cerrar todos los meses', zh:'收起全部月份', id:'Tutup semua bulan', ko:'모든 달 접기', ne:'सबै महिना बन्द गर्नुहोस्', tr:'Tüm ayları kapat', my:'လအားလုံး ပိတ်ရန်'},
-    count:     {ja:'{n}件', en:'{n}', pt:'{n}', vi:'{n} mục', tl:'{n}', es:'{n}', zh:'{n}条', id:'{n}', ko:'{n}건', ne:'{n}', tr:'{n}', my:'{n} ခု'},
-    all:     {ja:'すべて', en:'All', pt:'Todas', vi:'Tất cả', tl:'Lahat', es:'Todas', zh:'全部', id:'Semua', ko:'전체', ne:'सबै', tr:'Tümü', my:'အားလုံး'},
-    content: {ja:'掲載内容', en:'Content', pt:'Conteúdo', vi:'Nội dung', tl:'Nilalaman', es:'Contenido', zh:'内容', id:'Konten', ko:'내용', ne:'सामग्री', tr:'İçerik', my:'အကြောင်းအရာ'},
-    feature: {ja:'機能',     en:'Feature', pt:'Recurso',  vi:'Tính năng', tl:'Tampok', es:'Función',   zh:'功能', id:'Fitur',  ko:'기능', ne:'सुविधा', tr:'Özellik', my:'လုပ်ဆောင်ချက်'},
-    fix:     {ja:'修正',     en:'Fix',     pt:'Correção', vi:'Sửa lỗi',   tl:'Ayos',   es:'Corrección',zh:'修正', id:'Perbaikan', ko:'수정', ne:'सुधार', tr:'Düzeltme', my:'ပြင်ဆင်မှု'},
-    empty:   {ja:'更新履歴はまだありません。', en:'No updates recorded yet.', pt:'Ainda não há atualizações.', vi:'Chưa có cập nhật nào.', tl:'Wala pang naitalang update.', es:'Aún no hay actualizaciones.', zh:'尚无更新记录。', id:'Belum ada pembaruan.', ko:'업데이트 내역이 아직 없습니다.', ne:'अद्यावधिकको विवरण अझै छैन।', tr:'Henüz kayıtlı güncelleme yok.', my:'အပ်ဒိတ် မှတ်တမ်း မရှိသေးပါ။'},
-    error:   {ja:'更新履歴を取得できませんでした。', en:'Could not load the update log.', pt:'Não foi possível carregar o histórico.', vi:'Không tải được nhật ký cập nhật.', tl:'Hindi ma-load ang update log.', es:'No se pudo cargar el historial.', zh:'无法加载更新记录。', id:'Gagal memuat log pembaruan.', ko:'업데이트 내역을 가져오지 못했습니다.', ne:'अद्यावधिकको विवरण लोड गर्न सकिएन।', tr:'Güncelleme kaydı yüklenemedi.', my:'အပ်ဒိတ် မှတ်တမ်း မဖွင့်နိုင်ပါ။'}
+    open_all:  {ja:'すべての月を開く', en:'Expand all months', pt:'Abrir todos os meses', vi:'Mở tất cả các tháng', tl:'Buksan ang lahat ng buwan', es:'Abrir todos los meses', zh:'展开全部月份', id:'Buka semua bulan', ko:'모든 달 펼치기', ne:'सबै महिना खोल्नुहोस्', tr:'Tüm ayları aç', my:'လအားလုံး ဖွင့်ရန်', ur:'تمام مہینے کھولیں', th:'เปิดทุกเดือน'},
+    close_all: {ja:'すべての月を閉じる', en:'Collapse all months', pt:'Fechar todos os meses', vi:'Thu gọn tất cả các tháng', tl:'Isara ang lahat ng buwan', es:'Cerrar todos los meses', zh:'收起全部月份', id:'Tutup semua bulan', ko:'모든 달 접기', ne:'सबै महिना बन्द गर्नुहोस्', tr:'Tüm ayları kapat', my:'လအားလုံး ပိတ်ရန်', ur:'تمام مہینے بند کریں', th:'ปิดทุกเดือน'},
+    count:     {ja:'{n}件', en:'{n}', pt:'{n}', vi:'{n} mục', tl:'{n}', es:'{n}', zh:'{n}条', id:'{n}', ko:'{n}건', ne:'{n}', tr:'{n}', my:'{n} ခု', ur:'{n}', th:'{n} รายการ'},
+    all:     {ja:'すべて', en:'All', pt:'Todas', vi:'Tất cả', tl:'Lahat', es:'Todas', zh:'全部', id:'Semua', ko:'전체', ne:'सबै', tr:'Tümü', my:'အားလုံး', ur:'سب', th:'ทั้งหมด'},
+    content: {ja:'掲載内容', en:'Content', pt:'Conteúdo', vi:'Nội dung', tl:'Nilalaman', es:'Contenido', zh:'内容', id:'Konten', ko:'내용', ne:'सामग्री', tr:'İçerik', my:'အကြောင်းအရာ', ur:'مواد', th:'เนื้อหา'},
+    feature: {ja:'機能',     en:'Feature', pt:'Recurso',  vi:'Tính năng', tl:'Tampok', es:'Función',   zh:'功能', id:'Fitur',  ko:'기능', ne:'सुविधा', tr:'Özellik', my:'လုပ်ဆောင်ချက်', ur:'سہولت', th:'ฟีเจอร์'},
+    fix:     {ja:'修正',     en:'Fix',     pt:'Correção', vi:'Sửa lỗi',   tl:'Ayos',   es:'Corrección',zh:'修正', id:'Perbaikan', ko:'수정', ne:'सुधार', tr:'Düzeltme', my:'ပြင်ဆင်မှု', ur:'درستی', th:'แก้ไข'},
+    empty:   {ja:'更新履歴はまだありません。', en:'No updates recorded yet.', pt:'Ainda não há atualizações.', vi:'Chưa có cập nhật nào.', tl:'Wala pang naitalang update.', es:'Aún no hay actualizaciones.', zh:'尚无更新记录。', id:'Belum ada pembaruan.', ko:'업데이트 내역이 아직 없습니다.', ne:'अद्यावधिकको विवरण अझै छैन।', tr:'Henüz kayıtlı güncelleme yok.', my:'အပ်ဒိတ် မှတ်တမ်း မရှိသေးပါ။', ur:'ابھی تک کوئی تبدیلی درج نہیں۔', th:'ยังไม่มีประวัติการอัปเดต'},
+    error:   {ja:'更新履歴を取得できませんでした。', en:'Could not load the update log.', pt:'Não foi possível carregar o histórico.', vi:'Không tải được nhật ký cập nhật.', tl:'Hindi ma-load ang update log.', es:'No se pudo cargar el historial.', zh:'无法加载更新记录。', id:'Gagal memuat log pembaruan.', ko:'업데이트 내역을 가져오지 못했습니다.', ne:'अद्यावधिकको विवरण लोड गर्न सकिएन।', tr:'Güncelleme kaydı yüklenemedi.', my:'အပ်ဒိတ် မှတ်တမ်း မဖွင့်နိုင်ပါ။', ur:'تبدیلیوں کا ریکارڈ لوڈ نہیں ہو سکا۔', th:'โหลดประวัติการอัปเดตไม่สำเร็จ'}
   };
   function str(key) { return _ut[key][_ul] || _ut[key]['en'] || _ut[key]['ja']; }
 
@@ -3042,15 +3071,15 @@ window.KomakiGrade = (function () {
 
   var _cl = window.KomakiLang();
   var _cet = {
-    badge:   {ja:'篠岡地区', en:'Shinooka area', pt:'Área de Shinooka', vi:'Khu vực Shinooka', tl:'Lugar ng Shinooka', es:'Zona de Shinooka', zh:'篠冈地区', id:'Wilayah Shinooka', ko:'시노오카 지구', ne:'सिनोओका क्षेत्र', tr:'Shinooka bölgesi', my:'Shinooka ဒေသ'},
-    when:    {ja:'日時', en:'Date', pt:'Data', vi:'Thời gian', tl:'Petsa', es:'Fecha', zh:'日期', id:'Waktu', ko:'일시', ne:'मिति', tr:'Tarih', my:'ရက်စွဲ'},
-    none:    {ja:'現在、掲載されているイベントはありません。', en:'No events are listed at the moment.', pt:'No momento não há eventos publicados.', vi:'Hiện chưa có sự kiện nào được đăng.', tl:'Wala pang nakalistang kaganapan sa ngayon.', es:'Por ahora no hay eventos publicados.', zh:'目前没有刊登的活动。', id:'Saat ini belum ada acara yang ditampilkan.', ko:'현재 게시된 행사가 없습니다.', ne:'हाल कुनै कार्यक्रम राखिएको छैन।', tr:'Şu anda yayımlanmış etkinlik yok.', my:'လက်ရှိတွင် ဖော်ပြထားသော ပွဲများ မရှိပါ။'},
-    error:   {ja:'イベント案内を取得できませんでした。', en:'Could not load the event listings.', pt:'Não foi possível carregar os eventos.', vi:'Không tải được danh sách sự kiện.', tl:'Hindi ma-load ang listahan ng kaganapan.', es:'No se pudieron cargar los eventos.', zh:'无法加载活动信息。', id:'Gagal memuat daftar acara.', ko:'행사 안내를 가져오지 못했습니다.', ne:'कार्यक्रमको सूचना लोड गर्न सकिएन।', tr:'Etkinlik listesi yüklenemedi.', my:'ပွဲစာရင်း မဖွင့်နိုင်ပါ။'},
+    badge:   {ja:'篠岡地区', en:'Shinooka area', pt:'Área de Shinooka', vi:'Khu vực Shinooka', tl:'Lugar ng Shinooka', es:'Zona de Shinooka', zh:'篠冈地区', id:'Wilayah Shinooka', ko:'시노오카 지구', ne:'सिनोओका क्षेत्र', tr:'Shinooka bölgesi', my:'Shinooka ဒေသ', ur:'شینوؤکا علاقہ', th:'เขตชิโนโอกะ'},
+    when:    {ja:'日時', en:'Date', pt:'Data', vi:'Thời gian', tl:'Petsa', es:'Fecha', zh:'日期', id:'Waktu', ko:'일시', ne:'मिति', tr:'Tarih', my:'ရက်စွဲ', ur:'تاریخ', th:'วันเวลา'},
+    none:    {ja:'現在、掲載されているイベントはありません。', en:'No events are listed at the moment.', pt:'No momento não há eventos publicados.', vi:'Hiện chưa có sự kiện nào được đăng.', tl:'Wala pang nakalistang kaganapan sa ngayon.', es:'Por ahora no hay eventos publicados.', zh:'目前没有刊登的活动。', id:'Saat ini belum ada acara yang ditampilkan.', ko:'현재 게시된 행사가 없습니다.', ne:'हाल कुनै कार्यक्रम राखिएको छैन।', tr:'Şu anda yayımlanmış etkinlik yok.', my:'လက်ရှိတွင် ဖော်ပြထားသော ပွဲများ မရှိပါ။', ur:'اس وقت کوئی تقریب درج نہیں۔', th:'ขณะนี้ไม่มีกิจกรรมในรายการ'},
+    error:   {ja:'イベント案内を取得できませんでした。', en:'Could not load the event listings.', pt:'Não foi possível carregar os eventos.', vi:'Không tải được danh sách sự kiện.', tl:'Hindi ma-load ang listahan ng kaganapan.', es:'No se pudieron cargar los eventos.', zh:'无法加载活动信息。', id:'Gagal memuat daftar acara.', ko:'행사 안내를 가져오지 못했습니다.', ne:'कार्यक्रमको सूचना लोड गर्न सकिएन।', tr:'Etkinlik listesi yüklenemedi.', my:'ပွဲစာရင်း မဖွင့်နိုင်ပါ။', ur:'تقریبات کی فہرست لوڈ نہیں ہو سکی۔', th:'โหลดรายการกิจกรรมไม่สำเร็จ'},
     // 各行の「カレンダーに追加」（2026-10-13）。文字はボタン内に持つ（このブロックは辞書より先に描くため埋め込み辞書）
-    ics:     {ja:'📅 カレンダーに追加', en:'📅 Add to calendar', pt:'📅 Adicionar à agenda', vi:'📅 Thêm vào lịch', tl:'📅 Idagdag sa kalendaryo', es:'📅 Agregar al calendario', zh:'📅 加入日历', id:'📅 Tambah ke kalender', ko:'📅 캘린더에 추가', ne:'📅 क्यालेन्डरमा थप्नुहोस्', tr:'📅 Takvime ekle', my:'📅 ပြက္ခဒိန်သို့ ထည့်ရန်'},
-    calname: {ja:'小牧市 地域協議会の催し', en:'Komaki community council events', pt:'Eventos dos conselhos comunitários de Komaki', vi:'Sự kiện hội đồng khu vực Komaki', tl:'Mga kaganapan ng community council ng Komaki', es:'Eventos de los consejos comunitarios de Komaki', zh:'小牧市地区协议会活动', id:'Acara dewan komunitas Komaki', ko:'고마키시 지역협의회 행사', ne:'कोमाकी सामुदायिक परिषद्का कार्यक्रम', tr:'Komaki mahalle konseyi etkinlikleri', my:'Komaki ရပ်ရွာကောင်စီ ပွဲများ'},
-    icsdesc: {ja:'市の公式ページの案内を、住民有志のサイトがカレンダー用にまとめたものです。内容・変更は記事でご確認ください。', en:'Compiled for calendars by a resident-run site from the city\'s official listing. Check the article for details and changes.', pt:'Organizado para agendas por um site de moradores a partir do aviso oficial da prefeitura. Confira detalhes e mudanças no artigo.', vi:'Trang do người dân vận hành tổng hợp từ thông báo chính thức của thành phố để đưa vào lịch. Hãy xem bài viết để biết chi tiết và thay đổi.', tl:'Tinipon para sa kalendaryo ng site na pinapatakbo ng mamamayan mula sa opisyal na abiso ng lungsod. Tingnan ang artikulo para sa detalye at pagbabago.', es:'Preparado para calendarios por un sitio vecinal a partir del aviso oficial del municipio. Consulte el artículo para detalles y cambios.', zh:'由居民自发运营的网站根据市官方公告整理成日历用信息。详情和变更请查看原文。', id:'Disusun untuk kalender oleh situs warga dari pengumuman resmi kota. Periksa artikelnya untuk detail dan perubahan.', ko:'시민이 운영하는 사이트가 시 공식 안내를 캘린더용으로 정리한 것입니다. 자세한 내용과 변경은 기사에서 확인하세요.', ne:'नागरिकले चलाएको साइटले नगरको आधिकारिक सूचनाबाट क्यालेन्डरका लागि तयार पारेको। विवरण र परिवर्तन लेखमा हेर्नुहोस्।', tr:'Vatandaşların yürüttüğü bir site, belediyenin resmî duyurusundan takvim için derledi. Ayrıntılar ve değişiklikler için habere bakın.', my:'ဒေသခံများ လုပ်ဆောင်သော ဝဘ်ဆိုက်က မြို့တော်၏ တရားဝင်ကြေညာချက်မှ ပြက္ခဒိန်အတွက် စုစည်းထားသည်။ အသေးစိတ်နှင့် ပြောင်းလဲမှုများကို ဆောင်းပါးတွင် ကြည့်ပါ။'},
-    see_all: {ja:'市の公式ページで確認する →', en:'Check on the official city page →', pt:'Ver na página oficial da cidade →', vi:'Xem trên trang chính thức của thành phố →', tl:'Tingnan sa opisyal na pahina ng lungsod →', es:'Ver en la página oficial del municipio →', zh:'在市政府官方页面确认 →', id:'Lihat di halaman resmi kota →', ko:'시 공식 페이지에서 확인하기 →', ne:'नगरको आधिकारिक पृष्ठमा हेर्नुहोस् →', tr:'Belediyenin resmî sayfasında görün →', my:'မြို့တော် တရားဝင်စာမျက်နှာတွင် ကြည့်ရန် →'}
+    ics:     {ja:'📅 カレンダーに追加', en:'📅 Add to calendar', pt:'📅 Adicionar à agenda', vi:'📅 Thêm vào lịch', tl:'📅 Idagdag sa kalendaryo', es:'📅 Agregar al calendario', zh:'📅 加入日历', id:'📅 Tambah ke kalender', ko:'📅 캘린더에 추가', ne:'📅 क्यालेन्डरमा थप्नुहोस्', tr:'📅 Takvime ekle', my:'📅 ပြက္ခဒိန်သို့ ထည့်ရန်', ur:'📅 کیلنڈر میں شامل کریں', th:'📅 เพิ่มลงปฏิทิน'},
+    calname: {ja:'小牧市 地域協議会の催し', en:'Komaki community council events', pt:'Eventos dos conselhos comunitários de Komaki', vi:'Sự kiện hội đồng khu vực Komaki', tl:'Mga kaganapan ng community council ng Komaki', es:'Eventos de los consejos comunitarios de Komaki', zh:'小牧市地区协议会活动', id:'Acara dewan komunitas Komaki', ko:'고마키시 지역협의회 행사', ne:'कोमाकी सामुदायिक परिषद्का कार्यक्रम', tr:'Komaki mahalle konseyi etkinlikleri', my:'Komaki ရပ်ရွာကောင်စီ ပွဲများ', ur:'کوماکی کمیونٹی کونسل کی تقریبات', th:'กิจกรรมสภาชุมชนโคมากิ'},
+    icsdesc: {ja:'市の公式ページの案内を、住民有志のサイトがカレンダー用にまとめたものです。内容・変更は記事でご確認ください。', en:'Compiled for calendars by a resident-run site from the city\'s official listing. Check the article for details and changes.', pt:'Organizado para agendas por um site de moradores a partir do aviso oficial da prefeitura. Confira detalhes e mudanças no artigo.', vi:'Trang do người dân vận hành tổng hợp từ thông báo chính thức của thành phố để đưa vào lịch. Hãy xem bài viết để biết chi tiết và thay đổi.', tl:'Tinipon para sa kalendaryo ng site na pinapatakbo ng mamamayan mula sa opisyal na abiso ng lungsod. Tingnan ang artikulo para sa detalye at pagbabago.', es:'Preparado para calendarios por un sitio vecinal a partir del aviso oficial del municipio. Consulte el artículo para detalles y cambios.', zh:'由居民自发运营的网站根据市官方公告整理成日历用信息。详情和变更请查看原文。', id:'Disusun untuk kalender oleh situs warga dari pengumuman resmi kota. Periksa artikelnya untuk detail dan perubahan.', ko:'시민이 운영하는 사이트가 시 공식 안내를 캘린더용으로 정리한 것입니다. 자세한 내용과 변경은 기사에서 확인하세요.', ne:'नागरिकले चलाएको साइटले नगरको आधिकारिक सूचनाबाट क्यालेन्डरका लागि तयार पारेको। विवरण र परिवर्तन लेखमा हेर्नुहोस्।', tr:'Vatandaşların yürüttüğü bir site, belediyenin resmî duyurusundan takvim için derledi. Ayrıntılar ve değişiklikler için habere bakın.', my:'ဒေသခံများ လုပ်ဆောင်သော ဝဘ်ဆိုက်က မြို့တော်၏ တရားဝင်ကြေညာချက်မှ ပြက္ခဒိန်အတွက် စုစည်းထားသည်။ အသေးစိတ်နှင့် ပြောင်းလဲမှုများကို ဆောင်းပါးတွင် ကြည့်ပါ။', ur:'مقامی رہائشیوں کی ایک ویب سائٹ نے شہر کی سرکاری فہرست سے کیلنڈر کے لیے مرتب کیا ہے۔ تفصیل اور تبدیلیوں کے لیے مضمون دیکھیں۔', th:'เว็บไซต์ที่ผู้อยู่อาศัยจัดทำ รวบรวมจากรายการทางการของเมืองสำหรับใส่ในปฏิทิน โปรดดูรายละเอียดและการเปลี่ยนแปลงในบทความ'},
+    see_all: {ja:'市の公式ページで確認する →', en:'Check on the official city page →', pt:'Ver na página oficial da cidade →', vi:'Xem trên trang chính thức của thành phố →', tl:'Tingnan sa opisyal na pahina ng lungsod →', es:'Ver en la página oficial del municipio →', zh:'在市政府官方页面确认 →', id:'Lihat di halaman resmi kota →', ko:'시 공식 페이지에서 확인하기 →', ne:'नगरको आधिकारिक पृष्ठमा हेर्नुहोस् →', tr:'Belediyenin resmî sayfasında görün →', my:'မြို့တော် တရားဝင်စာမျက်နှာတွင် ကြည့်ရန် →', ur:'شہر کے سرکاری صفحے پر دیکھیں ←', th:'ตรวจสอบในหน้าทางการของเมือง →'}
   };
   function cet(key) { return _cet[key][_cl] || _cet[key]['en'] || _cet[key]['ja']; }
   function esc(s) {
@@ -3168,7 +3197,7 @@ window.KomakiGrade = (function () {
       }).filter(Boolean);
     }
 
-    const CAL_LOCALE_MAP = {ja:'ja-JP', en:'en-US', pt:'pt-BR', vi:'vi-VN', tl:'fil-PH', es:'es-419', zh:'zh-Hans-CN', id:'id-ID', ko:'ko-KR', ne:'ne-NP', tr:'tr-TR', my:'my-MM'};
+    const CAL_LOCALE_MAP = {ja:'ja-JP', en:'en-US', pt:'pt-BR', vi:'vi-VN', tl:'fil-PH', es:'es-419', zh:'zh-Hans-CN', id:'id-ID', ko:'ko-KR', ne:'ne-NP', tr:'tr-TR', my:'my-MM', ur:'ur-PK', th:'th-TH-u-ca-gregory'};
     // 未知の言語は英語に落とす。ja に落としてはいけない
     // （サイト全体が「日本語より英語のほうが読める閲覧者が多い」前提で作られている）。
     function getCalLocale() {
@@ -3176,9 +3205,9 @@ window.KomakiGrade = (function () {
     }
 
     var _ct = {
-      done_marker: {ja:'済', en:'✓', pt:'✓', vi:'✓', tl:'✓', es:'✓', zh:'✓', id:'✓', ko:'✓', ne:'✓', tr:'✓', my:'✓'},
-      done_prefix: {ja:'[済] ', en:'[Done] ', pt:'[Concluído] ', vi:'[Xong] ', tl:'[Tapos] ', es:'[Hecho] ', zh:'[已完成] ', id:'[Selesai] ', ko:'[완료] ', ne:'[सम्पन्न] ', tr:'[Tamamlandı] ', my:'[ပြီးစီး] '},
-      plan_prefix: {ja:'[予定] ', en:'[Planned] ', pt:'[Previsto] ', vi:'[KH] ', tl:'[Nakatakda] ', es:'[Previsto] ', zh:'[计划] ', id:'[Rencana] ', ko:'[예정] ', ne:'[योजना] ', tr:'[Planlanan] ', my:'[စီစဉ်ထားသည်] '},
+      done_marker: {ja:'済', en:'✓', pt:'✓', vi:'✓', tl:'✓', es:'✓', zh:'✓', id:'✓', ko:'✓', ne:'✓', tr:'✓', my:'✓', ur:'✓', th:'✓'},
+      done_prefix: {ja:'[済] ', en:'[Done] ', pt:'[Concluído] ', vi:'[Xong] ', tl:'[Tapos] ', es:'[Hecho] ', zh:'[已完成] ', id:'[Selesai] ', ko:'[완료] ', ne:'[सम्पन्न] ', tr:'[Tamamlandı] ', my:'[ပြီးစီး] ', ur:'[مکمل] ', th:'[เสร็จแล้ว] '},
+      plan_prefix: {ja:'[予定] ', en:'[Planned] ', pt:'[Previsto] ', vi:'[KH] ', tl:'[Nakatakda] ', es:'[Previsto] ', zh:'[计划] ', id:'[Rencana] ', ko:'[예정] ', ne:'[योजना] ', tr:'[Planlanan] ', my:'[စီစဉ်ထားသည်] ', ur:'[متوقع] ', th:'[กำหนดการ] '},
     };
     // 未知の言語は ja ではなく en に落とすこと
     // （日本語より英語のほうが読める閲覧者が多い、というサイト全体の方針）。
@@ -3885,7 +3914,7 @@ window.KomakiGrade = (function () {
 
   var boxes = [mainBox, stickyBox];
 
-  var LANGS = ['ja', 'en', 'pt', 'vi', 'tl', 'es', 'zh', 'id', 'ko', 'ne', 'tr', 'my'];
+  var LANGS = ['ja', 'en', 'pt', 'vi', 'tl', 'es', 'zh', 'id', 'ko', 'ne', 'tr', 'my', 'ur', 'th'];
 
   /* 共有する URL は「アドレスバーの URL」ではなく canonical から組み立てる。
      i18n.js が ?lang= を replaceState で書き足すのは辞書取得のあとなので、
@@ -5427,17 +5456,17 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
 
   var _al = window.KomakiLang();
   var _at = {
-    when:   {ja:'日時', en:'Date', pt:'Data', vi:'Thời gian', tl:'Petsa', es:'Fecha', zh:'日期', id:'Waktu', ko:'일시', ne:'मिति', tr:'Tarih', my:'ရက်စွဲ'},
-    place:  {ja:'場所', en:'Place', pt:'Local', vi:'Địa điểm', tl:'Lugar', es:'Lugar', zh:'地点', id:'Tempat', ko:'장소', ne:'स्थान', tr:'Yer', my:'နေရာ'},
-    source: {ja:'発信元', en:'Posted by', pt:'Divulgado por', vi:'Nguồn tin', tl:'Mula sa', es:'Publicado por', zh:'发布方', id:'Diposting oleh', ko:'게시 주체', ne:'प्रकाशक', tr:'Paylaşan', my:'တင်သူ'},
-    venue:  {ja:'会場の案内', en:'Venue notice', pt:'Aviso do local', vi:'Thông báo của địa điểm', tl:'Anunsyo ng venue', es:'Aviso del lugar', zh:'场地公告', id:'Info tempat acara', ko:'행사장 안내', ne:'स्थलको सूचना', tr:'Mekân duyurusu', my:'ပွဲနေရာ၏ ကြေညာချက်'},
-    ref:    {ja:'参考', en:'Reference', pt:'Referência', vi:'Tham khảo', tl:'Sanggunian', es:'Referencia', zh:'参考', id:'Rujukan', ko:'참고', ne:'सन्दर्भ', tr:'Referans', my:'ကိုးကား'},
-    citizen:{ja:'住民有志', en:'Resident-run', pt:'Iniciativa de moradores', vi:'Do người dân tổ chức', tl:'Mga residente ang nagpapatakbo', es:'Iniciativa vecinal', zh:'居民自发', id:'Inisiatif warga', ko:'주민 주도', ne:'बासिन्दा पहल', tr:'Bölge sakinleri girişimi', my:'ဒေသခံဦးဆောင်'},
-    facility:{ja:'児童館', en:'Children\'s centre', pt:'Centro infantil', vi:'Nhà thiếu nhi', tl:'Children\'s center', es:'Centro infantil', zh:'儿童馆', id:'Pusat anak', ko:'아동관', ne:'बाल केन्द्र', tr:'Çocuk merkezi', my:'ကလေးစင်တာ'},
+    when:   {ja:'日時', en:'Date', pt:'Data', vi:'Thời gian', tl:'Petsa', es:'Fecha', zh:'日期', id:'Waktu', ko:'일시', ne:'मिति', tr:'Tarih', my:'ရက်စွဲ', ur:'تاریخ', th:'วันเวลา'},
+    place:  {ja:'場所', en:'Place', pt:'Local', vi:'Địa điểm', tl:'Lugar', es:'Lugar', zh:'地点', id:'Tempat', ko:'장소', ne:'स्थान', tr:'Yer', my:'နေရာ', ur:'جگہ', th:'สถานที่'},
+    source: {ja:'発信元', en:'Posted by', pt:'Divulgado por', vi:'Nguồn tin', tl:'Mula sa', es:'Publicado por', zh:'发布方', id:'Diposting oleh', ko:'게시 주체', ne:'प्रकाशक', tr:'Paylaşan', my:'တင်သူ', ur:'جاری کنندہ', th:'ผู้เผยแพร่'},
+    venue:  {ja:'会場の案内', en:'Venue notice', pt:'Aviso do local', vi:'Thông báo của địa điểm', tl:'Anunsyo ng venue', es:'Aviso del lugar', zh:'场地公告', id:'Info tempat acara', ko:'행사장 안내', ne:'स्थलको सूचना', tr:'Mekân duyurusu', my:'ပွဲနေရာ၏ ကြေညာချက်', ur:'مقام کی اطلاع', th:'ประกาศของสถานที่'},
+    ref:    {ja:'参考', en:'Reference', pt:'Referência', vi:'Tham khảo', tl:'Sanggunian', es:'Referencia', zh:'参考', id:'Rujukan', ko:'참고', ne:'सन्दर्भ', tr:'Referans', my:'ကိုးကား', ur:'حوالہ', th:'อ้างอิง'},
+    citizen:{ja:'住民有志', en:'Resident-run', pt:'Iniciativa de moradores', vi:'Do người dân tổ chức', tl:'Mga residente ang nagpapatakbo', es:'Iniciativa vecinal', zh:'居民自发', id:'Inisiatif warga', ko:'주민 주도', ne:'बासिन्दा पहल', tr:'Bölge sakinleri girişimi', my:'ဒေသခံဦးဆောင်', ur:'مقامی رہائشیوں کے زیرِ انتظام', th:'จัดโดยผู้อยู่อาศัย'},
+    facility:{ja:'児童館', en:'Children\'s centre', pt:'Centro infantil', vi:'Nhà thiếu nhi', tl:'Children\'s center', es:'Centro infantil', zh:'儿童馆', id:'Pusat anak', ko:'아동관', ne:'बाल केन्द्र', tr:'Çocuk merkezi', my:'ကလေးစင်တာ', ur:'بچوں کا مرکز', th:'ศูนย์เด็ก'},
     // こまき市民文化財団（プラネタリウム・公民館など）が案内する催し（2026-11-16 ユーザー指示。星を見る会）
-    temple:{ja:'神社・仏閣', en:'Shrines & Temples', pt:'Santuários e templos', vi:'Đền chùa', tl:'Dambana at templo', es:'Santuarios y templos', zh:'神社・寺院', id:'Kuil', ko:'신사·사찰', ne:'मन्दिर तथा देवालय', tr:'Tapınaklar', my:'နတ်ကွန်းနှင့် ဘုရားကျောင်း'},
-    foundation:{ja:'市民文化財団', en:'Citizens Cultural Foundation', pt:'Fundação Cultural dos Cidadãos', vi:'Quỹ Văn hóa Thị dân', tl:'Citizens Cultural Foundation', es:'Fundación Cultural Ciudadana', zh:'市民文化财团', id:'Yayasan Budaya Warga', ko:'시민문화재단', ne:'नागरिक सांस्कृतिक प्रतिष्ठान', tr:'Halk Kültür Vakfı', my:'ပြည်သူ့ယဉ်ကျေးမှုဖောင်ဒေးရှင်း'},
-    council:{ja:'地域協議会', en:'Community council', pt:'Conselho comunitário', vi:'Hội đồng cộng đồng', tl:'Konseho ng komunidad', es:'Consejo comunitario', zh:'地区协议会', id:'Dewan komunitas', ko:'지역 협의회', ne:'सामुदायिक परिषद्', tr:'Bölge konseyi', my:'ဒေသဆိုင်ရာ ကောင်စီ'},
+    temple:{ja:'神社・仏閣', en:'Shrines & Temples', pt:'Santuários e templos', vi:'Đền chùa', tl:'Dambana at templo', es:'Santuarios y templos', zh:'神社・寺院', id:'Kuil', ko:'신사·사찰', ne:'मन्दिर तथा देवालय', tr:'Tapınaklar', my:'နတ်ကွန်းနှင့် ဘုရားကျောင်း', ur:'مزارات و مندر', th:'ศาลเจ้าและวัด'},
+    foundation:{ja:'市民文化財団', en:'Citizens Cultural Foundation', pt:'Fundação Cultural dos Cidadãos', vi:'Quỹ Văn hóa Thị dân', tl:'Citizens Cultural Foundation', es:'Fundación Cultural Ciudadana', zh:'市民文化财团', id:'Yayasan Budaya Warga', ko:'시민문화재단', ne:'नागरिक सांस्कृतिक प्रतिष्ठान', tr:'Halk Kültür Vakfı', my:'ပြည်သူ့ယဉ်ကျေးမှုဖောင်ဒေးရှင်း', ur:'شہری ثقافتی فاؤنڈیشن', th:'มูลนิธิวัฒนธรรมพลเมือง'},
+    council:{ja:'地域協議会', en:'Community council', pt:'Conselho comunitário', vi:'Hội đồng cộng đồng', tl:'Konseho ng komunidad', es:'Consejo comunitario', zh:'地区协议会', id:'Dewan komunitas', ko:'지역 협의회', ne:'सामुदायिक परिषद्', tr:'Bölge konseyi', my:'ဒေသဆိုင်ရာ ကောင်စီ', ur:'کمیونٹی کونسل', th:'สภาชุมชน'},
     tokadai_body:{ja:'桃花台を考える会（市民活動団体）が、市の東部まちづくり推進室との協働提案事業として開く催しです。',
              en:'Run by “桃花台を考える会”, a citizens’ group, as a joint proposal project with the city’s Eastern District Development Office.',
              pt:'Organizado pelo “桃花台を考える会”, um grupo de cidadãos, como projeto de proposta colaborativa com o Escritório de Desenvolvimento da Zona Leste da prefeitura.',
@@ -5449,7 +5478,7 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
              ko:'시민 활동 단체 「桃花台を考える会」가 시의 동부 마을만들기 추진실과의 협동 제안 사업으로 여는 행사입니다.',
              ne:'नागरिक समूह “桃花台を考える会” ले नगरको पूर्वी क्षेत्र विकास कार्यालयसँगको सहकार्य प्रस्ताव परियोजनाका रूपमा गर्ने कार्यक्रम।',
              tr:'Bir vatandaş grubu olan “桃花台を考える会” tarafından, belediyenin Doğu Bölgesi Kalkınma Ofisi ile ortak öneri projesi olarak düzenlenir.',
-             my:'ပြည်သူ့အဖွဲ့ “桃花台を考える会” က မြို့တော်၏ အရှေ့ပိုင်း မြို့ပြဖွံ့ဖြိုးရေးရုံးနှင့် ပူးပေါင်းအဆိုပြု စီမံကိန်းအဖြစ် ကျင်းပသည့် ပွဲ။'},
+             my:'ပြည်သူ့အဖွဲ့ “桃花台を考える会” က မြို့တော်၏ အရှေ့ပိုင်း မြို့ပြဖွံ့ဖြိုးရေးရုံးနှင့် ပူးပေါင်းအဆိုပြု စီမံကိန်းအဖြစ် ကျင်းပသည့် ပွဲ။', ur:'یہ تقریب شہری گروپ “桃花台を考える会” شہر کے مشرقی علاقے کی ترقی کے دفتر کے ساتھ مشترکہ تجویزی منصوبے کے طور پر منعقد کرتا ہے۔', th:'จัดโดยกลุ่มพลเมือง “桃花台を考える会” ในฐานะโครงการเสนอความร่วมมือกับสำนักงานพัฒนาเขตตะวันออกของเมือง'},
     tokadai_src:{ja:'小牧市 東部まちづくり推進室（協働提案事業）', en:'Komaki City Eastern District Development Office (joint proposal project)'},
     council_body:{ja:'地域協議会が開く催しです。市の地域協議会イベント案内に載っています。',
              en:'Held by a community council and listed in the city’s community council event guide.',
@@ -5462,10 +5491,10 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
              ko:'지역 협의회가 여는 행사로, 시의 지역 협의회 행사 안내에 실려 있습니다.',
              ne:'सामुदायिक परिषद्ले गर्ने कार्यक्रम, नगरको सामुदायिक परिषद् कार्यक्रम सूचनामा राखिएको।',
              tr:'Bir bölge konseyi tarafından düzenlenir ve belediyenin bölge konseyi etkinlik rehberinde yer alır.',
-             my:'ဒေသဆိုင်ရာ ကောင်စီက ကျင်းပပြီး မြို့တော်၏ ဒေသဆိုင်ရာ ကောင်စီ ပွဲလမ်းသတင်းတွင် ဖော်ပြထားသည်။'},
-    council_src:{ja:'小牧市 地域協議会イベント案内', en:'Komaki City community council event guide', pt:'Guia de eventos dos conselhos comunitários (prefeitura de Komaki)', vi:'Thông tin sự kiện hội đồng cộng đồng (TP Komaki)', tl:'Gabay sa kaganapan ng mga konseho (Lungsod ng Komaki)', es:'Guía de eventos de los consejos comunitarios (municipio de Komaki)', zh:'小牧市 地区协议会活动指南', id:'Panduan acara dewan komunitas (Kota Komaki)', ko:'고마키시 지역 협의회 행사 안내', ne:'कोमाकी नगर सामुदायिक परिषद् कार्यक्रम सूचना', tr:'Komaki Belediyesi bölge konseyi etkinlik rehberi', my:'Komaki မြို့ ဒေသဆိုင်ရာ ကောင်စီ ပွဲလမ်းသတင်း'},
-    empty:  {ja:'現在、掲載されている取組はありません。', en:'Nothing is listed at the moment.', pt:'No momento não há nada publicado.', vi:'Hiện chưa có nội dung nào.', tl:'Wala pang nakalista sa ngayon.', es:'Por ahora no hay nada publicado.', zh:'目前没有刊登的活动。', id:'Saat ini belum ada yang ditampilkan.', ko:'현재 게시된 활동이 없습니다.', ne:'हाल कुनै गतिविधि राखिएको छैन।', tr:'Şu anda listelenen bir şey yok.', my:'လက်ရှိတွင် ဖော်ပြထားသည် မရှိပါ။'},
-    error:  {ja:'地域の取組を取得できませんでした。', en:'Could not load community efforts.', pt:'Não foi possível carregar.', vi:'Không tải được nội dung.', tl:'Hindi ma-load ang listahan.', es:'No se pudo cargar.', zh:'无法加载地区行动。', id:'Gagal memuat.', ko:'지역의 활동을 가져오지 못했습니다.', ne:'सामुदायिक गतिविधि लोड गर्न सकिएन।', tr:'Yüklenemedi.', my:'မဖွင့်နိုင်ပါ။'}
+             my:'ဒေသဆိုင်ရာ ကောင်စီက ကျင်းပပြီး မြို့တော်၏ ဒေသဆိုင်ရာ ကောင်စီ ပွဲလမ်းသတင်းတွင် ဖော်ပြထားသည်။', ur:'یہ تقریب ایک کمیونٹی کونسل منعقد کرتی ہے اور شہر کی کمیونٹی کونسل تقریبات کی رہنمائی میں درج ہے۔', th:'จัดโดยสภาชุมชน และอยู่ในรายการกิจกรรมของสภาชุมชนของเมือง'},
+    council_src:{ja:'小牧市 地域協議会イベント案内', en:'Komaki City community council event guide', pt:'Guia de eventos dos conselhos comunitários (prefeitura de Komaki)', vi:'Thông tin sự kiện hội đồng cộng đồng (TP Komaki)', tl:'Gabay sa kaganapan ng mga konseho (Lungsod ng Komaki)', es:'Guía de eventos de los consejos comunitarios (municipio de Komaki)', zh:'小牧市 地区协议会活动指南', id:'Panduan acara dewan komunitas (Kota Komaki)', ko:'고마키시 지역 협의회 행사 안내', ne:'कोमाकी नगर सामुदायिक परिषद् कार्यक्रम सूचना', tr:'Komaki Belediyesi bölge konseyi etkinlik rehberi', my:'Komaki မြို့ ဒေသဆိုင်ရာ ကောင်စီ ပွဲလမ်းသတင်း', ur:'کوماکی شہر، کمیونٹی کونسل تقریبات کی رہنمائی', th:'รายการกิจกรรมสภาชุมชน เมืองโคมากิ'},
+    empty:  {ja:'現在、掲載されている取組はありません。', en:'Nothing is listed at the moment.', pt:'No momento não há nada publicado.', vi:'Hiện chưa có nội dung nào.', tl:'Wala pang nakalista sa ngayon.', es:'Por ahora no hay nada publicado.', zh:'目前没有刊登的活动。', id:'Saat ini belum ada yang ditampilkan.', ko:'현재 게시된 활동이 없습니다.', ne:'हाल कुनै गतिविधि राखिएको छैन।', tr:'Şu anda listelenen bir şey yok.', my:'လက်ရှိတွင် ဖော်ပြထားသည် မရှိပါ။', ur:'اس وقت کچھ درج نہیں۔', th:'ขณะนี้ยังไม่มีรายการ'},
+    error:  {ja:'地域の取組を取得できませんでした。', en:'Could not load community efforts.', pt:'Não foi possível carregar.', vi:'Không tải được nội dung.', tl:'Hindi ma-load ang listahan.', es:'No se pudo cargar.', zh:'无法加载地区行动。', id:'Gagal memuat.', ko:'지역의 활동을 가져오지 못했습니다.', ne:'सामुदायिक गतिविधि लोड गर्न सकिएन।', tr:'Yüklenemedi.', my:'မဖွင့်နိုင်ပါ။', ur:'علاقے کی سرگرمیاں لوڈ نہیں ہو سکیں۔', th:'โหลดกิจกรรมในชุมชนไม่สำเร็จ'}
   };
   function at(k) { return _at[k][_al] || _at[k]['en'] || _at[k]['ja']; }
   function esc(s) {
@@ -5631,28 +5660,28 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
 
   var _tl = window.KomakiLang();
   var _tt = {
-    badge:   {ja:'市公式', en:'City official', pt:'Oficial da cidade', vi:'Chính quyền thành phố', tl:'Opisyal ng lungsod', es:'Oficial municipal', zh:'市官方', id:'Resmi kota', ko:'시 공식', ne:'नगर आधिकारिक', tr:'Belediye resmî', my:'မြို့တော် တရားဝင်'},
-    source:  {ja:'出典', en:'Source', pt:'Fonte', vi:'Nguồn', tl:'Pinagkunan', es:'Fuente', zh:'出处', id:'Sumber', ko:'출처', ne:'स्रोत', tr:'Kaynak', my:'ရင်းမြစ်'},
-    upcoming:{ja:'これからの催し', en:'Coming up', pt:'Próximos eventos', vi:'Sắp diễn ra', tl:'Nalalapit na kaganapan', es:'Próximos actos', zh:'即将举办', ko:'다가오는 행사', ne:'आउँदा कार्यक्रम', tr:'Yaklaşan etkinlikler', id:'Akan datang', my:'လာမည့် ပွဲများ'},
-    recent:  {ja:'最近の動き', en:'Recently', pt:'Recentemente', vi:'Gần đây', tl:'Kamakailan', es:'Recientemente', zh:'最近的动态', id:'Belakangan ini', ko:'최근 소식', ne:'पछिल्ला गतिविधि', tr:'Son gelişmeler', my:'မကြာသေးမီက'},
-    when:    {ja:'日時', en:'Date', pt:'Data', vi:'Thời gian', tl:'Petsa', es:'Fecha', zh:'日期', id:'Waktu', ko:'일시', ne:'मिति', tr:'Tarih', my:'ရက်စွဲ'},
-    place:   {ja:'場所', en:'Place', pt:'Local', vi:'Địa điểm', tl:'Lugar', es:'Lugar', zh:'地点', id:'Tempat', ko:'장소', ne:'स्थान', tr:'Yer', my:'နေရာ'},
-    empty:   {ja:'この2か月に新しい動きはありませんでした。', en:'Nothing new in the last two months.', pt:'Nada novo nos últimos dois meses.', vi:'Không có gì mới trong hai tháng qua.', tl:'Walang bago sa nakalipas na dalawang buwan.', es:'Nada nuevo en los últimos dos meses.', zh:'最近两个月没有新的动态。', id:'Tidak ada yang baru dalam dua bulan terakhir.', ko:'최근 두 달 사이에 새로운 소식은 없었습니다.', ne:'पछिल्लो दुई महिनामा नयाँ केही भएन।', tr:'Son iki ayda yeni bir şey yok.', my:'လွန်ခဲ့သော နှစ်လအတွင်း အသစ်မရှိပါ။'},
-    error:   {ja:'東部まちづくりの動きを取得できませんでした。', en:'Could not load the eastern district updates.', pt:'Não foi possível carregar.', vi:'Không tải được nội dung.', tl:'Hindi ma-load ang listahan.', es:'No se pudo cargar.', zh:'无法加载东部城市建设的动态。', id:'Gagal memuat.', ko:'동부 마을만들기 소식을 가져오지 못했습니다.', ne:'पूर्वी क्षेत्र विकासको जानकारी लोड गर्न सकिएन।', tr:'Yüklenemedi.', my:'မဖွင့်နိုင်ပါ။'}
+    badge:   {ja:'市公式', en:'City official', pt:'Oficial da cidade', vi:'Chính quyền thành phố', tl:'Opisyal ng lungsod', es:'Oficial municipal', zh:'市官方', id:'Resmi kota', ko:'시 공식', ne:'नगर आधिकारिक', tr:'Belediye resmî', my:'မြို့တော် တရားဝင်', ur:'شہر کی سرکاری', th:'ทางการของเมือง'},
+    source:  {ja:'出典', en:'Source', pt:'Fonte', vi:'Nguồn', tl:'Pinagkunan', es:'Fuente', zh:'出处', id:'Sumber', ko:'출처', ne:'स्रोत', tr:'Kaynak', my:'ရင်းမြစ်', ur:'ماخذ', th:'แหล่งที่มา'},
+    upcoming:{ja:'これからの催し', en:'Coming up', pt:'Próximos eventos', vi:'Sắp diễn ra', tl:'Nalalapit na kaganapan', es:'Próximos actos', zh:'即将举办', ko:'다가오는 행사', ne:'आउँदा कार्यक्रम', tr:'Yaklaşan etkinlikler', id:'Akan datang', my:'လာမည့် ပွဲများ', ur:'آنے والی', th:'เร็ว ๆ นี้'},
+    recent:  {ja:'最近の動き', en:'Recently', pt:'Recentemente', vi:'Gần đây', tl:'Kamakailan', es:'Recientemente', zh:'最近的动态', id:'Belakangan ini', ko:'최근 소식', ne:'पछिल्ला गतिविधि', tr:'Son gelişmeler', my:'မကြာသေးမီက', ur:'حال ہی میں', th:'ล่าสุด'},
+    when:    {ja:'日時', en:'Date', pt:'Data', vi:'Thời gian', tl:'Petsa', es:'Fecha', zh:'日期', id:'Waktu', ko:'일시', ne:'मिति', tr:'Tarih', my:'ရက်စွဲ', ur:'تاریخ', th:'วันเวลา'},
+    place:   {ja:'場所', en:'Place', pt:'Local', vi:'Địa điểm', tl:'Lugar', es:'Lugar', zh:'地点', id:'Tempat', ko:'장소', ne:'स्थान', tr:'Yer', my:'နေရာ', ur:'جگہ', th:'สถานที่'},
+    empty:   {ja:'この2か月に新しい動きはありませんでした。', en:'Nothing new in the last two months.', pt:'Nada novo nos últimos dois meses.', vi:'Không có gì mới trong hai tháng qua.', tl:'Walang bago sa nakalipas na dalawang buwan.', es:'Nada nuevo en los últimos dos meses.', zh:'最近两个月没有新的动态。', id:'Tidak ada yang baru dalam dua bulan terakhir.', ko:'최근 두 달 사이에 새로운 소식은 없었습니다.', ne:'पछिल्लो दुई महिनामा नयाँ केही भएन।', tr:'Son iki ayda yeni bir şey yok.', my:'လွန်ခဲ့သော နှစ်လအတွင်း အသစ်မရှိပါ။', ur:'پچھلے دو مہینوں میں کچھ نیا نہیں۔', th:'ไม่มีอะไรใหม่ในช่วงสองเดือนที่ผ่านมา'},
+    error:   {ja:'東部まちづくりの動きを取得できませんでした。', en:'Could not load the eastern district updates.', pt:'Não foi possível carregar.', vi:'Không tải được nội dung.', tl:'Hindi ma-load ang listahan.', es:'No se pudo cargar.', zh:'无法加载东部城市建设的动态。', id:'Gagal memuat.', ko:'동부 마을만들기 소식을 가져오지 못했습니다.', ne:'पूर्वी क्षेत्र विकासको जानकारी लोड गर्न सकिएन।', tr:'Yüklenemedi.', my:'မဖွင့်နိုင်ပါ။', ur:'مشرقی علاقے کی تازہ معلومات لوڈ نہیں ہو سکیں۔', th:'โหลดข้อมูลอัปเดตของเขตตะวันออกไม่สำเร็จ'}
   };
   function tt(k) { return _tt[k][_tl] || _tt[k]['en'] || _tt[k]['ja']; }
 
   // 「どのページから拾ったか」の分類名。市のページ群の名前で、数が限られた固定の語なので、
   // 表示言語に直す。知らない分類名（市がページ群を増やしたとき）だけは、ここに足すまで原文で出る。
   var _from = {
-    '協働提案事業': {en:'Collaborative proposal project', pt:'Projeto de proposta colaborativa', vi:'Dự án đề xuất hợp tác', tl:'Collaborative proposal project', es:'Proyecto de propuesta colaborativa', zh:'协作提案事业', id:'Proyek usulan kolaboratif', ko:'협동 제안 사업', ne:'सहकार्य प्रस्ताव परियोजना', tr:'Ortak öneri projesi', my:'ပူးပေါင်းအဆိုပြု စီမံကိန်း'},
-    '東部地域トライアル活動': {en:'Eastern district trial activity', pt:'Atividade-piloto da zona leste', vi:'Hoạt động thử nghiệm khu vực phía đông', tl:'Trial na aktibidad sa silangang distrito', es:'Actividad piloto de la zona este', zh:'东部地区试行活动', id:'Kegiatan uji coba wilayah timur', ko:'동부 지역 시범 활동', ne:'पूर्वी क्षेत्र परीक्षण गतिविधि', tr:'Doğu bölgesi deneme etkinliği', my:'အရှေ့ပိုင်းဒေသ စမ်းသပ်လှုပ်ရှားမှု'},
-    'オープンファクトリー': {en:'Open factory', pt:'Fábrica aberta', vi:'Nhà máy mở cửa', tl:'Open factory', es:'Fábrica abierta', zh:'开放工厂', id:'Pabrik terbuka', ko:'오픈 팩토리', ne:'खुला कारखाना', tr:'Açık fabrika', my:'စက်ရုံ ဖွင့်လှစ်ပြသပွဲ'},
-    '東部まちづくり': {en:'Eastern district development', pt:'Desenvolvimento da zona leste', vi:'Phát triển khu vực phía đông', tl:'Pagpapaunlad ng silangang distrito', es:'Desarrollo de la zona este', zh:'东部城市建设', id:'Pembangunan wilayah timur', ko:'동부 마을만들기', ne:'पूर्वी क्षेत्रको विकास', tr:'Doğu bölgesi kalkınması', my:'အရှေ့ပိုင်း မြို့ပြဖွံ့ဖြိုးရေး'},
-    '東部まちづくりニュース': {en:'Eastern District Development News', pt:'Notícias do desenvolvimento da zona leste', vi:'Bản tin phát triển khu vực phía đông', tl:'Balita sa pagpapaunlad ng silangang distrito', es:'Noticias del desarrollo de la zona este', zh:'东部城市建设新闻', id:'Berita pembangunan wilayah timur', ko:'동부 마을만들기 소식', ne:'पूर्वी क्षेत्र विकास समाचार', tr:'Doğu bölgesi kalkınma haberleri', my:'အရှေ့ပိုင်း မြို့ပြဖွံ့ဖြိုးရေး သတင်း'},
-    '東部まちづくり審議会': {en:'Eastern District Development Council', pt:'Conselho de desenvolvimento da zona leste', vi:'Hội đồng thẩm định phát triển khu vực phía đông', tl:'Konseho sa pagpapaunlad ng silangang distrito', es:'Consejo de desarrollo de la zona este', zh:'东部城市建设审议会', id:'Dewan pembangunan wilayah timur', ko:'동부 마을만들기 심의회', ne:'पूर्वी क्षेत्र विकास परिषद्', tr:'Doğu bölgesi kalkınma kurulu', my:'အရှေ့ပိုင်း မြို့ပြဖွံ့ဖြိုးရေး ကောင်စီ'}
+    '協働提案事業': {en:'Collaborative proposal project', pt:'Projeto de proposta colaborativa', vi:'Dự án đề xuất hợp tác', tl:'Collaborative proposal project', es:'Proyecto de propuesta colaborativa', zh:'协作提案事业', id:'Proyek usulan kolaboratif', ko:'협동 제안 사업', ne:'सहकार्य प्रस्ताव परियोजना', tr:'Ortak öneri projesi', my:'ပူးပေါင်းအဆိုပြု စီမံကိန်း', ur:'مشترکہ تجویزی منصوبہ', th:'โครงการเสนอความร่วมมือ'},
+    '東部地域トライアル活動': {en:'Eastern district trial activity', pt:'Atividade-piloto da zona leste', vi:'Hoạt động thử nghiệm khu vực phía đông', tl:'Trial na aktibidad sa silangang distrito', es:'Actividad piloto de la zona este', zh:'东部地区试行活动', id:'Kegiatan uji coba wilayah timur', ko:'동부 지역 시범 활동', ne:'पूर्वी क्षेत्र परीक्षण गतिविधि', tr:'Doğu bölgesi deneme etkinliği', my:'အရှေ့ပိုင်းဒေသ စမ်းသပ်လှုပ်ရှားမှု', ur:'مشرقی علاقے کی آزمائشی سرگرمی', th:'กิจกรรมทดลองเขตตะวันออก'},
+    'オープンファクトリー': {en:'Open factory', pt:'Fábrica aberta', vi:'Nhà máy mở cửa', tl:'Open factory', es:'Fábrica abierta', zh:'开放工厂', id:'Pabrik terbuka', ko:'오픈 팩토리', ne:'खुला कारखाना', tr:'Açık fabrika', my:'စက်ရုံ ဖွင့်လှစ်ပြသပွဲ', ur:'کھلی فیکٹری', th:'โรงงานเปิดบ้าน'},
+    '東部まちづくり': {en:'Eastern district development', pt:'Desenvolvimento da zona leste', vi:'Phát triển khu vực phía đông', tl:'Pagpapaunlad ng silangang distrito', es:'Desarrollo de la zona este', zh:'东部城市建设', id:'Pembangunan wilayah timur', ko:'동부 마을만들기', ne:'पूर्वी क्षेत्रको विकास', tr:'Doğu bölgesi kalkınması', my:'အရှေ့ပိုင်း မြို့ပြဖွံ့ဖြိုးရေး', ur:'مشرقی علاقے کی ترقی', th:'การพัฒนาเขตตะวันออก'},
+    '東部まちづくりニュース': {en:'Eastern District Development News', pt:'Notícias do desenvolvimento da zona leste', vi:'Bản tin phát triển khu vực phía đông', tl:'Balita sa pagpapaunlad ng silangang distrito', es:'Noticias del desarrollo de la zona este', zh:'东部城市建设新闻', id:'Berita pembangunan wilayah timur', ko:'동부 마을만들기 소식', ne:'पूर्वी क्षेत्र विकास समाचार', tr:'Doğu bölgesi kalkınma haberleri', my:'အရှေ့ပိုင်း မြို့ပြဖွံ့ဖြိုးရေး သတင်း', ur:'مشرقی علاقے کی ترقی کی خبریں', th:'ข่าวการพัฒนาเขตตะวันออก'},
+    '東部まちづくり審議会': {en:'Eastern District Development Council', pt:'Conselho de desenvolvimento da zona leste', vi:'Hội đồng thẩm định phát triển khu vực phía đông', tl:'Konseho sa pagpapaunlad ng silangang distrito', es:'Consejo de desarrollo de la zona este', zh:'东部城市建设审议会', id:'Dewan pembangunan wilayah timur', ko:'동부 마을만들기 심의회', ne:'पूर्वी क्षेत्र विकास परिषद्', tr:'Doğu bölgesi kalkınma kurulu', my:'အရှေ့ပိုင်း မြို့ပြဖွံ့ဖြိုးရေး ကောင်စီ', ur:'مشرقی علاقے کی ترقیاتی کونسل', th:'สภาการพัฒนาเขตตะวันออก'}
   };
-  var _fy = {en:'FY', pt:'ano fiscal ', vi:'năm tài chính ', tl:'FY', es:'ejercicio ', zh:'', id:'TA ', ko:'', ne:'आ.व. ', tr:'mali yıl ', my:'ဘဏ္ဍာနှစ် '};
+  var _fy = {en:'FY', pt:'ano fiscal ', vi:'năm tài chính ', tl:'FY', es:'ejercicio ', zh:'', id:'TA ', ko:'', ne:'आ.व. ', tr:'mali yıl ', my:'ဘဏ္ဍာနှစ် ', ur:'مالی سال ', th:'ปีงบประมาณ '};
   function fromLabel(s) {
     if (!s || _tl === 'ja') return s || '';
     var fy = '', base = s;
@@ -5675,7 +5704,7 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
     if (!/^\d{4}-\d{2}-\d{2}$/.test(iso || '')) return iso || '';
     var d = new Date(iso + 'T00:00:00');
     if (isNaN(d)) return iso;
-    return d.toLocaleDateString(_tl === 'ja' ? 'ja-JP' : _tl,
+    return d.toLocaleDateString(_tl === 'ja' ? 'ja-JP' : _tl === 'th' ? 'th-TH-u-ca-gregory' : _tl,
       {year: 'numeric', month: _tl === 'ja' ? 'long' : 'short', day: 'numeric'});
   }
   function todayIso() {
@@ -5777,24 +5806,24 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
 
   var _tl = window.KomakiLang();
   var _tt = {
-    badge:  {ja:'市公式', en:'City official', pt:'Oficial da cidade', vi:'Chính quyền thành phố', tl:'Opisyal ng lungsod', es:'Oficial municipal', zh:'市官方', id:'Resmi kota', ko:'시 공식', ne:'नगर आधिकारिक', tr:'Belediye resmî', my:'မြို့တော် တရားဝင်'},
-    fresh:  {ja:'新着', en:'NEW', pt:'NOVO', vi:'MỚI', tl:'BAGO', es:'NUEVO', zh:'最新', id:'BARU', ko:'새 글', ne:'नयाँ', tr:'YENİ', my:'အသစ်'},
-    updated:{ja:'更新', en:'Updated', pt:'Atualizado', vi:'Cập nhật', tl:'Na-update', es:'Actualizado', zh:'更新', id:'Diperbarui', ko:'갱신', ne:'अद्यावधिक', tr:'Güncellendi', my:'အပ်ဒိတ်'},
-    hits:   {ja:'地名', en:'Places', pt:'Locais', vi:'Địa danh', tl:'Lugar', es:'Lugares', zh:'地名', id:'Tempat', ko:'지명', ne:'स्थान', tr:'Yerler', my:'နေရာ'},
-    source: {ja:'出典', en:'Source', pt:'Fonte', vi:'Nguồn', tl:'Pinagkunan', es:'Fuente', zh:'来源', id:'Sumber', ko:'출처', ne:'स्रोत', tr:'Kaynak', my:'ရင်းမြစ်'},
-    empty:  {ja:'いま、東部地域に関係する掲載は見つかっていません。', en:'No pages related to the eastern district are listed at the moment.', pt:'No momento, não há páginas relacionadas à zona leste.', vi:'Hiện chưa có trang nào liên quan đến khu vực phía đông.', tl:'Wala pang pahinang may kinalaman sa silangang distrito sa ngayon.', es:'Por ahora no hay páginas relacionadas con la zona este.', zh:'目前没有与东部地区相关的内容。', id:'Saat ini belum ada halaman terkait wilayah timur.', ko:'지금은 동부 지역과 관련된 게시물이 없습니다.', ne:'अहिले पूर्वी क्षेत्रसँग सम्बन्धित कुनै पृष्ठ छैन।', tr:'Şu anda doğu bölgesiyle ilgili bir sayfa yok.', my:'ယခု အရှေ့ပိုင်းဒေသနှင့် သက်ဆိုင်သော စာမျက်နှာ မရှိသေးပါ။'},
-    error:  {ja:'都市計画の動きを取得できませんでした。', en:'Could not load the city planning updates.', pt:'Não foi possível carregar.', vi:'Không tải được nội dung.', tl:'Hindi ma-load ang listahan.', es:'No se pudo cargar.', zh:'无法加载城市规划的动态。', id:'Gagal memuat.', ko:'도시계획 소식을 가져오지 못했습니다.', ne:'सहरी योजनाको जानकारी लोड गर्न सकिएन।', tr:'Yüklenemedi.', my:'မဖွင့်နိုင်ပါ။'}
+    badge:  {ja:'市公式', en:'City official', pt:'Oficial da cidade', vi:'Chính quyền thành phố', tl:'Opisyal ng lungsod', es:'Oficial municipal', zh:'市官方', id:'Resmi kota', ko:'시 공식', ne:'नगर आधिकारिक', tr:'Belediye resmî', my:'မြို့တော် တရားဝင်', ur:'شہر کی سرکاری', th:'ทางการของเมือง'},
+    fresh:  {ja:'新着', en:'NEW', pt:'NOVO', vi:'MỚI', tl:'BAGO', es:'NUEVO', zh:'最新', id:'BARU', ko:'새 글', ne:'नयाँ', tr:'YENİ', my:'အသစ်', ur:'نیا', th:'ใหม่'},
+    updated:{ja:'更新', en:'Updated', pt:'Atualizado', vi:'Cập nhật', tl:'Na-update', es:'Actualizado', zh:'更新', id:'Diperbarui', ko:'갱신', ne:'अद्यावधिक', tr:'Güncellendi', my:'အပ်ဒိတ်', ur:'تازہ کاری', th:'อัปเดต'},
+    hits:   {ja:'地名', en:'Places', pt:'Locais', vi:'Địa danh', tl:'Lugar', es:'Lugares', zh:'地名', id:'Tempat', ko:'지명', ne:'स्थान', tr:'Yerler', my:'နေရာ', ur:'مقامات', th:'พื้นที่'},
+    source: {ja:'出典', en:'Source', pt:'Fonte', vi:'Nguồn', tl:'Pinagkunan', es:'Fuente', zh:'来源', id:'Sumber', ko:'출처', ne:'स्रोत', tr:'Kaynak', my:'ရင်းမြစ်', ur:'ماخذ', th:'แหล่งที่มา'},
+    empty:  {ja:'いま、東部地域に関係する掲載は見つかっていません。', en:'No pages related to the eastern district are listed at the moment.', pt:'No momento, não há páginas relacionadas à zona leste.', vi:'Hiện chưa có trang nào liên quan đến khu vực phía đông.', tl:'Wala pang pahinang may kinalaman sa silangang distrito sa ngayon.', es:'Por ahora no hay páginas relacionadas con la zona este.', zh:'目前没有与东部地区相关的内容。', id:'Saat ini belum ada halaman terkait wilayah timur.', ko:'지금은 동부 지역과 관련된 게시물이 없습니다.', ne:'अहिले पूर्वी क्षेत्रसँग सम्बन्धित कुनै पृष्ठ छैन।', tr:'Şu anda doğu bölgesiyle ilgili bir sayfa yok.', my:'ယခု အရှေ့ပိုင်းဒေသနှင့် သက်ဆိုင်သော စာမျက်နှာ မရှိသေးပါ။', ur:'اس وقت مشرقی علاقے سے متعلق کوئی صفحہ درج نہیں۔', th:'ขณะนี้ไม่มีหน้าที่เกี่ยวกับเขตตะวันออกในรายการ'},
+    error:  {ja:'都市計画の動きを取得できませんでした。', en:'Could not load the city planning updates.', pt:'Não foi possível carregar.', vi:'Không tải được nội dung.', tl:'Hindi ma-load ang listahan.', es:'No se pudo cargar.', zh:'无法加载城市规划的动态。', id:'Gagal memuat.', ko:'도시계획 소식을 가져오지 못했습니다.', ne:'सहरी योजनाको जानकारी लोड गर्न सकिएन।', tr:'Yüklenemedi.', my:'မဖွင့်နိုင်ပါ။', ur:'شہری منصوبہ بندی کی تازہ معلومات لوڈ نہیں ہو سکیں۔', th:'โหลดข้อมูลอัปเดตด้านผังเมืองไม่สำเร็จ'}
   };
   // 種類（build_toshikeikaku.py の KINDS が所属の索引から決める）
   var _kind = {
-    notice:   {ja:'告示', en:'Public notice', pt:'Aviso público', vi:'Công bố', tl:'Pampublikong abiso', es:'Aviso público', zh:'公告', id:'Pengumuman resmi', ko:'고시', ne:'सार्वजनिक सूचना', tr:'Resmî ilan', my:'ကြေညာချက်'},
-    hearing:  {ja:'公聴会', en:'Public hearing', pt:'Audiência pública', vi:'Phiên điều trần công khai', tl:'Pampublikong pagdinig', es:'Audiencia pública', zh:'听证会', id:'Dengar pendapat publik', ko:'공청회', ne:'सार्वजनिक सुनुवाइ', tr:'Kamu dinlemesi', my:'အများပြည်သူ ကြားနာပွဲ'},
-    pubcom:   {ja:'パブリックコメント', en:'Public comment', pt:'Consulta pública', vi:'Lấy ý kiến công chúng', tl:'Pampublikong komento', es:'Consulta pública', zh:'公众意见征集', id:'Konsultasi publik', ko:'퍼블릭 코멘트', ne:'सार्वजनिक टिप्पणी', tr:'Kamuoyu görüşü', my:'အများပြည်သူ အကြံပြုချက်'},
-    meeting:  {ja:'審議会・会議', en:'Councils and meetings', pt:'Conselhos e reuniões', vi:'Hội đồng và cuộc họp', tl:'Konseho at pulong', es:'Consejos y reuniones', zh:'审议会・会议', id:'Dewan dan rapat', ko:'심의회・회의', ne:'परिषद् र बैठक', tr:'Kurullar ve toplantılar', my:'ကောင်စီနှင့် အစည်းအဝေး'},
-    landuse:  {ja:'土地利用・地区計画', en:'Land use and district plans', pt:'Uso do solo e planos distritais', vi:'Sử dụng đất và quy hoạch khu vực', tl:'Paggamit ng lupa at plano ng distrito', es:'Uso del suelo y planes de distrito', zh:'土地利用・地区规划', id:'Tata guna lahan dan rencana kawasan', ko:'토지이용・지구계획', ne:'भू-उपयोग र क्षेत्र योजना', tr:'Arazi kullanımı ve bölge planları', my:'မြေအသုံးချမှုနှင့် ဒေသစီမံကိန်း'},
-    plan:     {ja:'都市計画の方針', en:'City planning policy', pt:'Política de planejamento urbano', vi:'Định hướng quy hoạch đô thị', tl:'Patakaran sa pagpaplano ng lungsod', es:'Política de planificación urbana', zh:'城市规划方针', id:'Kebijakan perencanaan kota', ko:'도시계획 방침', ne:'सहरी योजना नीति', tr:'Kent planlama politikası', my:'မြို့ပြစီမံကိန်း မူဝါဒ'},
-    landscape:{ja:'景観・屋外広告物', en:'Townscape and outdoor ads', pt:'Paisagem urbana e anúncios', vi:'Cảnh quan và quảng cáo ngoài trời', tl:'Tanawin at panlabas na anunsiyo', es:'Paisaje urbano y anuncios', zh:'景观・户外广告', id:'Lanskap dan iklan luar ruang', ko:'경관・옥외광고물', ne:'सहरी दृश्य र बाहिरी विज्ञापन', tr:'Kent görünümü ve açık hava reklamları', my:'မြို့ရှုခင်းနှင့် ပြင်ပကြော်ငြာ'},
-    other:    {ja:'都市計画', en:'City planning', pt:'Planejamento urbano', vi:'Quy hoạch đô thị', tl:'Pagpaplano ng lungsod', es:'Planificación urbana', zh:'城市规划', id:'Perencanaan kota', ko:'도시계획', ne:'सहरी योजना', tr:'Kent planlaması', my:'မြို့ပြစီမံကိန်း'}
+    notice:   {ja:'告示', en:'Public notice', pt:'Aviso público', vi:'Công bố', tl:'Pampublikong abiso', es:'Aviso público', zh:'公告', id:'Pengumuman resmi', ko:'고시', ne:'सार्वजनिक सूचना', tr:'Resmî ilan', my:'ကြေညာချက်', ur:'سرکاری اعلان', th:'ประกาศ'},
+    hearing:  {ja:'公聴会', en:'Public hearing', pt:'Audiência pública', vi:'Phiên điều trần công khai', tl:'Pampublikong pagdinig', es:'Audiencia pública', zh:'听证会', id:'Dengar pendapat publik', ko:'공청회', ne:'सार्वजनिक सुनुवाइ', tr:'Kamu dinlemesi', my:'အများပြည်သူ ကြားနာပွဲ', ur:'عوامی سماعت', th:'การรับฟังความคิดเห็นสาธารณะ'},
+    pubcom:   {ja:'パブリックコメント', en:'Public comment', pt:'Consulta pública', vi:'Lấy ý kiến công chúng', tl:'Pampublikong komento', es:'Consulta pública', zh:'公众意见征集', id:'Konsultasi publik', ko:'퍼블릭 코멘트', ne:'सार्वजनिक टिप्पणी', tr:'Kamuoyu görüşü', my:'အများပြည်သူ အကြံပြုချက်', ur:'عوامی رائے', th:'การรับฟังความคิดเห็น'},
+    meeting:  {ja:'審議会・会議', en:'Councils and meetings', pt:'Conselhos e reuniões', vi:'Hội đồng và cuộc họp', tl:'Konseho at pulong', es:'Consejos y reuniones', zh:'审议会・会议', id:'Dewan dan rapat', ko:'심의회・회의', ne:'परिषद् र बैठक', tr:'Kurullar ve toplantılar', my:'ကောင်စီနှင့် အစည်းအဝေး', ur:'کونسلیں اور اجلاس', th:'คณะกรรมการและการประชุม'},
+    landuse:  {ja:'土地利用・地区計画', en:'Land use and district plans', pt:'Uso do solo e planos distritais', vi:'Sử dụng đất và quy hoạch khu vực', tl:'Paggamit ng lupa at plano ng distrito', es:'Uso del suelo y planes de distrito', zh:'土地利用・地区规划', id:'Tata guna lahan dan rencana kawasan', ko:'토지이용・지구계획', ne:'भू-उपयोग र क्षेत्र योजना', tr:'Arazi kullanımı ve bölge planları', my:'မြေအသုံးချမှုနှင့် ဒေသစီမံကိန်း', ur:'زمین کا استعمال اور ضلعی منصوبے', th:'การใช้ที่ดินและแผนระดับย่าน'},
+    plan:     {ja:'都市計画の方針', en:'City planning policy', pt:'Política de planejamento urbano', vi:'Định hướng quy hoạch đô thị', tl:'Patakaran sa pagpaplano ng lungsod', es:'Política de planificación urbana', zh:'城市规划方针', id:'Kebijakan perencanaan kota', ko:'도시계획 방침', ne:'सहरी योजना नीति', tr:'Kent planlama politikası', my:'မြို့ပြစီမံကိန်း မူဝါဒ', ur:'شہری منصوبہ بندی کی پالیسی', th:'นโยบายผังเมือง'},
+    landscape:{ja:'景観・屋外広告物', en:'Townscape and outdoor ads', pt:'Paisagem urbana e anúncios', vi:'Cảnh quan và quảng cáo ngoài trời', tl:'Tanawin at panlabas na anunsiyo', es:'Paisaje urbano y anuncios', zh:'景观・户外广告', id:'Lanskap dan iklan luar ruang', ko:'경관・옥외광고물', ne:'सहरी दृश्य र बाहिरी विज्ञापन', tr:'Kent görünümü ve açık hava reklamları', my:'မြို့ရှုခင်းနှင့် ပြင်ပကြော်ငြာ', ur:'شہری منظر اور بیرونی اشتہارات', th:'ภูมิทัศน์เมืองและป้ายโฆษณา'},
+    other:    {ja:'都市計画', en:'City planning', pt:'Planejamento urbano', vi:'Quy hoạch đô thị', tl:'Pagpaplano ng lungsod', es:'Planificación urbana', zh:'城市规划', id:'Perencanaan kota', ko:'도시계획', ne:'सहरी योजना', tr:'Kent planlaması', my:'မြို့ပြစီမံကိန်း', ur:'شہری منصوبہ بندی', th:'ผังเมือง'}
   };
   function pick(d) { return d[_tl] || d.en || d.ja; }
   function tt(k) { return pick(_tt[k]); }
@@ -5806,7 +5835,7 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
   function fmtDate(iso) {
     var d = new Date(iso + 'T00:00:00');
     if (!/^\d{4}-\d{2}-\d{2}$/.test(iso || '') || isNaN(d)) return iso || '';
-    return d.toLocaleDateString(_tl === 'ja' ? 'ja-JP' : (_tl === 'es' ? 'es-419' : _tl),
+    return d.toLocaleDateString(_tl === 'ja' ? 'ja-JP' : (_tl === 'es' ? 'es-419' : _tl === 'th' ? 'th-TH-u-ca-gregory' : _tl),
       {year: 'numeric', month: _tl === 'ja' ? 'long' : 'short', day: 'numeric'});
   }
   function isFresh(iso) {
@@ -5862,19 +5891,19 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
   var SOURCE_URL = 'https://www.city.komaki.aichi.jp/admin/shisei/shisei/2/index.html';
   var _l = window.KomakiLang();
   var T = {
-    open:   {ja:'募集中', en:'Open now', pt:'Aberta', vi:'Đang lấy ý kiến', tl:'Bukas ngayon', es:'Abierta', zh:'征集中', id:'Sedang dibuka', ko:'모집 중', ne:'खुला छ', tr:'Açık', my:'ကောက်ခံနေဆဲ'},
-    soon:   {ja:'これから', en:'Coming up', pt:'Em breve', vi:'Sắp tới', tl:'Paparating', es:'Próximamente', zh:'即将开始', id:'Segera', ko:'예정', ne:'आउँदै', tr:'Yakında', my:'လာမည်'},
-    closed: {ja:'終了', en:'Closed', pt:'Encerrada', vi:'Đã kết thúc', tl:'Sarado na', es:'Cerrada', zh:'已结束', id:'Selesai', ko:'종료', ne:'सकियो', tr:'Kapandı', my:'ပြီးဆုံး'},
-    result: {ja:'結果を公表', en:'Results published', pt:'Resultado publicado', vi:'Đã công bố kết quả', tl:'May resulta na', es:'Resultados publicados', zh:'已公布结果', id:'Hasil diumumkan', ko:'결과 공표', ne:'नतिजा सार्वजनिक', tr:'Sonuç açıklandı', my:'ရလဒ် ထုတ်ပြန်ပြီး'},
-    period: {ja:'募集期間', en:'Period', pt:'Período', vi:'Thời gian', tl:'Panahon', es:'Plazo', zh:'征集期间', id:'Periode', ko:'모집 기간', ne:'अवधि', tr:'Süre', my:'ကာလ'},
-    dept:   {ja:'担当', en:'Office', pt:'Setor', vi:'Bộ phận', tl:'Tanggapan', es:'Oficina', zh:'负责部门', id:'Bagian', ko:'담당', ne:'शाखा', tr:'Birim', my:'တာဝန်ခံ'},
-    east:   {ja:'東部', en:'East', pt:'Zona leste', vi:'Phía Đông', tl:'Silangan', es:'Zona este', zh:'东部', id:'Timur', ko:'동부', ne:'पूर्व', tr:'Doğu', my:'အရှေ့ပိုင်း'},
-    city:   {ja:'まちづくり', en:'Town planning', pt:'Cidade', vi:'Phát triển đô thị', tl:'Pagpaplano ng bayan', es:'Ciudad', zh:'城市建设', id:'Pembangunan kota', ko:'마을 만들기', ne:'सहर विकास', tr:'Şehir', my:'မြို့ပြ'},
-    edu:    {ja:'教育・子ども', en:'Education & children', pt:'Educação e crianças', vi:'Giáo dục & trẻ em', tl:'Edukasyon at bata', es:'Educación y niñez', zh:'教育・儿童', id:'Pendidikan & anak', ko:'교육・어린이', ne:'शिक्षा र बालबालिका', tr:'Eğitim ve çocuklar', my:'ပညာရေးနှင့် ကလေး'},
-    source: {ja:'出典', en:'Source', pt:'Fonte', vi:'Nguồn', tl:'Pinagkunan', es:'Fuente', zh:'来源', id:'Sumber', ko:'출처', ne:'स्रोत', tr:'Kaynak', my:'ရင်းမြစ်'},
-    srcname:{ja:'小牧市「パブリックコメント」', en:'Komaki City “Public Comments” (Japanese)', pt:'Prefeitura de Komaki “Public Comments” (em japonês)', vi:'Thành phố Komaki “Public Comments” (tiếng Nhật)', tl:'Lungsod ng Komaki “Public Comments” (Hapon)', es:'Municipio de Komaki “Public Comments” (en japonés)', zh:'小牧市“公众意见征集”（日文）', id:'Kota Komaki “Public Comments” (bahasa Jepang)', ko:'고마키시 「퍼블릭 코멘트」(일본어)', ne:'कोमाकी नगर “Public Comments” (जापानी)', tr:'Komaki Belediyesi “Public Comments” (Japonca)', my:'Komaki မြို့ “Public Comments” (ဂျပန်)'},
-    empty:  {ja:'いま、該当する意見募集は見つかっていません。', en:'No matching public comment periods at the moment.', pt:'No momento, não há consultas correspondentes.', vi:'Hiện chưa có đợt lấy ý kiến phù hợp.', tl:'Wala pang katugmang public comment sa ngayon.', es:'Por ahora no hay consultas que correspondan.', zh:'目前没有相关的意见征集。', id:'Saat ini belum ada konsultasi yang sesuai.', ko:'지금은 해당하는 의견 모집이 없습니다.', ne:'अहिले मिल्ने राय सङ्कलन छैन।', tr:'Şu anda uygun bir görüş toplama yok.', my:'ယခု ကိုက်ညီသော အကြံပြုချက် ကောက်ခံမှု မရှိပါ။'},
-    error:  {ja:'意見募集の一覧を取得できませんでした。', en:'Could not load the public comment list.', pt:'Não foi possível carregar a lista.', vi:'Không tải được danh sách.', tl:'Hindi ma-load ang listahan.', es:'No se pudo cargar la lista.', zh:'无法加载意见征集列表。', id:'Gagal memuat daftar.', ko:'의견 모집 목록을 가져오지 못했습니다.', ne:'सूची लोड गर्न सकिएन।', tr:'Liste yüklenemedi.', my:'စာရင်းကို မဖွင့်နိုင်ပါ။'}
+    open:   {ja:'募集中', en:'Open now', pt:'Aberta', vi:'Đang lấy ý kiến', tl:'Bukas ngayon', es:'Abierta', zh:'征集中', id:'Sedang dibuka', ko:'모집 중', ne:'खुला छ', tr:'Açık', my:'ကောက်ခံနေဆဲ', ur:'ابھی جاری', th:'เปิดรับอยู่'},
+    soon:   {ja:'これから', en:'Coming up', pt:'Em breve', vi:'Sắp tới', tl:'Paparating', es:'Próximamente', zh:'即将开始', id:'Segera', ko:'예정', ne:'आउँदै', tr:'Yakında', my:'လာမည်', ur:'آنے والی', th:'เร็ว ๆ นี้'},
+    closed: {ja:'終了', en:'Closed', pt:'Encerrada', vi:'Đã kết thúc', tl:'Sarado na', es:'Cerrada', zh:'已结束', id:'Selesai', ko:'종료', ne:'सकियो', tr:'Kapandı', my:'ပြီးဆုံး', ur:'بند', th:'ปิดรับแล้ว'},
+    result: {ja:'結果を公表', en:'Results published', pt:'Resultado publicado', vi:'Đã công bố kết quả', tl:'May resulta na', es:'Resultados publicados', zh:'已公布结果', id:'Hasil diumumkan', ko:'결과 공표', ne:'नतिजा सार्वजनिक', tr:'Sonuç açıklandı', my:'ရလဒ် ထုတ်ပြန်ပြီး', ur:'نتائج شائع', th:'ประกาศผลแล้ว'},
+    period: {ja:'募集期間', en:'Period', pt:'Período', vi:'Thời gian', tl:'Panahon', es:'Plazo', zh:'征集期间', id:'Periode', ko:'모집 기간', ne:'अवधि', tr:'Süre', my:'ကာလ', ur:'مدت', th:'ช่วงเวลา'},
+    dept:   {ja:'担当', en:'Office', pt:'Setor', vi:'Bộ phận', tl:'Tanggapan', es:'Oficina', zh:'负责部门', id:'Bagian', ko:'담당', ne:'शाखा', tr:'Birim', my:'တာဝန်ခံ', ur:'دفتر', th:'หน่วยงาน'},
+    east:   {ja:'東部', en:'East', pt:'Zona leste', vi:'Phía Đông', tl:'Silangan', es:'Zona este', zh:'东部', id:'Timur', ko:'동부', ne:'पूर्व', tr:'Doğu', my:'အရှေ့ပိုင်း', ur:'مشرق', th:'ตะวันออก'},
+    city:   {ja:'まちづくり', en:'Town planning', pt:'Cidade', vi:'Phát triển đô thị', tl:'Pagpaplano ng bayan', es:'Ciudad', zh:'城市建设', id:'Pembangunan kota', ko:'마을 만들기', ne:'सहर विकास', tr:'Şehir', my:'မြို့ပြ', ur:'شہری ترقی', th:'การพัฒนาเมือง'},
+    edu:    {ja:'教育・子ども', en:'Education & children', pt:'Educação e crianças', vi:'Giáo dục & trẻ em', tl:'Edukasyon at bata', es:'Educación y niñez', zh:'教育・儿童', id:'Pendidikan & anak', ko:'교육・어린이', ne:'शिक्षा र बालबालिका', tr:'Eğitim ve çocuklar', my:'ပညာရေးနှင့် ကလေး', ur:'تعلیم اور بچے', th:'การศึกษาและเด็ก'},
+    source: {ja:'出典', en:'Source', pt:'Fonte', vi:'Nguồn', tl:'Pinagkunan', es:'Fuente', zh:'来源', id:'Sumber', ko:'출처', ne:'स्रोत', tr:'Kaynak', my:'ရင်းမြစ်', ur:'ماخذ', th:'แหล่งที่มา'},
+    srcname:{ja:'小牧市「パブリックコメント」', en:'Komaki City “Public Comments” (Japanese)', pt:'Prefeitura de Komaki “Public Comments” (em japonês)', vi:'Thành phố Komaki “Public Comments” (tiếng Nhật)', tl:'Lungsod ng Komaki “Public Comments” (Hapon)', es:'Municipio de Komaki “Public Comments” (en japonés)', zh:'小牧市“公众意见征集”（日文）', id:'Kota Komaki “Public Comments” (bahasa Jepang)', ko:'고마키시 「퍼블릭 코멘트」(일본어)', ne:'कोमाकी नगर “Public Comments” (जापानी)', tr:'Komaki Belediyesi “Public Comments” (Japonca)', my:'Komaki မြို့ “Public Comments” (ဂျပန်)', ur:'کوماکی شہر “عوامی رائے” (جاپانی)', th:'เมืองโคมากิ “การรับฟังความคิดเห็นสาธารณะ” (ภาษาญี่ปุ่น)'},
+    empty:  {ja:'いま、該当する意見募集は見つかっていません。', en:'No matching public comment periods at the moment.', pt:'No momento, não há consultas correspondentes.', vi:'Hiện chưa có đợt lấy ý kiến phù hợp.', tl:'Wala pang katugmang public comment sa ngayon.', es:'Por ahora no hay consultas que correspondan.', zh:'目前没有相关的意见征集。', id:'Saat ini belum ada konsultasi yang sesuai.', ko:'지금은 해당하는 의견 모집이 없습니다.', ne:'अहिले मिल्ने राय सङ्कलन छैन।', tr:'Şu anda uygun bir görüş toplama yok.', my:'ယခု ကိုက်ညီသော အကြံပြုချက် ကောက်ခံမှု မရှိပါ။', ur:'اس وقت عوامی رائے کی کوئی متعلقہ مدت نہیں۔', th:'ขณะนี้ไม่มีการรับฟังความคิดเห็นที่เกี่ยวข้อง'},
+    error:  {ja:'意見募集の一覧を取得できませんでした。', en:'Could not load the public comment list.', pt:'Não foi possível carregar a lista.', vi:'Không tải được danh sách.', tl:'Hindi ma-load ang listahan.', es:'No se pudo cargar la lista.', zh:'无法加载意见征集列表。', id:'Gagal memuat daftar.', ko:'의견 모집 목록을 가져오지 못했습니다.', ne:'सूची लोड गर्न सकिएन।', tr:'Liste yüklenemedi.', my:'စာရင်းကို မဖွင့်နိုင်ပါ။', ur:'عوامی رائے کی فہرست لوڈ نہیں ہو سکی۔', th:'โหลดรายการรับฟังความคิดเห็นไม่สำเร็จ'}
   };
   function tt(k) { return T[k][_l] || T[k].en; }
   function esc(s) {
@@ -5885,7 +5914,7 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
   function fmtDate(iso) {
     var d = new Date(iso + 'T00:00:00');
     if (!/^\d{4}-\d{2}-\d{2}$/.test(iso || '') || isNaN(d)) return iso || '';
-    return d.toLocaleDateString(_l === 'ja' ? 'ja-JP' : (_l === 'es' ? 'es-419' : _l),
+    return d.toLocaleDateString(_l === 'ja' ? 'ja-JP' : (_l === 'es' ? 'es-419' : _l === 'th' ? 'th-TH-u-ca-gregory' : _l),
       {year: 'numeric', month: _l === 'ja' ? 'long' : 'short', day: 'numeric'});
   }
   function today() {
@@ -5943,25 +5972,25 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
   var MAX_ITEMS = 5, NEW_DAYS = 14;
   var _l = window.KomakiLang();
   var T = {
-    badge:  {ja:'市公式', en:'City official', pt:'Oficial da cidade', vi:'Chính quyền thành phố', tl:'Opisyal ng lungsod', es:'Oficial municipal', zh:'市官方', id:'Resmi kota', ko:'시 공식', ne:'नगर आधिकारिक', tr:'Belediye resmî', my:'မြို့တော် တရားဝင်'},
-    fresh:  {ja:'新着', en:'NEW', pt:'NOVO', vi:'MỚI', tl:'BAGO', es:'NUEVO', zh:'最新', id:'BARU', ko:'새 글', ne:'नयाँ', tr:'YENİ', my:'အသစ်'},
-    updated:{ja:'更新', en:'Updated', pt:'Atualizado', vi:'Cập nhật', tl:'Na-update', es:'Actualizado', zh:'更新', id:'Diperbarui', ko:'갱신', ne:'अद्यावधिक', tr:'Güncellendi', my:'အပ်ဒိတ်'},
-    source: {ja:'出典', en:'Source', pt:'Fonte', vi:'Nguồn', tl:'Pinagkunan', es:'Fuente', zh:'来源', id:'Sumber', ko:'출처', ne:'स्रोत', tr:'Kaynak', my:'ရင်းမြစ်'},
-    label:  {ja:'小牧市「学校再編」のページ', en:'Komaki City, school reorganization pages (Japanese)', pt:'Komaki: páginas da reorganização escolar (em japonês)', vi:'TP Komaki: trang tái tổ chức trường học (tiếng Nhật)', tl:'Komaki: mga pahina ng pagsasaayos ng paaralan (Japanese)', es:'Komaki: páginas de la reorganización escolar (en japonés)', zh:'小牧市“学校重组”页面（日文）', id:'Kota Komaki: halaman penataan ulang sekolah (bahasa Jepang)', ko:'고마키시 「학교 재편」 페이지(일본어)', ne:'कोमाकी नगर: विद्यालय पुनर्गठनका पृष्ठ (जापानी)', tr:'Komaki: okul yeniden yapılandırma sayfaları (Japonca)', my:'Komaki မြို့ ကျောင်းပြန်လည်ဖွဲ့စည်းရေး စာမျက်နှာများ (ဂျပန်)'},
-    empty:  {ja:'いま、一覧に出せる掲載はありません。', en:'Nothing to list at the moment.', pt:'Nada a listar no momento.', vi:'Hiện chưa có mục nào.', tl:'Wala pang maililista sa ngayon.', es:'Por ahora no hay nada que mostrar.', zh:'目前没有可列出的内容。', id:'Saat ini belum ada yang dapat ditampilkan.', ko:'지금은 표시할 게시물이 없습니다.', ne:'अहिले देखाउन मिल्ने केही छैन।', tr:'Şu anda listelenecek bir şey yok.', my:'ယခု ပြစရာ မရှိသေးပါ။'},
-    error:  {ja:'一覧を取得できませんでした。', en:'Could not load the list.', pt:'Não foi possível carregar.', vi:'Không tải được danh sách.', tl:'Hindi ma-load ang listahan.', es:'No se pudo cargar.', zh:'无法加载列表。', id:'Gagal memuat.', ko:'목록을 가져오지 못했습니다.', ne:'सूची लोड गर्न सकिएन।', tr:'Yüklenemedi.', my:'မဖွင့်နိုင်ပါ။'}
+    badge:  {ja:'市公式', en:'City official', pt:'Oficial da cidade', vi:'Chính quyền thành phố', tl:'Opisyal ng lungsod', es:'Oficial municipal', zh:'市官方', id:'Resmi kota', ko:'시 공식', ne:'नगर आधिकारिक', tr:'Belediye resmî', my:'မြို့တော် တရားဝင်', ur:'شہر کی سرکاری', th:'ทางการของเมือง'},
+    fresh:  {ja:'新着', en:'NEW', pt:'NOVO', vi:'MỚI', tl:'BAGO', es:'NUEVO', zh:'最新', id:'BARU', ko:'새 글', ne:'नयाँ', tr:'YENİ', my:'အသစ်', ur:'نیا', th:'ใหม่'},
+    updated:{ja:'更新', en:'Updated', pt:'Atualizado', vi:'Cập nhật', tl:'Na-update', es:'Actualizado', zh:'更新', id:'Diperbarui', ko:'갱신', ne:'अद्यावधिक', tr:'Güncellendi', my:'အပ်ဒိတ်', ur:'تازہ کاری', th:'อัปเดต'},
+    source: {ja:'出典', en:'Source', pt:'Fonte', vi:'Nguồn', tl:'Pinagkunan', es:'Fuente', zh:'来源', id:'Sumber', ko:'출처', ne:'स्रोत', tr:'Kaynak', my:'ရင်းမြစ်', ur:'ماخذ', th:'แหล่งที่มา'},
+    label:  {ja:'小牧市「学校再編」のページ', en:'Komaki City, school reorganization pages (Japanese)', pt:'Komaki: páginas da reorganização escolar (em japonês)', vi:'TP Komaki: trang tái tổ chức trường học (tiếng Nhật)', tl:'Komaki: mga pahina ng pagsasaayos ng paaralan (Japanese)', es:'Komaki: páginas de la reorganización escolar (en japonés)', zh:'小牧市“学校重组”页面（日文）', id:'Kota Komaki: halaman penataan ulang sekolah (bahasa Jepang)', ko:'고마키시 「학교 재편」 페이지(일본어)', ne:'कोमाकी नगर: विद्यालय पुनर्गठनका पृष्ठ (जापानी)', tr:'Komaki: okul yeniden yapılandırma sayfaları (Japonca)', my:'Komaki မြို့ ကျောင်းပြန်လည်ဖွဲ့စည်းရေး စာမျက်နှာများ (ဂျပန်)', ur:'کوماکی شہر، اسکولوں کی تنظیمِ نو کے صفحات (جاپانی)', th:'เมืองโคมากิ หน้าการปรับโครงสร้างโรงเรียน (ภาษาญี่ปุ่น)'},
+    empty:  {ja:'いま、一覧に出せる掲載はありません。', en:'Nothing to list at the moment.', pt:'Nada a listar no momento.', vi:'Hiện chưa có mục nào.', tl:'Wala pang maililista sa ngayon.', es:'Por ahora no hay nada que mostrar.', zh:'目前没有可列出的内容。', id:'Saat ini belum ada yang dapat ditampilkan.', ko:'지금은 표시할 게시물이 없습니다.', ne:'अहिले देखाउन मिल्ने केही छैन।', tr:'Şu anda listelenecek bir şey yok.', my:'ယခု ပြစရာ မရှိသေးပါ။', ur:'اس وقت درج کرنے کو کچھ نہیں۔', th:'ขณะนี้ยังไม่มีรายการ'},
+    error:  {ja:'一覧を取得できませんでした。', en:'Could not load the list.', pt:'Não foi possível carregar.', vi:'Không tải được danh sách.', tl:'Hindi ma-load ang listahan.', es:'No se pudo cargar.', zh:'无法加载列表。', id:'Gagal memuat.', ko:'목록을 가져오지 못했습니다.', ne:'सूची लोड गर्न सकिएन।', tr:'Yüklenemedi.', my:'မဖွင့်နိုင်ပါ။', ur:'فہرست لوڈ نہیں ہو سکی۔', th:'โหลดรายการไม่สำเร็จ'}
   };
   var DIST = {
-    kitazato:  {ja:'北里地区', en:'Kitazato district', pt:'Distrito de Kitazato', vi:'Khu Kitazato', tl:'Distrito ng Kitazato', es:'Distrito de Kitazato', zh:'北里地区', id:'Distrik Kitazato', ko:'기타자토 지구', ne:'कितासातो क्षेत्र', tr:'Kitazato bölgesi', my:'Kitazato ဒေသ'},
-    habashita: {ja:'巾下地区', en:'Habashita (巾下) district', pt:'Distrito de Habashita (巾下)', vi:'Khu Habashita (巾下)', tl:'Distrito ng Habashita (巾下)', es:'Distrito de Habashita (巾下)', zh:'巾下地区', id:'Distrik Habashita (巾下)', ko:'하바시타(巾下) 지구', ne:'हाबाशिता (巾下) क्षेत्र', tr:'Habashita (巾下) bölgesi', my:'Habashita (巾下) ဒေသ'},
-    other:     {ja:'その他の地区', en:'Other districts', pt:'Outros distritos', vi:'Khu khác', tl:'Ibang distrito', es:'Otros distritos', zh:'其他地区', id:'Distrik lain', ko:'기타 지구', ne:'अन्य क्षेत्र', tr:'Diğer bölgeler', my:'အခြားဒေသ'}
+    kitazato:  {ja:'北里地区', en:'Kitazato district', pt:'Distrito de Kitazato', vi:'Khu Kitazato', tl:'Distrito ng Kitazato', es:'Distrito de Kitazato', zh:'北里地区', id:'Distrik Kitazato', ko:'기타자토 지구', ne:'कितासातो क्षेत्र', tr:'Kitazato bölgesi', my:'Kitazato ဒေသ', ur:'کیتازاتو علاقہ', th:'เขตคิตาซาโตะ'},
+    habashita: {ja:'巾下地区', en:'Habashita (巾下) district', pt:'Distrito de Habashita (巾下)', vi:'Khu Habashita (巾下)', tl:'Distrito ng Habashita (巾下)', es:'Distrito de Habashita (巾下)', zh:'巾下地区', id:'Distrik Habashita (巾下)', ko:'하바시타(巾下) 지구', ne:'हाबाशिता (巾下) क्षेत्र', tr:'Habashita (巾下) bölgesi', my:'Habashita (巾下) ဒေသ', ur:'ہاباشیتا (巾下) علاقہ', th:'เขตฮาบาชิตะ (巾下)'},
+    other:     {ja:'その他の地区', en:'Other districts', pt:'Outros distritos', vi:'Khu khác', tl:'Ibang distrito', es:'Otros distritos', zh:'其他地区', id:'Distrik lain', ko:'기타 지구', ne:'अन्य क्षेत्र', tr:'Diğer bölgeler', my:'အခြားဒေသ', ur:'دیگر علاقے', th:'เขตอื่น ๆ'}
   };
   function pick(d) { return d[_l] || d.en || d.ja; }
   function esc(x) { return String(x == null ? '' : x).replace(/[&<>"]/g, function (c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
   function fmtDate(iso) {
     var d = new Date(iso + 'T00:00:00');
     if (!/^\d{4}-\d{2}-\d{2}$/.test(iso || '') || isNaN(d)) return '';
-    return d.toLocaleDateString(_l === 'ja' ? 'ja-JP' : (_l === 'es' ? 'es-419' : _l), {year: 'numeric', month: _l === 'ja' ? 'long' : 'short', day: 'numeric'});
+    return d.toLocaleDateString(_l === 'ja' ? 'ja-JP' : (_l === 'es' ? 'es-419' : _l === 'th' ? 'th-TH-u-ca-gregory' : _l), {year: 'numeric', month: _l === 'ja' ? 'long' : 'short', day: 'numeric'});
   }
   function isFresh(iso) { var d = new Date(iso + 'T00:00:00'); return !isNaN(d) && (Date.now() - d.getTime()) / 864e5 <= NEW_DAYS; }
   function row(it) {
@@ -6026,19 +6055,19 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
 
   var _l = window.KomakiLang();
   var T = {
-    badge:  {ja:'春日井市公式', en:'Kasugai City official', pt:'Oficial de Kasugai', vi:'TP Kasugai chính thức', tl:'Opisyal ng Kasugai', es:'Oficial de Kasugai', zh:'春日井市官方', id:'Resmi Kota Kasugai', ko:'가스가이시 공식', ne:'कासुगाइ नगर आधिकारिक', tr:'Kasugai resmî', my:'Kasugai မြို့ တရားဝင်'},
-    fresh:  {ja:'新着', en:'NEW', pt:'NOVO', vi:'MỚI', tl:'BAGO', es:'NUEVO', zh:'最新', id:'BARU', ko:'새 글', ne:'नयाँ', tr:'YENİ', my:'အသစ်'},
-    updated:{ja:'更新', en:'Updated', pt:'Atualizado', vi:'Cập nhật', tl:'Na-update', es:'Actualizado', zh:'更新', id:'Diperbarui', ko:'갱신', ne:'अद्यावधिक', tr:'Güncellendi', my:'အပ်ဒိတ်'},
-    source: {ja:'出典', en:'Source', pt:'Fonte', vi:'Nguồn', tl:'Pinagkunan', es:'Fuente', zh:'来源', id:'Sumber', ko:'출처', ne:'स्रोत', tr:'Kaynak', my:'ရင်းမြစ်'},
-    label:  {ja:'春日井市「小中学校の適正規模等について」', en:'Kasugai City, “Appropriate size of elementary and junior high schools” (Japanese)', pt:'Kasugai: “Porte adequado das escolas” (em japonês)', vi:'TP Kasugai: “Quy mô phù hợp của trường tiểu học và THCS” (tiếng Nhật)', tl:'Kasugai: “Angkop na laki ng mga paaralan” (Japanese)', es:'Kasugai: “Tamaño adecuado de las escuelas” (en japonés)', zh:'春日井市“关于中小学的适当规模等”（日文）', id:'Kota Kasugai: “Ukuran sekolah yang sesuai” (bahasa Jepang)', ko:'가스가이시 「초중학교의 적정 규모 등에 대하여」(일본어)', ne:'कासुगाइ नगर: “प्राथमिक र निम्न माध्यमिक विद्यालयको उपयुक्त आकार” (जापानी)', tr:'Kasugai: “Okulların uygun büyüklüğü” (Japonca)', my:'Kasugai မြို့ “ကျောင်းများ၏ သင့်တော်သော အရွယ်အစား” (ဂျပန်)'},
-    empty:  {ja:'いま、一覧に出せる掲載はありません。', en:'Nothing to list at the moment.', pt:'Nada a listar no momento.', vi:'Hiện chưa có mục nào.', tl:'Wala pang maililista sa ngayon.', es:'Por ahora no hay nada que mostrar.', zh:'目前没有可列出的内容。', id:'Saat ini belum ada yang dapat ditampilkan.', ko:'지금은 표시할 게시물이 없습니다.', ne:'अहिले देखाउन मिल्ने केही छैन।', tr:'Şu anda listelenecek bir şey yok.', my:'ယခု ပြစရာ မရှိသေးပါ။'},
-    error:  {ja:'春日井市の掲載を取得できませんでした。', en:'Could not load the Kasugai City list.', pt:'Não foi possível carregar.', vi:'Không tải được danh sách.', tl:'Hindi ma-load ang listahan.', es:'No se pudo cargar.', zh:'无法加载春日井市的内容。', id:'Gagal memuat.', ko:'가스가이시 게시물을 가져오지 못했습니다.', ne:'कासुगाइ नगरको सूची लोड गर्न सकिएन।', tr:'Yüklenemedi.', my:'မဖွင့်နိုင်ပါ။'}
+    badge:  {ja:'春日井市公式', en:'Kasugai City official', pt:'Oficial de Kasugai', vi:'TP Kasugai chính thức', tl:'Opisyal ng Kasugai', es:'Oficial de Kasugai', zh:'春日井市官方', id:'Resmi Kota Kasugai', ko:'가스가이시 공식', ne:'कासुगाइ नगर आधिकारिक', tr:'Kasugai resmî', my:'Kasugai မြို့ တရားဝင်', ur:'کاسوگائی شہر کی سرکاری', th:'ทางการของเมืองคาสึงาอิ'},
+    fresh:  {ja:'新着', en:'NEW', pt:'NOVO', vi:'MỚI', tl:'BAGO', es:'NUEVO', zh:'最新', id:'BARU', ko:'새 글', ne:'नयाँ', tr:'YENİ', my:'အသစ်', ur:'نیا', th:'ใหม่'},
+    updated:{ja:'更新', en:'Updated', pt:'Atualizado', vi:'Cập nhật', tl:'Na-update', es:'Actualizado', zh:'更新', id:'Diperbarui', ko:'갱신', ne:'अद्यावधिक', tr:'Güncellendi', my:'အပ်ဒိတ်', ur:'تازہ کاری', th:'อัปเดต'},
+    source: {ja:'出典', en:'Source', pt:'Fonte', vi:'Nguồn', tl:'Pinagkunan', es:'Fuente', zh:'来源', id:'Sumber', ko:'출처', ne:'स्रोत', tr:'Kaynak', my:'ရင်းမြစ်', ur:'ماخذ', th:'แหล่งที่มา'},
+    label:  {ja:'春日井市「小中学校の適正規模等について」', en:'Kasugai City, “Appropriate size of elementary and junior high schools” (Japanese)', pt:'Kasugai: “Porte adequado das escolas” (em japonês)', vi:'TP Kasugai: “Quy mô phù hợp của trường tiểu học và THCS” (tiếng Nhật)', tl:'Kasugai: “Angkop na laki ng mga paaralan” (Japanese)', es:'Kasugai: “Tamaño adecuado de las escuelas” (en japonés)', zh:'春日井市“关于中小学的适当规模等”（日文）', id:'Kota Kasugai: “Ukuran sekolah yang sesuai” (bahasa Jepang)', ko:'가스가이시 「초중학교의 적정 규모 등에 대하여」(일본어)', ne:'कासुगाइ नगर: “प्राथमिक र निम्न माध्यमिक विद्यालयको उपयुक्त आकार” (जापानी)', tr:'Kasugai: “Okulların uygun büyüklüğü” (Japonca)', my:'Kasugai မြို့ “ကျောင်းများ၏ သင့်တော်သော အရွယ်အစား” (ဂျပန်)', ur:'کاسوگائی شہر، “پرائمری اور مڈل اسکولوں کا مناسب حجم” (جاپانی)', th:'เมืองคาสึงาอิ “ขนาดที่เหมาะสมของโรงเรียนประถมและมัธยมต้น” (ภาษาญี่ปุ่น)'},
+    empty:  {ja:'いま、一覧に出せる掲載はありません。', en:'Nothing to list at the moment.', pt:'Nada a listar no momento.', vi:'Hiện chưa có mục nào.', tl:'Wala pang maililista sa ngayon.', es:'Por ahora no hay nada que mostrar.', zh:'目前没有可列出的内容。', id:'Saat ini belum ada yang dapat ditampilkan.', ko:'지금은 표시할 게시물이 없습니다.', ne:'अहिले देखाउन मिल्ने केही छैन।', tr:'Şu anda listelenecek bir şey yok.', my:'ယခု ပြစရာ မရှိသေးပါ။', ur:'اس وقت درج کرنے کو کچھ نہیں۔', th:'ขณะนี้ยังไม่มีรายการ'},
+    error:  {ja:'春日井市の掲載を取得できませんでした。', en:'Could not load the Kasugai City list.', pt:'Não foi possível carregar.', vi:'Không tải được danh sách.', tl:'Hindi ma-load ang listahan.', es:'No se pudo cargar.', zh:'无法加载春日井市的内容。', id:'Gagal memuat.', ko:'가스가이시 게시물을 가져오지 못했습니다.', ne:'कासुगाइ नगरको सूची लोड गर्न सकिएन।', tr:'Yüklenemedi.', my:'မဖွင့်နိုင်ပါ။', ur:'کاسوگائی شہر کی فہرست لوڈ نہیں ہو سکی۔', th:'โหลดรายการของเมืองคาสึงาอิไม่สำเร็จ'}
   };
   var AREA = {
-    sakashita: {ja:'坂下中学校区', en:'Sakashita JHS district', pt:'Distrito da EF Sakashita', vi:'Khu THCS Sakashita', tl:'Distrito ng Sakashita JHS', es:'Distrito de la secundaria Sakashita', zh:'坂下中学学区', id:'Wilayah SMP Sakashita', ko:'사카시타 중학교구', ne:'साकाशिता निम्न माध्यमिक क्षेत्र', tr:'Sakashita ortaokul bölgesi', my:'Sakashita အလယ်တန်း ဒေသ'},
-    kozoji:    {ja:'高蔵寺ニュータウン地区', en:'Kozoji New Town area', pt:'Área de Kozoji New Town', vi:'Khu Kozoji New Town', tl:'Lugar ng Kozoji New Town', es:'Zona de Kozoji New Town', zh:'高藏寺新城地区', id:'Kawasan Kozoji New Town', ko:'고조지 뉴타운 지구', ne:'कोजोजी न्यु टाउन क्षेत्र', tr:'Kozoji New Town bölgesi', my:'Kozoji New Town ဒေသ'},
-    both:      {ja:'両地区', en:'Both areas', pt:'Ambas as áreas', vi:'Cả hai khu', tl:'Parehong lugar', es:'Ambas zonas', zh:'两个地区', id:'Kedua kawasan', ko:'두 지구', ne:'दुवै क्षेत्र', tr:'Her iki bölge', my:'ဒေသ နှစ်ခုလုံး'},
-    general:   {ja:'市全体', en:'Citywide', pt:'Toda a cidade', vi:'Toàn thành phố', tl:'Buong lungsod', es:'Todo el municipio', zh:'全市', id:'Seluruh kota', ko:'시 전체', ne:'नगरभर', tr:'Şehir geneli', my:'မြို့တစ်ခုလုံး'}
+    sakashita: {ja:'坂下中学校区', en:'Sakashita JHS district', pt:'Distrito da EF Sakashita', vi:'Khu THCS Sakashita', tl:'Distrito ng Sakashita JHS', es:'Distrito de la secundaria Sakashita', zh:'坂下中学学区', id:'Wilayah SMP Sakashita', ko:'사카시타 중학교구', ne:'साकाशिता निम्न माध्यमिक क्षेत्र', tr:'Sakashita ortaokul bölgesi', my:'Sakashita အလယ်တန်း ဒေသ', ur:'ساکاشیتا مڈل اسکول کا حلقہ', th:'เขตโรงเรียนมัธยมต้นซากาชิตะ'},
+    kozoji:    {ja:'高蔵寺ニュータウン地区', en:'Kozoji New Town area', pt:'Área de Kozoji New Town', vi:'Khu Kozoji New Town', tl:'Lugar ng Kozoji New Town', es:'Zona de Kozoji New Town', zh:'高藏寺新城地区', id:'Kawasan Kozoji New Town', ko:'고조지 뉴타운 지구', ne:'कोजोजी न्यु टाउन क्षेत्र', tr:'Kozoji New Town bölgesi', my:'Kozoji New Town ဒေသ', ur:'کوزوجی نیو ٹاؤن کا علاقہ', th:'พื้นที่โคโซจินิวทาวน์'},
+    both:      {ja:'両地区', en:'Both areas', pt:'Ambas as áreas', vi:'Cả hai khu', tl:'Parehong lugar', es:'Ambas zonas', zh:'两个地区', id:'Kedua kawasan', ko:'두 지구', ne:'दुवै क्षेत्र', tr:'Her iki bölge', my:'ဒေသ နှစ်ခုလုံး', ur:'دونوں علاقے', th:'ทั้งสองพื้นที่'},
+    general:   {ja:'市全体', en:'Citywide', pt:'Toda a cidade', vi:'Toàn thành phố', tl:'Buong lungsod', es:'Todo el municipio', zh:'全市', id:'Seluruh kota', ko:'시 전체', ne:'नगरभर', tr:'Şehir geneli', my:'မြို့တစ်ခုလုံး', ur:'پورا شہر', th:'ทั้งเมือง'}
   };
   function pick(d) { return d[_l] || d.en || d.ja; }
   function esc(s) {
@@ -6049,7 +6078,7 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
   function fmtDate(iso) {
     var d = new Date(iso + 'T00:00:00');
     if (!/^\d{4}-\d{2}-\d{2}$/.test(iso || '') || isNaN(d)) return '';
-    return d.toLocaleDateString(_l === 'ja' ? 'ja-JP' : (_l === 'es' ? 'es-419' : _l),
+    return d.toLocaleDateString(_l === 'ja' ? 'ja-JP' : (_l === 'es' ? 'es-419' : _l === 'th' ? 'th-TH-u-ca-gregory' : _l),
       {year: 'numeric', month: _l === 'ja' ? 'long' : 'short', day: 'numeric'});
   }
   function isFresh(iso) {
@@ -6106,17 +6135,17 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
   var STALE_MS = 36 * 3600 * 1000;
   var _fl = window.KomakiLang();
   var _ft = {
-    city:    {ja:'市の公式ページ', en:'city’s official pages', pt:'páginas oficiais da prefeitura', vi:'trang chính thức của thành phố', tl:'opisyal na mga pahina ng lungsod', es:'páginas oficiales de la ciudad', zh:'市政府官方网页', id:'halaman resmi kota', ko:'시 공식 페이지', ne:'नगरका आधिकारिक पृष्ठहरू', tr:'belediyenin resmî sayfaları', my:'မြို့တော် တရားဝင် စာမျက်နှာများ'},
-    kasugai: {ja:'春日井市の公式ページ', en:'Kasugai City’s official pages', pt:'páginas oficiais de Kasugai', vi:'trang chính thức của TP Kasugai', tl:'opisyal na mga pahina ng Kasugai', es:'páginas oficiales de Kasugai', zh:'春日井市官方网页', id:'halaman resmi Kota Kasugai', ko:'가스가이시 공식 페이지', ne:'कासुगाइ नगरका आधिकारिक पृष्ठहरू', tr:'Kasugai belediyesinin resmî sayfaları', my:'Kasugai မြို့ တရားဝင် စာမျက်နှာများ'},
-    schools: {ja:'各校のホームページ', en:'school websites', pt:'sites das escolas', vi:'trang web của các trường', tl:'website ng mga paaralan', es:'sitios web de las escuelas', zh:'各校网站', id:'situs web sekolah', ko:'각 학교 홈페이지', ne:'विद्यालयका वेबसाइटहरू', tr:'okul web siteleri', my:'ကျောင်းဝဘ်ဆိုက်များ'},
-    ok:      {ja:'{src}を最後に確かめた日時：{t}', en:'Last checked ({src}): {t}', pt:'Última verificação ({src}): {t}', vi:'Kiểm tra lần cuối ({src}): {t}', tl:'Huling sinuri ({src}): {t}', es:'Última verificación ({src}): {t}', zh:'最后确认时间（{src}）：{t}', id:'Terakhir diperiksa ({src}): {t}', ko:'마지막 확인({src}): {t}', ne:'अन्तिम जाँच ({src}): {t}', tr:'Son kontrol ({src}): {t}', my:'နောက်ဆုံး စစ်ဆေးချိန် ({src}): {t}'},
-    fail:    {ja:'{t1}に{src}を確かめに行きましたが、取得できませんでした。この一覧は{t2}に確かめた時点の内容です。', en:'The check at {t1} failed ({src}). This list is as of {t2}.', pt:'A verificação de {t1} falhou ({src}). Esta lista corresponde a {t2}.', vi:'Lần kiểm tra lúc {t1} không thành công ({src}). Danh sách này là nội dung tại {t2}.', tl:'Hindi nagtagumpay ang pagsuri noong {t1} ({src}). Ang listahang ito ay mula sa {t2}.', es:'La verificación de {t1} falló ({src}). Esta lista corresponde a {t2}.', zh:'{t1}的确认未能获取内容（{src}）。此列表为{t2}确认时的内容。', id:'Pemeriksaan pada {t1} gagal ({src}). Daftar ini sesuai keadaan {t2}.', ko:'{t1} 확인에 실패했습니다({src}). 이 목록은 {t2} 기준입니다.', ne:'{t1} को जाँच असफल भयो ({src})। यो सूची {t2} को अवस्थाअनुसार हो।', tr:'{t1} tarihindeki kontrol başarısız oldu ({src}). Bu liste {t2} itibarıyladır.', my:'{t1} တွင် စစ်ဆေးမှု မအောင်မြင်ပါ ({src})။ ဤစာရင်းသည် {t2} အချိန်က အကြောင်းအရာ ဖြစ်သည်။'},
+    city:    {ja:'市の公式ページ', en:'city’s official pages', pt:'páginas oficiais da prefeitura', vi:'trang chính thức của thành phố', tl:'opisyal na mga pahina ng lungsod', es:'páginas oficiales de la ciudad', zh:'市政府官方网页', id:'halaman resmi kota', ko:'시 공식 페이지', ne:'नगरका आधिकारिक पृष्ठहरू', tr:'belediyenin resmî sayfaları', my:'မြို့တော် တရားဝင် စာမျက်နှာများ', ur:'شہر کے سرکاری صفحات', th:'หน้าทางการของเมือง'},
+    kasugai: {ja:'春日井市の公式ページ', en:'Kasugai City’s official pages', pt:'páginas oficiais de Kasugai', vi:'trang chính thức của TP Kasugai', tl:'opisyal na mga pahina ng Kasugai', es:'páginas oficiales de Kasugai', zh:'春日井市官方网页', id:'halaman resmi Kota Kasugai', ko:'가스가이시 공식 페이지', ne:'कासुगाइ नगरका आधिकारिक पृष्ठहरू', tr:'Kasugai belediyesinin resmî sayfaları', my:'Kasugai မြို့ တရားဝင် စာမျက်နှာများ', ur:'کاسوگائی شہر کے سرکاری صفحات', th:'หน้าทางการของเมืองคาสึงาอิ'},
+    schools: {ja:'各校のホームページ', en:'school websites', pt:'sites das escolas', vi:'trang web của các trường', tl:'website ng mga paaralan', es:'sitios web de las escuelas', zh:'各校网站', id:'situs web sekolah', ko:'각 학교 홈페이지', ne:'विद्यालयका वेबसाइटहरू', tr:'okul web siteleri', my:'ကျောင်းဝဘ်ဆိုက်များ', ur:'اسکولوں کی ویب سائٹس', th:'เว็บไซต์โรงเรียน'},
+    ok:      {ja:'{src}を最後に確かめた日時：{t}', en:'Last checked ({src}): {t}', pt:'Última verificação ({src}): {t}', vi:'Kiểm tra lần cuối ({src}): {t}', tl:'Huling sinuri ({src}): {t}', es:'Última verificación ({src}): {t}', zh:'最后确认时间（{src}）：{t}', id:'Terakhir diperiksa ({src}): {t}', ko:'마지막 확인({src}): {t}', ne:'अन्तिम जाँच ({src}): {t}', tr:'Son kontrol ({src}): {t}', my:'နောက်ဆုံး စစ်ဆေးချိန် ({src}): {t}', ur:'آخری جانچ ({src}): {t}', th:'ตรวจสอบล่าสุด ({src}): {t}'},
+    fail:    {ja:'{t1}に{src}を確かめに行きましたが、取得できませんでした。この一覧は{t2}に確かめた時点の内容です。', en:'The check at {t1} failed ({src}). This list is as of {t2}.', pt:'A verificação de {t1} falhou ({src}). Esta lista corresponde a {t2}.', vi:'Lần kiểm tra lúc {t1} không thành công ({src}). Danh sách này là nội dung tại {t2}.', tl:'Hindi nagtagumpay ang pagsuri noong {t1} ({src}). Ang listahang ito ay mula sa {t2}.', es:'La verificación de {t1} falló ({src}). Esta lista corresponde a {t2}.', zh:'{t1}的确认未能获取内容（{src}）。此列表为{t2}确认时的内容。', id:'Pemeriksaan pada {t1} gagal ({src}). Daftar ini sesuai keadaan {t2}.', ko:'{t1} 확인에 실패했습니다({src}). 이 목록은 {t2} 기준입니다.', ne:'{t1} को जाँच असफल भयो ({src})। यो सूची {t2} को अवस्थाअनुसार हो।', tr:'{t1} tarihindeki kontrol başarısız oldu ({src}). Bu liste {t2} itibarıyladır.', my:'{t1} တွင် စစ်ဆေးမှု မအောင်မြင်ပါ ({src})။ ဤစာရင်းသည် {t2} အချိန်က အကြောင်းအရာ ဖြစ်သည်။', ur:'{t1} کی جانچ ناکام رہی ({src})۔ یہ فہرست {t2} کے مطابق ہے۔', th:'การตรวจสอบเมื่อ {t1} ล้มเหลว ({src}) รายการนี้เป็นข้อมูล ณ {t2}'},
     // 一度も取得できていない取得元（last_ok_at が無い）。以前は「最後に確かめた日時」と成功の文を出していた
-    failnone:{ja:'{t}に{src}を確かめに行きましたが、取得できませんでした。', en:'The check at {t} failed ({src}).', pt:'A verificação de {t} falhou ({src}).', vi:'Lần kiểm tra lúc {t} không thành công ({src}).', tl:'Hindi nagtagumpay ang pagsuri noong {t} ({src}).', es:'La verificación de {t} falló ({src}).', zh:'{t}的确认未能获取内容（{src}）。', id:'Pemeriksaan pada {t} gagal ({src}).', ko:'{t} 확인에 실패했습니다({src}).', ne:'{t} को जाँच असफल भयो ({src})।', tr:'{t} tarihindeki kontrol başarısız oldu ({src}).', my:'{t} တွင် စစ်ဆေးမှု မအောင်မြင်ပါ ({src})။'},
-    stale:   {ja:'{src}を{t}から確かめられていません。この一覧はその時点の内容です。', en:'Not checked since {t} ({src}). This list is as of then.', pt:'Sem verificação desde {t} ({src}). Esta lista corresponde àquele momento.', vi:'Chưa kiểm tra từ {t} ({src}). Danh sách này là nội dung tại thời điểm đó.', tl:'Hindi pa nasusuri mula {t} ({src}). Ang listahang ito ay mula sa panahong iyon.', es:'Sin verificar desde {t} ({src}). Esta lista corresponde a ese momento.', zh:'自{t}起未能确认（{src}）。此列表为当时的内容。', id:'Belum diperiksa sejak {t} ({src}). Daftar ini sesuai keadaan saat itu.', ko:'{t} 이후 확인하지 못했습니다({src}). 이 목록은 그 시점 기준입니다.', ne:'{t} देखि जाँच हुन सकेको छैन ({src})। यो सूची त्यस बेलाको अवस्थाअनुसार हो।', tr:'{t} tarihinden beri kontrol edilemedi ({src}). Bu liste o tarih itibarıyladır.', my:'{t} ကတည်းက မစစ်ဆေးနိုင်ပါ ({src})။ ဤစာရင်းသည် ထိုအချိန်က အကြောင်းအရာ ဖြစ်သည်။'}
+    failnone:{ja:'{t}に{src}を確かめに行きましたが、取得できませんでした。', en:'The check at {t} failed ({src}).', pt:'A verificação de {t} falhou ({src}).', vi:'Lần kiểm tra lúc {t} không thành công ({src}).', tl:'Hindi nagtagumpay ang pagsuri noong {t} ({src}).', es:'La verificación de {t} falló ({src}).', zh:'{t}的确认未能获取内容（{src}）。', id:'Pemeriksaan pada {t} gagal ({src}).', ko:'{t} 확인에 실패했습니다({src}).', ne:'{t} को जाँच असफल भयो ({src})।', tr:'{t} tarihindeki kontrol başarısız oldu ({src}).', my:'{t} တွင် စစ်ဆေးမှု မအောင်မြင်ပါ ({src})။', ur:'{t} کی جانچ ناکام رہی ({src})۔', th:'การตรวจสอบเมื่อ {t} ล้มเหลว ({src})'},
+    stale:   {ja:'{src}を{t}から確かめられていません。この一覧はその時点の内容です。', en:'Not checked since {t} ({src}). This list is as of then.', pt:'Sem verificação desde {t} ({src}). Esta lista corresponde àquele momento.', vi:'Chưa kiểm tra từ {t} ({src}). Danh sách này là nội dung tại thời điểm đó.', tl:'Hindi pa nasusuri mula {t} ({src}). Ang listahang ito ay mula sa panahong iyon.', es:'Sin verificar desde {t} ({src}). Esta lista corresponde a ese momento.', zh:'自{t}起未能确认（{src}）。此列表为当时的内容。', id:'Belum diperiksa sejak {t} ({src}). Daftar ini sesuai keadaan saat itu.', ko:'{t} 이후 확인하지 못했습니다({src}). 이 목록은 그 시점 기준입니다.', ne:'{t} देखि जाँच हुन सकेको छैन ({src})। यो सूची त्यस बेलाको अवस्थाअनुसार हो।', tr:'{t} tarihinden beri kontrol edilemedi ({src}). Bu liste o tarih itibarıyladır.', my:'{t} ကတည်းက မစစ်ဆေးနိုင်ပါ ({src})။ ဤစာရင်းသည် ထိုအချိန်က အကြောင်းအရာ ဖြစ်သည်။', ur:'{t} کے بعد سے جانچ نہیں ہوئی ({src})۔ یہ فہرست اسی وقت کے مطابق ہے۔', th:'ไม่ได้ตรวจสอบตั้งแต่ {t} ({src}) รายการนี้เป็นข้อมูล ณ เวลานั้น'}
   };
   function ft(k) { return _ft[k][_fl] || _ft[k].en; }
-  var LOCALE = {es: 'es-419', tl: 'fil'};
+  var LOCALE = {es: 'es-419', tl: 'fil', th: 'th-TH-u-ca-gregory'};
 
   // 日時は日本時間で出す（市・学校のページも日本時間で動くため）。日本語以外は (JST) を添える。
   function when(iso) {
@@ -6196,7 +6225,7 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
   var lang = window.KomakiLang();
   var VOICE_LANGS = {ja: ['ja'], en: ['en'], pt: ['pt-br', 'pt'], vi: ['vi'], tl: ['fil', 'tl'],
                      es: ['es'], zh: ['zh-cn', 'cmn-hans-cn', 'zh-hans', 'zh'], id: ['id', 'in'],
-                     ko: ['ko'], ne: ['ne'], tr: ['tr'], my: ['my']};
+                     ko: ['ko'], ne: ['ne'], tr: ['tr'], my: ['my'], ur: ['ur'], th: ['th']};
   /* 読みの分かっている名前だけ。推測で足さないこと（読みは事実）。出どころ：
      篠岡・大草＝市の公表資料、光ヶ丘・桃ヶ丘・陶・大城・桃陵＝各校が自分のホームページで使っているローマ字
      （fetch_schools.py の SCHOOLS の slug）、桃花台東・西＝新校名の表記（data/term_rules.json）。
@@ -6335,7 +6364,7 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
   // ピリオドで文を切らない略語（No. 7、Shinooka Elem. School、p. ej. など）
   var ABBR = /(?:^|[\s(（"“'‘·,])(?:No|Nos|Art|Arts|Vol|vol|Fig|Sec|Elem|Jr|Sr|St|Mr|Mrs|Ms|Dr|Prof|Dept|Div|Co|Inc|Ltd|vs|approx|est|ca|cf|e\.g|i\.e|ej|p|pp|ex|núm|pág|aprox|Sra?|Dra?|Av|örn|vb|mis|dll|dsb|hal|atbp|tel|Tel|nov|dez|dic|out|oct|set|sep|ago|jul|jun|abr|mar|fev|feb|jan|ene|seg|ter|qua|qui|sex|sáb|dom|lun|mié|jue|vie|[A-Z]|\d{1,2}|[①-⑳])$/;
   function sentenceRanges(text) {
-    var out = [], re = /([。！？!?။।]|\.(?=\s))\s*/g, m, last = 0;
+    var out = [], re = /([。！？!?။।۔؟]|\.(?=\s))\s*/g, m, last = 0;
     while ((m = re.exec(text))) {
       if (m[1] === '.') {
         // 略語・番号（「1. 」）のあと、小文字や数字で続くときは切らない
@@ -6677,7 +6706,7 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
   var LABEL = {ja: '前回から', kids: 'まえに 見たあと', en: 'Since last visit', pt: 'Desde a última visita',
                vi: 'Mới từ lần trước', tl: 'Bago mula sa huling bisita', es: 'Desde tu última visita',
                zh: '上次访问后新增', id: 'Baru sejak kunjungan terakhir', ko: '지난 방문 이후', ne: 'अघिल्लो पटकदेखि', tr: 'Son ziyaretten beri',
-               my: 'နောက်ဆုံးလာပြီးနောက် အသစ်'};
+               my: 'နောက်ဆုံးလာပြီးနောက် အသစ်', ur: 'پچھلی آمد کے بعد سے', th: 'ใหม่ตั้งแต่ครั้งก่อน'};
   var SUMMARY = {
     ja: function (n) { return n ? '前回ご覧になったあとに増えた項目が ' + n + ' 件あります（「前回から」の印）。' : '前回ご覧になったあとに増えた項目はありません。'; },
     kids: function (n) { return n ? 'まえに 見たあと ふえた ものが ' + n + 'こ あります。' : 'まえに 見たあと ふえた ものは ありません。'; },
@@ -6691,7 +6720,9 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
     ko: function (n) { return n ? '지난 방문 이후 ' + n + '건이 새로 올라왔습니다(“지난 방문 이후” 표시).' : '지난 방문 이후 새로 올라온 항목은 없습니다.'; },
     ne: function (n) { return n ? 'अघिल्लो पटक हेर्नुभएयता ' + n + ' वटा नयाँ कुरा थपिएका छन् (“अघिल्लो पटकदेखि” चिन्ह लगाइएको)।' : 'अघिल्लो पटक हेर्नुभएयता नयाँ केही छैन।'; },
     tr: function (n) { return n ? 'Son ziyaretinizden beri ' + n + ' yeni öğe var (“Son ziyaretten beri” işaretli).' : 'Son ziyaretinizden beri yeni bir şey yok.'; },
-    my: function (n) { return n ? 'သင် နောက်ဆုံးလာပြီးနောက် အသစ် ' + n + ' ခု ရှိသည်။' : 'သင် နောက်ဆုံးလာပြီးနောက် အသစ် မရှိပါ။'; }
+    my: function (n) { return n ? 'သင် နောက်ဆုံးလာပြီးနောက် အသစ် ' + n + ' ခု ရှိသည်။' : 'သင် နောက်ဆုံးလာပြီးနောက် အသစ် မရှိပါ။'; },
+    ur: function (n) { return n ? 'آپ کی پچھلی آمد کے بعد ' + n + ' نئی چیزیں شامل ہوئیں (“پچھلی آمد کے بعد سے” کے نشان کے ساتھ)۔' : 'آپ کی پچھلی آمد کے بعد کچھ نیا نہیں۔'; },
+    th: function (n) { return n ? 'มีรายการใหม่ ' + n + ' รายการตั้งแต่ที่คุณเข้าชมครั้งก่อน (มีเครื่องหมาย “ใหม่ตั้งแต่ครั้งก่อน”)' : 'ไม่มีอะไรใหม่ตั้งแต่ที่คุณเข้าชมครั้งก่อน'; }
   };
   var which = kids ? 'kids' : lang;
   var label = LABEL[which] || LABEL.en;
@@ -7427,7 +7458,7 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
   function when(iso) {
     var l = lang(), p = iso.split('-');
     try {
-      return new Intl.DateTimeFormat(l === 'ja' ? 'ja-JP' : l === 'es' ? 'es-419' : l === 'tl' ? 'fil-PH' : l,
+      return new Intl.DateTimeFormat(l === 'ja' ? 'ja-JP' : l === 'es' ? 'es-419' : l === 'tl' ? 'fil-PH' : l === 'th' ? 'th-TH-u-ca-gregory' : l,
         { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' }).format(new Date(Date.UTC(+p[0], +p[1] - 1, +p[2])));
     } catch (e) { return iso; }
   }

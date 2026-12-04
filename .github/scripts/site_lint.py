@@ -27,7 +27,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 os.chdir(ROOT)
 sys.path.insert(0, os.path.join(ROOT, ".github", "scripts"))
 
-LANGS = ["ja", "en", "pt", "vi", "tl", "es", "zh", "id", "ko", "ne", "tr", "my"]
+LANGS = ["ja", "en", "pt", "vi", "tl", "es", "zh", "id", "ko", "ne", "tr", "my", "ur", "th"]
 I18N_ATTR = re.compile(r'data-i18n(?:-html|-aria|-alt)?="([^"]+)"')
 # 一覧に出しすぎない（Issue が読めなくなる）
 CAP = 25
@@ -445,7 +445,7 @@ def search_words():
             d = json.load(open(f"data/search/{lang}.json", encoding="utf-8"))
             hays[lang] = "\n".join(norm(it[2], cjk) + " " + norm(it[3], cjk) for it in d["items"])
         return norm(word, cjk) in hays[lang]
-    for lang in ["ja", "ja-kids", "en", "pt", "vi", "tl", "es", "zh", "id", "ko", "ne", "tr", "my"]:
+    for lang in ["ja", "ja-kids", "en", "pt", "vi", "tl", "es", "zh", "id", "ko", "ne", "tr", "my", "ur", "th"]:
         v = json.load(open(f"data/i18n/{lang}.json", encoding="utf-8")).get("search_hints", "")
         for w in v.split("|"):
             if not hit(lang, w):
