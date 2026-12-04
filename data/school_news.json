@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-03T21:46:08Z",
+  "fetched_at": "2026-12-04T11:15:53Z",
   "source": "各校公式ホームページ（小牧市立学校）",
   "max_items": 3,
   "schools": [
@@ -13,8 +13,13 @@
         "zh": "陶小学"
       },
       "url": "https://www.komaki-aic.ed.jp/sue-e/",
-      "latest_date": "2026-12-03",
+      "latest_date": "2026-12-04",
       "items": [
+        {
+          "title": "12/3 今日の給食",
+          "date": "2026-12-04",
+          "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136756172?tm=20261203130206"
+        },
         {
           "title": "12/3 桃陵中学校での交流会（３組）",
           "date": "2026-12-03",
@@ -24,11 +29,6 @@
           "title": "12/3 人権集会",
           "date": "2026-12-03",
           "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136755654?tm=20261203114653"
-        },
-        {
-          "title": "12/2 今日の給食",
-          "date": "2026-12-02",
-          "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136749769?tm=20261202135929"
         }
       ]
     },
@@ -42,8 +42,13 @@
         "zh": "篠冈中学"
       },
       "url": "https://www.komaki-aic.ed.jp/shinooka-j/",
-      "latest_date": "2026-12-03",
+      "latest_date": "2026-12-04",
       "items": [
+        {
+          "title": "１年生 懇談会３日目",
+          "date": "2026-12-04",
+          "url": "https://www.komaki-aic.ed.jp/shinooka_j/weblog/136766742?tm=20261204153029"
+        },
         {
           "title": "１年生 懇談会２日目",
           "date": "2026-12-03",
@@ -53,11 +58,6 @@
           "title": "２年生 職業人体験 事前訪問",
           "date": "2026-12-02",
           "url": "https://www.komaki-aic.ed.jp/shinooka_j/weblog/136753091?tm=20261202190559"
-        },
-        {
-          "title": "１年生 懇談会１日目",
-          "date": "2026-12-02",
-          "url": "https://www.komaki-aic.ed.jp/shinooka_j/weblog/136751075?tm=20261202153631"
         }
       ]
     },
@@ -71,8 +71,13 @@
         "zh": "桃之丘小学"
       },
       "url": "https://www.komaki-aic.ed.jp/momogaoka-e/",
-      "latest_date": "2026-12-03",
+      "latest_date": "2026-12-04",
       "items": [
+        {
+          "title": "人権集会 ＆ 校長室読書",
+          "date": "2026-12-04",
+          "url": "https://www.komaki-aic.ed.jp/momogaoka_e/weblog/136767104?tm=20261204155918"
+        },
         {
           "title": "３年生: かくれている動物は？",
           "date": "2026-12-03",
@@ -82,11 +87,6 @@
           "title": "二年生：「もっとなかよしまちたんけん」で小牧市消防署東支署へ",
           "date": "2026-11-30",
           "url": "https://www.komaki-aic.ed.jp/momogaoka_e/weblog/136735707?tm=20261130150858"
-        },
-        {
-          "title": "30日 ～ゼロ０の日～",
-          "date": "2026-11-30",
-          "url": "https://www.komaki-aic.ed.jp/momogaoka_e/weblog/136731882?tm=20261130084309"
         }
       ]
     },
@@ -100,22 +100,22 @@
         "zh": "光之丘小学"
       },
       "url": "https://www.komaki-aic.ed.jp/hikarigaoka-e/",
-      "latest_date": "2026-12-03",
+      "latest_date": "2026-12-04",
       "items": [
         {
-          "title": "２年生 田村屋製菓（あめ工場）見学",
-          "date": "2026-12-03",
-          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_e/weblog/136753030?tm=20261202185444"
+          "title": "「ありがとうの虹」掲示物の完成",
+          "date": "2026-12-04",
+          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_e/weblog/136765602?tm=20261204141137"
         },
         {
-          "title": "６年生 修学旅行ふりかえり",
-          "date": "2026-12-03",
-          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_e/weblog/136749409?tm=20261202133627"
+          "title": "６年生 外国語",
+          "date": "2026-12-04",
+          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_e/weblog/136764453?tm=20261204125349"
         },
         {
-          "title": "5年 算数 平均",
-          "date": "2026-12-01",
-          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_e/weblog/136742903?tm=20261201150835"
+          "title": "６年生 英語",
+          "date": "2026-12-04",
+          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_e/weblog/136762925?tm=20261204111037"
         }
       ]
     },
