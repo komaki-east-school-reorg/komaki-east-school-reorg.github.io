@@ -27,6 +27,19 @@
       "tr": "Shinooka bölgesinde okul yeniden yapılandırması",
       "my": "Shinooka ခရိုင်ရှိ ကျောင်းပြန်လည်ဖွဲ့စည်းမှု"
     },
+    "12/3 今日の給食": {
+      "en": "Dec 3: Today's School Lunch",
+      "pt": "3/12: Merenda de hoje",
+      "vi": "3/12: Bữa ăn trưa hôm nay",
+      "tl": "Dis 3: Tanghalian ngayon",
+      "es": "3/12: Almuerzo escolar de hoy",
+      "zh": "12月3日 今日午餐",
+      "id": "3/12: Makan siang hari ini",
+      "ko": "12/3 오늘의 급식",
+      "ne": "12/3 आजको विद्यालय खाजा",
+      "tr": "3/12: Bugünün okul yemeği",
+      "my": "12/3 ဒီနေ့ကျောင်းနေ့လည်စာ"
+    },
     "12/3 桃陵中学校での交流会（３組）": {
       "en": "12/3 Exchange event at Toryo Junior High School (Class 3)",
       "pt": "3/12 Encontro de intercâmbio na Escola Secundária Toryo (Turma 3)",
@@ -53,18 +66,18 @@
       "tr": "3/12 İnsan hakları toplantısı",
       "my": "12/3 လူ့အခွင့်အရေး စုရုံးပွဲ"
     },
-    "12/2 今日の給食": {
-      "en": "12/2 Today's school lunch",
-      "pt": "2/12 A merenda de hoje",
-      "vi": "2/12 Bữa ăn trưa hôm nay",
-      "tl": "12/2 Tanghalian sa paaralan ngayon",
-      "es": "2/12 El almuerzo escolar de hoy",
-      "zh": "12月2日 今日午餐",
-      "id": "2/12 Makan siang sekolah hari ini",
-      "ko": "12/2 오늘의 급식",
-      "ne": "12/2 आजको विद्यालय खाजा",
-      "tr": "2/12 Bugünün okul yemeği",
-      "my": "12/2 ယနေ့ကျောင်းနေ့လယ်စာ"
+    "１年生 懇談会３日目": {
+      "en": "1st Grade: Parent-Teacher Meetings, Day 3",
+      "pt": "1º ano: reuniões de pais e professores, 3º dia",
+      "vi": "Lớp 1: Buổi trao đổi phụ huynh, ngày thứ 3",
+      "tl": "Grade 1: Pulong ng magulang at guro, ika-3 araw",
+      "es": "1.er grado: reuniones con las familias, 3.er día",
+      "zh": "一年级 家长座谈会 第3天",
+      "id": "Kelas 1: Pertemuan orang tua dan guru, hari ke-3",
+      "ko": "1학년 간담회 3일째",
+      "ne": "कक्षा 1: अभिभावक–शिक्षक भेला, तेस्रो दिन",
+      "tr": "1. sınıf: Veli görüşmeleri, 3. gün",
+      "my": "ပထမတန်း မိဘနှင့်ဆရာ ဆွေးနွေးပွဲ တတိယနေ့"
     },
     "１年生 懇談会２日目": {
       "en": "1st grade parent-teacher meetings, day 2",
@@ -92,18 +105,18 @@
       "tr": "2. sınıf meslek deneyimi: ön ziyaret",
       "my": "အတန်း ၂ အလုပ်အကိုင်အတွေ့အကြုံ ကြိုတင်လည်ပတ်ခြင်း"
     },
-    "１年生 懇談会１日目": {
-      "en": "1st grade parent-teacher meetings, day 1",
-      "pt": "1º ano: reuniões com os pais, 1º dia",
-      "vi": "Lớp 1: họp phụ huynh, ngày thứ 1",
-      "tl": "Grade 1: pulong ng magulang at guro, unang araw",
-      "es": "1.er grado: reuniones con las familias, día 1",
-      "zh": "一年级 家长恳谈会 第1天",
-      "id": "Kelas 1: pertemuan orang tua dan guru, hari ke-1",
-      "ko": "1학년 간담회 1일째",
-      "ne": "कक्षा 1 अभिभावक छलफल, पहिलो दिन",
-      "tr": "1. sınıf veli görüşmeleri, 1. gün",
-      "my": "အတန်း ၁ မိဘနှင့်ဆရာ တွေ့ဆုံပွဲ ပထမနေ့"
+    "人権集会 ＆ 校長室読書": {
+      "en": "Human Rights Assembly & Reading in the Principal's Office",
+      "pt": "Assembleia de direitos humanos e leitura na sala da direção",
+      "vi": "Buổi sinh hoạt về nhân quyền & đọc sách tại phòng hiệu trưởng",
+      "tl": "Pagtitipon tungkol sa karapatang pantao at pagbabasa sa opisina ng punong-guro",
+      "es": "Asamblea de derechos humanos y lectura en la dirección",
+      "zh": "人权集会 & 校长室阅读",
+      "id": "Pertemuan hak asasi manusia & membaca di ruang kepala sekolah",
+      "ko": "인권 집회 & 교장실 독서",
+      "ne": "मानव अधिकार सभा र प्रधानाध्यापकको कोठामा पढाइ",
+      "tr": "İnsan hakları toplantısı ve müdür odasında kitap okuma",
+      "my": "လူ့အခွင့်အရေး စုဝေးပွဲနှင့် ကျောင်းအုပ်ကြီးအခန်းတွင် စာဖတ်ခြင်း"
     },
     "３年生: かくれている動物は？": {
       "en": "3rd grade: Which animals are hiding?",
@@ -131,57 +144,44 @@
       "tr": "2. sınıf: Kasaba keşfinde Komaki Şehri İtfaiye Doğu Şubesi'ne ziyaret",
       "my": "အတန်း 2 - မြို့လည်လေ့လာခရီးတွင် Komaki မြို့မီးသတ်ဌာနခွဲ အရှေ့ဘက်သို့ သွားရောက်ခြင်း"
     },
-    "30日 ～ゼロ０の日～": {
-      "en": "The 30th: Zero Day",
-      "pt": "Dia 30: Dia Zero",
-      "vi": "Ngày 30: Ngày Zero",
-      "tl": "Ika-30: Zero Day",
-      "es": "Día 30: Día Cero",
-      "zh": "30日：零之日",
-      "id": "Tanggal 30: Hari Zero",
-      "ko": "30일: 제로 데이",
-      "ne": "30 गते: जिरो दिवस",
-      "tr": "Ayın 30'u: Sıfır Günü",
-      "my": "30 ရက် - သုည နေ့"
+    "「ありがとうの虹」掲示物の完成": {
+      "en": "\"Rainbow of Thanks\" Display Completed",
+      "pt": "Mural \"Arco-íris de agradecimento\" concluído",
+      "vi": "Hoàn thành bảng trưng bày \"Cầu vồng cảm ơn\"",
+      "tl": "Natapos na ang display na \"Bahaghari ng Pasasalamat\"",
+      "es": "Terminado el mural \"Arcoíris de gratitud\"",
+      "zh": "“感谢彩虹”展示作品完成",
+      "id": "Pajangan \"Pelangi Terima Kasih\" telah selesai",
+      "ko": "\"감사의 무지개\" 게시물 완성",
+      "ne": "\"धन्यवादको इन्द्रेणी\" प्रदर्शनी सामग्री तयार",
+      "tr": "\"Teşekkür Gökkuşağı\" panosu tamamlandı",
+      "my": "\"ကျေးဇူးတင်ခြင်း သက်တန့်\" ပြသပစ္စည်း ပြီးစီးခြင်း"
     },
-    "２年生 田村屋製菓（あめ工場）見学": {
-      "en": "2nd grade: visit to Tamuraya Seika (candy factory)",
-      "pt": "2º ano: visita à Tamuraya Seika (fábrica de balas)",
-      "vi": "Lớp 2: tham quan Tamuraya Seika (nhà máy kẹo)",
-      "tl": "Grade 2: pagbisita sa Tamuraya Seika (pabrika ng kendi)",
-      "es": "2.º grado: visita a Tamuraya Seika (fábrica de caramelos)",
-      "zh": "二年级 参观田村屋制果（糖果工厂）",
-      "id": "Kelas 2: kunjungan ke Tamuraya Seika (pabrik permen)",
-      "ko": "2학년 다무라야 제과(사탕 공장) 견학",
-      "ne": "कक्षा 2: तामुराया सेइका (क्यान्डी कारखाना) भ्रमण",
-      "tr": "2. sınıf: Tamuraya Seika (şeker fabrikası) gezisi",
-      "my": "အတန်း ၂ - Tamuraya Seika (သကြားလုံးစက်ရုံ) လေ့လာရေးခရီး"
+    "６年生 外国語": {
+      "en": "6th Grade: Foreign Language",
+      "pt": "6º ano: língua estrangeira",
+      "vi": "Lớp 6: Ngoại ngữ",
+      "tl": "Grade 6: Banyagang wika",
+      "es": "6.º grado: lengua extranjera",
+      "zh": "六年级 外语",
+      "id": "Kelas 6: Bahasa asing",
+      "ko": "6학년 외국어",
+      "ne": "कक्षा 6: विदेशी भाषा",
+      "tr": "6. sınıf: Yabancı dil",
+      "my": "ဆဋ္ဌမတန်း နိုင်ငံခြားဘာသာစကား"
     },
-    "６年生 修学旅行ふりかえり": {
-      "en": "6th grade: school trip reflection",
-      "pt": "6º ano: balanço da viagem escolar",
-      "vi": "Lớp 6: nhìn lại chuyến tham quan học tập",
-      "tl": "Grade 6: pagbabalik-tanaw sa school trip",
-      "es": "6.º grado: repaso del viaje escolar",
-      "zh": "六年级 修学旅行回顾",
-      "id": "Kelas 6: refleksi study tour",
-      "ko": "6학년 수학여행 돌아보기",
-      "ne": "कक्षा 6: विद्यालय भ्रमणको पुनरावलोकन",
-      "tr": "6. sınıf: okul gezisini değerlendirme",
-      "my": "အတန်း ၆ - ကျောင်းလေ့လာရေးခရီး ပြန်လည်သုံးသပ်ခြင်း"
-    },
-    "5年 算数 平均": {
-      "en": "5th grade math: averages",
-      "pt": "5º ano, matemática: média",
-      "vi": "Lớp 5, Toán: số trung bình",
-      "tl": "Grade 5, Math: average",
-      "es": "5.º grado, matemáticas: promedio",
-      "zh": "5年级 数学：平均数",
-      "id": "Kelas 5, Matematika: rata-rata",
-      "ko": "5학년 산수: 평균",
-      "ne": "कक्षा 5 गणित: औसत",
-      "tr": "5. sınıf matematik: ortalama",
-      "my": "အတန်း 5 သင်္ချာ - ပျမ်းမျှ"
+    "６年生 英語": {
+      "en": "6th Grade: English",
+      "pt": "6º ano: inglês",
+      "vi": "Lớp 6: Tiếng Anh",
+      "tl": "Grade 6: Ingles",
+      "es": "6.º grado: inglés",
+      "zh": "六年级 英语",
+      "id": "Kelas 6: Bahasa Inggris",
+      "ko": "6학년 영어",
+      "ne": "कक्षा 6: अङ्ग्रेजी",
+      "tr": "6. sınıf: İngilizce",
+      "my": "ဆဋ္ဌမတန်း အင်္ဂလိပ်စာ"
     },
     "美術作品": {
       "en": "Art works",
@@ -898,6 +898,19 @@
       "tr": "Kitazato Bölgesi Okulları Düşünme Grubu 1. toplantısı",
       "my": "Kitazato ဒေသ ကျောင်းများအကြောင်း စဉ်းစားသောအဖွဲ့ ပထမအကြိမ်"
     },
+    "坂下中学校区の学校づくりを考える懇談会": {
+      "en": "Discussion forum on school development in the Sakashita Junior High School district",
+      "pt": "Fórum de discussão sobre a criação de escolas na área da escola secundária de Sakashita",
+      "vi": "Buổi trao đổi về xây dựng trường học trong khu vực trường trung học cơ sở Sakashita",
+      "tl": "Talakayan tungkol sa pagbuo ng mga paaralan sa school district ng Sakashita Junior High School",
+      "es": "Reunión de diálogo sobre la creación de escuelas en la zona de la secundaria de Sakashita",
+      "zh": "坂下中学学区学校建设研讨座谈会",
+      "id": "Forum diskusi pembangunan sekolah di wilayah SMP Sakashita",
+      "ko": "사카시타 중학교 학구의 학교 만들기를 생각하는 간담회",
+      "ne": "साकाशिता माध्यमिक विद्यालय क्षेत्रमा विद्यालय निर्माणबारे छलफल बैठक",
+      "tr": "Sakashita Ortaokulu bölgesinde okul oluşturma görüşme toplantısı",
+      "my": "Sakashita အလယ်တန်းကျောင်းဒေသ ကျောင်းတည်ဆောက်ရေး ဆွေးနွေးပွဲ"
+    },
     "高蔵寺ニュータウン地区における学校統合に向けた基本方針": {
       "en": "Basic Policy for School Consolidation in the Kozoji New Town Area",
       "pt": "Diretriz básica para a fusão de escolas na área de Kozoji New Town",
@@ -923,19 +936,6 @@
       "ne": "विद्यालयको भविष्यबारे समाचारपत्र",
       "tr": "Okulun geleceği bülteni",
       "my": "ကျောင်း၏ အနာဂတ် သတင်းစာလွှာ"
-    },
-    "坂下中学校区の学校づくりを考える懇談会": {
-      "en": "Discussion forum on school development in the Sakashita Junior High School district",
-      "pt": "Fórum de discussão sobre a criação de escolas na área da escola secundária de Sakashita",
-      "vi": "Buổi trao đổi về xây dựng trường học trong khu vực trường trung học cơ sở Sakashita",
-      "tl": "Talakayan tungkol sa pagbuo ng mga paaralan sa school district ng Sakashita Junior High School",
-      "es": "Reunión de diálogo sobre la creación de escuelas en la zona de la secundaria de Sakashita",
-      "zh": "坂下中学学区学校建设研讨座谈会",
-      "id": "Forum diskusi pembangunan sekolah di wilayah SMP Sakashita",
-      "ko": "사카시타 중학교 학구의 학교 만들기를 생각하는 간담회",
-      "ne": "साकाशिता माध्यमिक विद्यालय क्षेत्रमा विद्यालय निर्माणबारे छलफल बैठक",
-      "tr": "Sakashita Ortaokulu bölgesinde okul oluşturma görüşme toplantısı",
-      "my": "Sakashita အလယ်တန်းကျောင်းဒေသ ကျောင်းတည်ဆောက်ရေး ဆွေးနွေးပွဲ"
     },
     "藤山台中学校区": {
       "en": "Fujiyamadai Junior High School district",
