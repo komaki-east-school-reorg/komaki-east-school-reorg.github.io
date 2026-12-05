@@ -1,5 +1,5 @@
 {
-  "description": "市のパブリックコメント（意見募集）のうち、東部・市全体の計画・教育・子どもに関わるもの（自動生成・手編集不可）。.github/scripts/build_pubcom.py が data/official_pages/admin-shisei-shisei-2-*.txt から組み立てる。募集の終わりが遅い順に10件。reasons は east（東部の地名）/ city（まちづくり・都市計画など）/ edu（教育・子ども）。submit は案件のページの「意見の提出方法」（pubcom.html のパブコメジェネレータが日本語のまま出す）。events はスケジュールに自動で載る募集期間（events.json に同じ \"pubcom\" の予定があれば描かない）。",
+  "description": "市のパブリックコメント（意見募集）のうち、東部・市全体の計画・教育・子どもに関わるもの（自動生成・手編集不可）。.github/scripts/build_pubcom.py が data/official_pages/admin-shisei-shisei-2-*.txt から組み立てる。募集の終わりが遅い順に10件。reasons は east（東部の地名）/ city（まちづくり・都市計画など）/ edu（教育・子ども）。submit は案件のページの「意見の提出方法」（pubcom.html のパブコメジェネレータが日本語のまま出す）。gen はパブコメジェネレータ（pubcom.html）が選べる案件で、絞り込みをしないすべての案件（2026-12-06）。events はスケジュールに自動で載る募集期間（events.json に同じ \"pubcom\" の予定があれば描かない）。",
   "source_label": "小牧市 パブリックコメント",
   "matched": 5,
   "items": [
@@ -104,6 +104,86 @@
       "start": "2026-11-27",
       "date": "2026-12-28",
       "url": "https://www.city.komaki.aichi.jp/admin/shisei/shisei/2/R8zyoukyou/53096.html"
+    }
+  ],
+  "gen": [
+    {
+      "id": "53002",
+      "title": "第5次小牧市男女共同参画基本計画ハーモニー5（案）に関するパブリックコメント",
+      "start": "2026-12-01",
+      "end": "2027-01-05",
+      "dept": "多世代交流プラザ",
+      "updated_at": "2026-12-01",
+      "result": false,
+      "slug": "admin-shisei-shisei-2-R8zyoukyou-53002",
+      "submit": {
+        "how": "多世代交流プラザへ持参、郵送、メールまたはファクス"
+      },
+      "url": "https://www.city.komaki.aichi.jp/admin/shisei/shisei/2/R8zyoukyou/53002.html"
+    },
+    {
+      "id": "53096",
+      "title": "東部振興構想中間見直し(案)に関するパブリックコメント",
+      "start": "2026-11-27",
+      "end": "2026-12-28",
+      "dept": "東部まちづくり推進室",
+      "updated_at": "2026-11-27",
+      "result": false,
+      "slug": "admin-shisei-shisei-2-R8zyoukyou-53096",
+      "submit": {
+        "how": "東部まちづくり推進室へ持参、郵送、メールまたはファクス（※12月28日(月曜日)必着）"
+      },
+      "url": "https://www.city.komaki.aichi.jp/admin/shisei/shisei/2/R8zyoukyou/53096.html"
+    },
+    {
+      "id": "53093",
+      "title": "第2次小牧市教育大綱及び第2次小牧市教育振興基本計画（案）に係る意見募集について",
+      "start": "2026-11-27",
+      "end": "2026-12-28",
+      "dept": "秘書政策課・教育総務課",
+      "updated_at": "2026-11-27",
+      "result": false,
+      "slug": "admin-shisei-shisei-2-R8zyoukyou-53093",
+      "submit": {
+        "how": "秘書政策課へメール、郵送または持参"
+      },
+      "url": "https://www.city.komaki.aichi.jp/admin/shisei/shisei/2/R8zyoukyou/53093.html"
+    },
+    {
+      "id": "53074",
+      "title": "小牧市まちづくり推進計画第3次基本計画（案）に係る意見募集について",
+      "start": "2026-11-27",
+      "end": "2026-12-28",
+      "dept": "秘書政策課",
+      "updated_at": "2026-11-27",
+      "result": false,
+      "slug": "admin-shisei-shisei-2-R8zyoukyou-53074",
+      "submit": {
+        "how": "秘書政策課へ持参、郵送、ファックス、メールまたはメールフォーム"
+      },
+      "url": "https://www.city.komaki.aichi.jp/admin/shisei/shisei/2/R8zyoukyou/53074.html"
+    },
+    {
+      "id": "52267",
+      "title": "「小牧市こども計画」中間見直し（案）に関するパブリックコメント",
+      "start": "2026-07-22",
+      "end": "2026-08-21",
+      "dept": "こども政策課",
+      "updated_at": "2026-10-22",
+      "result": true,
+      "slug": "admin-shisei-shisei-2-R8zyoukyou-52267",
+      "url": "https://www.city.komaki.aichi.jp/admin/shisei/shisei/2/R8zyoukyou/52267.html"
+    },
+    {
+      "id": "46884",
+      "title": "小牧駅前広場等整備基本計画（案）に関するパブリックコメント",
+      "start": "2026-05-18",
+      "end": "2026-06-16",
+      "dept": "都市整備課",
+      "updated_at": "2026-08-01",
+      "result": true,
+      "slug": "admin-shisei-shisei-2-R8zyoukyou-46884",
+      "url": "https://www.city.komaki.aichi.jp/admin/shisei/shisei/2/R8zyoukyou/46884.html"
     }
   ]
 }

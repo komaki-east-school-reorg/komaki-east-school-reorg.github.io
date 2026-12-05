@@ -2637,7 +2637,7 @@
   "pcg_error": "Hindi ma-load ang listahan. Subukan muli mamaya.",
   "pcg_noscript": "Kailangan ng JavaScript ang generator na ito. I-on ang JavaScript, o gamitin ang form sa pahina ng lungsod.",
   "pcg_about_h": "Tungkol sa tool na ito<small>About This Tool</small>",
-  "pcg_about_li1": "Awtomatikong kinukuha araw-araw ang mga konsultasyon mula sa mga pahina ng lungsod (silangang bahagi, plano ng lungsod, edukasyon at mga bata). Ang mga bukas lang ang mapipili.",
+  "pcg_about_li1": "Awtomatikong kinukuha araw-araw ang mga konsultasyon mula sa mga pahina ng lungsod. Mapipili ang lahat ng bukas na konsultasyon, anuman ang larangan.",
   "pcg_about_li2": "Sinusunod ng anyo ang mga bahagi ng form ng lungsod (address, pangalan, kategorya, komento) at ang mga hindi itinuturing ng lungsod na komento (sang-ayon/tutol lang na walang dahilan; walang address o pangalan).",
   "pcg_about_li3": "Ang listahan ng mga bahagi ay maikling buod ng site na ito ng mga pangalan ng kabanata at seksiyon sa dokumento ng lungsod. Sumusunod ang pahina sa talaan ng nilalaman.",
   "pcg_about_li4": "Ginagawang teksto lang sa device na ito ang tina-type mo; hindi ito sine-save o ipinapadala. Ginagamit lang ang AI kung pipiliin mo.",

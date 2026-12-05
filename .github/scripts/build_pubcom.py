@@ -121,7 +121,7 @@ def short_title(t):
 
 
 def build():
-    items = []
+    allc = []
     for path in sorted(glob.glob(os.path.join(SNAPSHOT_DIR, PREFIX + "*.txt"))):
         name = os.path.basename(path)
         if name.endswith("-index.txt"):
@@ -148,8 +148,6 @@ def build():
             reasons.append("city")
         if any(k in title for k in EDU_WORDS):
             reasons.append("edu")
-        if not reasons:
-            continue
         pid = name[:-4].rsplit("-", 1)[-1]
         it = {
             "id": pid,
@@ -168,9 +166,14 @@ def build():
         link = article_url(url, OUTPUT)
         if link:
             it["url"] = link
-        items.append(it)
+        allc.append(it)
     # 募集の終わりが遅い順（＝新しい案件が上）。同じなら始まり・ID の順で安定させる
-    items.sort(key=lambda i: (i["end"], i["start"], i["id"]), reverse=True)
+    allc.sort(key=lambda i: (i["end"], i["start"], i["id"]), reverse=True)
+    # gen＝パブコメジェネレータ（pubcom.html）が選べる案件。ピックアップの絞り込みをしない「すべての案件」
+    # （2026-12-06 ユーザー指示「募集中の案件はすべてジェネレータの対象に」）。reasons は付けない
+    gen = [{k: v for k, v in i.items() if k != "reasons"} for i in allc]
+    # items＝council.html#pubcom の一覧とスケジュール。東部・市全体・教育/子どもに絞る（2026-12-02 の決定のまま）
+    items = [i for i in allc if i["reasons"]]
     total = len(items)
     items = items[:MAX_ITEMS]
     events = [{"id": i["id"], "title": i["title"], "start": i["start"], "date": i["end"],
@@ -183,11 +186,13 @@ def build():
                         + PREFIX + "*.txt から組み立てる。募集の終わりが遅い順に" + str(MAX_ITEMS) + "件。"
                         "reasons は east（東部の地名）/ city（まちづくり・都市計画など）/ edu（教育・子ども）。"
                         "submit は案件のページの「意見の提出方法」（pubcom.html のパブコメジェネレータが日本語のまま出す）。"
+                        "gen はパブコメジェネレータ（pubcom.html）が選べる案件で、絞り込みをしないすべての案件（2026-12-06）。"
                         "events はスケジュールに自動で載る募集期間（events.json に同じ \"pubcom\" の予定があれば描かない）。"),
         "source_label": "小牧市 パブリックコメント",
         "matched": total,
         "items": items,
         "events": events,
+        "gen": gen,
     }
     return json.dumps(data, ensure_ascii=False, indent=2) + "\n", total
 

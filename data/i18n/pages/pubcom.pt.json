@@ -77,7 +77,7 @@
   "page_recent_h": "Atualizações recentes desta página",
   "page_toc_h": "Nesta página",
   "pcg_about_h": "Sobre esta ferramenta<small>About This Tool</small>",
-  "pcg_about_li1": "As consultas são coletadas automaticamente todo dia das páginas de consulta pública da prefeitura (zona leste, planos da cidade, educação e crianças). Só as abertas podem ser escolhidas.",
+  "pcg_about_li1": "As consultas são coletadas automaticamente todo dia das páginas de consulta pública da prefeitura. Todas as consultas abertas podem ser escolhidas, de qualquer área.",
   "pcg_about_li2": "O formato segue os itens do formulário da prefeitura (endereço, nome, categoria, opinião) e os casos que a prefeitura não considera (só a favor/contra sem motivo; sem endereço ou nome).",
   "pcg_about_li3": "A lista de partes resume os nomes dos capítulos e itens dos documentos da prefeitura. As páginas seguem o sumário dos documentos.",
   "pcg_about_li4": "O que você digita só vira texto neste aparelho; não é salvo nem enviado. A IA só é usada se você escolher.",

@@ -692,6 +692,33 @@ def static_seo():
     return [] if r.returncode == 0 else [r.stdout.strip() + "（build_static_seo.py を実行してコミット）"]
 
 
+def pubcom_gen_topics():
+    """募集中のパブリックコメントに、パブコメジェネレータの論点（data/pubcom_gen/ja.json の cases）があるか（2026-12-06）。
+    ジェネレータは募集中の案件をすべて対象にする（ユーザー指示）ので、新しい案件が拾われたら資料の目次を読んで
+    12言語の data/pubcom_gen/<言語>.json に論点を足す。無くても共通の質問だけで動くので、止めずに知らせる。
+    あわせて、ja にある論点のキーがほかの言語とそろっているかも見る。"""
+    out = []
+    try:
+        gen = json.load(open("data/pubcom.json", encoding="utf-8")).get("gen", [])
+        ja = json.load(open("data/pubcom_gen/ja.json", encoding="utf-8"))
+    except Exception as e:
+        return [f"読めない: {e}"]
+    today = datetime.date.today().isoformat()
+    for c in gen:
+        if c.get("start", "") <= today <= c.get("end", "") and c.get("id") not in ja.get("cases", {}):
+            out.append(f"{c.get('id')}「{c.get('title', '')}」（{c.get('end')} まで）に論点が無い — 資料の目次から data/pubcom_gen/<言語>.json の cases に足す")
+    for f in sorted(glob.glob("data/pubcom_gen/*.json")):
+        if f.endswith("/ja.json"):
+            continue
+        d = json.load(open(f, encoding="utf-8"))
+        for cid, case in ja.get("cases", {}).items():
+            a = [t["k"] for t in case["topics"]]
+            b = [t["k"] for t in d.get("cases", {}).get(cid, {}).get("topics", [])]
+            if a != b:
+                out.append(f"{f}: 案件 {cid} の論点が ja とそろっていない")
+    return out
+
+
 CHECKS = [
     ("東部たんけんクイズのデータ", quiz_data),
     ("辞書に無いキー（HTML の data-i18n）", missing_keys),
@@ -714,6 +741,7 @@ CHECKS = [
     ("許可する市の URL の記載もれ", permitted_sync),
     ("関連リンクの偏り", crosslink_balance),
     ("静的な構造化データの古さ", static_seo),
+    ("パブコメジェネレータの論点が無い募集中の案件", pubcom_gen_topics),
 ]
 
 

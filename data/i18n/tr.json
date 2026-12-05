@@ -2637,7 +2637,7 @@
   "pcg_error": "Liste yüklenemedi. Lütfen daha sonra tekrar deneyin.",
   "pcg_noscript": "Bu araç JavaScript kullanır. JavaScript'i açın veya belediyenin sayfasındaki formu kullanın.",
   "pcg_about_h": "Bu araç hakkında<small>About This Tool</small>",
-  "pcg_about_li1": "Görüş toplamalar her gün belediyenin sayfalarından otomatik alınır (doğu bölgesi, şehir planları, eğitim ve çocuklar). Yalnızca açık olanlar seçilebilir.",
+  "pcg_about_li1": "Görüş toplamalar her gün belediyenin sayfalarından otomatik alınır. Alanı ne olursa olsun, açık olan tüm görüş toplamalar seçilebilir.",
   "pcg_about_li2": "Biçim, belediyenin görüş formundaki alanlara (adres, ad, kategori, görüş) ve belediyenin görüş saymadığı durumlara (gerekçesiz yalnızca evet/hayır; adres veya ad olmaması) dayanır.",
   "pcg_about_li3": "Bölüm listesi, belediye belgelerindeki bölüm ve başlık adlarının bu sitece yapılmış kısa özetidir. Sayfa numaraları belgelerin içindekiler tablosuna göredir.",
   "pcg_about_li4": "Yazdıklarınız yalnızca bu cihazda metne dönüştürülür; kaydedilmez ve gönderilmez. Yapay zekâ yalnızca siz seçerseniz kullanılır.",

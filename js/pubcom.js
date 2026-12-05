@@ -1,7 +1,8 @@
 /* ===== PUBCOM GEN（パブコメジェネレータ。pubcom.html。2026-12-05 ユーザー指示） =====
    市のパブリックコメント（意見募集）の案件を選び、質問に答える（自由記載あり）と、
    行政が受け取って検討しやすい形（該当箇所 → 意見の要旨 → 理由 → 具体的な提案）の日本語の意見文を組み立てる。
-   ・案件は data/pubcom.json（build_pubcom.py の生成物）のうち、今日が募集期間内のものだけ（終わった案件は選べない）。?id=<ページID> で直接選べる。
+   ・案件は data/pubcom.json（build_pubcom.py の生成物）の gen＝絞り込みをしないすべての案件のうち、今日が募集期間内のものだけ
+     （終わった案件は選べない。2026-12-06 ユーザー指示「募集中の案件はすべてジェネレータの対象に」。council.html の一覧は items のまま絞る）。?id=<ページID> で直接選べる。
    ・質問・選択肢・案件ごとの論点は data/pubcom_gen/<言語>.json（手で書く）。l は画面の文、o は意見文に入る
      日本語（ja.json だけが持つ）。表示言語 → en → ja の順に補う（i18n.js と同じ連鎖）。
    ・組み立てはこの端末の中だけ（AI なし）。住所・氏名は文に差し込むだけで、保存も送信もしない。
@@ -207,8 +208,11 @@
         st = fresh(c.id); aiText = null; render();
         if (window.KomakiCount) window.KomakiCount('pubcom-gen/case');
       });
+      // 日本語では短い題名を出し、ほかの言語では data/headline_i18n.json の訳（キーは正式な題名）に置き換える
       var span = w.querySelector('span');
-      span.innerHTML = window.KomakiTitleLink('pcg-case-title', shortTitle(c.title), null);
+      var tt = el('span', 'pcg-case-title', shortTitle(c.title));
+      tt.setAttribute('data-hl', c.title || '');
+      span.appendChild(tt);
       card.appendChild(w);
       var meta = el('div', 'pcg-case-meta');
       meta.appendChild(el('span', null, u('case_period') + ' ' + fmtDate(c.start) + ' – ' + fmtDate(c.end)));
@@ -508,7 +512,7 @@
       var data = r[0];
       JA = r[1];
       merge(JA, r[2], r[3]);
-      cases = (data.items || []).slice();
+      cases = (data.gen || data.items || []).slice();   // gen＝絞り込みをしないすべての案件（2026-12-06）
       var now = today();
       var want = null;
       try { want = new URLSearchParams(location.search).get('id'); } catch (e) {}
