@@ -1,0 +1,319 @@
+{
+  "ui": {
+    "step_case": "Hangi görüş toplama",
+    "case_none": "Şu anda açık bir görüş toplama yok. Belediye yenisini açtığında buradan seçebilirsiniz.",
+    "case_period": "Süre",
+    "case_dept": "Birim",
+    "case_open": "Belediyenin bu konudaki sayfasını aç (Japonca)",
+    "step_who": "Sizin hakkınızda",
+    "resid_q": "Belediyenin görüş formundaki kategori (birini seçin)",
+    "attr_q": "Size uyan durumlar (istediğiniz kadar; isteğe bağlı)",
+    "attr_other": "Başka bir durum (serbest yazı)",
+    "step_topics": "Hangi bölümler",
+    "topics_q": "Görüş bildirmek istediğiniz plan bölümlerini seçin (istediğiniz kadar)",
+    "topics_none": "Bu konu için bölüm listesini henüz hazırlamadık. “Planın tamamı” ya da “Başka bir bölüm”ü seçin.",
+    "topic_all": "Planın tamamı",
+    "topic_other": "Başka bir bölüm (kendiniz yazın)",
+    "topic_other_ph": "örn.: Bölüm II, s. 12'deki grafik",
+    "step_each": "Her bölüm için görüşünüz",
+    "stance_q": "Bu bölüm hakkındaki düşünceniz",
+    "summary_q": "Tek cümleyle (isteğe bağlı)",
+    "reason_q": "Gerekçeleriniz (istediğiniz kadar)",
+    "reason_free": "Ayrıntılı gerekçe (durumunuz veya deneyiminiz)",
+    "req_q": "Belediyeden ne istiyorsunuz (istediğiniz kadar)",
+    "req_free": "Somut öneri (eklenmesini istediğiniz şey, değişmesini istediğiniz sayı vb.)",
+    "warn_reason": "Gerekçe seçilmedi. Gerekçesiz görüşler belediye tarafından görüş sayılmayabilir.",
+    "pick_topic": "Yukarıdan en az bir bölüm seçin.",
+    "step_out": "Hazır görüş metniniz",
+    "addr": "Adres",
+    "name": "Ad soyad",
+    "private": "Adres ve ad yalnızca metne eklenir. Kaydedilmez ve hiçbir yere gönderilmez.",
+    "need_name": "Göndermeden önce adresinizi ve adınızı mutlaka yazın. Bunlar olmadan görüşler kabul edilmez.",
+    "lang_note": "Hazır metin Japoncadır. Serbest alanlara yazdıklarınız yazdığınız dilde kalır.",
+    "copy": "Metni kopyala",
+    "copied": "Kopyalandı",
+    "count": "{n} karakter",
+    "submit_h": "Nasıl gönderilir (belediyenin sayfasından)",
+    "submit_more": "Kâğıt formun ve çevrim içi formun ne zaman kullanılacağı gibi ayrıntıları konunun sayfasından kontrol edin.",
+    "ai_h": "Metni yapay zekâ ile düzenle (isteğe bağlı)",
+    "ai_copy": "Yapay zekâ için isteği kopyala",
+    "ai_copy_note": "Kullandığınız yapay zekâya (Claude gibi) yapıştırın; anlamı değiştirmeden metni daha okunur hâle getirir. Adres ve ad eklenmez.",
+    "ai_key_h": "Kendi API anahtarınızla burada düzenleyin (ileri düzey)",
+    "ai_key": "Claude API anahtarı",
+    "ai_remember": "Bu cihazda hatırla",
+    "ai_key_note": "Düğmeye bastığınızda görüşünüz (adres ve ad hariç) ve anahtarınız doğrudan Anthropic'e gönderilir; ücreti anahtarın sahibi öder. Bu siteye hiçbir şey gelmez.",
+    "ai_run": "Yapay zekâ ile düzenle",
+    "ai_running": "İşleniyor…",
+    "ai_done": "Yapay zekânın sürümüyle değiştirildi. İçeriği mutlaka kontrol edin.",
+    "ai_undo": "Geri al",
+    "ai_err": "Olmadı ({e})",
+    "ai_forget": "Kayıtlı anahtarı sil",
+    "reset": "Baştan başla"
+  },
+  "common": {
+    "resid": [
+      {
+        "k": "live",
+        "l": "Komaki'de yaşıyorum"
+      },
+      {
+        "k": "work",
+        "l": "Komaki'de çalışıyorum"
+      },
+      {
+        "k": "school",
+        "l": "Komaki'de okuyorum"
+      },
+      {
+        "k": "other",
+        "l": "Diğer"
+      }
+    ],
+    "attr": [
+      {
+        "k": "east",
+        "l": "Doğu bölgesinde (Shinooka) yaşıyorum"
+      },
+      {
+        "k": "parent",
+        "l": "İlkokul veya ortaokul öğrencisinin velisiyim"
+      },
+      {
+        "k": "small",
+        "l": "Henüz okula başlamamış bir çocuğun velisiyim"
+      },
+      {
+        "k": "student",
+        "l": "Öğrenciyim"
+      },
+      {
+        "k": "biz",
+        "l": "Bölgede çalışıyorum veya işim var"
+      },
+      {
+        "k": "comm",
+        "l": "Yerel etkinliklere katılıyorum (mahalle derneği, gönüllülük vb.)"
+      },
+      {
+        "k": "care",
+        "l": "Yaşlı bir aile üyesiyle yaşıyorum veya ona bakıyorum"
+      }
+    ],
+    "stance": [
+      {
+        "k": "agree",
+        "l": "Katılıyorum"
+      },
+      {
+        "k": "mostly",
+        "l": "Genel olarak katılıyorum, ama değişiklik veya ekleme istiyorum"
+      },
+      {
+        "k": "oppose",
+        "l": "Katılmıyorum ve yeniden ele alınmasını istiyorum"
+      },
+      {
+        "k": "ask",
+        "l": "Sorum var / açıklama istiyorum"
+      }
+    ],
+    "reason": [
+      {
+        "k": "good",
+        "l": "Günlük yaşamı iyileştirmesi beklenir"
+      },
+      {
+        "k": "keep",
+        "l": "Mevcut çalışmaları sürdürmek önemli"
+      },
+      {
+        "k": "data",
+        "l": "Dayanak veri veya açıklama eksik"
+      },
+      {
+        "k": "local",
+        "l": "Yerel koşullar yansıtılmamış"
+      },
+      {
+        "k": "child",
+        "l": "Çocukları ve gençleri çok etkiliyor"
+      },
+      {
+        "k": "elder",
+        "l": "Yaşlıları ve ulaşımı kısıtlı olanları çok etkiliyor"
+      },
+      {
+        "k": "measure",
+        "l": "Hedefler ve sonuçların nasıl ölçüleceği belirsiz"
+      },
+      {
+        "k": "voice",
+        "l": "Bölge sakinlerini dinleme fırsatı az"
+      },
+      {
+        "k": "cost",
+        "l": "Maliyet ve belediye bütçesi konusunda endişeliyim"
+      }
+    ],
+    "req": [
+      {
+        "k": "keep",
+        "l": "Bu politikayı olduğu gibi kararlılıkla sürdürün"
+      },
+      {
+        "k": "number",
+        "l": "Somut sayısal hedefler veya süreler belirleyin"
+      },
+      {
+        "k": "explain",
+        "l": "Gerekçeyi ve dayanakları planda açıklayın"
+      },
+      {
+        "k": "local",
+        "l": "Yerel koşullara uygun önlemler ekleyin"
+      },
+      {
+        "k": "hear",
+        "l": "Bölge sakinlerine açıklama ve görüş dinleme toplantıları yapın"
+      },
+      {
+        "k": "review",
+        "l": "İlerlemeyi düzenli olarak denetleyip sonuçları açıklayın"
+      }
+    ]
+  },
+  "cases": {
+    "53096": {
+      "topics": [
+        {
+          "k": "intro",
+          "l": "Bölüm I: Giriş (ara gözden geçirme ilkesi dahil)"
+        },
+        {
+          "k": "now",
+          "l": "Bölüm II: Doğu bölgesinin mevcut durumu ve sorunları"
+        },
+        {
+          "k": "vision",
+          "l": "Bölüm III: Gelecek tasavvuru / Bölüm IV: Vizyonlar"
+        },
+        {
+          "k": "v1kids",
+          "l": "Bölüm V, Vizyon 1, ilke 2: Çocuk yetiştiren aileler için cazip ortam"
+        },
+        {
+          "k": "v1infra",
+          "l": "Bölüm V, Vizyon 1, ilke 5: Kent altyapısının iyi kullanımı (kamusal alanlar, ulaşım, kullanılmayan arazi ve tesisler)"
+        },
+        {
+          "k": "v1other",
+          "l": "Bölüm V, Vizyon 1, ilke 1, 3 ve 4: Yaşlılar, gençler, sakinler arası etkileşim"
+        },
+        {
+          "k": "v2",
+          "l": "Bölüm V, Vizyon 2: Pek çok mesleğin bir arada sürdüğü yer (tarım, ticaret ve sanayi, yeni işler)"
+        },
+        {
+          "k": "v3",
+          "l": "Bölüm V, Vizyon 3: Ziyaret etmek ve yaşamak istenen yer (yerel kaynaklar, tanıtım, konut, yeni gelenleri karşılama)"
+        },
+        {
+          "k": "promo",
+          "l": "Bölüm VI: Uygulama (insanları buluşturmak, yerel etkinlikleri sürdürmek, ilerlemeyi izlemek)"
+        },
+        {
+          "k": "kpi",
+          "l": "Bölüm VII: Göstergeler (KPI ve referans göstergeler)"
+        }
+      ]
+    },
+    "53093": {
+      "topics": [
+        {
+          "k": "taikou",
+          "l": "Kısım 1: Eğitim ana ilkeleri (temel felsefe, hedeflenen insan, temel hedefler)"
+        },
+        {
+          "k": "g1",
+          "l": "Hedef 1: Geleceği açma gücünü geliştiren öğrenme (tedbir 1–5)"
+        },
+        {
+          "k": "s3",
+          "l": "Tedbir 3: Gelecek için yeni okullar (okulların yeniden yapılandırılması, okul yolu, okul servisi)"
+        },
+        {
+          "k": "g2",
+          "l": "Hedef 2: Farklı eğitim ihtiyaçlarına yanıt (okula gitmeme, özel eğitim, yabancı kökenli çocuklar, öğrenim desteği)"
+        },
+        {
+          "k": "g3",
+          "l": "Hedef 3: Güvenli ve nitelikli eğitim ortamı (dijital eğitim, öğretmenlerin çalışma koşulları, okul binaları, toplumla birlikte güvenlik)"
+        },
+        {
+          "k": "g4",
+          "l": "Hedef 4: Zengin bir gönül yetiştirme (ahlak ve sosyallik, deneyim ve etkileşim, okuma, gençlik)"
+        },
+        {
+          "k": "g5",
+          "l": "Hedef 5: Hayat boyu öğrenme, kültür ve sanat, kütüphaneler"
+        },
+        {
+          "k": "g6",
+          "l": "Hedef 6: Spor, fiziksel güç, beslenme eğitimi"
+        },
+        {
+          "k": "g7",
+          "l": "Hedef 7: Yerel tarih ve kültürü aktarma (kültür varlıkları, Komaki Dağı tarihî alanı)"
+        },
+        {
+          "k": "plan",
+          "l": "Kısım 2, Bölüm 1: Planın temelleri / Bölüm 3: Uygulama"
+        }
+      ]
+    },
+    "53074": {
+      "topics": [
+        {
+          "k": "w0",
+          "l": "Planın tamamı (şehir konsepti, üç vizyon, dört ortak bakış açısı)"
+        },
+        {
+          "k": "w1",
+          "l": "Sütun 1: Komaki'nin yönetimi (maliye, kamu hizmetleri, iş birliği)"
+        },
+        {
+          "k": "w2",
+          "l": "Sütun 2: Çocukların bugünü ve geleceği (çocuk, genç ve aile desteği; okul öncesi eğitim ve kreş)"
+        },
+        {
+          "k": "w3",
+          "l": "Sütun 3: Eğitim ve kültür (okul eğitimi ve ortamı, Komaki Dağı ve kültür varlıkları, kültür ve sanat, spor)"
+        },
+        {
+          "k": "w4",
+          "l": "Sütun 4: Kazanma gücü ve canlılık (yerel kaynakların tanıtımı, ticaret, sanayi ve yatırım, tarım)"
+        },
+        {
+          "k": "w5",
+          "l": "Sütun 5: Kentsel gelişim ve ulaşım (şehir alanları, toplu taşıma, yollar ve nehirler)"
+        },
+        {
+          "k": "w6",
+          "l": "Sütun 6: Yaşam ve konut (su ve kanalizasyon, parklar ve yeşil alanlar, konut ve yerleşim)"
+        },
+        {
+          "k": "w7",
+          "l": "Sütun 7: Sağlık ve refah (sağlık, yaşam desteği, yaşlılar ve bakım, engelliler, yerel sağlık hizmetleri)"
+        },
+        {
+          "k": "w8",
+          "l": "Sütun 8: Güvenlik (afetler, trafik güvenliği ve suç önleme, itfaiye ve acil durum)"
+        },
+        {
+          "k": "w9",
+          "l": "Sütun 9: Çevre ve birlikte yaşam (çok kültürlülük ve toplumsal cinsiyet eşitliği, atık ve enerji, doğa ve yaşam çevresi)"
+        }
+      ]
+    }
+  }
+}

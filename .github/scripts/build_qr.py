@@ -50,6 +50,7 @@ PAGES = {
     "quiz": "quiz.html",
     "shinooka": "shinooka.html",
     "history": "history.html",
+    "pubcom": "pubcom.html",
 }
 
 # 紙に印刷して読むので、誤り訂正は高め（H）にしておく。折り目や汚れに強い。

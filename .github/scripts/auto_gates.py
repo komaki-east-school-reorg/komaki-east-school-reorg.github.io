@@ -243,6 +243,7 @@ PERMITTED_HOSTS = {
     "x.com", "social-plugins.line.me", "line.me", "b.hatena.ne.jp", "s.hatena.ne.jp",
     "note.com", "www.threads.net", "bsky.app", "www.reddit.com",   # 共有ボタン・はてなスター
     "komaki-saihen.goatcounter.com",               # 閲覧数の集計（COUNTER）
+    "api.anthropic.com",                           # パブコメジェネレータの「自分の API キーで整える」（ANTHROPIC_API_FILES だけ）
     "www.city.kasugai.lg.jp",                      # 春日井市（パスは KASUGAI_PATHS、about.html と js/main.js だけ）
     "github.com",                                  # ご意見の Issue フォーム
     "logoform.jp",                                 # 東部まちづくりプラットフォームの登録フォーム
@@ -367,6 +368,12 @@ PERMITTED_SNS = {
 # 増やす・移すときは CLAUDE.md・CONTRIBUTING.txt 規則1・README.md・site.html#privacy も同時に更新すること。
 PERMITTED_COUNTER = ("komaki-saihen.goatcounter.com/count",)
 COUNTER_FILES = ("js/main.js",)
+
+# パブコメジェネレータ（pubcom.html、2026-12-05 ユーザー指示）のオプション「自分の API キーで整える」。
+# 読者が自分のキーを入れてボタンを押したときだけ、ブラウザから Messages API を直接呼ぶ。
+# 送り先はこの1本、書いてよいのは js/pubcom.js だけ。増やす・移すときは CLAUDE.md・CONTRIBUTING.txt 規則1・README.md も直す。
+PERMITTED_ANTHROPIC = ("/v1/messages",)
+ANTHROPIC_API_FILES = ("js/pubcom.js",)
 
 # 読者の声の窓口（GitHub の Issue フォーム。2026-10-24 ユーザー指示）。site.html#feedback だけ（2026-10-30 に index.html から移した）。
 PERMITTED_GITHUB = (
@@ -734,6 +741,10 @@ def main():
                 path = re.split(r"[?#]", m.group(2), 1)[0] or "/"
                 if path not in SHOUNJI_PATHS or p != "community.html":
                     host_violations.append(f"{p}: 許可外の福厳寺 あきば大祭のURL {path[:80]}")
+            elif host == "api.anthropic.com":
+                path = re.split(r"[?#]", m.group(2), 1)[0]
+                if path not in PERMITTED_ANTHROPIC or p not in ANTHROPIC_API_FILES:
+                    host_violations.append(f"{p}: api.anthropic.com は {', '.join(ANTHROPIC_API_FILES)} の {PERMITTED_ANTHROPIC[0]} だけ")
             elif host == "www.komaki-bunka.or.jp":
                 path = re.split(r"[?#]", m.group(2), 1)[0]
                 if path not in BUNKA_PATHS:

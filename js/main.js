@@ -4119,7 +4119,7 @@ window.KomakiGrade = (function () {
   var qrNoteTpl = tplSpan('share_qr_note', '読み取ると、このページを表示中の言語で開きます。チラシや掲示にお使いください。');
   var qrSaveTpl = tplSpan('share_qr_save', '画像を保存');
   var qrCloseTpl = tplSpan('share_qr_close', '閉じる');
-  var QR_PAGES = ['index', 'about', 'schedule', 'faq', 'bus', 'clubs', 'council', 'community', 'map', 'nationwide', 'review', 'analysis', 'naze', 'site', 'quiz', 'shinooka', 'history'];
+  var QR_PAGES = ['index', 'about', 'schedule', 'faq', 'bus', 'clubs', 'council', 'community', 'map', 'nationwide', 'review', 'analysis', 'naze', 'site', 'quiz', 'shinooka', 'history', 'pubcom'];
   var PAGE_ID_SB = document.documentElement.getAttribute('data-page') ||
     (location.pathname.match(/([^/]+)\.html$/) || ['', 'index'])[1] || 'index';
   var qrDlg = null;
@@ -5903,6 +5903,7 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
     source: {ja:'出典', en:'Source', pt:'Fonte', vi:'Nguồn', tl:'Pinagkunan', es:'Fuente', zh:'来源', id:'Sumber', ko:'출처', ne:'स्रोत', tr:'Kaynak', my:'ရင်းမြစ်', ur:'ماخذ', th:'แหล่งที่มา'},
     srcname:{ja:'小牧市「パブリックコメント」', en:'Komaki City “Public Comments” (Japanese)', pt:'Prefeitura de Komaki “Public Comments” (em japonês)', vi:'Thành phố Komaki “Public Comments” (tiếng Nhật)', tl:'Lungsod ng Komaki “Public Comments” (Hapon)', es:'Municipio de Komaki “Public Comments” (en japonés)', zh:'小牧市“公众意见征集”（日文）', id:'Kota Komaki “Public Comments” (bahasa Jepang)', ko:'고마키시 「퍼블릭 코멘트」(일본어)', ne:'कोमाकी नगर “Public Comments” (जापानी)', tr:'Komaki Belediyesi “Public Comments” (Japonca)', my:'Komaki မြို့ “Public Comments” (ဂျပန်)', ur:'کوماکی شہر “عوامی رائے” (جاپانی)', th:'เมืองโคมากิ “การรับฟังความคิดเห็นสาธารณะ” (ภาษาญี่ปุ่น)'},
     empty:  {ja:'いま、該当する意見募集は見つかっていません。', en:'No matching public comment periods at the moment.', pt:'No momento, não há consultas correspondentes.', vi:'Hiện chưa có đợt lấy ý kiến phù hợp.', tl:'Wala pang katugmang public comment sa ngayon.', es:'Por ahora no hay consultas que correspondan.', zh:'目前没有相关的意见征集。', id:'Saat ini belum ada konsultasi yang sesuai.', ko:'지금은 해당하는 의견 모집이 없습니다.', ne:'अहिले मिल्ने राय सङ्कलन छैन।', tr:'Şu anda uygun bir görüş toplama yok.', my:'ယခု ကိုက်ညီသော အကြံပြုချက် ကောက်ခံမှု မရှိပါ။', ur:'اس وقت عوامی رائے کی کوئی متعلقہ مدت نہیں۔', th:'ขณะนี้ไม่มีการรับฟังความคิดเห็นที่เกี่ยวข้อง'},
+    write:  {ja:'この案件で意見を書く（パブコメジェネレータ）→', en:'Write a comment on this (comment generator) →', pt:'Escrever uma opinião sobre esta consulta (gerador) →', vi:'Viết góp ý cho đợt này (công cụ soạn) →', tl:'Sumulat ng komento dito (generator) →', es:'Escribir una opinión sobre esta consulta (generador) →', zh:'就此项目撰写意见（意见生成器）→', id:'Tulis pendapat untuk konsultasi ini (pembuat pendapat) →', ko:'이 안건에 의견 쓰기(의견문 만들기) →', ne:'यस विषयमा राय लेख्नुहोस् (राय बनाउने साधन) →', tr:'Bu konuya görüş yaz (görüş oluşturucu) →', my:'ဤကိစ္စအတွက် အကြံရေးရန် (အကြံပြုစာ ဖန်တီးကိရိယာ) →', ur:'اس پر رائے لکھیں (رائے ساز) ←', th:'เขียนความเห็นในเรื่องนี้ (ตัวช่วยเขียนความเห็น) →'},
     error:  {ja:'意見募集の一覧を取得できませんでした。', en:'Could not load the public comment list.', pt:'Não foi possível carregar a lista.', vi:'Không tải được danh sách.', tl:'Hindi ma-load ang listahan.', es:'No se pudo cargar la lista.', zh:'无法加载意见征集列表。', id:'Gagal memuat daftar.', ko:'의견 모집 목록을 가져오지 못했습니다.', ne:'सूची लोड गर्न सकिएन।', tr:'Liste yüklenemedi.', my:'စာရင်းကို မဖွင့်နိုင်ပါ။', ur:'عوامی رائے کی فہرست لوڈ نہیں ہو سکی۔', th:'โหลดรายการรับฟังความคิดเห็นไม่สำเร็จ'}
   };
   function tt(k) { return T[k][_l] || T[k].en; }
@@ -5935,6 +5936,8 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
              '<span class="tobu-from"><span class="tobu-label">' + esc(tt('period')) + '</span>' + esc(fmtDate(it.start) + dash + fmtDate(it.end)) + '</span>' +
              (it.dept ? '<span class="tobu-from"><span class="tobu-label">' + esc(tt('dept')) + '</span><span lang="ja" translate="no">' + esc(it.dept) + '</span></span>' : '') +
              (marks ? '<span class="pc-tags">' + marks + '</span>' : '') +
+             // 募集中の案件だけ、パブコメジェネレータ（pubcom.html、2026-12-05）へ
+             (st === 'open' && /^\d+$/.test(it.id || '') ? '<a class="pc-write" href="pubcom.html?id=' + esc(it.id) + '">' + esc(tt('write')) + '</a>' : '') +
            '</li>';
   }
 

@@ -1,0 +1,319 @@
+{
+  "ui": {
+    "step_case": "Konsultasi mana",
+    "case_none": "Saat ini tidak ada konsultasi publik yang dibuka. Jika kota membuka yang baru, Anda dapat memilihnya di sini.",
+    "case_period": "Periode",
+    "case_dept": "Bagian",
+    "case_open": "Buka halaman kota tentang konsultasi ini (bahasa Jepang)",
+    "step_who": "Tentang Anda",
+    "resid_q": "Kategori pada formulir pendapat kota (pilih satu)",
+    "attr_q": "Peran yang sesuai (boleh lebih dari satu; boleh dilewati)",
+    "attr_other": "Peran lain (isi bebas)",
+    "step_topics": "Bagian mana",
+    "topics_q": "Pilih bagian rencana yang ingin Anda beri pendapat (boleh lebih dari satu)",
+    "topics_none": "Daftar bagian untuk konsultasi ini belum kami siapkan. Pilih “Rencana secara keseluruhan” atau “Bagian lain”.",
+    "topic_all": "Rencana secara keseluruhan",
+    "topic_other": "Bagian lain (tulis sendiri)",
+    "topic_other_ph": "mis.: Bab II, grafik di hlm. 12",
+    "step_each": "Pendapat Anda untuk tiap bagian",
+    "stance_q": "Pandangan Anda tentang bagian ini",
+    "summary_q": "Dalam satu kalimat (boleh dikosongkan)",
+    "reason_q": "Alasan (boleh lebih dari satu)",
+    "reason_free": "Alasan lebih rinci (keadaan atau pengalaman Anda)",
+    "req_q": "Yang Anda harapkan dari kota (boleh lebih dari satu)",
+    "req_free": "Usulan konkret (yang perlu ditambahkan, angka yang perlu diubah, dll.)",
+    "warn_reason": "Belum ada alasan yang dipilih. Pendapat tanpa alasan mungkin tidak diperlakukan sebagai pendapat oleh kota.",
+    "pick_topic": "Pilih setidaknya satu bagian di atas.",
+    "step_out": "Pendapat Anda yang sudah jadi",
+    "addr": "Alamat",
+    "name": "Nama",
+    "private": "Alamat dan nama hanya dimasukkan ke teks. Tidak disimpan dan tidak dikirim.",
+    "need_name": "Sebelum mengirim, pastikan menulis alamat dan nama. Pendapat tanpa itu tidak diterima.",
+    "lang_note": "Teks yang jadi berbahasa Jepang. Yang Anda tulis di kolom bebas tetap dalam bahasa yang Anda pakai.",
+    "copy": "Salin teks",
+    "copied": "Tersalin",
+    "count": "{n} karakter",
+    "submit_h": "Cara mengirim (dari halaman kota)",
+    "submit_more": "Periksa rincian di halaman konsultasi, misalnya kapan memakai formulir kertas dan kapan formulir daring.",
+    "ai_h": "Rapikan teks dengan AI (opsional)",
+    "ai_copy": "Salin permintaan untuk AI",
+    "ai_copy_note": "Tempelkan ke AI yang Anda pakai (seperti Claude) agar teks lebih mudah dibaca tanpa mengubah makna. Alamat dan nama tidak disertakan.",
+    "ai_key_h": "Rapikan di sini dengan kunci API Anda sendiri (lanjutan)",
+    "ai_key": "Kunci API Claude",
+    "ai_remember": "Ingat di perangkat ini",
+    "ai_key_note": "Saat tombol ditekan, pendapat Anda (tanpa alamat dan nama) dan kunci dikirim langsung ke Anthropic, dan biayanya ditanggung pemilik kunci. Tidak ada yang sampai ke situs ini.",
+    "ai_run": "Rapikan dengan AI",
+    "ai_running": "Sedang diproses…",
+    "ai_done": "Diganti dengan versi AI. Pastikan memeriksa isinya.",
+    "ai_undo": "Kembalikan",
+    "ai_err": "Gagal ({e})",
+    "ai_forget": "Hapus kunci yang disimpan",
+    "reset": "Mulai lagi"
+  },
+  "common": {
+    "resid": [
+      {
+        "k": "live",
+        "l": "Tinggal di Komaki"
+      },
+      {
+        "k": "work",
+        "l": "Bekerja di Komaki"
+      },
+      {
+        "k": "school",
+        "l": "Bersekolah di Komaki"
+      },
+      {
+        "k": "other",
+        "l": "Lainnya"
+      }
+    ],
+    "attr": [
+      {
+        "k": "east",
+        "l": "Tinggal di wilayah timur (distrik Shinooka)"
+      },
+      {
+        "k": "parent",
+        "l": "Orang tua murid SD atau SMP"
+      },
+      {
+        "k": "small",
+        "l": "Orang tua anak yang belum bersekolah"
+      },
+      {
+        "k": "student",
+        "l": "Pelajar / mahasiswa"
+      },
+      {
+        "k": "biz",
+        "l": "Bekerja atau berusaha di wilayah ini"
+      },
+      {
+        "k": "comm",
+        "l": "Ikut kegiatan lokal (rukun warga, relawan, dll.)"
+      },
+      {
+        "k": "care",
+        "l": "Tinggal bersama atau merawat anggota keluarga lansia"
+      }
+    ],
+    "stance": [
+      {
+        "k": "agree",
+        "l": "Setuju"
+      },
+      {
+        "k": "mostly",
+        "l": "Umumnya setuju, tetapi meminta perubahan atau tambahan"
+      },
+      {
+        "k": "oppose",
+        "l": "Tidak setuju dan meminta peninjauan ulang"
+      },
+      {
+        "k": "ask",
+        "l": "Bertanya / meminta penjelasan"
+      }
+    ],
+    "reason": [
+      {
+        "k": "good",
+        "l": "Diharapkan memperbaiki kehidupan sehari-hari"
+      },
+      {
+        "k": "keep",
+        "l": "Melanjutkan upaya yang ada itu penting"
+      },
+      {
+        "k": "data",
+        "l": "Data atau penjelasan pendukung kurang"
+      },
+      {
+        "k": "local",
+        "l": "Kondisi setempat belum tercermin"
+      },
+      {
+        "k": "child",
+        "l": "Dampaknya besar bagi anak dan generasi muda"
+      },
+      {
+        "k": "elder",
+        "l": "Dampaknya besar bagi lansia dan yang sulit bepergian"
+      },
+      {
+        "k": "measure",
+        "l": "Target dan cara mengukur hasil sulit dipahami"
+      },
+      {
+        "k": "voice",
+        "l": "Kesempatan mendengar warga masih kurang"
+      },
+      {
+        "k": "cost",
+        "l": "Khawatir soal biaya dan keuangan kota"
+      }
+    ],
+    "req": [
+      {
+        "k": "keep",
+        "l": "Jalankan kebijakan ini dengan mantap"
+      },
+      {
+        "k": "number",
+        "l": "Tetapkan target angka atau tenggat yang konkret"
+      },
+      {
+        "k": "explain",
+        "l": "Jelaskan pemikiran dan dasarnya di dalam rencana"
+      },
+      {
+        "k": "local",
+        "l": "Tambahkan langkah yang sesuai kondisi setempat"
+      },
+      {
+        "k": "hear",
+        "l": "Adakan penjelasan bagi warga atau forum mendengar pendapat"
+      },
+      {
+        "k": "review",
+        "l": "Periksa kemajuan secara berkala dan umumkan hasilnya"
+      }
+    ]
+  },
+  "cases": {
+    "53096": {
+      "topics": [
+        {
+          "k": "intro",
+          "l": "Bab I: Pendahuluan (termasuk kebijakan tinjauan tengah periode)"
+        },
+        {
+          "k": "now",
+          "l": "Bab II: Kondisi dan tantangan wilayah timur"
+        },
+        {
+          "k": "vision",
+          "l": "Bab III: Gambaran masa depan / Bab IV: Visi"
+        },
+        {
+          "k": "v1kids",
+          "l": "Bab V, Visi 1, kebijakan 2: Lingkungan yang menarik bagi keluarga yang membesarkan anak"
+        },
+        {
+          "k": "v1infra",
+          "l": "Bab V, Visi 1, kebijakan 5: Pemanfaatan infrastruktur kota (ruang publik, transportasi, lahan dan fasilitas tak terpakai)"
+        },
+        {
+          "k": "v1other",
+          "l": "Bab V, Visi 1, kebijakan 1, 3 dan 4: Lansia, kaum muda, interaksi warga"
+        },
+        {
+          "k": "v2",
+          "l": "Bab V, Visi 2: Kota tempat beragam pekerjaan hidup berdampingan (pertanian, perdagangan dan industri, usaha baru)"
+        },
+        {
+          "k": "v3",
+          "l": "Bab V, Visi 3: Kota yang menarik dikunjungi dan ditinggali (sumber daya lokal, informasi, hunian, menyambut pendatang)"
+        },
+        {
+          "k": "promo",
+          "l": "Bab VI: Cara pelaksanaan (menghubungkan orang, menjaga kegiatan lokal, pemantauan kemajuan)"
+        },
+        {
+          "k": "kpi",
+          "l": "Bab VII: Indikator (KPI dan indikator acuan)"
+        }
+      ]
+    },
+    "53093": {
+      "topics": [
+        {
+          "k": "taikou",
+          "l": "Bagian 1: Garis besar pendidikan (filosofi, sosok manusia yang dituju, tujuan dasar)"
+        },
+        {
+          "k": "g1",
+          "l": "Tujuan 1: Pembelajaran yang menumbuhkan kemampuan membuka masa depan (kebijakan 1–5)"
+        },
+        {
+          "k": "s3",
+          "l": "Kebijakan 3: Membangun sekolah baru untuk masa depan (penataan ulang sekolah, rute ke sekolah, bus sekolah)"
+        },
+        {
+          "k": "g2",
+          "l": "Tujuan 2: Menanggapi kebutuhan pendidikan yang beragam (tidak bersekolah, pendidikan kebutuhan khusus, anak berakar asing, dukungan bersekolah)"
+        },
+        {
+          "k": "g3",
+          "l": "Tujuan 3: Lingkungan pendidikan yang aman dan baik (digitalisasi pendidikan, kerja guru, gedung sekolah, keamanan bersama warga)"
+        },
+        {
+          "k": "g4",
+          "l": "Tujuan 4: Menumbuhkan hati yang kaya (moral dan sosial, pengalaman dan interaksi, membaca, remaja)"
+        },
+        {
+          "k": "g5",
+          "l": "Tujuan 5: Belajar sepanjang hayat, budaya dan seni, perpustakaan"
+        },
+        {
+          "k": "g6",
+          "l": "Tujuan 6: Olahraga, kebugaran, pendidikan gizi"
+        },
+        {
+          "k": "g7",
+          "l": "Tujuan 7: Mewariskan sejarah dan budaya daerah (cagar budaya, situs bersejarah Gunung Komaki)"
+        },
+        {
+          "k": "plan",
+          "l": "Bagian 2, Bab 1: Dasar rencana / Bab 3: Cara pelaksanaan"
+        }
+      ]
+    },
+    "53074": {
+      "topics": [
+        {
+          "k": "w0",
+          "l": "Rencana secara keseluruhan (konsep kota, tiga visi, empat sudut pandang bersama)"
+        },
+        {
+          "k": "w1",
+          "l": "Pilar 1: Pengelolaan Komaki (keuangan, layanan publik, kolaborasi)"
+        },
+        {
+          "k": "w2",
+          "l": "Pilar 2: Anak-anak kini dan nanti (dukungan anak, remaja dan keluarga; pendidikan usia dini dan penitipan anak)"
+        },
+        {
+          "k": "w3",
+          "l": "Pilar 3: Pendidikan dan budaya (pendidikan dan lingkungan sekolah, Gunung Komaki dan cagar budaya, budaya dan seni, olahraga)"
+        },
+        {
+          "k": "w4",
+          "l": "Pilar 4: Daya ekonomi dan keramaian (promosi sumber daya lokal, perdagangan, industri dan investasi, pertanian)"
+        },
+        {
+          "k": "w5",
+          "l": "Pilar 5: Pembangunan kota dan transportasi (kawasan kota, transportasi umum, jalan dan sungai)"
+        },
+        {
+          "k": "w6",
+          "l": "Pilar 6: Kehidupan dan hunian (air bersih dan limbah, taman dan ruang hijau, hunian dan menetap)"
+        },
+        {
+          "k": "w7",
+          "l": "Pilar 7: Kesehatan dan kesejahteraan (kesehatan, dukungan hidup, lansia dan perawatan, penyandang disabilitas, layanan medis setempat)"
+        },
+        {
+          "k": "w8",
+          "l": "Pilar 8: Keamanan (bencana, keselamatan lalu lintas dan pencegahan kejahatan, pemadam kebakaran dan darurat)"
+        },
+        {
+          "k": "w9",
+          "l": "Pilar 9: Lingkungan dan hidup bersama (multikultural dan kesetaraan gender, sampah dan energi, alam dan lingkungan hidup)"
+        }
+      ]
+    }
+  }
+}

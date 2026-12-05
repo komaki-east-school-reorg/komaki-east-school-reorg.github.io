@@ -23,6 +23,7 @@ site.html           このサイトについて（2026-10-30 に index.html か�
 quiz.html           東部たんけんクイズの専用ページ（2026-11-22）。答えに合わせて次の問題を選ぶ。テーマの制覇マップ。
 shinooka.html       「篠岡」の名前の由来と当サイトの見解（2026-11-22）。地域のレガシーの「篠岡」カードからリンク
 history.html        東部の記録を読む（2026-11-30）。『東春日井郡誌』と情報誌「飛行船」をもとにした事実のページ。クイズの飛び先でもある
+pubcom.html         パブコメジェネレータ（2026-12-05）。市の意見募集の案件を選び、質問に答えると意見文（該当箇所・要旨・理由・提案）ができる
 404.html            存在しない URL を開いたときに GitHub Pages が返すページ。主なページと12言語への入口（noindex・sitemap 対象外・共有欄なし）。深いパスでも崩れないよう <base href="/"> を持つ。
 
 ■ スタイル
@@ -42,6 +43,7 @@ manifest.<言語>.webmanifest  ウェブアプリのマニフェスト（12言�
 js/i18n.js          言語JSONファイルを非同期取得してページ内テキストを多言語に切り替える国際化スクリプト。
 js/main.js          ハンバーガーメニュー・カレンダー・日付自動ステータス更新・公式ニュース表示・共有ボタン（SNS＋はてな）・学年ビュー（schedule.html）・回覧板シート印刷などのUIロジックを担うメインスクリプト。
 js/quiz.js          東部たんけんクイズの出題と画面（index・community・quiz の3ページだけで読む）。
+js/pubcom.js        パブコメジェネレータ（pubcom.html だけで読む）。意見文を端末の中で組み立てる。オプションで読者自身の API キーから api.anthropic.com を呼ぶ
 
 ■ データ
 data/news.json              GitHub Actionsが定期取得した市公式サイトの最新お知らせを格納するJSONファイル。
@@ -180,5 +182,6 @@ calendar.<lang>.ics 購読できるカレンダー（12言語、自動生成・�
 .github/workflows/quiz-candidates.yml  東部たんけんクイズの候補を週1回 AI が探し Issue にする（サイトは変更しない）
 .github/scripts/quiz_candidates.py  候補を検査して Issue の本文に整える
 data/quiz/<言語>.json  東部たんけんクイズの問題（手で直す）
+data/pubcom_gen/<言語>.json  パブコメジェネレータの質問・選択肢・案件ごとの論点（手で直す）。o は意見文に入る日本語で ja.json だけが持つ
 data/quiz_meta.json  クイズの問題の難しさ（1〜5）と、かんたん→むずかしいに並べたつながり（手で直す）
 data/quiz_facts.json クイズの「組み立てる問題」の元（手で直す）。確かめた事実（町・種類・年・月）と13言語の名前、型 gt_*。js/quiz.js の QUIZ GEN が出題のたびに問題を組み立てる（2026-11-28）

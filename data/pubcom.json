@@ -1,5 +1,5 @@
 {
-  "description": "市のパブリックコメント（意見募集）のうち、東部・市全体の計画・教育・子どもに関わるもの（自動生成・手編集不可）。.github/scripts/build_pubcom.py が data/official_pages/admin-shisei-shisei-2-*.txt から組み立てる。募集の終わりが遅い順に10件。reasons は east（東部の地名）/ city（まちづくり・都市計画など）/ edu（教育・子ども）。events はスケジュールに自動で載る募集期間（events.json に同じ \"pubcom\" の予定があれば描かない）。",
+  "description": "市のパブリックコメント（意見募集）のうち、東部・市全体の計画・教育・子どもに関わるもの（自動生成・手編集不可）。.github/scripts/build_pubcom.py が data/official_pages/admin-shisei-shisei-2-*.txt から組み立てる。募集の終わりが遅い順に10件。reasons は east（東部の地名）/ city（まちづくり・都市計画など）/ edu（教育・子ども）。submit は案件のページの「意見の提出方法」（pubcom.html のパブコメジェネレータが日本語のまま出す）。events はスケジュールに自動で載る募集期間（events.json に同じ \"pubcom\" の予定があれば描かない）。",
   "source_label": "小牧市 パブリックコメント",
   "matched": 5,
   "items": [
@@ -15,6 +15,9 @@
         "east"
       ],
       "slug": "admin-shisei-shisei-2-R8zyoukyou-53096",
+      "submit": {
+        "how": "東部まちづくり推進室へ持参、郵送、メールまたはファクス（※12月28日(月曜日)必着）"
+      },
       "url": "https://www.city.komaki.aichi.jp/admin/shisei/shisei/2/R8zyoukyou/53096.html"
     },
     {
@@ -29,6 +32,9 @@
         "edu"
       ],
       "slug": "admin-shisei-shisei-2-R8zyoukyou-53093",
+      "submit": {
+        "how": "秘書政策課へメール、郵送または持参"
+      },
       "url": "https://www.city.komaki.aichi.jp/admin/shisei/shisei/2/R8zyoukyou/53093.html"
     },
     {
@@ -43,6 +49,9 @@
         "city"
       ],
       "slug": "admin-shisei-shisei-2-R8zyoukyou-53074",
+      "submit": {
+        "how": "秘書政策課へ持参、郵送、ファックス、メールまたはメールフォーム"
+      },
       "url": "https://www.city.komaki.aichi.jp/admin/shisei/shisei/2/R8zyoukyou/53074.html"
     },
     {

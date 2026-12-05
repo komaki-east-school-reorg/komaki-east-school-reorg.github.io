@@ -1,0 +1,319 @@
+{
+  "ui": {
+    "step_case": "Which consultation",
+    "case_none": "No public comment period is open right now. When the city opens a new one, you can choose it here.",
+    "case_period": "Period",
+    "case_dept": "Office",
+    "case_open": "Open the city's page for this consultation (Japanese)",
+    "step_who": "About you",
+    "resid_q": "Category on the city's comment form (choose one)",
+    "attr_q": "Roles that apply to you (any number; optional)",
+    "attr_other": "Other role (free text)",
+    "step_topics": "Which parts",
+    "topics_q": "Choose the parts of the plan you want to comment on (any number)",
+    "topics_none": "We have not prepared a list of parts for this consultation yet. Choose “The plan as a whole” or “Another part”.",
+    "topic_all": "The plan as a whole",
+    "topic_other": "Another part (write it yourself)",
+    "topic_other_ph": "e.g. Chapter II, the chart on p. 12",
+    "step_each": "Your comment on each part",
+    "stance_q": "Your view of this part",
+    "summary_q": "In one sentence (optional)",
+    "reason_q": "Your reasons (any number)",
+    "reason_free": "Your reasons in more detail (your situation or experience)",
+    "req_q": "What you want the city to do (any number)",
+    "req_free": "Concrete proposal (what to add, which figure to change, etc.)",
+    "warn_reason": "No reason is selected. The city may not treat a comment without reasons as a comment.",
+    "pick_topic": "Choose at least one part above.",
+    "step_out": "Your finished comment",
+    "addr": "Address",
+    "name": "Name",
+    "private": "Your address and name are only inserted into the text. They are not saved or sent anywhere.",
+    "need_name": "Before you submit, be sure to write your address and name. Comments without them are not accepted.",
+    "lang_note": "The finished text is in Japanese. Anything you typed in the free-text boxes stays in the language you wrote it in.",
+    "copy": "Copy the text",
+    "copied": "Copied",
+    "count": "{n} characters",
+    "submit_h": "How to submit (from the city's page)",
+    "submit_more": "Check the consultation page for details, such as when to use the paper form and when to use the online form.",
+    "ai_h": "Polish the text with AI (optional)",
+    "ai_copy": "Copy a request for an AI",
+    "ai_copy_note": "Paste it into the AI you use (such as Claude) and it will make the text easier to read without changing its meaning. Your address and name are not included.",
+    "ai_key_h": "Polish it here with your own API key (advanced)",
+    "ai_key": "Claude API key",
+    "ai_remember": "Remember on this device",
+    "ai_key_note": "When you press the button, your comment (without address and name) and your key are sent directly to Anthropic, and the key's owner pays for it. Nothing reaches this site.",
+    "ai_run": "Polish with AI",
+    "ai_running": "Working…",
+    "ai_done": "Replaced with the AI's version. Be sure to check the content.",
+    "ai_undo": "Undo",
+    "ai_err": "Something went wrong ({e})",
+    "ai_forget": "Forget the saved key",
+    "reset": "Start over"
+  },
+  "common": {
+    "resid": [
+      {
+        "k": "live",
+        "l": "Live in Komaki"
+      },
+      {
+        "k": "work",
+        "l": "Work in Komaki"
+      },
+      {
+        "k": "school",
+        "l": "Study in Komaki"
+      },
+      {
+        "k": "other",
+        "l": "Other"
+      }
+    ],
+    "attr": [
+      {
+        "k": "east",
+        "l": "I live in the eastern (Shinooka) district"
+      },
+      {
+        "k": "parent",
+        "l": "Parent of an elementary or junior high school student"
+      },
+      {
+        "k": "small",
+        "l": "Parent of a child not yet in school"
+      },
+      {
+        "k": "student",
+        "l": "Student"
+      },
+      {
+        "k": "biz",
+        "l": "I work or run a business in the area"
+      },
+      {
+        "k": "comm",
+        "l": "I take part in local activities (neighborhood association, volunteering, etc.)"
+      },
+      {
+        "k": "care",
+        "l": "I live with or care for an elderly family member"
+      }
+    ],
+    "stance": [
+      {
+        "k": "agree",
+        "l": "I agree"
+      },
+      {
+        "k": "mostly",
+        "l": "I mostly agree, but ask for changes or additions"
+      },
+      {
+        "k": "oppose",
+        "l": "I disagree and ask for a review"
+      },
+      {
+        "k": "ask",
+        "l": "I have a question / ask for an explanation"
+      }
+    ],
+    "reason": [
+      {
+        "k": "good",
+        "l": "It should improve daily life"
+      },
+      {
+        "k": "keep",
+        "l": "Continuing current efforts matters"
+      },
+      {
+        "k": "data",
+        "l": "Supporting data or explanation is lacking"
+      },
+      {
+        "k": "local",
+        "l": "Local circumstances are not reflected"
+      },
+      {
+        "k": "child",
+        "l": "It strongly affects children and young people"
+      },
+      {
+        "k": "elder",
+        "l": "It strongly affects older people and those with limited transportation"
+      },
+      {
+        "k": "measure",
+        "l": "Goals and how results are measured are unclear"
+      },
+      {
+        "k": "voice",
+        "l": "There are too few chances to hear residents"
+      },
+      {
+        "k": "cost",
+        "l": "I am concerned about the cost and the city's finances"
+      }
+    ],
+    "req": [
+      {
+        "k": "keep",
+        "l": "Carry this policy out steadily as it is"
+      },
+      {
+        "k": "number",
+        "l": "Set concrete numerical targets or deadlines"
+      },
+      {
+        "k": "explain",
+        "l": "Explain the reasoning and evidence in the plan"
+      },
+      {
+        "k": "local",
+        "l": "Add measures suited to local circumstances"
+      },
+      {
+        "k": "hear",
+        "l": "Hold briefings for residents or meetings to hear their views"
+      },
+      {
+        "k": "review",
+        "l": "Check progress regularly and publish the results"
+      }
+    ]
+  },
+  "cases": {
+    "53096": {
+      "topics": [
+        {
+          "k": "intro",
+          "l": "Chapter I: Background (including the mid-term review policy)"
+        },
+        {
+          "k": "now",
+          "l": "Chapter II: Current situation and issues of the eastern area"
+        },
+        {
+          "k": "vision",
+          "l": "Chapter III: Future vision / Chapter IV: Visions"
+        },
+        {
+          "k": "v1kids",
+          "l": "Chapter V, Vision 1, policy 2: An attractive environment for families raising children"
+        },
+        {
+          "k": "v1infra",
+          "l": "Chapter V, Vision 1, policy 5: Making good use of urban infrastructure (public spaces, transportation, unused land and facilities)"
+        },
+        {
+          "k": "v1other",
+          "l": "Chapter V, Vision 1, policies 1, 3 and 4: Older people, young people, interaction among residents"
+        },
+        {
+          "k": "v2",
+          "l": "Chapter V, Vision 2: A town where many kinds of work coexist and last (farming, commerce and industry, new businesses)"
+        },
+        {
+          "k": "v3",
+          "l": "Chapter V, Vision 3: A town people want to visit and live in (local resources, publicity, housing, welcoming newcomers)"
+        },
+        {
+          "k": "promo",
+          "l": "Chapter VI: How the plan is carried out (connecting people, sustaining local activities, progress checks)"
+        },
+        {
+          "k": "kpi",
+          "l": "Chapter VII: Indicators (KPI and reference indicators)"
+        }
+      ]
+    },
+    "53093": {
+      "topics": [
+        {
+          "k": "taikou",
+          "l": "Part 1: Education Charter (basic philosophy, the people we hope to raise, basic goals)"
+        },
+        {
+          "k": "g1",
+          "l": "Basic goal 1: Learning that builds the power to shape the future (measures 1–5)"
+        },
+        {
+          "k": "s3",
+          "l": "Measure 3: Building new schools for the future (school reorganization, school routes, school buses)"
+        },
+        {
+          "k": "g2",
+          "l": "Basic goal 2: Meeting diverse educational needs (school non-attendance, special needs education, children with roots abroad, support for schooling)"
+        },
+        {
+          "k": "g3",
+          "l": "Basic goal 3: A safe, secure and good learning environment (education DX, teachers' working conditions, school buildings, safety with the community)"
+        },
+        {
+          "k": "g4",
+          "l": "Basic goal 4: Nurturing a rich heart (morals and social skills, hands-on activities, reading, youth development)"
+        },
+        {
+          "k": "g5",
+          "l": "Basic goal 5: Lifelong learning, culture and the arts, libraries"
+        },
+        {
+          "k": "g6",
+          "l": "Basic goal 6: Sports, physical fitness, food education"
+        },
+        {
+          "k": "g7",
+          "l": "Basic goal 7: Passing on local history and culture (cultural properties, Mt. Komaki historic site)"
+        },
+        {
+          "k": "plan",
+          "l": "Part 2, Chapter 1: Basics of the plan / Chapter 3: How the plan is carried out"
+        }
+      ]
+    },
+    "53074": {
+      "topics": [
+        {
+          "k": "w0",
+          "l": "The plan as a whole (town concept, three city visions, four shared perspectives)"
+        },
+        {
+          "k": "w1",
+          "l": "Policy pillar 1: Running Komaki City (finances, public services, collaboration)"
+        },
+        {
+          "k": "w2",
+          "l": "Policy pillar 2: Children now and in the future (support for children, youth and parents; early childhood education and childcare)"
+        },
+        {
+          "k": "w3",
+          "l": "Policy pillar 3: Education and culture (school education and environment, Mt. Komaki and cultural properties, culture and the arts, sports)"
+        },
+        {
+          "k": "w4",
+          "l": "Policy pillar 4: Earning power and liveliness (promoting local resources, commerce, industry and business location, farming)"
+        },
+        {
+          "k": "w5",
+          "l": "Policy pillar 5: Urban development and transportation (town areas, public transportation, roads and rivers)"
+        },
+        {
+          "k": "w6",
+          "l": "Policy pillar 6: Living and housing (water and sewerage, parks and green spaces, housing and settlement)"
+        },
+        {
+          "k": "w7",
+          "l": "Policy pillar 7: Health and welfare (health, livelihood support, older people and care, people with disabilities, community medicine)"
+        },
+        {
+          "k": "w8",
+          "l": "Policy pillar 8: Safety and security (disaster preparedness, traffic safety and crime prevention, fire and emergency services)"
+        },
+        {
+          "k": "w9",
+          "l": "Policy pillar 9: Environment and coexistence (multicultural coexistence and gender equality, waste reduction and energy, nature and living environment)"
+        }
+      ]
+    }
+  }
+}

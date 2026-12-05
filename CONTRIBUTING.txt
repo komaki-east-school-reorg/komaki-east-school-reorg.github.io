@@ -157,6 +157,10 @@
     js/main.js の COUNTER ブロックにだけ書く（auto_gates.py の PERMITTED_COUNTER）。
     Cookie・識別子は作らない。DNT / GPC・「この端末では数えない」（site.html#privacy）・
     ロボット・手元のサーバーでは送らない。数え方を変えたら site.html#privacy（privacy_*）も直す。
+  ・パブコメジェネレータの「自分の API キーで整える」（2026-12-05 ユーザー指示）：
+    読者が自分の Claude API キーを入れてボタンを押したときだけ、https://api.anthropic.com/v1/messages を
+    ブラウザから直接呼ぶ。書いてよいのは js/pubcom.js だけ（auto_gates.py の PERMITTED_ANTHROPIC）。
+    住所・氏名は送らない。自動では一切通信しない。
   ・読者の声の窓口（2026-10-24 ユーザー指示）：GitHub の Issue フォーム
     https://github.com/komaki-east-school-reorg/komaki-east-school-reorg.github.io/issues/new?template=feedback.yml
     を site.html#feedback にだけ置く（auto_gates.py の PERMITTED_GITHUB）。

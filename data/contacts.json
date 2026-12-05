@@ -59,7 +59,8 @@
         "analysis.html",
         "schedule.html",
         "community.html",
-        "naze.html"
+        "naze.html",
+        "pubcom.html"
       ]
     },
     {
@@ -614,7 +615,8 @@
         "label": "広報広聴係"
       },
       "shown_in": [
-        "faq.html"
+        "faq.html",
+        "pubcom.html"
       ]
     },
     {
@@ -629,7 +631,8 @@
         "label": "広報・広聴グループ"
       },
       "shown_in": [
-        "faq.html"
+        "faq.html",
+        "pubcom.html"
       ]
     },
     {
@@ -644,7 +647,8 @@
         "match": "行政管理局"
       },
       "shown_in": [
-        "faq.html"
+        "faq.html",
+        "pubcom.html"
       ]
     },
     {
@@ -705,7 +709,8 @@
       },
       "shown_in": [
         "community.html",
-        "nationwide.html"
+        "nationwide.html",
+        "pubcom.html"
       ]
     },
     {
@@ -780,7 +785,8 @@
         "analysis.html",
         "shinooka.html",
         "naze.html",
-        "history.html"
+        "history.html",
+        "pubcom.html"
       ]
     },
     {
@@ -808,7 +814,8 @@
         "analysis.html",
         "shinooka.html",
         "naze.html",
-        "history.html"
+        "history.html",
+        "pubcom.html"
       ]
     },
     {
@@ -836,7 +843,8 @@
         "analysis.html",
         "shinooka.html",
         "naze.html",
-        "history.html"
+        "history.html",
+        "pubcom.html"
       ]
     },
     {
@@ -864,7 +872,8 @@
         "analysis.html",
         "shinooka.html",
         "naze.html",
-        "history.html"
+        "history.html",
+        "pubcom.html"
       ]
     },
     {

@@ -1,0 +1,319 @@
+{
+  "ui": {
+    "step_case": "Qual consulta",
+    "case_none": "No momento não há consulta pública aberta. Quando a prefeitura abrir uma nova, você poderá escolhê-la aqui.",
+    "case_period": "Período",
+    "case_dept": "Setor",
+    "case_open": "Abrir a página da prefeitura sobre esta consulta (em japonês)",
+    "step_who": "Sobre você",
+    "resid_q": "Categoria do formulário da prefeitura (escolha uma)",
+    "attr_q": "Situações que se aplicam a você (quantas quiser; opcional)",
+    "attr_other": "Outra situação (texto livre)",
+    "step_topics": "Quais partes",
+    "topics_q": "Escolha as partes do plano sobre as quais quer opinar (quantas quiser)",
+    "topics_none": "Ainda não preparamos a lista de partes desta consulta. Escolha “O plano como um todo” ou “Outra parte”.",
+    "topic_all": "O plano como um todo",
+    "topic_other": "Outra parte (escreva você mesmo)",
+    "topic_other_ph": "ex.: Capítulo II, o gráfico da p. 12",
+    "step_each": "Sua opinião sobre cada parte",
+    "stance_q": "Sua posição sobre esta parte",
+    "summary_q": "Em uma frase (opcional)",
+    "reason_q": "Seus motivos (quantos quiser)",
+    "reason_free": "Motivos em detalhe (sua situação ou experiência)",
+    "req_q": "O que você quer que a prefeitura faça (quantos quiser)",
+    "req_free": "Proposta concreta (o que acrescentar, que número mudar etc.)",
+    "warn_reason": "Nenhum motivo foi escolhido. A prefeitura pode não considerar uma opinião sem motivos.",
+    "pick_topic": "Escolha pelo menos uma parte acima.",
+    "step_out": "Sua opinião pronta",
+    "addr": "Endereço",
+    "name": "Nome",
+    "private": "O endereço e o nome só são inseridos no texto. Não são salvos nem enviados.",
+    "need_name": "Antes de enviar, escreva sem falta seu endereço e nome. Opiniões sem eles não são aceitas.",
+    "lang_note": "O texto pronto fica em japonês. O que você escreveu nos campos livres fica no idioma em que escreveu.",
+    "copy": "Copiar o texto",
+    "copied": "Copiado",
+    "count": "{n} caracteres",
+    "submit_h": "Como enviar (da página da prefeitura)",
+    "submit_more": "Confira na página da consulta os detalhes, como quando usar o formulário em papel e quando usar o formulário on-line.",
+    "ai_h": "Melhorar o texto com IA (opcional)",
+    "ai_copy": "Copiar um pedido para a IA",
+    "ai_copy_note": "Cole na IA que você usa (como o Claude) e ela deixará o texto mais claro sem mudar o sentido. Endereço e nome não entram.",
+    "ai_key_h": "Melhorar aqui com sua própria chave de API (avançado)",
+    "ai_key": "Chave de API do Claude",
+    "ai_remember": "Lembrar neste aparelho",
+    "ai_key_note": "Ao apertar o botão, sua opinião (sem endereço e nome) e sua chave são enviadas diretamente à Anthropic, e o dono da chave paga o custo. Nada chega a este site.",
+    "ai_run": "Melhorar com IA",
+    "ai_running": "Processando…",
+    "ai_done": "Substituído pela versão da IA. Confira o conteúdo sem falta.",
+    "ai_undo": "Desfazer",
+    "ai_err": "Não deu certo ({e})",
+    "ai_forget": "Apagar a chave salva",
+    "reset": "Recomeçar"
+  },
+  "common": {
+    "resid": [
+      {
+        "k": "live",
+        "l": "Moro em Komaki"
+      },
+      {
+        "k": "work",
+        "l": "Trabalho em Komaki"
+      },
+      {
+        "k": "school",
+        "l": "Estudo em Komaki"
+      },
+      {
+        "k": "other",
+        "l": "Outro"
+      }
+    ],
+    "attr": [
+      {
+        "k": "east",
+        "l": "Moro na zona leste (distrito de Shinooka)"
+      },
+      {
+        "k": "parent",
+        "l": "Responsável por aluno do ensino fundamental ou da escola secundária"
+      },
+      {
+        "k": "small",
+        "l": "Responsável por criança que ainda não entrou na escola"
+      },
+      {
+        "k": "student",
+        "l": "Estudante"
+      },
+      {
+        "k": "biz",
+        "l": "Trabalho ou tenho negócio na região"
+      },
+      {
+        "k": "comm",
+        "l": "Participo de atividades locais (associação de moradores, voluntariado etc.)"
+      },
+      {
+        "k": "care",
+        "l": "Moro com um familiar idoso ou cuido dele"
+      }
+    ],
+    "stance": [
+      {
+        "k": "agree",
+        "l": "Concordo"
+      },
+      {
+        "k": "mostly",
+        "l": "Concordo em geral, mas peço mudanças ou acréscimos"
+      },
+      {
+        "k": "oppose",
+        "l": "Discordo e peço revisão"
+      },
+      {
+        "k": "ask",
+        "l": "Tenho uma pergunta / peço explicação"
+      }
+    ],
+    "reason": [
+      {
+        "k": "good",
+        "l": "Deve melhorar o dia a dia"
+      },
+      {
+        "k": "keep",
+        "l": "É importante continuar o que já se faz"
+      },
+      {
+        "k": "data",
+        "l": "Faltam dados ou explicação"
+      },
+      {
+        "k": "local",
+        "l": "A realidade local não está refletida"
+      },
+      {
+        "k": "child",
+        "l": "Afeta muito as crianças e os jovens"
+      },
+      {
+        "k": "elder",
+        "l": "Afeta muito os idosos e quem tem pouca opção de transporte"
+      },
+      {
+        "k": "measure",
+        "l": "As metas e a forma de medir resultados não estão claras"
+      },
+      {
+        "k": "voice",
+        "l": "Há poucas oportunidades de ouvir os moradores"
+      },
+      {
+        "k": "cost",
+        "l": "Preocupa o custo e as finanças da cidade"
+      }
+    ],
+    "req": [
+      {
+        "k": "keep",
+        "l": "Seguir esta política com firmeza"
+      },
+      {
+        "k": "number",
+        "l": "Definir metas numéricas ou prazos concretos"
+      },
+      {
+        "k": "explain",
+        "l": "Explicar no plano o raciocínio e as evidências"
+      },
+      {
+        "k": "local",
+        "l": "Acrescentar medidas adequadas à realidade local"
+      },
+      {
+        "k": "hear",
+        "l": "Fazer reuniões explicativas ou para ouvir os moradores"
+      },
+      {
+        "k": "review",
+        "l": "Verificar o andamento com regularidade e publicar os resultados"
+      }
+    ]
+  },
+  "cases": {
+    "53096": {
+      "topics": [
+        {
+          "k": "intro",
+          "l": "Capítulo I: Introdução (incluindo a política da revisão intermediária)"
+        },
+        {
+          "k": "now",
+          "l": "Capítulo II: Situação atual e desafios da zona leste"
+        },
+        {
+          "k": "vision",
+          "l": "Capítulo III: Visão de futuro / Capítulo IV: Visões"
+        },
+        {
+          "k": "v1kids",
+          "l": "Capítulo V, Visão 1, política 2: Ambiente atraente para famílias com filhos"
+        },
+        {
+          "k": "v1infra",
+          "l": "Capítulo V, Visão 1, política 5: Uso eficaz da infraestrutura urbana (espaços públicos, transporte, terrenos e prédios sem uso)"
+        },
+        {
+          "k": "v1other",
+          "l": "Capítulo V, Visão 1, políticas 1, 3 e 4: Idosos, jovens, convivência entre moradores"
+        },
+        {
+          "k": "v2",
+          "l": "Capítulo V, Visão 2: Cidade onde diversas profissões convivem e se mantêm (agricultura, comércio e indústria, novos negócios)"
+        },
+        {
+          "k": "v3",
+          "l": "Capítulo V, Visão 3: Cidade atraente para visitar e morar (recursos locais, divulgação, moradia, acolhimento de novos moradores)"
+        },
+        {
+          "k": "promo",
+          "l": "Capítulo VI: Como o plano é executado (ligar pessoas, manter atividades locais, acompanhar o andamento)"
+        },
+        {
+          "k": "kpi",
+          "l": "Capítulo VII: Indicadores (KPI e indicadores de referência)"
+        }
+      ]
+    },
+    "53093": {
+      "topics": [
+        {
+          "k": "taikou",
+          "l": "Parte 1: Diretrizes da educação (filosofia, pessoa que se quer formar, metas básicas)"
+        },
+        {
+          "k": "g1",
+          "l": "Meta 1: Aprendizagem que forma a capacidade de abrir o futuro (medidas 1–5)"
+        },
+        {
+          "k": "s3",
+          "l": "Medida 3: Construção de novas escolas para o futuro (reorganização escolar, caminho para a escola, ônibus escolar)"
+        },
+        {
+          "k": "g2",
+          "l": "Meta 2: Atender a necessidades diversas (falta à escola, educação especial, crianças de origem estrangeira, apoio à escolaridade)"
+        },
+        {
+          "k": "g3",
+          "l": "Meta 3: Ambiente escolar seguro e de qualidade (educação digital, trabalho dos professores, prédios escolares, segurança com a comunidade)"
+        },
+        {
+          "k": "g4",
+          "l": "Meta 4: Formação de um coração rico (moral, convivência, experiências, leitura, jovens)"
+        },
+        {
+          "k": "g5",
+          "l": "Meta 5: Aprendizagem ao longo da vida, cultura e artes, bibliotecas"
+        },
+        {
+          "k": "g6",
+          "l": "Meta 6: Esportes, condicionamento físico, educação alimentar"
+        },
+        {
+          "k": "g7",
+          "l": "Meta 7: Transmitir a história e a cultura locais (bens culturais, sítio histórico do Monte Komaki)"
+        },
+        {
+          "k": "plan",
+          "l": "Parte 2, Capítulo 1: Bases do plano / Capítulo 3: Como o plano é executado"
+        }
+      ]
+    },
+    "53074": {
+      "topics": [
+        {
+          "k": "w0",
+          "l": "O plano como um todo (conceito da cidade, três visões, quatro pontos de vista comuns)"
+        },
+        {
+          "k": "w1",
+          "l": "Pilar 1: Gestão de Komaki (finanças, serviços públicos, colaboração)"
+        },
+        {
+          "k": "w2",
+          "l": "Pilar 2: As crianças hoje e no futuro (apoio a crianças, jovens e famílias; educação infantil e creches)"
+        },
+        {
+          "k": "w3",
+          "l": "Pilar 3: Educação e cultura (ensino e ambiente escolar, Monte Komaki e bens culturais, cultura e artes, esportes)"
+        },
+        {
+          "k": "w4",
+          "l": "Pilar 4: Força econômica e movimento (divulgar recursos locais, comércio, indústria e empresas, agricultura)"
+        },
+        {
+          "k": "w5",
+          "l": "Pilar 5: Urbanização e transporte (áreas urbanas, transporte público, ruas e rios)"
+        },
+        {
+          "k": "w6",
+          "l": "Pilar 6: Vida e moradia (água e esgoto, parques e áreas verdes, moradia e fixação)"
+        },
+        {
+          "k": "w7",
+          "l": "Pilar 7: Saúde e bem-estar (saúde, apoio à vida, idosos e cuidados, pessoas com deficiência, medicina local)"
+        },
+        {
+          "k": "w8",
+          "l": "Pilar 8: Segurança (desastres, trânsito e prevenção de crimes, bombeiros e emergência)"
+        },
+        {
+          "k": "w9",
+          "l": "Pilar 9: Meio ambiente e convivência (convivência multicultural e igualdade de gênero, lixo e energia, natureza e ambiente de vida)"
+        }
+      ]
+    }
+  }
+}

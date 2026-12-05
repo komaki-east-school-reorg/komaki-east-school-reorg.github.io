@@ -96,6 +96,21 @@ def value_after(lines, label):
     return ""
 
 
+def submit_of(lines):
+    """「意見の提出方法」の最初の行（例「秘書政策課へメール、郵送または持参」）＝宛先と手段の事実。
+    pubcom.html（パブコメジェネレータ）が、できあがった文の下に日本語のまま出す。
+    「※」の注意書きは市の文面なので取り込まない（市の資料の文面をそのまま載せない決まり。
+    用紙やフォームの使い分けは、画面から案件のページへ案内する）。宛先のアドレス・番号も出さない。"""
+    for i, l in enumerate(lines[:-1]):
+        if l != "意見の提出方法":
+            continue
+        how = lines[i + 1]
+        if how == "持参" or how.startswith("※"):
+            return None
+        return {"how": how}
+    return None
+
+
 def clean_title(t):
     return re.sub(r"^【[^】]*】\s*", "", t).strip()
 
@@ -147,6 +162,9 @@ def build():
             "reasons": reasons,
             "slug": name[:-4],
         }
+        sub = submit_of(lines)
+        if sub:
+            it["submit"] = sub
         link = article_url(url, OUTPUT)
         if link:
             it["url"] = link
@@ -164,6 +182,7 @@ def build():
                         "（自動生成・手編集不可）。.github/scripts/build_pubcom.py が data/official_pages/"
                         + PREFIX + "*.txt から組み立てる。募集の終わりが遅い順に" + str(MAX_ITEMS) + "件。"
                         "reasons は east（東部の地名）/ city（まちづくり・都市計画など）/ edu（教育・子ども）。"
+                        "submit は案件のページの「意見の提出方法」（pubcom.html のパブコメジェネレータが日本語のまま出す）。"
                         "events はスケジュールに自動で載る募集期間（events.json に同じ \"pubcom\" の予定があれば描かない）。"),
         "source_label": "小牧市 パブリックコメント",
         "matched": total,

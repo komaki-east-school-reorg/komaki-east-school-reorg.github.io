@@ -4035,6 +4035,65 @@ html:lang(ja) .sn-gist { display: none; }
 .pc-tag { display: inline-block; padding: 0 .45rem; border: 1px solid var(--border, #cfd8d2); border-radius: var(--radius-pill); font-size: .72rem; color: var(--text-muted); }
 .pc-tag--east { border-color: var(--primary); color: var(--primary); font-weight: 700; }
 @media (forced-colors: active) { .pc-state { border: 1px solid CanvasText; } .pc-state--open { outline: 2px solid Highlight; } }
+/* 募集中の案件から、パブコメジェネレータ（pubcom.html）へ */
+.pc-write { display: inline-block; margin-top: .35rem; font-size: .84rem; font-weight: 700; color: var(--primary); }
+
+/* ===== パブコメジェネレータ（pubcom.html・js/pubcom.js。2026-12-05 ユーザー指示）=====
+   番号つきの5つの段（案件 → あなたについて → 箇所 → それぞれの意見 → できあがり）。
+   左右はすべて論理プロパティで書く（ur の右から左でそのまま鏡になる）。 */
+.pcg { display: grid; gap: 1.2rem; margin-top: 1rem; }
+.pcg-step { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.1rem 1.2rem 1.2rem; box-shadow: var(--shadow); }
+.pcg-step-h { display: flex; align-items: center; gap: .6rem; font-family: var(--heading-font); font-size: 1.08rem; color: var(--primary-dark); margin-bottom: .8rem; }
+.pcg-step-n { flex: none; display: inline-grid; place-items: center; width: 1.8rem; height: 1.8rem; border-radius: 50%; background: var(--primary); color: #fff; font-size: .92rem; }
+.pcg-group { border: 0; padding: 0; margin: 0 0 .9rem; min-width: 0; }
+.pcg-legend { font-weight: 700; font-size: .92rem; margin-bottom: .4rem; padding: 0; }
+.pcg-choices { display: flex; flex-wrap: wrap; gap: .4rem .5rem; }
+.pcg-choice { display: inline-flex; align-items: flex-start; gap: .45rem; padding: .4rem .75rem; border: 1px solid var(--border); border-radius: var(--radius-sm); background: #fff; cursor: pointer; font-size: .9rem; line-height: 1.55; }
+.pcg-choice input { margin-block-start: .3rem; flex: none; accent-color: var(--primary); }
+.pcg-choice:has(input:checked) { border-color: var(--primary); background: var(--primary-light); font-weight: 700; }
+.pcg-choice:has(input:focus-visible) { outline: 3px solid var(--accent); outline-offset: 2px; }
+.pcg-cases { display: grid; gap: .6rem; }
+.pcg-case { border: 1px solid var(--border); border-radius: var(--radius-sm); padding: .2rem .3rem .5rem; background: #fff; }
+.pcg-case.is-on { border-color: var(--primary); box-shadow: inset 4px 0 0 var(--primary); }
+[dir="rtl"] .pcg-case.is-on { box-shadow: inset -4px 0 0 var(--primary); }
+.pcg-case .pcg-choice { border: 0; background: transparent; font-weight: 700; }
+.pcg-case-meta { display: flex; flex-wrap: wrap; gap: .2rem 1rem; padding-inline-start: 2.1rem; font-size: .82rem; color: var(--text-muted); }
+.pcg-field { margin: 0 0 .8rem; }
+.pcg-label { display: block; font-weight: 700; font-size: .9rem; margin-bottom: .3rem; }
+.pcg-field input, .pcg-field textarea { width: 100%; padding: .5rem .65rem; border: 1px solid var(--border); border-radius: var(--radius-sm); font: inherit; font-size: .95rem; background: #fff; color: var(--text); }
+.pcg-field input:focus, .pcg-field textarea:focus { outline: 3px solid var(--accent); outline-offset: 1px; }
+.pcg-topic { border-block-start: 1px dashed var(--border); padding-block-start: .9rem; margin-block-start: .9rem; }
+.pcg-topic:first-of-type { border-block-start: 0; padding-block-start: 0; margin-block-start: 0; }
+.pcg-topic-h { font-size: 1rem; color: var(--primary); margin-bottom: .6rem; line-height: 1.55; }
+.pcg-person { display: grid; grid-template-columns: 2fr 1fr; gap: 0 .8rem; }
+@media (max-width: 640px) { .pcg-person { grid-template-columns: 1fr; } .pcg-step { padding: .9rem .85rem 1rem; } }
+.pcg-out { width: 100%; min-height: 18rem; padding: .8rem .9rem; border: 2px solid var(--primary); border-radius: var(--radius-sm); background: #fffdf5; font: inherit; font-size: .92rem; line-height: 1.75; color: var(--text); resize: vertical; white-space: pre-wrap; }
+.pcg-bar { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; margin: .7rem 0; }
+.pcg-count { font-size: .84rem; color: var(--text-muted); }
+.pcg-note { font-size: .84rem; color: var(--text-muted); line-height: 1.7; margin: .2rem 0 .7rem; }
+.pcg-warn { font-size: .86rem; color: var(--against-color); font-weight: 700; line-height: 1.6; margin: .1rem 0 .8rem; }
+.pcg-warn[hidden] { display: none; }
+.pcg-empty { color: var(--text-muted); }
+.pcg-submit { background: var(--accent-light); border-inline-start: 4px solid var(--accent); border-radius: var(--radius-sm); padding: .8rem 1rem; margin: 1rem 0; }
+.pcg-submit-h { font-size: .95rem; margin-bottom: .35rem; }
+.pcg-how { font-weight: 700; margin-bottom: .3rem; }
+.pcg-case-link { font-weight: 700; color: var(--primary); }
+.pcg-ai { margin: 1rem 0 .4rem; border: 1px solid var(--border); border-radius: var(--radius-sm); padding: .6rem .9rem; background: #fff; }
+.pcg-ai > summary, .pcg-ai-adv > summary { cursor: pointer; font-weight: 700; color: var(--primary); }
+.pcg-ai[open] > summary { margin-bottom: .7rem; }
+.pcg-ai-adv { margin-top: .6rem; border-block-start: 1px dashed var(--border); padding-block-start: .6rem; }
+.pcg-ai-adv[open] > summary { margin-bottom: .6rem; }
+.pcg-reset { background: none; border: 0; padding: 0; color: var(--text-muted); text-decoration: underline; cursor: pointer; font: inherit; font-size: .86rem; }
+.pcg-reset[hidden] { display: none; }
+.pcg-about { padding-inline-start: 1.2rem; display: grid; gap: .5rem; }
+.pcg-more { margin-top: 1rem; font-weight: 700; }
+.pcg-noscript { padding: 1rem; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--white); }
+@media (forced-colors: active) {
+  .pcg-choice:has(input:checked) { outline: 2px solid Highlight; }
+  .pcg-case.is-on { outline: 2px solid Highlight; }
+  .pcg-submit { border: 1px solid CanvasText; border-inline-start-width: 4px; }
+}
+@media print { .pcg-ai, .pcg-bar, .pcg-reset { display: none; } .pcg-out { border: 1px solid #000; min-height: 0; } }
 
 /* ===== 「今後のスケジュール」の帯：最大20件、枠は固定で中身だけスクロール（2026-12-02 ユーザー指示）=====
    1件1行の縦の一覧にして、約5件分の高さで止める。下端の薄い影で続きがあることを示す。印刷では全部出す。 */

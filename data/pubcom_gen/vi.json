@@ -1,0 +1,319 @@
+{
+  "ui": {
+    "step_case": "Chọn đợt lấy ý kiến",
+    "case_none": "Hiện không có đợt lấy ý kiến nào đang mở. Khi thành phố mở đợt mới, bạn có thể chọn ở đây.",
+    "case_period": "Thời gian",
+    "case_dept": "Bộ phận",
+    "case_open": "Mở trang của thành phố về đợt này (tiếng Nhật)",
+    "step_who": "Về bạn",
+    "resid_q": "Phân loại trên mẫu góp ý của thành phố (chọn một)",
+    "attr_q": "Vai trò phù hợp với bạn (chọn bao nhiêu cũng được; có thể bỏ qua)",
+    "attr_other": "Vai trò khác (ghi tự do)",
+    "step_topics": "Phần muốn góp ý",
+    "topics_q": "Chọn các phần của kế hoạch bạn muốn góp ý (chọn bao nhiêu cũng được)",
+    "topics_none": "Chúng tôi chưa chuẩn bị danh sách các phần cho đợt này. Hãy chọn “Toàn bộ kế hoạch” hoặc “Phần khác”.",
+    "topic_all": "Toàn bộ kế hoạch",
+    "topic_other": "Phần khác (tự ghi)",
+    "topic_other_ph": "VD: Chương II, biểu đồ trang 12",
+    "step_each": "Ý kiến cho từng phần",
+    "stance_q": "Quan điểm của bạn về phần này",
+    "summary_q": "Tóm lại trong một câu (có thể bỏ qua)",
+    "reason_q": "Lý do (chọn bao nhiêu cũng được)",
+    "reason_free": "Lý do chi tiết (hoàn cảnh hoặc trải nghiệm của bạn)",
+    "req_q": "Bạn muốn thành phố làm gì (chọn bao nhiêu cũng được)",
+    "req_free": "Đề xuất cụ thể (nội dung muốn bổ sung, con số muốn sửa…)",
+    "warn_reason": "Chưa chọn lý do. Ý kiến không ghi lý do có thể không được thành phố xem là ý kiến.",
+    "pick_topic": "Hãy chọn ít nhất một phần ở trên.",
+    "step_out": "Bản góp ý hoàn chỉnh",
+    "addr": "Địa chỉ",
+    "name": "Họ tên",
+    "private": "Địa chỉ và họ tên chỉ được chèn vào văn bản, không lưu và không gửi đi đâu.",
+    "need_name": "Trước khi nộp, nhất định phải ghi địa chỉ và họ tên. Ý kiến thiếu những mục này không được tiếp nhận.",
+    "lang_note": "Văn bản hoàn chỉnh bằng tiếng Nhật. Nội dung bạn ghi trong ô tự do giữ nguyên ngôn ngữ bạn đã viết.",
+    "copy": "Sao chép văn bản",
+    "copied": "Đã sao chép",
+    "count": "{n} ký tự",
+    "submit_h": "Cách nộp (theo trang của thành phố)",
+    "submit_more": "Hãy xem trang của đợt lấy ý kiến để biết chi tiết, như khi nào dùng mẫu giấy và khi nào dùng biểu mẫu trực tuyến.",
+    "ai_h": "Chỉnh câu chữ bằng AI (không dùng cũng nộp được)",
+    "ai_copy": "Sao chép yêu cầu gửi AI",
+    "ai_copy_note": "Dán vào AI bạn dùng (như Claude) để văn bản dễ đọc hơn mà không đổi ý. Yêu cầu không chứa địa chỉ và họ tên.",
+    "ai_key_h": "Chỉnh ngay tại đây bằng khóa API của bạn (nâng cao)",
+    "ai_key": "Khóa API Claude",
+    "ai_remember": "Ghi nhớ trên thiết bị này",
+    "ai_key_note": "Khi bấm nút, bản góp ý (không có địa chỉ, họ tên) và khóa được gửi thẳng tới Anthropic, chủ khóa trả chi phí. Trang này không nhận được gì.",
+    "ai_run": "Chỉnh bằng AI",
+    "ai_running": "Đang xử lý…",
+    "ai_done": "Đã thay bằng bản AI chỉnh. Nhất định phải kiểm tra nội dung.",
+    "ai_undo": "Trở lại bản gốc",
+    "ai_err": "Không thành công ({e})",
+    "ai_forget": "Xóa khóa đã lưu",
+    "reset": "Làm lại từ đầu"
+  },
+  "common": {
+    "resid": [
+      {
+        "k": "live",
+        "l": "Sống ở Komaki"
+      },
+      {
+        "k": "work",
+        "l": "Làm việc ở Komaki"
+      },
+      {
+        "k": "school",
+        "l": "Học ở Komaki"
+      },
+      {
+        "k": "other",
+        "l": "Khác"
+      }
+    ],
+    "attr": [
+      {
+        "k": "east",
+        "l": "Sống ở phía Đông (khu Shinooka)"
+      },
+      {
+        "k": "parent",
+        "l": "Phụ huynh học sinh tiểu học, trung học cơ sở"
+      },
+      {
+        "k": "small",
+        "l": "Phụ huynh trẻ chưa đi học"
+      },
+      {
+        "k": "student",
+        "l": "Học sinh, sinh viên"
+      },
+      {
+        "k": "biz",
+        "l": "Làm việc hoặc kinh doanh trong khu vực"
+      },
+      {
+        "k": "comm",
+        "l": "Tham gia hoạt động địa phương (hội khu phố, tình nguyện…)"
+      },
+      {
+        "k": "care",
+        "l": "Sống cùng hoặc chăm sóc người thân cao tuổi"
+      }
+    ],
+    "stance": [
+      {
+        "k": "agree",
+        "l": "Đồng ý"
+      },
+      {
+        "k": "mostly",
+        "l": "Cơ bản đồng ý, nhưng đề nghị sửa hoặc bổ sung"
+      },
+      {
+        "k": "oppose",
+        "l": "Không đồng ý, đề nghị xem xét lại"
+      },
+      {
+        "k": "ask",
+        "l": "Đặt câu hỏi / đề nghị giải thích"
+      }
+    ],
+    "reason": [
+      {
+        "k": "good",
+        "l": "Có thể cải thiện cuộc sống"
+      },
+      {
+        "k": "keep",
+        "l": "Tiếp tục những việc đang làm là quan trọng"
+      },
+      {
+        "k": "data",
+        "l": "Thiếu dữ liệu hoặc giải thích làm căn cứ"
+      },
+      {
+        "k": "local",
+        "l": "Chưa phản ánh thực tế địa phương"
+      },
+      {
+        "k": "child",
+        "l": "Ảnh hưởng lớn đến trẻ em và người trẻ"
+      },
+      {
+        "k": "elder",
+        "l": "Ảnh hưởng lớn đến người cao tuổi và người khó đi lại"
+      },
+      {
+        "k": "measure",
+        "l": "Mục tiêu và cách đo kết quả khó hiểu"
+      },
+      {
+        "k": "voice",
+        "l": "Ít cơ hội lắng nghe ý kiến cư dân"
+      },
+      {
+        "k": "cost",
+        "l": "Lo ngại về chi phí và tài chính thành phố"
+      }
+    ],
+    "req": [
+      {
+        "k": "keep",
+        "l": "Thực hiện chắc chắn theo phương châm này"
+      },
+      {
+        "k": "number",
+        "l": "Đưa ra mục tiêu số và thời hạn cụ thể"
+      },
+      {
+        "k": "explain",
+        "l": "Giải thích cách nghĩ và căn cứ trong kế hoạch"
+      },
+      {
+        "k": "local",
+        "l": "Bổ sung biện pháp phù hợp với thực tế địa phương"
+      },
+      {
+        "k": "hear",
+        "l": "Tổ chức giải thích cho cư dân và nơi lắng nghe ý kiến"
+      },
+      {
+        "k": "review",
+        "l": "Kiểm tra tiến độ định kỳ và công bố kết quả"
+      }
+    ]
+  },
+  "cases": {
+    "53096": {
+      "topics": [
+        {
+          "k": "intro",
+          "l": "Chương I: Giới thiệu (gồm phương châm rà soát giữa kỳ)"
+        },
+        {
+          "k": "now",
+          "l": "Chương II: Hiện trạng và thách thức của khu vực phía Đông"
+        },
+        {
+          "k": "vision",
+          "l": "Chương III: Hình ảnh tương lai / Chương IV: Tầm nhìn"
+        },
+        {
+          "k": "v1kids",
+          "l": "Chương V, Tầm nhìn 1, phương châm 2: Môi trường hấp dẫn cho gia đình nuôi con"
+        },
+        {
+          "k": "v1infra",
+          "l": "Chương V, Tầm nhìn 1, phương châm 5: Tận dụng hạ tầng đô thị (không gian công cộng, giao thông, đất và cơ sở bỏ trống)"
+        },
+        {
+          "k": "v1other",
+          "l": "Chương V, Tầm nhìn 1, phương châm 1, 3, 4: Người cao tuổi, người trẻ, giao lưu cư dân"
+        },
+        {
+          "k": "v2",
+          "l": "Chương V, Tầm nhìn 2: Nơi nhiều nghề cùng tồn tại bền vững (nông nghiệp, thương mại – công nghiệp, kinh doanh mới)"
+        },
+        {
+          "k": "v3",
+          "l": "Chương V, Tầm nhìn 3: Nơi hấp dẫn để ghé thăm và sinh sống (tài nguyên địa phương, truyền thông, nhà ở, đón người mới chuyển đến)"
+        },
+        {
+          "k": "promo",
+          "l": "Chương VI: Cách thúc đẩy (kết nối con người, duy trì hoạt động địa phương, quản lý tiến độ)"
+        },
+        {
+          "k": "kpi",
+          "l": "Chương VII: Chỉ số (KPI và chỉ số tham khảo)"
+        }
+      ]
+    },
+    "53093": {
+      "topics": [
+        {
+          "k": "taikou",
+          "l": "Phần 1: Đại cương giáo dục (triết lý, hình mẫu con người, mục tiêu cơ bản)"
+        },
+        {
+          "k": "g1",
+          "l": "Mục tiêu 1: Học tập nuôi dưỡng năng lực mở ra tương lai (chính sách 1–5)"
+        },
+        {
+          "k": "s3",
+          "l": "Chính sách 3: Xây dựng trường học mới hướng tới tương lai (tái tổ chức trường học, đường đến trường, xe buýt trường)"
+        },
+        {
+          "k": "g2",
+          "l": "Mục tiêu 2: Đáp ứng nhu cầu giáo dục đa dạng (không đến trường, giáo dục hỗ trợ đặc biệt, trẻ có gốc nước ngoài, hỗ trợ đi học)"
+        },
+        {
+          "k": "g3",
+          "l": "Mục tiêu 3: Môi trường giáo dục an toàn, đầy đủ (chuyển đổi số, cách làm việc của giáo viên, cơ sở trường học, an toàn cùng cộng đồng)"
+        },
+        {
+          "k": "g4",
+          "l": "Mục tiêu 4: Nuôi dưỡng tâm hồn phong phú (đạo đức, trải nghiệm – giao lưu, đọc sách, thanh thiếu niên)"
+        },
+        {
+          "k": "g5",
+          "l": "Mục tiêu 5: Học tập suốt đời, văn hóa nghệ thuật, thư viện"
+        },
+        {
+          "k": "g6",
+          "l": "Mục tiêu 6: Thể thao, thể lực, giáo dục ăn uống"
+        },
+        {
+          "k": "g7",
+          "l": "Mục tiêu 7: Kế thừa lịch sử, văn hóa quê hương (di sản văn hóa, di tích núi Komaki)"
+        },
+        {
+          "k": "plan",
+          "l": "Phần 2, Chương 1: Nội dung cơ bản của kế hoạch / Chương 3: Cách thúc đẩy"
+        }
+      ]
+    },
+    "53074": {
+      "topics": [
+        {
+          "k": "w0",
+          "l": "Toàn bộ kế hoạch (ý tưởng thành phố, ba tầm nhìn, bốn góc nhìn chung)"
+        },
+        {
+          "k": "w1",
+          "l": "Trụ cột 1: Điều hành Komaki (tài chính, dịch vụ hành chính, hợp tác)"
+        },
+        {
+          "k": "w2",
+          "l": "Trụ cột 2: Trẻ em hôm nay và tương lai (hỗ trợ trẻ em, thanh niên, nuôi con; giáo dục mầm non và nhà trẻ)"
+        },
+        {
+          "k": "w3",
+          "l": "Trụ cột 3: Giáo dục và văn hóa (giáo dục và môi trường trường học, núi Komaki và di sản, văn hóa nghệ thuật, thể thao)"
+        },
+        {
+          "k": "w4",
+          "l": "Trụ cột 4: Sức kiếm tiền và sự sôi động (quảng bá tài nguyên, thương mại – công nghiệp – doanh nghiệp, nông nghiệp)"
+        },
+        {
+          "k": "w5",
+          "l": "Trụ cột 5: Phát triển đô thị và giao thông (khu đô thị, giao thông công cộng, đường và sông)"
+        },
+        {
+          "k": "w6",
+          "l": "Trụ cột 6: Đời sống và nhà ở (cấp thoát nước, công viên và cây xanh, nhà ở và định cư)"
+        },
+        {
+          "k": "w7",
+          "l": "Trụ cột 7: Sức khỏe và phúc lợi (sức khỏe, hỗ trợ đời sống, người cao tuổi và chăm sóc, người khuyết tật, y tế địa phương)"
+        },
+        {
+          "k": "w8",
+          "l": "Trụ cột 8: An toàn (phòng chống thiên tai, an toàn giao thông và phòng chống tội phạm, cứu hỏa và cấp cứu)"
+        },
+        {
+          "k": "w9",
+          "l": "Trụ cột 9: Môi trường và chung sống (đa văn hóa và bình đẳng giới, giảm rác và năng lượng, thiên nhiên và môi trường sống)"
+        }
+      ]
+    }
+  }
+}
