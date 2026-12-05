@@ -48,7 +48,8 @@
     "ai_undo": "Kembalikan",
     "ai_err": "Gagal ({e})",
     "ai_forget": "Hapus kunci yang disimpan",
-    "reset": "Mulai lagi"
+    "reset": "Mulai lagi",
+    "topics_read": "Daftar ini berisi nama bab dan butir dalam rancangan rencana kota. Periksa isi tiap bagian di dokumen pada halaman konsultasi sebelum memilih."
   },
   "common": {
     "resid": [

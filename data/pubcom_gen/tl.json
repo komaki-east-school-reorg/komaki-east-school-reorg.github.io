@@ -48,7 +48,8 @@
     "ai_undo": "Ibalik",
     "ai_err": "Hindi nagtagumpay ({e})",
     "ai_forget": "Burahin ang naka-save na key",
-    "reset": "Magsimula muli"
+    "reset": "Magsimula muli",
+    "topics_read": "Ang listahan ay mga pangalan ng kabanata at seksiyon ng planong inihanda ng lungsod. Tingnan muna sa mga dokumento sa pahina ng konsultasyon kung ano ang nakasulat sa bawat bahagi bago pumili."
   },
   "common": {
     "resid": [

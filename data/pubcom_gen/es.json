@@ -48,7 +48,8 @@
     "ai_undo": "Deshacer",
     "ai_err": "No funcionó ({e})",
     "ai_forget": "Borrar la clave guardada",
-    "reset": "Empezar de nuevo"
+    "reset": "Empezar de nuevo",
+    "topics_read": "La lista muestra los nombres de capítulos y apartados del plan del municipio. Revisa qué dice cada parte en los documentos de la página de la consulta antes de elegir."
   },
   "common": {
     "resid": [

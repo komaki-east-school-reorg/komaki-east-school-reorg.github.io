@@ -48,7 +48,8 @@
     "ai_undo": "Desfazer",
     "ai_err": "Não deu certo ({e})",
     "ai_forget": "Apagar a chave salva",
-    "reset": "Recomeçar"
+    "reset": "Recomeçar",
+    "topics_read": "A lista mostra os nomes dos capítulos e itens do plano da prefeitura. Veja o que cada parte diz nos documentos da página da consulta antes de escolher."
   },
   "common": {
     "resid": [

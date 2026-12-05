@@ -4078,6 +4078,9 @@ html:lang(ja) .sn-gist { display: none; }
 .pcg-submit-h { font-size: .95rem; margin-bottom: .35rem; }
 .pcg-how { font-weight: 700; margin-bottom: .3rem; }
 .pcg-case-link { font-weight: 700; color: var(--primary); }
+.pcg-case-link--card { font-weight: 400; font-size: .82rem; }
+.pcg-read { background: var(--primary-light); border-inline-start: 4px solid var(--primary); border-radius: var(--radius-sm); padding: .7rem .9rem; margin-bottom: 1rem; font-size: .9rem; line-height: 1.7; }
+.pcg-read p { margin-bottom: .3rem; }
 .pcg-ai { margin: 1rem 0 .4rem; border: 1px solid var(--border); border-radius: var(--radius-sm); padding: .6rem .9rem; background: #fff; }
 .pcg-ai > summary, .pcg-ai-adv > summary { cursor: pointer; font-weight: 700; color: var(--primary); }
 .pcg-ai[open] > summary { margin-bottom: .7rem; }

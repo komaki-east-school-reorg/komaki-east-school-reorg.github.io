@@ -48,7 +48,8 @@
     "ai_undo": "Trở lại bản gốc",
     "ai_err": "Không thành công ({e})",
     "ai_forget": "Xóa khóa đã lưu",
-    "reset": "Làm lại từ đầu"
+    "reset": "Làm lại từ đầu",
+    "topics_read": "Danh sách là tên các chương, mục trong dự thảo kế hoạch của thành phố. Hãy xem nội dung từng phần trong tài liệu trên trang của đợt lấy ý kiến trước khi chọn."
   },
   "common": {
     "resid": [

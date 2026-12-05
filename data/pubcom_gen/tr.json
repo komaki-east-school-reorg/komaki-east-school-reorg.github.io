@@ -48,7 +48,8 @@
     "ai_undo": "Geri al",
     "ai_err": "Olmadı ({e})",
     "ai_forget": "Kayıtlı anahtarı sil",
-    "reset": "Baştan başla"
+    "reset": "Baştan başla",
+    "topics_read": "Liste, belediyenin plan taslağındaki bölüm ve başlık adlarıdır. Seçmeden önce her bölümde ne yazdığını konunun sayfasındaki belgelerden kontrol edin."
   },
   "common": {
     "resid": [

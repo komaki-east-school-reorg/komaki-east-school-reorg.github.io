@@ -183,6 +183,15 @@
     return f;
   }
 
+  // 案件のページ（市。計画案の資料・意見提出用紙・フォームがある）へのリンク。url は pubcom.json の自動生成の値だけ
+  function caseLink(it, cls) {
+    if (!it || !it.url) return null;
+    var a = el('a', cls || 'pcg-case-link', u('case_open') + ' →');
+    a.href = window.KomakiSafeUrl ? window.KomakiSafeUrl(it.url) : it.url;
+    a.target = '_blank'; a.rel = 'noopener';
+    return a;
+  }
+
   function renderCase() {
     var box = stepBox(1, u('step_case'));
     var now = today();
@@ -209,6 +218,8 @@
         dp.appendChild(dj);
         meta.appendChild(dp);
       }
+      var ln = caseLink(c, 'pcg-case-link pcg-case-link--card');
+      if (ln) meta.appendChild(ln);
       card.appendChild(meta);
       list.appendChild(card);
     });
@@ -231,6 +242,12 @@
 
   function renderTopics() {
     var box = stepBox(3, u('step_topics'));
+    // 章や項目の名前だけでは中身がわからないので、先に資料（案件のページ）を読めるようにする（2026-12-06 ユーザー指示）
+    var read = el('div', 'pcg-read');
+    read.appendChild(el('p', null, u('topics_read')));
+    var rl = caseLink(caseById(st.c));
+    if (rl) read.appendChild(rl);
+    box.appendChild(read);
     if (!(TOP[st.c] || []).length) box.appendChild(el('p', 'pcg-note', u('topics_none')));
     box.appendChild(group(u('topics_q'), topicDefs().map(function (d) {
       var label = d.l + (d.p ? '（' + d.p + '）' : '');
@@ -321,12 +338,8 @@
       sub.appendChild(how);
     }
     sub.appendChild(el('p', 'pcg-note', u('submit_more')));
-    if (it && it.url) {
-      var a = el('a', 'pcg-case-link', u('case_open') + ' →');
-      a.href = window.KomakiSafeUrl ? window.KomakiSafeUrl(it.url) : it.url;
-      a.target = '_blank'; a.rel = 'noopener';
-      sub.appendChild(a);
-    }
+    var sl = caseLink(it);
+    if (sl) sub.appendChild(sl);
     box.appendChild(sub);
     box.appendChild(renderAi());
     var reset = el('button', 'pcg-reset', u('reset'));
