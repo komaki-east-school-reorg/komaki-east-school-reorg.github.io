@@ -1,0 +1,1376 @@
+{
+  "id": "53002",
+  "made": "2026-12-06",
+  "sources": [
+    "data/official_pages/pubcom_cases/53002-danzyokyoudousankakukihonkeikaku5_4.txt",
+    "data/official_pages/pubcom_cases/53002-danzyokyoudousankakukihonkeikaku5_4gaiyou.txt"
+  ],
+  "lang": {
+    "ja": {
+      "lead": "男性も女性も、性別にかかわらず力を発揮して暮らせる小牧市をめざし、市がこれから5年間に取り組むことをまとめた計画の案です。",
+      "summary": [
+        "小牧市の男女共同参画の計画は今回で5回目で、名前は「ハーモニーⅤ」です。",
+        "計画の期間は令和9年度から令和13年度（2027〜2031年度）の5年間です。",
+        "「女性の活躍」「考え方を変えていくこと」「安心・安全な暮らし」の3つを大きな目標にしています。",
+        "働き方や子育ての支え、防災、暴力の防止、健康づくりなど、目標ごとに数値の目当てを決めて毎年確かめます。",
+        "20〜40歳代の転出を減らすことや、東部地区での病児保育の拠点づくりの検討も盛り込まれています。"
+      ],
+      "points": [
+        {
+          "h": "何のための計画か",
+          "body": "前の計画（ハーモニーⅣ、令和4〜8年度）が終わるため、新しく作る計画です。国や愛知県の新しい計画をふまえ、市の一番上の計画である「まちづくり推進計画」とも合わせて作るとしています。",
+          "where": "第1章 計画策定の趣旨と背景"
+        },
+        {
+          "h": "めざす姿",
+          "body": "誰もが性別に関係なく、自分の個性と力を十分に出せる、いろいろな人がいて元気のある社会をめざすとしています。市だけでなく、住民や会社と力を合わせて進めるとしています。",
+          "where": "第5章 計画の基本的な考え方"
+        },
+        {
+          "h": "女性の活躍と働き方",
+          "body": "審議会の女性委員の割合を25.6％から30.0％に、市役所の課長以上の女性の割合を12.7％から15.0％に上げることを目当てにしています。仕事と子育て・介護を両立できるよう、保育や介護のサービスの充実も進めるとしています。",
+          "where": "第6章 基本目標Ⅰ 施策の方向1〜3"
+        },
+        {
+          "h": "女性・若者にも選ばれる地域",
+          "body": "結婚するときや子育て中の若い世代に、家を建てたり買ったりする費用の一部を支援し、定住につなげるとしています。20〜40歳代の転出が転入を上回る数（3年平均）を329人から200人に減らす目当てです。",
+          "where": "第6章 基本目標Ⅰ 施策の方向4"
+        },
+        {
+          "h": "子どもへの教育",
+          "body": "家庭・学校・地域が協力し、子どもが性別にとらわれず進路や生き方を選べる力を育てるとしています。将来の夢や目標を持つ子どもの割合を80.4％から85.0％にする目当てです。",
+          "where": "第6章 基本目標Ⅱ 施策の方向2"
+        },
+        {
+          "h": "防災と暴力の防止",
+          "body": "地区の防災訓練での女性の参加率を36.5％から50.0％に上げる目当てです。DVやハラスメントの相談・防止、パートナーシップ・ファミリーシップ宣誓制度の周知も進めるとしています。",
+          "where": "第6章 基本目標Ⅲ 施策の方向2・3"
+        },
+        {
+          "h": "健康と妊娠・出産の支え",
+          "body": "健康づくりにポイントを付ける仕組みや検診の呼びかけを進めます。妊娠のときから出産・育児の時期まで、専門の職員にいつでも相談できる切れ目のない支援を行うとしています。",
+          "where": "第6章 基本目標Ⅲ 施策の方向4"
+        }
+      ],
+      "rel": {
+        "east": {
+          "facts": [
+            {
+              "text": "病気の子どもを預かる病児保育について、市内全体の配置のかたよりや地域の必要をふまえ、東部地区に拠点を整えることを検討・推進するとしています。",
+              "where": "第7章 3 指標一覧（基本目標Ⅰ 施策の方向4②）",
+              "quote": "東部地区における病児保育の拠点整備について検討・推進する"
+            },
+            {
+              "text": "病児保育の施設の数を、令和7年度の2施設から令和13年度に3施設に増やす目当てを示しています。",
+              "where": "第6章 基本目標Ⅰ 施策の方向4 指標",
+              "quote": "4-②  病児保育施設数"
+            },
+            {
+              "text": "自治会の運営で物事を決める場に女性が加わるよう促し、地域の課題に向き合う力を高めるとしています（市内全体の施策です）。",
+              "where": "第6章 基本目標Ⅰ 施策の方向4③",
+              "quote": "自治会運営における意思決定の場への女性の参画を促進し、多様な視点や意見を取り入れることで地域課題への対応力の向上を図ります。"
+            }
+          ],
+          "view": [
+            "東部地区の名前が出てくるのは病児保育の拠点の1か所だけですが、子育て中の家庭が東部に住み続けられるかどうかに直接かかわる施策と読めます。",
+            "拠点をどこに・いつ置くかは「検討・推進」の段階で、場所や時期は書かれていません。学校再編で使われなくなる校舎や跡地の使い道と合わせて考えられるかが論点になりえます。"
+          ]
+        },
+        "edu": {
+          "facts": [
+            {
+              "text": "家庭・学校・地域が協力して、子どもが多くの選択肢の中から自分で進路や生き方を選ぶ力を育てるとしています。",
+              "where": "第6章 基本目標Ⅱ 方針",
+              "quote": "家庭、学校、地域が連携し、子どもたちが多様な選択肢の中から主体的に進路や生き方を選択する力を育みます。"
+            },
+            {
+              "text": "学校での性に関する授業（生と性のカリキュラム、2時間）を行う学校の割合を92.0％から100％にする目当てです。職業体験実習はすべての学校で続けます。",
+              "where": "第6章 基本目標Ⅱ 施策の方向2 指標",
+              "quote": "2-②  生と性のカリキュラム（2 時間）の実施校率"
+            },
+            {
+              "text": "学校教育の中でキャリア教育を進め、子どもが自立して生きる力を身につけられるようにするとしています。",
+              "where": "第6章 基本目標Ⅱ 施策の方向2③",
+              "quote": "自立して生きるために必要な力を身に付けられるよう、キャリア教育を推進します。"
+            }
+          ],
+          "view": [
+            "この案は市内全体の学校での教育を扱っていて、篠岡地区の学校再編や跡地については触れていないと読めます。",
+            "「実施校率」のように学校の数を分母にした目当ては、再編で学校の数が変わると数字の意味も変わるため、どう数えるかが論点になりえます。"
+          ]
+        },
+        "kids": {
+          "facts": [
+            {
+              "text": "市の出生数は減ってきていて、2023年は798人だったと書かれています。",
+              "where": "第3章 2 人口動態 ①出生数",
+              "quote": "出生数は減少傾向にあり、2023年は798人となっています。"
+            },
+            {
+              "text": "結婚するときや子育て中の若い世代に住宅の費用の一部を支援し、女性や若者が安心して暮らし定住できる地域にするとしています。",
+              "where": "第6章 基本目標Ⅰ 施策の方向4①",
+              "quote": "結婚時や子育て中の若年世代に対し、住宅の新築、取得等に要する経費の一部を支援することで、女性や若者が安心して暮らし、定住できる地域づくりを進めます。"
+            },
+            {
+              "text": "20〜40歳代の転出が転入を上回る数（3年平均）を、令和5〜7年の329人から令和11〜13年に200人へ減らす目当てを置いています。",
+              "where": "第6章 基本目標Ⅰ 施策の方向4 指標",
+              "quote": "20～40 歳代の平均転出超過数（3 カ年平均）"
+            },
+            {
+              "text": "年度の途中で入園したい低い年齢の子どもの受け入れ枠を確保し、放課後児童クラブの受け入れも充実させるとしています。",
+              "where": "第6章 基本目標Ⅰ 施策の方向4②",
+              "quote": "低年齢児を中心とした年度途中の入園ニーズに対応する保育所等の受入枠の確保に取り組む"
+            }
+          ],
+          "view": [
+            "若い世代の転出を減らす目当てと住宅の支援は、子どもの数を増やすことに直接つながる施策と読めます。東部にどれだけ若い世帯が住むかは、学校の規模にも関わります。",
+            "目当ては市全体の数字なので、東部地区で若い世代がどう動くかは別に見ていく必要があると読めます。"
+          ]
+        }
+      }
+    },
+    "en": {
+      "lead": "A draft plan setting out what Komaki City will do over the next five years so that everyone, regardless of gender, can make full use of their abilities.",
+      "summary": [
+        "This is Komaki City's fifth gender equality plan, named \"Harmony V.\"",
+        "The plan covers five years, from FY2027 to FY2031.",
+        "It has three main goals: women's participation and advancement, changing attitudes, and safe and secure living.",
+        "Each goal has numerical targets for areas such as work styles, childcare support, disaster preparedness, violence prevention and health, checked every year.",
+        "It also includes reducing the net outflow of people in their 20s to 40s and considering a sick-child care hub in the eastern district."
+      ],
+      "points": [
+        {
+          "h": "Why the plan is being made",
+          "body": "The previous plan (Harmony IV, FY2022–FY2026) is ending, so a new one is being drawn up. It takes into account new national and Aichi Prefecture plans and is aligned with the city's top-level plan, the Town Development Promotion Plan.",
+          "where": "Chapter 1: Purpose and background"
+        },
+        {
+          "h": "The goal it aims for",
+          "body": "It aims for a lively, diverse society where everyone can fully use their individuality and abilities regardless of gender. It says the city will work together with residents and businesses.",
+          "where": "Chapter 5: Basic approach"
+        },
+        {
+          "h": "Women's advancement and work styles",
+          "body": "Targets include raising the share of women on advisory councils from 25.6% to 30.0%, and the share of women at section-chief level or above in city hall from 12.7% to 15.0%. It also aims to improve childcare and nursing-care services so people can balance work with child-rearing and caregiving.",
+          "where": "Chapter 6, Basic Goal I, Policy Directions 1–3"
+        },
+        {
+          "h": "A community chosen by women and young people",
+          "body": "It will help young couples at marriage and families raising children with part of the cost of building or buying a home, to encourage them to settle. The target is to cut the net outflow of people in their 20s to 40s (3-year average) from 329 to 200.",
+          "where": "Chapter 6, Basic Goal I, Policy Direction 4"
+        },
+        {
+          "h": "Education for children",
+          "body": "Homes, schools and the community will work together so children can choose their path in life without being limited by gender. The target is to raise the share of children with dreams or goals for the future from 80.4% to 85.0%.",
+          "where": "Chapter 6, Basic Goal II, Policy Direction 2"
+        },
+        {
+          "h": "Disaster preparedness and preventing violence",
+          "body": "The target is to raise women's participation in district disaster drills from 36.5% to 50.0%. It will also strengthen consultation on and prevention of domestic violence and harassment, and promote the partnership and family-ship oath system.",
+          "where": "Chapter 6, Basic Goal III, Policy Directions 2 and 3"
+        },
+        {
+          "h": "Health, pregnancy and childbirth support",
+          "body": "It will promote a points scheme for health activities and encourage health checkups. From pregnancy through childbirth and child-rearing, it will provide seamless support with professionals available for consultation at any time.",
+          "where": "Chapter 6, Basic Goal III, Policy Direction 4"
+        }
+      ],
+      "rel": {
+        "east": {
+          "facts": [
+            {
+              "text": "For sick-child care, the plan says the city will consider and promote setting up a hub in the eastern district, taking into account the balance of facilities across the city and local needs.",
+              "where": "Chapter 7, 3 List of indicators (Basic Goal I, Policy Direction 4-2)"
+            },
+            {
+              "text": "It sets a target of increasing sick-child care facilities from 2 in FY2025 to 3 in FY2031.",
+              "where": "Chapter 6, Basic Goal I, Policy Direction 4, indicators"
+            },
+            {
+              "text": "It will encourage women to take part in decision-making in neighborhood associations to strengthen their ability to deal with local issues (a citywide measure).",
+              "where": "Chapter 6, Basic Goal I, Policy Direction 4-3"
+            }
+          ],
+          "view": [
+            "The eastern district is named only once, for the sick-child care hub, but this can be read as a measure that bears directly on whether families raising children can keep living in the east.",
+            "The hub is at the \"consider and promote\" stage, with no location or timing given. Whether it could be considered together with the future use of school buildings and sites freed up by the school reorganization could become a point of discussion."
+          ]
+        },
+        "edu": {
+          "facts": [
+            {
+              "text": "Homes, schools and the community will cooperate so that children develop the ability to choose their own path and way of life from many options.",
+              "where": "Chapter 6, Basic Goal II, policy statement"
+            },
+            {
+              "text": "The target is to raise the share of schools holding the two-hour life and sexuality curriculum from 92.0% to 100%. Workplace experience will continue at all schools.",
+              "where": "Chapter 6, Basic Goal II, Policy Direction 2, indicators"
+            },
+            {
+              "text": "It will promote career education in schools so that children gain the skills they need to live independently.",
+              "where": "Chapter 6, Basic Goal II, Policy Direction 2-3"
+            }
+          ],
+          "view": [
+            "The draft deals with education at schools across the city and can be read as not touching on the Shinooka district school reorganization or the school sites.",
+            "Targets based on the number of schools, such as the share of schools carrying out a program, change meaning when reorganization changes the number of schools, so how they are counted could become a point of discussion."
+          ]
+        },
+        "kids": {
+          "facts": [
+            {
+              "text": "It states that the number of births in the city has been falling, with 798 births in 2023.",
+              "where": "Chapter 3, 2 Population changes, (1) Births"
+            },
+            {
+              "text": "It will help young people at marriage and families raising children with part of their housing costs, so that women and young people can live securely and settle in the area.",
+              "where": "Chapter 6, Basic Goal I, Policy Direction 4-1"
+            },
+            {
+              "text": "It sets a target of cutting the net outflow of people in their 20s to 40s (3-year average) from 329 in 2023–2025 to 200 in 2029–2031.",
+              "where": "Chapter 6, Basic Goal I, Policy Direction 4, indicators"
+            },
+            {
+              "text": "It will secure places for young children who want to enter nursery mid-year and expand capacity at after-school children's clubs.",
+              "where": "Chapter 6, Basic Goal I, Policy Direction 4-2"
+            }
+          ],
+          "view": [
+            "The target of reducing young people's outflow and the housing support can be read as measures tied directly to increasing the number of children. How many young households live in the east also affects the size of its schools.",
+            "The targets are citywide figures, so how young people move in and out of the eastern district can be read as something that needs to be watched separately."
+          ]
+        }
+      }
+    },
+    "pt": {
+      "lead": "Minuta de um plano que reúne o que a cidade de Komaki fará nos próximos cinco anos para que todos, independentemente do gênero, possam usar plenamente suas capacidades.",
+      "summary": [
+        "Este é o quinto plano de igualdade de gênero da cidade de Komaki, chamado “Harmony V”.",
+        "O plano cobre cinco anos, do ano fiscal de 2027 ao de 2031.",
+        "Tem três grandes objetivos: a atuação das mulheres, a mudança de mentalidade e uma vida segura e tranquila.",
+        "Cada objetivo tem metas numéricas, como em formas de trabalho, apoio à criação dos filhos, prevenção de desastres, prevenção da violência e saúde, verificadas todo ano.",
+        "Inclui também reduzir a saída de pessoas de 20 a 40 anos e estudar um centro de cuidado de crianças doentes no distrito leste."
+      ],
+      "points": [
+        {
+          "h": "Para que serve o plano",
+          "body": "O plano anterior (Harmony IV, anos fiscais de 2022 a 2026) está terminando, por isso um novo está sendo preparado. Ele leva em conta os novos planos do país e da província de Aichi e é alinhado ao plano principal da cidade, o Plano de Promoção do Desenvolvimento Urbano.",
+          "where": "Capítulo 1: Finalidade e contexto do plano"
+        },
+        {
+          "h": "O objetivo",
+          "body": "Busca uma sociedade animada e diversa, em que todos possam usar plenamente sua individualidade e suas capacidades, sem distinção de gênero. Diz que a cidade trabalhará junto com os moradores e as empresas.",
+          "where": "Capítulo 5: Ideias básicas do plano"
+        },
+        {
+          "h": "Atuação das mulheres e formas de trabalho",
+          "body": "As metas incluem elevar a proporção de mulheres nos conselhos de 25,6% para 30,0% e a de mulheres em cargos de chefia de seção ou acima na prefeitura de 12,7% para 15,0%. Também prevê melhorar os serviços de creche e de cuidado de idosos para conciliar trabalho com criação dos filhos e cuidados.",
+          "where": "Capítulo 6, Objetivo Básico I, Direções 1 a 3"
+        },
+        {
+          "h": "Uma cidade escolhida também por mulheres e jovens",
+          "body": "A cidade apoiará com parte do custo de construir ou comprar uma casa os jovens que se casam e as famílias criando filhos, para incentivá-los a se fixar. A meta é reduzir de 329 para 200 o número líquido de pessoas de 20 a 40 anos que saem (média de 3 anos).",
+          "where": "Capítulo 6, Objetivo Básico I, Direção 4"
+        },
+        {
+          "h": "Educação das crianças",
+          "body": "Família, escola e comunidade trabalharão juntas para que as crianças possam escolher seu caminho sem se limitar pelo gênero. A meta é elevar de 80,4% para 85,0% a proporção de crianças com sonhos ou objetivos para o futuro.",
+          "where": "Capítulo 6, Objetivo Básico II, Direção 2"
+        },
+        {
+          "h": "Prevenção de desastres e da violência",
+          "body": "A meta é elevar de 36,5% para 50,0% a participação de mulheres nos treinamentos de prevenção de desastres dos bairros. Também prevê reforçar a orientação e a prevenção da violência doméstica e do assédio e divulgar o sistema de declaração de parceria e de família.",
+          "where": "Capítulo 6, Objetivo Básico III, Direções 2 e 3"
+        },
+        {
+          "h": "Apoio à saúde, à gravidez e ao parto",
+          "body": "Promoverá um sistema de pontos para atividades de saúde e incentivará os exames. Da gestação ao parto e à criação dos filhos, haverá apoio contínuo, com profissionais disponíveis para consulta a qualquer momento.",
+          "where": "Capítulo 6, Objetivo Básico III, Direção 4"
+        }
+      ],
+      "rel": {
+        "east": {
+          "facts": [
+            {
+              "text": "Sobre o cuidado de crianças doentes, o plano diz que a cidade vai estudar e promover a criação de um centro no distrito leste, considerando a distribuição das unidades na cidade e as necessidades locais.",
+              "where": "Capítulo 7, 3 Lista de indicadores (Objetivo Básico I, Direção 4-②)"
+            },
+            {
+              "text": "Define a meta de aumentar as unidades de cuidado de crianças doentes de 2 no ano fiscal de 2025 para 3 no de 2031.",
+              "where": "Capítulo 6, Objetivo Básico I, Direção 4, indicadores"
+            },
+            {
+              "text": "Incentivará a participação de mulheres nas decisões da administração das associações de bairro, para aumentar a capacidade de lidar com os problemas locais (medida para toda a cidade).",
+              "where": "Capítulo 6, Objetivo Básico I, Direção 4-③"
+            }
+          ],
+          "view": [
+            "O distrito leste é citado só uma vez, no centro de cuidado de crianças doentes, mas isso pode ser lido como uma medida ligada diretamente a saber se as famílias com filhos poderão continuar morando no leste.",
+            "O centro está na fase de “estudar e promover”, sem local nem prazo. Se ele pode ser pensado junto com o uso futuro dos prédios e terrenos escolares liberados pela reorganização das escolas pode se tornar um ponto de discussão."
+          ]
+        },
+        "edu": {
+          "facts": [
+            {
+              "text": "Família, escola e comunidade cooperarão para que as crianças desenvolvam a capacidade de escolher por conta própria seu caminho e seu modo de vida entre muitas opções.",
+              "where": "Capítulo 6, Objetivo Básico II, diretriz"
+            },
+            {
+              "text": "A meta é elevar de 92,0% para 100% a proporção de escolas que dão as aulas sobre vida e sexualidade (2 horas). A experiência profissional continuará em todas as escolas.",
+              "where": "Capítulo 6, Objetivo Básico II, Direção 2, indicadores"
+            },
+            {
+              "text": "Promoverá a educação para a carreira nas escolas, para que as crianças adquiram a capacidade de viver de forma independente.",
+              "where": "Capítulo 6, Objetivo Básico II, Direção 2-③"
+            }
+          ],
+          "view": [
+            "A minuta trata da educação nas escolas de toda a cidade e pode ser lida como não mencionando a reorganização das escolas do distrito de Shinooka nem os terrenos escolares.",
+            "Metas que usam o número de escolas como base, como a proporção de escolas que realizam um programa, mudam de sentido quando a reorganização altera o número de escolas; por isso, a forma de contar pode se tornar um ponto de discussão."
+          ]
+        },
+        "kids": {
+          "facts": [
+            {
+              "text": "Diz que o número de nascimentos na cidade vem caindo, com 798 nascimentos em 2023.",
+              "where": "Capítulo 3, 2 Dinâmica populacional, ① Nascimentos"
+            },
+            {
+              "text": "Apoiará com parte dos custos de moradia os jovens que se casam e as famílias criando filhos, para que mulheres e jovens vivam com tranquilidade e se fixem na região.",
+              "where": "Capítulo 6, Objetivo Básico I, Direção 4-①"
+            },
+            {
+              "text": "Define a meta de reduzir o número líquido de pessoas de 20 a 40 anos que saem (média de 3 anos) de 329 em 2023–2025 para 200 em 2029–2031.",
+              "where": "Capítulo 6, Objetivo Básico I, Direção 4, indicadores"
+            },
+            {
+              "text": "Garantirá vagas para crianças pequenas que queiram entrar na creche no meio do ano e ampliará a capacidade dos clubes de crianças após a aula.",
+              "where": "Capítulo 6, Objetivo Básico I, Direção 4-②"
+            }
+          ],
+          "view": [
+            "A meta de reduzir a saída de jovens e o apoio à moradia podem ser lidos como medidas ligadas diretamente ao aumento do número de crianças. Quantas famílias jovens moram no leste também afeta o tamanho das escolas.",
+            "As metas são números de toda a cidade; por isso, pode-se ler que é preciso acompanhar separadamente como os jovens se movimentam no distrito leste."
+          ]
+        }
+      }
+    },
+    "vi": {
+      "lead": "Đây là bản dự thảo kế hoạch tổng hợp những việc thành phố Komaki sẽ làm trong 5 năm tới, nhằm giúp mọi người, bất kể giới tính, đều phát huy được năng lực của mình.",
+      "summary": [
+        "Đây là kế hoạch bình đẳng giới lần thứ năm của thành phố Komaki, có tên “Harmony V”.",
+        "Kế hoạch kéo dài 5 năm, từ năm tài chính 2027 đến năm tài chính 2031.",
+        "Có ba mục tiêu lớn: phụ nữ phát huy năng lực, thay đổi cách nghĩ, và cuộc sống an tâm, an toàn.",
+        "Mỗi mục tiêu có chỉ tiêu bằng số, như cách làm việc, hỗ trợ nuôi con, phòng chống thiên tai, phòng chống bạo lực và sức khỏe, được kiểm tra hằng năm.",
+        "Kế hoạch cũng có việc giảm số người từ 20 đến 40 tuổi chuyển đi và xem xét lập một điểm chăm sóc trẻ ốm tại khu vực phía đông."
+      ],
+      "points": [
+        {
+          "h": "Kế hoạch này để làm gì",
+          "body": "Kế hoạch trước (Harmony IV, năm tài chính 2022 đến 2026) sắp kết thúc nên cần lập kế hoạch mới. Kế hoạch dựa trên các kế hoạch mới của cả nước và tỉnh Aichi, đồng thời phù hợp với kế hoạch cao nhất của thành phố là Kế hoạch Thúc đẩy Xây dựng Đô thị.",
+          "where": "Chương 1: Mục đích và bối cảnh lập kế hoạch"
+        },
+        {
+          "h": "Hình ảnh hướng tới",
+          "body": "Hướng tới một xã hội đa dạng và năng động, nơi ai cũng có thể phát huy cá tính và năng lực của mình, bất kể giới tính. Kế hoạch nói rằng thành phố sẽ cùng làm với người dân và doanh nghiệp.",
+          "where": "Chương 5: Ý tưởng cơ bản của kế hoạch"
+        },
+        {
+          "h": "Phụ nữ phát huy năng lực và cách làm việc",
+          "body": "Chỉ tiêu gồm nâng tỷ lệ nữ trong các hội đồng tư vấn từ 25,6% lên 30,0%, và tỷ lệ nữ ở vị trí trưởng phòng trở lên của thành phố từ 12,7% lên 15,0%. Kế hoạch cũng tăng cường dịch vụ nhà trẻ và chăm sóc người cao tuổi để người dân vừa đi làm vừa nuôi con, chăm sóc người thân.",
+          "where": "Chương 6, Mục tiêu cơ bản I, Hướng triển khai 1 đến 3"
+        },
+        {
+          "h": "Khu vực được cả phụ nữ và người trẻ lựa chọn",
+          "body": "Hỗ trợ một phần chi phí xây hoặc mua nhà cho các cặp vợ chồng trẻ khi kết hôn và các gia đình đang nuôi con, để khuyến khích họ định cư. Chỉ tiêu là giảm số người từ 20 đến 40 tuổi chuyển đi nhiều hơn chuyển đến (trung bình 3 năm) từ 329 người xuống 200 người.",
+          "where": "Chương 6, Mục tiêu cơ bản I, Hướng triển khai 4"
+        },
+        {
+          "h": "Giáo dục trẻ em",
+          "body": "Gia đình, trường học và cộng đồng hợp tác để trẻ có thể chọn con đường và cách sống mà không bị giới tính ràng buộc. Chỉ tiêu là nâng tỷ lệ trẻ có ước mơ, mục tiêu cho tương lai từ 80,4% lên 85,0%.",
+          "where": "Chương 6, Mục tiêu cơ bản II, Hướng triển khai 2"
+        },
+        {
+          "h": "Phòng chống thiên tai và bạo lực",
+          "body": "Chỉ tiêu là nâng tỷ lệ phụ nữ tham gia diễn tập phòng chống thiên tai của khu phố từ 36,5% lên 50,0%. Kế hoạch cũng tăng cường tư vấn và phòng chống bạo lực gia đình, quấy rối, và phổ biến chế độ tuyên thệ quan hệ đối tác và quan hệ gia đình.",
+          "where": "Chương 6, Mục tiêu cơ bản III, Hướng triển khai 2 và 3"
+        },
+        {
+          "h": "Hỗ trợ sức khỏe, mang thai và sinh con",
+          "body": "Thúc đẩy cơ chế tích điểm cho hoạt động chăm sóc sức khỏe và khuyến khích đi khám sức khỏe. Từ khi mang thai đến lúc sinh con, nuôi con, có sự hỗ trợ liền mạch với nhân viên chuyên môn luôn sẵn sàng tư vấn.",
+          "where": "Chương 6, Mục tiêu cơ bản III, Hướng triển khai 4"
+        }
+      ],
+      "rel": {
+        "east": {
+          "facts": [
+            {
+              "text": "Về chăm sóc trẻ ốm, kế hoạch nói thành phố sẽ xem xét và thúc đẩy việc lập một điểm tại khu vực phía đông, có tính đến sự phân bố cơ sở trong toàn thành phố và nhu cầu của địa phương.",
+              "where": "Chương 7, 3 Danh mục chỉ tiêu (Mục tiêu cơ bản I, Hướng triển khai 4-②)"
+            },
+            {
+              "text": "Đặt chỉ tiêu tăng số cơ sở chăm sóc trẻ ốm từ 2 cơ sở năm tài chính 2025 lên 3 cơ sở năm tài chính 2031.",
+              "where": "Chương 6, Mục tiêu cơ bản I, Hướng triển khai 4, chỉ tiêu"
+            },
+            {
+              "text": "Khuyến khích phụ nữ tham gia vào nơi ra quyết định trong việc điều hành hội tự quản khu phố, nhằm nâng cao khả năng giải quyết vấn đề địa phương (biện pháp cho toàn thành phố).",
+              "where": "Chương 6, Mục tiêu cơ bản I, Hướng triển khai 4-③"
+            }
+          ],
+          "view": [
+            "Khu vực phía đông chỉ được nhắc đến một lần, ở điểm chăm sóc trẻ ốm, nhưng có thể hiểu đây là biện pháp liên quan trực tiếp đến việc các gia đình nuôi con có thể tiếp tục sống ở phía đông hay không.",
+            "Điểm này đang ở giai đoạn “xem xét và thúc đẩy”, chưa ghi địa điểm hay thời gian. Việc có thể cân nhắc cùng với cách sử dụng các tòa nhà và khu đất trường không còn dùng sau khi tái cơ cấu trường học hay không có thể trở thành điểm để thảo luận."
+          ]
+        },
+        "edu": {
+          "facts": [
+            {
+              "text": "Gia đình, trường học và cộng đồng hợp tác để trẻ em phát triển khả năng tự chọn con đường và cách sống từ nhiều lựa chọn.",
+              "where": "Chương 6, Mục tiêu cơ bản II, phương châm"
+            },
+            {
+              "text": "Chỉ tiêu là nâng tỷ lệ trường học thực hiện giờ học về sự sống và giới tính (2 tiết) từ 92,0% lên 100%. Thực tập trải nghiệm nghề nghiệp sẽ tiếp tục ở tất cả các trường.",
+              "where": "Chương 6, Mục tiêu cơ bản II, Hướng triển khai 2, chỉ tiêu"
+            },
+            {
+              "text": "Thúc đẩy giáo dục hướng nghiệp trong nhà trường để trẻ có được năng lực cần thiết để sống tự lập.",
+              "where": "Chương 6, Mục tiêu cơ bản II, Hướng triển khai 2-③"
+            }
+          ],
+          "view": [
+            "Bản dự thảo nói về giáo dục tại các trường trong toàn thành phố và có thể hiểu là không đề cập đến việc tái cơ cấu trường học hay khu đất trường ở khu vực Shinooka.",
+            "Các chỉ tiêu lấy số trường làm mẫu số, như tỷ lệ trường thực hiện một chương trình, sẽ thay đổi ý nghĩa khi tái cơ cấu làm thay đổi số trường, nên cách tính có thể trở thành điểm để thảo luận."
+          ]
+        },
+        "kids": {
+          "facts": [
+            {
+              "text": "Kế hoạch ghi rằng số trẻ sinh ra trong thành phố đang giảm, năm 2023 là 798 trẻ.",
+              "where": "Chương 3, 2 Biến động dân số, ① Số trẻ sinh ra"
+            },
+            {
+              "text": "Hỗ trợ một phần chi phí nhà ở cho các cặp vợ chồng trẻ khi kết hôn và các gia đình đang nuôi con, để xây dựng khu vực nơi phụ nữ và người trẻ sống yên tâm và định cư.",
+              "where": "Chương 6, Mục tiêu cơ bản I, Hướng triển khai 4-①"
+            },
+            {
+              "text": "Đặt chỉ tiêu giảm số người từ 20 đến 40 tuổi chuyển đi nhiều hơn chuyển đến (trung bình 3 năm) từ 329 người năm 2023–2025 xuống 200 người năm 2029–2031.",
+              "where": "Chương 6, Mục tiêu cơ bản I, Hướng triển khai 4, chỉ tiêu"
+            },
+            {
+              "text": "Đảm bảo chỗ cho trẻ nhỏ muốn vào nhà trẻ giữa năm và mở rộng khả năng tiếp nhận của câu lạc bộ trẻ em sau giờ học.",
+              "where": "Chương 6, Mục tiêu cơ bản I, Hướng triển khai 4-②"
+            }
+          ],
+          "view": [
+            "Chỉ tiêu giảm số người trẻ chuyển đi và hỗ trợ nhà ở có thể hiểu là biện pháp liên quan trực tiếp đến việc tăng số trẻ em. Có bao nhiêu hộ gia đình trẻ sống ở phía đông cũng ảnh hưởng đến quy mô trường học.",
+            "Các chỉ tiêu là số liệu của cả thành phố, nên có thể hiểu là cần theo dõi riêng việc người trẻ di chuyển như thế nào ở khu vực phía đông."
+          ]
+        }
+      }
+    },
+    "tl": {
+      "lead": "Draft ng plano na nagtitipon ng mga gagawin ng Lungsod ng Komaki sa susunod na limang taon para magamit ng lahat, anuman ang kasarian, nang buo ang kanilang kakayahan.",
+      "summary": [
+        "Ito ang ikalimang plano ng Lungsod ng Komaki para sa pagkakapantay-pantay ng kasarian, na pinangalanang “Harmony V”.",
+        "Limang taon ang saklaw ng plano, mula fiscal year 2027 hanggang fiscal year 2031.",
+        "May tatlong pangunahing layunin: pag-angat ng papel ng kababaihan, pagbabago ng pananaw, at ligtas at panatag na pamumuhay.",
+        "Bawat layunin ay may mga numerong target, tulad ng paraan ng pagtatrabaho, suporta sa pagpapalaki ng anak, paghahanda sa sakuna, pag-iwas sa karahasan at kalusugan, na sinusuri taon-taon.",
+        "Kasama rin ang pagbabawas ng paglipat palabas ng mga nasa edad 20 hanggang 40 at ang pag-aaral ng isang sentro para sa pag-aalaga ng may sakit na bata sa silangang distrito."
+      ],
+      "points": [
+        {
+          "h": "Para saan ang plano",
+          "body": "Matatapos na ang nakaraang plano (Harmony IV, fiscal year 2022 hanggang 2026), kaya gumagawa ng bago. Isinasaalang-alang nito ang mga bagong plano ng bansa at ng Aichi Prefecture, at iniaayon sa pinakamataas na plano ng lungsod, ang Plano sa Pagpapaunlad ng Bayan.",
+          "where": "Kabanata 1: Layunin at background ng plano"
+        },
+        {
+          "h": "Ang tinutungo",
+          "body": "Layon nitong magkaroon ng masigla at iba-ibang lipunan kung saan magagamit ng lahat nang buo ang kanilang pagkatao at kakayahan, anuman ang kasarian. Sinasabi nitong makikipagtulungan ang lungsod sa mga residente at mga kompanya.",
+          "where": "Kabanata 5: Mga pangunahing ideya ng plano"
+        },
+        {
+          "h": "Papel ng kababaihan at paraan ng pagtatrabaho",
+          "body": "Kasama sa mga target ang pagtaas ng bahagi ng mga babae sa mga konseho mula 25.6% tungong 30.0%, at ng mga babae sa posisyong section chief pataas sa city hall mula 12.7% tungong 15.0%. Pagbubutihin din ang mga serbisyo sa daycare at pangangalaga para magkasabay ang trabaho at pag-aalaga ng anak o ng kamag-anak.",
+          "where": "Kabanata 6, Pangunahing Layunin I, Direksyon 1 hanggang 3"
+        },
+        {
+          "h": "Lugar na pinipili rin ng kababaihan at kabataan",
+          "body": "Tutulungan ng bahagi ng gastos sa pagpapatayo o pagbili ng bahay ang mga kabataang bagong kasal at mga pamilyang nagpapalaki ng anak, para hikayatin silang manirahan. Ang target ay ibaba sa 200 mula 329 ang netong bilang ng lumilipat palabas na may edad 20 hanggang 40 (average ng 3 taon).",
+          "where": "Kabanata 6, Pangunahing Layunin I, Direksyon 4"
+        },
+        {
+          "h": "Edukasyon ng mga bata",
+          "body": "Magtutulungan ang pamilya, paaralan at komunidad para mapili ng mga bata ang kanilang landas nang hindi nalilimitahan ng kasarian. Ang target ay itaas sa 85.0% mula 80.4% ang bahagi ng mga batang may pangarap o layunin para sa hinaharap.",
+          "where": "Kabanata 6, Pangunahing Layunin II, Direksyon 2"
+        },
+        {
+          "h": "Paghahanda sa sakuna at pag-iwas sa karahasan",
+          "body": "Ang target ay itaas sa 50.0% mula 36.5% ang paglahok ng mga babae sa mga disaster drill ng mga distrito. Palalakasin din ang konsultasyon at pag-iwas sa domestic violence at harassment, at ipapaalam ang sistema ng panunumpa ng partnership at family-ship.",
+          "where": "Kabanata 6, Pangunahing Layunin III, Direksyon 2 at 3"
+        },
+        {
+          "h": "Suporta sa kalusugan, pagbubuntis at panganganak",
+          "body": "Isusulong ang sistema ng puntos para sa mga gawaing pangkalusugan at hihikayatin ang pagpapa-checkup. Mula pagbubuntis hanggang panganganak at pagpapalaki ng anak, may tuluy-tuloy na suporta at mga propesyonal na maaaring konsultahin anumang oras.",
+          "where": "Kabanata 6, Pangunahing Layunin III, Direksyon 4"
+        }
+      ],
+      "rel": {
+        "east": {
+          "facts": [
+            {
+              "text": "Tungkol sa pag-aalaga ng may sakit na bata, sinasabi ng plano na pag-aaralan at isusulong ng lungsod ang paglalagay ng sentro sa silangang distrito, na isinasaalang-alang ang pagkakalat ng mga pasilidad sa buong lungsod at ang pangangailangan ng lugar.",
+              "where": "Kabanata 7, 3 Listahan ng mga indikador (Pangunahing Layunin I, Direksyon 4-②)"
+            },
+            {
+              "text": "May target na dagdagan ang mga pasilidad sa pag-aalaga ng may sakit na bata mula 2 sa fiscal year 2025 tungong 3 sa fiscal year 2031.",
+              "where": "Kabanata 6, Pangunahing Layunin I, Direksyon 4, mga indikador"
+            },
+            {
+              "text": "Hihikayatin ang paglahok ng mga babae sa mga pagpapasya sa pamamahala ng mga samahan ng kapitbahayan para mapalakas ang kakayahang tugunan ang mga isyu ng lugar (hakbang para sa buong lungsod).",
+              "where": "Kabanata 6, Pangunahing Layunin I, Direksyon 4-③"
+            }
+          ],
+          "view": [
+            "Isang beses lang binabanggit ang silangang distrito, sa sentro para sa may sakit na bata, ngunit mababasa ito bilang hakbang na direktang konektado sa kung makakapanatili ang mga pamilyang may anak sa silangan.",
+            "Nasa yugto pa ng “pag-aaral at pagsusulong” ang sentro, at walang nakasulat na lugar o panahon. Maaaring maging paksa ng talakayan kung maisasama ito sa pag-iisip tungkol sa gagawing paggamit ng mga gusali at lote ng paaralang hindi na gagamitin dahil sa pagsasaayos ng mga paaralan."
+          ]
+        },
+        "edu": {
+          "facts": [
+            {
+              "text": "Magtutulungan ang pamilya, paaralan at komunidad para mahubog sa mga bata ang kakayahang pumili nang kusa ng kanilang landas at paraan ng pamumuhay mula sa maraming opsyon.",
+              "where": "Kabanata 6, Pangunahing Layunin II, patakaran"
+            },
+            {
+              "text": "Ang target ay itaas sa 100% mula 92.0% ang bahagi ng mga paaralang may klase tungkol sa buhay at sekswalidad (2 oras). Magpapatuloy ang praktikal na karanasan sa trabaho sa lahat ng paaralan.",
+              "where": "Kabanata 6, Pangunahing Layunin II, Direksyon 2, mga indikador"
+            },
+            {
+              "text": "Isusulong ang career education sa mga paaralan para makuha ng mga bata ang kakayahang kailangan upang mamuhay nang malaya.",
+              "where": "Kabanata 6, Pangunahing Layunin II, Direksyon 2-③"
+            }
+          ],
+          "view": [
+            "Tungkol sa edukasyon sa mga paaralan sa buong lungsod ang draft, at mababasa ito bilang hindi tumutukoy sa pagsasaayos ng mga paaralan sa distrito ng Shinooka o sa mga lote ng paaralan.",
+            "Ang mga target na bilang ng paaralan ang batayan, tulad ng bahagi ng mga paaralang may isinasagawang programa, ay nagbabago ng kahulugan kapag nagbago ang bilang ng paaralan dahil sa pagsasaayos, kaya maaaring maging paksa ng talakayan kung paano ito bibilangin."
+          ]
+        },
+        "kids": {
+          "facts": [
+            {
+              "text": "Nakasaad na bumababa ang bilang ng ipinapanganak sa lungsod, at 798 ang ipinanganak noong 2023.",
+              "where": "Kabanata 3, 2 Pagbabago ng populasyon, ① Bilang ng ipinanganak"
+            },
+            {
+              "text": "Tutulungan ng bahagi ng gastos sa pabahay ang mga kabataang bagong kasal at mga pamilyang nagpapalaki ng anak, para maging lugar na panatag at matitirhan ng mga babae at kabataan.",
+              "where": "Kabanata 6, Pangunahing Layunin I, Direksyon 4-①"
+            },
+            {
+              "text": "May target na ibaba ang netong bilang ng lumilipat palabas na may edad 20 hanggang 40 (average ng 3 taon) mula 329 noong 2023–2025 tungong 200 sa 2029–2031.",
+              "where": "Kabanata 6, Pangunahing Layunin I, Direksyon 4, mga indikador"
+            },
+            {
+              "text": "Magtatakda ng puwesto para sa mga batang maliliit na gustong pumasok sa nursery sa kalagitnaan ng taon at palalawakin ang kapasidad ng mga after-school children's club.",
+              "where": "Kabanata 6, Pangunahing Layunin I, Direksyon 4-②"
+            }
+          ],
+          "view": [
+            "Ang target na pagbabawas ng paglipat palabas ng mga kabataan at ang tulong sa pabahay ay mababasa bilang mga hakbang na direktang konektado sa pagdami ng mga bata. Nakakaapekto rin sa laki ng mga paaralan kung ilang batang pamilya ang nakatira sa silangan.",
+            "Numero ng buong lungsod ang mga target, kaya mababasa na kailangang bantayan nang hiwalay kung paano kumikilos ang mga kabataan sa silangang distrito."
+          ]
+        }
+      }
+    },
+    "es": {
+      "lead": "Borrador de un plan que reúne lo que la ciudad de Komaki hará en los próximos cinco años para que todas las personas, sin importar su género, puedan aprovechar plenamente sus capacidades.",
+      "summary": [
+        "Es el quinto plan de igualdad de género de la ciudad de Komaki y se llama “Harmony V”.",
+        "El plan abarca cinco años, del año fiscal 2027 al 2031.",
+        "Tiene tres grandes objetivos: la participación destacada de las mujeres, el cambio de mentalidad y una vida segura y tranquila.",
+        "Cada objetivo tiene metas numéricas, por ejemplo en formas de trabajo, apoyo a la crianza, prevención de desastres, prevención de la violencia y salud, que se revisan cada año.",
+        "También incluye reducir la salida de personas de 20 a 40 años y estudiar un centro de cuidado de niños enfermos en el distrito este."
+      ],
+      "points": [
+        {
+          "h": "Para qué sirve el plan",
+          "body": "El plan anterior (Harmony IV, años fiscales 2022 a 2026) está por terminar, así que se prepara uno nuevo. Toma en cuenta los nuevos planes del país y de la prefectura de Aichi y se alinea con el plan principal de la ciudad, el Plan de Promoción del Desarrollo Urbano.",
+          "where": "Capítulo 1: Propósito y contexto del plan"
+        },
+        {
+          "h": "Lo que busca",
+          "body": "Busca una sociedad dinámica y diversa en la que todas las personas puedan aprovechar plenamente su individualidad y sus capacidades, sin importar el género. Dice que la ciudad trabajará junto con los vecinos y las empresas.",
+          "where": "Capítulo 5: Ideas básicas del plan"
+        },
+        {
+          "h": "Participación de las mujeres y formas de trabajo",
+          "body": "Entre las metas está subir la proporción de mujeres en los consejos de 25,6 % a 30,0 % y la de mujeres en puestos de jefatura de sección o superiores en el ayuntamiento de 12,7 % a 15,0 %. También prevé mejorar los servicios de guardería y de cuidado de personas mayores para conciliar el trabajo con la crianza y los cuidados.",
+          "where": "Capítulo 6, Objetivo Básico I, Direcciones 1 a 3"
+        },
+        {
+          "h": "Un lugar elegido también por mujeres y jóvenes",
+          "body": "Se apoyará con parte del costo de construir o comprar una vivienda a los jóvenes que se casan y a las familias que crían hijos, para que se queden a vivir. La meta es reducir de 329 a 200 la cantidad neta de personas de 20 a 40 años que se van (promedio de 3 años).",
+          "where": "Capítulo 6, Objetivo Básico I, Dirección 4"
+        },
+        {
+          "h": "Educación de los niños",
+          "body": "Familia, escuela y comunidad trabajarán juntas para que los niños puedan elegir su camino sin verse limitados por el género. La meta es subir de 80,4 % a 85,0 % la proporción de niños que tienen sueños o metas para el futuro.",
+          "where": "Capítulo 6, Objetivo Básico II, Dirección 2"
+        },
+        {
+          "h": "Prevención de desastres y de la violencia",
+          "body": "La meta es subir de 36,5 % a 50,0 % la participación de mujeres en los simulacros de desastres de los barrios. También se reforzarán la asesoría y la prevención de la violencia doméstica y el acoso, y se dará a conocer el sistema de declaración de pareja y de familia.",
+          "where": "Capítulo 6, Objetivo Básico III, Direcciones 2 y 3"
+        },
+        {
+          "h": "Apoyo a la salud, el embarazo y el parto",
+          "body": "Se impulsará un sistema de puntos por actividades de salud y se animará a hacerse chequeos. Desde el embarazo hasta el parto y la crianza habrá un apoyo continuo, con profesionales disponibles para consultas en cualquier momento.",
+          "where": "Capítulo 6, Objetivo Básico III, Dirección 4"
+        }
+      ],
+      "rel": {
+        "east": {
+          "facts": [
+            {
+              "text": "Sobre el cuidado de niños enfermos, el plan dice que la ciudad estudiará e impulsará la creación de un centro en el distrito este, tomando en cuenta la distribución de los centros en la ciudad y las necesidades locales.",
+              "where": "Capítulo 7, 3 Lista de indicadores (Objetivo Básico I, Dirección 4-②)"
+            },
+            {
+              "text": "Fija la meta de aumentar los centros de cuidado de niños enfermos de 2 en el año fiscal 2025 a 3 en el 2031.",
+              "where": "Capítulo 6, Objetivo Básico I, Dirección 4, indicadores"
+            },
+            {
+              "text": "Se animará a las mujeres a participar en las decisiones de la administración de las asociaciones vecinales, para mejorar la capacidad de atender los problemas locales (medida para toda la ciudad).",
+              "where": "Capítulo 6, Objetivo Básico I, Dirección 4-③"
+            }
+          ],
+          "view": [
+            "El distrito este se menciona una sola vez, en el centro de cuidado de niños enfermos, pero puede leerse como una medida directamente relacionada con que las familias con hijos puedan seguir viviendo en el este.",
+            "El centro está en la etapa de “estudiar e impulsar”, sin lugar ni fecha. Si podría pensarse junto con el uso futuro de los edificios y terrenos escolares que queden libres por la reorganización escolar puede convertirse en un punto de discusión."
+          ]
+        },
+        "edu": {
+          "facts": [
+            {
+              "text": "Familia, escuela y comunidad cooperarán para que los niños desarrollen la capacidad de elegir por sí mismos su camino y su forma de vida entre muchas opciones.",
+              "where": "Capítulo 6, Objetivo Básico II, lineamiento"
+            },
+            {
+              "text": "La meta es subir de 92,0 % a 100 % la proporción de escuelas que dan las clases sobre vida y sexualidad (2 horas). Las prácticas de experiencia laboral continuarán en todas las escuelas.",
+              "where": "Capítulo 6, Objetivo Básico II, Dirección 2, indicadores"
+            },
+            {
+              "text": "Se impulsará la educación para la carrera en las escuelas, para que los niños adquieran las capacidades necesarias para vivir de manera independiente.",
+              "where": "Capítulo 6, Objetivo Básico II, Dirección 2-③"
+            }
+          ],
+          "view": [
+            "El borrador trata la educación en las escuelas de toda la ciudad y puede leerse como que no menciona la reorganización escolar del distrito de Shinooka ni los terrenos escolares.",
+            "Las metas que usan el número de escuelas como base, como la proporción de escuelas que realizan un programa, cambian de sentido cuando la reorganización modifica ese número; por eso, la forma de contarlas puede convertirse en un punto de discusión."
+          ]
+        },
+        "kids": {
+          "facts": [
+            {
+              "text": "Dice que el número de nacimientos en la ciudad ha ido bajando, con 798 nacimientos en 2023.",
+              "where": "Capítulo 3, 2 Dinámica de la población, ① Nacimientos"
+            },
+            {
+              "text": "Se apoyará con parte de los gastos de vivienda a los jóvenes que se casan y a las familias que crían hijos, para que las mujeres y los jóvenes vivan con tranquilidad y se queden en la zona.",
+              "where": "Capítulo 6, Objetivo Básico I, Dirección 4-①"
+            },
+            {
+              "text": "Fija la meta de reducir la cantidad neta de personas de 20 a 40 años que se van (promedio de 3 años) de 329 en 2023–2025 a 200 en 2029–2031.",
+              "where": "Capítulo 6, Objetivo Básico I, Dirección 4, indicadores"
+            },
+            {
+              "text": "Se asegurarán cupos para los niños pequeños que quieran ingresar a la guardería a mitad de año y se ampliará la capacidad de los clubes de niños después de la escuela.",
+              "where": "Capítulo 6, Objetivo Básico I, Dirección 4-②"
+            }
+          ],
+          "view": [
+            "La meta de reducir la salida de jóvenes y el apoyo a la vivienda pueden leerse como medidas directamente ligadas a aumentar el número de niños. Cuántas familias jóvenes vivan en el este también afecta el tamaño de las escuelas.",
+            "Las metas son cifras de toda la ciudad, por lo que puede leerse que hay que observar por separado cómo se mueven los jóvenes en el distrito este."
+          ]
+        }
+      }
+    },
+    "zh": {
+      "lead": "这是一份计划草案，汇总了小牧市今后五年的工作，目标是让所有人不论性别都能充分发挥才能、安心生活。",
+      "summary": [
+        "小牧市的男女共同参与计划这次是第五期，名称为“Harmony V”。",
+        "计划期间为2027年度至2031年度（令和9年度至令和13年度）共五年。",
+        "以“女性大展身手”“转变观念”“安心安全的生活”为三大目标。",
+        "在工作方式、育儿支持、防灾、预防暴力、健康促进等方面，每个目标都设定了数值目标，并逐年检查。",
+        "还包括减少20至40多岁人群的迁出，以及研究在东部地区建设患病儿童托育据点。"
+      ],
+      "points": [
+        {
+          "h": "这是为什么制定的计划",
+          "body": "上一期计划（Harmony IV，2022至2026年度）即将结束，因此制定新计划。计划参考了国家和爱知县的新计划，并与市里最高层级的计划“城市建设推进计划”相配合。",
+          "where": "第1章 制定计划的宗旨与背景"
+        },
+        {
+          "h": "目标愿景",
+          "body": "目标是建设一个多元而有活力的社会，让每个人不论性别都能充分发挥个性和才能。计划表示不仅市里，还要与居民和企业共同推进。",
+          "where": "第5章 计划的基本思路"
+        },
+        {
+          "h": "女性大展身手与工作方式",
+          "body": "目标是把审议会中女性委员的比例从25.6%提高到30.0%，把市政府科长及以上职位中女性的比例从12.7%提高到15.0%。为了让人们能兼顾工作与育儿、护理，还将充实托育和护理服务。",
+          "where": "第6章 基本目标Ⅰ 措施方向1至3"
+        },
+        {
+          "h": "也受女性和年轻人青睐的地区",
+          "body": "对结婚时和育儿期的年轻一代，补贴一部分建房或购房费用，促进他们定居。目标是把20至40多岁人群迁出多于迁入的人数（3年平均）从329人减少到200人。",
+          "where": "第6章 基本目标Ⅰ 措施方向4"
+        },
+        {
+          "h": "对孩子的教育",
+          "body": "家庭、学校和地区合作，培养孩子不受性别束缚、自主选择前途和生活方式的能力。目标是把有梦想和目标的孩子的比例从80.4%提高到85.0%。",
+          "where": "第6章 基本目标Ⅱ 措施方向2"
+        },
+        {
+          "h": "防灾与预防暴力",
+          "body": "目标是把女性参加地区防灾演练的比例从36.5%提高到50.0%。还将推进家庭暴力和骚扰的咨询与预防，并宣传伴侣关系和家庭关系宣誓制度。",
+          "where": "第6章 基本目标Ⅲ 措施方向2、3"
+        },
+        {
+          "h": "健康与孕产支持",
+          "body": "推进健康促进积分制度并呼吁参加体检。从怀孕到生产、育儿时期，专业人员随时可以咨询，提供不间断的支持。",
+          "where": "第6章 基本目标Ⅲ 措施方向4"
+        }
+      ],
+      "rel": {
+        "east": {
+          "facts": [
+            {
+              "text": "关于照顾生病孩子的患病儿童托育，计划表示将考虑全市布局的不均衡和地区需求，研究并推进在东部地区建设据点。",
+              "where": "第7章 3 指标一览（基本目标Ⅰ 措施方向4②）"
+            },
+            {
+              "text": "提出了把患病儿童托育设施的数量从2025年度的2处增加到2031年度的3处的目标。",
+              "where": "第6章 基本目标Ⅰ 措施方向4 指标"
+            },
+            {
+              "text": "促进女性参与町内会运营中的决策，以提高应对地区问题的能力（这是全市范围的措施）。",
+              "where": "第6章 基本目标Ⅰ 措施方向4③"
+            }
+          ],
+          "view": [
+            "东部地区只在患病儿童托育据点这一处被提到，但可以理解为这项措施直接关系到育儿家庭能否继续住在东部。",
+            "据点设在哪里、何时设立，目前还处于“研究并推进”阶段，没有写明地点和时间。能否与学校重组后不再使用的校舍和旧址的用途一并考虑，可能成为讨论的焦点。"
+          ]
+        },
+        "edu": {
+          "facts": [
+            {
+              "text": "家庭、学校和地区合作，培养孩子在众多选择中自主选择前途和生活方式的能力。",
+              "where": "第6章 基本目标Ⅱ 方针"
+            },
+            {
+              "text": "目标是把开设性教育课程（生命与性课程，2课时）的学校比例从92.0%提高到100%。职业体验实习在所有学校继续进行。",
+              "where": "第6章 基本目标Ⅱ 措施方向2 指标"
+            },
+            {
+              "text": "在学校教育中推进职业教育，让孩子掌握独立生活所需的能力。",
+              "where": "第6章 基本目标Ⅱ 措施方向2③"
+            }
+          ],
+          "view": [
+            "这份草案针对的是全市学校的教育，可以理解为没有涉及篠冈地区的学校重组和旧址。",
+            "像“实施学校比例”这样以学校数量为分母的目标，在重组使学校数量变化后，数字的含义也会变，因此如何计算可能成为讨论的焦点。"
+          ]
+        },
+        "kids": {
+          "facts": [
+            {
+              "text": "书中写到市里的出生人数在减少，2023年为798人。",
+              "where": "第3章 2 人口动态 ①出生人数"
+            },
+            {
+              "text": "对结婚时和育儿期的年轻一代补贴部分住房费用，打造让女性和年轻人安心生活、定居的地区。",
+              "where": "第6章 基本目标Ⅰ 措施方向4①"
+            },
+            {
+              "text": "设定了把20至40多岁人群迁出多于迁入的人数（3年平均）从2023至2025年的329人减少到2029至2031年的200人的目标。",
+              "where": "第6章 基本目标Ⅰ 措施方向4 指标"
+            },
+            {
+              "text": "确保年度中途想入托的低龄儿童的名额，并充实放学后儿童俱乐部的接收。",
+              "where": "第6章 基本目标Ⅰ 措施方向4②"
+            }
+          ],
+          "view": [
+            "减少年轻人迁出的目标和住房补贴，可以理解为与增加儿童数量直接相关的措施。东部有多少年轻家庭居住，也关系到学校的规模。",
+            "这些目标是全市的数字，因此可以理解为需要另外观察年轻人在东部地区如何迁移。"
+          ]
+        }
+      }
+    },
+    "id": {
+      "lead": "Rancangan rencana yang merangkum apa yang akan dilakukan Kota Komaki dalam lima tahun ke depan agar semua orang, apa pun jenis kelaminnya, dapat memanfaatkan kemampuannya sepenuhnya.",
+      "summary": [
+        "Ini adalah rencana kesetaraan gender kelima Kota Komaki, bernama “Harmony V”.",
+        "Rencana ini mencakup lima tahun, dari tahun anggaran 2027 sampai tahun anggaran 2031.",
+        "Ada tiga tujuan besar: peran aktif perempuan, perubahan cara pandang, dan kehidupan yang aman dan tenteram.",
+        "Setiap tujuan punya target angka, misalnya cara kerja, dukungan pengasuhan anak, penanggulangan bencana, pencegahan kekerasan dan kesehatan, yang diperiksa setiap tahun.",
+        "Rencana ini juga mencakup pengurangan perpindahan keluar penduduk usia 20 sampai 40-an tahun dan kajian pusat perawatan anak sakit di distrik timur."
+      ],
+      "points": [
+        {
+          "h": "Untuk apa rencana ini",
+          "body": "Rencana sebelumnya (Harmony IV, tahun anggaran 2022 sampai 2026) akan berakhir, jadi rencana baru disusun. Rencana ini memperhatikan rencana baru negara dan Prefektur Aichi, serta diselaraskan dengan rencana tertinggi kota, yaitu Rencana Promosi Pembangunan Kota.",
+          "where": "Bab 1: Tujuan dan latar belakang penyusunan rencana"
+        },
+        {
+          "h": "Gambaran yang dituju",
+          "body": "Rencana ini menuju masyarakat yang beragam dan bersemangat, tempat setiap orang dapat sepenuhnya menggunakan kepribadian dan kemampuannya tanpa memandang jenis kelamin. Kota akan bekerja sama dengan warga dan perusahaan.",
+          "where": "Bab 5: Gagasan dasar rencana"
+        },
+        {
+          "h": "Peran perempuan dan cara kerja",
+          "body": "Targetnya antara lain menaikkan porsi perempuan di dewan pertimbangan dari 25,6% menjadi 30,0%, dan porsi perempuan di posisi kepala seksi ke atas di balai kota dari 12,7% menjadi 15,0%. Layanan penitipan anak dan perawatan lansia juga ditingkatkan agar pekerjaan bisa berjalan bersama pengasuhan dan perawatan.",
+          "where": "Bab 6, Tujuan Dasar I, Arah Kebijakan 1 sampai 3"
+        },
+        {
+          "h": "Daerah yang dipilih perempuan dan kaum muda",
+          "body": "Sebagian biaya membangun atau membeli rumah akan dibantu bagi generasi muda yang baru menikah dan keluarga yang membesarkan anak, agar mereka menetap. Targetnya menurunkan jumlah bersih penduduk usia 20 sampai 40-an tahun yang pindah keluar (rata-rata 3 tahun) dari 329 menjadi 200 orang.",
+          "where": "Bab 6, Tujuan Dasar I, Arah Kebijakan 4"
+        },
+        {
+          "h": "Pendidikan anak",
+          "body": "Keluarga, sekolah, dan masyarakat bekerja sama agar anak dapat memilih jalan hidupnya tanpa dibatasi jenis kelamin. Targetnya menaikkan porsi anak yang punya impian atau tujuan masa depan dari 80,4% menjadi 85,0%.",
+          "where": "Bab 6, Tujuan Dasar II, Arah Kebijakan 2"
+        },
+        {
+          "h": "Penanggulangan bencana dan pencegahan kekerasan",
+          "body": "Targetnya menaikkan partisipasi perempuan dalam latihan bencana tingkat wilayah dari 36,5% menjadi 50,0%. Konsultasi dan pencegahan kekerasan dalam rumah tangga serta pelecehan juga ditingkatkan, dan sistem ikrar kemitraan dan keluarga disosialisasikan.",
+          "where": "Bab 6, Tujuan Dasar III, Arah Kebijakan 2 dan 3"
+        },
+        {
+          "h": "Dukungan kesehatan, kehamilan, dan persalinan",
+          "body": "Sistem poin untuk kegiatan kesehatan akan didorong dan pemeriksaan kesehatan dianjurkan. Dari masa kehamilan sampai persalinan dan pengasuhan, ada dukungan berkesinambungan dengan tenaga profesional yang dapat dikonsultasi kapan saja.",
+          "where": "Bab 6, Tujuan Dasar III, Arah Kebijakan 4"
+        }
+      ],
+      "rel": {
+        "east": {
+          "facts": [
+            {
+              "text": "Soal perawatan anak sakit, rencana ini menyatakan kota akan mengkaji dan mendorong pembentukan pusat di distrik timur, dengan mempertimbangkan sebaran fasilitas di seluruh kota dan kebutuhan setempat.",
+              "where": "Bab 7, 3 Daftar indikator (Tujuan Dasar I, Arah Kebijakan 4-②)"
+            },
+            {
+              "text": "Ditetapkan target menambah fasilitas perawatan anak sakit dari 2 pada tahun anggaran 2025 menjadi 3 pada tahun anggaran 2031.",
+              "where": "Bab 6, Tujuan Dasar I, Arah Kebijakan 4, indikator"
+            },
+            {
+              "text": "Perempuan didorong ikut dalam pengambilan keputusan di pengelolaan rukun warga untuk meningkatkan kemampuan menangani masalah setempat (kebijakan untuk seluruh kota).",
+              "where": "Bab 6, Tujuan Dasar I, Arah Kebijakan 4-③"
+            }
+          ],
+          "view": [
+            "Distrik timur hanya disebut sekali, pada pusat perawatan anak sakit, tetapi ini dapat dibaca sebagai kebijakan yang berkaitan langsung dengan apakah keluarga yang membesarkan anak dapat terus tinggal di timur.",
+            "Pusat ini masih pada tahap “dikaji dan didorong”, tanpa lokasi atau waktu. Apakah ini bisa dipikirkan bersama pemanfaatan gedung dan lahan sekolah yang tidak terpakai akibat penataan ulang sekolah dapat menjadi bahan diskusi."
+          ]
+        },
+        "edu": {
+          "facts": [
+            {
+              "text": "Keluarga, sekolah, dan masyarakat bekerja sama agar anak mengembangkan kemampuan memilih sendiri jalan dan cara hidupnya dari banyak pilihan.",
+              "where": "Bab 6, Tujuan Dasar II, kebijakan"
+            },
+            {
+              "text": "Targetnya menaikkan porsi sekolah yang melaksanakan pelajaran tentang kehidupan dan seksualitas (2 jam) dari 92,0% menjadi 100%. Praktik pengalaman kerja dilanjutkan di semua sekolah.",
+              "where": "Bab 6, Tujuan Dasar II, Arah Kebijakan 2, indikator"
+            },
+            {
+              "text": "Pendidikan karier didorong di sekolah agar anak memperoleh kemampuan yang dibutuhkan untuk hidup mandiri.",
+              "where": "Bab 6, Tujuan Dasar II, Arah Kebijakan 2-③"
+            }
+          ],
+          "view": [
+            "Rancangan ini membahas pendidikan di sekolah-sekolah seluruh kota dan dapat dibaca tidak menyinggung penataan ulang sekolah di distrik Shinooka atau lahan sekolah.",
+            "Target yang berpembagi jumlah sekolah, seperti porsi sekolah yang melaksanakan program, berubah artinya bila penataan ulang mengubah jumlah sekolah, sehingga cara menghitungnya dapat menjadi bahan diskusi."
+          ]
+        },
+        "kids": {
+          "facts": [
+            {
+              "text": "Tertulis bahwa jumlah kelahiran di kota terus menurun, dengan 798 kelahiran pada 2023.",
+              "where": "Bab 3, 2 Dinamika penduduk, ① Jumlah kelahiran"
+            },
+            {
+              "text": "Sebagian biaya perumahan dibantu bagi generasi muda yang baru menikah dan keluarga yang membesarkan anak, agar perempuan dan kaum muda dapat hidup tenang dan menetap di daerah ini.",
+              "where": "Bab 6, Tujuan Dasar I, Arah Kebijakan 4-①"
+            },
+            {
+              "text": "Ditetapkan target menurunkan jumlah bersih penduduk usia 20 sampai 40-an tahun yang pindah keluar (rata-rata 3 tahun) dari 329 pada 2023–2025 menjadi 200 pada 2029–2031.",
+              "where": "Bab 6, Tujuan Dasar I, Arah Kebijakan 4, indikator"
+            },
+            {
+              "text": "Kuota bagi anak kecil yang ingin masuk penitipan di tengah tahun akan dijamin, dan kapasitas klub anak sepulang sekolah diperluas.",
+              "where": "Bab 6, Tujuan Dasar I, Arah Kebijakan 4-②"
+            }
+          ],
+          "view": [
+            "Target mengurangi perpindahan keluar kaum muda dan bantuan perumahan dapat dibaca sebagai kebijakan yang berkaitan langsung dengan bertambahnya jumlah anak. Berapa banyak keluarga muda yang tinggal di timur juga memengaruhi ukuran sekolah.",
+            "Targetnya adalah angka seluruh kota, sehingga dapat dibaca bahwa pergerakan kaum muda di distrik timur perlu dipantau terpisah."
+          ]
+        }
+      }
+    },
+    "ko": {
+      "lead": "성별에 관계없이 모두가 능력을 충분히 발휘하며 살 수 있도록, 고마키시가 앞으로 5년간 추진할 일을 정리한 계획안입니다.",
+      "summary": [
+        "고마키시의 남녀공동참획 계획은 이번이 다섯 번째이며, 이름은 “Harmony V”입니다.",
+        "계획 기간은 2027년도부터 2031년도까지 5년입니다.",
+        "“여성의 활약”, “생각의 변화”, “안심하고 안전한 생활”을 세 가지 큰 목표로 삼았습니다.",
+        "일하는 방식, 육아 지원, 방재, 폭력 예방, 건강 증진 등 목표마다 수치 목표를 정하고 매년 확인합니다.",
+        "20~40대의 전출을 줄이는 일과 동부 지역에 병아 보육 거점을 마련하는 방안의 검토도 담겨 있습니다."
+      ],
+      "points": [
+        {
+          "h": "무엇을 위한 계획인가",
+          "body": "이전 계획(Harmony IV, 2022~2026년도)이 끝나므로 새로 만드는 계획입니다. 국가와 아이치현의 새 계획을 반영하고, 시의 최상위 계획인 “마을 만들기 추진 계획”과도 맞추어 만든다고 합니다.",
+          "where": "제1장 계획 수립의 취지와 배경"
+        },
+        {
+          "h": "지향하는 모습",
+          "body": "누구나 성별에 관계없이 자신의 개성과 능력을 충분히 발휘할 수 있는, 다양한 사람이 있고 활기찬 사회를 지향한다고 합니다. 시뿐 아니라 주민, 기업과 힘을 합쳐 추진한다고 합니다.",
+          "where": "제5장 계획의 기본 생각"
+        },
+        {
+          "h": "여성의 활약과 일하는 방식",
+          "body": "심의회의 여성 위원 비율을 25.6%에서 30.0%로, 시청 과장급 이상의 여성 비율을 12.7%에서 15.0%로 높이는 것이 목표입니다. 일과 육아·간병을 함께할 수 있도록 보육과 간병 서비스도 충실히 하겠다고 합니다.",
+          "where": "제6장 기본 목표 Ⅰ 시책 방향 1~3"
+        },
+        {
+          "h": "여성과 젊은이도 선택하는 지역",
+          "body": "결혼하는 젊은 세대와 육아 중인 가정에 집을 짓거나 사는 비용의 일부를 지원해 정착으로 이어지게 한다고 합니다. 20~40대의 전출이 전입을 웃도는 수(3년 평균)를 329명에서 200명으로 줄이는 것이 목표입니다.",
+          "where": "제6장 기본 목표 Ⅰ 시책 방향 4"
+        },
+        {
+          "h": "아이들을 위한 교육",
+          "body": "가정·학교·지역이 협력해 아이들이 성별에 얽매이지 않고 진로와 삶의 방식을 선택하는 힘을 기른다고 합니다. 장래의 꿈이나 목표가 있는 아이의 비율을 80.4%에서 85.0%로 높이는 것이 목표입니다.",
+          "where": "제6장 기본 목표 Ⅱ 시책 방향 2"
+        },
+        {
+          "h": "방재와 폭력 예방",
+          "body": "지구 방재 훈련에 참여하는 여성의 비율을 36.5%에서 50.0%로 높이는 것이 목표입니다. 가정폭력과 괴롭힘의 상담·예방, 파트너십·패밀리십 선서 제도의 홍보도 추진한다고 합니다.",
+          "where": "제6장 기본 목표 Ⅲ 시책 방향 2·3"
+        },
+        {
+          "h": "건강과 임신·출산 지원",
+          "body": "건강 만들기에 포인트를 주는 제도와 검진 권유를 추진합니다. 임신 때부터 출산·육아 시기까지 전문 직원에게 언제든 상담할 수 있는 끊김 없는 지원을 한다고 합니다.",
+          "where": "제6장 기본 목표 Ⅲ 시책 방향 4"
+        }
+      ],
+      "rel": {
+        "east": {
+          "facts": [
+            {
+              "text": "아픈 아이를 맡아 주는 병아 보육에 대해, 시 전체의 배치 편중과 지역의 필요를 고려해 동부 지역에 거점을 마련하는 방안을 검토·추진한다고 합니다.",
+              "where": "제7장 3 지표 일람(기본 목표 Ⅰ 시책 방향 4②)"
+            },
+            {
+              "text": "병아 보육 시설 수를 2025년도의 2곳에서 2031년도에 3곳으로 늘리는 목표를 제시하고 있습니다.",
+              "where": "제6장 기본 목표 Ⅰ 시책 방향 4 지표"
+            },
+            {
+              "text": "자치회 운영에서 의사결정 자리에 여성의 참여를 촉진해 지역 과제에 대응하는 힘을 높인다고 합니다(시 전체의 시책입니다).",
+              "where": "제6장 기본 목표 Ⅰ 시책 방향 4③"
+            }
+          ],
+          "view": [
+            "동부 지역의 이름은 병아 보육 거점 한 곳에만 나오지만, 육아 가정이 동부에 계속 살 수 있는지와 직접 관련된 시책으로 읽을 수 있습니다.",
+            "거점을 어디에, 언제 둘지는 “검토·추진” 단계라 장소와 시기가 적혀 있지 않습니다. 학교 재편으로 쓰이지 않게 되는 교사와 부지의 활용과 함께 생각할 수 있을지가 논점이 될 수 있습니다."
+          ]
+        },
+        "edu": {
+          "facts": [
+            {
+              "text": "가정·학교·지역이 협력해 아이들이 다양한 선택지 중에서 스스로 진로와 삶의 방식을 선택하는 힘을 기른다고 합니다.",
+              "where": "제6장 기본 목표 Ⅱ 방침"
+            },
+            {
+              "text": "학교에서 생명과 성에 관한 수업(2시간)을 실시하는 학교의 비율을 92.0%에서 100%로 높이는 것이 목표입니다. 직업 체험 실습은 모든 학교에서 계속합니다.",
+              "where": "제6장 기본 목표 Ⅱ 시책 방향 2 지표"
+            },
+            {
+              "text": "학교 교육에서 진로 교육을 추진해 아이들이 자립해 살아가는 힘을 기르도록 한다고 합니다.",
+              "where": "제6장 기본 목표 Ⅱ 시책 방향 2③"
+            }
+          ],
+          "view": [
+            "이 계획안은 시 전체 학교의 교육을 다루고 있으며, 시노오카 지구의 학교 재편이나 부지에는 언급이 없다고 읽을 수 있습니다.",
+            "“실시 학교 비율”처럼 학교 수를 분모로 한 목표는 재편으로 학교 수가 바뀌면 숫자의 의미도 달라지므로, 어떻게 셀지가 논점이 될 수 있습니다."
+          ]
+        },
+        "kids": {
+          "facts": [
+            {
+              "text": "시의 출생아 수가 줄고 있으며 2023년은 798명이었다고 쓰여 있습니다.",
+              "where": "제3장 2 인구 동태 ①출생아 수"
+            },
+            {
+              "text": "결혼하는 젊은 세대와 육아 중인 가정에 주택 비용의 일부를 지원해, 여성과 젊은이가 안심하고 살며 정착할 수 있는 지역을 만든다고 합니다.",
+              "where": "제6장 기본 목표 Ⅰ 시책 방향 4①"
+            },
+            {
+              "text": "20~40대의 전출이 전입을 웃도는 수(3년 평균)를 2023~2025년의 329명에서 2029~2031년에 200명으로 줄이는 목표를 두고 있습니다.",
+              "where": "제6장 기본 목표 Ⅰ 시책 방향 4 지표"
+            },
+            {
+              "text": "연도 중간에 입소하려는 어린 아이의 수용 인원을 확보하고, 방과후 아동 클럽의 수용도 충실히 한다고 합니다.",
+              "where": "제6장 기본 목표 Ⅰ 시책 방향 4②"
+            }
+          ],
+          "view": [
+            "젊은 세대의 전출을 줄이는 목표와 주택 지원은 아이 수를 늘리는 일과 직접 이어지는 시책으로 읽을 수 있습니다. 동부에 젊은 가구가 얼마나 사는지는 학교의 규모에도 관계됩니다.",
+            "목표는 시 전체의 숫자이므로, 동부 지역에서 젊은 세대가 어떻게 움직이는지는 따로 살펴볼 필요가 있다고 읽을 수 있습니다."
+          ]
+        }
+      }
+    },
+    "ne": {
+      "lead": "लिङ्गको भेदभाव बिना सबैले आफ्नो क्षमता पूर्ण रूपमा प्रयोग गरेर बस्न सकून् भनेर कोमाकी सहरले आगामी पाँच वर्षमा गर्ने कामहरू समेटेको योजनाको मस्यौदा हो।",
+      "summary": [
+        "कोमाकी सहरको लैङ्गिक समानता योजना यो पाँचौँ हो र यसको नाम “Harmony V” हो।",
+        "योजनाको अवधि आर्थिक वर्ष २०२७ देखि आर्थिक वर्ष २०३१ सम्म पाँच वर्षको हो।",
+        "“महिलाको सक्रियता”, “सोचमा परिवर्तन” र “सुरक्षित र निश्चिन्त जीवन” गरी तीन ठूला लक्ष्य छन्।",
+        "काम गर्ने तरिका, बालबालिका हेरचाहमा सहयोग, विपद् तयारी, हिंसा रोकथाम र स्वास्थ्य जस्ता क्षेत्रमा प्रत्येक लक्ष्यको सङ्ख्यात्मक उद्देश्य तय गरी हरेक वर्ष जाँच गरिन्छ।",
+        "२० देखि ४० वर्षका उमेरका मानिसको बाहिर जाने सङ्ख्या घटाउने र पूर्वी क्षेत्रमा बिरामी बालबालिका हेरचाह केन्द्र बनाउने बारे अध्ययन गर्ने कुरा पनि समावेश छन्।"
+      ],
+      "points": [
+        {
+          "h": "यो योजना किन",
+          "body": "अघिल्लो योजना (Harmony IV, आर्थिक वर्ष २०२२ देखि २०२६) सकिन लागेकाले नयाँ योजना बनाइँदैछ। देश र आइची प्रान्तका नयाँ योजनालाई ध्यानमा राखेर र सहरको सबैभन्दा माथिल्लो योजना “सहर विकास प्रवर्द्धन योजना” सँग मिलाएर बनाइएको भनिएको छ।",
+          "where": "अध्याय १: योजना बनाउनुको उद्देश्य र पृष्ठभूमि"
+        },
+        {
+          "h": "लक्षित स्वरूप",
+          "body": "लिङ्गको भेदभाव बिना सबैले आफ्नो व्यक्तित्व र क्षमता पूर्ण रूपमा प्रयोग गर्न सक्ने, विविधतायुक्त र जीवन्त समाज लक्ष्य गरिएको छ। सहर मात्र होइन, बासिन्दा र कम्पनीसँग मिलेर अघि बढाइने भनिएको छ।",
+          "where": "अध्याय ५: योजनाको आधारभूत सोच"
+        },
+        {
+          "h": "महिलाको सक्रियता र काम गर्ने तरिका",
+          "body": "परिषद्हरूमा महिला सदस्यको अनुपात २५.६% बाट ३०.०% र सहर कार्यालयमा शाखा प्रमुख वा माथिल्लो पदमा महिलाको अनुपात १२.७% बाट १५.०% पुर्‍याउने लक्ष्य छ। काम र बालबालिका हेरचाह तथा वृद्धवृद्धा हेरचाह सँगै गर्न सकियोस् भनेर बाल हेरचाह र स्याहार सेवा पनि सुदृढ गरिने भनिएको छ।",
+          "where": "अध्याय ६, आधारभूत लक्ष्य Ⅰ, नीति दिशा १ देखि ३"
+        },
+        {
+          "h": "महिला र युवाले पनि रोज्ने क्षेत्र",
+          "body": "विवाह गर्ने युवा पुस्ता र बालबालिका हुर्काइरहेका परिवारलाई घर बनाउन वा किन्न लाग्ने खर्चको केही भाग सहयोग गरेर बसोबासमा जोडिने भनिएको छ। २० देखि ४० वर्षका उमेरका बाहिर जाने सङ्ख्याले भित्र आउनेलाई नाघेको सङ्ख्या (३ वर्षको औसत) ३२९ बाट २०० मा घटाउने लक्ष्य हो।",
+          "where": "अध्याय ६, आधारभूत लक्ष्य Ⅰ, नीति दिशा ४"
+        },
+        {
+          "h": "बालबालिकाको शिक्षा",
+          "body": "परिवार, विद्यालय र समुदायले सहकार्य गरेर बालबालिकाले लिङ्गको बन्धन बिना आफ्नो बाटो र जीवनशैली रोज्ने क्षमता विकास गर्ने भनिएको छ। भविष्यको सपना वा लक्ष्य भएका बालबालिकाको अनुपात ८०.४% बाट ८५.०% पुर्‍याउने लक्ष्य हो।",
+          "where": "अध्याय ६, आधारभूत लक्ष्य Ⅱ, नीति दिशा २"
+        },
+        {
+          "h": "विपद् तयारी र हिंसा रोकथाम",
+          "body": "टोल स्तरका विपद् अभ्यासमा महिलाको सहभागिता ३६.५% बाट ५०.०% पुर्‍याउने लक्ष्य हो। घरेलु हिंसा र उत्पीडनको परामर्श तथा रोकथाम, र साझेदारी तथा परिवार शपथ प्रणालीको जानकारी फैलाउने काम पनि अघि बढाइने भनिएको छ।",
+          "where": "अध्याय ६, आधारभूत लक्ष्य Ⅲ, नीति दिशा २ र ३"
+        },
+        {
+          "h": "स्वास्थ्य तथा गर्भावस्था र प्रसूति सहयोग",
+          "body": "स्वास्थ्य गतिविधिमा अङ्क दिने प्रणाली र स्वास्थ्य जाँचको आह्वान अघि बढाइन्छ। गर्भावस्थादेखि प्रसूति र बालबालिका हुर्काउने समयसम्म विशेषज्ञ कर्मचारीसँग जुनसुकै बेला परामर्श गर्न सकिने निरन्तर सहयोग गरिने भनिएको छ।",
+          "where": "अध्याय ६, आधारभूत लक्ष्य Ⅲ, नीति दिशा ४"
+        }
+      ],
+      "rel": {
+        "east": {
+          "facts": [
+            {
+              "text": "बिरामी बालबालिका हेरचाहबारे, सहरभरि सुविधाको वितरणको असन्तुलन र स्थानीय आवश्यकतालाई ध्यानमा राखेर पूर्वी क्षेत्रमा केन्द्र बनाउने कुरा अध्ययन र प्रवर्द्धन गरिने भनिएको छ।",
+              "where": "अध्याय ७, ३ सूचक सूची (आधारभूत लक्ष्य Ⅰ, नीति दिशा ४-②)"
+            },
+            {
+              "text": "बिरामी बालबालिका हेरचाह सुविधाको सङ्ख्या आर्थिक वर्ष २०२५ को २ बाट आर्थिक वर्ष २०३१ मा ३ पुर्‍याउने लक्ष्य राखिएको छ।",
+              "where": "अध्याय ६, आधारभूत लक्ष्य Ⅰ, नीति दिशा ४, सूचक"
+            },
+            {
+              "text": "टोल समितिको सञ्चालनमा निर्णय गर्ने ठाउँमा महिलाको सहभागितालाई प्रोत्साहन गरेर स्थानीय समस्या सामना गर्ने क्षमता बढाइने भनिएको छ (सहरभरिको नीति हो)।",
+              "where": "अध्याय ६, आधारभूत लक्ष्य Ⅰ, नीति दिशा ४-③"
+            }
+          ],
+          "view": [
+            "पूर्वी क्षेत्रको नाम बिरामी बालबालिका हेरचाह केन्द्रमा एक पटक मात्र आउँछ, तर बालबालिका हुर्काइरहेका परिवार पूर्वमा बसिरहन सक्छन् कि सक्दैनन् भन्ने कुरासँग प्रत्यक्ष जोडिएको नीतिका रूपमा पढ्न सकिन्छ।",
+            "केन्द्र कहाँ र कहिले राख्ने भन्ने “अध्ययन र प्रवर्द्धन” चरणमै छ, ठाउँ र समय लेखिएको छैन। विद्यालय पुनर्गठनले प्रयोग नहुने भवन र जग्गाको प्रयोगसँगै सोच्न सकिन्छ कि सकिँदैन भन्ने छलफलको विषय हुन सक्छ।"
+          ]
+        },
+        "edu": {
+          "facts": [
+            {
+              "text": "परिवार, विद्यालय र समुदायले सहकार्य गरेर बालबालिकाले धेरै विकल्पबाट आफैँ आफ्नो बाटो र जीवनशैली रोज्ने क्षमता विकास गर्ने भनिएको छ।",
+              "where": "अध्याय ६, आधारभूत लक्ष्य Ⅱ, नीति"
+            },
+            {
+              "text": "जीवन र यौनिकताबारे कक्षा (२ घण्टा) सञ्चालन गर्ने विद्यालयको अनुपात ९२.०% बाट १००% पुर्‍याउने लक्ष्य हो। पेसा अनुभव अभ्यास सबै विद्यालयमा जारी रहन्छ।",
+              "where": "अध्याय ६, आधारभूत लक्ष्य Ⅱ, नीति दिशा २, सूचक"
+            },
+            {
+              "text": "विद्यालय शिक्षामा करिअर शिक्षालाई अघि बढाएर बालबालिकाले स्वतन्त्र रूपमा बाँच्न चाहिने क्षमता हासिल गर्ने भनिएको छ।",
+              "where": "अध्याय ६, आधारभूत लक्ष्य Ⅱ, नीति दिशा २-③"
+            }
+          ],
+          "view": [
+            "यो मस्यौदाले सहरभरिका विद्यालयका शिक्षालाई समेटेको छ र शिनोओका क्षेत्रको विद्यालय पुनर्गठन वा जग्गाबारे उल्लेख गरेको छैन भन्ने रूपमा पढ्न सकिन्छ।",
+            "कुनै कार्यक्रम सञ्चालन गर्ने विद्यालयको अनुपात जस्ता विद्यालयको सङ्ख्यालाई हर बनाइएका लक्ष्यको अर्थ पुनर्गठनले विद्यालयको सङ्ख्या बदल्दा बदलिन्छ, त्यसैले कसरी गन्ने भन्ने छलफलको विषय हुन सक्छ।"
+          ]
+        },
+        "kids": {
+          "facts": [
+            {
+              "text": "सहरमा जन्मिने बालबालिकाको सङ्ख्या घट्दै गएको र २०२३ मा ७९८ जना भएको लेखिएको छ।",
+              "where": "अध्याय ३, २ जनसङ्ख्या गतिशीलता, ① जन्मको सङ्ख्या"
+            },
+            {
+              "text": "विवाह गर्ने युवा पुस्ता र बालबालिका हुर्काइरहेका परिवारलाई आवासको खर्चको केही भाग सहयोग गरेर महिला र युवाहरू निश्चिन्त भएर बस्ने र स्थायी रूपमा रहने क्षेत्र बनाइने भनिएको छ।",
+              "where": "अध्याय ६, आधारभूत लक्ष्य Ⅰ, नीति दिशा ४-①"
+            },
+            {
+              "text": "२० देखि ४० वर्षका उमेरका बाहिर जाने सङ्ख्याले भित्र आउनेलाई नाघेको सङ्ख्या (३ वर्षको औसत) २०२३–२०२५ को ३२९ बाट २०२९–२०३१ मा २०० मा घटाउने लक्ष्य राखिएको छ।",
+              "where": "अध्याय ६, आधारभूत लक्ष्य Ⅰ, नीति दिशा ४, सूचक"
+            },
+            {
+              "text": "वर्षको बीचमा नर्सरीमा भर्ना हुन चाहने साना बालबालिकाका लागि ठाउँ सुनिश्चित गरिने र विद्यालयपछिको बाल क्लबको क्षमता पनि बढाइने भनिएको छ।",
+              "where": "अध्याय ६, आधारभूत लक्ष्य Ⅰ, नीति दिशा ४-②"
+            }
+          ],
+          "view": [
+            "युवाको बाहिर जाने सङ्ख्या घटाउने लक्ष्य र आवास सहयोगलाई बालबालिकाको सङ्ख्या बढाउनेसँग प्रत्यक्ष जोडिएको नीतिका रूपमा पढ्न सकिन्छ। पूर्वमा कति युवा परिवार बस्छन् भन्ने कुराले विद्यालयको आकारमा पनि असर गर्छ।",
+            "लक्ष्य सहरभरिको सङ्ख्या भएकाले पूर्वी क्षेत्रमा युवा पुस्ताले कसरी आवागमन गर्छन् भन्ने कुरा छुट्टै हेर्नुपर्ने रूपमा पढ्न सकिन्छ।"
+          ]
+        }
+      }
+    },
+    "tr": {
+      "lead": "Komaki Şehri’nin, cinsiyet ne olursa olsun herkesin yeteneğini tam olarak kullanabilmesi için önümüzdeki beş yıl boyunca yapacaklarını bir araya getiren bir plan taslağıdır.",
+      "summary": [
+        "Bu, Komaki Şehri’nin beşinci cinsiyet eşitliği planıdır ve adı “Harmony V”dir.",
+        "Plan, 2027 mali yılından 2031 mali yılına kadar beş yılı kapsar.",
+        "Üç büyük hedefi var: kadınların öne çıkması, bakış açısının değişmesi ve güvenli, huzurlu bir yaşam.",
+        "Çalışma biçimleri, çocuk bakımı desteği, afete hazırlık, şiddetin önlenmesi ve sağlık gibi alanlarda her hedef için sayısal amaçlar belirlenmiş ve her yıl kontrol edilecek.",
+        "20-40’lı yaşlardakilerin dışarı göçünü azaltmak ve doğu bölgesinde hasta çocuk bakım merkezi kurmayı incelemek de planda yer alıyor."
+      ],
+      "points": [
+        {
+          "h": "Plan ne için",
+          "body": "Önceki plan (Harmony IV, 2022–2026 mali yılları) sona erdiği için yeni bir plan hazırlanıyor. Ülkenin ve Aichi Eyaleti’nin yeni planları dikkate alınıyor ve şehrin en üst planı olan Kent Geliştirme Teşvik Planı ile uyumlu hazırlanıyor.",
+          "where": "Bölüm 1: Planın amacı ve arka planı"
+        },
+        {
+          "h": "Hedeflenen tablo",
+          "body": "Herkesin cinsiyetinden bağımsız olarak kişiliğini ve yeteneğini tam olarak kullanabildiği, çeşitli ve canlı bir toplum hedefleniyor. Şehrin yalnızca kendisi değil, sakinler ve şirketlerle birlikte çalışacağı belirtiliyor.",
+          "where": "Bölüm 5: Planın temel yaklaşımı"
+        },
+        {
+          "h": "Kadınların öne çıkması ve çalışma biçimleri",
+          "body": "Hedefler arasında danışma kurullarındaki kadın oranını %25,6’dan %30,0’a, belediyede şube müdürü ve üstü görevlerdeki kadın oranını %12,7’den %15,0’a çıkarmak var. İş ile çocuk bakımı ve yaşlı bakımının bir arada yürütülebilmesi için kreş ve bakım hizmetleri de geliştirilecek.",
+          "where": "Bölüm 6, Temel Hedef I, Uygulama Yönü 1–3"
+        },
+        {
+          "h": "Kadınların ve gençlerin de seçtiği bir bölge",
+          "body": "Evlenen genç kuşağa ve çocuk yetiştiren ailelere ev yapma veya satın alma masrafının bir kısmı desteklenerek yerleşmeleri teşvik edilecek. Hedef, 20-40’lı yaşlarda dışarı göçün içeri göçü aşan sayısını (3 yıllık ortalama) 329’dan 200’e düşürmek.",
+          "where": "Bölüm 6, Temel Hedef I, Uygulama Yönü 4"
+        },
+        {
+          "h": "Çocukların eğitimi",
+          "body": "Aile, okul ve toplum iş birliği yaparak çocukların cinsiyetin sınırlamasına takılmadan yollarını seçebilmesi sağlanacak. Hedef, gelecek için hayali veya hedefi olan çocukların oranını %80,4’ten %85,0’a çıkarmak.",
+          "where": "Bölüm 6, Temel Hedef II, Uygulama Yönü 2"
+        },
+        {
+          "h": "Afete hazırlık ve şiddetin önlenmesi",
+          "body": "Hedef, mahalle afet tatbikatlarına kadınların katılım oranını %36,5’ten %50,0’a çıkarmak. Aile içi şiddet ve tacizle ilgili danışmanlık ile önleme çalışmaları ve ortaklık ile aile yemini sisteminin duyurulması da yürütülecek.",
+          "where": "Bölüm 6, Temel Hedef III, Uygulama Yönü 2 ve 3"
+        },
+        {
+          "h": "Sağlık, hamilelik ve doğum desteği",
+          "body": "Sağlık etkinlikleri için puan sistemi ve sağlık taramalarına çağrı yapılacak. Hamilelikten doğuma ve çocuk yetiştirmeye kadar, uzman personele her zaman danışılabilen kesintisiz bir destek sağlanacak.",
+          "where": "Bölüm 6, Temel Hedef III, Uygulama Yönü 4"
+        }
+      ],
+      "rel": {
+        "east": {
+          "facts": [
+            {
+              "text": "Hasta çocuk bakımıyla ilgili olarak plan, şehir genelindeki tesislerin dağılımındaki dengesizliği ve bölgenin ihtiyacını göz önünde bulundurarak doğu bölgesinde bir merkez kurulmasının incelenip desteklenmesini öngörüyor.",
+              "where": "Bölüm 7, 3 Gösterge listesi (Temel Hedef I, Uygulama Yönü 4-②)"
+            },
+            {
+              "text": "Hasta çocuk bakım tesislerinin sayısını 2025 mali yılındaki 2’den 2031 mali yılında 3’e çıkarma hedefi koyuyor.",
+              "where": "Bölüm 6, Temel Hedef I, Uygulama Yönü 4, göstergeler"
+            },
+            {
+              "text": "Mahalle derneklerinin yönetiminde karar alma yerlerine kadınların katılımı teşvik edilerek bölgesel sorunlara karşı güç artırılacak (şehir genelinde bir önlemdir).",
+              "where": "Bölüm 6, Temel Hedef I, Uygulama Yönü 4-③"
+            }
+          ],
+          "view": [
+            "Doğu bölgesi yalnızca hasta çocuk bakım merkezi için bir kez anılıyor, ancak bu, çocuk yetiştiren ailelerin doğuda yaşamaya devam edip edemeyeceğiyle doğrudan ilgili bir önlem olarak okunabilir.",
+            "Merkez “inceleme ve destekleme” aşamasında; yer ve zaman yazılmamış. Okul yeniden düzenlemesiyle kullanılmayacak okul binaları ve arsalarının kullanımıyla birlikte düşünülüp düşünülemeyeceği bir tartışma konusu olabilir."
+          ]
+        },
+        "edu": {
+          "facts": [
+            {
+              "text": "Aile, okul ve toplum iş birliği yaparak çocukların birçok seçenek arasından kendi yollarını ve yaşam biçimlerini kendilerinin seçme gücünü geliştirmesi sağlanacak.",
+              "where": "Bölüm 6, Temel Hedef II, ilke"
+            },
+            {
+              "text": "Yaşam ve cinsellik dersini (2 saat) uygulayan okulların oranını %92,0’dan %100’e çıkarma hedefi var. Meslek deneyimi uygulamaları tüm okullarda sürecek.",
+              "where": "Bölüm 6, Temel Hedef II, Uygulama Yönü 2, göstergeler"
+            },
+            {
+              "text": "Çocukların bağımsız yaşamak için gereken gücü kazanabilmesi için okullarda kariyer eğitimi desteklenecek.",
+              "where": "Bölüm 6, Temel Hedef II, Uygulama Yönü 2-③"
+            }
+          ],
+          "view": [
+            "Taslak şehir genelindeki okullarda eğitimi ele alıyor ve Shinooka bölgesindeki okul yeniden düzenlemesine veya okul arsalarına değinmediği şeklinde okunabilir.",
+            "Bir programı uygulayan okulların oranı gibi okul sayısını payda alan hedefler, yeniden düzenleme okul sayısını değiştirdiğinde anlamını da değiştirir; bu yüzden nasıl sayılacağı bir tartışma konusu olabilir."
+          ]
+        },
+        "kids": {
+          "facts": [
+            {
+              "text": "Şehirdeki doğum sayısının azaldığı ve 2023’te 798 doğum olduğu yazıyor.",
+              "where": "Bölüm 3, 2 Nüfus hareketleri, ① Doğum sayısı"
+            },
+            {
+              "text": "Evlenen genç kuşağa ve çocuk yetiştiren ailelere konut masrafının bir kısmı desteklenerek kadınların ve gençlerin huzurla yaşayıp yerleşebileceği bir bölge oluşturulacak.",
+              "where": "Bölüm 6, Temel Hedef I, Uygulama Yönü 4-①"
+            },
+            {
+              "text": "20-40’lı yaşlarda dışarı göçün içeri göçü aşan sayısını (3 yıllık ortalama) 2023–2025’teki 329’dan 2029–2031’de 200’e düşürme hedefi koyuyor.",
+              "where": "Bölüm 6, Temel Hedef I, Uygulama Yönü 4, göstergeler"
+            },
+            {
+              "text": "Yıl ortasında kreşe girmek isteyen küçük çocuklar için kontenjan sağlanacak ve okul sonrası çocuk kulüplerinin kapasitesi artırılacak.",
+              "where": "Bölüm 6, Temel Hedef I, Uygulama Yönü 4-②"
+            }
+          ],
+          "view": [
+            "Gençlerin dışarı göçünü azaltma hedefi ve konut desteği, çocuk sayısını artırmakla doğrudan ilgili önlemler olarak okunabilir. Doğuda kaç genç hanenin yaşadığı okulların büyüklüğünü de etkiler.",
+            "Hedefler şehir geneline ait sayılar olduğundan, doğu bölgesinde gençlerin nasıl hareket ettiğinin ayrıca izlenmesi gerektiği şeklinde okunabilir."
+          ]
+        }
+      }
+    },
+    "my": {
+      "lead": "ကျား/မ မခွဲခြားဘဲ လူတိုင်း မိမိတို့ စွမ်းရည်ကို အပြည့်အဝ အသုံးချ၍ နေထိုင်နိုင်စေရန် Komaki မြို့က လာမည့် ငါးနှစ်အတွင်း ဆောင်ရွက်မည့်အရာများကို စုစည်းထားသော အစီအစဉ်မူကြမ်း ဖြစ်သည်။",
+      "summary": [
+        "ဤသည်မှာ Komaki မြို့၏ ကျားမတန်းတူရေး အစီအစဉ် ပဉ္စမအကြိမ်ဖြစ်ပြီး အမည်မှာ “Harmony V” ဖြစ်သည်။",
+        "အစီအစဉ်ကာလမှာ ဘဏ္ဍာရေးနှစ် ၂၀၂၇ မှ ဘဏ္ဍာရေးနှစ် ၂၀၃၁ အထိ ငါးနှစ် ဖြစ်သည်။",
+        "အဓိကပန်းတိုင်သုံးခုမှာ အမျိုးသမီးများ၏ အခန်းကဏ္ဍ၊ အတွေးအခေါ် ပြောင်းလဲမှု၊ လုံခြုံစိတ်ချရသော ဘဝ တို့ဖြစ်သည်။",
+        "အလုပ်လုပ်ပုံ၊ ကလေးမွေးစား ထောက်ပံ့မှု၊ ဘေးအန္တရာယ်ကာကွယ်ရေး၊ အကြမ်းဖက်မှုကာကွယ်ရေး၊ ကျန်းမာရေး စသည်တို့တွင် ပန်းတိုင်တစ်ခုချင်းစီအလိုက် ကိန်းဂဏန်းပန်းတိုင် သတ်မှတ်ပြီး နှစ်စဉ် စစ်ဆေးမည်။",
+        "အသက် ၂၀ မှ ၄၀ ကျော်ရှိသူများ ပြောင်းထွက်မှု လျှော့ချရေးနှင့် အရှေ့ပိုင်းဒေသတွင် ဖျားနာကလေး စောင့်ရှောက်ရေးစင်တာ ဖွင့်ရန် စဉ်းစားလေ့လာခြင်းတို့လည်း ပါဝင်သည်။"
+      ],
+      "points": [
+        {
+          "h": "ဤအစီအစဉ်သည် အဘယ့်ကြောင့်လဲ",
+          "body": "ယခင်အစီအစဉ် (Harmony IV၊ ဘဏ္ဍာရေးနှစ် ၂၀၂၂ မှ ၂၀၂၆) ပြီးဆုံးတော့မည် ဖြစ်၍ အသစ်ရေးဆွဲခြင်း ဖြစ်သည်။ နိုင်ငံနှင့် Aichi ခရိုင်၏ အစီအစဉ်သစ်များကို ထည့်သွင်းစဉ်းစားပြီး မြို့၏ အမြင့်ဆုံးအစီအစဉ်ဖြစ်သော မြို့ပြဖွံ့ဖြိုးရေး မြှင့်တင်အစီအစဉ်နှင့် ညှိနှိုင်း၍ ရေးဆွဲသည်ဟု ဆိုသည်။",
+          "where": "အခန်း ၁ - အစီအစဉ်ရေးဆွဲရခြင်း ရည်ရွယ်ချက်နှင့် နောက်ခံ"
+        },
+        {
+          "h": "ရည်မှန်းသော ပုံသဏ္ဍာန်",
+          "body": "ကျား/မ မခွဲခြားဘဲ လူတိုင်း မိမိ၏ ကိုယ်ပိုင်စရိုက်နှင့် စွမ်းရည်ကို အပြည့်အဝ အသုံးချနိုင်သော၊ ကွဲပြားမှုရှိပြီး လှုပ်ရှားသွက်လက်သော လူ့အဖွဲ့အစည်းကို ရည်မှန်းသည်။ မြို့တစ်ခုတည်းမဟုတ်ဘဲ ဒေသခံများနှင့် ကုမ္ပဏီများနှင့်အတူ ဆောင်ရွက်မည်ဟု ဆိုသည်။",
+          "where": "အခန်း ၅ - အစီအစဉ်၏ အခြေခံ အတွေးအခေါ်"
+        },
+        {
+          "h": "အမျိုးသမီးများ၏ အခန်းကဏ္ဍနှင့် အလုပ်လုပ်ပုံ",
+          "body": "ဆွေးနွေးအကြံပေးကောင်စီများရှိ အမျိုးသမီးအဖွဲ့ဝင် အချိုးကို ၂၅.၆% မှ ၃၀.၀% သို့၊ မြို့တော်ခန်းမတွင် ဌာနခွဲမှူးနှင့်အထက်ရှိ အမျိုးသမီးအချိုးကို ၁၂.၇% မှ ၁၅.၀% သို့ မြှင့်ရန် ပန်းတိုင်ထားသည်။ အလုပ်နှင့် ကလေးမွေးစား၊ သက်ကြီးစောင့်ရှောက်မှုကို တပြိုင်နက် လုပ်နိုင်ရန် ကလေးထိန်းနှင့် စောင့်ရှောက်ရေးဝန်ဆောင်မှုများကိုလည်း မြှင့်တင်မည်ဟု ဆိုသည်။",
+          "where": "အခန်း ၆၊ အခြေခံပန်းတိုင် Ⅰ၊ လမ်းကြောင်း ၁ မှ ၃"
+        },
+        {
+          "h": "အမျိုးသမီးနှင့် လူငယ်များလည်း ရွေးချယ်သော ဒေသ",
+          "body": "လက်ထပ်သော လူငယ်မျိုးဆက်နှင့် ကလေးမွေးစားနေသော မိသားစုများကို အိမ်ဆောက်ရန် သို့မဟုတ် ဝယ်ရန် ကုန်ကျစရိတ်၏ အစိတ်အပိုင်းကို ထောက်ပံ့၍ အခြေချနေထိုင်စေရန် ဆောင်ရွက်မည်ဟု ဆိုသည်။ အသက် ၂၀ မှ ၄၀ ကျော်ရှိသူများ ပြောင်းထွက်မှုက ပြောင်းဝင်မှုထက် ကျော်လွန်သော အရေအတွက် (၃ နှစ်ပျမ်းမျှ) ကို ၃၂၉ မှ ၂၀၀ သို့ လျှော့ချရန် ပန်းတိုင်ထားသည်။",
+          "where": "အခန်း ၆၊ အခြေခံပန်းတိုင် Ⅰ၊ လမ်းကြောင်း ၄"
+        },
+        {
+          "h": "ကလေးများအတွက် ပညာရေး",
+          "body": "မိသားစု၊ ကျောင်းနှင့် ဒေသတို့ ပူးပေါင်း၍ ကလေးများ ကျား/မ ကန့်သတ်မှု မရှိဘဲ မိမိတို့ လမ်းကြောင်းနှင့် ဘဝပုံစံကို ရွေးချယ်နိုင်သော စွမ်းရည်ကို မွေးမြူမည်ဟု ဆိုသည်။ အနာဂတ်အတွက် အိပ်မက် သို့မဟုတ် ပန်းတိုင်ရှိသော ကလေးများ၏ အချိုးကို ၈၀.၄% မှ ၈၅.၀% သို့ မြှင့်ရန် ပန်းတိုင်ထားသည်။",
+          "where": "အခန်း ၆၊ အခြေခံပန်းတိုင် Ⅱ၊ လမ်းကြောင်း ၂"
+        },
+        {
+          "h": "ဘေးအန္တရာယ်ကာကွယ်ရေးနှင့် အကြမ်းဖက်မှုကာကွယ်ရေး",
+          "body": "ရပ်ကွက်ဘေးအန္တရာယ်ကာကွယ်ရေး လေ့ကျင့်မှုများတွင် အမျိုးသမီးပါဝင်မှုကို ၃၆.၅% မှ ၅၀.၀% သို့ မြှင့်ရန် ပန်းတိုင်ထားသည်။ အိမ်တွင်းအကြမ်းဖက်မှုနှင့် ပြောင်းပြန်နှောင့်ယှက်မှုများအတွက် အကြံဉာဏ်ပေးခြင်းနှင့် ကာကွယ်ခြင်း၊ ဘက်ဖော်နှင့် မိသားစု ကတိသစ္စာပြုစနစ်ကို ထုတ်ပြန်ဆောင်ရွက်မည်ဟု ဆိုသည်။",
+          "where": "အခန်း ၆၊ အခြေခံပန်းတိုင် Ⅲ၊ လမ်းကြောင်း ၂ နှင့် ၃"
+        },
+        {
+          "h": "ကျန်းမာရေး၊ ကိုယ်ဝန်နှင့် ကလေးမွေးဖွားမှု ထောက်ပံ့မှု",
+          "body": "ကျန်းမာရေးလုပ်ဆောင်ချက်များအတွက် အမှတ်ပေးစနစ်နှင့် ကျန်းမာရေးစစ်ဆေးမှု ဖိတ်ခေါ်ခြင်းကို တိုးမြှင့်မည်။ ကိုယ်ဝန်ရချိန်မှ မွေးဖွားချိန်၊ ကလေးမွေးစားချိန်အထိ ကျွမ်းကျင်ဝန်ထမ်းကို အချိန်မရွေး တိုင်ပင်နိုင်သော ဆက်တိုက်ထောက်ပံ့မှု ပေးမည်ဟု ဆိုသည်။",
+          "where": "အခန်း ၆၊ အခြေခံပန်းတိုင် Ⅲ၊ လမ်းကြောင်း ၄"
+        }
+      ],
+      "rel": {
+        "east": {
+          "facts": [
+            {
+              "text": "ဖျားနာကလေး စောင့်ရှောက်ရေးနှင့်ပတ်သက်၍ မြို့တစ်ခုလုံး ဌာနများ ဖြန့်ကျက်မှု မညီမျှမှုနှင့် ဒေသ လိုအပ်ချက်ကို ထည့်သွင်းစဉ်းစားပြီး အရှေ့ပိုင်းဒေသတွင် စင်တာတစ်ခု ဖွင့်ရန် လေ့လာမြှင့်တင်မည်ဟု ဆိုသည်။",
+              "where": "အခန်း ၇၊ ၃ ညွှန်းကိန်းစာရင်း (အခြေခံပန်းတိုင် Ⅰ၊ လမ်းကြောင်း ၄-②)"
+            },
+            {
+              "text": "ဖျားနာကလေး စောင့်ရှောက်ရေးဌာန အရေအတွက်ကို ဘဏ္ဍာရေးနှစ် ၂၀၂၅ ရှိ ၂ ခုမှ ဘဏ္ဍာရေးနှစ် ၂၀၃၁ တွင် ၃ ခုသို့ တိုးရန် ပန်းတိုင်ထားသည်။",
+              "where": "အခန်း ၆၊ အခြေခံပန်းတိုင် Ⅰ၊ လမ်းကြောင်း ၄၊ ညွှန်းကိန်း"
+            },
+            {
+              "text": "ရပ်ကွက်အသင်းများ စီမံခန့်ခွဲရာတွင် ဆုံးဖြတ်ချက်ချသည့်နေရာများ၌ အမျိုးသမီးပါဝင်မှုကို အားပေးပြီး ဒေသပြဿနာများကို ကိုင်တွယ်နိုင်စွမ်း မြှင့်တင်မည်ဟု ဆိုသည် (မြို့တစ်ခုလုံးအတွက် မူဝါဒဖြစ်သည်)။",
+              "where": "အခန်း ၆၊ အခြေခံပန်းတိုင် Ⅰ၊ လမ်းကြောင်း ၄-③"
+            }
+          ],
+          "view": [
+            "အရှေ့ပိုင်းဒေသကို ဖျားနာကလေး စောင့်ရှောက်ရေးစင်တာတွင်သာ တစ်ကြိမ်ဖော်ပြထားသော်လည်း ကလေးမွေးစားနေသော မိသားစုများ အရှေ့ပိုင်းတွင် ဆက်နေနိုင်မနိုင်ဟူသည်နှင့် တိုက်ရိုက်ဆက်စပ်သော မူဝါဒအဖြစ် ဖတ်နိုင်သည်။",
+            "စင်တာကို မည်သည့်နေရာတွင်၊ မည်သည့်အချိန်တွင် ဖွင့်မည်ဟူသည်မှာ “လေ့လာမြှင့်တင်” အဆင့်တွင်သာ ရှိပြီး နေရာနှင့် အချိန် မရေးထားပါ။ ကျောင်းပြန်လည်ဖွဲ့စည်းမှုကြောင့် မသုံးတော့သော ကျောင်းအဆောက်အအုံနှင့် မြေများ၏ အသုံးချမှုနှင့်အတူ စဉ်းစားနိုင်မနိုင်ဟူသည် ဆွေးနွေးစရာ ဖြစ်လာနိုင်သည်။"
+          ]
+        },
+        "edu": {
+          "facts": [
+            {
+              "text": "မိသားစု၊ ကျောင်းနှင့် ဒေသတို့ ပူးပေါင်း၍ ကလေးများသည် ရွေးချယ်စရာများစွာထဲမှ မိမိတို့ဘာသာ လမ်းကြောင်းနှင့် ဘဝပုံစံကို ရွေးချယ်နိုင်သော စွမ်းရည်ကို မွေးမြူမည်ဟု ဆိုသည်။",
+              "where": "အခန်း ၆၊ အခြေခံပန်းတိုင် Ⅱ၊ မူဝါဒ"
+            },
+            {
+              "text": "ဘဝနှင့် လိင်ပိုင်းဆိုင်ရာ သင်ခန်းစာ (၂ နာရီ) ကို ပို့ချသော ကျောင်းများ၏ အချိုးကို ၉၂.၀% မှ ၁၀၀% သို့ မြှင့်ရန် ပန်းတိုင်ထားသည်။ အလုပ်အကိုင်အတွေ့အကြုံ လက်တွေ့လေ့ကျင့်မှုကို ကျောင်းအားလုံးတွင် ဆက်လက်ပြုလုပ်မည်။",
+              "where": "အခန်း ၆၊ အခြေခံပန်းတိုင် Ⅱ၊ လမ်းကြောင်း ၂၊ ညွှန်းကိန်း"
+            },
+            {
+              "text": "ကလေးများ ကိုယ်ပိုင်ခြေပေါ်ရပ်၍ နေထိုင်ရန် လိုအပ်သော စွမ်းရည်ကို ရရှိစေရန် ကျောင်းပညာရေးတွင် အသက်မွေးဝမ်းကျောင်းပညာရေးကို မြှင့်တင်မည်ဟု ဆိုသည်။",
+              "where": "အခန်း ၆၊ အခြေခံပန်းတိုင် Ⅱ၊ လမ်းကြောင်း ၂-③"
+            }
+          ],
+          "view": [
+            "ဤမူကြမ်းသည် မြို့တစ်ခုလုံးရှိ ကျောင်းများ၏ ပညာရေးကို ကိုင်တွယ်ထားပြီး Shinooka ဒေသ ကျောင်းပြန်လည်ဖွဲ့စည်းမှု သို့မဟုတ် ကျောင်းမြေများကို မဖော်ပြဟု ဖတ်နိုင်သည်။",
+            "အစီအစဉ်တစ်ခုကို ပို့ချသော ကျောင်းများ၏ အချိုးကဲ့သို့ ကျောင်းအရေအတွက်ကို ပိုင်းခြေထားသော ပန်းတိုင်များသည် ပြန်လည်ဖွဲ့စည်းမှုကြောင့် ကျောင်းအရေအတွက် ပြောင်းလဲလျှင် ဂဏန်း၏ အဓိပ္ပာယ်လည်း ပြောင်းသွားသောကြောင့် မည်သို့ရေတွက်မည်ဟူသည် ဆွေးနွေးစရာ ဖြစ်လာနိုင်သည်။"
+          ]
+        },
+        "kids": {
+          "facts": [
+            {
+              "text": "မြို့၏ မွေးဖွားသူ အရေအတွက် လျော့နည်းလာနေပြီး ၂၀၂၃ တွင် ၇၉၈ ဦး ဖြစ်သည်ဟု ရေးထားသည်။",
+              "where": "အခန်း ၃၊ ၂ လူဦးရေ အပြောင်းအလဲ၊ ① မွေးဖွားသူ အရေအတွက်"
+            },
+            {
+              "text": "လက်ထပ်သော လူငယ်မျိုးဆက်နှင့် ကလေးမွေးစားနေသော မိသားစုများကို အိမ်ရာကုန်ကျစရိတ်၏ အစိတ်အပိုင်းကို ထောက်ပံ့၍ အမျိုးသမီးနှင့် လူငယ်များ စိတ်ချလက်ချ နေထိုင်ပြီး အခြေချနိုင်သော ဒေသကို ဖန်တီးမည်ဟု ဆိုသည်။",
+              "where": "အခန်း ၆၊ အခြေခံပန်းတိုင် Ⅰ၊ လမ်းကြောင်း ၄-①"
+            },
+            {
+              "text": "အသက် ၂၀ မှ ၄၀ ကျော်ရှိသူများ ပြောင်းထွက်မှုက ပြောင်းဝင်မှုထက် ကျော်လွန်သော အရေအတွက် (၃ နှစ်ပျမ်းမျှ) ကို ၂၀၂၃–၂၀၂၅ ရှိ ၃၂၉ မှ ၂၀၂၉–၂၀၃၁ တွင် ၂၀၀ သို့ လျှော့ချရန် ပန်းတိုင်ထားသည်။",
+              "where": "အခန်း ၆၊ အခြေခံပန်းတိုင် Ⅰ၊ လမ်းကြောင်း ၄၊ ညွှန်းကိန်း"
+            },
+            {
+              "text": "နှစ်လယ်တွင် ကလေးထိန်းဌာနသို့ ဝင်လိုသော အသက်ငယ်ကလေးများအတွက် နေရာများ အာမခံပြီး ကျောင်းဆင်းချိန်ကလေးကလပ်များ၏ လက်ခံနိုင်စွမ်းကိုလည်း မြှင့်တင်မည်ဟု ဆိုသည်။",
+              "where": "အခန်း ၆၊ အခြေခံပန်းတိုင် Ⅰ၊ လမ်းကြောင်း ၄-②"
+            }
+          ],
+          "view": [
+            "လူငယ်များ ပြောင်းထွက်မှု လျှော့ချရန် ပန်းတိုင်နှင့် အိမ်ရာထောက်ပံ့မှုကို ကလေးအရေအတွက် တိုးစေရေးနှင့် တိုက်ရိုက်ဆက်စပ်သော မူဝါဒများအဖြစ် ဖတ်နိုင်သည်။ အရှေ့ပိုင်းတွင် လူငယ်အိမ်ထောင်စု မည်မျှနေထိုင်သည်ဟူသည်က ကျောင်းအရွယ်အစားကိုလည်း ထိခိုက်သည်။",
+            "ပန်းတိုင်များသည် မြို့တစ်ခုလုံး၏ ကိန်းဂဏန်းများဖြစ်၍ အရှေ့ပိုင်းဒေသတွင် လူငယ်မျိုးဆက် မည်သို့ရွေ့လျားသည်ကို သီးခြားစောင့်ကြည့်ရန် လိုသည်ဟု ဖတ်နိုင်သည်။"
+          ]
+        }
+      }
+    }
+  }
+}
