@@ -1,0 +1,390 @@
+#!/usr/bin/env python3
+"""パブリックコメント案件の要約ページ（pubcom/<ID>.html）を生成する。
+
+2026-12-06 ユーザー指示「最新のパブリックコメント案件を取得したら、その内容を要約する個別ページを
+作成」。要約の中身は data/pubcom_summary/<ID>.json（pubcom-summary.yml の AI が書き、
+check_pubcom_summary.py と検証AIを通ったもの）。このスクリプトは中身を作らず、ページの形にするだけ。
+
+  ・静的な本文は日本語（検索エンジンと JavaScript 無効の読者のため）。外国語は js/main.js の
+    PUBCOM SUMMARY が JSON から描き直す。見出しなど決まった文は辞書キー pcs_*（13辞書）。
+  ・ヘッダ・問い合わせ先・共有・フッタは pubcom.html（パブコメジェネレータ）から写す。
+  ・案件の題名・期間・担当課・提出方法・案件ページの URL は data/pubcom.json（items か gen）から。
+  ・sitemap.xml の PUBCOM:BEGIN〜END を作り直す。要約が消えたらページも消す。
+  ・新しいページは data/site-updates.json の先頭に1行（auto_key「pubcom-summary:<ID>」）。生成時だけ。
+
+使い方:
+  python3 .github/scripts/build_pubcom_pages.py            # 生成・更新
+  python3 .github/scripts/build_pubcom_pages.py --check    # 古ければ exit 1（auto_gates.py check 28）
+  python3 .github/scripts/build_pubcom_pages.py --pending [--skip=ID,ID]
+      # 要約がまだ無く、資料の本文が取れている一覧の案件のページIDを1つ出す（無ければ何も出さない）
+
+生成物は手編集しないこと。
+"""
+import datetime
+import glob
+import html as htmlmod
+import json
+import os
+import re
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from build_qa_pages import HREFLANG, SITE, SITE_NAME, chunk  # noqa: E402
+
+OUT_DIR = "pubcom"
+DATA_DIR = "data/pubcom_summary"
+SRC_DIR = "data/official_pages/pubcom_cases"
+PUBCOM_JSON = "data/pubcom.json"
+SITE_UPDATES = "data/site-updates.json"
+INDEX_JSON = "data/pubcom_summary_index.json"   # 要約のある案件の一覧（council.html#pubcom と pubcom.html が読む）
+FRAME_PAGE = "pubcom.html"
+# この日以降に募集が終わる案件だけを要約する（fetch_pdf_docs.py の SUMMARY_SINCE と同じ）
+SUMMARY_SINCE = "2026-11-27"
+UPDATE_MAX_CHARS = 45
+RELS = [("east", "pcs_rel_east", "東部地域（桃花台・篠岡）との関わり", "town.svg"),
+        ("edu", "pcs_rel_edu", "学校再編・教育の質との関わり", "school.svg"),
+        ("kids", "pcs_rel_kids", "子ども・若い世代を増やすことへの関わり", "family.svg")]
+TAIL = re.compile(r"\s*(に係る意見募集について|に関するパブリックコメント意見募集|に関するパブリックコメント|"
+                  r"に係るパブリックコメント|に対する意見募集)$")
+E = htmlmod.escape
+
+
+def short_title(t):
+    return TAIL.sub("", t).strip()
+
+
+def plain(s):
+    s = re.sub(r"<small>.*?</small>", "", s, flags=re.S)
+    s = re.sub(r"<[^>]+>", "", s)
+    return re.sub(r"\s+", " ", htmlmod.unescape(s)).strip()
+
+
+def jdate(iso):
+    y, m, d = (int(x) for x in iso.split("-"))
+    return f"{y}年{m}月{d}日"
+
+
+def cases():
+    with open(PUBCOM_JSON, encoding="utf-8") as f:
+        pc = json.load(f)
+    out = {}
+    for key in ("gen", "items"):          # items を後にして、ピックアップの情報を優先する
+        for it in pc.get(key, []):
+            out[it["id"]] = it
+    return out, [it["id"] for it in pc.get("items", [])]
+
+
+def summaries():
+    out = {}
+    for p in sorted(glob.glob(os.path.join(DATA_DIR, "*.json"))):
+        with open(p, encoding="utf-8") as f:
+            d = json.load(f)
+        out[str(d["id"])] = d
+    return out
+
+
+def page(cid, s, case, ja, frame):
+    url = f"{SITE}{OUT_DIR}/{cid}.html"
+    j = s["lang"]["ja"]
+    st = short_title(case["title"])
+    t = f"{st}の要約 – {SITE_NAME}"
+    d = (j["lead"] + " " + " ".join(j["summary"]))[:150]
+    alt = "\n".join(
+        f'  <link rel="alternate" hreflang="{hl}" href="{url}{"?lang=" + c if c else ""}">' for hl, c in HREFLANG)
+    k = lambda key: E(plain(ja[key]))            # noqa: E731
+    kh = lambda key: ja[key]                     # noqa: E731  （data-i18n-html の値はそのまま）
+
+    summary = "\n".join(f'          <li data-pcs="summary.{i}">{E(x)}</li>' for i, x in enumerate(j["summary"]))
+    points = "\n".join(
+        f'''        <div class="pcs-point">
+          <h3 class="pcs-point-h" data-pcs="points.{i}.h">{E(p["h"])}</h3>
+          <p data-pcs="points.{i}.body">{E(p["body"])}</p>
+          <p class="pcs-where"><span data-i18n="pcs_where">{k("pcs_where")}</span><span data-pcs="points.{i}.where">{E(p["where"])}</span></p>
+        </div>''' for i, p in enumerate(j["points"]))
+
+    rels = []
+    for key, hkey, _, ill in RELS:
+        r = j["rel"][key]
+        facts = "\n".join(
+            f'''          <p class="rev-fact"><strong data-i18n="pcs_fact_label">{k("pcs_fact_label")}</strong><span data-pcs="rel.{key}.facts.{i}.text">{E(f["text"])}</span> <span class="pcs-where">（<span data-i18n="pcs_where">{k("pcs_where")}</span><span data-pcs="rel.{key}.facts.{i}.where">{E(f["where"])}</span>）</span></p>'''
+            for i, f in enumerate(r["facts"]))
+        views = "\n".join(
+            f'''          <p class="rev-view"><strong data-i18n="pcs_view_label">{k("pcs_view_label")}</strong><span data-pcs="rel.{key}.view.{i}">{E(v)}</span></p>'''
+            for i, v in enumerate(r["view"]))
+        rels.append(f'''        <div class="pcs-rel" id="rel-{key}">
+          <img class="pcs-rel-ill" src="img/illust/{ill}" alt="" width="160" height="120" loading="lazy" decoding="async">
+          <h3 class="pcs-rel-h" data-i18n="{hkey}">{k(hkey)}</h3>
+{facts}
+{views}
+        </div>''')
+    rels = "\n".join(rels)
+
+    how = (case.get("submit") or {}).get("how", "")
+    how_html = (f'      <p class="pcs-how"><span data-i18n="pcs_send_how">{k("pcs_send_how")}</span>'
+                f'<span lang="ja" translate="no">{E(how)}</span></p>\n') if how else ""
+
+    return f'''<!DOCTYPE html>
+<html lang="ja" data-page="pcs" data-pcs-id="{cid}">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- 自動生成（.github/scripts/build_pubcom_pages.py）。手編集しないこと。
+       中身は data/pubcom_summary/{cid}.json（AI が市の資料から書き、ゲートと検証AIを通ったもの）。
+       pubcom/ の下にあるので、css・js・data・リンクは <base href="/"> でサイトの根から解決する。 -->
+  <base href="/">
+  <title>{E(t)}</title>
+  <meta name="description" content="{E(d)}">
+  <meta name="robots" content="max-snippet:-1, max-image-preview:large">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="{SITE_NAME}｜桃花台エリアの非公式でもわかりやすい地域情報メディア">
+  <meta property="og:title" content="{E(t)}">
+  <meta property="og:description" content="{E(d)}">
+  <meta property="og:url" content="{url}">
+  <meta property="og:image" content="{SITE}img/og-image.png?v=20261011">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="黒板のデザインに「小牧市東部（篠岡地区）学校再編ナビ」と書かれたタイトル画像">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{E(t)}">
+  <meta name="twitter:description" content="{E(d)}">
+  <meta name="twitter:image" content="{SITE}img/og-image.png?v=20261011">
+  <meta name="twitter:image:alt" content="黒板のデザインに「小牧市東部（篠岡地区）学校再編ナビ」と書かれたタイトル画像">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.ja.webmanifest">
+  <link rel="apple-touch-icon" href="img/icon-180.png">
+  <meta name="theme-color" content="#1b3826">
+  <meta name="apple-mobile-web-app-title" content="学校再編ナビ">
+  <link rel="stylesheet" href="css/style.css">
+  <noscript><style>html:not(.i18n-ready) body {{ opacity: 1; }}</style></noscript>
+  <link rel="alternate" type="application/atom+xml" title="{SITE_NAME}｜最新の動き" href="{SITE}feed.xml">
+  <link rel="canonical" href="{url}">
+{alt}
+</head>
+<body>
+
+{frame["header"]}<main>
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html" data-i18n="nav_home">ホーム</a> <span>›</span> <a href="council.html#pubcom" data-i18n="nav_council">{k("nav_council")}</a> <span>›</span> <span class="pcs-crumb" data-hl="{E(case["title"])}">{E(st)}</span></div>
+      <img class="page-hero-ill" src="img/illust/form.svg" alt="" width="160" height="120" decoding="async">
+      <p class="pcs-kicker" data-i18n="pcs_kicker">{k("pcs_kicker")}</p>
+      <h1 class="pcs-h1" data-hl="{E(case["title"])}">{E(st)}</h1>
+      <p data-pcs="lead">{E(j["lead"])}</p>
+    </div>
+  </section>
+
+  <section class="section pcs-head-sec">
+    <div class="container pcs-wrap">
+      <dl class="pcs-meta">
+        <dt data-i18n="pcs_period">{k("pcs_period")}</dt>
+        <dd><span class="pcs-period" data-start="{case["start"]}" data-end="{case["end"]}">{jdate(case["start"])}〜{jdate(case["end"])}</span> <span class="pcs-state pcs-state--soon" data-i18n="pcs_state_soon" hidden>{k("pcs_state_soon")}</span><span class="pcs-state pcs-state--open" data-i18n="pcs_state_open" hidden>{k("pcs_state_open")}</span><span class="pcs-state pcs-state--closed" data-i18n="pcs_state_closed" hidden>{k("pcs_state_closed")}</span></dd>
+        <dt data-i18n="pcs_dept">{k("pcs_dept")}</dt>
+        <dd lang="ja" translate="no">{E(case.get("dept", ""))}</dd>
+      </dl>
+      <p class="pcs-fallback" data-i18n="pcs_ja_only" hidden>{k("pcs_ja_only")}</p>
+      <p class="pcs-auto" data-i18n="pcs_auto_note">{k("pcs_auto_note")}</p>
+      <p class="event-page-note" data-i18n="recomposed_note">{k("recomposed_note")}</p>
+    </div>
+  </section>
+
+  <section class="section" id="summary">
+    <div class="container pcs-wrap">
+      <h2 class="section-title" data-i18n-html="pcs_sum_h">{kh("pcs_sum_h")}</h2>
+      <div class="pcs-summary">
+        <ul>
+{summary}
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="points">
+    <div class="container pcs-wrap">
+      <h2 class="section-title" data-i18n-html="pcs_pts_h">{kh("pcs_pts_h")}</h2>
+      <div class="pcs-points">
+{points}
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="relations">
+    <div class="container pcs-wrap">
+      <h2 class="section-title" data-i18n-html="pcs_rel_h">{kh("pcs_rel_h")}</h2>
+      <p class="pcs-stance" data-i18n-html="pcs_stance">{kh("pcs_stance")}</p>
+      <div class="pcs-rels">
+{rels}
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="send">
+    <div class="container pcs-wrap">
+      <h2 class="section-title" data-i18n-html="pcs_send_h">{kh("pcs_send_h")}</h2>
+      <p class="pcs-send-closed" data-i18n="pcs_send_closed" hidden>{k("pcs_send_closed")}</p>
+{how_html}      <p><a class="card-link" href="{E(case["url"])}" target="_blank" rel="noopener" data-i18n="pcs_send_city">{k("pcs_send_city")}</a></p>
+      <p class="pcs-gen" data-until="{case["end"]}"><a class="card-link" href="pubcom.html?id={cid}" data-i18n="pcs_send_gen">{k("pcs_send_gen")}</a></p>
+    </div>
+  </section>
+
+{frame["contact"]}  <section class="section related">
+    <div class="container">
+      <h2 class="related-h" data-i18n="related_h">{k("related_h")}</h2>
+      <div class="related-list">
+        <a href="council.html#pubcom" class="related-link" data-i18n="rel_pubcom_council">{k("rel_pubcom_council")}</a>
+        <a href="pubcom.html" class="related-link" data-i18n="rel_pcs_gen">{k("rel_pcs_gen")}</a>
+        <a href="review.html" class="related-link" data-i18n="rel_pcs_review">{k("rel_pcs_review")}</a>
+      </div>
+    </div>
+  </section>
+
+{frame["share"]}</main>
+{frame["footer"]}'''
+
+
+def frame_parts():
+    with open(FRAME_PAGE, encoding="utf-8") as f:
+        text = f.read()
+    footer = text[text.index("<footer>"):]
+    footer = footer.replace('<script src="js/pubcom.js"></script>\n', "")
+    return {
+        "header": chunk(text, '<div class="notice-banner"', "<main>"),
+        "contact": chunk(text, '  <section class="section" id="contact">', '  <section class="section related">'),
+        "share": chunk(text, '  <!-- ===== このページを共有する', "</main>"),
+        "footer": footer,
+    }
+
+
+def build():
+    with open("data/i18n/ja.json", encoding="utf-8") as f:
+        ja = json.load(f)
+    allc, _ = cases()
+    frame = frame_parts()
+    pages, order = {}, []
+    for cid, s in summaries().items():
+        case = allc.get(cid)
+        if not case:
+            print(f"WARN: data/pubcom.json に案件 {cid} が無い（ページを作らない）", file=sys.stderr)
+            continue
+        pages[f"{OUT_DIR}/{cid}.html"] = page(cid, s, case, ja, frame)
+        order.append((case.get("start", ""), cid))
+    order = [c for _, c in sorted(order, reverse=True)]
+
+    with open("sitemap.xml", encoding="utf-8") as f:
+        sm = f.read()
+    urls = []
+    for cid in order:
+        u = f"{SITE}{OUT_DIR}/{cid}.html"
+        links = "\n".join(
+            f'    <xhtml:link rel="alternate" hreflang="{hl}" href="{u}{"?lang=" + c if c else ""}"/>'
+            for hl, c in HREFLANG)
+        urls.append(f"  <url>\n    <loc>{u}</loc>\n{links}\n  </url>")
+    block = ("  <!-- PUBCOM:BEGIN パブリックコメント案件の要約ページ。build_pubcom_pages.py が生成する。手編集しないこと -->\n"
+             + ("\n".join(urls) + "\n" if urls else "") + "  <!-- PUBCOM:END -->\n")
+    if "<!-- PUBCOM:BEGIN" in sm:
+        sm = re.sub(r"  <!-- PUBCOM:BEGIN.*?<!-- PUBCOM:END -->\n", lambda _: block, sm, flags=re.S)
+    else:
+        sm = sm.replace("</urlset>", block + "</urlset>")
+    index = json.dumps({"description": "パブリックコメント案件の要約ページがある案件のページID（自動生成・手編集不可。"
+                                       "build_pubcom_pages.py が data/pubcom_summary/ から作る）。",
+                        "ids": sorted(pages_ids(pages))}, ensure_ascii=False, indent=2) + "\n"
+    return pages, sm, order, index
+
+
+def pages_ids(pages):
+    return [os.path.basename(p)[:-len(".html")] for p in pages]
+
+
+def add_site_updates(order):
+    if not os.path.exists(SITE_UPDATES):
+        return 0
+    with open(SITE_UPDATES, encoding="utf-8") as f:
+        data = json.load(f)
+    ups = data.get("updates", [])
+    seen = {u.get("auto_key") for u in ups if u.get("auto_key")}
+    allc, _ = cases()
+    today = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).date().isoformat()
+    added = []
+    for cid in order:
+        key = "pubcom-summary:" + cid
+        if key in seen:
+            continue
+        head, tail = "「", "」の要約ページを掲載"
+        title = short_title(allc[cid]["title"])
+        room = UPDATE_MAX_CHARS - len(head) - len(tail)
+        if len(title) > room:
+            title = title[:room - 1] + "…"
+        added.append({"date": today, "type": "content", "ja": head + title + tail,
+                      "en": "Plain-language summary page for a draft plan open for public comment",
+                      "link": f"{OUT_DIR}/{cid}.html", "auto_key": key})
+        seen.add(key)
+    if not added:
+        return 0
+    data["updates"] = added + ups
+    with open(SITE_UPDATES, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+    return len(added)
+
+
+def pending(skip):
+    allc, item_ids = cases()
+    have = set(summaries())
+    for cid in item_ids:
+        it = allc[cid]
+        if cid in have or cid in skip or (it.get("end") or "") < SUMMARY_SINCE:
+            continue
+        if glob.glob(os.path.join(SRC_DIR, f"{cid}-*.txt")):
+            return cid
+    return None
+
+
+def main():
+    args = sys.argv[1:]
+    if "--pending" in args:
+        skip = set()
+        for a in args:
+            if a.startswith("--skip="):
+                skip |= {x for x in a.split("=", 1)[1].split(",") if x}
+        cid = pending(skip)
+        if cid:
+            print(cid)
+        return
+    check = "--check" in args
+    pages, sm, order, index = build()
+    changed = []
+
+    def put(path, text):
+        old = open(path, encoding="utf-8").read() if os.path.exists(path) else None
+        if old != text:
+            changed.append(path)
+            if not check:
+                os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
+                with open(path, "w", encoding="utf-8") as f:
+                    f.write(text)
+
+    for p, t in pages.items():
+        put(p, t)
+    put("sitemap.xml", sm)
+    put(INDEX_JSON, index)
+    stale = sorted(set(glob.glob(f"{OUT_DIR}/*.html")) - set(pages))
+    for p in stale:
+        changed.append(p + "（削除）")
+        if not check:
+            os.remove(p)
+
+    if check:
+        if changed:
+            for c in changed[:10]:
+                print(f"NG: パブコメの要約ページが古い/未生成: {c}")
+            print("→ python3 .github/scripts/build_pubcom_pages.py を実行してコミットすること")
+            sys.exit(1)
+        print(f"OK: パブコメの要約ページは最新（{len(pages)}件）")
+        return
+    n = add_site_updates(order)
+    print(f"パブコメの要約ページ {len(pages)} 件。更新: {len(changed)} ファイル。更新履歴に {n} 行")
+
+
+if __name__ == "__main__":
+    main()

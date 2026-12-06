@@ -66,10 +66,23 @@ ALLOWED_GENERATED = re.compile(r"^(data/i18n/pages/[A-Za-z0-9-]+\.[A-Za-z-]+\.js
                                r"|llms\.txt|llms-full\.txt)$")
 
 
+# パブリックコメント案件の要約ページの作成（pubcom-summary.yml が --pubcom-summary で呼ぶ。2026-12-06）。
+# この走行で変わってよいのは、要約の JSON・取り込んだ資料の本文・その生成物と更新履歴だけ。
+# 辞書・ほかのページ・スクリプトには触れない。出典の確認は evidence.json ではなく
+# check_pubcom_summary.py（【事実】の引用が資料の本文に実在するか）で行う。
+PUBCOM_MODE = "--pubcom-summary" in sys.argv
+PUBCOM_ALLOWED = re.compile(r"^(pubcom/\d+\.html|data/pubcom_summary/\d+\.json|data/pubcom_summary_index\.json"
+                            r"|data/official_pages/pubcom_cases/\d+-[A-Za-z0-9_-]+\.txt|data/site-updates\.json"
+                            r"|data/i18n/pages/[A-Za-z0-9-]+\.[A-Za-z-]+\.json|sitemap\.xml|feed\.xml"
+                            r"|data/search/[A-Za-z-]+\.json|data/crosslinks/[a-z0-9-]+\.json|llms\.txt|llms-full\.txt)$")
+
+
 def is_allowed_path(p):
+    if PUBCOM_MODE:
+        return bool(PUBCOM_ALLOWED.match(p))
     return p in ALLOWED or bool(ALLOWED_GENERATED.match(p))
 # 自動化の作業ファイル置き場（検査対象外）
-IGNORE_PREFIXES = ("auto_update/", "report/")
+IGNORE_PREFIXES = ("auto_update/", "report/", "auto_pubcom/")
 EVIDENCE = "auto_update/evidence.json"
 # 市サイトへのリンクを張ってよいページ（下の7つのみ。PDF直リンク・
 # 個別記事ページは不可）。1つ目＝学校再編（教育総務課）、2つ目＝地域協議会（支え合い
@@ -689,7 +702,7 @@ def main():
     host_violations = []
     url_re = re.compile(r"(?i)(?<![\w.@-])(?:https?:)?//([^/\s\"'<>)\\`?#]+)([^\s\"'<>)\\`]*)")
     bad_scheme = re.compile(r"(?i)(?:href|src|action|formaction|xlink:href)\s*=\s*[\"']?\s*(?:javascript|data|vbscript):")
-    scan = (glob.glob("*.html") + glob.glob("events/*.html") + glob.glob("qa/*.html") + glob.glob("js/*.js") + ["sw.js", "robots.txt", "llms.txt", "llms-full.txt"]
+    scan = (glob.glob("*.html") + glob.glob("events/*.html") + glob.glob("qa/*.html") + glob.glob("pubcom/*.html") + glob.glob("js/*.js") + ["sw.js", "robots.txt", "llms.txt", "llms-full.txt"]
             + glob.glob("data/i18n/*.json")
             + ["data/events.json", "data/community_actions.json", "data/headline_i18n.json"]
             + sorted(ARTICLE_SCOPES))   # 自動取得の一覧の見出しリンク（2026-11-27、official_links.py）
@@ -715,6 +728,11 @@ def main():
                 # 自動取得の一覧の見出しリンク：そのファイルの中では、決まった配下の .html だけ（PDF は不可）
                 if not in_scope(m.group(0) if m.group(0).startswith("https:") else "https:" + m.group(0), p):
                     host_violations.append(f"{p}: 見出しリンクの範囲外のURL {m.group(0)[:90]}")
+                continue
+            # パブリックコメント案件の要約ページ（pubcom/<ID>.html、2026-12-06）は、その案件の市のページ
+            # （data/pubcom.json と同じ範囲の .html）へリンクしてよい。PDF は不可のまま
+            if p.startswith("pubcom/") and host == "www.city.komaki.aichi.jp" and \
+                    in_scope(m.group(0) if m.group(0).startswith("https:") else "https:" + m.group(0), "data/pubcom.json"):
                 continue
             if host not in PERMITTED_HOSTS:
                 host_violations.append(f"{p}: 許可リストにないホスト {host}")
@@ -1075,6 +1093,8 @@ def main():
             continue   # 予定ごとのページは check 13（build_event_pages.py --check）が見る
         if page.startswith("qa/"):
             continue   # Q&A の1問ずつのページは check 13b（build_qa_pages.py --check）が見る
+        if page.startswith("pubcom/"):
+            continue   # パブコメの要約ページは check 32（build_pubcom_pages.py --check）が見る
         in_sitemap.add(page)
         links = dict(re.findall(r'hreflang="([^"]+)" href="([^"]+)"', b))
         for hl, code in HREFLANG.items():
@@ -1116,6 +1136,18 @@ def main():
             fail(f"Q&A のページ: {line}")
     else:
         ok("Q&A の1問ずつのページは最新")
+
+    # --- 32. パブリックコメント案件の要約ページ（サイト全体を検査。2026-12-06 ユーザー指示） ---
+    # data/pubcom_summary/*.json は AI が書くので、形・【事実】の引用の実在・数字・表記を決定的に確かめ、
+    # pubcom/*.html・sitemap.xml の PUBCOM ブロック・data/pubcom_summary_index.json が最新かを見る。
+    for script, args, label in ((".github/scripts/check_pubcom_summary.py", [], "パブコメの要約"),
+                                (".github/scripts/build_pubcom_pages.py", ["--check"], "パブコメの要約ページ")):
+        r = subprocess.run([sys.executable, script] + args, capture_output=True, text=True)
+        if r.returncode != 0:
+            for line in [x for x in (r.stdout + r.stderr).strip().splitlines() if not x.startswith("OK")][:20]:
+                fail(f"{label}: {line}")
+        else:
+            ok(f"{label}は合格")
 
     # --- 14. Atom フィード（feed.xml）が最新（サイト全体を検査） ---
     # build_feed.py がデータと更新履歴から決定的に作る。更新履歴を手で足したら作り直すこと。
@@ -1330,7 +1362,7 @@ def main():
             link = it.get("link")
             if link is None:
                 continue
-            m = re.fullmatch(r"([a-z0-9-]+\.html)(?:#([A-Za-z0-9_-]+))?", str(link))
+            m = re.fullmatch(r"((?:pubcom/\d+|[a-z0-9-]+)\.html)(?:#([A-Za-z0-9_-]+))?", str(link))
             if not m or not os.path.exists(m.group(1)):
                 bad26.append(f"{it.get('date')} {link!r}: サイト内のページではない"); continue
             frag = m.group(2)
@@ -1402,9 +1434,13 @@ def main():
                 rules = term_rules.load_rules()
                 today = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).date()
                 for it in cur[:k]:
-                    if not isinstance(it, dict) or set(it) - {"date", "type", "ja", "en", "link"}:
-                        bad22.append(f"使えるのは date / type / ja / en / link だけ: {it!r}"[:160]); continue
-                    if "link" in it and not re.fullmatch(r"[a-z0-9-]+\.html(#[A-Za-z0-9_-]+)?", str(it["link"])):
+                    # 要約ページの作成（--pubcom-summary）では build_pubcom_pages.py が auto_key つきの1行を足す
+                    keys22 = {"date", "type", "ja", "en", "link"} | ({"auto_key"} if PUBCOM_MODE else set())
+                    if not isinstance(it, dict) or set(it) - keys22:
+                        bad22.append(f"使えるのは {' / '.join(sorted(keys22))} だけ: {it!r}"[:160]); continue
+                    if "auto_key" in it and not re.fullmatch(r"pubcom-summary:\d+", str(it["auto_key"])):
+                        bad22.append(f"auto_key は pubcom-summary:<ID> だけ: {it['auto_key']!r}")
+                    if "link" in it and not re.fullmatch(r"(?:pubcom/\d+|[a-z0-9-]+)\.html(#[A-Za-z0-9_-]+)?", str(it["link"])):
                         bad22.append(f"link はサイト内の「ページ.html(#id)」だけ: {it['link']!r}"[:160])
                     try:
                         d = datetime.date.fromisoformat(it.get("date", ""))
@@ -1440,7 +1476,14 @@ def main():
             fail(f"site-updates.json を確かめられない: {e}")
 
     # --- 7. 出典実在チェック ---
-    if not os.path.exists(EVIDENCE):
+    if PUBCOM_MODE:
+        # 要約の【事実】の引用は check 32（check_pubcom_summary.py）が資料の本文と照らした
+        summaries = [p for p in changed if re.fullmatch(r"data/pubcom_summary/\d+\.json", p)]
+        if not summaries:
+            fail("要約の作成なのに data/pubcom_summary/<ID>.json の変更が無い")
+        else:
+            ok(f"出典は check 32 で確認済み（{', '.join(summaries)}）")
+    elif not os.path.exists(EVIDENCE):
         fail(f"{EVIDENCE} がない（変更には出典が必須）")
     else:
         try:

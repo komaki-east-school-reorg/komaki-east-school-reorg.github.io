@@ -2077,4 +2077,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://komaki-east-school-reorg.github.io/qa/bus-faq-q15.html"/>
   </url>
   <!-- QA:END -->
+  <!-- PUBCOM:BEGIN パブリックコメント案件の要約ページ。build_pubcom_pages.py が生成する。手編集しないこと -->
+  <!-- PUBCOM:END -->
 </urlset>

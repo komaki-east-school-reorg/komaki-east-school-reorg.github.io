@@ -5,6 +5,7 @@
     "case_period": "Period",
     "case_dept": "Office",
     "case_open": "Open the city's page for this consultation (Japanese)",
+    "case_summary": "Read a plain-language summary of this draft",
     "step_who": "About you",
     "resid_q": "Category on the city's comment form (choose one)",
     "attr_q": "Roles that apply to you (any number; optional)",

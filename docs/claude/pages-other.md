@@ -129,3 +129,15 @@ Added 2026-08-22. It answers "is this only happening here?" with MEXT statistics
 - **選択肢は賛否どちらにも偏らせない。当サイトの見解・提案は入れない**（それは review / analysis だけ）。文の形は市の意見提出用紙（住所・氏名・市内在住／在勤／在学／その他・意見）と、市が意見として扱わない例（賛否だけで理由が無い・住所氏名が無い）に合わせ、理由が無いと警告を出す。
 - **入力は端末の外に出さない**。住所・氏名は文に差し込むだけで保存も送信もしない。**AI はオプション**（ユーザー決定）：①依頼文（`out.ai_prompt`＋本文、住所氏名なし）をコピーして読者が自分の AI に貼る ②読者自身の Claude API キーで `https://api.anthropic.com/v1/messages` をブラウザから直接呼ぶ（`anthropic-dangerous-direct-browser-access`、モデル `claude-opus-5-5`・effort low・`fallbacks: "default"`）。送るのは【意見】以下の本文だけ。キーは sessionStorage（「記憶する」で localStorage、「記憶したキーを消す」あり）。送り先は `auto_gates.py` の `PERMITTED_ANTHROPIC` / `ANTHROPIC_API_FILES` で js/pubcom.js だけに許してある。
 - 問い合わせ先（check 15）：市＝広報広聴課（パブリックコメントの制度）・秘書政策課 市政戦略係・東部まちづくり推進室、県＝広報広聴課、国＝総務省 行政管理局、図書館4つ。挿絵は既存の `form.svg`。
+
+## パブリックコメント案件の要約ページ `pubcom/<ID>.html`（2026-12-06 ユーザー指示）
+
+ユーザー指示「最新のパブリックコメント案件を取得したら、その内容を要約する個別ページを作成。わかりやすい要約、要点を絞り詳細に読みやすく、東部地域・学校再編や教育の質向上・若年層や子どもの人口増との関連ポイントを示す」。**全自動**（ユーザー決定。AI の起案→機械検査→監査AI→自動マージ。人の確認を経ないことはページの 🔄 の1行 `pcs_auto_note` に書いてある）。仕組みは `docs/claude/pipelines.md`。
+
+- **対象**は council.html#pubcom の一覧（`data/pubcom.json` の `items`）に載る案件のうち、募集の終わりが 2026-11-27 以降のもの（`SUMMARY_SINCE`、`fetch_pdf_docs.py` と `build_pubcom_pages.py` の2か所）。ジェネレータの `gen`（すべての案件）とは違う。
+- **中身**は `data/pubcom_summary/<ID>.json`（AI が書く。人が直すときも JSON を直し、`check_pubcom_summary.py` → `build_pubcom_pages.py`）。`lang.<言語>` に `lead`（1文）・`summary`（3〜5文）・`points`（5〜7件、見出し・本文・資料のどこか）・`rel.east|edu|kids`（`facts`＝【事実】1〜4件、`view`＝🔎 1〜3件）。12言語（ur / th は en、こどもむけは ja の文）。`facts[].quote`（ja だけ）は資料の本文の文そのままで、**画面には出さない**（根拠の照合用。市の文面を載せない決まり）。
+- **3つの観点**：東部地域（桃花台・篠岡）／学校再編・教育の質／子ども・若い世代を増やすこと。**関連づけられる点はできるかぎり関連づける**（ユーザー指示）。直接の記述が無ければ【事実】に「本文には直接の記述が見当たらない（図・表の中は読めていない）」とし、🔎 で間接のつながりを書く。
+- **当サイトの見解を書いてよい場所**に、この節の 🔎 が加わった。節の冒頭に `pcs_stance` を1行。【事実】と 🔎 は review と同じ `.rev-fact` / `.rev-view`（強制カラーの帯もそのまま効く）。
+- **ページの形**は `build_pubcom_pages.py`：静的な本文は日本語（検索エンジンと JavaScript 無効のため）、外国語は `js/main.js` の PUBCOM SUMMARY が JSON から描き直す（ur の右から左では、英語で補った段落を左から右に）。ヘッダ・問い合わせ先・共有・フッタは pubcom.html から写す（check 15 を満たす）。題名は `data-hl`（`headline_i18n.json` の訳）。期間の札（`pcs_state_*`）、ジェネレータへのリンク（募集中だけ）、終わったあとの一文は今日の日付で切り替える。挿絵は既存の form / town / school / family。関連するページは council.html#pubcom・pubcom.html・review.html。
+- **入口**：council.html#pubcom の各案件の「この計画案の要約を読む →」（main.js の PUBCOM、`T.summary`）と、パブコメジェネレータの案件カード（`case_summary`）。どちらも `data/pubcom_summary_index.json`（生成物）で要約の有無を知る。新しいページは更新履歴に1行（`auto_key: "pubcom-summary:<ID>"`）。
+- 辞書キーは `pcs_*`・`rel_pcs_*`（ページ別辞書 `pcs.<lang>.json` を全ページで共有）。回遊リンク（crosslinks）・検索の索引の対象外（`qa/` と同じ生成ページの扱い）。

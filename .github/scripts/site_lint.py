@@ -719,6 +719,24 @@ def pubcom_gen_topics():
     return out
 
 
+def pubcom_summary_missing():
+    """一覧（council.html#pubcom）に載る募集中の案件で、要約ページ（pubcom/<ID>.html）が無いもの（2026-12-06）。
+    ふつうは pubcom-summary.yml が翌日までに作る。残っていれば、失敗の Issue（📝）か、資料の取り込みを見る。"""
+    try:
+        items = json.load(open("data/pubcom.json", encoding="utf-8")).get("items", [])
+    except Exception as e:
+        return [f"読めない: {e}"]
+    today = datetime.date.today().isoformat()
+    out = []
+    for c in items:
+        cid = c.get("id", "")
+        if c.get("start", "") <= today <= c.get("end", "") and c.get("end", "") >= "2026-11-27" \
+                and not os.path.exists(f"pubcom/{cid}.html"):
+            out.append(f"{cid}「{c.get('title', '')}」（{c.get('end')} まで）に要約ページが無い — "
+                       f"📝 の Issue を見るか、Actions の Public Comment Summary を id={cid} で実行する")
+    return out
+
+
 CHECKS = [
     ("東部たんけんクイズのデータ", quiz_data),
     ("辞書に無いキー（HTML の data-i18n）", missing_keys),
@@ -742,6 +760,7 @@ CHECKS = [
     ("関連リンクの偏り", crosslink_balance),
     ("静的な構造化データの古さ", static_seo),
     ("パブコメジェネレータの論点が無い募集中の案件", pubcom_gen_topics),
+    ("パブコメの要約ページが無い募集中の案件", pubcom_summary_missing),
 ]
 
 

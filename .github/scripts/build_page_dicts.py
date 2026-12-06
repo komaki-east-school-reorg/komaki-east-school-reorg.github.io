@@ -174,6 +174,15 @@ def build():
             keys |= keys_for_page(path, all_keys)
         for lang, d in dicts.items():
             out[f"qa.{lang}.json"] = {k: d[k] for k in sorted(keys) if k in d}
+    # パブリックコメント案件の要約ページ（pubcom/*.html、build_pubcom_pages.py が生成）も
+    # <html data-page="pcs"> で、1つの辞書 pcs.<lang>.json を共有する（2026-12-06）。
+    pcs_pages = sorted(glob.glob("pubcom/*.html"))
+    if pcs_pages:
+        keys = set()
+        for path in pcs_pages:
+            keys |= keys_for_page(path, all_keys)
+        for lang, d in dicts.items():
+            out[f"pcs.{lang}.json"] = {k: d[k] for k in sorted(keys) if k in d}
     return out
 
 

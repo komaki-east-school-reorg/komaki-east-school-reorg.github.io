@@ -4823,7 +4823,7 @@ window.KomakiGrade = (function () {
   if (!main) return;
   var page = document.documentElement.getAttribute('data-page') ||
     (location.pathname.match(/([^/]+)\.html$/) || ['', 'index'])[1] || 'index';
-  if (page === 'event' || page === 'qa' || page === '404') return;
+  if (page === 'event' || page === 'qa' || page === 'pcs' || page === '404') return;   // 生成ページには回遊リンクの JSON が無い
   var tpl = document.createElement('div');
   tpl.hidden = true;
   tpl.innerHTML = '<span data-i18n="xlinks_label">あわせて読みたい</span>';
@@ -4956,6 +4956,102 @@ window.KomakiGrade = (function () {
     }
   }
   document.addEventListener('komaki:i18n-applied', apply);
+})();
+
+/* ===== PUBCOM SUMMARY（パブリックコメント案件の要約ページ、pubcom/<ID>.html）=====
+   2026-12-06 ユーザー指示。ページは .github/scripts/build_pubcom_pages.py が data/pubcom_summary/<ID>.json から
+   作り、静的な本文は日本語。日本語以外では同じ JSON の表示言語の文で [data-pcs] を描き直す
+   （ur / th は en。訳が無いときは en で出し、lang="en" を付けて .pcs-fallback を見せる）。こどもむけは日本語のまま。
+   題名は data-hl（data/headline_i18n.json の訳）。期間は表示言語の日付にし、募集の前・中・後の札、
+   募集中だけのジェネレータへのリンク、終わったあとの一文を今日の日付で切り替える。
+   【事実】と 🔎 の札は辞書キー（pcs_fact_label / pcs_view_label）なので、ここでは文だけを差し替える。 */
+(function () {
+  if (document.documentElement.getAttribute('data-page') !== 'pcs') return;
+  var id = document.documentElement.getAttribute('data-pcs-id') || '';
+  if (!/^\d+$/.test(id)) return;
+  var lang = window.KomakiLang();
+  function today() {
+    var d = new Date();
+    return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+  }
+  function fmtDate(iso) {
+    var d = new Date(iso + 'T00:00:00');
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(iso || '') || isNaN(d)) return iso || '';
+    var loc = lang === 'ja' ? 'ja-JP' : lang === 'es' ? 'es-419' : lang === 'th' ? 'th-TH-u-ca-gregory' : lang === 'pt' ? 'pt-BR' : lang === 'zh' ? 'zh-Hans' : lang;
+    return d.toLocaleDateString(loc, {year: 'numeric', month: 'long', day: 'numeric'});
+  }
+  function get(obj, path) {
+    return path.split('.').reduce(function (o, k) { return o == null ? o : o[k]; }, obj);
+  }
+
+  // 募集の前・中・後（日付で決まるので、言語によらず毎回）
+  var per = document.querySelector('.pcs-period');
+  if (per) {
+    var st = per.getAttribute('data-start'), en = per.getAttribute('data-end'), now = today();
+    var state = en < now ? 'closed' : st > now ? 'soon' : 'open';
+    document.querySelectorAll('.pcs-state').forEach(function (b) { b.hidden = !b.classList.contains('pcs-state--' + state); });
+    document.querySelectorAll('.pcs-gen').forEach(function (g) { if (state === 'closed') g.remove(); });
+    document.querySelectorAll('.pcs-send-closed').forEach(function (p) { p.hidden = state !== 'closed'; });
+    if (lang !== 'ja') {
+      per.textContent = fmtDate(st) + (lang === 'zh' ? '〜' : ' – ') + fmtDate(en);
+    }
+  }
+
+  function setMeta() {
+    var h1 = document.querySelector('h1.pcs-h1');
+    var t = h1 ? (h1.textContent || '').replace(/\s+/g, ' ').trim() : '';
+    if (!t) return;
+    // 「計画案の要約: 題名」。外国語の題名は正式な題の訳で長いので、サイト名は付けない
+    var kicker = document.querySelector('.pcs-kicker');
+    var full = (kicker ? kicker.textContent.trim() + ': ' : '') + t;
+    document.title = full;
+    ['meta[property="og:title"]', 'meta[name="twitter:title"]'].forEach(function (sel) {
+      var m = document.querySelector(sel);
+      if (m) m.setAttribute('content', full);
+    });
+    var lead = document.querySelector('[data-pcs="lead"]');
+    if (lead) {
+      var d = lead.textContent.replace(/\s+/g, ' ').trim().slice(0, 150);
+      ['meta[name="description"]', 'meta[property="og:description"]', 'meta[name="twitter:description"]'].forEach(function (sel) {
+        var m = document.querySelector(sel);
+        if (m) m.setAttribute('content', d);
+      });
+    }
+  }
+
+  if (lang === 'ja') return;   // 日本語（こどもむけを含む）は静的な本文・静的な題名のまま
+  var main = document.querySelector('main');
+  Promise.all([
+    fetch('./data/pubcom_summary/' + id + '.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }),
+    window.KomakiHeadline.apply(main)
+  ]).then(function (res) {
+    var langs = (res[0] && res[0].lang) || {};
+    var want = (lang === 'ur' || lang === 'th') ? 'en' : lang;
+    var d = langs[want] || langs.en;
+    if (!d) return;
+    var shown = langs[want] ? want : 'en';
+    document.querySelectorAll('[data-pcs]').forEach(function (el) {
+      var v = get(d, el.getAttribute('data-pcs'));
+      if (typeof v !== 'string' || !v) return;
+      el.textContent = v;
+      if (shown !== lang) el.setAttribute('lang', 'en'); else el.removeAttribute('lang');
+    });
+    if (shown !== lang) {
+      var fb = document.querySelector('.pcs-fallback');
+      if (fb) fb.hidden = false;
+      // 右から左（ur）のページに英語の文が入るので、文を含む段落ごと左から右にする（札とかっこの順が崩れないように）
+      if (document.documentElement.getAttribute('dir') === 'rtl') {
+        document.querySelectorAll('[data-pcs]').forEach(function (el) {
+          var blk = el.closest('p, li, h3') || el;
+          blk.setAttribute('dir', 'ltr');
+          if (blk.tagName !== 'H3') blk.style.textAlign = 'left';
+        });
+      }
+    }
+    setMeta();
+    document.dispatchEvent(new CustomEvent('komaki:pcs-rendered'));
+  }).catch(function () {});
+  document.addEventListener('komaki:i18n-applied', setMeta);
 })();
 
 /* ===== HEADER HEIGHT（全ページ）=====
@@ -5905,6 +6001,7 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
     srcname:{ja:'小牧市「パブリックコメント」', en:'Komaki City “Public Comments” (Japanese)', pt:'Prefeitura de Komaki “Public Comments” (em japonês)', vi:'Thành phố Komaki “Public Comments” (tiếng Nhật)', tl:'Lungsod ng Komaki “Public Comments” (Hapon)', es:'Municipio de Komaki “Public Comments” (en japonés)', zh:'小牧市“公众意见征集”（日文）', id:'Kota Komaki “Public Comments” (bahasa Jepang)', ko:'고마키시 「퍼블릭 코멘트」(일본어)', ne:'कोमाकी नगर “Public Comments” (जापानी)', tr:'Komaki Belediyesi “Public Comments” (Japonca)', my:'Komaki မြို့ “Public Comments” (ဂျပန်)', ur:'کوماکی شہر “عوامی رائے” (جاپانی)', th:'เมืองโคมากิ “การรับฟังความคิดเห็นสาธารณะ” (ภาษาญี่ปุ่น)'},
     empty:  {ja:'いま、該当する意見募集は見つかっていません。', en:'No matching public comment periods at the moment.', pt:'No momento, não há consultas correspondentes.', vi:'Hiện chưa có đợt lấy ý kiến phù hợp.', tl:'Wala pang katugmang public comment sa ngayon.', es:'Por ahora no hay consultas que correspondan.', zh:'目前没有相关的意见征集。', id:'Saat ini belum ada konsultasi yang sesuai.', ko:'지금은 해당하는 의견 모집이 없습니다.', ne:'अहिले मिल्ने राय सङ्कलन छैन।', tr:'Şu anda uygun bir görüş toplama yok.', my:'ယခု ကိုက်ညီသော အကြံပြုချက် ကောက်ခံမှု မရှိပါ။', ur:'اس وقت عوامی رائے کی کوئی متعلقہ مدت نہیں۔', th:'ขณะนี้ไม่มีการรับฟังความคิดเห็นที่เกี่ยวข้อง'},
     write:  {ja:'この案件で意見を書く（パブコメジェネレータ）→', en:'Write a comment on this (comment generator) →', pt:'Escrever uma opinião sobre esta consulta (gerador) →', vi:'Viết góp ý cho đợt này (công cụ soạn) →', tl:'Sumulat ng komento dito (generator) →', es:'Escribir una opinión sobre esta consulta (generador) →', zh:'就此项目撰写意见（意见生成器）→', id:'Tulis pendapat untuk konsultasi ini (pembuat pendapat) →', ko:'이 안건에 의견 쓰기(의견문 만들기) →', ne:'यस विषयमा राय लेख्नुहोस् (राय बनाउने साधन) →', tr:'Bu konuya görüş yaz (görüş oluşturucu) →', my:'ဤကိစ္စအတွက် အကြံရေးရန် (အကြံပြုစာ ဖန်တီးကိရိယာ) →', ur:'اس پر رائے لکھیں (رائے ساز) ←', th:'เขียนความเห็นในเรื่องนี้ (ตัวช่วยเขียนความเห็น) →'},
+    summary:{ja:'この計画案の要約を読む →', en:'Read a plain-language summary of this draft →', pt:'Ler o resumo desta proposta →', vi:'Đọc bản tóm tắt dự thảo này →', tl:'Basahin ang buod ng draft na ito →', es:'Leer el resumen de este borrador →', zh:'阅读这份草案的摘要 →', id:'Baca ringkasan rancangan ini →', ko:'이 계획안의 요약 읽기 →', ne:'यो मस्यौदाको सारांश पढ्नुहोस् →', tr:'Bu taslağın özetini okuyun →', my:'ဤမူကြမ်း၏ အနှစ်ချုပ်ကို ဖတ်ရန် →', ur:'اس مسودے کا خلاصہ پڑھیں ←', th:'อ่านสรุปร่างแผนนี้ →'},
     error:  {ja:'意見募集の一覧を取得できませんでした。', en:'Could not load the public comment list.', pt:'Não foi possível carregar a lista.', vi:'Không tải được danh sách.', tl:'Hindi ma-load ang listahan.', es:'No se pudo cargar la lista.', zh:'无法加载意见征集列表。', id:'Gagal memuat daftar.', ko:'의견 모집 목록을 가져오지 못했습니다.', ne:'सूची लोड गर्न सकिएन।', tr:'Liste yüklenemedi.', my:'စာရင်းကို မဖွင့်နိုင်ပါ။', ur:'عوامی رائے کی فہرست لوڈ نہیں ہو سکی۔', th:'โหลดรายการรับฟังความคิดเห็นไม่สำเร็จ'}
   };
   function tt(k) { return T[k][_l] || T[k].en; }
@@ -5938,13 +6035,20 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
              (it.dept ? '<span class="tobu-from"><span class="tobu-label">' + esc(tt('dept')) + '</span><span lang="ja" translate="no">' + esc(it.dept) + '</span></span>' : '') +
              (marks ? '<span class="pc-tags">' + marks + '</span>' : '') +
              // 募集中の案件だけ、パブコメジェネレータ（pubcom.html、2026-12-05）へ
+             // 要約ページ（pubcom/<ID>.html、2026-12-06）がある案件だけ
+             (SUMMARY[it.id] ? '<a class="pc-write pc-summary" href="pubcom/' + esc(it.id) + '.html">' + esc(tt('summary')) + '</a>' : '') +
              (st === 'open' && /^\d+$/.test(it.id || '') ? '<a class="pc-write" href="pubcom.html?id=' + esc(it.id) + '">' + esc(tt('write')) + '</a>' : '') +
            '</li>';
   }
 
-  fetch('./data/pubcom.json')
-    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .then(function (data) {
+  var SUMMARY = {};
+  Promise.all([
+    fetch('./data/pubcom.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }),
+    fetch('./data/pubcom_summary_index.json').then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })
+  ])
+    .then(function (res) {
+      var data = res[0];
+      ((res[1] && res[1].ids) || []).forEach(function (x) { if (/^\d+$/.test(x)) SUMMARY[x] = true; });
       var now = today();
       // 募集中・これからを上に、その下に終わったもの（どちらも募集の終わりが遅い順＝JSON の並び）
       var items = (data.items || []).slice().sort(function (a, b) {

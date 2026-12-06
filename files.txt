@@ -185,3 +185,10 @@ data/quiz/<言語>.json  東部たんけんクイズの問題（手で直す）
 data/pubcom_gen/<言語>.json  パブコメジェネレータの質問・選択肢・案件ごとの論点（手で直す）。o は意見文に入る日本語で ja.json だけが持つ
 data/quiz_meta.json  クイズの問題の難しさ（1〜5）と、かんたん→むずかしいに並べたつながり（手で直す）
 data/quiz_facts.json クイズの「組み立てる問題」の元（手で直す）。確かめた事実（町・種類・年・月）と13言語の名前、型 gt_*。js/quiz.js の QUIZ GEN が出題のたびに問題を組み立てる（2026-11-28）
+pubcom/<ID>.html     パブリックコメント案件の要約ページ（2026-12-06、自動生成・手編集不可）。build_pubcom_pages.py が data/pubcom_summary/<ID>.json から作る。外国語は js/main.js の PUBCOM SUMMARY が描き直す
+data/pubcom_summary/<ID>.json  要約ページの中身（pubcom-summary.yml の AI が書き、check_pubcom_summary.py と監査AIを通ったもの）。12言語、【事実】の quote は ja だけで画面には出さない
+data/pubcom_summary_index.json 要約ページのある案件のページID（自動生成）。council.html#pubcom と pubcom.html が「要約を読む」の有無に使う
+data/official_pages/pubcom_cases/  意見募集の案件の添付PDF（計画案）の本文（自動生成・手編集不可）。fetch_pdf_docs.py の pubcom_cases 群。pubcom-summary.yml だけが取り込む
+.github/workflows/pubcom-summary.yml 要約のない一覧の案件を1件選び、AI の起案（ja・en）→訳（10言語）→機械検査→監査AI→自動マージで要約ページを作る。失敗は Issue 📝
+.github/scripts/build_pubcom_pages.py 要約ページ・sitemap の PUBCOM ブロック・要約の索引・更新履歴の1行を作る。--check（auto_gates.py check 32）、--pending（次に作る案件のID）
+.github/scripts/check_pubcom_summary.py 要約の JSON を決定的に検査（形・引用の実在・数字・表記・あおり語）。auto_gates.py check 32

@@ -41,6 +41,7 @@ data/official_pages/<群>/<slug>.txt に保存する。
 
 Exit codes: 0 = 変化あり, 2 = 変化なし, 1 = 致命的エラー
 """
+import json
 import os
 import re
 import subprocess
@@ -154,6 +155,36 @@ SOURCES = [
         "prefix": "tsushin-",
     },
 ]
+
+# --- パブリックコメントの案件の資料（2026-12-06 ユーザー指示。pubcom/<ID>.html の要約の出典） ---
+# 案件は data/pubcom.json の items（council.html#pubcom の一覧）のうち、募集の終わりが
+# SUMMARY_SINCE 以降のもの。案件ごとに1群（key は pubcom_cases-<ID>）を実行時に組み立てる。
+# 意見提出用紙・様式は資料ではないので取らない。PDF だけを取り、Word などは取らない。
+# この群は pubcom-summary.yml だけが --only=pubcom_cases で回す（fetch-news.yml は --skip する。
+# 「公式ページ更新検知」の差分と自動更新ジョブに混ぜないため）。
+PUBCOM_JSON = os.path.join("data", "pubcom.json")
+SUMMARY_SINCE = "2026-11-27"
+
+
+def pubcom_case_sources():
+    try:
+        with open(PUBCOM_JSON, encoding="utf-8") as f:
+            items = json.load(f).get("items", [])
+    except (OSError, ValueError):
+        return []
+    out = []
+    for it in items:
+        if (it.get("end") or "") < SUMMARY_SINCE or not it.get("url") or not it.get("id"):
+            continue
+        out.append({
+            "key": "pubcom_cases-" + it["id"],
+            "pages": [it["url"]],
+            "title_re": re.compile(r"^(?!.*(?:提出用紙|様式|記入例)).+"),
+            "out_dir": "pubcom_cases",
+            "prefix": it["id"] + "-",
+        })
+    return out
+
 
 # これ未満の文字数しか取れなかった PDF は「本文が取れなかった」として扱う
 MIN_TEXT_CHARS = 40
@@ -279,7 +310,7 @@ def main():
     # 小牧市の「公式ページ更新検知」の差分と自動更新ジョブに混ぜないため（2026-11-07）。
     only = [a.split("=", 1)[1] for a in sys.argv[1:] if a.startswith("--only=")]
     skip = [a.split("=", 1)[1] for a in sys.argv[1:] if a.startswith("--skip=")]
-    sources = [s for s in SOURCES
+    sources = [s for s in SOURCES + pubcom_case_sources()
                if (not only or s["key"].startswith(tuple(only)))
                and not (skip and s["key"].startswith(tuple(skip)))]
 

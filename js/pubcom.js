@@ -21,6 +21,7 @@
 
   var lang = window.KomakiLang ? window.KomakiLang() : 'ja';
   var JA = null, U = {}, C = {}, TOP = {}, cases = [];
+  var SUMMARY = {};   // 要約ページのある案件（data/pubcom_summary_index.json）
   var st = null, aiText = null, aiBusy = false;
 
   function getJSON(url) {
@@ -224,6 +225,12 @@
       }
       var ln = caseLink(c, 'pcg-case-link pcg-case-link--card');
       if (ln) meta.appendChild(ln);
+      // 当サイトの要約ページ（pubcom/<ID>.html、2026-12-06）がある案件だけ
+      if (SUMMARY[c.id] && /^\d+$/.test(c.id)) {
+        var sm = el('a', 'pcg-case-link pcg-case-link--card pcg-case-summary', u('case_summary') + ' →');
+        sm.href = 'pubcom/' + c.id + '.html';
+        meta.appendChild(sm);
+      }
       card.appendChild(meta);
       list.appendChild(card);
     });
@@ -507,9 +514,11 @@
   function start() {
     var files = [getJSON('./data/pubcom.json'), getJSON('./data/pubcom_gen/ja.json'),
                  lang === 'ja' ? null : soft('./data/pubcom_gen/en.json'),
-                 (lang === 'ja' || lang === 'en') ? null : soft('./data/pubcom_gen/' + lang + '.json')];
+                 (lang === 'ja' || lang === 'en') ? null : soft('./data/pubcom_gen/' + lang + '.json'),
+                 soft('./data/pubcom_summary_index.json')];
     Promise.all(files).then(function (r) {
       var data = r[0];
+      ((r[4] && r[4].ids) || []).forEach(function (x) { SUMMARY[x] = true; });
       JA = r[1];
       merge(JA, r[2], r[3]);
       cases = (data.gen || data.items || []).slice();   // gen＝絞り込みをしないすべての案件（2026-12-06）

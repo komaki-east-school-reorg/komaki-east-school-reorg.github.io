@@ -73,6 +73,8 @@
         data/pubcom.json            … 小牧市 …/admin/shisei/shisei/2/（パブリックコメント、2026-12-02）
         data/kasugai_reorg.json     … 春日井市 /kosodate/kyouiku/school/1009208/
       範囲は .github/scripts/official_links.py の1か所で、auto_gates.py check 6b が同じ表で守る。
+      パブリックコメント案件の要約ページ（pubcom/<ID>.html、build_pubcom_pages.py の生成物。2026-12-06）は、
+      その案件の市のページ（data/pubcom.json と同じ …/admin/shisei/shisei/2/ 配下の .html）へリンクしてよい。PDF は不可。
 
 ■ 別枠：再編対象8校のホームページ（komaki-aic.ed.jp）
   市サイトとは別ドメインで、各校が自分で運営している。市サイトのように

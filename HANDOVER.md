@@ -17,6 +17,7 @@ GitHub の Issue（通知メールが届きます）と、メールで届きま�
 | 届くもの | いつ | 何をするか |
 |---|---|---|
 | 📡 公式ページ更新検知 | 市のページが変わった日 | 自動更新（AI の起案→機械検査→監査→自動マージ）が動きます。合格すれば自動で閉じます。**開いたまま残っていたら**自動更新が失敗しているので、差分を読んで手で直します |
+| 📝 パブコメ要約の自動作成に失敗 | 要約ページを自動で作れなかった日 | 意見募集の案件ごとの要約ページ（`pubcom/<ID>.html`）は、Actions の「Public Comment Summary」が AI の起案→機械検査→監査→自動マージで作ります。失敗の理由（機械検査の NG・監査の差し戻し・PR のリンク）を読み、PR があれば中身を確かめてマージするか閉じます。直せないときは Issue を閉じてから Actions で `id` を入れて実行し直します。**開いている間、その案件は自動では選ばれません** |
 | 🏫 春日井市 学校再編ページ更新検知 | 春日井市のページが変わった日 | `about.html#nearby` の説明と時点表記（`about_nearby_asof`）を13辞書で直します（自動では直りません） |
 | ⚠️ 自動取得の停止 | 取得が止まった日（毎日10:20確認） | Actions の「Fetch Official News」の結果を見ます。相手のサーバの不調なら翌日に直ることもあります |
 | ⏰ 運用作業の期限 | 期限の数日前（毎日10:20確認） | 書いてある作業をします。一覧は `python3 .github/scripts/check_ops_calendar.py --list`。一度きりの作業は済んだら `data/ops_calendar.json` から消します |
@@ -45,6 +46,7 @@ python3 .github/scripts/build_page_dicts.py      # 辞書や data-i18n を触っ
 python3 .github/scripts/build_search_index.py    # 辞書や HTML の文を触ったとき
 python3 .github/scripts/build_event_pages.py     # schedule.html の予定を触ったとき
 python3 .github/scripts/build_qa_pages.py        # Q&A（faq_q* / bus_faq_q* と答え）を触ったとき
+python3 .github/scripts/build_pubcom_pages.py    # パブコメの要約（data/pubcom_summary/）や pubcom.html の枠を触ったとき
 python3 .github/scripts/build_feed.py            # 更新履歴などを触ったとき
 python3 .github/scripts/build_calendar.py        # events.json を触ったとき
 python3 .github/scripts/build_crosslinks.py      # 検索の索引を作り直したあと（関連リンク）
@@ -59,7 +61,7 @@ python3 .github/scripts/auto_gates.py            # 全体の検査（「許可�
 ## 5. 触ってはいけないもの
 
 - `bus.html` / `map.html` の**対象エリアの地図**（完成・凍結）。
-- **自動生成のファイル**（`data/news.json`・`data/school_news.json`・`data/official_pages/`・`data/pubcom.json`（パブリックコメント、2026-12-02）・`data/i18n/pages/`・`data/search/`・`events/`・`qa/`・`feed.xml`・`calendar.*.ics`・`qr/`・`llms.txt`・`llms-full.txt`・各ページの `SEO:BEGIN〜END` など）。手で直さず、生成スクリプトを回します。
+- **自動生成のファイル**（`data/news.json`・`data/school_news.json`・`data/official_pages/`・`data/pubcom.json`（パブリックコメント、2026-12-02）・`data/i18n/pages/`・`data/search/`・`events/`・`qa/`・`pubcom/`・`data/pubcom_summary/`（要約は AI が書き、機械検査と監査を通ったもの。誤りに気づいたら JSON を直して `build_pubcom_pages.py` と `check_pubcom_summary.py`）・`feed.xml`・`calendar.*.ics`・`qr/`・`llms.txt`・`llms-full.txt`・各ページの `SEO:BEGIN〜END` など）。手で直さず、生成スクリプトを回します。
 - **外部リンク**は許可されたものだけ（`CLAUDE.md` の表と `auto_gates.py`）。市の個別記事や PDF へ直接リンクしません。
 - 非公式の旨の表示（ページ上部の帯・`rev_stance` など）。
 
@@ -67,7 +69,7 @@ python3 .github/scripts/auto_gates.py            # 全体の検査（「許可�
 
 | 名前 | 何に使うか | 無いとき |
 |---|---|---|
-| `CLAUDE_CODE_OAUTH_TOKEN` | 自動更新・見出しの翻訳・新機能アイデアの AI | AI の手順だけ黙って飛ばされます（検知 Issue は立つ）。**切れたら作り直す** |
+| `CLAUDE_CODE_OAUTH_TOKEN` | 自動更新・見出しの翻訳・新機能アイデア・パブコメの要約の AI | AI の手順だけ黙って飛ばされます（検知 Issue は立つ）。**切れたら作り直す** |
 | `SMTP_HOST` / `SMTP_USER` / `SMTP_PASS`（任意 `SMTP_PORT` / `MAIL_TO` / `MAIL_FROM`） | アイデアと利用状況のメール | Issue で届きます |
 | `GOATCOUNTER_TOKEN` | 利用状況の報告の閲覧数 | 閲覧数を省いて報告します |
 | 変数 `AUTO_MERGE` | `false` で自動マージを止める | 未設定＝マージする |

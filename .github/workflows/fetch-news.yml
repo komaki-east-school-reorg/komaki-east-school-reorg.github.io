@@ -69,7 +69,7 @@ jobs:
         run: |
           pip install --quiet --disable-pip-version-check 'pdfminer.six==20260107'
           set +e
-          python3 .github/scripts/fetch_pdf_docs.py --skip=kasugai
+          python3 .github/scripts/fetch_pdf_docs.py --skip=kasugai --skip=pubcom_cases
           code=$?
           set -e
           if [ "$code" -eq 1 ]; then
