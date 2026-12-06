@@ -4037,6 +4037,24 @@ html:lang(ja) .sn-gist { display: none; }
 @media (forced-colors: active) { .pc-state { border: 1px solid CanvasText; } .pc-state--open { outline: 2px solid Highlight; } }
 /* 募集中の案件から、パブコメジェネレータ（pubcom.html）へ */
 .pc-write { display: inline-block; margin-top: .35rem; font-size: .84rem; font-weight: 700; color: var(--primary); }
+/* 要約ページ（pubcom/<ID>.html）へのリンクは目立つ塗りのボタン（2026-12-06 ユーザー指示「要約へのリンクが目立つように」）。
+   議会ページの一覧（.pc-summary）とパブコメジェネレータの案件カード（.pcg-case-summary）で同じ見た目。
+   📄 は ::before（読み上げ・原文併記に混ぜない）。強制カラーでも枠線でボタンとわかる。 */
+.pc-summary, .pcg-case-summary {
+  display: inline-flex; align-items: center; gap: .4rem;
+  background: var(--primary); color: #fff; border: 2px solid var(--primary);
+  border-radius: 999px; padding: .5rem 1.05rem; font-size: .92rem; font-weight: 700; line-height: 1.4;
+  text-decoration: none; box-shadow: 0 2px 0 var(--primary-dark);
+}
+.pc-summary::before, .pcg-case-summary::before { content: "📄"; font-size: 1.05em; }
+.pc-summary:hover, .pc-summary:focus-visible, .pcg-case-summary:hover, .pcg-case-summary:focus-visible {
+  background: var(--primary-dark); border-color: var(--primary-dark); color: #fff; text-decoration: none;
+}
+.pc-summary { margin: .55rem 0 .15rem; margin-inline-end: .9rem; }
+.pc-summary + .pc-write { margin-inline-start: 0; }
+.pcg-case-meta .pcg-case-summary { flex-basis: 100%; max-width: max-content; margin-top: .35rem; }
+@media (max-width: 600px) { .pc-summary, .pcg-case-summary { width: 100%; justify-content: center; } .pcg-case-meta .pcg-case-summary { max-width: none; } }
+@media (forced-colors: active) { .pc-summary, .pcg-case-summary { border: 2px solid ButtonText; } }
 
 /* ===== パブコメジェネレータ（pubcom.html・js/pubcom.js。2026-12-05 ユーザー指示）=====
    番号つきの5つの段（案件 → あなたについて → 箇所 → それぞれの意見 → できあがり）。
@@ -4079,6 +4097,8 @@ html:lang(ja) .sn-gist { display: none; }
 .pcg-how { font-weight: 700; margin-bottom: .3rem; }
 .pcg-case-link { font-weight: 700; color: var(--primary); }
 .pcg-case-link--card { font-weight: 400; font-size: .82rem; }
+.pcg-case-link.pcg-case-summary { color: #fff; font-weight: 700; font-size: .9rem; }
+.pcg-case-link.pcg-case-summary:hover, .pcg-case-link.pcg-case-summary:focus-visible { color: #fff; }
 .pcg-read { background: var(--primary-light); border-inline-start: 4px solid var(--primary); border-radius: var(--radius-sm); padding: .7rem .9rem; margin-bottom: 1rem; font-size: .9rem; line-height: 1.7; }
 .pcg-read p { margin-bottom: .3rem; }
 .pcg-ai { margin: 1rem 0 .4rem; border: 1px solid var(--border); border-radius: var(--radius-sm); padding: .6rem .9rem; background: #fff; }

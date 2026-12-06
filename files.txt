@@ -192,3 +192,4 @@ data/official_pages/pubcom_cases/  意見募集の案件の添付PDF（計画案
 .github/workflows/pubcom-summary.yml 要約のない一覧の案件を1件選び、AI の起案（ja・en）→訳（10言語）→機械検査→監査AI→自動マージで要約ページを作る。失敗は Issue 📝
 .github/scripts/build_pubcom_pages.py 要約ページ・sitemap の PUBCOM ブロック・要約の索引・更新履歴の1行を作る。--check（auto_gates.py check 32）、--pending（次に作る案件のID）
 .github/scripts/check_pubcom_summary.py 要約の JSON を決定的に検査（形・引用の実在・数字・表記・あおり語）。auto_gates.py check 32
+.github/scripts/pubcom_summary_take.py pubcom-summary.yml の AI の工程のあとに、作業範囲を確かめて要約を data/pubcom_summary/<ID>.json に写す（検査に落ちたときの手直しAIのあとにも使う）
