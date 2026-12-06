@@ -1,0 +1,1485 @@
+{
+  "id": "53093",
+  "made": "2026-12-06",
+  "sources": [
+    "data/official_pages/pubcom_cases/53093-kyouikutaikoukyouikusinkoukihonkeikaku.txt"
+  ],
+  "lang": {
+    "ja": {
+      "lead": "小牧市の教育の大もとの考え方（教育大綱）と、令和9年度から10年間に進める教育の取り組み（教育振興基本計画）をまとめた案です。",
+      "summary": [
+        "前の教育大綱と計画をつくってから10年がたち、前の計画の期間が令和8年度で終わるため、次の10年の教育の進む方向を決める案です。",
+        "「郷土の歴史をもとに、愛と夢と生きる力を育てる」ことを基本の考えとし、7つの基本目標と26の施策を置いています。",
+        "学校での学びだけでなく、不登校や外国にルーツを持つ子どもへの支援、学校の建物、通学の安全、生涯学習、スポーツ、文化財までを含みます。",
+        "計画の期間は令和9年度から令和18年度までの10年間で、令和13年度をめどに中間見直しをするとしています。",
+        "意見の募集は2026年11月27日から12月28日までです。"
+      ],
+      "points": [
+        {
+          "h": "7つの基本目標と26の施策",
+          "body": "学び、一人ひとりに合った教育、安全な教育環境、心の育ち、生涯学習、スポーツ、郷土の歴史・文化の7つを基本目標にしています。それぞれの施策に、いまの状況と課題、具体的な取り組み、担当課を書いています。",
+          "where": "第1部 第1章 2 基本目標／第2部 第2章"
+        },
+        {
+          "h": "学校再編の進め方",
+          "body": "篠岡地区では令和9年4月に小学校5校・中学校3校を小学校2校・中学校2校にする第1期の再編を決めたと書いています。第2期は子どもの数の減り方や建物の古さを見ながら検討し、具体的に進める段階で改めて地域住民と話し合うとしています。北里地区・巾下地区でも再編の話し合いを進めるとしています。",
+          "where": "第2部 第2章 施策3"
+        },
+        {
+          "h": "小中一貫教育の検討",
+          "body": "学校再編で校舎を建て替えるときは、学校の施設整備の基本構想・基本計画をつくる中で、小中一貫教育の導入も含めて検討するとしています。保育園・幼稚園と小学校のつながりを強めることも挙げています。",
+          "where": "第2部 第2章 施策4"
+        },
+        {
+          "h": "通学路とスクールバス",
+          "body": "通学路の合同点検、看板や標識、色の塗装で登下校の安全を守るとしています。再編で遠くから通う子のためのスクールバスは安全を最優先にし、見守りのボランティアが減っていることも課題に挙げています。",
+          "where": "第2部 第2章 施策3・施策13"
+        },
+        {
+          "h": "不登校・特別支援・外国ルーツの子への支援",
+          "body": "一人ひとりの事情に合わせた教育を2つめの基本目標にしています。不登校の子への支援、特別支援教育、日本語の指導が必要な子への教育、経済的に苦しい家庭への就学援助などを並べています。",
+          "where": "第2部 第2章 基本目標2（施策6〜9）"
+        },
+        {
+          "h": "給食費の無償化を続ける",
+          "body": "令和8年4月から小学校の給食費を完全に無償にしていると書いています。第3子以降などを対象にした市独自の給食費の無償化も、引き続き行うとしています。",
+          "where": "第2部 第2章 施策9"
+        },
+        {
+          "h": "古くなった学校の建物",
+          "body": "学校の建物は築30年以上が全体の約80％をしめるとしています。子どもの数の減少に合わせて学校施設の総量を適正にすること、長寿命化計画を10年ごとに更新し5年ごとに見直すことを挙げています。",
+          "where": "第2部 第2章 施策12"
+        }
+      ],
+      "rel": {
+        "east": {
+          "facts": [
+            {
+              "text": "篠岡地区は子どもの数の減少がとくに大きい地区として、令和8年2月に再編計画をつくり、令和9年4月に第1期の再編をすることになったと書いています。",
+              "where": "第2部 第2章 施策3 現状・課題",
+              "quote": "篠岡地区について令和８年２月に再編計画を策定し"
+            },
+            {
+              "text": "これまでの取り組みとして、篠岡地区で「学校を考える会」を立ち上げ、地域の人と話し合ったうえで再編計画をつくったと振り返っています。",
+              "where": "資料編 1 これまでの取組状況",
+              "quote": "篠岡地区において、「学校を考える会」を立ち上げ"
+            },
+            {
+              "text": "第2期の再編は、具体的に進める段階で改めて地域住民と話し合うとしています。",
+              "where": "第2部 第2章 施策3・施策12 具体的な取組",
+              "quote": "第２期の学校再編を具体的に進めていく段階で改めて地域住民との協議を行います"
+            },
+            {
+              "text": "学校地域コーディネーターは、再編のあとも学校・家庭・地域がつながるよう、学校と調整して人数を決めて派遣するとしています。",
+              "where": "第2部 第2章 施策5 具体的な取組",
+              "quote": "学校再編後も学校・家庭・地域の連携"
+            }
+          ],
+          "view": [
+            "桃花台ニュータウンや東部市民センターなど、東部地域そのものの名前は本文に見当たりません。東部では学校の話し合いが地域の話し合いの場にもなってきたため、第2期の協議がいつ、どんな形で開かれるかが論点になりえます。",
+            "学校区が広がると、地域の見守りやコーディネーターの役割も変わると読めます。再編後の地域と学校のつながり方を、地域の側からも考える材料になります。"
+          ]
+        },
+        "edu": {
+          "facts": [
+            {
+              "text": "第2期の再編は、これからの子どもの数の減り方や学校の建物の古さを見ながら検討するとしています。",
+              "where": "第2部 第2章 施策3 現状・課題",
+              "quote": "第２期再編計画を検討することとしています"
+            },
+            {
+              "text": "再編で校舎を建て替えるときは、小中一貫教育の導入も含めて具体的に検討するとしています。",
+              "where": "第2部 第2章 施策4 具体的な取組",
+              "quote": "小中一貫教育の導入も含めた"
+            },
+            {
+              "text": "指標の一つに「地区別の学校再編計画の策定数」を置き、令和7年度の基準値を1地区としています。",
+              "where": "第3章 2（2）指標一覧",
+              "quote": "地区別の学校再編計画の策定数"
+            },
+            {
+              "text": "子どもの数が減ると、子ども同士が関わり合って学ぶ機会や活動の幅がせまくなることを心配しています。",
+              "where": "第2部 第2章 施策3 現状・課題",
+              "quote": "学ぶ機会や活動の幅が狭まるなど大きな影響を与えることが懸念されます"
+            }
+          ],
+          "view": [
+            "第2期を検討するかどうかは子どもの数の動きを見て決まる書き方なので、篠岡地区の子どもの数がこれからどうなるかが、第2期の検討に直接かかわると読めます。",
+            "再編についての指標は計画を何地区でつくったかの数で、再編後の学びの様子を測るものではありません。再編した学校の教育の質をどう確かめるかが論点になりえます。",
+            "小中一貫教育の検討は「建て替えるとき」と結びつけて書かれているため、篠岡地区で検討される時期は第2期の進め方とも関わると読めます。"
+          ]
+        },
+        "kids": {
+          "facts": [
+            {
+              "text": "令和8年4月から、国・県の交付金を使い、足りない分を市が負担して、小学校の給食費を完全に無償にしていると書いています。",
+              "where": "第2部 第2章 施策9 現状・課題",
+              "quote": "小学校の学校給食費について、国・県の交付金を活用する"
+            },
+            {
+              "text": "子どもが多い世帯の負担を軽くするため、市独自の給食費の無償化を続けるとしています。",
+              "where": "第2部 第2章 施策9 具体的な取組",
+              "quote": "本市独自の学校給食費無償化を引き続き実施"
+            },
+            {
+              "text": "指標に「安心して子育てができるまちだと思う保護者の割合」を置き、令和7年度の基準値を85.0％としています。",
+              "where": "第3章 2（2）指標一覧",
+              "quote": "安心して子育てができるまちだと思う保護者の割合"
+            },
+            {
+              "text": "子どもの数の減少に合わせて、学校施設の総量を適正にする必要があるとしています。",
+              "where": "第2部 第2章 施策3・施策12 現状・課題",
+              "quote": "施設の総量の適正化を図る必要があります"
+            }
+          ],
+          "view": [
+            "この案は子どもの数が減ることを前提に学校の数を合わせる書き方で、子どもや子育て世代を増やすための目標は本文に見当たりません。",
+            "給食費の無償化など子育ての負担を軽くする取り組みは、子育て世代が住む場所を選ぶときの材料の一つになりうると読めます。東部の学校や地域の良さをどう伝えるかと合わせて考える余地があります。"
+          ]
+        }
+      }
+    },
+    "en": {
+      "lead": "This draft sets out Komaki City's basic ideas for education (the Education Charter) and the education measures it will carry out over the 10 years from fiscal 2027 (the Basic Plan for Promoting Education).",
+      "summary": [
+        "Ten years have passed since the first charter and plan were made, and the current plan ends in fiscal 2026, so this draft sets the direction of education for the next 10 years.",
+        "Its basic idea is to nurture love, dreams and the strength to live, grounded in local history, and it sets 7 basic goals and 26 measures.",
+        "It covers not only learning at school but also support for children who do not attend school or have roots abroad, school buildings, safe commuting, lifelong learning, sports and cultural assets.",
+        "The plan runs for 10 years, from fiscal 2027 to fiscal 2036, with a midterm review planned around fiscal 2031.",
+        "Comments are accepted from November 27 to December 28, 2026."
+      ],
+      "points": [
+        {
+          "h": "7 basic goals and 26 measures",
+          "body": "The 7 basic goals are learning, education suited to each child, a safe learning environment, emotional growth, lifelong learning, sports, and local history and culture. Each measure lists the current situation and issues, specific actions and the department in charge.",
+          "where": "Part 1, Ch. 1, 2 Basic goals / Part 2, Ch. 2"
+        },
+        {
+          "h": "How school reorganization will proceed",
+          "body": "It states that Shinooka will reorganize 5 elementary and 3 junior high schools into 2 and 2 in April 2027 as phase 1. Phase 2 will be considered while watching the decline in children and the aging of buildings, with new talks with local residents when it moves forward. Talks will also proceed in Kitazato and Habashita.",
+          "where": "Part 2, Ch. 2, Measure 3"
+        },
+        {
+          "h": "Considering combined elementary–junior high education",
+          "body": "When school buildings are rebuilt due to reorganization, the city will consider introducing combined elementary–junior high education while drawing up the facility plans. It also aims to strengthen links between preschools and elementary schools.",
+          "where": "Part 2, Ch. 2, Measure 4"
+        },
+        {
+          "h": "School routes and school buses",
+          "body": "Safety on the way to and from school will be kept through joint inspections, signs and colored road markings. School buses for children who must travel farther after reorganization will put safety first, and the decline in volunteer patrols is noted as an issue.",
+          "where": "Part 2, Ch. 2, Measures 3 and 13"
+        },
+        {
+          "h": "Support for school refusal, special needs and children with roots abroad",
+          "body": "Education suited to each child's situation is the second basic goal. It lists support for children who do not attend school, special needs education, education for children who need Japanese instruction, and school-cost aid for families with financial difficulties.",
+          "where": "Part 2, Ch. 2, Basic goal 2 (Measures 6–9)"
+        },
+        {
+          "h": "Free school lunches continue",
+          "body": "It states that elementary school lunches have been fully free since April 2026. The city's own free-lunch program, for third and later children and others, will also continue.",
+          "where": "Part 2, Ch. 2, Measure 9"
+        },
+        {
+          "h": "Aging school buildings",
+          "body": "About 80% of school buildings are 30 or more years old. The plan aims to right-size the total amount of school facilities in line with the decline in children, and to update the facility life-extension plan every 10 years with a review every 5 years.",
+          "where": "Part 2, Ch. 2, Measure 12"
+        }
+      ],
+      "rel": {
+        "east": {
+          "facts": [
+            {
+              "text": "It states that Shinooka, where the number of children has fallen especially sharply, made a reorganization plan in February 2026, with phase 1 of the reorganization in April 2027.",
+              "where": "Part 2, Ch. 2, Measure 3, current situation"
+            },
+            {
+              "text": "Looking back, it notes that the \"Think About Schools\" meetings were set up in Shinooka and the plan was made after talks with local people.",
+              "where": "Appendix 1, progress so far"
+            },
+            {
+              "text": "Phase 2 of the reorganization will involve new talks with local residents when it moves to a concrete stage.",
+              "where": "Part 2, Ch. 2, Measures 3 and 12, specific actions"
+            },
+            {
+              "text": "School–community coordinators will continue to be sent, in numbers set with the schools, so that schools, families and the community stay connected after reorganization.",
+              "where": "Part 2, Ch. 2, Measure 5, specific actions"
+            }
+          ],
+          "view": [
+            "The names of the eastern area itself, such as Tokadai New Town or the East Community Center, do not appear in the text. Since school talks in the east have also served as a place for community discussion, when and how phase 2 talks are held could become a point of discussion.",
+            "As school districts grow, the roles of community watch volunteers and coordinators may also change. This can be material for thinking, from the community side, about how schools and the community stay connected after reorganization."
+          ]
+        },
+        "edu": {
+          "facts": [
+            {
+              "text": "Phase 2 will be considered while watching the future decline in children and the aging of school buildings.",
+              "where": "Part 2, Ch. 2, Measure 3, current situation"
+            },
+            {
+              "text": "When buildings are rebuilt due to reorganization, introducing combined elementary–junior high education will be considered in concrete terms.",
+              "where": "Part 2, Ch. 2, Measure 4, specific actions"
+            },
+            {
+              "text": "One indicator is \"the number of district school reorganization plans made,\" with a fiscal 2025 baseline of 1 district.",
+              "where": "Ch. 3, 2 (2) Indicator list"
+            },
+            {
+              "text": "It is concerned that fewer children will narrow the chances for children to learn from each other and the range of activities.",
+              "where": "Part 2, Ch. 2, Measure 3, current situation"
+            }
+          ],
+          "view": [
+            "Because whether phase 2 is considered depends on trends in the number of children, how the number of children in Shinooka changes can be read as directly tied to phase 2.",
+            "The reorganization indicator counts how many districts have plans, not how learning goes after reorganization. How to check the quality of education at reorganized schools could become a point of discussion.",
+            "Since combined elementary–junior high education is linked to rebuilding, when it is considered in Shinooka can be read as related to how phase 2 proceeds."
+          ]
+        },
+        "kids": {
+          "facts": [
+            {
+              "text": "It states that since April 2026, elementary school lunches have been fully free, using national and prefectural grants with the city covering the rest.",
+              "where": "Part 2, Ch. 2, Measure 9, current situation"
+            },
+            {
+              "text": "The city's own free school lunch program will continue, to ease the burden on families with several children.",
+              "where": "Part 2, Ch. 2, Measure 9, specific actions"
+            },
+            {
+              "text": "One indicator is \"the share of parents who feel the city is a place where they can raise children with peace of mind,\" with a fiscal 2025 baseline of 85.0%.",
+              "where": "Ch. 3, 2 (2) Indicator list"
+            },
+            {
+              "text": "It says the total amount of school facilities needs to be right-sized in line with the decline in children.",
+              "where": "Part 2, Ch. 2, Measures 3 and 12, current situation"
+            }
+          ],
+          "view": [
+            "This draft assumes fewer children and adjusts the number of schools to match; no goal for increasing children or child-raising households appears in the text.",
+            "Measures that ease the cost of raising children, such as free school lunches, can be read as one factor when child-raising households choose where to live. There is room to consider this together with how to convey the strengths of schools and communities in the east."
+          ]
+        }
+      }
+    },
+    "pt": {
+      "lead": "Este é um rascunho que reúne as ideias básicas da Cidade de Komaki para a educação (a Carta da Educação) e as ações educacionais a serem realizadas nos 10 anos a partir do ano fiscal de 2027 (o Plano Básico de Promoção da Educação).",
+      "summary": [
+        "Já se passaram dez anos desde que a carta e o plano anteriores foram feitos e o plano atual termina no ano fiscal de 2026, por isso este rascunho define a direção da educação para os próximos 10 anos.",
+        "A ideia básica é cultivar amor, sonhos e força para viver a partir da história local, com 7 metas básicas e 26 medidas.",
+        "Abrange não só o aprendizado na escola, mas também o apoio a crianças que não frequentam a escola ou têm raízes no exterior, os prédios escolares, a segurança no trajeto, a aprendizagem ao longo da vida, o esporte e o patrimônio cultural.",
+        "O plano dura 10 anos, do ano fiscal de 2027 ao de 2036, com uma revisão intermediária prevista para cerca do ano fiscal de 2031.",
+        "Os comentários são aceitos de 27 de novembro a 28 de dezembro de 2026."
+      ],
+      "points": [
+        {
+          "h": "7 metas básicas e 26 medidas",
+          "body": "As 7 metas básicas são aprendizagem, educação adequada a cada criança, ambiente escolar seguro, desenvolvimento emocional, aprendizagem ao longo da vida, esporte, e história e cultura locais. Cada medida traz a situação atual e os desafios, as ações concretas e o setor responsável.",
+          "where": "Parte 1, Cap. 1, 2 Metas básicas / Parte 2, Cap. 2"
+        },
+        {
+          "h": "Como será a reorganização das escolas",
+          "body": "O texto diz que Shinooka decidiu reorganizar, em abril de 2027, 5 escolas primárias e 3 escolas secundárias em 2 e 2, como primeira fase. A segunda fase será estudada observando a queda no número de crianças e o envelhecimento dos prédios, com nova conversa com os moradores quando for avançar. As conversas também seguirão em Kitazato e Habashita.",
+          "where": "Parte 2, Cap. 2, Medida 3"
+        },
+        {
+          "h": "Estudo do ensino integrado fundamental–médio",
+          "body": "Quando os prédios forem reconstruídos por causa da reorganização, a cidade vai estudar a adoção do ensino integrado entre a escola primária e a secundária ao elaborar os planos das instalações. Também cita o reforço da ligação entre creches/pré-escolas e escolas primárias.",
+          "where": "Parte 2, Cap. 2, Medida 4"
+        },
+        {
+          "h": "Trajetos escolares e ônibus escolar",
+          "body": "A segurança no caminho de ida e volta será mantida com vistorias conjuntas, placas e sinalização e pintura colorida. O ônibus escolar para crianças que virão de mais longe após a reorganização terá a segurança em primeiro lugar, e a diminuição dos voluntários que acompanham as crianças é citada como desafio.",
+          "where": "Parte 2, Cap. 2, Medidas 3 e 13"
+        },
+        {
+          "h": "Apoio a crianças que não frequentam a escola, com necessidades especiais ou raízes no exterior",
+          "body": "A educação adequada à situação de cada criança é a segunda meta básica. Lista apoio a crianças que não frequentam a escola, educação especial, educação para crianças que precisam de aulas de japonês e auxílio escolar a famílias com dificuldades financeiras.",
+          "where": "Parte 2, Cap. 2, Meta básica 2 (Medidas 6–9)"
+        },
+        {
+          "h": "Merenda escolar gratuita continua",
+          "body": "O texto diz que, desde abril de 2026, a merenda das escolas primárias é totalmente gratuita. O programa próprio da cidade de merenda gratuita, voltado ao terceiro filho em diante e a outros casos, também continuará.",
+          "where": "Parte 2, Cap. 2, Medida 9"
+        },
+        {
+          "h": "Prédios escolares envelhecendo",
+          "body": "Cerca de 80% dos prédios escolares têm 30 anos ou mais. O plano cita ajustar o total das instalações escolares à queda no número de crianças e atualizar o plano de extensão da vida útil a cada 10 anos, com revisão a cada 5 anos.",
+          "where": "Parte 2, Cap. 2, Medida 12"
+        }
+      ],
+      "rel": {
+        "east": {
+          "facts": [
+            {
+              "text": "O texto diz que Shinooka, onde o número de crianças caiu de forma especialmente forte, fez um plano de reorganização em fevereiro de 2026, com a primeira fase em abril de 2027.",
+              "where": "Parte 2, Cap. 2, Medida 3, situação atual"
+            },
+            {
+              "text": "Ao relembrar o caminho percorrido, cita que as reuniões «Pensando as Escolas» foram criadas em Shinooka e que o plano foi feito depois de conversas com as pessoas da região.",
+              "where": "Anexo 1, andamento até agora"
+            },
+            {
+              "text": "A segunda fase da reorganização terá nova conversa com os moradores quando chegar a uma etapa concreta.",
+              "where": "Parte 2, Cap. 2, Medidas 3 e 12, ações concretas"
+            },
+            {
+              "text": "Os coordenadores escola–comunidade continuarão sendo enviados, em número definido com as escolas, para que escolas, famílias e comunidade sigam conectadas após a reorganização.",
+              "where": "Parte 2, Cap. 2, Medida 5, ações concretas"
+            }
+          ],
+          "view": [
+            "Os nomes da própria região leste, como o Tokadai New Town ou o Centro Comunitário do Leste, não aparecem no texto. Como as conversas sobre as escolas no leste também serviram de espaço de diálogo da comunidade, quando e de que forma as conversas da segunda fase serão realizadas pode virar um ponto de debate.",
+            "Com a ampliação dos distritos escolares, o papel da vigilância comunitária e dos coordenadores também pode mudar. Isso pode ser material para pensar, do lado da comunidade, como escolas e comunidade ficarão conectadas após a reorganização."
+          ]
+        },
+        "edu": {
+          "facts": [
+            {
+              "text": "A segunda fase será estudada observando a futura queda no número de crianças e o envelhecimento dos prédios escolares.",
+              "where": "Parte 2, Cap. 2, Medida 3, situação atual"
+            },
+            {
+              "text": "Quando os prédios forem reconstruídos por causa da reorganização, a adoção do ensino integrado fundamental–médio será estudada de forma concreta.",
+              "where": "Parte 2, Cap. 2, Medida 4, ações concretas"
+            },
+            {
+              "text": "Um dos indicadores é «o número de planos de reorganização escolar por distrito», com valor de referência de 1 distrito no ano fiscal de 2025.",
+              "where": "Cap. 3, 2 (2) Lista de indicadores"
+            },
+            {
+              "text": "Há preocupação de que menos crianças reduzam as oportunidades de aprender umas com as outras e a variedade das atividades.",
+              "where": "Parte 2, Cap. 2, Medida 3, situação atual"
+            }
+          ],
+          "view": [
+            "Como o estudo da segunda fase depende da evolução do número de crianças, o que acontecer com esse número em Shinooka pode ser lido como ligado diretamente à segunda fase.",
+            "O indicador de reorganização conta em quantos distritos há planos, e não como é o aprendizado depois da reorganização. Como verificar a qualidade da educação nas escolas reorganizadas pode virar um ponto de debate.",
+            "Como o ensino integrado fundamental–médio está ligado à reconstrução, o momento em que será estudado em Shinooka pode ser lido como relacionado ao andamento da segunda fase."
+          ]
+        },
+        "kids": {
+          "facts": [
+            {
+              "text": "O texto diz que, desde abril de 2026, a merenda das escolas primárias é totalmente gratuita, com recursos do governo nacional e da província e a cidade cobrindo o restante.",
+              "where": "Parte 2, Cap. 2, Medida 9, situação atual"
+            },
+            {
+              "text": "O programa próprio da cidade de merenda gratuita continuará, para aliviar o peso sobre famílias com muitos filhos.",
+              "where": "Parte 2, Cap. 2, Medida 9, ações concretas"
+            },
+            {
+              "text": "Um dos indicadores é «a porcentagem de pais que acham a cidade um lugar onde se pode criar filhos com tranquilidade», com valor de referência de 85,0% no ano fiscal de 2025.",
+              "where": "Cap. 3, 2 (2) Lista de indicadores"
+            },
+            {
+              "text": "Diz que é preciso ajustar o total das instalações escolares à queda no número de crianças.",
+              "where": "Parte 2, Cap. 2, Medidas 3 e 12, situação atual"
+            }
+          ],
+          "view": [
+            "Este rascunho parte da ideia de que haverá menos crianças e ajusta o número de escolas a isso; não aparece no texto nenhuma meta para aumentar as crianças ou as famílias com filhos.",
+            "Medidas que reduzem o custo de criar filhos, como a merenda gratuita, podem ser lidas como um fator na escolha de onde morar das famílias com filhos. Há espaço para pensar nisso junto com a forma de transmitir as qualidades das escolas e da comunidade do leste."
+          ]
+        }
+      }
+    },
+    "vi": {
+      "lead": "Đây là bản dự thảo tổng hợp những ý tưởng cơ bản về giáo dục của Thành phố Komaki (Hiến chương Giáo dục) và các hoạt động giáo dục sẽ thực hiện trong 10 năm kể từ năm tài khóa 2027 (Kế hoạch cơ bản thúc đẩy giáo dục).",
+      "summary": [
+        "Đã mười năm kể từ khi xây dựng hiến chương và kế hoạch trước, và kế hoạch hiện nay kết thúc vào năm tài khóa 2026, nên dự thảo này định hướng cho giáo dục trong 10 năm tới.",
+        "Ý tưởng cơ bản là nuôi dưỡng tình yêu, ước mơ và sức sống dựa trên lịch sử địa phương, với 7 mục tiêu cơ bản và 26 biện pháp.",
+        "Dự thảo không chỉ nói về việc học ở trường mà còn gồm hỗ trợ trẻ không đến trường hoặc có gốc gác nước ngoài, nhà trường, an toàn khi đi học, học tập suốt đời, thể thao và di sản văn hóa.",
+        "Kế hoạch kéo dài 10 năm, từ năm tài khóa 2027 đến năm tài khóa 2036, dự kiến xem xét lại giữa kỳ vào khoảng năm tài khóa 2031.",
+        "Ý kiến được tiếp nhận từ ngày 27 tháng 11 đến ngày 28 tháng 12 năm 2026."
+      ],
+      "points": [
+        {
+          "h": "7 mục tiêu cơ bản và 26 biện pháp",
+          "body": "7 mục tiêu cơ bản là học tập, giáo dục phù hợp với từng trẻ, môi trường học an toàn, sự phát triển về tinh thần, học tập suốt đời, thể thao, và lịch sử – văn hóa địa phương. Mỗi biện pháp nêu hiện trạng và vấn đề, hành động cụ thể và bộ phận phụ trách.",
+          "where": "Phần 1, Chương 1, 2 Mục tiêu cơ bản / Phần 2, Chương 2"
+        },
+        {
+          "h": "Cách tiến hành tái cơ cấu trường học",
+          "body": "Văn bản nêu rằng Shinooka đã quyết định giai đoạn 1 là tái cơ cấu 5 trường tiểu học và 3 trường trung học cơ sở thành 2 và 2 vào tháng 4 năm 2027. Giai đoạn 2 sẽ được xem xét dựa trên mức giảm số trẻ và độ cũ của các tòa nhà, và sẽ trao đổi lại với người dân địa phương khi tiến hành cụ thể. Các cuộc trao đổi cũng sẽ được tiếp tục ở Kitazato và Habashita.",
+          "where": "Phần 2, Chương 2, Biện pháp 3"
+        },
+        {
+          "h": "Xem xét giáo dục liên thông tiểu học – trung học cơ sở",
+          "body": "Khi xây lại trường do tái cơ cấu, thành phố sẽ xem xét việc đưa vào giáo dục liên thông tiểu học – trung học cơ sở trong lúc lập kế hoạch cơ sở vật chất. Văn bản cũng nêu việc tăng cường mối liên kết giữa nhà trẻ, trường mẫu giáo và trường tiểu học.",
+          "where": "Phần 2, Chương 2, Biện pháp 4"
+        },
+        {
+          "h": "Đường đến trường và xe buýt trường học",
+          "body": "An toàn khi đi và về từ trường sẽ được giữ bằng việc kiểm tra chung, biển báo và sơn màu trên đường. Xe buýt trường học cho trẻ phải đi xa hơn sau tái cơ cấu sẽ đặt an toàn lên hàng đầu, và việc số tình nguyện viên trông giữ giảm đi được nêu là một vấn đề.",
+          "where": "Phần 2, Chương 2, Biện pháp 3 và 13"
+        },
+        {
+          "h": "Hỗ trợ trẻ không đến trường, trẻ cần giáo dục đặc biệt và trẻ có gốc gác nước ngoài",
+          "body": "Giáo dục phù hợp với hoàn cảnh từng trẻ là mục tiêu cơ bản thứ hai. Văn bản liệt kê hỗ trợ trẻ không đến trường, giáo dục đặc biệt, giáo dục cho trẻ cần học tiếng Nhật và trợ cấp đi học cho gia đình khó khăn về kinh tế.",
+          "where": "Phần 2, Chương 2, Mục tiêu cơ bản 2 (Biện pháp 6–9)"
+        },
+        {
+          "h": "Tiếp tục miễn phí bữa ăn học đường",
+          "body": "Văn bản nêu rằng từ tháng 4 năm 2026, bữa ăn ở trường tiểu học được miễn phí hoàn toàn. Chương trình miễn phí bữa ăn riêng của thành phố, dành cho con thứ ba trở đi và một số đối tượng khác, cũng sẽ tiếp tục.",
+          "where": "Phần 2, Chương 2, Biện pháp 9"
+        },
+        {
+          "h": "Các tòa nhà trường học đã cũ",
+          "body": "Khoảng 80% tòa nhà trường học đã có tuổi từ 30 năm trở lên. Kế hoạch nêu việc điều chỉnh tổng quy mô cơ sở vật chất trường học cho phù hợp với số trẻ giảm, cập nhật kế hoạch kéo dài tuổi thọ công trình 10 năm một lần và xem xét lại 5 năm một lần.",
+          "where": "Phần 2, Chương 2, Biện pháp 12"
+        }
+      ],
+      "rel": {
+        "east": {
+          "facts": [
+            {
+              "text": "Văn bản nêu rằng Shinooka, nơi số trẻ giảm đặc biệt mạnh, đã lập kế hoạch tái cơ cấu vào tháng 2 năm 2026, với giai đoạn 1 vào tháng 4 năm 2027.",
+              "where": "Phần 2, Chương 2, Biện pháp 3, hiện trạng"
+            },
+            {
+              "text": "Nhìn lại quá trình, văn bản nêu rằng các buổi họp «Cùng nghĩ về trường học» đã được lập ra ở Shinooka và kế hoạch được làm sau khi trao đổi với người dân địa phương.",
+              "where": "Phụ lục 1, tiến trình đến nay"
+            },
+            {
+              "text": "Giai đoạn 2 của tái cơ cấu sẽ trao đổi lại với người dân địa phương khi bước vào giai đoạn cụ thể.",
+              "where": "Phần 2, Chương 2, Biện pháp 3 và 12, hành động cụ thể"
+            },
+            {
+              "text": "Điều phối viên trường học – địa phương sẽ tiếp tục được cử đến, với số lượng định ra cùng nhà trường, để nhà trường, gia đình và cộng đồng vẫn gắn kết sau tái cơ cấu.",
+              "where": "Phần 2, Chương 2, Biện pháp 5, hành động cụ thể"
+            }
+          ],
+          "view": [
+            "Tên của khu vực phía đông, như Khu đô thị mới Tokadai hay Trung tâm Cộng đồng phía Đông, không xuất hiện trong văn bản. Vì các cuộc bàn về trường học ở phía đông cũng là nơi cộng đồng thảo luận, việc khi nào và theo hình thức nào các cuộc trao đổi giai đoạn 2 được tổ chức có thể trở thành một điểm bàn luận.",
+            "Khi khu vực trường học rộng ra, vai trò của việc trông giữ trẻ trong cộng đồng và của điều phối viên cũng có thể thay đổi. Đây có thể là chất liệu để suy nghĩ, từ phía cộng đồng, về cách trường học và cộng đồng gắn kết sau tái cơ cấu."
+          ]
+        },
+        "edu": {
+          "facts": [
+            {
+              "text": "Giai đoạn 2 sẽ được xem xét dựa trên mức giảm số trẻ trong tương lai và độ cũ của các tòa nhà trường học.",
+              "where": "Phần 2, Chương 2, Biện pháp 3, hiện trạng"
+            },
+            {
+              "text": "Khi xây lại trường do tái cơ cấu, việc đưa vào giáo dục liên thông tiểu học – trung học cơ sở sẽ được xem xét cụ thể.",
+              "where": "Phần 2, Chương 2, Biện pháp 4, hành động cụ thể"
+            },
+            {
+              "text": "Một chỉ tiêu là «số kế hoạch tái cơ cấu trường học theo khu vực đã lập», với giá trị cơ sở là 1 khu vực của năm tài khóa 2025.",
+              "where": "Chương 3, 2 (2) Danh sách chỉ tiêu"
+            },
+            {
+              "text": "Văn bản lo ngại rằng khi trẻ ít đi, cơ hội trẻ học hỏi lẫn nhau và phạm vi hoạt động sẽ bị thu hẹp.",
+              "where": "Phần 2, Chương 2, Biện pháp 3, hiện trạng"
+            }
+          ],
+          "view": [
+            "Vì việc có xem xét giai đoạn 2 hay không phụ thuộc vào diễn biến số trẻ, nên số trẻ ở Shinooka thay đổi thế nào có thể được hiểu là liên quan trực tiếp đến giai đoạn 2.",
+            "Chỉ tiêu về tái cơ cấu đếm số khu vực đã lập kế hoạch, chứ không đo việc học sau tái cơ cấu. Cách kiểm tra chất lượng giáo dục ở các trường đã tái cơ cấu có thể trở thành một điểm bàn luận.",
+            "Vì giáo dục liên thông tiểu học – trung học cơ sở được gắn với việc xây lại trường, thời điểm xem xét ở Shinooka có thể được hiểu là liên quan đến cách tiến hành giai đoạn 2."
+          ]
+        },
+        "kids": {
+          "facts": [
+            {
+              "text": "Văn bản nêu rằng từ tháng 4 năm 2026, bữa ăn ở trường tiểu học được miễn phí hoàn toàn, dùng trợ cấp của quốc gia và tỉnh, phần còn thiếu do thành phố chi trả.",
+              "where": "Phần 2, Chương 2, Biện pháp 9, hiện trạng"
+            },
+            {
+              "text": "Chương trình miễn phí bữa ăn riêng của thành phố sẽ tiếp tục, nhằm giảm gánh nặng cho các hộ có nhiều con.",
+              "where": "Phần 2, Chương 2, Biện pháp 9, hành động cụ thể"
+            },
+            {
+              "text": "Một chỉ tiêu là «tỷ lệ phụ huynh cho rằng thành phố là nơi có thể yên tâm nuôi con», với giá trị cơ sở là 85,0% của năm tài khóa 2025.",
+              "where": "Chương 3, 2 (2) Danh sách chỉ tiêu"
+            },
+            {
+              "text": "Văn bản nêu rằng cần điều chỉnh tổng quy mô cơ sở vật chất trường học cho phù hợp với số trẻ giảm.",
+              "where": "Phần 2, Chương 2, Biện pháp 3 và 12, hiện trạng"
+            }
+          ],
+          "view": [
+            "Dự thảo này lấy việc số trẻ giảm làm tiền đề và điều chỉnh số trường cho phù hợp; trong văn bản không thấy mục tiêu làm tăng số trẻ hay số hộ nuôi con nhỏ.",
+            "Các biện pháp giảm gánh nặng nuôi con như miễn phí bữa ăn học đường có thể được hiểu là một yếu tố khi các hộ nuôi con chọn nơi sống. Có chỗ để cân nhắc cùng với cách truyền tải điểm tốt của trường học và cộng đồng phía đông."
+          ]
+        }
+      }
+    },
+    "tl": {
+      "lead": "Ito ay draft na bumubuo sa mga pangunahing ideya ng Lungsod ng Komaki tungkol sa edukasyon (ang Education Charter) at sa mga hakbang sa edukasyon na isasagawa sa loob ng 10 taon mula sa fiscal year 2027 (ang Basic Plan para sa Pagsulong ng Edukasyon).",
+      "summary": [
+        "Sampung taon na ang lumipas mula nang gawin ang naunang charter at plano, at matatapos ang kasalukuyang plano sa fiscal year 2026, kaya itinatakda ng draft na ito ang direksyon ng edukasyon para sa susunod na 10 taon.",
+        "Ang pangunahing ideya ay palaguin ang pag-ibig, mga pangarap at lakas na mabuhay batay sa lokal na kasaysayan, at may 7 pangunahing layunin at 26 na hakbang.",
+        "Saklaw nito hindi lamang ang pag-aaral sa paaralan kundi pati ang suporta sa mga batang hindi pumapasok sa paaralan o may pinagmulan sa ibang bansa, mga gusali ng paaralan, ligtas na pagpasok at pag-uwi, panghabambuhay na pag-aaral, palakasan at mga yamang pangkultura.",
+        "Tatagal ang plano nang 10 taon, mula fiscal year 2027 hanggang fiscal year 2036, na may midterm review na nakaplano sa bandang fiscal year 2031.",
+        "Tumatanggap ng mga komento mula Nobyembre 27 hanggang Disyembre 28, 2026."
+      ],
+      "points": [
+        {
+          "h": "7 pangunahing layunin at 26 na hakbang",
+          "body": "Ang 7 pangunahing layunin ay pag-aaral, edukasyong angkop sa bawat bata, ligtas na kapaligirang pang-edukasyon, paglago ng damdamin, panghabambuhay na pag-aaral, palakasan, at lokal na kasaysayan at kultura. Nakalista sa bawat hakbang ang kasalukuyang kalagayan at mga hamon, ang tiyak na gagawin at ang departamentong may hawak.",
+          "where": "Bahagi 1, Kab. 1, 2 Mga pangunahing layunin / Bahagi 2, Kab. 2"
+        },
+        {
+          "h": "Paano isasagawa ang reorganization ng mga paaralan",
+          "body": "Nakasaad na nagpasya ang Shinooka na gawing 2 elementarya at 2 junior high ang 5 elementarya at 3 junior high school sa Abril 2027 bilang unang yugto. Pag-aaralan ang ikalawang yugto habang tinitingnan ang pagbaba ng bilang ng mga bata at ang katandaan ng mga gusali, at makikipag-usap muli sa mga residente kapag isasagawa na ito. Magpapatuloy rin ang mga usapan sa Kitazato at Habashita.",
+          "where": "Bahagi 2, Kab. 2, Hakbang 3"
+        },
+        {
+          "h": "Pag-aaral sa pinagsamang edukasyon ng elementarya at junior high",
+          "body": "Kapag itatayong muli ang mga gusali dahil sa reorganization, pag-aaralan ng lungsod ang pagpapatupad ng pinagsamang edukasyon ng elementarya at junior high habang ginagawa ang mga plano ng pasilidad. Binabanggit din ang pagpapalakas ng ugnayan ng mga nursery at kindergarten sa mga elementarya.",
+          "where": "Bahagi 2, Kab. 2, Hakbang 4"
+        },
+        {
+          "h": "Mga daan papunta sa paaralan at school bus",
+          "body": "Pananatilihin ang kaligtasan sa pagpasok at pag-uwi sa pamamagitan ng sama-samang inspeksyon, mga karatula at may kulay na marka sa daan. Kaligtasan ang uunahin sa school bus para sa mga batang manggagaling sa mas malayo pagkatapos ng reorganization, at binabanggit na hamon ang pagbaba ng bilang ng mga boluntaryong nagbabantay.",
+          "where": "Bahagi 2, Kab. 2, Mga Hakbang 3 at 13"
+        },
+        {
+          "h": "Suporta para sa mga batang hindi pumapasok sa paaralan, may espesyal na pangangailangan o may pinagmulan sa ibang bansa",
+          "body": "Ang edukasyong angkop sa kalagayan ng bawat bata ang pangalawang pangunahing layunin. Nakalista ang suporta sa mga batang hindi pumapasok sa paaralan, special needs education, edukasyon para sa mga batang nangangailangan ng pagtuturo ng Japanese, at tulong sa pag-aaral para sa mga pamilyang nahihirapan sa pera.",
+          "where": "Bahagi 2, Kab. 2, Pangunahing layunin 2 (Mga Hakbang 6–9)"
+        },
+        {
+          "h": "Magpapatuloy ang libreng school lunch",
+          "body": "Nakasaad na simula Abril 2026, ganap nang libre ang tanghalian sa elementarya. Magpapatuloy rin ang sariling programa ng lungsod na libreng tanghalian para sa ikatlong anak at iba pa.",
+          "where": "Bahagi 2, Kab. 2, Hakbang 9"
+        },
+        {
+          "h": "Tumatandang mga gusali ng paaralan",
+          "body": "Humigit-kumulang 80% ng mga gusali ng paaralan ay 30 taon o higit na ang edad. Binabanggit ng plano ang pag-aangkop ng kabuuang dami ng pasilidad ng paaralan sa pagbaba ng bilang ng mga bata, at ang pag-update sa plano ng pagpapahaba ng buhay ng mga gusali kada 10 taon na may rebisyon kada 5 taon.",
+          "where": "Bahagi 2, Kab. 2, Hakbang 12"
+        }
+      ],
+      "rel": {
+        "east": {
+          "facts": [
+            {
+              "text": "Nakasaad na ang Shinooka, kung saan lalo nang bumaba ang bilang ng mga bata, ay gumawa ng plano ng reorganization noong Pebrero 2026, na may unang yugto sa Abril 2027.",
+              "where": "Bahagi 2, Kab. 2, Hakbang 3, kasalukuyang kalagayan"
+            },
+            {
+              "text": "Sa pagbabalik-tanaw, binabanggit na itinatag sa Shinooka ang mga pulong na \"Pag-isipan ang mga Paaralan\" at ginawa ang plano matapos makipag-usap sa mga tao sa lugar.",
+              "where": "Apendiks 1, mga nagawa na"
+            },
+            {
+              "text": "Makikipag-usap muli sa mga residente sa ikalawang yugto ng reorganization kapag umabot na ito sa tiyak na yugto.",
+              "where": "Bahagi 2, Kab. 2, Mga Hakbang 3 at 12, tiyak na gagawin"
+            },
+            {
+              "text": "Patuloy na ipapadala ang mga school–community coordinator, sa bilang na itatakda kasama ang mga paaralan, upang manatiling magkaugnay ang mga paaralan, pamilya at komunidad pagkatapos ng reorganization.",
+              "where": "Bahagi 2, Kab. 2, Hakbang 5, tiyak na gagawin"
+            }
+          ],
+          "view": [
+            "Hindi lumilitaw sa teksto ang mga pangalan ng silangang lugar mismo, tulad ng Tokadai New Town o ang East Community Center. Dahil naging lugar din ng pag-uusap ng komunidad ang mga usapan tungkol sa paaralan sa silangan, maaaring maging usapin kung kailan at paano gaganapin ang mga usapan sa ikalawang yugto.",
+            "Habang lumalawak ang mga school district, maaari ring magbago ang papel ng pagbabantay ng komunidad at ng mga coordinator. Maaari itong maging batayan sa pag-iisip, mula sa panig ng komunidad, kung paano mananatiling magkaugnay ang mga paaralan at komunidad pagkatapos ng reorganization."
+          ]
+        },
+        "edu": {
+          "facts": [
+            {
+              "text": "Pag-aaralan ang ikalawang yugto habang tinitingnan ang pagbaba ng bilang ng mga bata sa hinaharap at ang katandaan ng mga gusali ng paaralan.",
+              "where": "Bahagi 2, Kab. 2, Hakbang 3, kasalukuyang kalagayan"
+            },
+            {
+              "text": "Kapag itinayong muli ang mga gusali dahil sa reorganization, tiyak na pag-aaralan ang pagpapatupad ng pinagsamang edukasyon ng elementarya at junior high.",
+              "where": "Bahagi 2, Kab. 2, Hakbang 4, tiyak na gagawin"
+            },
+            {
+              "text": "Isa sa mga indikasyon ang \"bilang ng mga plano ng reorganization ng paaralan kada distrito na nagawa,\" na may batayang halaga na 1 distrito noong fiscal year 2025.",
+              "where": "Kab. 3, 2 (2) Listahan ng mga indikasyon"
+            },
+            {
+              "text": "Nag-aalala ito na kapag kaunti na ang mga bata, liliit ang pagkakataong matuto sila sa isa't isa at ang saklaw ng mga gawain.",
+              "where": "Bahagi 2, Kab. 2, Hakbang 3, kasalukuyang kalagayan"
+            }
+          ],
+          "view": [
+            "Dahil nakadepende sa takbo ng bilang ng mga bata kung pag-aaralan ang ikalawang yugto, mababasa na direktang konektado sa ikalawang yugto ang pagbabago ng bilang ng mga bata sa Shinooka.",
+            "Binibilang ng indikasyon sa reorganization kung ilang distrito ang may plano, hindi kung paano ang pag-aaral pagkatapos ng reorganization. Maaaring maging usapin kung paano susuriin ang kalidad ng edukasyon sa mga paaralang na-reorganize.",
+            "Dahil nakaugnay sa muling pagtatayo ang pinagsamang edukasyon ng elementarya at junior high, mababasa na may kaugnayan sa takbo ng ikalawang yugto ang panahon kung kailan ito pag-aaralan sa Shinooka."
+          ]
+        },
+        "kids": {
+          "facts": [
+            {
+              "text": "Nakasaad na simula Abril 2026, ganap nang libre ang tanghalian sa elementarya, gamit ang grant ng bansa at prefecture at ang lungsod ang sumasagot sa kulang.",
+              "where": "Bahagi 2, Kab. 2, Hakbang 9, kasalukuyang kalagayan"
+            },
+            {
+              "text": "Magpapatuloy ang sariling programa ng lungsod na libreng school lunch, upang gumaan ang pasanin ng mga pamilyang maraming anak.",
+              "where": "Bahagi 2, Kab. 2, Hakbang 9, tiyak na gagawin"
+            },
+            {
+              "text": "Isa sa mga indikasyon ang \"bahagi ng mga magulang na nagsasabing ang lungsod ay lugar na mapapanatag silang magpalaki ng anak,\" na may batayang halaga na 85.0% noong fiscal year 2025.",
+              "where": "Kab. 3, 2 (2) Listahan ng mga indikasyon"
+            },
+            {
+              "text": "Sinasabi nitong kailangang iangkop ang kabuuang dami ng pasilidad ng paaralan sa pagbaba ng bilang ng mga bata.",
+              "where": "Bahagi 2, Kab. 2, Mga Hakbang 3 at 12, kasalukuyang kalagayan"
+            }
+          ],
+          "view": [
+            "Ipinapalagay ng draft na ito na bababa ang bilang ng mga bata at iniaangkop ang bilang ng mga paaralan dito; walang lumilitaw sa teksto na layuning dagdagan ang mga bata o ang mga pamilyang nagpapalaki ng anak.",
+            "Ang mga hakbang na nagpapagaan ng gastos sa pagpapalaki ng anak, tulad ng libreng school lunch, ay mababasa bilang isa sa mga salik kapag pumipili ng titirhan ang mga pamilyang may anak. May puwang itong pag-isipan kasama ng kung paano maipapakilala ang kabutihan ng mga paaralan at komunidad sa silangan."
+          ]
+        }
+      }
+    },
+    "es": {
+      "lead": "Este es un borrador que reúne las ideas básicas de la Ciudad de Komaki sobre la educación (la Carta de Educación) y las acciones educativas que se realizarán durante los 10 años a partir del año fiscal 2027 (el Plan Básico de Promoción de la Educación).",
+      "summary": [
+        "Han pasado diez años desde que se hicieron la carta y el plan anteriores, y el plan actual termina en el año fiscal 2026, por lo que este borrador fija el rumbo de la educación para los próximos 10 años.",
+        "Su idea básica es cultivar el amor, los sueños y la fuerza para vivir a partir de la historia local, y establece 7 metas básicas y 26 medidas.",
+        "Abarca no solo el aprendizaje en la escuela, sino también el apoyo a niños que no asisten a la escuela o tienen raíces en el extranjero, los edificios escolares, la seguridad en el camino, el aprendizaje a lo largo de la vida, el deporte y el patrimonio cultural.",
+        "El plan dura 10 años, del año fiscal 2027 al año fiscal 2036, con una revisión intermedia prevista hacia el año fiscal 2031.",
+        "Se reciben comentarios del 27 de noviembre al 28 de diciembre de 2026."
+      ],
+      "points": [
+        {
+          "h": "7 metas básicas y 26 medidas",
+          "body": "Las 7 metas básicas son el aprendizaje, una educación adecuada a cada niño, un entorno educativo seguro, el desarrollo emocional, el aprendizaje a lo largo de la vida, el deporte, y la historia y la cultura locales. Cada medida indica la situación actual y los problemas, las acciones concretas y el departamento responsable.",
+          "where": "Parte 1, Cap. 1, 2 Metas básicas / Parte 2, Cap. 2"
+        },
+        {
+          "h": "Cómo avanzará la reorganización de las escuelas",
+          "body": "Indica que Shinooka decidió reorganizar en abril de 2027, como primera fase, 5 escuelas primarias y 3 secundarias en 2 y 2. La segunda fase se estudiará observando la disminución de niños y el envejecimiento de los edificios, y se volverá a conversar con los vecinos cuando se concrete. También avanzarán las conversaciones en Kitazato y Habashita.",
+          "where": "Parte 2, Cap. 2, Medida 3"
+        },
+        {
+          "h": "Estudio de la educación integrada primaria–secundaria",
+          "body": "Cuando se reconstruyan edificios por la reorganización, la ciudad estudiará introducir la educación integrada de primaria y secundaria al elaborar los planes de instalaciones. También menciona reforzar los vínculos entre guarderías y jardines de infantes y las escuelas primarias.",
+          "where": "Parte 2, Cap. 2, Medida 4"
+        },
+        {
+          "h": "Caminos escolares y bus escolar",
+          "body": "La seguridad en el trayecto a la escuela se mantendrá con inspecciones conjuntas, letreros y marcas de color en el camino. El bus escolar para los niños que vendrán de más lejos tras la reorganización priorizará la seguridad, y se menciona como problema la disminución de voluntarios que vigilan el trayecto.",
+          "where": "Parte 2, Cap. 2, Medidas 3 y 13"
+        },
+        {
+          "h": "Apoyo a niños que no asisten a la escuela, con necesidades especiales o con raíces en el extranjero",
+          "body": "La educación adecuada a la situación de cada niño es la segunda meta básica. Enumera el apoyo a niños que no asisten a la escuela, la educación especial, la educación para niños que necesitan clases de japonés y la ayuda escolar para familias con dificultades económicas.",
+          "where": "Parte 2, Cap. 2, Meta básica 2 (Medidas 6–9)"
+        },
+        {
+          "h": "Continúa el almuerzo escolar gratuito",
+          "body": "Indica que desde abril de 2026 el almuerzo de las escuelas primarias es totalmente gratuito. También continuará el programa propio de la ciudad de almuerzo gratuito, dirigido al tercer hijo en adelante y a otros casos.",
+          "where": "Parte 2, Cap. 2, Medida 9"
+        },
+        {
+          "h": "Edificios escolares envejecidos",
+          "body": "Cerca del 80% de los edificios escolares tiene 30 años o más. El plan menciona ajustar el total de instalaciones escolares a la disminución de niños, y actualizar el plan de prolongación de la vida útil cada 10 años con una revisión cada 5 años.",
+          "where": "Parte 2, Cap. 2, Medida 12"
+        }
+      ],
+      "rel": {
+        "east": {
+          "facts": [
+            {
+              "text": "Indica que Shinooka, donde el número de niños ha bajado de forma especialmente marcada, hizo un plan de reorganización en febrero de 2026, con la primera fase en abril de 2027.",
+              "where": "Parte 2, Cap. 2, Medida 3, situación actual"
+            },
+            {
+              "text": "Al recordar lo hecho, señala que en Shinooka se creó la reunión «Pensemos en las escuelas» y que el plan se hizo tras conversar con la gente de la zona.",
+              "where": "Anexo 1, avances hasta ahora"
+            },
+            {
+              "text": "La segunda fase de la reorganización implicará volver a conversar con los vecinos cuando llegue a una etapa concreta.",
+              "where": "Parte 2, Cap. 2, Medidas 3 y 12, acciones concretas"
+            },
+            {
+              "text": "Los coordinadores escuela–comunidad seguirán siendo enviados, en un número que se fijará con las escuelas, para que escuelas, familias y comunidad sigan conectadas tras la reorganización.",
+              "where": "Parte 2, Cap. 2, Medida 5, acciones concretas"
+            }
+          ],
+          "view": [
+            "Los nombres de la propia zona este, como Tokadai New Town o el Centro Comunitario del Este, no aparecen en el texto. Como las conversaciones sobre las escuelas en el este también han servido de espacio de diálogo comunitario, cuándo y de qué forma se realicen las conversaciones de la segunda fase podría ser un punto de discusión.",
+            "A medida que los distritos escolares se amplíen, también podrían cambiar los papeles de la vigilancia comunitaria y de los coordinadores. Esto puede servir para pensar, desde la comunidad, cómo se mantendrá la conexión entre escuelas y comunidad tras la reorganización."
+          ]
+        },
+        "edu": {
+          "facts": [
+            {
+              "text": "La segunda fase se estudiará observando la futura disminución de niños y el envejecimiento de los edificios escolares.",
+              "where": "Parte 2, Cap. 2, Medida 3, situación actual"
+            },
+            {
+              "text": "Cuando se reconstruyan edificios por la reorganización, se estudiará de forma concreta introducir la educación integrada primaria–secundaria.",
+              "where": "Parte 2, Cap. 2, Medida 4, acciones concretas"
+            },
+            {
+              "text": "Uno de los indicadores es «el número de planes de reorganización escolar por distrito elaborados», con un valor de referencia de 1 distrito en el año fiscal 2025.",
+              "where": "Cap. 3, 2 (2) Lista de indicadores"
+            },
+            {
+              "text": "Le preocupa que, con menos niños, se reduzcan las oportunidades de aprender unos de otros y la variedad de actividades.",
+              "where": "Parte 2, Cap. 2, Medida 3, situación actual"
+            }
+          ],
+          "view": [
+            "Como que se estudie o no la segunda fase depende de la evolución del número de niños, cómo cambie ese número en Shinooka puede leerse como directamente ligado a la segunda fase.",
+            "El indicador de reorganización cuenta en cuántos distritos hay planes, no cómo es el aprendizaje después de la reorganización. Cómo comprobar la calidad de la educación en las escuelas reorganizadas podría ser un punto de discusión.",
+            "Como la educación integrada primaria–secundaria se vincula a la reconstrucción, el momento en que se estudie en Shinooka puede leerse como relacionado con el avance de la segunda fase."
+          ]
+        },
+        "kids": {
+          "facts": [
+            {
+              "text": "Indica que desde abril de 2026 el almuerzo de las escuelas primarias es totalmente gratuito, con fondos del país y de la prefectura y la ciudad cubriendo lo que falta.",
+              "where": "Parte 2, Cap. 2, Medida 9, situación actual"
+            },
+            {
+              "text": "Continuará el programa propio de la ciudad de almuerzo escolar gratuito, para aliviar la carga de las familias con varios hijos.",
+              "where": "Parte 2, Cap. 2, Medida 9, acciones concretas"
+            },
+            {
+              "text": "Uno de los indicadores es «el porcentaje de padres que consideran que la ciudad es un lugar donde se puede criar con tranquilidad», con un valor de referencia de 85,0% en el año fiscal 2025.",
+              "where": "Cap. 3, 2 (2) Lista de indicadores"
+            },
+            {
+              "text": "Dice que hay que ajustar el total de instalaciones escolares a la disminución de niños.",
+              "where": "Parte 2, Cap. 2, Medidas 3 y 12, situación actual"
+            }
+          ],
+          "view": [
+            "Este borrador parte de que habrá menos niños y ajusta el número de escuelas a ello; en el texto no aparece ninguna meta para aumentar los niños o los hogares con hijos.",
+            "Las medidas que alivian el costo de criar hijos, como el almuerzo escolar gratuito, pueden leerse como un factor cuando los hogares con hijos eligen dónde vivir. Hay espacio para pensarlo junto con cómo transmitir las virtudes de las escuelas y de la comunidad del este."
+          ]
+        }
+      }
+    },
+    "zh": {
+      "lead": "这是一份汇总小牧市教育基本理念（教育大纲）和自2027年度起10年内将推进的教育举措（教育振兴基本规划）的草案。",
+      "summary": [
+        "距离上一份教育大纲和规划制定已过去十年，上一份规划将于2026年度结束，因此本草案确定今后10年教育的前进方向。",
+        "以“以乡土历史为基础，培育爱、梦想和生存能力”为基本理念，设置了7项基本目标和26项措施。",
+        "内容不仅包括学校里的学习，还涵盖对不上学的孩子和有外国背景的孩子的支持、校舍、上下学安全、终身学习、体育和文化遗产。",
+        "规划期为2027年度至2036年度的10年，预定在2031年度前后进行中期评估。",
+        "意见征集时间为2026年11月27日至12月28日。"
+      ],
+      "points": [
+        {
+          "h": "7项基本目标和26项措施",
+          "body": "7项基本目标是学习、适合每个孩子的教育、安全的教育环境、心灵成长、终身学习、体育，以及乡土历史・文化。每项措施都写明了现状与课题、具体举措和负责的科室。",
+          "where": "第1部分 第1章 2 基本目标／第2部分 第2章"
+        },
+        {
+          "h": "学校重组的推进方式",
+          "body": "文中写到，篠冈地区已决定在2027年4月作为第1期，把5所小学和3所中学重组为2所小学和2所中学。第2期将观察儿童人数减少的情况和校舍的老化程度来研究，具体推进时会再次与当地居民商议。北里地区和巾下地区也将推进重组的商议。",
+          "where": "第2部分 第2章 措施3"
+        },
+        {
+          "h": "研究小初一贯教育",
+          "body": "因学校重组而重建校舍时，在制定学校设施建设的基本构想和基本规划的过程中，会包括是否引入小初一贯教育在内一并研究。文中还提到要加强幼儿园、保育园与小学之间的衔接。",
+          "where": "第2部分 第2章 措施4"
+        },
+        {
+          "h": "上学路和校车",
+          "body": "通过联合排查上学路、设置标牌和标志、涂色等方式保障上下学安全。重组后为从较远处上学的孩子提供的校车将把安全放在第一位，文中还把护学志愿者减少列为课题。",
+          "where": "第2部分 第2章 措施3・措施13"
+        },
+        {
+          "h": "对不上学、特殊教育和有外国背景的孩子的支持",
+          "body": "适合每个孩子情况的教育是第2项基本目标。文中列出了对不上学孩子的支持、特殊教育、对需要日语教学的孩子的教育，以及对经济困难家庭的就学援助等。",
+          "where": "第2部分 第2章 基本目标2（措施6〜9）"
+        },
+        {
+          "h": "继续实行免费学校午餐",
+          "body": "文中写到，自2026年4月起小学午餐费已完全免费。以第3个及以后的孩子等为对象的小牧市自己的午餐费免费措施也将继续实行。",
+          "where": "第2部分 第2章 措施9"
+        },
+        {
+          "h": "日渐老化的校舍",
+          "body": "文中写到，校舍中使用30年以上的约占整体的80%。提出要根据儿童人数的减少使学校设施的总量保持适当，并且每10年更新一次延长寿命规划、每5年评估一次。",
+          "where": "第2部分 第2章 措施12"
+        }
+      ],
+      "rel": {
+        "east": {
+          "facts": [
+            {
+              "text": "文中写到，篠冈地区作为儿童人数减少尤为明显的地区，于2026年2月制定了重组规划，并决定在2027年4月实施第1期重组。",
+              "where": "第2部分 第2章 措施3 现状"
+            },
+            {
+              "text": "回顾以往的工作时提到，在篠冈地区成立了“学校思考会”，与当地居民商议后制定了重组规划。",
+              "where": "资料篇 1 目前为止的工作情况"
+            },
+            {
+              "text": "第2期重组在具体推进的阶段，将再次与当地居民商议。",
+              "where": "第2部分 第2章 措施3・措施12 具体举措"
+            },
+            {
+              "text": "学校地区协调员将与学校协商确定人数后派遣，使学校、家庭和地区在重组之后仍保持联系。",
+              "where": "第2部分 第2章 措施5 具体举措"
+            }
+          ],
+          "view": [
+            "文中没有出现桃花台新城、东部市民中心等东部地区本身的名称。由于东部的学校商议也一直是地区商议的场合，第2期的商议何时、以何种形式召开，可能成为一个议题。",
+            "学区扩大后，地区守护和协调员的作用也可能随之改变。这可以成为从地区一方思考重组后地区与学校如何保持联系的材料。"
+          ]
+        },
+        "edu": {
+          "facts": [
+            {
+              "text": "第2期重组将观察今后儿童人数的减少情况和校舍的老化程度来研究。",
+              "where": "第2部分 第2章 措施3 现状"
+            },
+            {
+              "text": "因重组而重建校舍时，将具体研究包括引入小初一贯教育在内的事项。",
+              "where": "第2部分 第2章 措施4 具体举措"
+            },
+            {
+              "text": "指标之一是“分地区制定的学校重组规划数”，2025年度的基准值为1个地区。",
+              "where": "第3章 2（2）指标一览"
+            },
+            {
+              "text": "文中担心，儿童人数减少会使孩子们相互交流学习的机会和活动的范围变窄。",
+              "where": "第2部分 第2章 措施3 现状"
+            }
+          ],
+          "view": [
+            "是否研究第2期取决于儿童人数的变化，因此篠冈地区今后儿童人数如何变化，可以理解为与第2期的研究直接相关。",
+            "关于重组的指标是制定了几个地区规划的数量，并不衡量重组后的学习情况。如何确认重组后学校的教育质量，可能成为一个议题。",
+            "小初一贯教育的研究与“重建时”联系在一起，因此在篠冈地区研究的时间点可以理解为也与第2期的推进方式有关。"
+          ]
+        },
+        "kids": {
+          "facts": [
+            {
+              "text": "文中写到，自2026年4月起，使用国家和县的补助金，不足部分由市承担，小学午餐费已完全免费。",
+              "where": "第2部分 第2章 措施9 现状"
+            },
+            {
+              "text": "为减轻多子女家庭的负担，将继续实行小牧市自己的午餐费免费措施。",
+              "where": "第2部分 第2章 措施9 具体举措"
+            },
+            {
+              "text": "指标中设有“认为是可以安心养育孩子的城市的家长比例”，2025年度的基准值为85.0%。",
+              "where": "第3章 2（2）指标一览"
+            },
+            {
+              "text": "文中写到，需要根据儿童人数的减少使学校设施的总量保持适当。",
+              "where": "第2部分 第2章 措施3・措施12 现状"
+            }
+          ],
+          "view": [
+            "本草案以儿童人数减少为前提来调整学校数量，文中没有看到增加儿童或育儿家庭的目标。",
+            "午餐费免费等减轻养育负担的举措，可以理解为育儿家庭选择居住地时的考虑因素之一。可以结合如何传达东部学校和地区的优点一并思考。"
+          ]
+        }
+      }
+    },
+    "id": {
+      "lead": "Ini adalah rancangan yang menghimpun gagasan dasar Kota Komaki tentang pendidikan (Piagam Pendidikan) dan langkah-langkah pendidikan yang akan dijalankan selama 10 tahun mulai tahun fiskal 2027 (Rencana Dasar Pemajuan Pendidikan).",
+      "summary": [
+        "Sepuluh tahun telah berlalu sejak piagam dan rencana sebelumnya dibuat, dan rencana yang berlaku berakhir pada tahun fiskal 2026, sehingga rancangan ini menentukan arah pendidikan untuk 10 tahun ke depan.",
+        "Gagasan dasarnya adalah menumbuhkan cinta, impian, dan kekuatan untuk hidup berdasarkan sejarah daerah, dengan 7 tujuan dasar dan 26 langkah.",
+        "Cakupannya bukan hanya belajar di sekolah, tetapi juga dukungan bagi anak yang tidak bersekolah atau berlatar belakang luar negeri, gedung sekolah, keselamatan di perjalanan ke sekolah, belajar sepanjang hayat, olahraga, dan cagar budaya.",
+        "Rencana berlangsung 10 tahun, dari tahun fiskal 2027 hingga tahun fiskal 2036, dengan tinjauan tengah periode yang direncanakan sekitar tahun fiskal 2031.",
+        "Komentar diterima dari 27 November hingga 28 Desember 2026."
+      ],
+      "points": [
+        {
+          "h": "7 tujuan dasar dan 26 langkah",
+          "body": "7 tujuan dasar itu adalah belajar, pendidikan yang sesuai bagi tiap anak, lingkungan pendidikan yang aman, pertumbuhan batin, belajar sepanjang hayat, olahraga, serta sejarah dan budaya daerah. Setiap langkah memuat kondisi dan masalah saat ini, tindakan konkret, dan bagian yang bertanggung jawab.",
+          "where": "Bagian 1, Bab 1, 2 Tujuan dasar / Bagian 2, Bab 2"
+        },
+        {
+          "h": "Cara penataan ulang sekolah dijalankan",
+          "body": "Disebutkan bahwa Shinooka memutuskan pada April 2027, sebagai tahap 1, menata 5 SD dan 3 SMP menjadi 2 SD dan 2 SMP. Tahap 2 akan dikaji sambil melihat penurunan jumlah anak dan usia gedung, dan akan berbicara lagi dengan warga setempat saat dijalankan secara konkret. Pembicaraan juga akan berlanjut di Kitazato dan Habashita.",
+          "where": "Bagian 2, Bab 2, Langkah 3"
+        },
+        {
+          "h": "Kajian pendidikan terpadu SD–SMP",
+          "body": "Saat gedung dibangun ulang karena penataan, kota akan mengkaji penerapan pendidikan terpadu SD–SMP sambil menyusun rencana fasilitas. Disebut pula penguatan hubungan antara penitipan anak/taman kanak-kanak dan SD.",
+          "where": "Bagian 2, Bab 2, Langkah 4"
+        },
+        {
+          "h": "Jalan ke sekolah dan bus sekolah",
+          "body": "Keselamatan pergi-pulang sekolah dijaga dengan pemeriksaan bersama, papan dan rambu, serta cat berwarna di jalan. Bus sekolah bagi anak yang datang dari tempat lebih jauh setelah penataan akan mengutamakan keselamatan, dan berkurangnya relawan pengawas disebut sebagai masalah.",
+          "where": "Bagian 2, Bab 2, Langkah 3 dan 13"
+        },
+        {
+          "h": "Dukungan bagi anak yang tidak bersekolah, berkebutuhan khusus, dan berlatar belakang luar negeri",
+          "body": "Pendidikan yang sesuai dengan keadaan tiap anak adalah tujuan dasar kedua. Dicantumkan dukungan bagi anak yang tidak bersekolah, pendidikan khusus, pendidikan bagi anak yang memerlukan pengajaran bahasa Jepang, dan bantuan biaya sekolah bagi keluarga yang kesulitan secara ekonomi.",
+          "where": "Bagian 2, Bab 2, Tujuan dasar 2 (Langkah 6–9)"
+        },
+        {
+          "h": "Makan siang sekolah gratis berlanjut",
+          "body": "Disebutkan bahwa sejak April 2026 makan siang SD sepenuhnya gratis. Program makan siang gratis milik kota sendiri, bagi anak ketiga dan seterusnya serta lainnya, juga akan dilanjutkan.",
+          "where": "Bagian 2, Bab 2, Langkah 9"
+        },
+        {
+          "h": "Gedung sekolah yang menua",
+          "body": "Sekitar 80% gedung sekolah berusia 30 tahun atau lebih. Rencana menyebut penyesuaian jumlah total fasilitas sekolah sesuai penurunan jumlah anak, serta pembaruan rencana perpanjangan usia gedung setiap 10 tahun dengan tinjauan setiap 5 tahun.",
+          "where": "Bagian 2, Bab 2, Langkah 12"
+        }
+      ],
+      "rel": {
+        "east": {
+          "facts": [
+            {
+              "text": "Disebutkan bahwa Shinooka, tempat jumlah anak menurun sangat tajam, membuat rencana penataan ulang pada Februari 2026, dengan tahap 1 pada April 2027.",
+              "where": "Bagian 2, Bab 2, Langkah 3, kondisi saat ini"
+            },
+            {
+              "text": "Menengok ke belakang, disebutkan bahwa pertemuan \"Memikirkan Sekolah\" dibentuk di Shinooka dan rencana dibuat setelah berbicara dengan warga setempat.",
+              "where": "Lampiran 1, kemajuan sejauh ini"
+            },
+            {
+              "text": "Tahap 2 penataan ulang akan melibatkan pembicaraan baru dengan warga setempat saat sampai pada tahap konkret.",
+              "where": "Bagian 2, Bab 2, Langkah 3 dan 12, tindakan konkret"
+            },
+            {
+              "text": "Koordinator sekolah–masyarakat akan terus dikirim, dengan jumlah yang ditetapkan bersama sekolah, agar sekolah, keluarga, dan masyarakat tetap terhubung setelah penataan.",
+              "where": "Bagian 2, Bab 2, Langkah 5, tindakan konkret"
+            }
+          ],
+          "view": [
+            "Nama kawasan timur itu sendiri, seperti Tokadai New Town atau East Community Center, tidak muncul dalam teks. Karena pembicaraan sekolah di timur juga menjadi wadah diskusi masyarakat, kapan dan dalam bentuk apa pembicaraan tahap 2 diadakan dapat menjadi bahan diskusi.",
+            "Seiring melebarnya wilayah sekolah, peran pengawasan masyarakat dan koordinator juga mungkin berubah. Ini dapat menjadi bahan berpikir, dari sisi masyarakat, tentang bagaimana sekolah dan masyarakat tetap terhubung setelah penataan."
+          ]
+        },
+        "edu": {
+          "facts": [
+            {
+              "text": "Tahap 2 akan dikaji sambil melihat penurunan jumlah anak ke depan dan usia gedung sekolah.",
+              "where": "Bagian 2, Bab 2, Langkah 3, kondisi saat ini"
+            },
+            {
+              "text": "Saat gedung dibangun ulang karena penataan, penerapan pendidikan terpadu SD–SMP akan dikaji secara konkret.",
+              "where": "Bagian 2, Bab 2, Langkah 4, tindakan konkret"
+            },
+            {
+              "text": "Salah satu indikator adalah \"jumlah rencana penataan ulang sekolah per wilayah yang dibuat\", dengan nilai dasar 1 wilayah pada tahun fiskal 2025.",
+              "where": "Bab 3, 2 (2) Daftar indikator"
+            },
+            {
+              "text": "Dikhawatirkan bahwa jika anak berkurang, kesempatan anak belajar satu sama lain dan ragam kegiatan akan menyempit.",
+              "where": "Bagian 2, Bab 2, Langkah 3, kondisi saat ini"
+            }
+          ],
+          "view": [
+            "Karena dikajinya tahap 2 bergantung pada perkembangan jumlah anak, perubahan jumlah anak di Shinooka dapat dibaca berkaitan langsung dengan tahap 2.",
+            "Indikator penataan ulang menghitung berapa wilayah yang sudah memiliki rencana, bukan bagaimana pembelajaran setelah penataan. Cara memastikan mutu pendidikan di sekolah yang telah ditata dapat menjadi bahan diskusi.",
+            "Karena pendidikan terpadu SD–SMP dikaitkan dengan pembangunan ulang, waktu pengkajiannya di Shinooka dapat dibaca berkaitan dengan cara tahap 2 dijalankan."
+          ]
+        },
+        "kids": {
+          "facts": [
+            {
+              "text": "Disebutkan bahwa sejak April 2026 makan siang SD sepenuhnya gratis, memakai dana hibah negara dan prefektur dengan kota menanggung kekurangannya.",
+              "where": "Bagian 2, Bab 2, Langkah 9, kondisi saat ini"
+            },
+            {
+              "text": "Program makan siang sekolah gratis milik kota sendiri akan dilanjutkan, untuk meringankan beban keluarga beranak banyak.",
+              "where": "Bagian 2, Bab 2, Langkah 9, tindakan konkret"
+            },
+            {
+              "text": "Salah satu indikator adalah \"persentase orang tua yang merasa kota ini tempat yang tenang untuk membesarkan anak\", dengan nilai dasar 85,0% pada tahun fiskal 2025.",
+              "where": "Bab 3, 2 (2) Daftar indikator"
+            },
+            {
+              "text": "Dikatakan bahwa jumlah total fasilitas sekolah perlu disesuaikan dengan penurunan jumlah anak.",
+              "where": "Bagian 2, Bab 2, Langkah 3 dan 12, kondisi saat ini"
+            }
+          ],
+          "view": [
+            "Rancangan ini berangkat dari anggapan bahwa anak akan berkurang dan menyesuaikan jumlah sekolah; tidak ada tujuan untuk menambah anak atau keluarga yang membesarkan anak dalam teks.",
+            "Langkah yang meringankan biaya membesarkan anak, seperti makan siang sekolah gratis, dapat dibaca sebagai salah satu pertimbangan keluarga beranak saat memilih tempat tinggal. Ada ruang untuk memikirkannya bersama cara menyampaikan keunggulan sekolah dan masyarakat di timur."
+          ]
+        }
+      }
+    },
+    "ko": {
+      "lead": "고마키시의 교육에 대한 기본 생각(교육대강)과 2027학년도부터 10년 동안 추진할 교육 사업(교육진흥기본계획)을 정리한 안입니다.",
+      "summary": [
+        "이전 교육대강과 계획을 만든 지 10년이 지났고 이전 계획의 기간이 2026학년도에 끝나므로, 앞으로 10년 교육이 나아갈 방향을 정하는 안입니다.",
+        "\"향토의 역사를 바탕으로 사랑과 꿈과 살아가는 힘을 키운다\"를 기본 생각으로 삼아, 7개의 기본 목표와 26개의 시책을 두고 있습니다.",
+        "학교에서의 배움뿐 아니라 학교에 가지 않는 아이와 외국에 뿌리를 둔 아이에 대한 지원, 학교 건물, 통학 안전, 평생학습, 스포츠, 문화재까지 포함합니다.",
+        "계획 기간은 2027학년도부터 2036학년도까지 10년이며, 2031학년도를 기준으로 중간 점검을 한다고 합니다.",
+        "의견 모집은 2026년 11월 27일부터 12월 28일까지입니다."
+      ],
+      "points": [
+        {
+          "h": "7개의 기본 목표와 26개의 시책",
+          "body": "배움, 한 사람 한 사람에게 맞는 교육, 안전한 교육 환경, 마음의 성장, 평생학습, 스포츠, 향토의 역사・문화의 7가지를 기본 목표로 하고 있습니다. 각 시책마다 현재 상황과 과제, 구체적인 추진 내용, 담당 부서를 적고 있습니다.",
+          "where": "제1부 제1장 2 기본 목표／제2부 제2장"
+        },
+        {
+          "h": "학교 재편 추진 방식",
+          "body": "시노오카 지구에서는 2027년 4월에 초등학교 5개교・중학교 3개교를 초등학교 2개교・중학교 2개교로 하는 제1기 재편을 정했다고 적혀 있습니다. 제2기는 아이 수의 감소 정도와 건물의 노후 정도를 보면서 검토하고, 구체적으로 추진하는 단계에서 다시 지역 주민과 이야기한다고 합니다. 기타자토 지구・하바시타 지구에서도 재편 논의를 진행한다고 합니다.",
+          "where": "제2부 제2장 시책 3"
+        },
+        {
+          "h": "초중 일관 교육 검토",
+          "body": "학교 재편으로 교사를 새로 지을 때는 학교 시설 정비의 기본 구상・기본 계획을 만드는 가운데 초중 일관 교육 도입도 포함해 검토한다고 합니다. 어린이집・유치원과 초등학교의 연결을 강화하는 것도 들고 있습니다.",
+          "where": "제2부 제2장 시책 4"
+        },
+        {
+          "h": "통학로와 스쿨버스",
+          "body": "통학로 합동 점검, 안내판과 표지, 색 도장으로 등하교 안전을 지킨다고 합니다. 재편으로 멀리서 다니게 되는 아이를 위한 스쿨버스는 안전을 최우선으로 하며, 지킴이 자원봉사자가 줄고 있는 것도 과제로 들고 있습니다.",
+          "where": "제2부 제2장 시책 3・시책 13"
+        },
+        {
+          "h": "등교 거부・특별지원・외국 뿌리 아이 지원",
+          "body": "한 사람 한 사람의 사정에 맞춘 교육을 두 번째 기본 목표로 하고 있습니다. 등교하지 않는 아이 지원, 특별지원교육, 일본어 지도가 필요한 아이를 위한 교육, 경제적으로 어려운 가정에 대한 취학 지원 등을 나열하고 있습니다.",
+          "where": "제2부 제2장 기본 목표 2（시책 6〜9）"
+        },
+        {
+          "h": "급식비 무상화를 계속",
+          "body": "2026년 4월부터 초등학교 급식비를 완전히 무상으로 하고 있다고 적혀 있습니다. 셋째 아이 이후 등을 대상으로 한 시 자체의 급식비 무상화도 계속한다고 합니다.",
+          "where": "제2부 제2장 시책 9"
+        },
+        {
+          "h": "낡아가는 학교 건물",
+          "body": "학교 건물은 지은 지 30년 이상인 것이 전체의 약 80%를 차지한다고 합니다. 아이 수의 감소에 맞춰 학교 시설의 총량을 적정하게 하는 것, 장수명화 계획을 10년마다 갱신하고 5년마다 재검토하는 것을 들고 있습니다.",
+          "where": "제2부 제2장 시책 12"
+        }
+      ],
+      "rel": {
+        "east": {
+          "facts": [
+            {
+              "text": "아이 수 감소가 특히 큰 지구로서 시노오카 지구는 2026년 2월에 재편 계획을 만들었고 2027년 4월에 제1기 재편을 하게 되었다고 적혀 있습니다.",
+              "where": "제2부 제2장 시책 3 현황"
+            },
+            {
+              "text": "지금까지의 추진 내용으로, 시노오카 지구에서 \"학교를 생각하는 모임\"을 만들어 지역 사람들과 이야기한 뒤 재편 계획을 만들었다고 돌아보고 있습니다.",
+              "where": "자료편 1 지금까지의 추진 상황"
+            },
+            {
+              "text": "제2기 재편은 구체적으로 추진하는 단계에서 다시 지역 주민과 협의한다고 합니다.",
+              "where": "제2부 제2장 시책 3・시책 12 구체적 추진 내용"
+            },
+            {
+              "text": "학교 지역 코디네이터는 재편 뒤에도 학교・가정・지역이 이어지도록, 학교와 조정해 인원을 정해 파견한다고 합니다.",
+              "where": "제2부 제2장 시책 5 구체적 추진 내용"
+            }
+          ],
+          "view": [
+            "도카다이 뉴타운이나 동부시민센터 등 동부 지역 자체의 이름은 본문에 보이지 않습니다. 동부에서는 학교 논의가 지역의 논의 자리 구실도 해 왔으므로, 제2기 협의가 언제 어떤 형태로 열리는지가 논점이 될 수 있습니다.",
+            "학구가 넓어지면 지역의 지킴이 활동과 코디네이터의 역할도 달라질 수 있다고 읽을 수 있습니다. 재편 뒤 지역과 학교가 어떻게 이어질지를 지역 쪽에서도 생각해 볼 재료가 됩니다."
+          ]
+        },
+        "edu": {
+          "facts": [
+            {
+              "text": "제2기 재편은 앞으로 아이 수가 줄어드는 정도와 학교 건물의 노후 정도를 보면서 검토한다고 합니다.",
+              "where": "제2부 제2장 시책 3 현황"
+            },
+            {
+              "text": "재편으로 교사를 새로 지을 때는 초중 일관 교육 도입도 포함해 구체적으로 검토한다고 합니다.",
+              "where": "제2부 제2장 시책 4 구체적 추진 내용"
+            },
+            {
+              "text": "지표 중 하나로 \"지구별 학교 재편 계획 수립 수\"를 두고, 2025학년도 기준값을 1개 지구로 하고 있습니다.",
+              "where": "제3장 2（2）지표 목록"
+            },
+            {
+              "text": "아이 수가 줄면 아이들끼리 서로 어울리며 배우는 기회와 활동의 폭이 좁아지는 것을 걱정하고 있습니다.",
+              "where": "제2부 제2장 시책 3 현황"
+            }
+          ],
+          "view": [
+            "제2기를 검토할지는 아이 수의 움직임을 보고 정하는 서술이므로, 시노오카 지구의 아이 수가 앞으로 어떻게 될지가 제2기 검토에 직접 관련된다고 읽을 수 있습니다.",
+            "재편에 관한 지표는 계획을 몇 개 지구에서 만들었는지의 수이며, 재편 뒤 배움의 모습을 재는 것은 아닙니다. 재편한 학교의 교육의 질을 어떻게 확인할지가 논점이 될 수 있습니다.",
+            "초중 일관 교육 검토는 \"새로 지을 때\"와 연결되어 적혀 있으므로, 시노오카 지구에서 검토되는 시기는 제2기 추진 방식과도 관련된다고 읽을 수 있습니다."
+          ]
+        },
+        "kids": {
+          "facts": [
+            {
+              "text": "2026년 4월부터 국가・도의 교부금을 활용하고 부족한 만큼은 시가 부담해 초등학교 급식비를 완전히 무상으로 하고 있다고 적혀 있습니다.",
+              "where": "제2부 제2장 시책 9 현황"
+            },
+            {
+              "text": "아이가 많은 가구의 부담을 덜기 위해 시 자체의 급식비 무상화를 계속한다고 합니다.",
+              "where": "제2부 제2장 시책 9 구체적 추진 내용"
+            },
+            {
+              "text": "지표에 \"안심하고 아이를 키울 수 있는 도시라고 생각하는 보호자의 비율\"을 두고, 2025학년도 기준값을 85.0%로 하고 있습니다.",
+              "where": "제3장 2（2）지표 목록"
+            },
+            {
+              "text": "아이 수의 감소에 맞춰 학교 시설의 총량을 적정하게 할 필요가 있다고 합니다.",
+              "where": "제2부 제2장 시책 3・시책 12 현황"
+            }
+          ],
+          "view": [
+            "이 안은 아이 수가 줄어드는 것을 전제로 학교 수를 맞추는 서술이며, 아이나 육아 세대를 늘리기 위한 목표는 본문에 보이지 않습니다.",
+            "급식비 무상화 등 육아 부담을 덜어 주는 사업은 육아 세대가 살 곳을 고를 때의 재료 중 하나가 될 수 있다고 읽을 수 있습니다. 동부의 학교와 지역의 좋은 점을 어떻게 알릴지와 함께 생각해 볼 여지가 있습니다."
+          ]
+        }
+      }
+    },
+    "tr": {
+      "lead": "Bu, Komaki Şehri'nin eğitime ilişkin temel düşüncelerini (Eğitim Tüzüğü) ve 2027 mali yılından itibaren 10 yıl boyunca yürüteceği eğitim çalışmalarını (Eğitimi Geliştirme Temel Planı) bir araya getiren taslaktır.",
+      "summary": [
+        "Önceki tüzük ve planın yapılmasından bu yana on yıl geçti ve mevcut plan 2026 mali yılında bitiyor; bu yüzden taslak, önümüzdeki 10 yılın eğitim yönünü belirliyor.",
+        "Temel düşüncesi, yerel tarihten yola çıkarak sevgiyi, hayalleri ve yaşama gücünü geliştirmektir; 7 temel hedef ve 26 tedbir koyuyor.",
+        "Yalnızca okuldaki öğrenmeyi değil, okula gitmeyen veya yurt dışı kökenli çocuklara destek, okul binaları, okula gidiş güvenliği, yaşam boyu öğrenme, spor ve kültürel mirası da kapsıyor.",
+        "Plan, 2027 mali yılından 2036 mali yılına kadar 10 yıl sürüyor ve 2031 mali yılı civarında ara gözden geçirme öngörülüyor.",
+        "Görüşler 27 Kasım – 28 Aralık 2026 tarihleri arasında alınıyor."
+      ],
+      "points": [
+        {
+          "h": "7 temel hedef ve 26 tedbir",
+          "body": "7 temel hedef şunlardır: öğrenme, her çocuğa uygun eğitim, güvenli eğitim ortamı, duygusal gelişim, yaşam boyu öğrenme, spor, yerel tarih ve kültür. Her tedbirde mevcut durum ve sorunlar, somut adımlar ve sorumlu birim yazıyor.",
+          "where": "Bölüm 1, Böl. 1, 2 Temel hedefler / Bölüm 2, Böl. 2"
+        },
+        {
+          "h": "Okul yeniden düzenlemesi nasıl ilerleyecek",
+          "body": "Shinooka'da 5 ilkokul ve 3 ortaokulun Nisan 2027'de 2 ilkokul ve 2 ortaokula dönüştürülmesinin birinci aşama olarak kararlaştırıldığı yazıyor. İkinci aşama, çocuk sayısındaki azalma ve binaların eskimesi izlenerek ele alınacak; somut olarak ilerletilirken yerel halkla yeniden görüşülecek. Kitazato ve Habashita'da da görüşmeler sürecek.",
+          "where": "Bölüm 2, Böl. 2, Tedbir 3"
+        },
+        {
+          "h": "İlkokul–ortaokul bütünleşik eğitimin incelenmesi",
+          "body": "Yeniden düzenleme nedeniyle binalar yeniden yapılırken, tesis planları hazırlanırken ilkokul–ortaokul bütünleşik eğitimin getirilmesi de dahil incelenecek. Kreş ve anaokulları ile ilkokul arasındaki bağın güçlendirilmesi de sayılıyor.",
+          "where": "Bölüm 2, Böl. 2, Tedbir 4"
+        },
+        {
+          "h": "Okul yolları ve okul servisi",
+          "body": "Okula gidiş-gelişin güvenliği ortak denetimler, tabelalar ve işaretler ile renkli boyalarla korunacak. Yeniden düzenlemeden sonra uzaktan gelecek çocuklar için okul servisinde güvenlik önceliklidir; çocukları gözleyen gönüllülerin azalması da sorun olarak belirtiliyor.",
+          "where": "Bölüm 2, Böl. 2, Tedbir 3 ve 13"
+        },
+        {
+          "h": "Okula gitmeyen, özel ihtiyaçlı ve yurt dışı kökenli çocuklara destek",
+          "body": "Her çocuğun durumuna uygun eğitim ikinci temel hedeftir. Okula gitmeyen çocuklara destek, özel eğitim, Japonca öğretimine ihtiyaç duyan çocuklar için eğitim ve ekonomik olarak zorlanan ailelere okul yardımı sayılıyor.",
+          "where": "Bölüm 2, Böl. 2, Temel hedef 2 (Tedbir 6–9)"
+        },
+        {
+          "h": "Ücretsiz okul yemeği sürüyor",
+          "body": "Nisan 2026'dan beri ilkokul yemeklerinin tamamen ücretsiz olduğu yazıyor. Üçüncü ve sonraki çocuklar gibi gruplara yönelik şehrin kendi ücretsiz yemek uygulaması da sürecek.",
+          "where": "Bölüm 2, Böl. 2, Tedbir 9"
+        },
+        {
+          "h": "Eskiyen okul binaları",
+          "body": "Okul binalarının yaklaşık %80'i 30 yıl veya daha eski. Plan, okul tesislerinin toplam miktarının çocuk sayısındaki azalmaya göre ayarlanmasını ve ömür uzatma planının 10 yılda bir güncellenip 5 yılda bir gözden geçirilmesini sayıyor.",
+          "where": "Bölüm 2, Böl. 2, Tedbir 12"
+        }
+      ],
+      "rel": {
+        "east": {
+          "facts": [
+            {
+              "text": "Çocuk sayısının özellikle çok azaldığı Shinooka'nın Şubat 2026'da bir yeniden düzenleme planı yaptığı ve birinci aşamanın Nisan 2027'de uygulanacağı yazıyor.",
+              "where": "Bölüm 2, Böl. 2, Tedbir 3, mevcut durum"
+            },
+            {
+              "text": "Geçmiş çalışmalara bakarken Shinooka'da \"Okulları Düşünme Toplantısı\" kurulduğunu ve plan yerel halkla görüşüldükten sonra yapıldığını belirtiyor.",
+              "where": "Ek 1, şimdiye kadarki çalışmalar"
+            },
+            {
+              "text": "Yeniden düzenlemenin ikinci aşaması, somut aşamaya geçildiğinde yerel halkla yeniden görüşmeyi içerecek.",
+              "where": "Bölüm 2, Böl. 2, Tedbir 3 ve 12, somut adımlar"
+            },
+            {
+              "text": "Yeniden düzenlemeden sonra da okul, aile ve bölgenin bağlantılı kalması için okul–bölge koordinatörleri, okullarla sayısı belirlenerek görevlendirilmeye devam edecek.",
+              "where": "Bölüm 2, Böl. 2, Tedbir 5, somut adımlar"
+            }
+          ],
+          "view": [
+            "Tokadai New Town veya East Community Center gibi doğu bölgesinin kendi adları metinde geçmiyor. Doğuda okul görüşmeleri aynı zamanda bölgenin de görüşme zemini olduğundan, ikinci aşama görüşmelerinin ne zaman ve hangi biçimde yapılacağı bir tartışma konusu olabilir.",
+            "Okul bölgeleri genişledikçe bölgedeki gözetim ve koordinatörlerin rolü de değişebilir. Bu, yeniden düzenlemeden sonra bölge ile okulun nasıl bağlantılı kalacağını bölge tarafından da düşünmek için bir malzeme olabilir."
+          ]
+        },
+        "edu": {
+          "facts": [
+            {
+              "text": "İkinci aşama, gelecekteki çocuk sayısı azalışı ve okul binalarının eskimesi izlenerek ele alınacak.",
+              "where": "Bölüm 2, Böl. 2, Tedbir 3, mevcut durum"
+            },
+            {
+              "text": "Yeniden düzenleme nedeniyle binalar yeniden yapılırken ilkokul–ortaokul bütünleşik eğitimin getirilmesi dahil somut olarak incelenecek.",
+              "where": "Bölüm 2, Böl. 2, Tedbir 4, somut adımlar"
+            },
+            {
+              "text": "Göstergelerden biri \"bölge bazında hazırlanan okul yeniden düzenleme planı sayısı\"; 2025 mali yılı başlangıç değeri 1 bölge.",
+              "where": "Böl. 3, 2 (2) Gösterge listesi"
+            },
+            {
+              "text": "Çocuk sayısı azalırsa çocukların birbirleriyle ilişki kurarak öğrenme fırsatlarının ve etkinlik alanının daralmasından endişe ediliyor.",
+              "where": "Bölüm 2, Böl. 2, Tedbir 3, mevcut durum"
+            }
+          ],
+          "view": [
+            "İkinci aşamanın ele alınıp alınmayacağı çocuk sayısındaki gidişe bağlı yazıldığı için, Shinooka'da çocuk sayısının nasıl değişeceği ikinci aşamanın incelenmesiyle doğrudan ilgili okunabilir.",
+            "Yeniden düzenleme göstergesi kaç bölgede plan yapıldığını sayıyor; yeniden düzenlemeden sonra öğrenmenin nasıl gittiğini ölçmüyor. Yeniden düzenlenen okullardaki eğitimin kalitesinin nasıl doğrulanacağı bir tartışma konusu olabilir.",
+            "İlkokul–ortaokul bütünleşik eğitimin incelenmesi \"yeniden yapılırken\" ile bağlantılı yazıldığı için, Shinooka'da ne zaman ele alınacağı ikinci aşamanın ilerleyişiyle de ilgili okunabilir."
+          ]
+        },
+        "kids": {
+          "facts": [
+            {
+              "text": "Nisan 2026'dan beri devlet ve il hibeleri kullanılarak, eksik kalan kısmı şehir karşılayarak ilkokul yemeklerinin tamamen ücretsiz olduğu yazıyor.",
+              "where": "Bölüm 2, Böl. 2, Tedbir 9, mevcut durum"
+            },
+            {
+              "text": "Çok çocuklu ailelerin yükünü hafifletmek için şehrin kendi ücretsiz okul yemeği uygulaması sürecek.",
+              "where": "Bölüm 2, Böl. 2, Tedbir 9, somut adımlar"
+            },
+            {
+              "text": "Göstergelerden biri \"şehrin içi rahat çocuk yetiştirilebilecek bir yer olduğunu düşünen veli oranı\"; 2025 mali yılı başlangıç değeri %85,0.",
+              "where": "Böl. 3, 2 (2) Gösterge listesi"
+            },
+            {
+              "text": "Okul tesislerinin toplam miktarının çocuk sayısındaki azalmaya göre ayarlanması gerektiği söyleniyor.",
+              "where": "Bölüm 2, Böl. 2, Tedbir 3 ve 12, mevcut durum"
+            }
+          ],
+          "view": [
+            "Bu taslak çocuk sayısının azalacağını varsayıp okul sayısını ona göre ayarlıyor; çocuk veya çocuklu hane sayısını artırmaya yönelik bir hedef metinde görünmüyor.",
+            "Ücretsiz okul yemeği gibi çocuk yetiştirme yükünü hafifleten çalışmalar, çocuklu ailelerin nerede yaşayacağını seçerken bir etken olabilir diye okunabilir. Doğudaki okulların ve bölgenin iyi yönlerinin nasıl anlatılacağıyla birlikte düşünmeye yer var."
+          ]
+        }
+      }
+    },
+    "ne": {
+      "lead": "यो कोमाकी सहरको शिक्षासम्बन्धी आधारभूत सोच (शिक्षा बडापत्र) र आर्थिक वर्ष २०२७ देखि १० वर्षसम्म गरिने शिक्षाका कामहरू (शिक्षा प्रवर्धन आधारभूत योजना) समेटिएको मस्यौदा हो।",
+      "summary": [
+        "अघिल्लो बडापत्र र योजना बनाएको दश वर्ष भयो र हालको योजना आर्थिक वर्ष २०२६ मा सकिन्छ, त्यसैले यो मस्यौदाले आगामी १० वर्षको शिक्षाको दिशा तय गर्छ।",
+        "स्थानीय इतिहासका आधारमा माया, सपना र बाँच्ने शक्ति हुर्काउने आधारभूत सोच हो, र ७ वटा आधारभूत लक्ष्य तथा २६ वटा उपाय राखिएका छन्।",
+        "यसमा विद्यालयको सिकाइ मात्र होइन, विद्यालय नजाने वा विदेशी जरा भएका बालबालिकालाई सहयोग, विद्यालयका भवन, विद्यालय आउजाउको सुरक्षा, जीवनभरको सिकाइ, खेलकुद र सांस्कृतिक सम्पदा पनि पर्छन्।",
+        "योजनाको अवधि आर्थिक वर्ष २०२७ देखि आर्थिक वर्ष २०३६ सम्मको १० वर्ष हो, र आर्थिक वर्ष २०३१ को आसपास मध्यावधि समीक्षा गर्ने भनिएको छ।",
+        "राय २०२६ नोभेम्बर २७ देखि डिसेम्बर २८ सम्म लिइन्छ।"
+      ],
+      "points": [
+        {
+          "h": "७ आधारभूत लक्ष्य र २६ उपाय",
+          "body": "सिकाइ, प्रत्येक बालबालिकालाई उपयुक्त शिक्षा, सुरक्षित शैक्षिक वातावरण, मनको विकास, जीवनभरको सिकाइ, खेलकुद, र स्थानीय इतिहास तथा संस्कृति — यी ७ वटा आधारभूत लक्ष्य हुन्। प्रत्येक उपायमा हालको अवस्था र समस्या, ठोस कार्य र जिम्मेवार शाखा लेखिएको छ।",
+          "where": "भाग १, अध्याय १, २ आधारभूत लक्ष्य／भाग २, अध्याय २"
+        },
+        {
+          "h": "विद्यालय पुनर्संरचना कसरी अघि बढ्छ",
+          "body": "शिनोओका क्षेत्रमा २०२७ अप्रिलमा ५ प्राथमिक र ३ आधारभूत माध्यमिक विद्यालयलाई २ र २ बनाउने पहिलो चरण तय भएको लेखिएको छ। दोस्रो चरण बालबालिकाको संख्या घटेको र भवन पुरानो भएको हेरेर विचार गरिन्छ, र ठोस रूपमा अघि बढाउँदा फेरि स्थानीय बासिन्दासँग छलफल गरिन्छ। किताजातो र हाबाशिता क्षेत्रमा पनि छलफल अघि बढाइनेछ।",
+          "where": "भाग २, अध्याय २, उपाय ३"
+        },
+        {
+          "h": "प्राथमिक–माध्यमिक एकीकृत शिक्षाको विचार",
+          "body": "पुनर्संरचनाका कारण भवन पुनर्निर्माण गर्दा, भौतिक संरचनाको योजना बनाउने क्रममा प्राथमिक–माध्यमिक एकीकृत शिक्षा लागू गर्ने कुरा समेत विचार गरिन्छ। बालवाटिका र किन्डरगार्टेनलाई प्राथमिक विद्यालयसँग जोड्ने कुरा पनि उल्लेख छ।",
+          "where": "भाग २, अध्याय २, उपाय ४"
+        },
+        {
+          "h": "विद्यालय जाने बाटो र स्कुल बस",
+          "body": "संयुक्त निरीक्षण, पोस्टर तथा चिन्ह र रङ्गको चिन्हले विद्यालय आउजाउको सुरक्षा गरिन्छ। पुनर्संरचनापछि टाढाबाट आउने बालबालिकाका लागि स्कुल बसमा सुरक्षालाई पहिलो प्राथमिकता दिइन्छ, र निगरानी गर्ने स्वयंसेवक घट्दै गएको कुरा समस्याका रूपमा उल्लेख छ।",
+          "where": "भाग २, अध्याय २, उपाय ३ र १३"
+        },
+        {
+          "h": "विद्यालय नजाने, विशेष आवश्यकता भएका र विदेशी जरा भएका बालबालिकालाई सहयोग",
+          "body": "प्रत्येक बालबालिकाको अवस्था अनुसारको शिक्षा दोस्रो आधारभूत लक्ष्य हो। विद्यालय नजाने बालबालिकालाई सहयोग, विशेष शिक्षा, जापानी भाषा सिकाउनुपर्ने बालबालिकाका लागि शिक्षा, र आर्थिक रूपमा कठिन परिवारलाई विद्यालय सहायता सूचीबद्ध छन्।",
+          "where": "भाग २, अध्याय २, आधारभूत लक्ष्य २ (उपाय ६–९)"
+        },
+        {
+          "h": "निःशुल्क विद्यालय खाना जारी रहन्छ",
+          "body": "२०२६ अप्रिलदेखि प्राथमिक विद्यालयको खाना पूर्ण रूपमा निःशुल्क गरिएको लेखिएको छ। तेस्रो बच्चा र त्यसपछिका बच्चा आदिलाई लक्षित गरी सहरले आफ्नै तरिकाले दिने निःशुल्क खाना पनि जारी रहनेछ।",
+          "where": "भाग २, अध्याय २, उपाय ९"
+        },
+        {
+          "h": "पुराना हुँदै गएका विद्यालय भवन",
+          "body": "विद्यालयका भवनमध्ये करिब ८०% ३० वर्ष वा सोभन्दा पुराना छन्। बालबालिका घटेसँगै विद्यालय संरचनाको कुल परिमाण उपयुक्त बनाउने, र भवनको आयु बढाउने योजना १० वर्षमा अद्यावधिक गरी ५ वर्षमा समीक्षा गर्ने कुरा उल्लेख छ।",
+          "where": "भाग २, अध्याय २, उपाय १२"
+        }
+      ],
+      "rel": {
+        "east": {
+          "facts": [
+            {
+              "text": "बालबालिकाको संख्या विशेष गरी धेरै घटेको क्षेत्रका रूपमा शिनोओकाले २०२६ फेब्रुअरीमा पुनर्संरचना योजना बनायो र २०२७ अप्रिलमा पहिलो चरणको पुनर्संरचना हुने भएको लेखिएको छ।",
+              "where": "भाग २, अध्याय २, उपाय ३, हालको अवस्था"
+            },
+            {
+              "text": "अहिलेसम्मका प्रयासका रूपमा शिनोओकामा \"विद्यालयबारे सोच्ने भेला\" स्थापना गरी स्थानीय मानिससँग छलफल गरेपछि योजना बनाइएको भनी फर्केर हेरिएको छ।",
+              "where": "परिशिष्ट १, अहिलेसम्मका प्रयास"
+            },
+            {
+              "text": "पुनर्संरचनाको दोस्रो चरण ठोस रूपमा अघि बढाउने बेला फेरि स्थानीय बासिन्दासँग छलफल गरिनेछ।",
+              "where": "भाग २, अध्याय २, उपाय ३ र १२, ठोस कार्य"
+            },
+            {
+              "text": "पुनर्संरचनापछि पनि विद्यालय, परिवार र समुदाय जोडिइरहून् भनेर विद्यालय–समुदाय संयोजकलाई विद्यालयसँग समन्वय गरी संख्या तय गरेर पठाइनेछ।",
+              "where": "भाग २, अध्याय २, उपाय ५, ठोस कार्य"
+            }
+          ],
+          "view": [
+            "तोकादाइ नयाँ सहर वा पूर्वी सामुदायिक केन्द्र जस्ता पूर्वी क्षेत्रकै नाम मूल पाठमा देखिँदैन। पूर्वमा विद्यालयबारेको छलफल समुदायको छलफलको थलो पनि बन्दै आएकाले दोस्रो चरणको छलफल कहिले र कस्तो रूपमा हुन्छ भन्ने कुरा बहसको विषय बन्न सक्छ।",
+            "विद्यालय क्षेत्र फराकिलो भएपछि समुदायको निगरानी र संयोजकको भूमिका पनि बदलिन सक्छ भनेर बुझ्न सकिन्छ। पुनर्संरचनापछि समुदाय र विद्यालय कसरी जोडिइरहने भन्ने कुरा समुदायको तर्फबाट पनि सोच्ने सामग्री हुन सक्छ।"
+          ]
+        },
+        "edu": {
+          "facts": [
+            {
+              "text": "दोस्रो चरण भविष्यमा बालबालिकाको संख्या घट्ने र विद्यालय भवन पुरानो हुने कुरा हेरेर विचार गरिनेछ।",
+              "where": "भाग २, अध्याय २, उपाय ३, हालको अवस्था"
+            },
+            {
+              "text": "पुनर्संरचनाका कारण भवन पुनर्निर्माण गर्दा प्राथमिक–माध्यमिक एकीकृत शिक्षा लागू गर्ने कुरा समेत ठोस रूपमा विचार गरिनेछ।",
+              "where": "भाग २, अध्याय २, उपाय ४, ठोस कार्य"
+            },
+            {
+              "text": "एउटा सूचक \"क्षेत्रगत विद्यालय पुनर्संरचना योजना बनेको संख्या\" हो, जसको आर्थिक वर्ष २०२५ को आधार मान १ क्षेत्र हो।",
+              "where": "अध्याय ३, २ (२) सूचक सूची"
+            },
+            {
+              "text": "बालबालिका घटेमा उनीहरूले एकअर्कासँग मिलेर सिक्ने अवसर र गतिविधिको दायरा साँघुरिने चिन्ता व्यक्त गरिएको छ।",
+              "where": "भाग २, अध्याय २, उपाय ३, हालको अवस्था"
+            }
+          ],
+          "view": [
+            "दोस्रो चरण विचार गर्ने कि नगर्ने बालबालिकाको संख्याको चालमा भर पर्ने गरी लेखिएकाले शिनोओका क्षेत्रमा बालबालिकाको संख्या अब कस्तो हुन्छ भन्ने कुरा दोस्रो चरणको विचारसँग प्रत्यक्ष जोडिएको भनेर बुझ्न सकिन्छ।",
+            "पुनर्संरचनाको सूचकले कति क्षेत्रमा योजना बन्यो भन्ने गणना गर्छ, पुनर्संरचनापछिको सिकाइ कस्तो छ भन्ने मापन गर्दैन। पुनर्संरचना गरिएका विद्यालयमा शिक्षाको गुणस्तर कसरी जाँच गर्ने भन्ने बहसको विषय बन्न सक्छ।",
+            "प्राथमिक–माध्यमिक एकीकृत शिक्षाको विचार \"पुनर्निर्माण गर्दा\" सँग जोडेर लेखिएकाले शिनोओकामा यो कहिले विचार हुन्छ भन्ने कुरा दोस्रो चरण कसरी अघि बढ्छ भन्नेसँग पनि सम्बन्धित भनेर बुझ्न सकिन्छ।"
+          ]
+        },
+        "kids": {
+          "facts": [
+            {
+              "text": "२०२६ अप्रिलदेखि राष्ट्र र प्रिफेक्चरको अनुदान प्रयोग गरी बाँकी रकम सहरले व्यहोरेर प्राथमिक विद्यालयको खाना पूर्ण रूपमा निःशुल्क गरिएको लेखिएको छ।",
+              "where": "भाग २, अध्याय २, उपाय ९, हालको अवस्था"
+            },
+            {
+              "text": "धेरै बालबालिका भएका परिवारको भार हल्का पार्न सहरले आफ्नै तरिकाले दिने निःशुल्क विद्यालय खाना जारी रहनेछ।",
+              "where": "भाग २, अध्याय २, उपाय ९, ठोस कार्य"
+            },
+            {
+              "text": "एउटा सूचक \"निश्चिन्त भएर बालबालिका हुर्काउन सकिने सहर हो भन्ने अभिभावकको अनुपात\" हो, जसको आर्थिक वर्ष २०२५ को आधार मान ८५.०% हो।",
+              "where": "अध्याय ३, २ (२) सूचक सूची"
+            },
+            {
+              "text": "बालबालिका घटेसँगै विद्यालय संरचनाको कुल परिमाण उपयुक्त बनाउनुपर्ने भनिएको छ।",
+              "where": "भाग २, अध्याय २, उपाय ३ र १२, हालको अवस्था"
+            }
+          ],
+          "view": [
+            "यो मस्यौदा बालबालिका घट्ने कुरालाई मानेर विद्यालयको संख्या मिलाउने गरी लेखिएको छ; बालबालिका वा बच्चा हुर्काउने परिवार बढाउने लक्ष्य मूल पाठमा देखिँदैन।",
+            "निःशुल्क विद्यालय खाना जस्ता बच्चा हुर्काउने भार हल्का पार्ने कामहरू बच्चा भएका परिवारले बस्ने ठाउँ रोज्दा एउटा आधार बन्न सक्छन् भनेर बुझ्न सकिन्छ। पूर्वका विद्यालय र समुदायका राम्रा पक्ष कसरी बताउने भन्ने कुरासँगै सोच्ने ठाउँ छ।"
+          ]
+        }
+      }
+    },
+    "my": {
+      "lead": "ဤအချက်အလက်သည် ကိုမာကီမြို့၏ ပညာရေးဆိုင်ရာ အခြေခံအယူအဆများ (ပညာရေးပဋိညာဉ်စာတမ်း) နှင့် ၂၀၂၇ ဘဏ္ဍာရေးနှစ်မှစ၍ ၁၀ နှစ်အတွင်း ဆောင်ရွက်မည့် ပညာရေးလုပ်ငန်းများ (ပညာရေးမြှင့်တင်ရေး အခြေခံအစီအစဉ်) ကို စုစည်းထားသော မူကြမ်းဖြစ်သည်။",
+      "summary": [
+        "ယခင်ပဋိညာဉ်စာတမ်းနှင့် အစီအစဉ်ကို ပြုလုပ်ပြီး ဆယ်နှစ်ကြာခဲ့ပြီဖြစ်ပြီး လက်ရှိအစီအစဉ်သည် ၂၀၂၆ ဘဏ္ဍာရေးနှစ်တွင် ပြီးဆုံးသဖြင့် ဤမူကြမ်းသည် လာမည့် ၁၀ နှစ်၏ ပညာရေးဦးတည်ချက်ကို သတ်မှတ်သည်။",
+        "ဒေသသမိုင်းကို အခြေခံ၍ ချစ်ခြင်းမေတ္တာ၊ အိပ်မက်များနှင့် အသက်ရှင်နိုင်စွမ်းကို မွေးမြူခြင်းသည် အခြေခံအယူအဆဖြစ်ပြီး အခြေခံရည်မှန်းချက် ၇ ခုနှင့် အစီအမံ ၂၆ ခု ထားရှိသည်။",
+        "ကျောင်းတွင် သင်ယူခြင်းသာမက ကျောင်းမတက်သော သို့မဟုတ် နိုင်ငံခြားနောက်ခံရှိသော ကလေးများအတွက် ပံ့ပိုးမှု၊ ကျောင်းအဆောက်အအုံများ၊ ကျောင်းအသွားအပြန် လုံခြုံရေး၊ တစ်သက်တာ သင်ယူမှု၊ အားကစားနှင့် ယဉ်ကျေးမှုအမွေအနှစ်များပါ ပါဝင်သည်။",
+        "အစီအစဉ်ကာလသည် ၂၀၂၇ ဘဏ္ဍာရေးနှစ်မှ ၂၀၃၆ ဘဏ္ဍာရေးနှစ်အထိ ၁၀ နှစ်ဖြစ်ပြီး ၂၀၃၁ ဘဏ္ဍာရေးနှစ်ဝန်းကျင်တွင် အလယ်ပိုင်း ပြန်လည်သုံးသပ်မည်ဟု ဆိုသည်။",
+        "မှတ်ချက်များကို ၂၀၂၆ ခုနှစ် နိုဝင်ဘာ ၂၇ ရက်မှ ဒီဇင်ဘာ ၂၈ ရက်အထိ လက်ခံသည်။"
+      ],
+      "points": [
+        {
+          "h": "အခြေခံရည်မှန်းချက် ၇ ခုနှင့် အစီအမံ ၂၆ ခု",
+          "body": "အခြေခံရည်မှန်းချက် ၇ ခုမှာ သင်ယူမှု၊ ကလေးတစ်ဦးချင်းနှင့် ကိုက်ညီသော ပညာရေး၊ လုံခြုံသော ပညာရေးပတ်ဝန်းကျင်၊ စိတ်ဓာတ်ကြီးထွားမှု၊ တစ်သက်တာ သင်ယူမှု၊ အားကစား၊ နှင့် ဒေသသမိုင်းနှင့် ယဉ်ကျေးမှုတို့ဖြစ်သည်။ အစီအမံတစ်ခုချင်းစီတွင် လက်ရှိအခြေအနေနှင့် ပြဿနာများ၊ တိကျသော လုပ်ဆောင်ချက်များနှင့် တာဝန်ယူသော ဌာနကို ရေးထားသည်။",
+          "where": "အပိုင်း ၁၊ အခန်း ၁၊ ၂ အခြေခံ ရည်မှန်းချက်များ／အပိုင်း ၂၊ အခန်း ၂"
+        },
+        {
+          "h": "ကျောင်းများ ပြန်လည်ဖွဲ့စည်းမှု ဆောင်ရွက်ပုံ",
+          "body": "ရှိနိုအိုကာဒေသတွင် ၂၀၂၇ ခုနှစ် ဧပြီလ၌ မူလတန်းကျောင်း ၅ ကျောင်းနှင့် အလယ်တန်းကျောင်း ၃ ကျောင်းကို ၂ ကျောင်းနှင့် ၂ ကျောင်း ဖြစ်စေရန် ပထမအဆင့်ကို ဆုံးဖြတ်ပြီးဖြစ်သည်ဟု ရေးထားသည်။ ဒုတိယအဆင့်ကို ကလေးအရေအတွက် ကျဆင်းပုံနှင့် အဆောက်အအုံ ဟောင်းနွမ်းပုံကို ကြည့်၍ စဉ်းစားမည်ဖြစ်ပြီး တိကျစွာ ဆောင်ရွက်သည့်အခါ ဒေသခံများနှင့် ထပ်မံ ဆွေးနွေးမည်ဟု ဆိုသည်။ Kitazato နှင့် Habashita ဒေသများတွင်လည်း ဆွေးနွေးမှုများ ဆက်လက်ဆောင်ရွက်မည်။",
+          "where": "အပိုင်း ၂၊ အခန်း ၂၊ အစီအမံ ၃"
+        },
+        {
+          "h": "မူလတန်း–အလယ်တန်း ပေါင်းစပ်ပညာရေး စဉ်းစားခြင်း",
+          "body": "ပြန်လည်ဖွဲ့စည်းမှုကြောင့် အဆောက်အအုံများ ပြန်လည်ဆောက်လုပ်သည့်အခါ ကျောင်းအဆောက်အအုံအစီအစဉ်များ ရေးဆွဲရာတွင် မူလတန်း–အလယ်တန်း ပေါင်းစပ်ပညာရေး ထည့်သွင်းခြင်းကိုပါ စဉ်းစားမည်။ မူကြိုကျောင်းများနှင့် မူလတန်းကျောင်းတို့၏ ဆက်စပ်မှုကို ခိုင်မာစေခြင်းကိုလည်း ဖော်ပြထားသည်။",
+          "where": "အပိုင်း ၂၊ အခန်း ၂၊ အစီအမံ ၄"
+        },
+        {
+          "h": "ကျောင်းသွားလမ်းများနှင့် ကျောင်းကား",
+          "body": "ပူးတွဲစစ်ဆေးမှု၊ ဆိုင်းဘုတ်များနှင့် အမှတ်အသားများ၊ အရောင်ခြယ်သခြင်းဖြင့် ကျောင်းအသွားအပြန် လုံခြုံရေးကို ထိန်းသိမ်းမည်။ ပြန်လည်ဖွဲ့စည်းပြီးနောက် ပိုဝေးသောနေရာမှ လာရမည့် ကလေးများအတွက် ကျောင်းကားတွင် လုံခြုံရေးကို ဦးစားပေးမည်ဖြစ်ပြီး စောင့်ကြည့်ပေးသော စေတနာ့ဝန်ထမ်းများ လျော့နည်းလာခြင်းကိုလည်း ပြဿနာအဖြစ် ဖော်ပြထားသည်။",
+          "where": "အပိုင်း ၂၊ အခန်း ၂၊ အစီအမံ ၃ နှင့် ၁၃"
+        },
+        {
+          "h": "ကျောင်းမတက်သော၊ အထူးလိုအပ်ချက်ရှိသော၊ နိုင်ငံခြားနောက်ခံရှိသော ကလေးများအတွက် ပံ့ပိုးမှု",
+          "body": "ကလေးတစ်ဦးချင်းစီ၏ အခြေအနေနှင့် ကိုက်ညီသော ပညာရေးသည် ဒုတိယ အခြေခံရည်မှန်းချက်ဖြစ်သည်။ ကျောင်းမတက်သော ကလေးများအတွက် ပံ့ပိုးမှု၊ အထူးပညာရေး၊ ဂျပန်ဘာသာ သင်ကြားရန်လိုသော ကလေးများအတွက် ပညာရေးနှင့် စီးပွားရေးအခက်အခဲရှိသော မိသားစုများအတွက် ကျောင်းတက်ရန် ထောက်ပံ့မှုတို့ကို စာရင်းပြုထားသည်။",
+          "where": "အပိုင်း ၂၊ အခန်း ၂၊ အခြေခံ ရည်မှန်းချက် ၂ (အစီအမံ ၆–၉)"
+        },
+        {
+          "h": "အခမဲ့ ကျောင်းနေ့လယ်စာ ဆက်လက်ပေးမည်",
+          "body": "၂၀၂၆ ခုနှစ် ဧပြီလမှစ၍ မူလတန်းကျောင်း နေ့လယ်စာကို လုံးဝ အခမဲ့ပေးထားသည်ဟု ရေးထားသည်။ တတိယမြောက်ကလေးနှင့် နောက်ပိုင်း ကလေးများ စသည်တို့ကို ရည်ရွယ်သော မြို့၏ ကိုယ်ပိုင် အခမဲ့နေ့လယ်စာ အစီအစဉ်ကိုလည်း ဆက်လက်ဆောင်ရွက်မည်။",
+          "where": "အပိုင်း ၂၊ အခန်း ၂၊ အစီအမံ ၉"
+        },
+        {
+          "h": "ဟောင်းနွမ်းလာသော ကျောင်းအဆောက်အအုံများ",
+          "body": "ကျောင်းအဆောက်အအုံများ၏ ၈၀% ခန့်သည် အသက် ၃၀ နှစ် သို့မဟုတ် ထို့ထက်ပိုသည်။ ကလေးအရေအတွက် ကျဆင်းမှုနှင့်အညီ ကျောင်းအဆောက်အအုံ စုစုပေါင်းပမာဏကို သင့်လျော်အောင် ညှိခြင်းနှင့် သက်တမ်းတိုးအစီအစဉ်ကို ၁၀ နှစ်တစ်ကြိမ် ပြင်ဆင်ပြီး ၅ နှစ်တစ်ကြိမ် ပြန်လည်သုံးသပ်ခြင်းကို ဖော်ပြထားသည်။",
+          "where": "အပိုင်း ၂၊ အခန်း ၂၊ အစီအမံ ၁၂"
+        }
+      ],
+      "rel": {
+        "east": {
+          "facts": [
+            {
+              "text": "ကလေးအရေအတွက် အထူးကျဆင်းသော ဒေသအဖြစ် ရှိနိုအိုကာတွင် ၂၀၂၆ ခုနှစ် ဖေဖော်ဝါရီလ၌ ပြန်လည်ဖွဲ့စည်းရေး အစီအစဉ်ရေးဆွဲခဲ့ပြီး ၂၀၂၇ ခုနှစ် ဧပြီလတွင် ပထမအဆင့် ဆောင်ရွက်မည်ဟု ရေးထားသည်။",
+              "where": "အပိုင်း ၂၊ အခန်း ၂၊ အစီအမံ ၃၊ လက်ရှိအခြေအနေ"
+            },
+            {
+              "text": "ယခုအထိ လုပ်ဆောင်ချက်များကို ပြန်ကြည့်ရာတွင် ရှိနိုအိုကာတွင် \"ကျောင်းများကို စဉ်းစားသော အစည်းအဝေး\" ဖွဲ့စည်းပြီး ဒေသခံများနှင့် ဆွေးနွေးပြီးမှ အစီအစဉ်ရေးဆွဲခဲ့သည်ဟု ဖော်ပြထားသည်။",
+              "where": "နောက်ဆက်တွဲ ၁၊ ယခုအထိ လုပ်ဆောင်ချက်များ"
+            },
+            {
+              "text": "ပြန်လည်ဖွဲ့စည်းမှု ဒုတိယအဆင့်ကို တိကျစွာ ဆောင်ရွက်သည့်အခါ ဒေသခံများနှင့် ထပ်မံ ဆွေးနွေးမည်။",
+              "where": "အပိုင်း ၂၊ အခန်း ၂၊ အစီအမံ ၃ နှင့် ၁၂၊ တိကျသော လုပ်ဆောင်ချက်များ"
+            },
+            {
+              "text": "ပြန်လည်ဖွဲ့စည်းပြီးနောက်တွင်ပါ ကျောင်း၊ မိသားစုနှင့် ရပ်ရွာ ဆက်စပ်နေစေရန် ကျောင်း–ရပ်ရွာ ညှိနှိုင်းရေးမှူးများကို ကျောင်းများနှင့် ညှိနှိုင်း၍ အရေအတွက်သတ်မှတ်ကာ စေလွှတ်မည်။",
+              "where": "အပိုင်း ၂၊ အခန်း ၂၊ အစီအမံ ၅၊ တိကျသော လုပ်ဆောင်ချက်များ"
+            }
+          ],
+          "view": [
+            "Tokadai New Town သို့မဟုတ် East Community Center ကဲ့သို့ အရှေ့ဒေသ၏ အမည်များသည် စာသားတွင် မတွေ့ရပါ။ အရှေ့ဘက်တွင် ကျောင်းဆွေးနွေးပွဲများသည် ရပ်ရွာဆွေးနွေးရာနေရာလည်း ဖြစ်လာခဲ့သဖြင့် ဒုတိယအဆင့် ဆွေးနွေးပွဲများကို မည်သည့်အချိန်၊ မည်သည့်ပုံစံဖြင့် ကျင်းပမည်ဆိုသည်မှာ ဆွေးနွေးစရာ ဖြစ်နိုင်သည်။",
+            "ကျောင်းဒေသများ ကျယ်လာသည်နှင့်အမျှ ရပ်ရွာစောင့်ကြည့်မှုနှင့် ညှိနှိုင်းရေးမှူးများ၏ အခန်းကဏ္ဍလည်း ပြောင်းလဲနိုင်သည်ဟု ဖတ်နိုင်သည်။ ပြန်လည်ဖွဲ့စည်းပြီးနောက် ရပ်ရွာနှင့် ကျောင်း မည်သို့ ဆက်စပ်နေမည်ကို ရပ်ရွာဘက်မှလည်း စဉ်းစားရန် ပစ္စည်းဖြစ်နိုင်သည်။"
+          ]
+        },
+        "edu": {
+          "facts": [
+            {
+              "text": "ဒုတိယအဆင့်ကို နောင်တွင် ကလေးအရေအတွက် ကျဆင်းပုံနှင့် ကျောင်းအဆောက်အအုံ ဟောင်းနွမ်းပုံကို ကြည့်၍ စဉ်းစားမည်။",
+              "where": "အပိုင်း ၂၊ အခန်း ၂၊ အစီအမံ ၃၊ လက်ရှိအခြေအနေ"
+            },
+            {
+              "text": "ပြန်လည်ဖွဲ့စည်းမှုကြောင့် အဆောက်အအုံများ ပြန်လည်ဆောက်လုပ်သည့်အခါ မူလတန်း–အလယ်တန်း ပေါင်းစပ်ပညာရေး ထည့်သွင်းခြင်းကိုပါ တိကျစွာ စဉ်းစားမည်။",
+              "where": "အပိုင်း ၂၊ အခန်း ၂၊ အစီအမံ ၄၊ တိကျသော လုပ်ဆောင်ချက်များ"
+            },
+            {
+              "text": "ညွှန်းကိန်းတစ်ခုမှာ \"ဒေသအလိုက် ကျောင်းပြန်လည်ဖွဲ့စည်းရေး အစီအစဉ် ရေးဆွဲပြီးသော အရေအတွက်\" ဖြစ်ပြီး ၂၀၂၅ ဘဏ္ဍာရေးနှစ်၏ အခြေခံတန်ဖိုးမှာ ၁ ဒေသ ဖြစ်သည်။",
+              "where": "အခန်း ၃၊ ၂ (၂) ညွှန်းကိန်းစာရင်း"
+            },
+            {
+              "text": "ကလေးများ လျော့နည်းလာပါက ကလေးချင်း အပြန်အလှန် သင်ယူနိုင်သော အခွင့်အလမ်းများနှင့် လှုပ်ရှားမှုအတိုင်းအတာ ကျဉ်းမြောင်းလာမည်ကို စိုးရိမ်သည်။",
+              "where": "အပိုင်း ၂၊ အခန်း ၂၊ အစီအမံ ၃၊ လက်ရှိအခြေအနေ"
+            }
+          ],
+          "view": [
+            "ဒုတိယအဆင့်ကို စဉ်းစားမည်၊ မစဉ်းစားမည်သည် ကလေးအရေအတွက်၏ အပြောင်းအလဲအပေါ် မူတည်၍ ရေးထားသဖြင့် ရှိနိုအိုကာတွင် ကလေးအရေအတွက် နောက်ပိုင်း မည်သို့ ဖြစ်လာမည်ဆိုသည်မှာ ဒုတိယအဆင့် စဉ်းစားမှုနှင့် တိုက်ရိုက်ဆက်စပ်သည်ဟု ဖတ်နိုင်သည်။",
+            "ပြန်လည်ဖွဲ့စည်းမှုဆိုင်ရာ ညွှန်းကိန်းသည် ဒေသမည်မျှတွင် အစီအစဉ်ရေးဆွဲပြီးသည်ကို ရေတွက်ခြင်းဖြစ်ပြီး ပြန်လည်ဖွဲ့စည်းပြီးနောက် သင်ယူမှု မည်သို့ရှိသည်ကို တိုင်းတာခြင်း မဟုတ်ပါ။ ပြန်လည်ဖွဲ့စည်းထားသော ကျောင်းများ၏ ပညာရေးအရည်အသွေးကို မည်သို့ စစ်ဆေးမည်ဆိုသည်မှာ ဆွေးနွေးစရာ ဖြစ်နိုင်သည်။",
+            "မူလတန်း–အလယ်တန်း ပေါင်းစပ်ပညာရေး စဉ်းစားခြင်းကို \"ပြန်လည်ဆောက်လုပ်သည့်အခါ\" နှင့် ဆက်စပ်၍ ရေးထားသဖြင့် ရှိနိုအိုကာတွင် စဉ်းစားမည့်အချိန်သည် ဒုတိယအဆင့် ဆောင်ရွက်ပုံနှင့်လည်း ဆက်စပ်သည်ဟု ဖတ်နိုင်သည်။"
+          ]
+        },
+        "kids": {
+          "facts": [
+            {
+              "text": "၂၀၂၆ ခုနှစ် ဧပြီလမှစ၍ နိုင်ငံနှင့် ခရိုင်၏ ထောက်ပံ့ငွေကို အသုံးပြုကာ လိုအပ်သောအပိုင်းကို မြို့မှ ကျခံ၍ မူလတန်းကျောင်း နေ့လယ်စာကို လုံးဝ အခမဲ့ပေးထားသည်ဟု ရေးထားသည်။",
+              "where": "အပိုင်း ၂၊ အခန်း ၂၊ အစီအမံ ၉၊ လက်ရှိအခြေအနေ"
+            },
+            {
+              "text": "ကလေးများသော မိသားစုများ၏ ဝန်ထုပ်ဝန်ပိုးကို လျှော့ပေးရန် မြို့၏ ကိုယ်ပိုင် အခမဲ့ကျောင်းနေ့လယ်စာ အစီအစဉ်ကို ဆက်လက်ဆောင်ရွက်မည်။",
+              "where": "အပိုင်း ၂၊ အခန်း ၂၊ အစီအမံ ၉၊ တိကျသော လုပ်ဆောင်ချက်များ"
+            },
+            {
+              "text": "ညွှန်းကိန်းတစ်ခုမှာ \"စိတ်ချလက်ချ ကလေးမွေးမြူနိုင်သော မြို့ဟု ထင်သော မိဘများ၏ အချိုး\" ဖြစ်ပြီး ၂၀၂၅ ဘဏ္ဍာရေးနှစ်၏ အခြေခံတန်ဖိုးမှာ ၈၅.၀% ဖြစ်သည်။",
+              "where": "အခန်း ၃၊ ၂ (၂) ညွှန်းကိန်းစာရင်း"
+            },
+            {
+              "text": "ကလေးအရေအတွက် ကျဆင်းမှုနှင့်အညီ ကျောင်းအဆောက်အအုံ စုစုပေါင်းပမာဏကို သင့်လျော်အောင် ညှိရန် လိုအပ်သည်ဟု ဆိုသည်။",
+              "where": "အပိုင်း ၂၊ အခန်း ၂၊ အစီအမံ ၃ နှင့် ၁၂၊ လက်ရှိအခြေအနေ"
+            }
+          ],
+          "view": [
+            "ဤမူကြမ်းသည် ကလေးအရေအတွက် လျော့နည်းလာမည်ဟု ယူဆ၍ ကျောင်းအရေအတွက်ကို ညှိထားသော ရေးသားပုံဖြစ်ပြီး ကလေးများ သို့မဟုတ် ကလေးမွေးမြူသော မိသားစုများ တိုးပွားစေရန် ရည်မှန်းချက်ကို စာသားတွင် မတွေ့ရပါ။",
+            "အခမဲ့ကျောင်းနေ့လယ်စာကဲ့သို့ ကလေးမွေးမြူရေး ကုန်ကျစရိတ်ကို လျှော့ပေးသော လုပ်ငန်းများသည် ကလေးရှိသော မိသားစုများ နေထိုင်ရာနေရာ ရွေးချယ်ရာတွင် အကြောင်းရင်းတစ်ခု ဖြစ်နိုင်သည်ဟု ဖတ်နိုင်သည်။ အရှေ့ဘက်ရှိ ကျောင်းများနှင့် ရပ်ရွာ၏ ကောင်းမွန်သောအချက်များကို မည်သို့ ပြောပြမည်ဆိုသည်နှင့်အတူ စဉ်းစားစရာ နေရာရှိသည်။"
+          ]
+        }
+      }
+    }
+  }
+}
