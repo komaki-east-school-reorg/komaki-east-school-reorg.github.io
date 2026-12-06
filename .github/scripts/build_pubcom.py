@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-市のパブリックコメント（意見募集）のうち、東部・市全体の計画・教育・子どもに関わる案件を
+市のパブリックコメント（意見募集）のうち、東部・市全体の計画・教育・子ども・家族と暮らしに関わる案件を
 data/pubcom.json に組み立てる。2026-12-02 追加（ユーザー指示）。council.html#pubcom の
 「パブリックコメント（意見募集）」と、スケジュール（js/main.js の KomakiTokadaiEvents）の元。
 
@@ -14,6 +14,9 @@ data/pubcom.json に組み立てる。2026-12-02 追加（ユーザー指示）�
    ・題名に「東部」、または題名か本文に東部の地名（EAST_PLACE_KEYWORDS）      → reason "east"
    ・題名に市全体のまちづくり・都市計画・公共施設・交通の語                       → reason "city"
    ・題名に教育・学校・子ども・子育ての語                                         → reason "edu"
+   ・題名に家族・暮らしの語（男女共同参画・福祉・健康・住まいなど。LIFE_WORDS）    → reason "life"
+     （2026-12-06 ユーザー指示「男女共同参画は将来のこどもにもかかわる、東部の支えになる家族と社会に
+       関する案件。今後も同様の案件を取り込む」）
    （本文の語では拾わない。本文には「子ども」などがどの計画にも出てくるため。）
    状態（募集中・終了）は画面側が期間と今日の日付から決める。結果の公示があるかは "result"。
 
@@ -48,6 +51,9 @@ SCHEDULE_SINCE = "2026-12-02"   # このコーナーを置いた日。これよ�
 
 CITY_WORDS = ("まちづくり", "都市計画", "立地適正化", "公共施設", "総合計画", "交通", "道路", "駅", "公園")
 EDU_WORDS = ("教育", "学校", "こども", "子ども", "子育て")
+# 家族・暮らし（2026-12-06 ユーザー指示）。将来の子どもと、東部の支えになる家族・地域社会に関わる計画
+LIFE_WORDS = ("男女共同参画", "家族", "家庭", "結婚", "女性", "若者", "福祉", "高齢", "介護", "障がい", "障害",
+              "健康", "医療", "多文化", "共生", "人権", "住宅", "住まい", "定住", "防災")
 
 UPDATED_RE = re.compile(r"^更新日：\s*(\d{4})年(\d{1,2})月(\d{1,2})日")
 DATE_RE = re.compile(r"(\d{4})年(\d{1,2})月(\d{1,2})日")
@@ -148,6 +154,8 @@ def build():
             reasons.append("city")
         if any(k in title for k in EDU_WORDS):
             reasons.append("edu")
+        if any(k in title for k in LIFE_WORDS):
+            reasons.append("life")
         pid = name[:-4].rsplit("-", 1)[-1]
         it = {
             "id": pid,
@@ -172,7 +180,8 @@ def build():
     # gen＝パブコメジェネレータ（pubcom.html）が選べる案件。ピックアップの絞り込みをしない「すべての案件」
     # （2026-12-06 ユーザー指示「募集中の案件はすべてジェネレータの対象に」）。reasons は付けない
     gen = [{k: v for k, v in i.items() if k != "reasons"} for i in allc]
-    # items＝council.html#pubcom の一覧とスケジュール。東部・市全体・教育/子どもに絞る（2026-12-02 の決定のまま）
+    # items＝council.html#pubcom の一覧とスケジュール。東部・市全体・教育/子ども・家族/暮らしに絞る
+    # （2026-12-02 の決定、2026-12-06 に家族・暮らしを追加）
     items = [i for i in allc if i["reasons"]]
     total = len(items)
     items = items[:MAX_ITEMS]
@@ -181,10 +190,10 @@ def build():
               for i in items if i["end"] >= SCHEDULE_SINCE]
     events.sort(key=lambda e: (e["start"], e["date"], e["id"]))
     data = {
-        "description": ("市のパブリックコメント（意見募集）のうち、東部・市全体の計画・教育・子どもに関わるもの"
+        "description": ("市のパブリックコメント（意見募集）のうち、東部・市全体の計画・教育・子ども・家族と暮らしに関わるもの"
                         "（自動生成・手編集不可）。.github/scripts/build_pubcom.py が data/official_pages/"
                         + PREFIX + "*.txt から組み立てる。募集の終わりが遅い順に" + str(MAX_ITEMS) + "件。"
-                        "reasons は east（東部の地名）/ city（まちづくり・都市計画など）/ edu（教育・子ども）。"
+                        "reasons は east（東部の地名）/ city（まちづくり・都市計画など）/ edu（教育・子ども）/ life（家族・暮らし）。"
                         "submit は案件のページの「意見の提出方法」（pubcom.html のパブコメジェネレータが日本語のまま出す）。"
                         "gen はパブコメジェネレータ（pubcom.html）が選べる案件で、絞り込みをしないすべての案件（2026-12-06）。"
                         "events はスケジュールに自動で載る募集期間（events.json に同じ \"pubcom\" の予定があれば描かない）。"),

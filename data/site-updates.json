@@ -3,6 +3,14 @@
   "updates": [
     {
       "date": "2026-12-06",
+      "type": "content",
+      "ja": "「第5次小牧市男女共同参画基本計画ハーモニー5（案）」の意見募集を掲載",
+      "en": "Public comment period listed on the council page and schedule",
+      "link": "council.html#pubcom",
+      "auto_key": "pubcom:53002"
+    },
+    {
+      "date": "2026-12-06",
       "type": "feature",
       "ja": "市の意見募集に出す意見文をつくる「パブコメジェネレータ」を公開",
       "en": "Public Comment Generator added: write a comment for a city consultation",

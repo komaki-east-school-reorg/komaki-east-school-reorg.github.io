@@ -630,6 +630,19 @@ DESCRIPTION:Ngày cụ thể chưa được công bố. Sự kiện đư
 URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=vi
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-05-komaki-saihen@komaki-east-school-reorg.github.io
+DTSTAMP:20270105T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270106
+SUMMARY:Lấy ý kiến công chúng về dự thảo Kế hoạch cơ b
+ ản bình đẳng giới lần thứ 5 của thành phố Komaki "Harmo
+ ny 5" (lấy ý kiến)
+DESCRIPTION:Các mốc thời gian này do một trang do người dân l
+ ập tổng hợp. Hãy kiểm tra thông báo chính thức trong giấ
+ y tờ thành phố gửi.
+URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=vi
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-02-28-komaki-saihen@komaki-east-school-reorg.github.io
 DTSTAMP:20270228T000000Z
 DTSTART;VALUE=DATE:20270201

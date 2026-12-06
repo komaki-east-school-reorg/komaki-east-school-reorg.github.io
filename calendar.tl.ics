@@ -623,6 +623,18 @@ DESCRIPTION:Hindi pa inaanunsyo ang petsa. Itinala ito bilang inanunsyong
 URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=tl
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-05-komaki-saihen@komaki-east-school-reorg.github.io
+DTSTAMP:20270105T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270106
+SUMMARY:Public comment sa draft ng ika-5 Batayang Plano para sa Pagkakapa
+ ntay-pantay ng Kasarian ng Komaki "Harmony 5" (pagtanggap ng opinyon)
+DESCRIPTION:Ang mga petsang ito ay tinipon ng isang site na pinapatakbo n
+ g mga residente. Tingnan ang mga dokumentong ipinadala ng lungsod para s
+ a opisyal na abiso.
+URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=tl
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-02-28-komaki-saihen@komaki-east-school-reorg.github.io
 DTSTAMP:20270228T000000Z
 DTSTART;VALUE=DATE:20270201

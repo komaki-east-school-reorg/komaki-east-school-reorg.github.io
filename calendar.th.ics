@@ -755,6 +755,22 @@ DESCRIPTION:ยังไม่ได้ประกาศวันที
 URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=th
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-05-komaki-saihen@komaki-east-school-reorg.github.io
+DTSTAMP:20270105T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270106
+SUMMARY:การรับฟังความคิดเห็นส
+ าธารณะเกี่ยวกับแผนพื้นฐา
+ นความเท่าเทียมทางเพศ ฉบั
+ บที่ 5 ของเมืองโคมากิ "Harmony 5" (
+ ร่าง) (รับฟังความคิดเห็น)
+DESCRIPTION:วันที่เหล่านี้รวบรวม
+ โดยเว็บไซต์ของผู้อยู่อาศ
+ ัย ประกาศทางการโปรดดูจาก
+ เอกสารที่เมืองส่งมา
+URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=th
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-02-28-komaki-saihen@komaki-east-school-reorg.github.io
 DTSTAMP:20270228T000000Z
 DTSTART;VALUE=DATE:20270201

@@ -97,7 +97,7 @@ jobs:
       - name: Build eastern-district city-planning list
         run: python3 .github/scripts/build_toshikeikaku.py
 
-      # 市のパブリックコメントのうち、東部・市全体の計画・教育・子どもに関わるもの（council.html#pubcom と
+      # 市のパブリックコメントのうち、東部・市全体の計画・教育・子ども・家族と暮らしに関わるもの（council.html#pubcom と
       # スケジュール。2026-12-02）。これも市サーバへは行かず、直前の fetch_news.py のスナップショットを読むだけ。
       - name: Build public comment list
         run: python3 .github/scripts/build_pubcom.py
@@ -434,7 +434,7 @@ jobs:
                review.html に出るので、手で書き足してはいけない。学校再編そのものの事実が書かれていた
                場合にかぎり、通常どおり扱う
             2-e. **変更が data/official_pages/admin-shisei-shisei-2-* なら、それは市のパブリックコメントのページ（監視のみ）**。
-               東部・市全体の計画・教育・子どもに関わる案件は build_pubcom.py が data/pubcom.json に自動で反映し、
+               東部・市全体の計画・教育・子ども・家族と暮らしに関わる案件は build_pubcom.py が data/pubcom.json に自動で反映し、
                council.html#pubcom とスケジュール・カレンダー・トップの帯・更新履歴へ自動で載る。events.json や
                schedule.html に同じ意見募集を書くと二重になるので書かないこと（例外は手書き済みの東部振興構想の1件で、
                events.json の "pubcom": "53096" が自動の分を止めている）

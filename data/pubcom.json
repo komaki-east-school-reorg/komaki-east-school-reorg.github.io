@@ -1,8 +1,25 @@
 {
-  "description": "市のパブリックコメント（意見募集）のうち、東部・市全体の計画・教育・子どもに関わるもの（自動生成・手編集不可）。.github/scripts/build_pubcom.py が data/official_pages/admin-shisei-shisei-2-*.txt から組み立てる。募集の終わりが遅い順に10件。reasons は east（東部の地名）/ city（まちづくり・都市計画など）/ edu（教育・子ども）。submit は案件のページの「意見の提出方法」（pubcom.html のパブコメジェネレータが日本語のまま出す）。gen はパブコメジェネレータ（pubcom.html）が選べる案件で、絞り込みをしないすべての案件（2026-12-06）。events はスケジュールに自動で載る募集期間（events.json に同じ \"pubcom\" の予定があれば描かない）。",
+  "description": "市のパブリックコメント（意見募集）のうち、東部・市全体の計画・教育・子ども・家族と暮らしに関わるもの（自動生成・手編集不可）。.github/scripts/build_pubcom.py が data/official_pages/admin-shisei-shisei-2-*.txt から組み立てる。募集の終わりが遅い順に10件。reasons は east（東部の地名）/ city（まちづくり・都市計画など）/ edu（教育・子ども）/ life（家族・暮らし）。submit は案件のページの「意見の提出方法」（pubcom.html のパブコメジェネレータが日本語のまま出す）。gen はパブコメジェネレータ（pubcom.html）が選べる案件で、絞り込みをしないすべての案件（2026-12-06）。events はスケジュールに自動で載る募集期間（events.json に同じ \"pubcom\" の予定があれば描かない）。",
   "source_label": "小牧市 パブリックコメント",
-  "matched": 6,
+  "matched": 7,
   "items": [
+    {
+      "id": "53002",
+      "title": "第5次小牧市男女共同参画基本計画ハーモニー5（案）に関するパブリックコメント",
+      "start": "2026-12-01",
+      "end": "2027-01-05",
+      "dept": "多世代交流プラザ",
+      "updated_at": "2026-12-01",
+      "result": false,
+      "reasons": [
+        "life"
+      ],
+      "slug": "admin-shisei-shisei-2-R8zyoukyou-53002",
+      "submit": {
+        "how": "多世代交流プラザへ持参、郵送、メールまたはファクス"
+      },
+      "url": "https://www.city.komaki.aichi.jp/admin/shisei/shisei/2/R8zyoukyou/53002.html"
+    },
     {
       "id": "53096",
       "title": "東部振興構想中間見直し(案)に関するパブリックコメント",
@@ -119,6 +136,13 @@
       "start": "2026-11-27",
       "date": "2026-12-28",
       "url": "https://www.city.komaki.aichi.jp/admin/shisei/shisei/2/R8zyoukyou/53096.html"
+    },
+    {
+      "id": "53002",
+      "title": "第5次小牧市男女共同参画基本計画ハーモニー5（案）に関するパブリックコメント",
+      "start": "2026-12-01",
+      "date": "2027-01-05",
+      "url": "https://www.city.komaki.aichi.jp/admin/shisei/shisei/2/R8zyoukyou/53002.html"
     }
   ],
   "gen": [

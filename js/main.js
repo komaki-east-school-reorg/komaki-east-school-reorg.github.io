@@ -5879,8 +5879,8 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
 })();
 
 /* ===== PUBCOM（council.html#pubcom「パブリックコメント（意見募集）」。2026-12-02 ユーザー指示）=====
-   市のパブリックコメント（admin/shisei/shisei/2/ 配下）のうち、東部・市全体の計画・教育・子どもに
-   関わる案件を並べる。data/pubcom.json は .github/scripts/build_pubcom.py が毎日の取得結果から
+   市のパブリックコメント（admin/shisei/shisei/2/ 配下）のうち、東部・市全体の計画・教育・子どもと、
+   家族・暮らし（男女共同参画・福祉・健康・住まいなど。2026-12-06 ユーザー指示）に関わる案件を並べる。data/pubcom.json は .github/scripts/build_pubcom.py が毎日の取得結果から
    組み立てる生成物で、手編集しない。募集中か終わったかは、期間と今日の日付からここで決める。
    【事実の欄】案件の題名・期間・担当課だけで、当サイトの見方（🔎・💡）は書かない。
    見出しは元の公式ページへ直リンク（url は official_links.py の範囲だけ）。出典の行は許可URLの索引。
@@ -5900,6 +5900,7 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
     east:   {ja:'東部', en:'East', pt:'Zona leste', vi:'Phía Đông', tl:'Silangan', es:'Zona este', zh:'东部', id:'Timur', ko:'동부', ne:'पूर्व', tr:'Doğu', my:'အရှေ့ပိုင်း', ur:'مشرق', th:'ตะวันออก'},
     city:   {ja:'まちづくり', en:'Town planning', pt:'Cidade', vi:'Phát triển đô thị', tl:'Pagpaplano ng bayan', es:'Ciudad', zh:'城市建设', id:'Pembangunan kota', ko:'마을 만들기', ne:'सहर विकास', tr:'Şehir', my:'မြို့ပြ', ur:'شہری ترقی', th:'การพัฒนาเมือง'},
     edu:    {ja:'教育・子ども', en:'Education & children', pt:'Educação e crianças', vi:'Giáo dục & trẻ em', tl:'Edukasyon at bata', es:'Educación y niñez', zh:'教育・儿童', id:'Pendidikan & anak', ko:'교육・어린이', ne:'शिक्षा र बालबालिका', tr:'Eğitim ve çocuklar', my:'ပညာရေးနှင့် ကလေး', ur:'تعلیم اور بچے', th:'การศึกษาและเด็ก'},
+    life:   {ja:'家族・暮らし', en:'Family & community', pt:'Família e comunidade', vi:'Gia đình & cộng đồng', tl:'Pamilya at komunidad', es:'Familia y comunidad', zh:'家庭・社会', id:'Keluarga & masyarakat', ko:'가족・생활', ne:'परिवार र समाज', tr:'Aile ve toplum', my:'မိသားစုနှင့် လူမှုအသိုင်းအဝိုင်း', ur:'خاندان اور معاشرہ', th:'ครอบครัวและสังคม'},
     source: {ja:'出典', en:'Source', pt:'Fonte', vi:'Nguồn', tl:'Pinagkunan', es:'Fuente', zh:'来源', id:'Sumber', ko:'출처', ne:'स्रोत', tr:'Kaynak', my:'ရင်းမြစ်', ur:'ماخذ', th:'แหล่งที่มา'},
     srcname:{ja:'小牧市「パブリックコメント」', en:'Komaki City “Public Comments” (Japanese)', pt:'Prefeitura de Komaki “Public Comments” (em japonês)', vi:'Thành phố Komaki “Public Comments” (tiếng Nhật)', tl:'Lungsod ng Komaki “Public Comments” (Hapon)', es:'Municipio de Komaki “Public Comments” (en japonés)', zh:'小牧市“公众意见征集”（日文）', id:'Kota Komaki “Public Comments” (bahasa Jepang)', ko:'고마키시 「퍼블릭 코멘트」(일본어)', ne:'कोमाकी नगर “Public Comments” (जापानी)', tr:'Komaki Belediyesi “Public Comments” (Japonca)', my:'Komaki မြို့ “Public Comments” (ဂျပန်)', ur:'کوماکی شہر “عوامی رائے” (جاپانی)', th:'เมืองโคมากิ “การรับฟังความคิดเห็นสาธารณะ” (ภาษาญี่ปุ่น)'},
     empty:  {ja:'いま、該当する意見募集は見つかっていません。', en:'No matching public comment periods at the moment.', pt:'No momento, não há consultas correspondentes.', vi:'Hiện chưa có đợt lấy ý kiến phù hợp.', tl:'Wala pang katugmang public comment sa ngayon.', es:'Por ahora no hay consultas que correspondan.', zh:'目前没有相关的意见征集。', id:'Saat ini belum ada konsultasi yang sesuai.', ko:'지금은 해당하는 의견 모집이 없습니다.', ne:'अहिले मिल्ने राय सङ्कलन छैन।', tr:'Şu anda uygun bir görüş toplama yok.', my:'ယခု ကိုက်ညီသော အကြံပြုချက် ကောက်ခံမှု မရှိပါ။', ur:'اس وقت عوامی رائے کی کوئی متعلقہ مدت نہیں۔', th:'ขณะนี้ไม่มีการรับฟังความคิดเห็นที่เกี่ยวข้อง'},

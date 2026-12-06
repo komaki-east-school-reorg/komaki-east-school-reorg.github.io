@@ -621,6 +621,18 @@ DESCRIPTION:날짜는 아직 발표되지 않았습니다. 발표된 시
 URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=ko
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-05-komaki-saihen@komaki-east-school-reorg.github.io
+DTSTAMP:20270105T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270106
+SUMMARY:제5차 고마키시 남녀공동참획 기본계획 "Harmony 5"(
+ 안)에 관한 퍼블릭 코멘트(의견 모집)
+DESCRIPTION:이 예정은 뜻있는 주민들의 사이트가 정리한 
+ 것입니다. 정식 안내는 시에서 도착하는 서류로 확인
+ 해 주세요.
+URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=ko
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-02-28-komaki-saihen@komaki-east-school-reorg.github.io
 DTSTAMP:20270228T000000Z
 DTSTART;VALUE=DATE:20270201

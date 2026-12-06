@@ -623,6 +623,18 @@ DESCRIPTION:日付はまだ公表されていません。公表された
 URL:https://komaki-east-school-reorg.github.io/schedule.html
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-05-komaki-saihen@komaki-east-school-reorg.github.io
+DTSTAMP:20270105T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270106
+SUMMARY:第5次小牧市男女共同参画基本計画ハーモニー5（
+ 案）（意見募集）
+DESCRIPTION:この予定は住民有志のサイトがまとめたもの
+ です。正式な案内は市から届く書類でご確認ください
+ 。
+URL:https://komaki-east-school-reorg.github.io/schedule.html
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-02-28-komaki-saihen@komaki-east-school-reorg.github.io
 DTSTAMP:20270228T000000Z
 DTSTART;VALUE=DATE:20270201

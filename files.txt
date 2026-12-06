@@ -70,7 +70,7 @@ data/i18n/ja.json           日本語（デフォルト言語）の翻訳テキ�
 data/tobu_actions.json      東部まちづくりの取組（自動生成・手編集不可）。community.htmlとindex.htmlの「地域の取組」欄の下半分が実行時にfetchして描画。
 data/child_estimate.json 東部地域の0〜17歳の推定の係数（自動生成・手編集不可）。index.htmlの「いまの状況」の下の枠が実行時にfetchし、閲覧日の推定値を小数第1位まで計算して表示。
 data/official_pages/population/ 市の人口統計（指定区別年齢別男女別人口統計表・人口世帯表）のうち東部の町字の行（自動取得・手編集不可・古いものも消さない）。
-data/pubcom.json      市のパブリックコメント（意見募集）のうち東部・市全体の計画・教育・子どもに関わるもの（自動生成・手編集不可、2026-12-02）。council.html#pubcom が描画し、募集期間はスケジュール・カレンダー・トップの帯にも自動で載る。
+data/pubcom.json      市のパブリックコメント（意見募集）のうち東部・市全体の計画・教育・子ども・家族と暮らしに関わるもの（自動生成・手編集不可、2026-12-02）。council.html#pubcom が描画し、募集期間はスケジュール・カレンダー・トップの帯にも自動で載る。
 data/toshikeikaku_east.json 都市計画課の掲載のうち東部に関係するもの（自動生成・手編集不可）。community.htmlの「都市計画の動き（東部地域）」が実行時にfetchして描画。決まった日程（events）はスケジュール・カレンダー・トップの帯にも自動で載る。
 data/nearby_komaki.json 小牧市の篠岡地区以外の地区の学校再編の掲載（自動生成・手編集不可）。about.htmlの「近隣他地区の状況」が実行時にfetchして描画。build_nearby_komaki.pyが作る。
 data/kasugai_reorg.json 春日井市「小中学校の適正規模等について」の配下ページの一覧（自動生成・手編集不可）。about.htmlの「近隣他地区の状況」が実行時にfetchして描画。fetch_kasugai.pyが毎日作る。

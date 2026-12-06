@@ -566,6 +566,17 @@ DESCRIPTION:具体日期尚未公布，按已公布的时期（2026年11
 URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=zh
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-05-komaki-saihen@komaki-east-school-reorg.github.io
+DTSTAMP:20270105T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270106
+SUMMARY:关于小牧市第5次男女共同参与基本计划“Harmony 5
+ ”（草案）的公众意见征集（征求意见）
+DESCRIPTION:这些日程由居民自发运营的网站整理。正式通
+ 知请以市里寄送的文件为准。
+URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=zh
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-02-28-komaki-saihen@komaki-east-school-reorg.github.io
 DTSTAMP:20270228T000000Z
 DTSTART;VALUE=DATE:20270201

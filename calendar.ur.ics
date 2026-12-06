@@ -709,6 +709,20 @@ DESCRIPTION:تاریخ ابھی اعلان نہیں ہوئی۔ اسے ا
 URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=ur
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-05-komaki-saihen@komaki-east-school-reorg.github.io
+DTSTAMP:20270105T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270106
+SUMMARY:کوماکی شہر کے 5ویں صنفی مساوات کے بن
+ یادی منصوبے "Harmony 5" (مسودہ) پر عوامی رائے 
+ (عوامی رائے)
+DESCRIPTION:یہ تاریخیں مقامی رہائشیوں کی ایک 
+ ویب سائٹ نے مرتب کی ہیں۔ سرکاری اطلاع کے
+  لیے شہر کی طرف سے بھیجے گئے کاغذات دیکھ
+ یں۔
+URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=ur
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-02-28-komaki-saihen@komaki-east-school-reorg.github.io
 DTSTAMP:20270228T000000Z
 DTSTART;VALUE=DATE:20270201

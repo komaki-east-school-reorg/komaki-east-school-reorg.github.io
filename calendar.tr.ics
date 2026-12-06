@@ -619,6 +619,18 @@ DESCRIPTION:Tarih henüz açıklanmadı. Açıklanan dönem (11/2026 –
 URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=tr
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-05-komaki-saihen@komaki-east-school-reorg.github.io
+DTSTAMP:20270105T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270106
+SUMMARY:Komaki Şehri 5. Cinsiyet Eşitliği Temel Planı "Harmony 5" (ta
+ slak) hakkında kamuoyu görüşü (görüş toplama)
+DESCRIPTION:Bu tarihler bölge sakinlerinin yürüttüğü bir sitede der
+ lenmiştir. Resmî duyuru için belediyenin gönderdiği belgelere bakı
+ n.
+URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=tr
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-02-28-komaki-saihen@komaki-east-school-reorg.github.io
 DTSTAMP:20270228T000000Z
 DTSTART;VALUE=DATE:20270201
