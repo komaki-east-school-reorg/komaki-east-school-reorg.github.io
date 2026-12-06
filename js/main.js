@@ -6022,6 +6022,12 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
   }
   var dash = (_l === 'ja' || _l === 'zh') ? '〜' : ' – ', colon = (_l === 'ja' || _l === 'zh') ? '：' : ': ';
 
+  // 要約ページへのボタンとパブコメジェネレータへのリンクを1行にそろえる（2026-12-06）
+  function actions(it, st) {
+    var a = (SUMMARY[it.id] ? '<a class="pc-summary" href="pubcom/' + esc(it.id) + '.html">' + esc(tt('summary')) + '</a>' : '') +
+            (st === 'open' && /^\d+$/.test(it.id || '') ? '<a class="pc-write" href="pubcom.html?id=' + esc(it.id) + '">' + esc(tt('write')) + '</a>' : '');
+    return a ? '<div class="pc-actions">' + a + '</div>' : '';
+  }
   function row(it, now) {
     var st = it.end < now ? 'closed' : it.start > now ? 'soon' : 'open';
     var marks = (it.reasons || []).map(function (r) { return T[r] ? '<span class="pc-tag pc-tag--' + r + '">' + esc(tt(r)) + '</span>' : ''; }).join('');
@@ -6036,8 +6042,7 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
              (marks ? '<span class="pc-tags">' + marks + '</span>' : '') +
              // 募集中の案件だけ、パブコメジェネレータ（pubcom.html、2026-12-05）へ
              // 要約ページ（pubcom/<ID>.html、2026-12-06）がある案件だけ
-             (SUMMARY[it.id] ? '<a class="pc-write pc-summary" href="pubcom/' + esc(it.id) + '.html">' + esc(tt('summary')) + '</a>' : '') +
-             (st === 'open' && /^\d+$/.test(it.id || '') ? '<a class="pc-write" href="pubcom.html?id=' + esc(it.id) + '">' + esc(tt('write')) + '</a>' : '') +
+             actions(it, st) +
            '</li>';
   }
 

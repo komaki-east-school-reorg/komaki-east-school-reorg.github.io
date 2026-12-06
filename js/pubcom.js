@@ -225,13 +225,16 @@
       }
       var ln = caseLink(c, 'pcg-case-link pcg-case-link--card');
       if (ln) meta.appendChild(ln);
-      // 当サイトの要約ページ（pubcom/<ID>.html、2026-12-06）がある案件だけ
+      // 当サイトの要約ページ（pubcom/<ID>.html、2026-12-06）がある案件だけ。期間・担当の行とは別の行に置く
+      var act = null;
       if (SUMMARY[c.id] && /^\d+$/.test(c.id)) {
-        var sm = el('a', 'pcg-case-link pcg-case-link--card pcg-case-summary', u('case_summary') + ' →');
+        var act = el('div', 'pcg-case-actions');
+        var sm = el('a', 'pcg-case-summary', u('case_summary') + ' →');
         sm.href = 'pubcom/' + c.id + '.html';
-        meta.appendChild(sm);
+        act.appendChild(sm);
       }
       card.appendChild(meta);
+      if (act) card.appendChild(act);
       list.appendChild(card);
     });
     box.appendChild(list);
