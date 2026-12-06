@@ -47,18 +47,35 @@ BAD_TEXT = re.compile(r"https?://|www\.|<[^>]*>|&(?:amp|lt|gt|quot|nbsp|#\d+);",
 # 🔎 に書かない語（あおり・断定・人を責める語）。増やすときは pubcom-summary.yml のプロンプトにも書く
 HYPE_JA = re.compile(r"衝撃|必見|驚愕|大問題|暴挙|許せない|最悪|ひどい|絶対に|ありえない|大失敗|愚策")
 DECIDED_JA = re.compile(r"市(?:は|が)[^。]{0,24}(?:決定した|決定しました|決めた|決めました|確定した|確定しました)")
-NUM_RE = re.compile(r"\d+(?:[.,]\d+)?")
+NUM_RE = re.compile(r"\d+(?:[.,]\d+)*")
 
 
 def norm(s):
     return re.sub(r"\s+", "", unicodedata.normalize("NFKC", s))
 
 
+def ascii_digits(s):
+    """デーヴァナーガリー（ne）・ビルマ文字（my）などの数字を 0-9 にそろえる。"""
+    return "".join(str(unicodedata.decimal(c)) if c.isdigit() and not c.isascii()
+                   and unicodedata.decimal(c, None) is not None else c
+                   for c in unicodedata.normalize("NFKC", s))
+
+
+def canon(n):
+    """数の書き方の違いをそろえる。区切りは言語でちがう（en 30,193 / pt・es・id・tr・vi 30.193、
+    小数は en 53.1 / pt・es・id・tr・vi 53,1）。3桁ごとの区切りは外し、残る1つの区切りを小数点にする。"""
+    parts = re.split(r"[.,]", n)
+    if len(parts) == 1:
+        return n
+    if all(len(x) == 3 for x in parts[1:]):
+        return "".join(parts)                       # 1,071 / 1.071 / 30.193
+    if len(parts) == 2:
+        return parts[0] + "." + parts[1]            # 53.1 / 53,1
+    return "".join(parts[:-1]) + "." + parts[-1]    # 1.234,5 / 1,234.5
+
+
 def nums(s):
-    out = set()
-    for m in NUM_RE.finditer(unicodedata.normalize("NFKC", s)):
-        out.add(m.group(0).replace(",", ""))
-    return out
+    return {canon(m.group(0)) for m in NUM_RE.finditer(ascii_digits(s))}
 
 
 def walk(d):
@@ -168,6 +185,7 @@ def check_file(path, rules):
     for _, _, s in walk(ja):
         ja_nums |= nums(s)
     allowed_nums = ja_nums | corpus_nums
+    allowed_nums |= {n.split(".")[0] for n in allowed_nums} | {n.lstrip("0") or "0" for n in allowed_nums}
     allowed_nums |= {str(int(n) + 2018) for n in allowed_nums if n.isdigit() and 1 <= int(n) <= 40}   # 令和→西暦
     allowed_nums |= {str(int(n) + 1988) for n in allowed_nums if n.isdigit() and 1 <= int(n) <= 31}   # 平成→西暦
 

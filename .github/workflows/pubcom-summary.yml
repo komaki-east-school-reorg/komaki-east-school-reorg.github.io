@@ -369,6 +369,16 @@ jobs:
             exit 1
           fi
 
+      # 起案・訳・監査の作業ファイル（AI が書いた要約と判断）を30日残す。失敗の原因を確かめるため
+      - name: Upload work files
+        if: always() && steps.pick.outputs.id != ''
+        uses: actions/upload-artifact@v7
+        with:
+          name: pubcom-summary-${{ env.ID }}
+          path: auto_pubcom/
+          retention-days: 30
+          if-no-files-found: ignore
+
       # ---------- 失敗の知らせ ----------
       - name: Report failure
         if: failure() && steps.pick.outputs.id != ''
@@ -378,7 +388,7 @@ jobs:
           {
             echo "🤖 パブリックコメント案件 **$ID** の要約ページを自動で作れませんでした。サイトは変更していません（PR がある場合はマージしていません）。"
             echo
-            echo "ワークフロー: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+            echo "ワークフロー: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID（AI が書いた要約は Artifacts の pubcom-summary-$ID）"
             echo
             echo '~~~~'
             head -c 6000 /tmp/fail_reason.txt 2>/dev/null || echo "（理由はワークフローのログを見てください）"
