@@ -1,7 +1,7 @@
 {
   "description": "都市計画課の掲載のうち東部地域に関係するもの（自動生成・手編集不可）。.github/scripts/build_toshikeikaku.py が data/official_pages/toshikeikaku-1-*.txt から組み立てる。更新日の新しい順に5件。url は見出しから張る元の公式ページ（official_links.py の範囲の HTML だけ）。events は東部に関係するページの決まった日程（スケジュールに自動で載る）。",
   "source_label": "小牧市 都市政策部 都市計画課",
-  "matched": 18,
+  "matched": 17,
   "items": [
     {
       "title": "尾張都市計画桃花台地区計画の変更に関する公聴会の開催",

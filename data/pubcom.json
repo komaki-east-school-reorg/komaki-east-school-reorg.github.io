@@ -1,7 +1,7 @@
 {
   "description": "市のパブリックコメント（意見募集）のうち、東部・市全体の計画・教育・子どもに関わるもの（自動生成・手編集不可）。.github/scripts/build_pubcom.py が data/official_pages/admin-shisei-shisei-2-*.txt から組み立てる。募集の終わりが遅い順に10件。reasons は east（東部の地名）/ city（まちづくり・都市計画など）/ edu（教育・子ども）。submit は案件のページの「意見の提出方法」（pubcom.html のパブコメジェネレータが日本語のまま出す）。gen はパブコメジェネレータ（pubcom.html）が選べる案件で、絞り込みをしないすべての案件（2026-12-06）。events はスケジュールに自動で載る募集期間（events.json に同じ \"pubcom\" の予定があれば描かない）。",
   "source_label": "小牧市 パブリックコメント",
-  "matched": 5,
+  "matched": 6,
   "items": [
     {
       "id": "53096",
@@ -81,6 +81,21 @@
       ],
       "slug": "admin-shisei-shisei-2-R8zyoukyou-46884",
       "url": "https://www.city.komaki.aichi.jp/admin/shisei/shisei/2/R8zyoukyou/46884.html"
+    },
+    {
+      "id": "49830",
+      "title": "篠岡地区学校再編計画（案）に係る意見募集について",
+      "start": "2025-11-10",
+      "end": "2025-12-09",
+      "dept": "教育総務課",
+      "updated_at": "2026-02-02",
+      "result": true,
+      "reasons": [
+        "east",
+        "edu"
+      ],
+      "slug": "admin-shisei-shisei-2-R7zyoukyou_1-49830",
+      "url": "https://www.city.komaki.aichi.jp/admin/shisei/shisei/2/R7zyoukyou_1/49830.html"
     }
   ],
   "events": [
@@ -184,6 +199,94 @@
       "result": true,
       "slug": "admin-shisei-shisei-2-R8zyoukyou-46884",
       "url": "https://www.city.komaki.aichi.jp/admin/shisei/shisei/2/R8zyoukyou/46884.html"
+    },
+    {
+      "id": "50986",
+      "title": "小牧市耐震改修促進計画〈改訂版〉（案）に関するパブリックコメント",
+      "start": "2026-02-01",
+      "end": "2026-03-02",
+      "dept": "建築課",
+      "updated_at": "2026-03-17",
+      "result": true,
+      "slug": "admin-shisei-shisei-2-R7zyoukyou_1-50986",
+      "url": "https://www.city.komaki.aichi.jp/admin/shisei/shisei/2/R7zyoukyou_1/50986.html"
+    },
+    {
+      "id": "50845",
+      "title": "小牧市新型インフルエンザ等対策行動計画（案）に関するパブリックコメント意見募集",
+      "start": "2026-02-01",
+      "end": "2026-03-02",
+      "dept": "防災危機管理課",
+      "updated_at": "2026-03-13",
+      "result": true,
+      "slug": "admin-shisei-shisei-2-R7zyoukyou_1-50845",
+      "url": "https://www.city.komaki.aichi.jp/admin/shisei/shisei/2/R7zyoukyou_1/50845.html"
+    },
+    {
+      "id": "50250",
+      "title": "小牧市空家等対策計画中間見直し(案)に関するパブリックコメント",
+      "start": "2026-01-11",
+      "end": "2026-02-09",
+      "dept": "都市計画課",
+      "updated_at": "2026-03-17",
+      "result": true,
+      "slug": "admin-shisei-shisei-2-R7zyoukyou_1-50250",
+      "url": "https://www.city.komaki.aichi.jp/admin/shisei/shisei/2/R7zyoukyou_1/50250.html"
+    },
+    {
+      "id": "50072",
+      "title": "小牧市水道事業ビジョン・経営戦略（案）に関するパブリックコメント",
+      "start": "2025-12-16",
+      "end": "2026-01-14",
+      "dept": "上下水道経営課",
+      "updated_at": "2026-03-03",
+      "result": true,
+      "slug": "admin-shisei-shisei-2-R7zyoukyou_1-50072",
+      "url": "https://www.city.komaki.aichi.jp/admin/shisei/shisei/2/R7zyoukyou_1/50072.html"
+    },
+    {
+      "id": "49969",
+      "title": "小牧市ごみ処理基本計画（案）に関するパブリックコメント",
+      "start": "2025-12-05",
+      "end": "2026-01-06",
+      "dept": "ごみ政策課",
+      "updated_at": "2026-02-27",
+      "result": true,
+      "slug": "admin-shisei-shisei-2-R7zyoukyou_1-49969",
+      "url": "https://www.city.komaki.aichi.jp/admin/shisei/shisei/2/R7zyoukyou_1/49969.html"
+    },
+    {
+      "id": "49830",
+      "title": "篠岡地区学校再編計画（案）に係る意見募集について",
+      "start": "2025-11-10",
+      "end": "2025-12-09",
+      "dept": "教育総務課",
+      "updated_at": "2026-02-02",
+      "result": true,
+      "slug": "admin-shisei-shisei-2-R7zyoukyou_1-49830",
+      "url": "https://www.city.komaki.aichi.jp/admin/shisei/shisei/2/R7zyoukyou_1/49830.html"
+    },
+    {
+      "id": "49213",
+      "title": "小牧市環境基本条例の改正（案）に対する意見募集",
+      "start": "2025-08-05",
+      "end": "2025-09-03",
+      "dept": "環境対策課",
+      "updated_at": "2025-10-15",
+      "result": true,
+      "slug": "admin-shisei-shisei-2-R7zyoukyou_1-49213",
+      "url": "https://www.city.komaki.aichi.jp/admin/shisei/shisei/2/R7zyoukyou_1/49213.html"
+    },
+    {
+      "id": "49210",
+      "title": "小牧市屋外広告物条例（案）に関するパブリックコメント",
+      "start": "2025-08-05",
+      "end": "2025-09-03",
+      "dept": "都市計画課",
+      "updated_at": "2025-10-15",
+      "result": true,
+      "slug": "admin-shisei-shisei-2-R7zyoukyou_1-49210",
+      "url": "https://www.city.komaki.aichi.jp/admin/shisei/shisei/2/R7zyoukyou_1/49210.html"
     }
   ]
 }
