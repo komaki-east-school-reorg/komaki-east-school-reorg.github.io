@@ -1,0 +1,1437 @@
+{
+  "id": "53096",
+  "made": "2026-12-06",
+  "sources": [
+    "data/official_pages/pubcom_cases/53096-r8kousou_zenntai.txt",
+    "data/official_pages/pubcom_cases/53096-r8kousou_gaiyou.txt"
+  ],
+  "lang": {
+    "ja": {
+      "lead": "小牧市東部（篠岡地区）のまちづくりの10年計画「東部振興構想」（2022〜2031年度）を、期間の半分が過ぎたところで見直す案です。",
+      "summary": [
+        "東部振興構想は、桃花台ニュータウンとまわりの集落をふくむ東部地域を、住民・事業者・行政がいっしょに元気にしていくための計画です。",
+        "期間は2022年度から2031年度までの10年間で、今回はその中間の見直しの案です。",
+        "将来像・3つのヴィジョン・取組方針はいまの構想を引き継ぎ、最近の状況に合わせて取組の中身と進め方を見直します。",
+        "見直しの理由として、人口の減少と高齢化、若い世代・子育て世代の転出、空き家の増加、学校再編などで生まれる跡地・未利用地があげられています。",
+        "意見の募集は2026年11月27日から12月28日まで、担当は東部まちづくり推進室です。"
+      ],
+      "points": [
+        {
+          "h": "10年計画の中間見直し",
+          "body": "計画の期間は2022年度から2031年度までの10年間です。もともと中間で見直すと決めていて、将来像やヴィジョンは変えずに、取組の内容と進め方を見直します。",
+          "where": "Ⅰ 6．中間見直しの方針"
+        },
+        {
+          "h": "東部地域の人口のいま",
+          "body": "東部地域の人口は平成16年から減り続け、令和7年には30,193人です。桃花台ニュータウンでは同じ世代が一度に年をとり、令和27年には高齢化率が53.1％になるという推計が示されています。",
+          "where": "Ⅱ 3．東部地域の現状（1）人口・（2）将来人口の見通し"
+        },
+        {
+          "h": "3つのヴィジョン",
+          "body": "「多様な人が暮らし続けられるまち」「多様な職業が共存し、持続できるまち」「訪れたくなる、住みたくなる魅力のあるまち」の3つを目標にしています。暮らす人・働く人・訪れる人や転入する人に目を向けた形です。",
+          "where": "概要版 ヴィジョンと推進方針"
+        },
+        {
+          "h": "子育て世代と若者への取組",
+          "body": "地域でこどもを見守るしくみ、仕事と子育ての両立、こどもと保護者の居場所づくりを進めるとしています。若者については、地域活動に加わる機会や、進学・就職で地域を離れた若者とのつながりづくりがあげられています。",
+          "where": "取組方針1－②・1－③"
+        },
+        {
+          "h": "学校跡地などの使い道",
+          "body": "桃花台線の旧車両基地用地や、学校再編・温水プールなどで生まれる未利用地について、地域のニーズをふまえて考える必要があるとしています。学校跡地を交流や活動の拠点として使うことの検討が取組に入っています。",
+          "where": "Ⅱ 4．東部地域の課題・取組方針1－⑤"
+        },
+        {
+          "h": "住まいと転入する人の受け入れ",
+          "body": "空き家や集合住宅の空き部屋の情報発信と流通、子世帯の同居・近居の支援制度の周知、住まいのコンシェルジュによる相談などをあげています。転入した人が地域になじみやすいしくみづくりも取組に入っています。",
+          "where": "取組方針3－③・3－④"
+        },
+        {
+          "h": "進め方と目標の数字",
+          "body": "住民・事業者・教育機関・行政がつながる場（プラットフォーム）を広げ、東部まちづくり審議会が進み具合を点検します。目標の指標は東部地域の生産年齢人口の割合で、58.4％（令和2年）に対し、令和8年に54.0％、令和13年に50.7％とされています。",
+          "where": "Ⅵ 推進方針・Ⅶ 指標"
+        }
+      ],
+      "rel": {
+        "east": {
+          "facts": [
+            {
+              "text": "この構想そのものが東部地域（主に旧篠岡村のエリア）を対象にした計画で、東部地域の人口は令和7年に30,193人と示されています。",
+              "where": "Ⅱ 3．東部地域の現状（1）人口",
+              "quote": "東部地域の人口は、平成 16 年から減少に転じ、その後も減少傾向が続いており、令和７年には 30,193人となっています。"
+            },
+            {
+              "text": "桃花台ニュータウンでは同じ世代が一度に入居したため年齢の構成がかたよっていて、こどもと子育て世代が急に減っていると書かれています。",
+              "where": "Ⅱ 4．東部地域の課題（1）暮らし ❷",
+              "quote": "桃花台ニュータウンでは、同一世代が一斉に入居したことから年齢構成に偏りが生じており、子ども・子育て世代が急激に減少しています。"
+            },
+            {
+              "text": "東部地域の空家等の数は200棟で、市内でいちばん多いとされています。",
+              "where": "Ⅱ 3．東部地域の現状",
+              "quote": "東部地域（篠岡）の空家等数は 200 棟と小牧市内で最多となっています。"
+            }
+          ],
+          "view": [
+            "東部地域だけを対象にした計画なので、桃花台ニュータウンと既存集落の両方の暮らしに直接かかわる案と読めます。",
+            "将来像は変えずに取組の中身を見直す案なので、何が新しく加わり何が見直されたのかが、意見を出すときの論点になりえます。"
+          ]
+        },
+        "edu": {
+          "facts": [
+            {
+              "text": "大城小学校の児童数は平成10年の1,071人から令和7年には252人に、光ヶ丘中学校の生徒数は858人から234人に減ったと示されています。",
+              "where": "Ⅱ 3．東部地域の現状（1）人口",
+              "quote": "特に大城小学校では、平成 10 年の 1,071 人から、令和 7 年には約４分の１となる 252 人まで減少しています。"
+            },
+            {
+              "text": "学校再編をきっかけに、学校と地域が関わり合う世代をこえた交流を進め、こどもが地域に愛着を持って育つ環境をつくる必要があるとしています。",
+              "where": "Ⅱ 4．東部地域の課題（1）暮らし ❷",
+              "quote": "学校再編を契機として、学校と地域が互いに関わり合う世代を超えた地域交流を促進し"
+            },
+            {
+              "text": "学校跡地などの未利用地・未利用施設を、交流や活動の拠点として使うことを検討する取組が入っています。",
+              "where": "取組方針1－⑤ 3．未利用地・未利用施設の有効活用",
+              "quote": "学校跡地など未利用地・未利用施設の交流・活動拠点としての活用検討"
+            },
+            {
+              "text": "見直しの理由の一つとして、学校再編や公共施設のあり方の見直しにともなう跡地・未利用地の発生があげられています。",
+              "where": "Ⅰ 6．中間見直しの方針",
+              "quote": "学校再編や公共施設のあり方の見直しに伴う跡地・未利用地の発生など、地域を取り巻く状況が変化しています。"
+            }
+          ],
+          "view": [
+            "学校の跡地をどう使うかは、この構想の取組として地域のニーズをふまえて検討されると読めます。跡地の使い方について住民の希望を伝える機会になりえます。",
+            "教育の中身そのものについての記述は本文には見当たりませんが、「学校以外の多様な学びと居場所」や地域との交流は、再編後の子どもの育ちの環境にかかわる点として読めます。"
+          ]
+        },
+        "kids": {
+          "facts": [
+            {
+              "text": "桃花台ニュータウンでは20歳代・30歳代前半の転出が特に多く、子育て世代を中心に人が出ていっていると書かれています。",
+              "where": "Ⅱ 3．東部地域の現状（1）人口",
+              "quote": "特に 20 歳代、30 歳代前半の若年層において転出状況が著しく、子育て世代を中心とした人口流出が地域構造に影響を与えている状況です。"
+            },
+            {
+              "text": "子世帯の同居・近居を進める支援制度を知らせることや、空き家・空き部屋の情報発信と流通を進めることが取組に入っています。",
+              "where": "取組方針3－③ 1．既存住宅を活用した住まいの確保",
+              "quote": "子世帯の同居・近居を促進する支援制度の周知"
+            },
+            {
+              "text": "仕事と子育ての両立のため、一時預かりや病児・病後児保育を使いやすくすることなどがあげられています。",
+              "where": "取組方針1－② 2．仕事と子育てが両立できる環境の形成",
+              "quote": "一時預かりや病児・病後児保育を利用しやすい支援環境の充実"
+            },
+            {
+              "text": "目標の指標は東部地域の生産年齢人口（15〜64歳）の割合で、令和13年の目標値は50.7％です。",
+              "where": "Ⅶ 指標 1．KPI",
+              "quote": "東部地域の生産年齢人口割合"
+            }
+          ],
+          "view": [
+            "目標の値は基準の58.4％より低く設定されていて、割合を増やすというより、下がり方をゆるやかにする目標と読めます。",
+            "子育て世代の転出を課題として正面からあげている一方で、出生数やこどもの数そのものの目標は本文には見当たりません。子どもの数をどう見ていくかは論点になりえます。",
+            "子育て世代が住み続けたいと思う割合などの参考指標は基準値が「―」となっていて、これから測る形と読めます。"
+          ]
+        }
+      }
+    },
+    "en": {
+      "lead": "This is a draft revision of the Eastern Area Promotion Plan, a 10-year plan (fiscal 2022 to 2031) for community development in eastern Komaki (the Shinooka district), made at the plan's halfway point.",
+      "summary": [
+        "The Eastern Area Promotion Plan aims to keep the eastern area, including Tokadai New Town and the surrounding villages, lively through cooperation among residents, businesses, and the city.",
+        "It covers the 10 years from fiscal 2022 to fiscal 2031, and this draft is its mid-term revision.",
+        "The future vision, the 3 visions, and the policies are carried over from the current plan, while the actions and the way they are carried out are updated to fit recent conditions.",
+        "The reasons given include population decline and aging, young people and families with children moving out, more vacant houses, and land left unused by the school reorganization and other changes.",
+        "Public comments are accepted from November 27 to December 28, 2026; the office in charge is the Eastern Community Development Promotion Office."
+      ],
+      "points": [
+        {
+          "h": "Mid-term revision of a 10-year plan",
+          "body": "The plan runs for 10 years, from fiscal 2022 to 2031. A halfway review was planned from the start; the future vision and visions stay the same, while the actions and the way they are carried out are revised.",
+          "where": "Chapter I, 6. Policy for the mid-term revision"
+        },
+        {
+          "h": "The eastern area's population today",
+          "body": "The population of the eastern area has been falling since 2004 and was 30,193 in 2025. In Tokadai New Town, one generation is aging all at once, and an estimate shows the share of people 65 and over reaching 53.1% in 2045.",
+          "where": "Chapter II, 3. Current state: (1) Population, (2) Population outlook"
+        },
+        {
+          "h": "Three visions",
+          "body": "The goals are \"a town where diverse people can keep living,\" \"a town where diverse occupations coexist and last,\" and \"an attractive town people want to visit and live in,\" focusing on residents, workers, visitors, and newcomers.",
+          "where": "Summary version: Visions and promotion policies"
+        },
+        {
+          "h": "Actions for families and young people",
+          "body": "The draft lists community networks that watch over children, balancing work and child-rearing, and places for children and parents. For young people, it lists chances to join local activities and ways to stay in touch with those who left for school or work.",
+          "where": "Policies 1-2 and 1-3"
+        },
+        {
+          "h": "Uses for former school sites",
+          "body": "The draft says unused land, such as the former Tokadai Line depot site and land freed up by the school reorganization and the heated pool, should be planned with local needs in mind. Using former school sites as places for exchange and activities is listed for study.",
+          "where": "Chapter II, 4. Issues; Policy 1-5"
+        },
+        {
+          "h": "Housing and welcoming newcomers",
+          "body": "Actions include sharing information on vacant houses and empty apartments, promoting support for families living with or near their parents, and consultations through a housing concierge. Making it easier for newcomers to fit in is also listed.",
+          "where": "Policies 3-3 and 3-4"
+        },
+        {
+          "h": "How it is run and the target figure",
+          "body": "A platform linking residents, businesses, schools, and the city will be expanded, and the Eastern Community Development Council will check progress. The key indicator is the share of working-age people in the eastern area: 58.4% (2020), with targets of 54.0% for 2026 and 50.7% for 2031.",
+          "where": "Chapter VI Promotion policies; Chapter VII Indicators"
+        }
+      ],
+      "rel": {
+        "east": {
+          "facts": [
+            {
+              "text": "The plan itself covers the eastern area (mostly the former Shinooka Village), whose population is given as 30,193 in 2025.",
+              "where": "Chapter II, 3. Current state: (1) Population"
+            },
+            {
+              "text": "In Tokadai New Town, one generation moved in at the same time, so the age structure is uneven and the number of children and families with children is dropping sharply.",
+              "where": "Chapter II, 4. Issues: (1) Daily life, item 2"
+            },
+            {
+              "text": "The eastern area has 200 vacant houses and similar buildings, the most in the city.",
+              "where": "Chapter II, 3. Current state"
+            }
+          ],
+          "view": [
+            "Because the plan covers only the eastern area, it can be read as bearing directly on daily life in both Tokadai New Town and the older villages.",
+            "Since the draft keeps the vision and revises the actions, what has been added or changed could be a key point when submitting comments."
+          ]
+        },
+        "edu": {
+          "facts": [
+            {
+              "text": "Enrollment at Ojo Elementary School fell from 1,071 in 1998 to 252 in 2025, and at Hikarigaoka Junior High School from 858 to 234.",
+              "where": "Chapter II, 3. Current state: (1) Population"
+            },
+            {
+              "text": "The draft says the school reorganization should be used as a chance to promote exchange across generations between schools and the community, so children grow up attached to the area.",
+              "where": "Chapter II, 4. Issues: (1) Daily life, item 2"
+            },
+            {
+              "text": "Studying the use of former school sites and other unused land and facilities as bases for exchange and activities is listed as an action.",
+              "where": "Policy 1-5, 3. Making use of unused land and facilities"
+            },
+            {
+              "text": "One reason given for the revision is the land and sites left unused by the school reorganization and the review of public facilities.",
+              "where": "Chapter I, 6. Policy for the mid-term revision"
+            }
+          ],
+          "view": [
+            "How to use former school sites can be read as something to be studied under this plan with local needs in mind. It could be a chance for residents to share their wishes for those sites.",
+            "The text does not directly address the content of education, but \"diverse learning and places to belong outside school\" and ties with the community can be read as bearing on children's surroundings after the reorganization."
+          ]
+        },
+        "kids": {
+          "facts": [
+            {
+              "text": "In Tokadai New Town, people in their 20s and early 30s move out at especially high rates, and the outflow is centered on child-rearing families.",
+              "where": "Chapter II, 3. Current state: (1) Population"
+            },
+            {
+              "text": "Actions include publicizing support for families living with or near their parents, and sharing and promoting vacant houses and apartments.",
+              "where": "Policy 3-3, 1. Housing using existing homes"
+            },
+            {
+              "text": "To help balance work and child-rearing, the draft lists making temporary childcare and care for sick children easier to use.",
+              "where": "Policy 1-2, 2. Balancing work and child-rearing"
+            },
+            {
+              "text": "The key indicator is the share of working-age people (15 to 64) in the eastern area, with a target of 50.7% for 2031.",
+              "where": "Chapter VII Indicators, 1. KPI"
+            }
+          ],
+          "view": [
+            "The targets are set below the 58.4% baseline, which can be read as aiming to slow the decline rather than raise the share.",
+            "While the draft names the outflow of child-rearing families as an issue, the text sets no target for births or the number of children. How to track the number of children could be a point for discussion.",
+            "Some reference indicators, such as the share of young adults who want to keep living in the area, show \"-\" as the baseline, which can be read as meaning they are yet to be measured."
+          ]
+        }
+      }
+    },
+    "pt": {
+      "lead": "Esta é uma proposta de revisão do Plano de Promoção da Região Leste, um plano de 10 anos (exercícios de 2022 a 2031) para o desenvolvimento do leste de Komaki (distrito de Shinooka), feita na metade do período.",
+      "summary": [
+        "O Plano de Promoção da Região Leste busca dar vida à região leste, incluindo o Tokadai New Town e os povoados ao redor, com a cooperação de moradores, empresas e prefeitura.",
+        "O período vai do exercício de 2022 ao de 2031, e esta proposta é a revisão de meio de percurso.",
+        "A imagem de futuro, as 3 visões e as diretrizes são mantidas do plano atual, enquanto as ações e o modo de executá-las são atualizados conforme a situação recente.",
+        "Entre os motivos estão a queda da população e o envelhecimento, a saída de jovens e de famílias com filhos, o aumento de casas vazias e os terrenos deixados sem uso pela reorganização das escolas e por outras mudanças.",
+        "As opiniões são recebidas de 27 de novembro a 28 de dezembro de 2026, e o setor responsável é o Escritório de Promoção do Desenvolvimento da Região Leste."
+      ],
+      "points": [
+        {
+          "h": "Revisão de meio de percurso de um plano de 10 anos",
+          "body": "O plano dura 10 anos, do exercício de 2022 ao de 2031. Desde o início ficou decidido revisá-lo no meio do caminho; a imagem de futuro e as visões não mudam, e o conteúdo e o modo de execução das ações são revistos.",
+          "where": "Cap. I, 6. Diretriz da revisão de meio de percurso"
+        },
+        {
+          "h": "A população da região leste hoje",
+          "body": "A população da região leste cai desde 2004 e era de 30.193 pessoas em 2025. No Tokadai New Town, uma mesma geração envelhece ao mesmo tempo, e uma projeção mostra a taxa de idosos chegando a 53,1% em 2045.",
+          "where": "Cap. II, 3. Situação atual da região leste (1) População e (2) Projeção da população"
+        },
+        {
+          "h": "Três visões",
+          "body": "Os objetivos são “uma cidade onde pessoas diversas possam continuar morando”, “uma cidade onde diversas profissões coexistam e perdurem” e “uma cidade atraente, que dê vontade de visitar e de morar”, olhando para quem mora, quem trabalha, quem visita e quem se muda para lá.",
+          "where": "Versão resumida: Visões e diretrizes de promoção"
+        },
+        {
+          "h": "Ações para famílias com filhos e jovens",
+          "body": "Prevê redes comunitárias para cuidar das crianças, conciliação entre trabalho e criação dos filhos e espaços de convivência para crianças e responsáveis. Para os jovens, cita oportunidades de participar de atividades locais e formas de manter laços com quem saiu para estudar ou trabalhar.",
+          "where": "Diretrizes 1-2 e 1-3"
+        },
+        {
+          "h": "Uso dos terrenos de antigas escolas",
+          "body": "Diz que é preciso pensar, levando em conta as necessidades locais, no uso do terreno do antigo pátio de veículos da Linha Tokadai e das áreas sem uso geradas pela reorganização das escolas e pela piscina aquecida. Estudar o uso dos terrenos de antigas escolas como pontos de convivência e de atividades faz parte das ações.",
+          "where": "Cap. II, 4. Desafios da região leste; Diretriz 1-5"
+        },
+        {
+          "h": "Moradia e acolhimento de quem chega",
+          "body": "Cita divulgação e circulação de informações sobre casas e apartamentos vazios, divulgação do auxílio para famílias que moram com ou perto dos pais, e consultas com um concierge de moradia. Também faz parte criar meios para que quem se muda se integre mais facilmente.",
+          "where": "Diretrizes 3-3 e 3-4"
+        },
+        {
+          "h": "Como será conduzido e o número da meta",
+          "body": "Será ampliada a plataforma que conecta moradores, empresas, instituições de ensino e prefeitura, e o Conselho de Desenvolvimento da Região Leste verificará o andamento. O indicador da meta é a proporção da população em idade ativa da região leste: 58,4% (2020), com metas de 54,0% em 2026 e 50,7% em 2031.",
+          "where": "Cap. VI Diretrizes de promoção; Cap. VII Indicadores"
+        }
+      ],
+      "rel": {
+        "east": {
+          "facts": [
+            {
+              "text": "O plano em si trata da região leste (principalmente a área da antiga vila de Shinooka), e a população da região é de 30.193 pessoas em 2025.",
+              "where": "Cap. II, 3. Situação atual (1) População"
+            },
+            {
+              "text": "No Tokadai New Town, uma mesma geração se mudou de uma vez, então a estrutura etária é desigual, e o número de crianças e de famílias com filhos cai rapidamente.",
+              "where": "Cap. II, 4. Desafios (1) Vida cotidiana, item 2"
+            },
+            {
+              "text": "A região leste tem 200 casas vazias e similares, o maior número da cidade.",
+              "where": "Cap. II, 3. Situação atual"
+            }
+          ],
+          "view": [
+            "Como o plano trata apenas da região leste, pode-se entendê-lo como algo que afeta diretamente a vida tanto no Tokadai New Town quanto nos povoados antigos.",
+            "Como a proposta mantém a imagem de futuro e revisa as ações, o que foi acrescentado ou revisado pode ser um ponto central ao enviar opiniões."
+          ]
+        },
+        "edu": {
+          "facts": [
+            {
+              "text": "O número de alunos da Escola Primária Ojo caiu de 1.071 em 1998 para 252 em 2025, e o da Escola Secundária Hikarigaoka, de 858 para 234.",
+              "where": "Cap. II, 3. Situação atual (1) População"
+            },
+            {
+              "text": "Diz que a reorganização das escolas deve ser aproveitada para promover o intercâmbio entre gerações entre escolas e comunidade, para que as crianças cresçam com apego à região.",
+              "where": "Cap. II, 4. Desafios (1) Vida cotidiana, item 2"
+            },
+            {
+              "text": "Estudar o uso dos terrenos de antigas escolas e de outras áreas e instalações sem uso como pontos de convivência e de atividades está entre as ações.",
+              "where": "Diretriz 1-5, 3. Uso eficaz de terrenos e instalações sem uso"
+            },
+            {
+              "text": "Um dos motivos da revisão é o surgimento de terrenos e áreas sem uso por causa da reorganização das escolas e da revisão do papel das instalações públicas.",
+              "where": "Cap. I, 6. Diretriz da revisão de meio de percurso"
+            }
+          ],
+          "view": [
+            "O uso dos terrenos das antigas escolas pode ser entendido como algo a ser estudado por este plano, levando em conta as necessidades locais. Pode ser uma oportunidade para os moradores dizerem o que desejam para esses terrenos.",
+            "O texto não trata diretamente do conteúdo da educação, mas “diversas formas de aprender e espaços de convivência fora da escola” e o intercâmbio com a comunidade podem ser entendidos como pontos ligados ao ambiente de crescimento das crianças após a reorganização."
+          ]
+        },
+        "kids": {
+          "facts": [
+            {
+              "text": "No Tokadai New Town, a saída de pessoas na faixa dos 20 anos e do início dos 30 é especialmente grande, e a perda de população se concentra em famílias com filhos.",
+              "where": "Cap. II, 3. Situação atual (1) População"
+            },
+            {
+              "text": "Entre as ações estão divulgar o auxílio para famílias que moram com ou perto dos pais e promover a divulgação e a circulação de casas e apartamentos vazios.",
+              "where": "Diretriz 3-3, 1. Garantir moradia aproveitando imóveis existentes"
+            },
+            {
+              "text": "Para conciliar trabalho e criação dos filhos, cita tornar mais fácil usar o cuidado temporário de crianças e o cuidado de crianças doentes ou em recuperação.",
+              "where": "Diretriz 1-2, 2. Criar um ambiente que concilie trabalho e criação dos filhos"
+            },
+            {
+              "text": "O indicador da meta é a proporção da população em idade ativa (15 a 64 anos) da região leste, com meta de 50,7% para 2031.",
+              "where": "Cap. VII Indicadores, 1. KPI"
+            }
+          ],
+          "view": [
+            "Os valores da meta são definidos abaixo da referência de 58,4%, o que pode ser entendido como um objetivo de desacelerar a queda, e não de aumentar a proporção.",
+            "Embora cite a saída de famílias com filhos como um problema, o texto não traz meta para o número de nascimentos nem de crianças. Como acompanhar o número de crianças pode ser um ponto de discussão.",
+            "Alguns indicadores de referência, como a proporção de jovens adultos que querem continuar morando na região, têm “-” como valor de base, o que pode ser entendido como algo ainda a ser medido."
+          ]
+        }
+      }
+    },
+    "vi": {
+      "lead": "Đây là bản dự thảo điều chỉnh “Kế hoạch Thúc đẩy Khu vực Đông”, kế hoạch 10 năm (năm tài khóa 2022–2031) về xây dựng cộng đồng ở phía đông thành phố Komaki (khu vực Shinooka), được thực hiện vào giữa kỳ.",
+      "summary": [
+        "Kế hoạch Thúc đẩy Khu vực Đông nhằm làm cho khu vực phía đông, gồm Tokadai New Town và các làng xung quanh, thêm sức sống nhờ sự cùng làm của cư dân, doanh nghiệp và chính quyền.",
+        "Kế hoạch kéo dài 10 năm từ năm tài khóa 2022 đến 2031, và bản dự thảo này là bản điều chỉnh giữa kỳ.",
+        "Hình ảnh tương lai, 3 tầm nhìn và các phương châm được giữ từ kế hoạch hiện tại, còn nội dung hành động và cách thực hiện được điều chỉnh theo tình hình gần đây.",
+        "Lý do nêu ra gồm dân số giảm và già hóa, người trẻ và gia đình có con nhỏ chuyển đi, nhà bỏ trống tăng, và đất không dùng đến phát sinh do việc tái cơ cấu trường học và các thay đổi khác.",
+        "Thời gian lấy ý kiến từ ngày 27 tháng 11 đến ngày 28 tháng 12 năm 2026, đơn vị phụ trách là Phòng Thúc đẩy Xây dựng Khu vực Đông."
+      ],
+      "points": [
+        {
+          "h": "Điều chỉnh giữa kỳ của kế hoạch 10 năm",
+          "body": "Kế hoạch kéo dài 10 năm, từ năm tài khóa 2022 đến 2031. Ngay từ đầu đã định sẽ xem xét lại vào giữa kỳ; hình ảnh tương lai và các tầm nhìn không đổi, còn nội dung hành động và cách thực hiện được điều chỉnh.",
+          "where": "Chương I, 6. Phương châm điều chỉnh giữa kỳ"
+        },
+        {
+          "h": "Dân số khu vực phía đông hiện nay",
+          "body": "Dân số khu vực phía đông giảm liên tục từ năm 2004 và là 30.193 người vào năm 2025. Ở Tokadai New Town, cùng một thế hệ già đi cùng lúc, và có ước tính cho thấy tỷ lệ người cao tuổi sẽ đạt 53,1% vào năm 2045.",
+          "where": "Chương II, 3. Hiện trạng khu vực phía đông (1) Dân số, (2) Triển vọng dân số"
+        },
+        {
+          "h": "Ba tầm nhìn",
+          "body": "Các mục tiêu là “thị trấn nơi nhiều kiểu người có thể tiếp tục sinh sống”, “thị trấn nơi nhiều ngành nghề cùng tồn tại và bền vững” và “thị trấn hấp dẫn khiến người ta muốn đến thăm, muốn đến ở”, hướng tới người sống, người làm việc, người đến thăm và người chuyển đến.",
+          "where": "Bản tóm tắt: Tầm nhìn và phương châm thúc đẩy"
+        },
+        {
+          "h": "Hành động cho gia đình có con và người trẻ",
+          "body": "Dự thảo nêu cơ chế để cộng đồng trông nom trẻ em, cân bằng giữa công việc và nuôi con, và tạo nơi sinh hoạt cho trẻ em và phụ huynh. Với người trẻ, dự thảo nêu cơ hội tham gia hoạt động địa phương và việc giữ liên hệ với những người đã rời đi để học hoặc làm việc.",
+          "where": "Phương châm hành động 1-2 và 1-3"
+        },
+        {
+          "h": "Cách dùng đất của các trường cũ",
+          "body": "Dự thảo nói cần xem xét, dựa trên nhu cầu của địa phương, việc sử dụng khu đất bãi xe cũ của tuyến Tokadai và đất không dùng đến phát sinh do tái cơ cấu trường học và hồ bơi nước ấm. Việc xem xét dùng đất trường cũ làm nơi giao lưu và sinh hoạt nằm trong các hành động.",
+          "where": "Chương II, 4. Vấn đề của khu vực phía đông; Phương châm hành động 1-5"
+        },
+        {
+          "h": "Nhà ở và đón người chuyển đến",
+          "body": "Các hành động gồm cung cấp thông tin và thúc đẩy lưu chuyển nhà trống và phòng trống ở chung cư, phổ biến chế độ hỗ trợ gia đình con ở chung hoặc ở gần cha mẹ, và tư vấn qua người tư vấn nhà ở. Cơ chế giúp người chuyển đến dễ hòa nhập với địa phương cũng nằm trong các hành động.",
+          "where": "Phương châm hành động 3-3 và 3-4"
+        },
+        {
+          "h": "Cách tiến hành và con số mục tiêu",
+          "body": "Nền tảng kết nối cư dân, doanh nghiệp, cơ sở giáo dục và chính quyền sẽ được mở rộng, và Hội đồng Xây dựng Khu vực Đông sẽ kiểm tra tiến độ. Chỉ số mục tiêu là tỷ lệ dân số trong độ tuổi lao động của khu vực phía đông: 58,4% (năm 2020), với mục tiêu 54,0% năm 2026 và 50,7% năm 2031.",
+          "where": "Chương VI Phương châm thúc đẩy; Chương VII Chỉ số"
+        }
+      ],
+      "rel": {
+        "east": {
+          "facts": [
+            {
+              "text": "Bản thân kế hoạch dành cho khu vực phía đông (chủ yếu là vùng làng Shinooka cũ), với dân số được nêu là 30.193 người vào năm 2025.",
+              "where": "Chương II, 3. Hiện trạng khu vực phía đông (1) Dân số"
+            },
+            {
+              "text": "Ở Tokadai New Town, cùng một thế hệ chuyển đến cùng lúc nên cơ cấu tuổi bị lệch, và số trẻ em cùng gia đình có con đang giảm mạnh.",
+              "where": "Chương II, 4. Vấn đề (1) Đời sống, mục 2"
+            },
+            {
+              "text": "Khu vực phía đông có 200 căn nhà bỏ trống và tương tự, nhiều nhất trong thành phố.",
+              "where": "Chương II, 3. Hiện trạng khu vực phía đông"
+            }
+          ],
+          "view": [
+            "Vì kế hoạch chỉ dành cho khu vực phía đông, có thể hiểu đây là dự thảo liên quan trực tiếp đến đời sống ở cả Tokadai New Town lẫn các làng cũ.",
+            "Vì dự thảo giữ nguyên hình ảnh tương lai và điều chỉnh nội dung hành động, điều gì được thêm vào và điều gì được điều chỉnh có thể là điểm chính khi gửi ý kiến."
+          ]
+        },
+        "edu": {
+          "facts": [
+            {
+              "text": "Số học sinh trường tiểu học Ojo giảm từ 1.071 em năm 1998 xuống 252 em năm 2025, và trường trung học cơ sở Hikarigaoka từ 858 em xuống 234 em.",
+              "where": "Chương II, 3. Hiện trạng khu vực phía đông (1) Dân số"
+            },
+            {
+              "text": "Dự thảo nói cần tận dụng việc tái cơ cấu trường học làm cơ hội để thúc đẩy giao lưu giữa các thế hệ giữa trường và địa phương, tạo môi trường để trẻ em lớn lên gắn bó với nơi mình sống.",
+              "where": "Chương II, 4. Vấn đề (1) Đời sống, mục 2"
+            },
+            {
+              "text": "Việc xem xét dùng đất trường cũ và các đất, cơ sở không dùng đến khác làm nơi giao lưu và sinh hoạt nằm trong các hành động.",
+              "where": "Phương châm hành động 1-5, 3. Sử dụng hiệu quả đất và cơ sở không dùng đến"
+            },
+            {
+              "text": "Một trong các lý do điều chỉnh là việc tái cơ cấu trường học và xem xét lại vai trò các cơ sở công cộng làm phát sinh đất trường cũ và đất không dùng đến.",
+              "where": "Chương I, 6. Phương châm điều chỉnh giữa kỳ"
+            }
+          ],
+          "view": [
+            "Cách dùng đất trường cũ có thể hiểu là điều sẽ được xem xét trong kế hoạch này dựa trên nhu cầu của địa phương. Đây có thể là cơ hội để cư dân nói mong muốn của mình về các khu đất đó.",
+            "Phần nội dung không đề cập trực tiếp đến nội dung giáo dục, nhưng “các cách học đa dạng và nơi nương tựa ngoài trường học” cùng giao lưu với địa phương có thể hiểu là những điểm liên quan đến môi trường lớn lên của trẻ em sau tái cơ cấu."
+          ]
+        },
+        "kids": {
+          "facts": [
+            {
+              "text": "Ở Tokadai New Town, người ở độ tuổi 20 và đầu 30 chuyển đi đặc biệt nhiều, và dân số chảy ra tập trung ở các gia đình đang nuôi con.",
+              "where": "Chương II, 3. Hiện trạng khu vực phía đông (1) Dân số"
+            },
+            {
+              "text": "Các hành động gồm phổ biến chế độ hỗ trợ gia đình con ở chung hoặc ở gần cha mẹ, và thúc đẩy cung cấp thông tin cùng lưu chuyển nhà trống, phòng trống.",
+              "where": "Phương châm hành động 3-3, 1. Bảo đảm chỗ ở bằng nhà hiện có"
+            },
+            {
+              "text": "Để cân bằng công việc và nuôi con, dự thảo nêu việc làm cho dịch vụ trông trẻ tạm thời và chăm sóc trẻ bệnh, trẻ mới khỏi bệnh dễ sử dụng hơn.",
+              "where": "Phương châm hành động 1-2, 2. Tạo môi trường cân bằng công việc và nuôi con"
+            },
+            {
+              "text": "Chỉ số mục tiêu là tỷ lệ dân số trong độ tuổi lao động (15 đến 64 tuổi) của khu vực phía đông, với mục tiêu 50,7% cho năm 2031.",
+              "where": "Chương VII Chỉ số, 1. KPI"
+            }
+          ],
+          "view": [
+            "Giá trị mục tiêu được đặt thấp hơn mức chuẩn 58,4%, có thể hiểu là mục tiêu làm chậm mức giảm hơn là tăng tỷ lệ.",
+            "Dù nêu việc gia đình có con chuyển đi là một vấn đề, nội dung không có mục tiêu về số ca sinh hay số trẻ em. Cách theo dõi số trẻ em có thể là điểm để thảo luận.",
+            "Một số chỉ số tham khảo, như tỷ lệ người trẻ muốn tiếp tục sống ở khu vực, có giá trị chuẩn là “-”, có thể hiểu là chưa được đo."
+          ]
+        }
+      }
+    },
+    "tl": {
+      "lead": "Ito ay draft ng rebisyon ng Eastern Area Promotion Plan, isang 10-taong plano (fiscal year 2022 hanggang 2031) para sa pagpapaunlad ng komunidad sa silangang bahagi ng Komaki (distrito ng Shinooka), na ginawa sa kalagitnaan ng panahon nito.",
+      "summary": [
+        "Layunin ng Eastern Area Promotion Plan na pasiglahin ang silangang lugar, kasama ang Tokadai New Town at ang mga nakapalibot na nayon, sa pamamagitan ng pagtutulungan ng mga residente, negosyo, at pamahalaan ng lungsod.",
+        "Sakop nito ang 10 taon mula fiscal year 2022 hanggang 2031, at ang draft na ito ay ang rebisyon sa kalagitnaan.",
+        "Pinananatili mula sa kasalukuyang plano ang pangitain sa hinaharap, ang 3 bisyon, at ang mga patakaran, habang inaayos ang mga aksyon at ang paraan ng pagsasagawa nito ayon sa kamakailang kalagayan.",
+        "Kabilang sa mga dahilan ang pagbaba ng populasyon at pagtanda, ang paglipat ng mga kabataan at pamilyang may anak, ang dumaraming bakanteng bahay, at ang lupang hindi nagagamit dahil sa reorganisasyon ng mga paaralan at iba pang pagbabago.",
+        "Tatanggap ng mga opinyon mula Nobyembre 27 hanggang Disyembre 28, 2026, at ang namamahala ay ang Eastern Community Development Promotion Office."
+      ],
+      "points": [
+        {
+          "h": "Rebisyon sa kalagitnaan ng 10-taong plano",
+          "body": "Tumatagal ang plano ng 10 taon, mula fiscal year 2022 hanggang 2031. Mula pa sa simula ay napagpasyahang rebisahin ito sa kalagitnaan; hindi nagbabago ang pangitain at mga bisyon, at binabago ang nilalaman ng mga aksyon at ang paraan ng pagsasagawa.",
+          "where": "Kabanata I, 6. Patakaran sa rebisyon sa kalagitnaan"
+        },
+        {
+          "h": "Ang populasyon ng silangang lugar ngayon",
+          "body": "Bumababa ang populasyon ng silangang lugar mula 2004 at 30,193 ito noong 2025. Sa Tokadai New Town, sabay-sabay na tumatanda ang iisang henerasyon, at may pagtatayang nagpapakitang aabot sa 53.1% ang bahagdan ng mga matatanda sa 2045.",
+          "where": "Kabanata II, 3. Kasalukuyang kalagayan ng silangang lugar (1) Populasyon, (2) Inaasahang populasyon"
+        },
+        {
+          "h": "Tatlong bisyon",
+          "body": "Ang mga layunin ay “isang bayang kayang tirhan nang tuloy-tuloy ng iba't ibang tao”, “isang bayang magkakasamang nananatili ang iba't ibang hanapbuhay at napapanatili”, at “isang kaakit-akit na bayang gustong bisitahin at tirhan”, na nakatingin sa mga naninirahan, nagtatrabaho, bumibisita, at lumilipat doon.",
+          "where": "Buod na bersyon: Mga bisyon at patakaran sa pagpapaunlad"
+        },
+        {
+          "h": "Mga aksyon para sa mga pamilyang may anak at kabataan",
+          "body": "Inilalatag ng draft ang mga sistema ng komunidad na nagbabantay sa mga bata, ang pagbabalanse ng trabaho at pagpapalaki ng anak, at mga lugar para sa mga bata at magulang. Para sa mga kabataan, nakalista ang pagkakataong sumali sa mga gawain sa lugar at ang pagpapanatili ng ugnayan sa mga umalis para mag-aral o magtrabaho.",
+          "where": "Mga patakaran sa aksyon 1-2 at 1-3"
+        },
+        {
+          "h": "Gamit ng mga lupa ng dating paaralan",
+          "body": "Sinasabi ng draft na kailangang pag-isipan, batay sa pangangailangan ng lugar, ang lupa ng dating depot ng sasakyan ng Tokadai Line at ang mga lupang hindi nagagamit dahil sa reorganisasyon ng mga paaralan at sa mainit na swimming pool. Kasama sa mga aksyon ang pag-aaral sa paggamit ng mga lupa ng dating paaralan bilang sentro ng palitan at mga gawain.",
+          "where": "Kabanata II, 4. Mga isyu ng silangang lugar; Patakaran sa aksyon 1-5"
+        },
+        {
+          "h": "Pabahay at pagtanggap sa mga lilipat",
+          "body": "Kasama sa mga aksyon ang pagpapakalat ng impormasyon at pagpapaikot ng mga bakanteng bahay at kuwarto sa apartment, pagpapakilala sa suporta para sa mga pamilyang kasama o malapit sa mga magulang, at konsultasyon sa pamamagitan ng housing concierge. Nakalista rin ang paggawa ng sistemang magpapadali sa pakikibagay ng mga lumipat.",
+          "where": "Mga patakaran sa aksyon 3-3 at 3-4"
+        },
+        {
+          "h": "Paraan ng pagpapatupad at ang bilang na target",
+          "body": "Palalawakin ang plataporma na nag-uugnay sa mga residente, negosyo, institusyong pang-edukasyon, at pamahalaan ng lungsod, at susuriin ng Eastern Community Development Council ang progreso. Ang pangunahing indikasyon ay ang bahagdan ng mga nasa edad ng paggawa sa silangang lugar: 58.4% (2020), na may target na 54.0% sa 2026 at 50.7% sa 2031.",
+          "where": "Kabanata VI Mga patakaran sa pagpapaunlad; Kabanata VII Mga indikasyon"
+        }
+      ],
+      "rel": {
+        "east": {
+          "facts": [
+            {
+              "text": "Ang plano mismo ay para sa silangang lugar (higit sa lahat ang dating nayon ng Shinooka), at 30,193 ang populasyon nito noong 2025.",
+              "where": "Kabanata II, 3. Kasalukuyang kalagayan (1) Populasyon"
+            },
+            {
+              "text": "Sa Tokadai New Town, sabay-sabay na lumipat ang iisang henerasyon, kaya hindi pantay ang komposisyon ng edad at mabilis na bumababa ang bilang ng mga bata at pamilyang may anak.",
+              "where": "Kabanata II, 4. Mga isyu (1) Pamumuhay, aytem 2"
+            },
+            {
+              "text": "May 200 bakanteng bahay at kauri nito ang silangang lugar, ang pinakamarami sa lungsod.",
+              "where": "Kabanata II, 3. Kasalukuyang kalagayan"
+            }
+          ],
+          "view": [
+            "Dahil sa silangang lugar lamang ang saklaw ng plano, mababasa ito bilang direktang may kinalaman sa pamumuhay sa Tokadai New Town at sa mga lumang nayon.",
+            "Dahil pinananatili ng draft ang pangitain at binabago ang mga aksyon, ang mga idinagdag o binago ay maaaring maging mahalagang punto sa pagsusumite ng mga opinyon."
+          ]
+        },
+        "edu": {
+          "facts": [
+            {
+              "text": "Bumaba ang bilang ng mag-aaral sa Ojo Elementary School mula 1,071 noong 1998 tungong 252 noong 2025, at sa Hikarigaoka Junior High School mula 858 tungong 234.",
+              "where": "Kabanata II, 3. Kasalukuyang kalagayan (1) Populasyon"
+            },
+            {
+              "text": "Sinasabi ng draft na dapat gamitin ang reorganisasyon ng mga paaralan bilang pagkakataong palaganapin ang palitan ng iba't ibang henerasyon sa pagitan ng mga paaralan at komunidad, upang lumaki ang mga bata na may pagmamahal sa lugar.",
+              "where": "Kabanata II, 4. Mga isyu (1) Pamumuhay, aytem 2"
+            },
+            {
+              "text": "Kasama sa mga aksyon ang pag-aaral sa paggamit ng mga lupa ng dating paaralan at iba pang lupa at pasilidad na hindi nagagamit bilang sentro ng palitan at mga gawain.",
+              "where": "Patakaran sa aksyon 1-5, 3. Epektibong paggamit ng lupa at pasilidad na hindi nagagamit"
+            },
+            {
+              "text": "Isa sa mga dahilan ng rebisyon ang lupa at lugar na hindi nagagamit dahil sa reorganisasyon ng mga paaralan at pagrerepaso sa papel ng mga pampublikong pasilidad.",
+              "where": "Kabanata I, 6. Patakaran sa rebisyon sa kalagitnaan"
+            }
+          ],
+          "view": [
+            "Mababasa ang paggamit ng mga lupa ng dating paaralan bilang bagay na pag-aaralan sa planong ito batay sa pangangailangan ng lugar. Maaari itong maging pagkakataon para ipaabot ng mga residente ang kanilang nais para sa mga lupang iyon.",
+            "Hindi tuwirang tinatalakay ng teksto ang nilalaman ng edukasyon, ngunit ang “iba't ibang paraan ng pag-aaral at lugar na mapaglalagian sa labas ng paaralan” at ang ugnayan sa komunidad ay mababasa bilang may kinalaman sa kapaligiran ng paglaki ng mga bata pagkatapos ng reorganisasyon."
+          ]
+        },
+        "kids": {
+          "facts": [
+            {
+              "text": "Sa Tokadai New Town, lalo na marami ang lumilipat na nasa edad 20s at maagang 30s, at nakasentro sa mga pamilyang may anak ang paglabas ng mga tao.",
+              "where": "Kabanata II, 3. Kasalukuyang kalagayan (1) Populasyon"
+            },
+            {
+              "text": "Kasama sa mga aksyon ang pagpapakilala sa suporta para sa mga pamilyang kasama o malapit sa mga magulang, at ang pagpapakalat at pagpapaikot ng mga bakanteng bahay at kuwarto.",
+              "where": "Patakaran sa aksyon 3-3, 1. Pagtiyak ng tirahan gamit ang mga umiiral na bahay"
+            },
+            {
+              "text": "Para maibalanse ang trabaho at pagpapalaki ng anak, nakalista ang pagpapadali sa paggamit ng pansamantalang pag-aalaga ng bata at pag-aalaga sa mga batang may sakit o galing sa sakit.",
+              "where": "Patakaran sa aksyon 1-2, 2. Paglikha ng kapaligirang naibabalanse ang trabaho at pagpapalaki ng anak"
+            },
+            {
+              "text": "Ang pangunahing indikasyon ay ang bahagdan ng mga nasa edad ng paggawa (15 hanggang 64) sa silangang lugar, na may target na 50.7% para sa 2031.",
+              "where": "Kabanata VII Mga indikasyon, 1. KPI"
+            }
+          ],
+          "view": [
+            "Mas mababa sa batayang 58.4% ang mga target na halaga, na mababasa bilang layuning pabagalin ang pagbaba sa halip na dagdagan ang bahagdan.",
+            "Kahit pinangalanan ng draft ang paglipat ng mga pamilyang may anak bilang isyu, walang target sa teksto para sa bilang ng ipinanganak o ng mga bata. Maaaring maging punto ng talakayan kung paano susubaybayan ang bilang ng mga bata.",
+            "May ilang indikasyong sanggunian, gaya ng bahagdan ng mga gustong manatili sa lugar, na may “-” bilang batayang halaga, na mababasa bilang hindi pa nasusukat."
+          ]
+        }
+      }
+    },
+    "es": {
+      "lead": "Esta es una propuesta de revisión del Plan de Promoción de la Zona Este, un plan de 10 años (ejercicios 2022 a 2031) para el desarrollo del este de Komaki (distrito de Shinooka), hecha a la mitad del período.",
+      "summary": [
+        "El Plan de Promoción de la Zona Este busca dar vida a la zona este, incluidos Tokadai New Town y los poblados cercanos, con la cooperación de residentes, empresas y el gobierno municipal.",
+        "El período va del ejercicio 2022 al 2031, y esta propuesta es la revisión de medio término.",
+        "La imagen de futuro, las 3 visiones y las directrices se mantienen del plan actual, mientras que las acciones y la manera de llevarlas a cabo se ajustan a la situación reciente.",
+        "Entre los motivos se mencionan la disminución de la población y el envejecimiento, la salida de jóvenes y de familias con hijos, el aumento de casas vacías y los terrenos que quedan sin uso por la reorganización de las escuelas y otros cambios.",
+        "Las opiniones se reciben del 27 de noviembre al 28 de diciembre de 2026, y el área encargada es la Oficina de Promoción del Desarrollo de la Zona Este."
+      ],
+      "points": [
+        {
+          "h": "Revisión de medio término de un plan de 10 años",
+          "body": "El plan dura 10 años, del ejercicio 2022 al 2031. Desde el principio se decidió revisarlo a mitad de camino; la imagen de futuro y las visiones no cambian, y se revisan el contenido y la manera de llevar a cabo las acciones.",
+          "where": "Cap. I, 6. Directriz de la revisión de medio término"
+        },
+        {
+          "h": "La población de la zona este hoy",
+          "body": "La población de la zona este baja desde 2004 y era de 30.193 personas en 2025. En Tokadai New Town, una misma generación envejece al mismo tiempo, y una proyección indica que la tasa de personas mayores llegará a 53,1% en 2045.",
+          "where": "Cap. II, 3. Situación actual de la zona este (1) Población y (2) Proyección de población"
+        },
+        {
+          "h": "Tres visiones",
+          "body": "Las metas son “un pueblo donde personas diversas puedan seguir viviendo”, “un pueblo donde convivan y perduren diversas ocupaciones” y “un pueblo atractivo al que dé gusto visitar y donde dé gusto vivir”, pensando en quienes viven, trabajan, visitan o se mudan allí.",
+          "where": "Versión resumida: Visiones y directrices de promoción"
+        },
+        {
+          "h": "Acciones para familias con hijos y jóvenes",
+          "body": "Prevé redes comunitarias para cuidar a los niños, conciliar el trabajo y la crianza, y crear espacios de encuentro para niños y madres, padres o tutores. Para los jóvenes, menciona oportunidades de participar en actividades locales y formas de mantener el vínculo con quienes se fueron a estudiar o trabajar.",
+          "where": "Directrices 1-2 y 1-3"
+        },
+        {
+          "h": "Uso de los terrenos de antiguas escuelas",
+          "body": "Dice que hay que pensar, tomando en cuenta las necesidades locales, en el uso del terreno del antiguo depósito de vehículos de la Línea Tokadai y de los terrenos sin uso que dejan la reorganización de las escuelas y la piscina climatizada. Estudiar el uso de los terrenos de antiguas escuelas como puntos de encuentro y de actividades forma parte de las acciones.",
+          "where": "Cap. II, 4. Retos de la zona este; Directriz 1-5"
+        },
+        {
+          "h": "Vivienda y acogida de quienes llegan",
+          "body": "Menciona difundir información y facilitar la circulación de casas y departamentos vacíos, dar a conocer el apoyo para familias que viven con o cerca de los padres, y consultas con un conserje de vivienda. También se incluye crear mecanismos para que quienes se mudan se adapten con más facilidad.",
+          "where": "Directrices 3-3 y 3-4"
+        },
+        {
+          "h": "Cómo se llevará a cabo y la cifra meta",
+          "body": "Se ampliará la plataforma que conecta a residentes, empresas, instituciones educativas y gobierno municipal, y el Consejo de Desarrollo de la Zona Este revisará el avance. El indicador de la meta es la proporción de población en edad de trabajar de la zona este: 58,4% (2020), con metas de 54,0% en 2026 y 50,7% en 2031.",
+          "where": "Cap. VI Directrices de promoción; Cap. VII Indicadores"
+        }
+      ],
+      "rel": {
+        "east": {
+          "facts": [
+            {
+              "text": "El plan mismo abarca la zona este (principalmente el área de la antigua aldea de Shinooka), y su población es de 30.193 personas en 2025.",
+              "where": "Cap. II, 3. Situación actual (1) Población"
+            },
+            {
+              "text": "En Tokadai New Town, una misma generación se mudó de una vez, por lo que la estructura de edades es desigual y el número de niños y de familias con hijos baja con rapidez.",
+              "where": "Cap. II, 4. Retos (1) Vida cotidiana, punto 2"
+            },
+            {
+              "text": "La zona este tiene 200 casas vacías y similares, la cifra más alta de la ciudad.",
+              "where": "Cap. II, 3. Situación actual"
+            }
+          ],
+          "view": [
+            "Como el plan abarca solo la zona este, se puede leer como una propuesta que afecta directamente la vida tanto en Tokadai New Town como en los poblados antiguos.",
+            "Como la propuesta mantiene la imagen de futuro y revisa las acciones, lo que se añadió o se revisó puede ser un punto clave al enviar opiniones."
+          ]
+        },
+        "edu": {
+          "facts": [
+            {
+              "text": "La cantidad de alumnos de la Primaria Ojo bajó de 1.071 en 1998 a 252 en 2025, y la de la Secundaria Hikarigaoka, de 858 a 234.",
+              "where": "Cap. II, 3. Situación actual (1) Población"
+            },
+            {
+              "text": "Dice que la reorganización de las escuelas debe aprovecharse para promover el intercambio entre generaciones entre las escuelas y la comunidad, para que los niños crezcan con cariño por la zona.",
+              "where": "Cap. II, 4. Retos (1) Vida cotidiana, punto 2"
+            },
+            {
+              "text": "Estudiar el uso de los terrenos de antiguas escuelas y de otros terrenos e instalaciones sin uso como puntos de encuentro y de actividades está entre las acciones.",
+              "where": "Directriz 1-5, 3. Aprovechamiento de terrenos e instalaciones sin uso"
+            },
+            {
+              "text": "Uno de los motivos de la revisión es la aparición de terrenos y áreas sin uso por la reorganización de las escuelas y la revisión del papel de las instalaciones públicas.",
+              "where": "Cap. I, 6. Directriz de la revisión de medio término"
+            }
+          ],
+          "view": [
+            "El uso de los terrenos de las antiguas escuelas se puede leer como algo que se estudiará en este plan tomando en cuenta las necesidades locales. Puede ser una oportunidad para que los residentes expresen sus deseos sobre esos terrenos.",
+            "El texto no trata directamente el contenido de la educación, pero “diversas formas de aprender y espacios de pertenencia fuera de la escuela” y el intercambio con la comunidad se pueden leer como puntos ligados al entorno en que crecen los niños después de la reorganización."
+          ]
+        },
+        "kids": {
+          "facts": [
+            {
+              "text": "En Tokadai New Town, la salida de personas de 20 a 34 años es especialmente alta, y la pérdida de población se concentra en las familias con hijos.",
+              "where": "Cap. II, 3. Situación actual (1) Población"
+            },
+            {
+              "text": "Entre las acciones están dar a conocer el apoyo para familias que viven con o cerca de los padres, y promover la difusión y circulación de casas y departamentos vacíos.",
+              "where": "Directriz 3-3, 1. Asegurar vivienda aprovechando las casas existentes"
+            },
+            {
+              "text": "Para conciliar el trabajo y la crianza, menciona facilitar el uso del cuidado temporal de niños y del cuidado de niños enfermos o en recuperación.",
+              "where": "Directriz 1-2, 2. Crear un entorno que concilie el trabajo y la crianza"
+            },
+            {
+              "text": "El indicador de la meta es la proporción de población en edad de trabajar (15 a 64 años) de la zona este, con una meta de 50,7% para 2031.",
+              "where": "Cap. VII Indicadores, 1. KPI"
+            }
+          ],
+          "view": [
+            "Los valores meta se fijan por debajo de la referencia de 58,4%, lo que se puede leer como una meta de frenar la caída más que de aumentar la proporción.",
+            "Aunque señala la salida de familias con hijos como un problema, el texto no fija metas para el número de nacimientos ni de niños. Cómo dar seguimiento al número de niños puede ser un punto de discusión.",
+            "Algunos indicadores de referencia, como la proporción de jóvenes que quieren seguir viviendo en la zona, tienen “-” como valor base, lo que se puede leer como algo que aún se medirá."
+          ]
+        }
+      }
+    },
+    "zh": {
+      "lead": "这是对“东部振兴构想”的修订草案。该构想是小牧市东部（篠冈地区）城镇建设的10年计划（2022至2031年度），此次是在计划期限过半时进行的修订。",
+      "summary": [
+        "东部振兴构想旨在让居民、企业和政府携手，使包括桃花台新城及周边村落在内的东部地区重焕活力。",
+        "计划期限为2022年度至2031年度共10年，这次是其中期修订草案。",
+        "未来愿景、3个愿景和实施方针沿用现行构想，同时根据近期情况调整具体举措及推进方式。",
+        "修订的理由包括人口减少和老龄化、年轻人和育儿家庭迁出、空房增加，以及学校重组等带来的旧址和闲置土地。",
+        "意见征集时间为2026年11月27日至12月28日，负责部门是东部城镇建设推进室。"
+      ],
+      "points": [
+        {
+          "h": "10年计划的中期修订",
+          "body": "计划期限为2022年度至2031年度共10年。原本就决定在中期进行修订，未来愿景和各项愿景保持不变，修订的是举措内容和推进方式。",
+          "where": "Ⅰ 6．中期修订的方针"
+        },
+        {
+          "h": "东部地区目前的人口",
+          "body": "东部地区的人口自2004年起持续减少，2025年为30,193人。在桃花台新城，同一代人同时变老，据推算，2045年老龄化率将达到53.1%。",
+          "where": "Ⅱ 3．东部地区的现状（1）人口、（2）未来人口展望"
+        },
+        {
+          "h": "3个愿景",
+          "body": "目标是“多元人群都能持续生活的城镇”“多种职业并存、可持续的城镇”“令人想来访、想居住的有魅力的城镇”，着眼于居住者、工作者、来访者和迁入者。",
+          "where": "概要版 愿景与推进方针"
+        },
+        {
+          "h": "面向育儿家庭和年轻人的举措",
+          "body": "提出推进社区守护儿童的机制、工作与育儿的兼顾，以及为儿童和家长营造容身之处。对年轻人，则提出参与地区活动的机会，以及与因升学、就业而离开本地的年轻人保持联系。",
+          "where": "举措方针1－②・1－③"
+        },
+        {
+          "h": "学校旧址等的用途",
+          "body": "提出对于桃花台线的旧车辆基地用地，以及因学校重组、温水游泳池等产生的闲置土地，需要结合地区需求加以考虑。举措中包括研究把学校旧址用作交流和活动据点。",
+          "where": "Ⅱ 4．东部地区的课题・举措方针1－⑤"
+        },
+        {
+          "h": "住房与迁入者的接纳",
+          "body": "提出发布并促进流通空房和集合住宅空置房间的信息、宣传子女家庭与父母同住或就近居住的支持制度，以及通过住房顾问提供咨询等。也包括建立让迁入者更容易融入地区的机制。",
+          "where": "举措方针3－③・3－④"
+        },
+        {
+          "h": "推进方式与目标数字",
+          "body": "将扩大居民、企业、教育机构和政府相互联系的平台，并由东部城镇建设审议会检查进展。目标指标是东部地区生产年龄人口的比例：2020年为58.4%，2026年目标为54.0%，2031年目标为50.7%。",
+          "where": "Ⅵ 推进方针・Ⅶ 指标"
+        }
+      ],
+      "rel": {
+        "east": {
+          "facts": [
+            {
+              "text": "这一构想本身就是以东部地区（主要是原篠冈村一带）为对象的计划，东部地区2025年的人口为30,193人。",
+              "where": "Ⅱ 3．东部地区的现状（1）人口"
+            },
+            {
+              "text": "在桃花台新城，同一代人集中迁入，导致年龄结构失衡，儿童和育儿家庭正在急剧减少。",
+              "where": "Ⅱ 4．东部地区的课题（1）生活 ❷"
+            },
+            {
+              "text": "东部地区的空房等共有200栋，是全市最多的。",
+              "where": "Ⅱ 3．东部地区的现状"
+            }
+          ],
+          "view": [
+            "由于计划只针对东部地区，可以理解为直接关系到桃花台新城和原有村落两边居民的生活。",
+            "由于草案保持愿景不变而修订举措内容，新增了什么、修订了什么，可能成为提出意见时的要点。"
+          ]
+        },
+        "edu": {
+          "facts": [
+            {
+              "text": "大城小学的学生人数从1998年的1,071人减少到2025年的252人，光之丘中学的学生人数从858人减少到234人。",
+              "where": "Ⅱ 3．东部地区的现状（1）人口"
+            },
+            {
+              "text": "提出要以学校重组为契机，促进学校与地区之间跨代际的交流，营造让孩子热爱家乡、健康成长的环境。",
+              "where": "Ⅱ 4．东部地区的课题（1）生活 ❷"
+            },
+            {
+              "text": "举措中包括研究把学校旧址等闲置土地和闲置设施用作交流和活动据点。",
+              "where": "举措方针1－⑤ 3．闲置土地和闲置设施的有效利用"
+            },
+            {
+              "text": "修订的理由之一，是学校重组和公共设施调整带来了旧址和闲置土地。",
+              "where": "Ⅰ 6．中期修订的方针"
+            }
+          ],
+          "view": [
+            "学校旧址如何使用，可以理解为将在本构想的举措中结合地区需求加以研究。这可能是居民表达对旧址用途期望的机会。",
+            "正文中没有直接涉及教育内容的表述，但“学校以外的多样学习方式和容身之处”以及与地区的交流，可以理解为与重组后孩子成长环境相关的要点。"
+          ]
+        },
+        "kids": {
+          "facts": [
+            {
+              "text": "在桃花台新城，20多岁和30岁出头的人迁出尤其多，以育儿家庭为主的人口外流正在发生。",
+              "where": "Ⅱ 3．东部地区的现状（1）人口"
+            },
+            {
+              "text": "举措包括宣传子女家庭与父母同住或就近居住的支持制度，以及推进空房和空置房间的信息发布与流通。",
+              "where": "举措方针3－③ 1．利用现有住宅保障居住"
+            },
+            {
+              "text": "为兼顾工作与育儿，提出让临时托育和病儿、病后儿托育更方便使用等。",
+              "where": "举措方针1－② 2．营造工作与育儿可以兼顾的环境"
+            },
+            {
+              "text": "目标指标是东部地区生产年龄人口（15至64岁）的比例，2031年的目标值为50.7%。",
+              "where": "Ⅶ 指标 1．KPI"
+            }
+          ],
+          "view": [
+            "目标值设定得低于基准的58.4%，可以理解为目标不是提高比例，而是放缓下降的速度。",
+            "虽然把育儿家庭迁出明确列为课题，但正文中没有出生数或儿童人数本身的目标。如何看待儿童人数，可能成为讨论的要点。",
+            "“希望继续居住的育儿家庭比例”等参考指标的基准值为“－”，可以理解为今后才开始测量。"
+          ]
+        }
+      }
+    },
+    "id": {
+      "lead": "Ini adalah rancangan revisi Rencana Promosi Wilayah Timur, rencana 10 tahun (tahun fiskal 2022 sampai 2031) untuk pembangunan masyarakat di Komaki bagian timur (distrik Shinooka), yang dibuat di pertengahan masa rencana.",
+      "summary": [
+        "Rencana Promosi Wilayah Timur bertujuan menghidupkan wilayah timur, termasuk Tokadai New Town dan permukiman di sekitarnya, melalui kerja sama warga, pelaku usaha, dan pemerintah kota.",
+        "Rencana ini mencakup 10 tahun dari tahun fiskal 2022 sampai 2031, dan rancangan ini adalah revisi pertengahan masa.",
+        "Gambaran masa depan, 3 visi, dan kebijakan dilanjutkan dari rencana saat ini, sedangkan isi tindakan dan cara pelaksanaannya disesuaikan dengan kondisi terbaru.",
+        "Alasan yang disebutkan meliputi penurunan penduduk dan penuaan, perpindahan anak muda dan keluarga dengan anak, bertambahnya rumah kosong, serta lahan tak terpakai akibat reorganisasi sekolah dan perubahan lain.",
+        "Pendapat diterima dari 27 November sampai 28 Desember 2026, dan bagian yang bertanggung jawab adalah Kantor Promosi Pembangunan Wilayah Timur."
+      ],
+      "points": [
+        {
+          "h": "Revisi pertengahan masa dari rencana 10 tahun",
+          "body": "Rencana ini berlangsung 10 tahun, dari tahun fiskal 2022 sampai 2031. Sejak awal sudah diputuskan untuk ditinjau di tengah jalan; gambaran masa depan dan visi tidak berubah, sedangkan isi tindakan dan cara pelaksanaannya ditinjau.",
+          "where": "Bab I, 6. Kebijakan revisi pertengahan masa"
+        },
+        {
+          "h": "Penduduk wilayah timur saat ini",
+          "body": "Penduduk wilayah timur terus berkurang sejak 2004 dan berjumlah 30.193 orang pada 2025. Di Tokadai New Town, satu generasi yang sama menua sekaligus, dan ada perkiraan bahwa persentase lansia mencapai 53,1% pada 2045.",
+          "where": "Bab II, 3. Kondisi wilayah timur saat ini (1) Penduduk, (2) Prospek penduduk"
+        },
+        {
+          "h": "Tiga visi",
+          "body": "Tujuannya adalah “kota tempat beragam orang dapat terus tinggal”, “kota tempat beragam pekerjaan hidup berdampingan dan berkelanjutan”, dan “kota menarik yang ingin dikunjungi dan ditinggali”, dengan memperhatikan penghuni, pekerja, pengunjung, dan pendatang.",
+          "where": "Versi ringkas: Visi dan kebijakan promosi"
+        },
+        {
+          "h": "Tindakan untuk keluarga dengan anak dan anak muda",
+          "body": "Rancangan ini memuat sistem masyarakat untuk mengawasi anak, keseimbangan antara pekerjaan dan mengasuh anak, serta tempat bagi anak dan orang tua. Untuk anak muda, disebutkan kesempatan ikut kegiatan setempat dan menjaga hubungan dengan mereka yang pergi untuk sekolah atau bekerja.",
+          "where": "Kebijakan tindakan 1-2 dan 1-3"
+        },
+        {
+          "h": "Pemanfaatan lahan bekas sekolah",
+          "body": "Rancangan ini menyebut perlunya mempertimbangkan, dengan memperhatikan kebutuhan setempat, lahan bekas depo kendaraan Jalur Tokadai serta lahan tak terpakai akibat reorganisasi sekolah dan kolam renang air hangat. Mengkaji pemanfaatan lahan bekas sekolah sebagai tempat pertukaran dan kegiatan termasuk dalam tindakan.",
+          "where": "Bab II, 4. Masalah wilayah timur; Kebijakan tindakan 1-5"
+        },
+        {
+          "h": "Perumahan dan penerimaan pendatang",
+          "body": "Tindakan meliputi penyebaran informasi dan perputaran rumah kosong serta kamar kosong apartemen, sosialisasi dukungan bagi keluarga yang tinggal bersama atau dekat orang tua, dan konsultasi melalui concierge perumahan. Membuat sistem agar pendatang lebih mudah menyesuaikan diri juga termasuk.",
+          "where": "Kebijakan tindakan 3-3 dan 3-4"
+        },
+        {
+          "h": "Cara pelaksanaan dan angka target",
+          "body": "Platform yang menghubungkan warga, pelaku usaha, lembaga pendidikan, dan pemerintah kota akan diperluas, dan Dewan Pembangunan Wilayah Timur akan memeriksa kemajuannya. Indikator utamanya adalah persentase penduduk usia produktif di wilayah timur: 58,4% (2020), dengan target 54,0% pada 2026 dan 50,7% pada 2031.",
+          "where": "Bab VI Kebijakan promosi; Bab VII Indikator"
+        }
+      ],
+      "rel": {
+        "east": {
+          "facts": [
+            {
+              "text": "Rencana ini sendiri mencakup wilayah timur (terutama bekas Desa Shinooka), dan penduduknya tercatat 30.193 orang pada 2025.",
+              "where": "Bab II, 3. Kondisi saat ini (1) Penduduk"
+            },
+            {
+              "text": "Di Tokadai New Town, satu generasi pindah pada waktu yang sama, sehingga struktur usianya tidak seimbang dan jumlah anak serta keluarga dengan anak turun tajam.",
+              "where": "Bab II, 4. Masalah (1) Kehidupan, butir 2"
+            },
+            {
+              "text": "Wilayah timur memiliki 200 rumah kosong dan sejenisnya, terbanyak di kota.",
+              "where": "Bab II, 3. Kondisi saat ini"
+            }
+          ],
+          "view": [
+            "Karena rencana ini hanya mencakup wilayah timur, rencana ini dapat dibaca sebagai berkaitan langsung dengan kehidupan di Tokadai New Town maupun di permukiman lama.",
+            "Karena rancangan ini mempertahankan gambaran masa depan dan merevisi tindakan, apa yang ditambahkan atau diubah dapat menjadi poin penting saat menyampaikan pendapat."
+          ]
+        },
+        "edu": {
+          "facts": [
+            {
+              "text": "Jumlah murid Sekolah Dasar Ojo turun dari 1.071 pada 1998 menjadi 252 pada 2025, dan Sekolah Menengah Pertama Hikarigaoka dari 858 menjadi 234.",
+              "where": "Bab II, 3. Kondisi saat ini (1) Penduduk"
+            },
+            {
+              "text": "Rancangan ini menyatakan reorganisasi sekolah perlu dijadikan kesempatan untuk mendorong pertukaran lintas generasi antara sekolah dan masyarakat, agar anak tumbuh dengan kecintaan pada daerahnya.",
+              "where": "Bab II, 4. Masalah (1) Kehidupan, butir 2"
+            },
+            {
+              "text": "Mengkaji pemanfaatan lahan bekas sekolah dan lahan serta fasilitas tak terpakai lainnya sebagai tempat pertukaran dan kegiatan termasuk dalam tindakan.",
+              "where": "Kebijakan tindakan 1-5, 3. Pemanfaatan efektif lahan dan fasilitas tak terpakai"
+            },
+            {
+              "text": "Salah satu alasan revisi adalah munculnya lahan bekas dan lahan tak terpakai akibat reorganisasi sekolah dan peninjauan peran fasilitas umum.",
+              "where": "Bab I, 6. Kebijakan revisi pertengahan masa"
+            }
+          ],
+          "view": [
+            "Pemanfaatan lahan bekas sekolah dapat dibaca sebagai hal yang akan dikaji dalam rencana ini dengan memperhatikan kebutuhan setempat. Ini bisa menjadi kesempatan bagi warga untuk menyampaikan harapan mereka.",
+            "Teks tidak membahas langsung isi pendidikan, tetapi “beragam cara belajar dan tempat bernaung di luar sekolah” serta hubungan dengan masyarakat dapat dibaca sebagai hal yang berkaitan dengan lingkungan tumbuh anak setelah reorganisasi."
+          ]
+        },
+        "kids": {
+          "facts": [
+            {
+              "text": "Di Tokadai New Town, perpindahan orang usia 20-an dan awal 30-an sangat tinggi, dan arus keluar penduduk terpusat pada keluarga yang mengasuh anak.",
+              "where": "Bab II, 3. Kondisi saat ini (1) Penduduk"
+            },
+            {
+              "text": "Tindakan meliputi sosialisasi dukungan bagi keluarga yang tinggal bersama atau dekat orang tua, serta penyebaran informasi dan perputaran rumah dan kamar kosong.",
+              "where": "Kebijakan tindakan 3-3, 1. Memastikan tempat tinggal dengan memanfaatkan rumah yang ada"
+            },
+            {
+              "text": "Agar pekerjaan dan pengasuhan anak seimbang, disebutkan memudahkan penggunaan penitipan anak sementara dan perawatan anak sakit atau pemulihan.",
+              "where": "Kebijakan tindakan 1-2, 2. Membentuk lingkungan yang menyeimbangkan pekerjaan dan pengasuhan anak"
+            },
+            {
+              "text": "Indikator utamanya adalah persentase penduduk usia produktif (15 sampai 64 tahun) di wilayah timur, dengan target 50,7% pada 2031.",
+              "where": "Bab VII Indikator, 1. KPI"
+            }
+          ],
+          "view": [
+            "Nilai target ditetapkan di bawah acuan 58,4%, yang dapat dibaca sebagai tujuan memperlambat penurunan, bukan menaikkan persentase.",
+            "Meski menyebut perpindahan keluarga dengan anak sebagai masalah, teks tidak memuat target jumlah kelahiran atau jumlah anak. Cara memantau jumlah anak dapat menjadi bahan diskusi.",
+            "Beberapa indikator acuan, seperti persentase yang ingin terus tinggal di wilayah ini, bernilai dasar “-”, yang dapat dibaca sebagai belum diukur."
+          ]
+        }
+      }
+    },
+    "ko": {
+      "lead": "고마키시 동부(시노오카 지구)의 마을 만들기 10년 계획인 「동부 진흥 구상」(2022~2031 회계연도)을 기간의 절반이 지난 시점에 고치는 안입니다.",
+      "summary": [
+        "동부 진흥 구상은 도카다이 뉴타운과 주변 마을을 포함한 동부 지역을 주민·사업자·행정이 함께 활기차게 만들기 위한 계획입니다.",
+        "기간은 2022 회계연도부터 2031 회계연도까지 10년이며, 이번 안은 그 중간 점검입니다.",
+        "미래상, 3가지 비전, 추진 방침은 현재 구상을 이어받고, 최근 상황에 맞춰 실행 내용과 진행 방식을 고칩니다.",
+        "고치는 이유로 인구 감소와 고령화, 젊은 세대와 육아 세대의 전출, 빈집 증가, 학교 재편 등으로 생기는 터와 미사용 토지가 꼽힙니다.",
+        "의견 모집은 2026년 11월 27일부터 12월 28일까지이며, 담당은 동부 마을 만들기 추진실입니다."
+      ],
+      "points": [
+        {
+          "h": "10년 계획의 중간 점검",
+          "body": "계획 기간은 2022 회계연도부터 2031 회계연도까지 10년입니다. 처음부터 중간에 점검하기로 정해 두었고, 미래상과 비전은 바꾸지 않은 채 실행 내용과 진행 방식을 고칩니다.",
+          "where": "제1장 6. 중간 점검의 방침"
+        },
+        {
+          "h": "동부 지역 인구의 현재",
+          "body": "동부 지역 인구는 2004년부터 계속 줄어 2025년에는 30,193명입니다. 도카다이 뉴타운에서는 같은 세대가 한꺼번에 나이가 들어, 2045년에는 고령화율이 53.1%가 된다는 추계가 나와 있습니다.",
+          "where": "제2장 3. 동부 지역의 현황 (1) 인구, (2) 장래 인구 전망"
+        },
+        {
+          "h": "3가지 비전",
+          "body": "「다양한 사람이 계속 살 수 있는 마을」「다양한 직업이 공존하고 지속할 수 있는 마을」「찾아오고 싶고 살고 싶은 매력 있는 마을」을 목표로 합니다. 사는 사람·일하는 사람·찾아오는 사람과 이사 오는 사람을 바라본 형태입니다.",
+          "where": "개요판 비전과 추진 방침"
+        },
+        {
+          "h": "육아 세대와 젊은이를 위한 실행",
+          "body": "지역에서 아이를 지켜보는 체계, 일과 육아의 양립, 아이와 보호자의 쉴 곳 만들기를 추진한다고 합니다. 젊은이에 대해서는 지역 활동에 참여할 기회와, 진학·취업으로 지역을 떠난 젊은이와의 관계 만들기가 꼽힙니다.",
+          "where": "실행 방침 1-②·1-③"
+        },
+        {
+          "h": "학교 터 등의 활용",
+          "body": "도카다이선의 옛 차량 기지 용지와, 학교 재편·온수 풀 등으로 생기는 미사용 토지는 지역의 요구를 고려해 생각할 필요가 있다고 합니다. 학교 터를 교류와 활동의 거점으로 쓰는 것의 검토가 실행에 들어 있습니다.",
+          "where": "제2장 4. 동부 지역의 과제·실행 방침 1-⑤"
+        },
+        {
+          "h": "주거와 이사 오는 사람의 맞이",
+          "body": "빈집과 공동주택 빈방의 정보 발신과 유통, 자녀 세대의 동거·근거리 거주 지원 제도 알리기, 주거 컨시어지를 통한 상담 등이 꼽힙니다. 이사 온 사람이 지역에 적응하기 쉬운 체계 만들기도 실행에 들어 있습니다.",
+          "where": "실행 방침 3-③·3-④"
+        },
+        {
+          "h": "진행 방식과 목표 수치",
+          "body": "주민·사업자·교육 기관·행정이 이어지는 장(플랫폼)을 넓히고, 동부 마을 만들기 심의회가 진행 상황을 점검합니다. 목표 지표는 동부 지역의 생산 연령 인구 비율로, 58.4%(2020년)에 대해 2026년에 54.0%, 2031년에 50.7%로 되어 있습니다.",
+          "where": "제6장 추진 방침·제7장 지표"
+        }
+      ],
+      "rel": {
+        "east": {
+          "facts": [
+            {
+              "text": "이 구상 자체가 동부 지역(주로 옛 시노오카 마을 지역)을 대상으로 한 계획이며, 동부 지역의 인구는 2025년에 30,193명으로 나와 있습니다.",
+              "where": "제2장 3. 동부 지역의 현황 (1) 인구"
+            },
+            {
+              "text": "도카다이 뉴타운에서는 같은 세대가 한꺼번에 입주해 연령 구성이 한쪽으로 치우쳐 있고, 아이와 육아 세대가 급격히 줄고 있다고 쓰여 있습니다.",
+              "where": "제2장 4. 동부 지역의 과제 (1) 생활 ❷"
+            },
+            {
+              "text": "동부 지역의 빈집 등은 200채로 시내에서 가장 많다고 합니다.",
+              "where": "제2장 3. 동부 지역의 현황"
+            }
+          ],
+          "view": [
+            "동부 지역만을 대상으로 한 계획이므로, 도카다이 뉴타운과 기존 마을 양쪽의 생활에 직접 관련된 안으로 읽힙니다.",
+            "미래상은 바꾸지 않고 실행 내용을 고치는 안이므로, 무엇이 새로 더해지고 무엇이 고쳐졌는지가 의견을 낼 때의 논점이 될 수 있습니다."
+          ]
+        },
+        "edu": {
+          "facts": [
+            {
+              "text": "오조 초등학교의 아동 수는 1998년 1,071명에서 2025년 252명으로, 히카리가오카 중학교의 학생 수는 858명에서 234명으로 줄었다고 나와 있습니다.",
+              "where": "제2장 3. 동부 지역의 현황 (1) 인구"
+            },
+            {
+              "text": "학교 재편을 계기로 학교와 지역이 서로 관계하는 세대를 넘은 교류를 늘리고, 아이가 지역에 애착을 가지고 자라는 환경을 만들 필요가 있다고 합니다.",
+              "where": "제2장 4. 동부 지역의 과제 (1) 생활 ❷"
+            },
+            {
+              "text": "학교 터 등 미사용 토지·미사용 시설을 교류와 활동의 거점으로 쓰는 것을 검토하는 실행이 들어 있습니다.",
+              "where": "실행 방침 1-⑤ 3. 미사용 토지·미사용 시설의 유효 활용"
+            },
+            {
+              "text": "고치는 이유 중 하나로, 학교 재편과 공공시설 운영 방식의 재검토에 따라 터와 미사용 토지가 생기는 것이 꼽힙니다.",
+              "where": "제1장 6. 중간 점검의 방침"
+            }
+          ],
+          "view": [
+            "학교 터를 어떻게 쓸지는 이 구상의 실행으로서 지역의 요구를 고려해 검토된다고 읽힙니다. 터의 활용에 대한 주민의 바람을 전할 기회가 될 수 있습니다.",
+            "교육 내용 자체에 대한 서술은 본문에서 보이지 않지만, 「학교 밖의 다양한 배움과 쉴 곳」과 지역과의 교류는 재편 뒤 아이가 자라는 환경과 관련된 점으로 읽힙니다."
+          ]
+        },
+        "kids": {
+          "facts": [
+            {
+              "text": "도카다이 뉴타운에서는 20대와 30대 초반의 전출이 특히 많고, 육아 세대를 중심으로 사람이 빠져나가고 있다고 쓰여 있습니다.",
+              "where": "제2장 3. 동부 지역의 현황 (1) 인구"
+            },
+            {
+              "text": "자녀 세대의 동거·근거리 거주를 늘리는 지원 제도를 알리는 것과, 빈집·빈방의 정보 발신과 유통을 진행하는 것이 실행에 들어 있습니다.",
+              "where": "실행 방침 3-③ 1. 기존 주택을 활용한 주거 확보"
+            },
+            {
+              "text": "일과 육아의 양립을 위해 일시 돌봄과 아픈 아이·회복기 아이 돌봄을 쓰기 쉽게 하는 것 등이 꼽힙니다.",
+              "where": "실행 방침 1-② 2. 일과 육아가 양립할 수 있는 환경 만들기"
+            },
+            {
+              "text": "목표 지표는 동부 지역의 생산 연령 인구(15~64세) 비율이며, 2031년의 목표값은 50.7%입니다.",
+              "where": "제7장 지표 1. KPI"
+            }
+          ],
+          "view": [
+            "목표값은 기준인 58.4%보다 낮게 정해져 있어, 비율을 늘린다기보다 줄어드는 속도를 늦추는 목표로 읽힙니다.",
+            "육아 세대의 전출을 과제로 정면에서 꼽으면서도, 출생 수나 아이 수 자체의 목표는 본문에서 보이지 않습니다. 아이 수를 어떻게 볼지는 논점이 될 수 있습니다.",
+            "육아 세대가 계속 살고 싶다고 생각하는 비율 등의 참고 지표는 기준값이 「―」로 되어 있어, 앞으로 측정하는 형태로 읽힙니다."
+          ]
+        }
+      }
+    },
+    "ne": {
+      "lead": "यो कोमाकी सहर पूर्वी भाग (शिनोओका क्षेत्र) को सामुदायिक विकासको १० वर्षे योजना “पूर्वी क्षेत्र प्रवर्द्धन योजना” (आर्थिक वर्ष २०२२ देखि २०३१) लाई अवधिको आधा बितेपछि पुनरावलोकन गर्ने मस्यौदा हो।",
+      "summary": [
+        "पूर्वी क्षेत्र प्रवर्द्धन योजनाको उद्देश्य तोकादाइ न्यू टाउन र वरपरका गाउँ समेत पूर्वी क्षेत्रलाई बासिन्दा, व्यवसायी र प्रशासनले मिलेर जीवन्त बनाउनु हो।",
+        "अवधि आर्थिक वर्ष २०२२ देखि २०३१ सम्म १० वर्षको हो, र यो मस्यौदा त्यसको मध्यावधि पुनरावलोकन हो।",
+        "भविष्यको चित्र, ३ वटा दृष्टिकोण र नीतिहरू हालको योजनाबाट नै लिइएका छन्, जबकि कामका विषयवस्तु र अघि बढाउने तरिका हालैको अवस्था अनुसार परिमार्जन गरिन्छन्।",
+        "कारणहरूमा जनसंख्या घट्नु र बूढो हुँदै जानु, युवा र बालबच्चा भएका परिवार बाहिर जानु, खाली घर बढ्नु, र विद्यालय पुनर्संरचना जस्ता परिवर्तनले खाली हुने जग्गा उल्लेख छन्।",
+        "राय २०२६ नोभेम्बर २७ देखि डिसेम्बर २८ सम्म लिइन्छ, र जिम्मेवार निकाय पूर्वी सामुदायिक विकास प्रवर्द्धन कार्यालय हो।"
+      ],
+      "points": [
+        {
+          "h": "१० वर्षे योजनाको मध्यावधि पुनरावलोकन",
+          "body": "योजनाको अवधि आर्थिक वर्ष २०२२ देखि २०३१ सम्म १० वर्ष हो। सुरुदेखि नै बीचमा पुनरावलोकन गर्ने निर्णय गरिएको थियो; भविष्यको चित्र र दृष्टिकोण नबदली, कामका विषयवस्तु र अघि बढाउने तरिका परिमार्जन गरिन्छ।",
+          "where": "अध्याय I, ६. मध्यावधि पुनरावलोकनको नीति"
+        },
+        {
+          "h": "पूर्वी क्षेत्रको हालको जनसंख्या",
+          "body": "पूर्वी क्षेत्रको जनसंख्या २००४ देखि घट्दै आएको छ र २०२५ मा ३०,१९३ छ। तोकादाइ न्यू टाउनमा एउटै पुस्ता एकैसाथ बूढो हुँदै छ, र २०४५ मा ज्येष्ठ नागरिकको अनुपात ५३.१% पुग्ने अनुमान देखाइएको छ।",
+          "where": "अध्याय II, ३. पूर्वी क्षेत्रको वर्तमान अवस्था (१) जनसंख्या, (२) भावी जनसंख्याको अनुमान"
+        },
+        {
+          "h": "तीन दृष्टिकोण",
+          "body": "लक्ष्यहरू “विविध मानिसहरू निरन्तर बस्न सक्ने सहर”, “विविध पेसाहरू सँगै रहन र टिक्न सक्ने सहर” र “घुम्न र बस्न मन लाग्ने आकर्षक सहर” हुन्। यसले बस्ने, काम गर्ने, घुम्न आउने र बसाइँ सरेर आउने मानिसहरूलाई ध्यानमा राखेको छ।",
+          "where": "सारांश संस्करण: दृष्टिकोण र प्रवर्द्धन नीति"
+        },
+        {
+          "h": "बालबच्चा भएका परिवार र युवाका लागि काम",
+          "body": "मस्यौदाले बालबालिकालाई समुदायले हेरचाह गर्ने व्यवस्था, काम र बालबालिका हुर्काउने कामबीच सन्तुलन, र बालबालिका तथा अभिभावकका लागि बस्ने ठाउँ बनाउने कुरा उल्लेख गरेको छ। युवाका लागि स्थानीय गतिविधिमा सहभागी हुने अवसर र पढाइ वा कामका लागि क्षेत्र छाडेकाहरूसँग सम्बन्ध जोड्ने कुरा उल्लेख छन्।",
+          "where": "कार्य नीति १-② र १-③"
+        },
+        {
+          "h": "विद्यालयका पुराना जग्गाहरूको प्रयोग",
+          "body": "तोकादाइ लाइनको पुरानो गाडी डिपोको जग्गा तथा विद्यालय पुनर्संरचना र तातो पानीको पोखरी आदिले खाली हुने जग्गाबारे स्थानीय आवश्यकता हेरेर सोच्नुपर्ने कुरा मस्यौदामा छ। विद्यालयका पुराना जग्गालाई आदानप्रदान र गतिविधिको केन्द्रका रूपमा प्रयोग गर्ने अध्ययन कामभित्र पर्छ।",
+          "where": "अध्याय II, ४. पूर्वी क्षेत्रका चुनौती; कार्य नीति १-⑤"
+        },
+        {
+          "h": "आवास र बसाइँ सरेर आउनेहरूको स्वागत",
+          "body": "खाली घर र अपार्टमेन्टका खाली कोठाको जानकारी फैलाउने र चलायमान बनाउने, आमाबाबुसँग वा नजिक बस्ने परिवारलाई सहयोग गर्ने व्यवस्थाबारे जानकारी दिने, र आवास कन्सियर्जमार्फत परामर्श दिने जस्ता काम उल्लेख छन्। बसाइँ सरेर आएकाहरू क्षेत्रमा सजिलै घुलमिल हुन सक्ने व्यवस्था बनाउने कुरा पनि कामभित्र पर्छ।",
+          "where": "कार्य नीति ३-③ र ३-④"
+        },
+        {
+          "h": "अघि बढाउने तरिका र लक्ष्यको संख्या",
+          "body": "बासिन्दा, व्यवसायी, शिक्षण संस्था र प्रशासनलाई जोड्ने मञ्च (प्लेटफर्म) फराकिलो बनाइनेछ, र पूर्वी सामुदायिक विकास परिषद्ले प्रगति जाँच गर्नेछ। मुख्य सूचक पूर्वी क्षेत्रको कार्य उमेर जनसंख्याको अनुपात हो: ५८.४% (२०२०), जसको लक्ष्य २०२६ मा ५४.०% र २०३१ मा ५०.७% छ।",
+          "where": "अध्याय VI प्रवर्द्धन नीति; अध्याय VII सूचक"
+        }
+      ],
+      "rel": {
+        "east": {
+          "facts": [
+            {
+              "text": "यो योजना आफैं पूर्वी क्षेत्र (मुख्यतया पुरानो शिनोओका गाउँको क्षेत्र) लाई लक्षित गरिएको हो, र त्यहाँको जनसंख्या २०२५ मा ३०,१९३ देखाइएको छ।",
+              "where": "अध्याय II, ३. वर्तमान अवस्था (१) जनसंख्या"
+            },
+            {
+              "text": "तोकादाइ न्यू टाउनमा एउटै पुस्ता एकैसाथ बसाइँ सरेर आएकाले उमेर संरचना असन्तुलित छ, र बालबालिका तथा बालबच्चा भएका परिवारको संख्या तीव्र रूपमा घटिरहेको छ।",
+              "where": "अध्याय II, ४. चुनौती (१) जीवनयापन, बुँदा २"
+            },
+            {
+              "text": "पूर्वी क्षेत्रमा खाली घर आदि २०० वटा छन्, जुन सहरमै सबैभन्दा धेरै हो।",
+              "where": "अध्याय II, ३. वर्तमान अवस्था"
+            }
+          ],
+          "view": [
+            "योजना पूर्वी क्षेत्रलाई मात्र लक्षित गरेकाले, यसलाई तोकादाइ न्यू टाउन र पुराना गाउँ दुवैको जीवनसँग प्रत्यक्ष सम्बन्धित मस्यौदाका रूपमा पढ्न सकिन्छ।",
+            "मस्यौदाले भविष्यको चित्र नबदली कामका विषयवस्तु परिमार्जन गरेकाले, के थपियो र के परिमार्जन भयो भन्ने कुरा राय दिँदा मुख्य बुँदा हुन सक्छ।"
+          ]
+        },
+        "edu": {
+          "facts": [
+            {
+              "text": "ओजो प्राथमिक विद्यालयका विद्यार्थी १९९८ मा १,०७१ बाट २०२५ मा २५२ मा झरेका छन्, र हिकारिगाओका माध्यमिक विद्यालयका विद्यार्थी ८५८ बाट २३४ मा झरेका छन्।",
+              "where": "अध्याय II, ३. वर्तमान अवस्था (१) जनसंख्या"
+            },
+            {
+              "text": "विद्यालय पुनर्संरचनालाई अवसर बनाएर विद्यालय र समुदायबीच पुस्ताहरू पार गर्ने आदानप्रदान बढाउनुपर्ने, र बालबालिका क्षेत्रप्रति लगाव राखेर हुर्कने वातावरण बनाउनुपर्ने कुरा मस्यौदामा छ।",
+              "where": "अध्याय II, ४. चुनौती (१) जीवनयापन, बुँदा २"
+            },
+            {
+              "text": "विद्यालयका पुराना जग्गा र अन्य प्रयोगविहीन जग्गा तथा संरचनालाई आदानप्रदान र गतिविधिको केन्द्रका रूपमा प्रयोग गर्ने अध्ययन कामको रूपमा सूचीमा छ।",
+              "where": "कार्य नीति १-⑤ ३. प्रयोगविहीन जग्गा र संरचनाको प्रभावकारी उपयोग"
+            },
+            {
+              "text": "पुनरावलोकनको एउटा कारण विद्यालय पुनर्संरचना र सार्वजनिक संरचनाको भूमिका पुनर्विचारले खाली हुने जग्गा हो।",
+              "where": "अध्याय I, ६. मध्यावधि पुनरावलोकनको नीति"
+            }
+          ],
+          "view": [
+            "विद्यालयका पुराना जग्गा कसरी प्रयोग गर्ने भन्ने कुरा यस योजनाको काममा स्थानीय आवश्यकता हेरेर अध्ययन गरिने कुराका रूपमा पढ्न सकिन्छ। यो ती जग्गाबारे बासिन्दाले आफ्नो इच्छा राख्ने अवसर हुन सक्छ।",
+            "पाठमा शिक्षाको विषयवस्तुबारे प्रत्यक्ष वर्णन छैन, तर “विद्यालयबाहिरका विविध सिकाइ र बस्ने ठाउँ” र समुदायसँगको आदानप्रदान पुनर्संरचनापछि बालबालिकाको हुर्कने वातावरणसँग सम्बन्धित बुँदाका रूपमा पढ्न सकिन्छ।"
+          ]
+        },
+        "kids": {
+          "facts": [
+            {
+              "text": "तोकादाइ न्यू टाउनमा २० को दशक र ३० को दशकको सुरुका मानिसहरू विशेष गरी धेरै बाहिर जान्छन्, र बालबच्चा भएका परिवारको केन्द्रमा जनसंख्या बाहिरिइरहेको छ।",
+              "where": "अध्याय II, ३. वर्तमान अवस्था (१) जनसंख्या"
+            },
+            {
+              "text": "आमाबाबुसँग वा नजिक बस्ने परिवारलाई सहयोग गर्ने व्यवस्थाबारे जानकारी दिने, र खाली घर र कोठाको जानकारी फैलाउने र चलायमान बनाउने कुरा कामभित्र पर्छन्।",
+              "where": "कार्य नीति ३-③ १. भइरहेका घरको उपयोगद्वारा आवासको सुनिश्चितता"
+            },
+            {
+              "text": "काम र बालबालिका हुर्काउने कामबीच सन्तुलनका लागि अस्थायी हेरचाह र बिरामी वा निको हुँदै गरेका बालबालिकाको हेरचाहलाई प्रयोग गर्न सजिलो बनाउने कुरा उल्लेख छ।",
+              "where": "कार्य नीति १-② २. काम र बालबालिका हुर्काउने कामबीच सन्तुलन मिल्ने वातावरणको निर्माण"
+            },
+            {
+              "text": "मुख्य सूचक पूर्वी क्षेत्रको कार्य उमेर (१५ देखि ६४ वर्ष) जनसंख्याको अनुपात हो, र २०३१ को लक्ष्य ५०.७% हो।",
+              "where": "अध्याय VII सूचक, १. KPI"
+            }
+          ],
+          "view": [
+            "लक्ष्यका मानहरू आधार ५८.४% भन्दा तल राखिएका छन्, जसलाई अनुपात बढाउने भन्दा घट्ने गति सुस्त पार्ने लक्ष्यका रूपमा पढ्न सकिन्छ।",
+            "बालबच्चा भएका परिवार बाहिरिनुलाई चुनौतीका रूपमा उल्लेख गरे पनि, जन्मसंख्या वा बालबालिकाको संख्याको आफ्नै लक्ष्य पाठमा छैन। बालबालिकाको संख्यालाई कसरी हेर्ने भन्ने कुरा छलफलको बुँदा हुन सक्छ।",
+            "क्षेत्रमा बसिरहन चाहनेहरूको अनुपात जस्ता केही सन्दर्भ सूचकको आधार मान “-” छ, जसलाई अझै मापन गर्न बाँकी रहेको रूपमा पढ्न सकिन्छ।"
+          ]
+        }
+      }
+    },
+    "tr": {
+      "lead": "Bu, Komaki'nin doğusundaki (Shinooka bölgesi) toplum kalkınması için 10 yıllık bir plan olan Doğu Bölgesi Teşvik Planı'nın (2022–2031 mali yılları) sürenin yarısında yapılan revizyon taslağıdır.",
+      "summary": [
+        "Doğu Bölgesi Teşvik Planı, Tokadai New Town ve çevredeki köyleri de içeren doğu bölgesini, sakinlerin, işletmelerin ve belediyenin iş birliğiyle canlı tutmayı amaçlar.",
+        "Plan, 2022 mali yılından 2031 mali yılına kadar 10 yılı kapsar ve bu taslak ara dönem revizyonudur.",
+        "Gelecek tasarımı, 3 vizyon ve politikalar mevcut plandan devralınır; eylemlerin içeriği ve yürütülme şekli ise son duruma göre güncellenir.",
+        "Belirtilen nedenler arasında nüfusun azalması ve yaşlanma, gençlerin ve çocuklu ailelerin taşınması, boş evlerin artması ile okul yeniden yapılandırması ve diğer değişikliklerle kullanılmayan kalan arazi yer alır.",
+        "Görüşler 27 Kasım – 28 Aralık 2026 tarihleri arasında alınır; sorumlu birim Doğu Toplum Kalkınması Teşvik Ofisi'dir."
+      ],
+      "points": [
+        {
+          "h": "10 yıllık planın ara dönem revizyonu",
+          "body": "Plan, 2022 mali yılından 2031'e kadar 10 yıl sürer. Baştan itibaren ortasında gözden geçirilmesi kararlaştırılmıştı; gelecek tasarımı ve vizyonlar değişmez, eylemlerin içeriği ve yürütülme şekli gözden geçirilir.",
+          "where": "Bölüm I, 6. Ara dönem revizyonunun ilkesi"
+        },
+        {
+          "h": "Doğu bölgesinin bugünkü nüfusu",
+          "body": "Doğu bölgesinin nüfusu 2004'ten beri azalıyor ve 2025'te 30.193 kişi. Tokadai New Town'da aynı kuşak aynı anda yaşlanıyor ve 2045'te yaşlı oranının %53,1'e ulaşacağını gösteren bir tahmin var.",
+          "where": "Bölüm II, 3. Doğu bölgesinin mevcut durumu (1) Nüfus, (2) Nüfus görünümü"
+        },
+        {
+          "h": "Üç vizyon",
+          "body": "Hedefler “çeşitli insanların yaşamaya devam edebildiği bir kasaba”, “çeşitli mesleklerin bir arada var olup sürdürülebildiği bir kasaba” ve “ziyaret etmek ve yaşamak isteyeceğiniz çekici bir kasaba”dır; burada yaşayanlara, çalışanlara, ziyaretçilere ve yeni taşınanlara bakılır.",
+          "where": "Özet sürüm: Vizyonlar ve teşvik politikaları"
+        },
+        {
+          "h": "Çocuklu aileler ve gençler için eylemler",
+          "body": "Taslak, çocukları toplumun gözettiği düzenleri, iş ile çocuk yetiştirmenin dengelenmesini ve çocuklar ile veliler için buluşma yerleri oluşturmayı sayar. Gençler için yerel etkinliklere katılma fırsatları ve okul ya da iş için ayrılanlarla bağı sürdürme yolları sayılır.",
+          "where": "Eylem politikaları 1-2 ve 1-3"
+        },
+        {
+          "h": "Eski okul arazilerinin kullanımı",
+          "body": "Taslak, Tokadai Hattı'nın eski araç depo arazisi ile okul yeniden yapılandırması ve ılık su havuzu gibi nedenlerle boşalan arazilerin yerel ihtiyaçlar gözetilerek düşünülmesi gerektiğini söyler. Eski okul arazilerinin alışveriş ve etkinlik merkezi olarak kullanılmasının incelenmesi eylemler arasındadır.",
+          "where": "Bölüm II, 4. Doğu bölgesinin sorunları; Eylem politikası 1-5"
+        },
+        {
+          "h": "Konut ve yeni gelenleri karşılama",
+          "body": "Eylemler arasında boş evler ve boş apartman dairelerine ilişkin bilgi paylaşımı ve dolaşımı, ebeveynle birlikte ya da yakınında yaşayan ailelere destek düzeninin duyurulması ve konut danışmanı aracılığıyla danışmanlık yer alır. Taşınanların bölgeye uyum sağlamasını kolaylaştıracak düzen de eylemler arasındadır.",
+          "where": "Eylem politikaları 3-3 ve 3-4"
+        },
+        {
+          "h": "Yürütme şekli ve hedef rakam",
+          "body": "Sakinleri, işletmeleri, eğitim kurumlarını ve belediyeyi bağlayan platform genişletilecek ve Doğu Toplum Kalkınması Kurulu ilerlemeyi denetleyecek. Hedef gösterge, doğu bölgesinde çalışma çağındaki nüfusun oranıdır: %58,4 (2020), hedefler 2026'da %54,0 ve 2031'de %50,7.",
+          "where": "Bölüm VI Teşvik politikaları; Bölüm VII Göstergeler"
+        }
+      ],
+      "rel": {
+        "east": {
+          "facts": [
+            {
+              "text": "Planın kendisi doğu bölgesini (çoğunlukla eski Shinooka Köyü çevresini) kapsar ve bölgenin nüfusu 2025'te 30.193 kişi olarak verilmiştir.",
+              "where": "Bölüm II, 3. Mevcut durum (1) Nüfus"
+            },
+            {
+              "text": "Tokadai New Town'da aynı kuşak aynı anda taşındığı için yaş yapısı dengesizdir ve çocukların ile çocuklu ailelerin sayısı hızla azalmaktadır.",
+              "where": "Bölüm II, 4. Sorunlar (1) Gündelik yaşam, madde 2"
+            },
+            {
+              "text": "Doğu bölgesinde 200 boş ev ve benzeri yapı vardır; bu, şehirdeki en yüksek sayıdır.",
+              "where": "Bölüm II, 3. Mevcut durum"
+            }
+          ],
+          "view": [
+            "Plan yalnızca doğu bölgesini kapsadığı için, hem Tokadai New Town'daki hem de eski köylerdeki yaşamı doğrudan ilgilendiren bir taslak olarak okunabilir.",
+            "Taslak gelecek tasarımını koruyup eylemleri gözden geçirdiğinden, nelerin eklendiği veya değiştirildiği görüş bildirirken önemli bir nokta olabilir."
+          ]
+        },
+        "edu": {
+          "facts": [
+            {
+              "text": "Ojo İlkokulu'nun öğrenci sayısı 1998'de 1.071'den 2025'te 252'ye, Hikarigaoka Ortaokulu'nun öğrenci sayısı ise 858'den 234'e düşmüştür.",
+              "where": "Bölüm II, 3. Mevcut durum (1) Nüfus"
+            },
+            {
+              "text": "Taslak, okul yeniden yapılandırmasının okullar ile toplum arasında kuşaklar arası alışverişi artırmak için bir fırsat olarak kullanılması ve çocukların bölgeye bağlılıkla büyüyeceği bir ortam yaratılması gerektiğini söyler.",
+              "where": "Bölüm II, 4. Sorunlar (1) Gündelik yaşam, madde 2"
+            },
+            {
+              "text": "Eski okul arazileri ve diğer kullanılmayan arazi ile tesislerin alışveriş ve etkinlik merkezi olarak kullanılmasının incelenmesi eylem olarak sayılmıştır.",
+              "where": "Eylem politikası 1-5, 3. Kullanılmayan arazi ve tesislerin etkin kullanımı"
+            },
+            {
+              "text": "Revizyonun nedenlerinden biri, okul yeniden yapılandırması ve kamu tesislerinin rolünün gözden geçirilmesi nedeniyle kullanılmayan arazi ve alanların ortaya çıkmasıdır.",
+              "where": "Bölüm I, 6. Ara dönem revizyonunun ilkesi"
+            }
+          ],
+          "view": [
+            "Eski okul arazilerinin nasıl kullanılacağı, bu planda yerel ihtiyaçlar gözetilerek incelenecek bir konu olarak okunabilir. Sakinlerin bu araziler için isteklerini iletmesi için bir fırsat olabilir.",
+            "Metin eğitimin içeriğini doğrudan ele almıyor, ancak “okul dışındaki çeşitli öğrenme biçimleri ve ait olunacak yerler” ile toplumla bağlar, yeniden yapılandırma sonrasında çocukların büyüdüğü ortamla ilgili noktalar olarak okunabilir."
+          ]
+        },
+        "kids": {
+          "facts": [
+            {
+              "text": "Tokadai New Town'da 20'li yaşlar ve 30'lu yaşların başındaki insanların taşınması özellikle yüksektir ve nüfus çıkışı çocuk yetiştiren ailelerde yoğunlaşmaktadır.",
+              "where": "Bölüm II, 3. Mevcut durum (1) Nüfus"
+            },
+            {
+              "text": "Eylemler arasında ebeveynle birlikte ya da yakınında yaşayan ailelere destek düzeninin duyurulması ile boş ev ve dairelerle ilgili bilgi paylaşımı ve dolaşımı yer alır.",
+              "where": "Eylem politikası 3-3, 1. Mevcut konutları kullanarak barınma sağlama"
+            },
+            {
+              "text": "İş ile çocuk yetiştirmeyi dengelemek için, geçici çocuk bakımının ve hasta ya da iyileşmekte olan çocukların bakımının kullanımını kolaylaştırmak sayılmıştır.",
+              "where": "Eylem politikası 1-2, 2. İş ile çocuk yetiştirmenin dengelenebileceği bir ortam oluşturma"
+            },
+            {
+              "text": "Hedef gösterge, doğu bölgesinde çalışma çağındaki (15–64 yaş) nüfusun oranıdır ve 2031 hedefi %50,7'dir.",
+              "where": "Bölüm VII Göstergeler, 1. KPI"
+            }
+          ],
+          "view": [
+            "Hedef değerler %58,4'lük başlangıç düzeyinin altında belirlenmiştir; bu, oranı artırmaktan çok düşüşü yavaşlatma hedefi olarak okunabilir.",
+            "Taslak, çocuklu ailelerin taşınmasını bir sorun olarak açıkça belirtse de metinde doğum sayısı ya da çocuk sayısı için bir hedef yoktur. Çocuk sayısının nasıl izleneceği bir tartışma konusu olabilir.",
+            "Bölgede yaşamaya devam etmek isteyenlerin oranı gibi bazı referans göstergelerin başlangıç değeri “-” olarak verilmiştir; bu, henüz ölçülmemiş olarak okunabilir."
+          ]
+        }
+      }
+    },
+    "my": {
+      "lead": "ဤသည် Komaki မြို့အရှေ့ပိုင်း (Shinooka ခရိုင်) ၏ ရပ်ရွာဖွံ့ဖြိုးရေး ၁၀ နှစ်စီမံကိန်း ဖြစ်သော “အရှေ့ဒေသ မြှင့်တင်ရေးစီမံကိန်း” (၂၀၂၂ မှ ၂၀၃၁ ဘဏ္ဍာရေးနှစ်) ကို ကာလတစ်ဝက်ကျော်သောအခါ ပြန်လည်ပြင်ဆင်သည့် မူကြမ်း ဖြစ်သည်။",
+      "summary": [
+        "အရှေ့ဒေသ မြှင့်တင်ရေးစီမံကိန်းသည် Tokadai New Town နှင့် ပတ်ဝန်းကျင်ရွာများ အပါအဝင် အရှေ့ဒေသကို ဒေသခံများ၊ စီးပွားရေးလုပ်ငန်းများနှင့် မြို့အုပ်ချုပ်ရေးတို့ ပူးပေါင်း၍ အသက်ဝင်စေရန် ရည်ရွယ်သည်။",
+        "ကာလမှာ ၂၀၂၂ ဘဏ္ဍာရေးနှစ်မှ ၂၀၃၁ ဘဏ္ဍာရေးနှစ်အထိ ၁၀ နှစ်ဖြစ်ပြီး ဤမူကြမ်းသည် အလယ်ပိုင်း ပြန်လည်ပြင်ဆင်မှု ဖြစ်သည်။",
+        "အနာဂတ်ရူပါရုံ၊ အမြင် ၃ ခုနှင့် မူဝါဒများကို လက်ရှိစီမံကိန်းမှ ဆက်ယူထားပြီး လုပ်ဆောင်ချက်များ၏ အကြောင်းအရာနှင့် ဆောင်ရွက်ပုံကို မကြာသေးမီ အခြေအနေနှင့် ကိုက်ညီအောင် ပြင်ဆင်သည်။",
+        "ဖော်ပြထားသော အကြောင်းရင်းများတွင် လူဦးရေလျော့ကျလာခြင်းနှင့် အသက်ကြီးလာခြင်း၊ လူငယ်များနှင့် ကလေးရှိသောမိသားစုများ ရွှေ့ပြောင်းသွားခြင်း၊ လူမနေသောအိမ်များ တိုးလာခြင်း၊ ကျောင်းပြန်လည်ဖွဲ့စည်းမှု စသည့်အပြောင်းအလဲကြောင့် အသုံးမပြုတော့သောမြေများ ပါဝင်သည်။",
+        "ထင်မြင်ချက်များကို ၂၀၂၆ ခုနှစ် နိုဝင်ဘာ ၂၇ ရက်မှ ဒီဇင်ဘာ ၂၈ ရက်အထိ လက်ခံပြီး တာဝန်ယူသည့်ဌာနမှာ အရှေ့ရပ်ရွာဖွံ့ဖြိုးရေး မြှင့်တင်ရေးရုံး ဖြစ်သည်။"
+      ],
+      "points": [
+        {
+          "h": "၁၀ နှစ်စီမံကိန်း၏ အလယ်ပိုင်း ပြန်လည်ပြင်ဆင်မှု",
+          "body": "စီမံကိန်းကာလမှာ ၂၀၂၂ ဘဏ္ဍာရေးနှစ်မှ ၂၀၃၁ အထိ ၁၀ နှစ်ဖြစ်သည်။ အစကတည်းက အလယ်တွင် ပြန်စစ်ရန် ဆုံးဖြတ်ထားခဲ့ပြီး အနာဂတ်ရူပါရုံနှင့် အမြင်များကို မပြောင်းဘဲ လုပ်ဆောင်ချက်အကြောင်းအရာနှင့် ဆောင်ရွက်ပုံကို ပြန်လည်ပြင်ဆင်သည်။",
+          "where": "အခန်း I၊ ၆။ အလယ်ပိုင်း ပြန်လည်ပြင်ဆင်ရေး မူဝါဒ"
+        },
+        {
+          "h": "အရှေ့ဒေသ၏ လက်ရှိလူဦးရေ",
+          "body": "အရှေ့ဒေသ၏ လူဦးရေသည် ၂၀၀၄ ခုနှစ်မှစ၍ ဆက်တိုက်လျော့ကျလာပြီး ၂၀၂၅ တွင် ၃၀,၁၉၃ ဦး ရှိသည်။ Tokadai New Town တွင် မျိုးဆက်တစ်ခုတည်း တစ်ပြိုင်နက် အသက်ကြီးလာပြီး ၂၀၄၅ တွင် သက်ကြီးရွယ်အိုအချိုးသည် ၅၃.၁% ရောက်မည်ဟု ခန့်မှန်းချက် ပြထားသည်။",
+          "where": "အခန်း II၊ ၃။ အရှေ့ဒေသ၏ လက်ရှိအခြေအနေ (၁) လူဦးရေ၊ (၂) အနာဂတ်လူဦးရေ ခန့်မှန်းချက်"
+        },
+        {
+          "h": "အမြင် သုံးခု",
+          "body": "ရည်မှန်းချက်များမှာ “မတူကွဲပြားသူများ ဆက်လက်နေထိုင်နိုင်သောမြို့”၊ “မတူကွဲပြားသော အလုပ်အကိုင်များ အတူတကွရှိပြီး ရေရှည်တည်တံ့သောမြို့” နှင့် “လည်ပတ်ချင်၊ နေထိုင်ချင်စေသော ဆွဲဆောင်မှုရှိသည့်မြို့” တို့ ဖြစ်ပြီး နေထိုင်သူ၊ အလုပ်လုပ်သူ၊ လာရောက်လည်ပတ်သူနှင့် ရွှေ့ပြောင်းလာသူတို့ကို ကြည့်ထားသည်။",
+          "where": "အကျဉ်းချုပ်ပုံစံ။ အမြင်များနှင့် မြှင့်တင်ရေးမူဝါဒ"
+        },
+        {
+          "h": "ကလေးရှိသောမိသားစုများနှင့် လူငယ်များအတွက် လုပ်ဆောင်ချက်",
+          "body": "ဒေသတွင် ကလေးများကို စောင့်ရှောက်သော စနစ်၊ အလုပ်နှင့် ကလေးထိန်းကျောင်းမှု ညှိနှိုင်းနိုင်ခြင်းနှင့် ကလေးများနှင့် ဆရာမိဘများအတွက် နေရာဖန်တီးခြင်းတို့ကို ဖော်ပြထားသည်။ လူငယ်များအတွက် ဒေသလှုပ်ရှားမှုတွင် ပါဝင်ရန်အခွင့်အလမ်းများနှင့် ပညာသင်ရန် သို့မဟုတ် အလုပ်လုပ်ရန် ဒေသကထွက်သွားသူများနှင့် ဆက်သွယ်မှုထိန်းသိမ်းခြင်းတို့ ပါဝင်သည်။",
+          "where": "လုပ်ဆောင်ချက်မူဝါဒ ၁-② နှင့် ၁-③"
+        },
+        {
+          "h": "ကျောင်းဟောင်းမြေများ အသုံးပြုပုံ",
+          "body": "Tokadai Line ၏ ယာဉ်ဒီပိုဟောင်းမြေနှင့် ကျောင်းပြန်လည်ဖွဲ့စည်းမှု၊ ရေနွေးကူးကန် စသည်တို့ကြောင့် အသုံးမပြုတော့သောမြေများကို ဒေသလိုအပ်ချက်ကို ထည့်သွင်းစဉ်းစားရန် လိုအပ်ကြောင်း မူကြမ်းတွင် ဖော်ပြထားသည်။ ကျောင်းဟောင်းမြေများကို အပြန်အလှန်ဆက်ဆံရေးနှင့် လှုပ်ရှားမှုစခန်းအဖြစ် အသုံးပြုရန် လေ့လာခြင်းသည် လုပ်ဆောင်ချက်များတွင် ပါဝင်သည်။",
+          "where": "အခန်း II၊ ၄။ အရှေ့ဒေသ၏ စိန်ခေါ်မှုများ၊ လုပ်ဆောင်ချက်မူဝါဒ ၁-⑤"
+        },
+        {
+          "h": "အိမ်ရာနှင့် ရွှေ့ပြောင်းလာသူများကို ကြိုဆိုခြင်း",
+          "body": "လူမနေသောအိမ်များနှင့် တိုက်ခန်းအခန်းလွတ်များ၏ သတင်းအချက်အလက် ဖြန့်ဝေခြင်းနှင့် လည်ပတ်စေခြင်း၊ မိဘနှင့်အတူ သို့မဟုတ် အနီးတွင်နေသော မိသားစုများအတွက် ထောက်ပံ့မှုစနစ် ကြေညာခြင်းနှင့် အိမ်ရာအကြံပေးမှတစ်ဆင့် ဆွေးနွေးခြင်းတို့ ပါဝင်သည်။ ရွှေ့ပြောင်းလာသူများ ဒေသနှင့် လိုက်လျောညီထွေဖြစ်ရန် လွယ်ကူစေသည့်စနစ်ဖန်တီးခြင်းလည်း ပါဝင်သည်။",
+          "where": "လုပ်ဆောင်ချက်မူဝါဒ ၃-③ နှင့် ၃-④"
+        },
+        {
+          "h": "ဆောင်ရွက်ပုံနှင့် ပစ်မှတ်ဂဏန်း",
+          "body": "ဒေသခံများ၊ စီးပွားရေးလုပ်ငန်းများ၊ ပညာရေးအဖွဲ့အစည်းများနှင့် မြို့အုပ်ချုပ်ရေးတို့ကို ချိတ်ဆက်ပေးသည့် ပလက်ဖောင်းကို တိုးချဲ့မည်ဖြစ်ပြီး အရှေ့ရပ်ရွာဖွံ့ဖြိုးရေးကောင်စီက တိုးတက်မှုကို စစ်ဆေးမည်။ ပစ်မှတ်အညွှန်းမှာ အရှေ့ဒေသရှိ အလုပ်လုပ်ကိုင်နိုင်သောအရွယ် လူဦးရေအချိုးဖြစ်ပြီး ၅၈.၄% (၂၀၂၀) ဖြစ်ကာ ၂၀၂၆ တွင် ၅၄.၀% နှင့် ၂၀၃၁ တွင် ၅၀.၇% ပစ်မှတ်ထားသည်။",
+          "where": "အခန်း VI မြှင့်တင်ရေးမူဝါဒ၊ အခန်း VII အညွှန်းများ"
+        }
+      ],
+      "rel": {
+        "east": {
+          "facts": [
+            {
+              "text": "ဤစီမံကိန်းကိုယ်တိုင်မှာ အရှေ့ဒေသ (အဓိကအားဖြင့် Shinooka ရွာဟောင်းဒေသ) ကို ရည်ရွယ်သောစီမံကိန်းဖြစ်ပြီး ထိုဒေသ၏လူဦးရေကို ၂၀၂၅ တွင် ၃၀,၁၉၃ ဦးဟု ဖော်ပြထားသည်။",
+              "where": "အခန်း II၊ ၃။ လက်ရှိအခြေအနေ (၁) လူဦးရေ"
+            },
+            {
+              "text": "Tokadai New Town တွင် မျိုးဆက်တစ်ခုတည်း တစ်ပြိုင်နက် ရွှေ့ပြောင်းလာသဖြင့် အသက်ဖွဲ့စည်းပုံ မညီမျှဘဲ ကလေးများနှင့် ကလေးရှိသောမိသားစုများ အလျင်အမြန်လျော့နည်းလာသည်ဟု ရေးထားသည်။",
+              "where": "အခန်း II၊ ၄။ စိန်ခေါ်မှုများ (၁) နေ့စဉ်ဘဝ၊ အချက် ၂"
+            },
+            {
+              "text": "အရှေ့ဒေသတွင် လူမနေသောအိမ်စသည် ၂၀၀ ရှိပြီး မြို့တွင်း အများဆုံးဖြစ်သည်။",
+              "where": "အခန်း II၊ ၃။ လက်ရှိအခြေအနေ"
+            }
+          ],
+          "view": [
+            "စီမံကိန်းသည် အရှေ့ဒေသကိုသာ ရည်ရွယ်သဖြင့် Tokadai New Town နှင့် ရွာဟောင်းများ နှစ်ဖက်စလုံး၏ နေထိုင်မှုနှင့် တိုက်ရိုက်ဆက်စပ်သော မူကြမ်းအဖြစ် ဖတ်ယူနိုင်သည်။",
+            "မူကြမ်းသည် အနာဂတ်ရူပါရုံကို မပြောင်းဘဲ လုပ်ဆောင်ချက်များကို ပြင်ဆင်သဖြင့် အသစ်ထပ်ထည့်ထားသည်များနှင့် ပြင်ဆင်ထားသည်များသည် ထင်မြင်ချက်ပေးသောအခါ အဓိကအချက် ဖြစ်နိုင်သည်။"
+          ]
+        },
+        "edu": {
+          "facts": [
+            {
+              "text": "Ojo မူလတန်းကျောင်း၏ ကျောင်းသားအရေအတွက်သည် ၁၉၉၈ တွင် ၁,၀၇၁ ဦးမှ ၂၀၂၅ တွင် ၂၅၂ ဦးသို့ ကျဆင်းခဲ့ပြီး Hikarigaoka အလယ်တန်းကျောင်းသည် ၈၅၈ ဦးမှ ၂၃၄ ဦးသို့ ကျဆင်းခဲ့သည်။",
+              "where": "အခန်း II၊ ၃။ လက်ရှိအခြေအနေ (၁) လူဦးရေ"
+            },
+            {
+              "text": "ကျောင်းပြန်လည်ဖွဲ့စည်းမှုကို အခွင့်အလမ်းယူ၍ ကျောင်းများနှင့် ရပ်ရွာအကြား မျိုးဆက်ပေါင်းစုံ အပြန်အလှန်ဆက်ဆံမှုကို မြှင့်တင်ပြီး ကလေးများ ဒေသအပေါ် ချစ်ခင်စွာ ကြီးပြင်းနိုင်သည့် ပတ်ဝန်းကျင်ဖန်တီးရန် လိုအပ်ကြောင်း မူကြမ်းတွင် ဖော်ပြထားသည်။",
+              "where": "အခန်း II၊ ၄။ စိန်ခေါ်မှုများ (၁) နေ့စဉ်ဘဝ၊ အချက် ၂"
+            },
+            {
+              "text": "ကျောင်းဟောင်းမြေနှင့် အခြားအသုံးမပြုတော့သောမြေ၊ အဆောက်အအုံများကို အပြန်အလှန်ဆက်ဆံရေးနှင့် လှုပ်ရှားမှုစခန်းအဖြစ် အသုံးပြုရန် လေ့လာခြင်းကို လုပ်ဆောင်ချက်အဖြစ် ဖော်ပြထားသည်။",
+              "where": "လုပ်ဆောင်ချက်မူဝါဒ ၁-⑤ ၃။ အသုံးမပြုတော့သောမြေနှင့် အဆောက်အအုံများ ထိရောက်စွာအသုံးချခြင်း"
+            },
+            {
+              "text": "ပြန်လည်ပြင်ဆင်ရသည့် အကြောင်းရင်းတစ်ခုမှာ ကျောင်းပြန်လည်ဖွဲ့စည်းမှုနှင့် အများသုံးအဆောက်အအုံ၏ အခန်းကဏ္ဍကို ပြန်လည်သုံးသပ်မှုကြောင့် အသုံးမပြုတော့သောမြေများ ပေါ်ပေါက်လာခြင်း ဖြစ်သည်။",
+              "where": "အခန်း I၊ ၆။ အလယ်ပိုင်း ပြန်လည်ပြင်ဆင်ရေး မူဝါဒ"
+            }
+          ],
+          "view": [
+            "ကျောင်းဟောင်းမြေများကို မည်သို့အသုံးပြုမည်ဆိုသည်မှာ ဤစီမံကိန်းတွင် ဒေသလိုအပ်ချက်ကို ထည့်သွင်းစဉ်းစား၍ လေ့လာမည့်အရာအဖြစ် ဖတ်ယူနိုင်သည်။ ထိုမြေများအတွက် ဒေသခံများ၏ ဆန္ဒကို ပြောပြနိုင်သည့် အခွင့်အလမ်းဖြစ်နိုင်သည်။",
+            "စာသားတွင် ပညာရေးအကြောင်းအရာကို တိုက်ရိုက်မဖော်ပြထားသော်လည်း “ကျောင်းပြင်ပရှိ မတူကွဲပြားသောသင်ယူမှုပုံစံများနှင့် နေရာများ” နှင့် ရပ်ရွာနှင့် အပြန်အလှန်ဆက်ဆံမှုတို့ကို ပြန်လည်ဖွဲ့စည်းပြီးနောက် ကလေးများ ကြီးပြင်းရာပတ်ဝန်းကျင်နှင့် ဆက်စပ်သည့်အချက်များအဖြစ် ဖတ်ယူနိုင်သည်။"
+          ]
+        },
+        "kids": {
+          "facts": [
+            {
+              "text": "Tokadai New Town တွင် အသက် ၂၀ ကျော်နှင့် ၃၀ အစပိုင်းလူများ ရွှေ့ထွက်မှု အထူးများပြီး ကလေးထိန်းသောမိသားစုများအလယ်တွင် လူဦးရေ ထွက်သွားနေသည်ဟု ရေးထားသည်။",
+              "where": "အခန်း II၊ ၃။ လက်ရှိအခြေအနေ (၁) လူဦးရေ"
+            },
+            {
+              "text": "မိဘနှင့်အတူ သို့မဟုတ် အနီးတွင်နေသော မိသားစုများအတွက် ထောက်ပံ့မှုစနစ် ကြေညာခြင်းနှင့် လူမနေသောအိမ်၊ အခန်းလွတ်များ၏ သတင်းအချက်အလက် ဖြန့်ဝေခြင်းနှင့် လည်ပတ်စေခြင်းတို့ လုပ်ဆောင်ချက်များတွင် ပါဝင်သည်။",
+              "where": "လုပ်ဆောင်ချက်မူဝါဒ ၃-③ ၁။ ရှိပြီးသားအိမ်များကို အသုံးချ၍ နေရာထိုင်ခင်းရရှိစေခြင်း"
+            },
+            {
+              "text": "အလုပ်နှင့် ကလေးထိန်းကျောင်းမှု ညှိနှိုင်းနိုင်ရန် ယာယီကလေးထိန်းခြင်းနှင့် နာမကျန်း သို့မဟုတ် ပြန်လည်ကျန်းမာလာသော ကလေးများကို စောင့်ရှောက်ခြင်းကို အသုံးပြုရလွယ်ကူစေခြင်းတို့ကို ဖော်ပြထားသည်။",
+              "where": "လုပ်ဆောင်ချက်မူဝါဒ ၁-② ၂။ အလုပ်နှင့် ကလေးထိန်းကျောင်းမှု ညှိနှိုင်းနိုင်သော ပတ်ဝန်းကျင် ဖန်တီးခြင်း"
+            },
+            {
+              "text": "ပစ်မှတ်အညွှန်းမှာ အရှေ့ဒေသရှိ အလုပ်လုပ်ကိုင်နိုင်သောအရွယ် (၁၅ မှ ၆၄ နှစ်) လူဦးရေအချိုးဖြစ်ပြီး ၂၀၃၁ ပစ်မှတ်တန်ဖိုးမှာ ၅၀.၇% ဖြစ်သည်။",
+              "where": "အခန်း VII အညွှန်းများ၊ ၁။ KPI"
+            }
+          ],
+          "view": [
+            "ပစ်မှတ်တန်ဖိုးများကို အခြေခံ ၅၈.၄% ထက် နိမ့်စွာ သတ်မှတ်ထားသဖြင့် အချိုးကိုတိုးမြှင့်ခြင်းထက် ကျဆင်းနှုန်းကို နှေးကွေးစေသည့် ပစ်မှတ်အဖြစ် ဖတ်ယူနိုင်သည်။",
+            "ကလေးရှိသောမိသားစုများ ထွက်သွားခြင်းကို ပြဿနာအဖြစ် ဖော်ပြထားသော်လည်း မွေးဖွားသူအရေအတွက် သို့မဟုတ် ကလေးအရေအတွက်ကိုယ်တိုင်အတွက် ပစ်မှတ်ကို စာသားတွင် မတွေ့ရပါ။ ကလေးအရေအတွက်ကို မည်သို့ကြည့်မည်ဆိုသည်မှာ ဆွေးနွေးစရာအချက် ဖြစ်နိုင်သည်။",
+            "ဒေသတွင် ဆက်လက်နေထိုင်လိုသူအချိုးကဲ့သို့ ကိုးကားညွှန်းကိန်းအချို့၏ အခြေခံတန်ဖိုးမှာ “-” ဖြစ်ပြီး နောင်တွင်မှ တိုင်းတာမည့်ပုံစံအဖြစ် ဖတ်ယူနိုင်သည်။"
+          ]
+        }
+      }
+    }
+  }
+}
