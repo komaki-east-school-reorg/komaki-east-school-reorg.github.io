@@ -1,0 +1,1474 @@
+{
+  "id": "53074",
+  "made": "2026-12-06",
+  "sources": [
+    "data/official_pages/pubcom_cases/53074-watamachiplan_an.txt",
+    "data/official_pages/pubcom_cases/53074-watamachiplan_point.txt"
+  ],
+  "lang": {
+    "ja": {
+      "lead": "小牧市のこれから8年間（2027〜2034年度）のまちづくりの方向と取組をまとめた、市でいちばん上の計画の案です。",
+      "summary": [
+        "「わたまちプラン」と呼ばれる、市の仕事の土台になる計画の案で、期間は令和9（2027）年度から令和16（2034）年度までの8年間です。",
+        "8年後の目指す姿を「ずっと『わたしのまち』こまき」という言葉で表し、すべての施策に共通する4つの視点を新しく決めています。",
+        "取組は9つの政策の柱と29の分野に整理し直され、「小牧市の経営」がいちばん最初の柱になりました。",
+        "分野ごとに課題・目指す姿・施策・目標の数字が示され、具体的な事業は毎年度つくる実施計画で決めるとされています。",
+        "篠岡地区の学校再編と跡地の活用、東部地域の若い世代の転出への対応も、施策の中に書かれています。"
+      ],
+      "points": [
+        {
+          "h": "市の最上位の計画で期間は8年",
+          "body": "市政運営の基礎となる最上位の計画で、令和9（2027）年度から令和16（2034）年度までを対象にしています。市長の任期に合わせて見直し、社会の大きな変化があれば必要に応じて見直すとしています。",
+          "where": "ポイント版 計画の概要・計画期間"
+        },
+        {
+          "h": "新しいまちのコンセプトと3つの都市ヴィジョン",
+          "body": "8年後の理想の姿を「ずっと『わたしのまち』こまき」と表しています。「こども夢・チャレンジNo.1都市」「健康・支え合い循環都市」「魅力・活力創造都市」の3つの都市ヴィジョンが計画の体系に置かれています。",
+          "where": "ポイント版 計画の体系"
+        },
+        {
+          "h": "すべての施策に共通する4つの視点",
+          "body": "ウェルビーイングの向上、未来につなぐ持続可能性、つながりと共創、トランスフォーメーションへの挑戦の4つです。施策を考える・行う・見直すときに、いつもこの4つを意識するとしています。",
+          "where": "ポイント版 計画推進における4つの共通視点"
+        },
+        {
+          "h": "9つの政策の柱・29分野に組み直し",
+          "body": "「小牧市の経営」を最初の柱にし、こども、教育と文化、稼ぐ力、都市整備と交通、くらしと住まい、健康と福祉、安全と安心、環境と共生と続きます。地方創生の総合戦略とDXの方向を示す計画も、この計画が兼ねるとしています。",
+          "where": "ポイント版 9つの政策の柱・29分野"
+        },
+        {
+          "h": "篠岡地区の学校再編と校舎・跡地の使い道",
+          "body": "巾下・篠岡・北里の3地区で計画的に教育環境を整える必要があるとしています。篠岡地区の再編後に使われなくなる校舎を使った総合教育支援センターの設置を計画し、跡地は地域のニーズを踏まえて活用を検討するとしています。",
+          "where": "第2章 6 学校教育と教育環境、13 市街地整備"
+        },
+        {
+          "h": "東部地域の若い世代の転出への対応",
+          "body": "東部地域では各年代で転出が転入を上回り、特に20歳代と30歳代前半で目立つと書かれています。まちづくり活動の情報発信と、自立的で続くまちづくり活動への支援を施策としています。",
+          "where": "第2章 13 市街地整備 主な課題・施策③"
+        },
+        {
+          "h": "数字で進み具合を確かめる",
+          "body": "分野ごとに代表的な指標と目標値を置き、目標とのずれやその原因を分析して見直すとしています。具体的な事業は毎年度の実施計画で位置づけるとしています。",
+          "where": "ポイント版 計画の推進"
+        }
+      ],
+      "rel": {
+        "east": {
+          "facts": [
+            {
+              "text": "市内の地区別にみると、篠岡地区では人口が減り、子どもが少なく高齢者が多くなる動きが進んでいるとしています。背景として、桃花台ニュータウンが入居から約45年たち、同じころに入居した世代の高齢化を挙げています。",
+              "where": "第1章 小牧市の現状 ⑤地区別人口",
+              "quote": "篠岡地区では人口減少・少子高齢化が進行しています"
+            },
+            {
+              "text": "東部地域では各年代で転出が多く、特に20歳代と30歳代前半で目立つとし、若い世代に「住み続けたい」「住んでみたい」と思われる地域を目指すとしています。",
+              "where": "第2章 13 市街地整備 主な課題",
+              "quote": "とりわけ 20 歳代や 30 歳代前半の若年世代で顕著となっており"
+            },
+            {
+              "text": "施策として、東部地域のまちづくり活動の情報発信と活動への支援を挙げています。指標に「東部地域に住み続けたい又は住みたいと思う20〜30歳代の住民の割合」を置き、値は令和9年度に設定するとしています。",
+              "where": "第2章 13 市街地整備 施策③・指標一覧",
+              "quote": "人や情報がつながる夢と希望あふれる東部地域を創造します"
+            },
+            {
+              "text": "東部地域には病児保育に対応した施設がないことを課題とし、東部地域での病児保育の拠点整備を検討・推進するとしています。",
+              "where": "第2章 5 幼児教育と保育 主な課題・施策①",
+              "quote": "東部地域には病児保育に対応した施設がなく"
+            }
+          ],
+          "view": [
+            "東部地域の若い世代の転出は、篠岡地区の子どもの数が減った背景と同じ流れの話と読めます。東部の若い世代の住み続けたい割合の目標値が令和9年度に決まるため、その数字がどう置かれるかが論点になりえます。",
+            "病児保育の拠点が東部にできるかどうかは、子育て世代が東部に住むかを考えるときの材料の一つになりうると読めます。"
+          ]
+        },
+        "edu": {
+          "facts": [
+            {
+              "text": "子どもの数が減る中、「小牧市新たな学校づくり推進計画」で早く学校再編に取り組む必要があるとされた巾下・篠岡・北里の3地区で、計画的に教育環境を整える必要があるとしています。",
+              "where": "第2章 6 学校教育と教育環境 主な課題",
+              "quote": "早急に学校再編に取り組む必要があるとされた巾下地区、篠岡地区、北里地区において"
+            },
+            {
+              "text": "篠岡地区の学校再編のあと使われなくなる校舎を使って、総合教育支援センターを置くことを計画するとしています。",
+              "where": "第2章 6 学校教育と教育環境 施策②",
+              "quote": "篠岡地区学校再編後に利用されなくなる校舎を活用した総合教育支援センター設置を計画します"
+            },
+            {
+              "text": "篠岡地区の学校再編で生まれる学校の跡地について、地域のニーズを踏まえて使い道の検討を進めるとしています。",
+              "where": "第2章 13 市街地整備 施策①",
+              "quote": "篠岡地区における学校再編に伴う学校跡地について、地域ニーズを踏まえた利活用の検討を進めます"
+            },
+            {
+              "text": "小学校区ごとの地域協議会について、学校再編に合わせて地域協議会を組み直すことも支援する必要があるとしています。",
+              "where": "第2章 3 協働 主な課題",
+              "quote": "学校再編に伴う地域協議会の再編についても支援していく必要があります"
+            }
+          ],
+          "view": [
+            "校舎の活用（総合教育支援センター）と跡地の活用が別々の分野に書かれており、どの学校がどちらに当たるのかは本文からは読み取れません。地域のニーズをどう聞くのかが論点になりえます。",
+            "教育の質の面では、学びの充実や不登校への支援などが市全体の施策として並んでおり、再編後の東部の学校にどう生かされるかを見ていく必要があると読めます。"
+          ]
+        },
+        "kids": {
+          "facts": [
+            {
+              "text": "小牧市の合計特殊出生率は1.39で、全国の1.33より高いものの、愛知県の1.44より0.05ポイント低いとしています。",
+              "where": "第1章 小牧市の現状 ⑦合計特殊出生率",
+              "quote": "合計特殊出生率は 1.39 で、全国の 1.33 を上回っているものの"
+            },
+            {
+              "text": "0〜14歳の人口は減り続けており、令和8年には16,417人になったとしています。",
+              "where": "第1章 小牧市の現状 ④年齢別人口",
+              "quote": "年少人口（0～14 歳）は減少し続けており、令和 8 年には 16,417人となっています"
+            },
+            {
+              "text": "転勤・転職・結婚・出産の時期にあたる25〜34歳の転出が特に多いとし、この年代が住まいを決めるときに市に住みたくなる後押しが大切だとしています。",
+              "where": "第2章 18 住宅と定住 主な課題",
+              "quote": "転勤や転職、結婚、出産のライフステージを迎える 25 歳から 34 歳の転出超過が顕著です"
+            },
+            {
+              "text": "結婚したときや子育て中の若い世代に、住宅の取得や新築にかかる費用の一部を支援するとしています。",
+              "where": "第2章 18 住宅と定住 施策③",
+              "quote": "住宅の取得や新築などに係る経費の一部を支援します"
+            }
+          ],
+          "view": [
+            "住宅の取得への支援は市全体の施策として書かれており、子どもの数が特に減っている東部地域に向けた上乗せがあるかは本文からは読み取れません。東部への若い世代の転入にどうつなげるかが論点になりえます。",
+            "子育て世代の経済的な負担を軽くすることを少子化への対応としても位置づけており、東部で子どもを増やす取組を考えるときの手がかりになると読めます。"
+          ]
+        }
+      }
+    },
+    "en": {
+      "lead": "A draft of the city's top-level plan, setting out the direction and measures for Komaki's community development over the next eight years (FY2027–2034).",
+      "summary": [
+        "Nicknamed the \"Watamachi Plan,\" this draft is the plan that underpins the city's work, covering the eight years from FY2027 to FY2034.",
+        "It describes the goal for eight years from now as \"Komaki, always 'my town'\" and newly sets four viewpoints shared by every measure.",
+        "The measures are regrouped into 9 policy pillars and 29 fields, with \"Managing Komaki City\" now the first pillar.",
+        "Each field lists its issues, goals, measures and target figures, and specific projects are to be set in an implementation plan drawn up every year.",
+        "The measures also cover the Shinooka district school reorganization, the use of former school sites, and young people moving out of the eastern area."
+      ],
+      "points": [
+        {
+          "h": "The city's top plan, for eight years",
+          "body": "It is the top-level plan on which city administration is based, covering FY2027 through FY2034. It is to be revised in line with the mayor's term, and as needed if society changes greatly.",
+          "where": "Summary edition: Overview, Plan period"
+        },
+        {
+          "h": "A new town concept and three city visions",
+          "body": "The ideal for eight years from now is expressed as \"Komaki, always 'my town.'\" Three city visions sit in the plan's structure: No.1 City for Children's Dreams and Challenges, Health and Mutual Support Cycle City, and Attractive and Vibrant City.",
+          "where": "Summary edition: Plan structure"
+        },
+        {
+          "h": "Four viewpoints shared by all measures",
+          "body": "They are improving well-being, sustainability for the future, connection and co-creation, and taking on transformation. The city says it will keep these four in mind when planning, carrying out and reviewing measures.",
+          "where": "Summary edition: Four shared viewpoints"
+        },
+        {
+          "h": "Regrouped into 9 pillars and 29 fields",
+          "body": "\"Managing Komaki City\" comes first, followed by children, education and culture, earning power, urban development and transport, living and housing, health and welfare, safety and security, and environment and coexistence. This plan also serves as the regional revitalization strategy and sets the direction for DX.",
+          "where": "Summary edition: 9 policy pillars and 29 fields"
+        },
+        {
+          "h": "Shinooka school reorganization, buildings and sites",
+          "body": "It says the learning environment must be improved in a planned way in three districts: Habashita, Shinooka and Kitazato. It plans a comprehensive education support center in school buildings no longer used after the Shinooka reorganization, and will consider uses for former school sites based on local needs.",
+          "where": "Ch. 2, 6 School Education; 13 Urban Development"
+        },
+        {
+          "h": "Responding to young people leaving the east",
+          "body": "It states that in the eastern area more people move out than in at every age, especially in their 20s and early 30s. The measures are publicizing local community-building activities and supporting them so they can run independently and last.",
+          "where": "Ch. 2, 13 Urban Development: Issues, Measure 3"
+        },
+        {
+          "h": "Checking progress with figures",
+          "body": "Each field has key indicators and targets, and gaps from the targets and their causes are to be analyzed and used for review. Specific projects are to be placed in each year's implementation plan.",
+          "where": "Summary edition: Carrying out the plan"
+        }
+      ],
+      "rel": {
+        "east": {
+          "facts": [
+            {
+              "text": "By district, the Shinooka district is losing population, with fewer children and more older people. As a background, it cites the aging of residents who moved into Tokadai New Town about 45 years ago at around the same time.",
+              "where": "Ch. 1, Current state of Komaki, 5 Population by district"
+            },
+            {
+              "text": "In the eastern area more people move out at every age, especially in their 20s and early 30s, and the city aims for the area to be seen by young people as a place they want to keep living in or move to.",
+              "where": "Ch. 2, 13 Urban Development: Issues"
+            },
+            {
+              "text": "The measure is to publicize and support community-building activities in the eastern area. An indicator, the share of residents in their 20s and 30s who want to keep living in or move to the eastern area, will have its values set in FY2027.",
+              "where": "Ch. 2, 13 Urban Development: Measure 3, indicators"
+            },
+            {
+              "text": "It notes that the eastern area has no facility offering childcare for sick children, and says it will consider and advance setting up such a base in the eastern area.",
+              "where": "Ch. 2, 5 Early Education and Childcare: Issues, Measure 1"
+            }
+          ],
+          "view": [
+            "Young people leaving the eastern area can be read as part of the same trend behind the falling number of children in the Shinooka district. Because the target for young residents wanting to stay in the east is to be set in FY2027, what figure is chosen could become a point of discussion.",
+            "Whether a sick-child care base opens in the east can be read as one factor families with children may weigh when deciding whether to live there."
+          ]
+        },
+        "edu": {
+          "facts": [
+            {
+              "text": "With fewer children, it says the learning environment must be improved in a planned way in Habashita, Shinooka and Kitazato, the three districts that the Komaki New School-Building Plan said needed reorganization soon.",
+              "where": "Ch. 2, 6 School Education: Issues"
+            },
+            {
+              "text": "It plans to set up a comprehensive education support center using school buildings that will no longer be used after the Shinooka district school reorganization.",
+              "where": "Ch. 2, 6 School Education: Measure 2"
+            },
+            {
+              "text": "It will proceed with considering uses for former school sites left by the Shinooka district school reorganization, based on local needs.",
+              "where": "Ch. 2, 13 Urban Development: Measure 1"
+            },
+            {
+              "text": "It says the city also needs to support the reorganization of the community councils set up by elementary school zone, in line with the school reorganization.",
+              "where": "Ch. 2, 3 Collaboration: Issues"
+            }
+          ],
+          "view": [
+            "Using school buildings (the education support center) and using former school sites are written in separate fields, and the text does not show which school falls under which. How local needs will be heard could become a point of discussion.",
+            "On education quality, measures such as richer learning and support for children not attending school are listed citywide, and it can be read that how they are applied to the eastern schools after the reorganization is worth watching."
+          ]
+        },
+        "kids": {
+          "facts": [
+            {
+              "text": "Komaki's total fertility rate is 1.39, higher than the national 1.33 but 0.05 points below Aichi Prefecture's 1.44.",
+              "where": "Ch. 1, Current state of Komaki, 7 Total fertility rate"
+            },
+            {
+              "text": "The population aged 0 to 14 keeps falling and was 16,417 in 2026.",
+              "where": "Ch. 1, Current state of Komaki, 4 Population by age"
+            },
+            {
+              "text": "It says people aged 25 to 34, the age of job transfers, job changes, marriage and childbirth, move out the most, and that incentives to settle in the city when they choose a home are important.",
+              "where": "Ch. 2, 18 Housing and Settlement: Issues"
+            },
+            {
+              "text": "It will cover part of the cost of buying or building a home for young people who are marrying or raising children.",
+              "where": "Ch. 2, 18 Housing and Settlement: Measure 3"
+            }
+          ],
+          "view": [
+            "The housing support is written as a citywide measure, and the text does not show any extra support for the eastern area, where the number of children is falling especially fast. How to link it to young families moving into the east could become a point of discussion.",
+            "Easing the financial burden on families raising children is also positioned as a response to the falling birthrate, which can be read as a clue when thinking about increasing children in the east."
+          ]
+        }
+      }
+    },
+    "pt": {
+      "lead": "Rascunho do plano mais importante da cidade, que reúne a direção e as ações para o desenvolvimento de Komaki nos próximos 8 anos (anos fiscais de 2027 a 2034).",
+      "summary": [
+        "Conhecido como “Watamachi Plan”, este rascunho é o plano que serve de base ao trabalho da cidade e abrange os 8 anos do ano fiscal de 2027 ao de 2034.",
+        "A imagem desejada para daqui a 8 anos é expressa como “Komaki, sempre ‘a minha cidade’”, e o plano define, como novidade, 4 pontos de vista comuns a todas as medidas.",
+        "As ações foram reorganizadas em 9 pilares de política e 29 áreas, e “Gestão da cidade de Komaki” passou a ser o primeiro pilar.",
+        "Cada área apresenta problemas, imagem desejada, medidas e metas numéricas, e os projetos concretos são definidos no plano de execução elaborado a cada ano.",
+        "As medidas também tratam da reorganização escolar no distrito de Shinooka, do uso dos terrenos das escolas desativadas e da saída de jovens da região leste."
+      ],
+      "points": [
+        {
+          "h": "Plano mais importante da cidade, com duração de 8 anos",
+          "body": "É o plano de nível mais alto, que serve de base à administração da cidade, e abrange do ano fiscal de 2027 ao de 2034. Ele é revisto de acordo com o mandato do prefeito e, se houver grandes mudanças na sociedade, quando necessário.",
+          "where": "Versão resumida: Visão geral do plano, Período do plano"
+        },
+        {
+          "h": "Novo conceito de cidade e 3 visões urbanas",
+          "body": "A imagem ideal para daqui a 8 anos é expressa como “Komaki, sempre ‘a minha cidade’”. Na estrutura do plano há 3 visões urbanas: “Cidade nº 1 em sonhos e desafios para as crianças”, “Cidade de saúde e apoio mútuo” e “Cidade de atratividade e vitalidade”.",
+          "where": "Versão resumida: Estrutura do plano"
+        },
+        {
+          "h": "4 pontos de vista comuns a todas as medidas",
+          "body": "São: melhorar o bem-estar, a sustentabilidade que se transmite ao futuro, os vínculos e a cocriação, e o desafio da transformação. A cidade diz que terá sempre esses 4 pontos em mente ao pensar, executar e rever as medidas.",
+          "where": "Versão resumida: 4 pontos de vista comuns na execução do plano"
+        },
+        {
+          "h": "Reorganizado em 9 pilares e 29 áreas",
+          "body": "“Gestão da cidade de Komaki” é o primeiro pilar, seguido de crianças, educação e cultura, capacidade de gerar renda, urbanização e transporte, vida e moradia, saúde e bem-estar social, segurança e tranquilidade, e meio ambiente e convivência. A cidade diz que este plano também cumpre o papel da estratégia geral de revitalização regional e do plano que indica a direção da transformação digital (DX).",
+          "where": "Versão resumida: 9 pilares de política e 29 áreas"
+        },
+        {
+          "h": "Reorganização escolar em Shinooka e uso de prédios e terrenos",
+          "body": "O plano diz que é preciso melhorar o ambiente educacional de forma planejada nos 3 distritos de Habashita, Shinooka e Kitazato. Prevê instalar um centro geral de apoio à educação em prédios que deixarão de ser usados após a reorganização de Shinooka e diz que estudará o uso dos terrenos conforme as necessidades locais.",
+          "where": "Cap. 2: 6 Educação escolar e ambiente educacional; 13 Desenvolvimento urbano"
+        },
+        {
+          "h": "Resposta à saída de jovens da região leste",
+          "body": "O texto diz que, na região leste, mais pessoas saem do que chegam em todas as faixas etárias, principalmente na faixa dos 20 anos e no início dos 30. As medidas são divulgar as atividades de desenvolvimento local e apoiar atividades autônomas e duradouras.",
+          "where": "Cap. 2: 13 Desenvolvimento urbano, Principais problemas e medida 3"
+        },
+        {
+          "h": "Conferir o progresso com números",
+          "body": "Cada área tem indicadores representativos e metas; a cidade diz que analisará as diferenças em relação às metas e suas causas para rever o plano. Os projetos concretos serão incluídos no plano de execução de cada ano.",
+          "where": "Versão resumida: Execução do plano"
+        }
+      ],
+      "rel": {
+        "east": {
+          "facts": [
+            {
+              "text": "No distrito de Shinooka, a população diminui e avança a tendência de menos crianças e mais idosos. Como pano de fundo, o plano cita o envelhecimento da geração que se mudou na mesma época para o Tokadai New Town, onde as primeiras moradias foram ocupadas há cerca de 45 anos.",
+              "where": "Cap. 1 Situação atual de Komaki, ⑤ População por distrito"
+            },
+            {
+              "text": "Na região leste, mais pessoas saem do que chegam em todas as faixas etárias, principalmente na faixa dos 20 anos e no início dos 30. O plano busca uma região em que os jovens queiram continuar morando ou vir morar.",
+              "where": "Cap. 2: 13 Desenvolvimento urbano, Principais problemas"
+            },
+            {
+              "text": "Como medida, cita a divulgação das atividades de desenvolvimento local da região leste e o apoio a elas. Como indicador, coloca “a porcentagem de moradores na faixa dos 20 e 30 anos que querem continuar morando ou morar na região leste”, com valor a ser definido no ano fiscal de 2027.",
+              "where": "Cap. 2: 13 Desenvolvimento urbano, Medida 3 e lista de indicadores"
+            },
+            {
+              "text": "O plano aponta como problema que a região leste não tem instalação que atenda crianças doentes (cuidado infantil para crianças com doença) e diz que estudará e promoverá a criação de um polo desse serviço na região.",
+              "where": "Cap. 2: 5 Educação infantil e creches, Principais problemas e medida 1"
+            }
+          ],
+          "view": [
+            "A saída de jovens da região leste pode ser lida como parte da mesma tendência que está por trás da queda no número de crianças em Shinooka. Como a meta da porcentagem de jovens que querem continuar morando no leste será definida no ano fiscal de 2027, o número escolhido pode se tornar um ponto de discussão.",
+            "Se o polo de cuidado para crianças doentes será criado no leste pode ser lido como um dos fatores que as famílias com filhos consideram ao decidir se moram lá."
+          ]
+        },
+        "edu": {
+          "facts": [
+            {
+              "text": "Com a queda no número de crianças, o plano diz que é preciso melhorar o ambiente educacional de forma planejada em Habashita, Shinooka e Kitazato, os 3 distritos em que o “Plano de Promoção de Novas Escolas de Komaki” afirmou ser urgente a reorganização escolar.",
+              "where": "Cap. 2: 6 Educação escolar e ambiente educacional, Principais problemas"
+            },
+            {
+              "text": "Prevê instalar um centro geral de apoio à educação aproveitando prédios que deixarão de ser usados após a reorganização escolar de Shinooka.",
+              "where": "Cap. 2: 6 Educação escolar e ambiente educacional, Medida 2"
+            },
+            {
+              "text": "Sobre os terrenos das escolas desativadas pela reorganização de Shinooka, o plano diz que o estudo do uso será feito conforme as necessidades locais.",
+              "where": "Cap. 2: 13 Desenvolvimento urbano, Medida 1"
+            },
+            {
+              "text": "Quanto aos conselhos regionais por área de escola primária, o plano diz que é preciso também apoiar sua reorganização em acordo com a reorganização escolar.",
+              "where": "Cap. 2: 3 Colaboração, Principais problemas"
+            }
+          ],
+          "view": [
+            "O aproveitamento dos prédios (centro de apoio à educação) e o dos terrenos estão escritos em áreas diferentes, e o texto não permite saber qual escola corresponde a qual. Como as necessidades locais serão ouvidas pode se tornar um ponto de discussão.",
+            "Quanto à qualidade da educação, medidas como ampliar o aprendizado e apoiar crianças que não frequentam a escola aparecem como medidas da cidade toda; pode-se ler que é preciso acompanhar como serão aplicadas às escolas do leste após a reorganização."
+          ]
+        },
+        "kids": {
+          "facts": [
+            {
+              "text": "A taxa de fecundidade total de Komaki é 1,39, mais alta que a do país (1,33), mas 0,05 ponto abaixo da da província de Aichi (1,44).",
+              "where": "Cap. 1 Situação atual de Komaki, ⑦ Taxa de fecundidade total"
+            },
+            {
+              "text": "A população de 0 a 14 anos continua diminuindo e chegou a 16.417 pessoas em 2026.",
+              "where": "Cap. 1 Situação atual de Komaki, ④ População por idade"
+            },
+            {
+              "text": "A saída é especialmente grande na faixa de 25 a 34 anos, fase de transferência de trabalho, troca de emprego, casamento e nascimento de filhos, e o plano diz que é importante estimular essas pessoas a querer morar na cidade quando escolherem onde viver.",
+              "where": "Cap. 2: 18 Moradia e fixação, Principais problemas"
+            },
+            {
+              "text": "Para jovens recém-casados ou criando filhos, o plano diz que apoiará parte dos custos de compra ou construção de moradia.",
+              "where": "Cap. 2: 18 Moradia e fixação, Medida 3"
+            }
+          ],
+          "view": [
+            "O apoio à compra de moradia está escrito como medida para a cidade toda, e o texto não permite saber se há algo a mais para a região leste, onde o número de crianças diminui especialmente. Como ligar isso à chegada de jovens ao leste pode se tornar um ponto de discussão.",
+            "O plano coloca o alívio da carga financeira das famílias com filhos também como resposta à queda da natalidade, o que pode ser lido como uma pista ao pensar em ações para aumentar o número de crianças no leste."
+          ]
+        }
+      }
+    },
+    "vi": {
+      "lead": "Dự thảo kế hoạch cao nhất của thành phố, tóm tắt định hướng và các việc làm để xây dựng Komaki trong 8 năm tới (năm tài chính 2027–2034).",
+      "summary": [
+        "Được gọi là “Watamachi Plan”, đây là dự thảo kế hoạch làm nền tảng cho công việc của thành phố, kéo dài 8 năm từ năm tài chính 2027 đến năm tài chính 2034.",
+        "Hình ảnh mong muốn sau 8 năm được diễn đạt bằng câu “Komaki, mãi là ‘thành phố của tôi’”, và kế hoạch đặt ra mới 4 quan điểm chung cho mọi chính sách.",
+        "Các việc làm được sắp xếp lại thành 9 trụ cột chính sách và 29 lĩnh vực, trong đó “Quản trị thành phố Komaki” trở thành trụ cột đầu tiên.",
+        "Mỗi lĩnh vực nêu vấn đề, hình ảnh mong muốn, chính sách và các con số mục tiêu; các dự án cụ thể được quyết định trong kế hoạch thực hiện lập hằng năm.",
+        "Trong các chính sách cũng có nội dung về tái cơ cấu trường học khu vực Shinooka, cách dùng đất trường cũ và việc người trẻ ở khu vực phía đông chuyển đi nơi khác."
+      ],
+      "points": [
+        {
+          "h": "Kế hoạch cao nhất của thành phố, kéo dài 8 năm",
+          "body": "Đây là kế hoạch cao nhất, làm cơ sở cho việc điều hành thành phố, áp dụng từ năm tài chính 2027 đến năm tài chính 2034. Kế hoạch được xem xét lại theo nhiệm kỳ của thị trưởng, và khi xã hội có thay đổi lớn thì xem xét lại khi cần.",
+          "where": "Bản tóm tắt: Tổng quan kế hoạch, Thời gian kế hoạch"
+        },
+        {
+          "h": "Khái niệm thành phố mới và 3 tầm nhìn đô thị",
+          "body": "Hình ảnh lý tưởng sau 8 năm là “Komaki, mãi là ‘thành phố của tôi’”. Hệ thống kế hoạch đặt ra 3 tầm nhìn đô thị: “Thành phố số 1 về ước mơ và thử thách của trẻ em”, “Thành phố tuần hoàn của sức khỏe và hỗ trợ lẫn nhau”, “Thành phố sáng tạo sức hấp dẫn và sức sống”.",
+          "where": "Bản tóm tắt: Hệ thống kế hoạch"
+        },
+        {
+          "h": "4 quan điểm chung cho mọi chính sách",
+          "body": "Đó là nâng cao phúc lợi tinh thần (well-being), tính bền vững trao lại cho tương lai, sự kết nối và cùng sáng tạo, và thử thách chuyển đổi. Thành phố cho biết sẽ luôn ghi nhớ 4 điều này khi nghĩ, thực hiện và xem xét lại các chính sách.",
+          "where": "Bản tóm tắt: 4 quan điểm chung khi thúc đẩy kế hoạch"
+        },
+        {
+          "h": "Sắp xếp lại thành 9 trụ cột và 29 lĩnh vực",
+          "body": "“Quản trị thành phố Komaki” là trụ cột đầu tiên, tiếp theo là trẻ em, giáo dục và văn hóa, sức mạnh kiếm tiền, phát triển đô thị và giao thông, đời sống và nhà ở, sức khỏe và phúc lợi, an toàn và an tâm, môi trường và cùng tồn tại. Thành phố cho biết kế hoạch này cũng đồng thời là chiến lược tổng hợp phát triển địa phương và kế hoạch chỉ ra hướng đi chuyển đổi số (DX).",
+          "where": "Bản tóm tắt: 9 trụ cột chính sách và 29 lĩnh vực"
+        },
+        {
+          "h": "Tái cơ cấu trường học Shinooka, cách dùng tòa nhà và đất trường cũ",
+          "body": "Kế hoạch nói rằng cần chuẩn bị môi trường giáo dục một cách có kế hoạch ở 3 khu vực Habashita, Shinooka và Kitazato. Kế hoạch dự định lập trung tâm hỗ trợ giáo dục tổng hợp tại các tòa nhà không còn được dùng sau khi tái cơ cấu Shinooka, và sẽ xem xét cách sử dụng đất trường cũ theo nhu cầu của địa phương.",
+          "where": "Chương 2: 6 Giáo dục nhà trường và môi trường giáo dục; 13 Phát triển đô thị"
+        },
+        {
+          "h": "Ứng phó với việc người trẻ khu vực phía đông chuyển đi",
+          "body": "Văn bản nêu rằng ở khu vực phía đông, ở mọi độ tuổi số người chuyển đi nhiều hơn số người chuyển đến, nổi bật nhất ở độ tuổi 20 và đầu 30. Các chính sách là truyền thông về hoạt động xây dựng cộng đồng và hỗ trợ các hoạt động tự lập, bền vững.",
+          "where": "Chương 2: 13 Phát triển đô thị, Vấn đề chính và chính sách 3"
+        },
+        {
+          "h": "Kiểm tra tiến độ bằng các con số",
+          "body": "Mỗi lĩnh vực đặt chỉ số tiêu biểu và giá trị mục tiêu; thành phố cho biết sẽ phân tích chênh lệch so với mục tiêu và nguyên nhân để xem xét lại. Các dự án cụ thể sẽ được đưa vào kế hoạch thực hiện của từng năm.",
+          "where": "Bản tóm tắt: Thúc đẩy kế hoạch"
+        }
+      ],
+      "rel": {
+        "east": {
+          "facts": [
+            {
+              "text": "Theo từng khu vực trong thành phố, khu vực Shinooka có dân số giảm, trẻ em ít đi và người cao tuổi nhiều lên. Kế hoạch nêu nguyên nhân là khu đô thị mới Tokadai đã có người vào ở khoảng 45 năm, và thế hệ vào ở cùng thời đang già đi.",
+              "where": "Chương 1 Hiện trạng Komaki, ⑤ Dân số theo khu vực"
+            },
+            {
+              "text": "Ở khu vực phía đông, ở mọi độ tuổi số người chuyển đi nhiều hơn, nổi bật nhất ở độ tuổi 20 và đầu 30. Kế hoạch hướng tới một khu vực mà người trẻ muốn tiếp tục sống hoặc muốn đến sống.",
+              "where": "Chương 2: 13 Phát triển đô thị, Vấn đề chính"
+            },
+            {
+              "text": "Về chính sách, kế hoạch nêu việc truyền thông và hỗ trợ hoạt động xây dựng cộng đồng ở khu vực phía đông. Chỉ số được đặt ra là “tỷ lệ cư dân ở độ tuổi 20–30 muốn tiếp tục sống hoặc muốn sống ở khu vực phía đông”, giá trị sẽ được đặt trong năm tài chính 2027.",
+              "where": "Chương 2: 13 Phát triển đô thị, Chính sách 3 và danh sách chỉ số"
+            },
+            {
+              "text": "Kế hoạch nêu vấn đề là khu vực phía đông không có cơ sở chăm sóc trẻ ốm, và nói sẽ xem xét, thúc đẩy việc xây dựng một cơ sở chăm sóc trẻ ốm tại khu vực này.",
+              "where": "Chương 2: 5 Giáo dục mầm non và giữ trẻ, Vấn đề chính và chính sách 1"
+            }
+          ],
+          "view": [
+            "Việc người trẻ khu vực phía đông chuyển đi có thể được hiểu là cùng một xu hướng với việc số trẻ em ở Shinooka giảm. Vì giá trị mục tiêu về tỷ lệ người trẻ muốn tiếp tục sống ở phía đông sẽ được đặt trong năm tài chính 2027, con số được đặt ra có thể trở thành một điểm bàn luận.",
+            "Việc khu vực phía đông có cơ sở chăm sóc trẻ ốm hay không có thể là một yếu tố để các gia đình có con cân nhắc khi quyết định có sống ở đó hay không."
+          ]
+        },
+        "edu": {
+          "facts": [
+            {
+              "text": "Khi số trẻ em giảm, kế hoạch nói rằng cần chuẩn bị môi trường giáo dục có kế hoạch ở 3 khu vực Habashita, Shinooka và Kitazato, nơi “Kế hoạch thúc đẩy xây dựng trường học mới của thành phố Komaki” cho là cần sớm tái cơ cấu trường học.",
+              "where": "Chương 2: 6 Giáo dục nhà trường và môi trường giáo dục, Vấn đề chính"
+            },
+            {
+              "text": "Kế hoạch dự định lập trung tâm hỗ trợ giáo dục tổng hợp bằng cách dùng các tòa nhà không còn được dùng sau khi tái cơ cấu trường học ở Shinooka.",
+              "where": "Chương 2: 6 Giáo dục nhà trường và môi trường giáo dục, Chính sách 2"
+            },
+            {
+              "text": "Về đất của các trường được tạo ra do tái cơ cấu trường học ở Shinooka, kế hoạch nói sẽ xem xét cách sử dụng theo nhu cầu của địa phương.",
+              "where": "Chương 2: 13 Phát triển đô thị, Chính sách 1"
+            },
+            {
+              "text": "Về hội đồng địa phương theo từng khu vực trường tiểu học, kế hoạch nói cần hỗ trợ cả việc sắp xếp lại hội đồng cho phù hợp với tái cơ cấu trường học.",
+              "where": "Chương 2: 3 Hợp tác, Vấn đề chính"
+            }
+          ],
+          "view": [
+            "Việc dùng tòa nhà (trung tâm hỗ trợ giáo dục) và việc dùng đất trường cũ được viết ở các lĩnh vực khác nhau, và từ văn bản không biết trường nào thuộc trường hợp nào. Cách lắng nghe nhu cầu của địa phương có thể trở thành một điểm bàn luận.",
+            "Về chất lượng giáo dục, các chính sách như làm phong phú việc học và hỗ trợ trẻ không đến trường được nêu cho toàn thành phố; cần theo dõi việc chúng được áp dụng thế nào cho các trường phía đông sau tái cơ cấu."
+          ]
+        },
+        "kids": {
+          "facts": [
+            {
+              "text": "Tỷ suất sinh tổng cộng của Komaki là 1,39, cao hơn mức 1,33 của cả nước nhưng thấp hơn 0,05 điểm so với 1,44 của tỉnh Aichi.",
+              "where": "Chương 1 Hiện trạng Komaki, ⑦ Tỷ suất sinh tổng cộng"
+            },
+            {
+              "text": "Dân số từ 0 đến 14 tuổi tiếp tục giảm và năm 2026 còn 16.417 người.",
+              "where": "Chương 1 Hiện trạng Komaki, ④ Dân số theo độ tuổi"
+            },
+            {
+              "text": "Số người chuyển đi đặc biệt nhiều ở độ tuổi 25–34, giai đoạn chuyển công tác, đổi việc, kết hôn, sinh con; kế hoạch nói điều quan trọng là tạo động lực để nhóm tuổi này muốn sống ở thành phố khi chọn nơi ở.",
+              "where": "Chương 2: 18 Nhà ở và định cư, Vấn đề chính"
+            },
+            {
+              "text": "Kế hoạch nói sẽ hỗ trợ một phần chi phí mua hoặc xây nhà cho người trẻ mới kết hôn hoặc đang nuôi con.",
+              "where": "Chương 2: 18 Nhà ở và định cư, Chính sách 3"
+            }
+          ],
+          "view": [
+            "Hỗ trợ mua nhà được viết là chính sách cho toàn thành phố, và từ văn bản không biết có phần hỗ trợ thêm cho khu vực phía đông, nơi số trẻ em giảm đặc biệt nhiều hay không. Cách gắn việc này với việc người trẻ chuyển đến phía đông có thể trở thành một điểm bàn luận.",
+            "Giảm gánh nặng kinh tế cho thế hệ nuôi con cũng được xem là một cách ứng phó với tỷ lệ sinh thấp, và có thể là gợi ý khi nghĩ đến các việc làm để tăng số trẻ em ở phía đông."
+          ]
+        }
+      }
+    },
+    "tl": {
+      "lead": "Draft ng pinakamataas na plano ng lungsod na naglalahad ng direksyon at mga gawain para sa pagpapaunlad ng Komaki sa susunod na 8 taon (taon ng pananalapi 2027 hanggang 2034).",
+      "summary": [
+        "Tinatawag na “Watamachi Plan,” ang draft na ito ay ang planong pundasyon ng gawain ng lungsod, para sa 8 taon mula taon ng pananalapi 2027 hanggang 2034.",
+        "Ang larawang nais makamit sa loob ng 8 taon ay ipinahayag bilang “Komaki, laging ‘aking bayan’,” at bagong itinakda ang 4 na pananaw na pareho para sa lahat ng patakaran.",
+        "Muling inayos ang mga gawain sa 9 na haligi ng patakaran at 29 na larangan, at ang “Pamamahala ng Lungsod ng Komaki” ang naging unang haligi.",
+        "Bawat larangan ay may mga suliranin, nais na larawan, mga patakaran at mga numerong target, at ang mga tiyak na proyekto ay itinatakda sa planong pagpapatupad na ginagawa taon-taon.",
+        "Nakasulat din sa mga patakaran ang muling pagsasaayos ng mga paaralan sa distrito ng Shinooka, ang gamit ng lupa ng mga dating paaralan, at ang paglipat ng mga kabataan palabas ng silangang bahagi."
+      ],
+      "points": [
+        {
+          "h": "Pinakamataas na plano ng lungsod, 8 taon ang tagal",
+          "body": "Ito ang pinakamataas na planong batayan ng pamamahala ng lungsod, na sumasaklaw mula taon ng pananalapi 2027 hanggang 2034. Sinusuri ito ayon sa termino ng alkalde, at kung may malaking pagbabago sa lipunan, sinusuri kung kinakailangan.",
+          "where": "Buod na bersyon: Pangkalahatang-ideya ng plano, Panahon ng plano"
+        },
+        {
+          "h": "Bagong konsepto ng bayan at 3 pananaw para sa lungsod",
+          "body": "Ang mithiing larawan sa loob ng 8 taon ay ipinahayag bilang “Komaki, laging ‘aking bayan’.” Nasa istruktura ng plano ang 3 pananaw para sa lungsod: “Lungsod Blg. 1 para sa mga Pangarap at Hamon ng mga Bata,” “Lungsod ng Kalusugan at Pagtutulungan,” at “Lungsod ng Akit at Sigla.”",
+          "where": "Buod na bersyon: Istruktura ng plano"
+        },
+        {
+          "h": "4 na pananaw na pareho para sa lahat ng patakaran",
+          "body": "Ito ay ang pagpapabuti ng well-being, ang pagpapanatili para sa hinaharap, ang ugnayan at sama-samang paglikha, at ang hamon ng pagbabago. Sinasabi ng lungsod na lagi nitong isasaisip ang 4 na ito sa pag-iisip, pagpapatupad at pagsusuri ng mga patakaran.",
+          "where": "Buod na bersyon: 4 na karaniwang pananaw sa pagsulong ng plano"
+        },
+        {
+          "h": "Inayos muli sa 9 na haligi at 29 na larangan",
+          "body": "Ang “Pamamahala ng Lungsod ng Komaki” ang una, sinusundan ng mga bata, edukasyon at kultura, kakayahang kumita, pagpapaunlad ng lungsod at transportasyon, pamumuhay at tirahan, kalusugan at kapakanan, kaligtasan at katiyakan, at kapaligiran at magkakasamang pamumuhay. Sinasabi ng lungsod na ang planong ito rin ang magsisilbing pangkalahatang estratehiya sa pagpapasigla ng lokalidad at plano sa direksyon ng DX.",
+          "where": "Buod na bersyon: 9 na haligi ng patakaran at 29 na larangan"
+        },
+        {
+          "h": "Muling pagsasaayos ng paaralan sa Shinooka, at gamit ng mga gusali at lupa",
+          "body": "Sinasabi ng plano na kailangang ihanda nang may plano ang kapaligirang pang-edukasyon sa 3 distrito ng Habashita, Shinooka at Kitazato. Plano nitong maglagay ng pangkalahatang sentro ng suporta sa edukasyon sa mga gusaling hindi na gagamitin pagkatapos ng muling pagsasaayos sa Shinooka, at pag-aaralan ang gamit ng lupa ng mga dating paaralan ayon sa pangangailangan ng lokal.",
+          "where": "Kab. 2: 6 Edukasyon sa paaralan at kapaligirang pang-edukasyon; 13 Pagpapaunlad ng lungsod"
+        },
+        {
+          "h": "Pagtugon sa paglipat palabas ng mga kabataan sa silangan",
+          "body": "Nakasulat na sa silangang bahagi, mas marami ang lumilipat palabas kaysa pumapasok sa bawat edad, lalo na sa edad 20 at unang bahagi ng 30. Ang mga patakaran ay ang pagpapalaganap ng impormasyon sa mga gawaing pagpapaunlad ng komunidad at pagsuporta sa mga gawaing nakasalalay sa sarili at tuluy-tuloy.",
+          "where": "Kab. 2: 13 Pagpapaunlad ng lungsod, Pangunahing suliranin at patakaran 3"
+        },
+        {
+          "h": "Pagsusuri ng pag-usad gamit ang mga numero",
+          "body": "Bawat larangan ay may kinatawang indikador at target na halaga; sinasabi ng lungsod na susuriin nito ang agwat sa target at ang sanhi nito para sa pagrerepaso. Ilalagay ang mga tiyak na proyekto sa planong pagpapatupad ng bawat taon.",
+          "where": "Buod na bersyon: Pagsulong ng plano"
+        }
+      ],
+      "rel": {
+        "east": {
+          "facts": [
+            {
+              "text": "Ayon sa distrito sa lungsod, bumababa ang populasyon sa distrito ng Shinooka, at dumarami ang matatanda habang kumokonti ang mga bata. Bilang dahilan, binabanggit ng plano na mga 45 taon na mula nang tirhan ang Tokadai New Town at tumatanda na ang mga henerasyong lumipat doon nang magkasabay.",
+              "where": "Kab. 1 Kasalukuyang kalagayan ng Komaki, ⑤ Populasyon ayon sa distrito"
+            },
+            {
+              "text": "Sa silangang bahagi, mas marami ang lumilipat palabas sa bawat edad, lalo na sa edad 20 at unang bahagi ng 30. Layunin ng plano ang isang lugar na gustong patuloy na tirhan o lipatan ng mga kabataan.",
+              "where": "Kab. 2: 13 Pagpapaunlad ng lungsod, Pangunahing suliranin"
+            },
+            {
+              "text": "Bilang patakaran, binabanggit ang pagpapalaganap ng impormasyon at pagsuporta sa mga gawaing pagpapaunlad ng komunidad sa silangan. Ang indikador ay ang “bahagdan ng mga residenteng nasa edad 20 at 30 na gustong patuloy na manirahan o manirahan sa silangang bahagi,” at itatakda ang halaga sa taon ng pananalapi 2027.",
+              "where": "Kab. 2: 13 Pagpapaunlad ng lungsod, Patakaran 3 at talaan ng indikador"
+            },
+            {
+              "text": "Itinuturing na suliranin na walang pasilidad sa silangang bahagi na tumatanggap ng mga batang may sakit, at sinasabi ng plano na pag-aaralan at isusulong ang paglalagay ng sentro nito sa silangan.",
+              "where": "Kab. 2: 5 Edukasyon at pag-aalaga sa maliliit na bata, Pangunahing suliranin at patakaran 1"
+            }
+          ],
+          "view": [
+            "Ang paglipat palabas ng mga kabataan sa silangan ay maaaring basahin bilang kaparehong daloy ng pagbaba ng bilang ng mga bata sa Shinooka. Dahil itatakda sa taon ng pananalapi 2027 ang target na bahagdan ng mga kabataang gustong manatili sa silangan, ang numerong ilalagay ay maaaring maging paksa ng talakayan.",
+            "Kung magkakaroon ng sentro para sa mga batang may sakit sa silangan ay maaaring maging isa sa mga isinasaalang-alang ng mga pamilyang may anak sa pagpapasya kung titira roon."
+          ]
+        },
+        "edu": {
+          "facts": [
+            {
+              "text": "Habang kumokonti ang mga bata, sinasabi ng plano na kailangang ihanda nang may plano ang kapaligirang pang-edukasyon sa Habashita, Shinooka at Kitazato, ang 3 distritong sinabi ng “Plano sa Pagsulong ng Bagong Paaralan ng Lungsod ng Komaki” na kailangang agad na isaayos muli ang mga paaralan.",
+              "where": "Kab. 2: 6 Edukasyon sa paaralan at kapaligirang pang-edukasyon, Pangunahing suliranin"
+            },
+            {
+              "text": "Plano nitong maglagay ng pangkalahatang sentro ng suporta sa edukasyon sa mga gusaling hindi na gagamitin pagkatapos ng muling pagsasaayos ng paaralan sa Shinooka.",
+              "where": "Kab. 2: 6 Edukasyon sa paaralan at kapaligirang pang-edukasyon, Patakaran 2"
+            },
+            {
+              "text": "Tungkol sa lupa ng mga paaralang mawawala dahil sa muling pagsasaayos sa Shinooka, sinasabi ng plano na pag-aaralan ang gamit nito ayon sa pangangailangan ng lokal.",
+              "where": "Kab. 2: 13 Pagpapaunlad ng lungsod, Patakaran 1"
+            },
+            {
+              "text": "Tungkol sa mga lokal na konseho ayon sa distrito ng paaralang elementarya, sinasabi ng plano na kailangang suportahan din ang pagsasaayos muli ng mga konseho kasabay ng muling pagsasaayos ng mga paaralan.",
+              "where": "Kab. 2: 3 Pakikipagtulungan, Pangunahing suliranin"
+            }
+          ],
+          "view": [
+            "Magkahiwalay na larangan ang pagsulat tungkol sa gamit ng gusali (sentro ng suporta sa edukasyon) at gamit ng lupa, at hindi malinaw sa teksto kung aling paaralan ang alin. Kung paano maririnig ang pangangailangan ng lokal ay maaaring maging paksa ng talakayan.",
+            "Sa kalidad ng edukasyon, nakalista bilang patakaran ng buong lungsod ang mga gaya ng pagpapayaman ng pag-aaral at suporta sa mga batang hindi pumapasok; kailangang bantayan kung paano ito magagamit sa mga paaralan sa silangan pagkatapos ng muling pagsasaayos."
+          ]
+        },
+        "kids": {
+          "facts": [
+            {
+              "text": "Ang kabuuang antas ng pagkapanganak sa Komaki ay 1.39, mas mataas sa 1.33 ng buong bansa ngunit mas mababa nang 0.05 puntos sa 1.44 ng Prepektura ng Aichi.",
+              "where": "Kab. 1 Kasalukuyang kalagayan ng Komaki, ⑦ Kabuuang antas ng pagkapanganak"
+            },
+            {
+              "text": "Patuloy na bumababa ang populasyon na may edad 0 hanggang 14, at umabot na lamang sa 16,417 noong 2026.",
+              "where": "Kab. 1 Kasalukuyang kalagayan ng Komaki, ④ Populasyon ayon sa edad"
+            },
+            {
+              "text": "Lalo na marami ang lumilipat palabas sa edad 25 hanggang 34, ang panahon ng paglipat ng trabaho, pagpapalit ng trabaho, kasal at panganganak; sinasabi ng plano na mahalagang magbigay ng tulak sa edad na ito na piliing manirahan sa lungsod kapag nagpapasya ng tirahan.",
+              "where": "Kab. 2: 18 Tirahan at paninirahan, Pangunahing suliranin"
+            },
+            {
+              "text": "Para sa mga kabataang bagong kasal o nag-aalaga ng anak, susuportahan ng plano ang bahagi ng gastos sa pagbili o pagpapatayo ng bahay.",
+              "where": "Kab. 2: 18 Tirahan at paninirahan, Patakaran 3"
+            }
+          ],
+          "view": [
+            "Nakasulat ang tulong sa pagbili ng bahay bilang patakaran ng buong lungsod, at hindi malinaw sa teksto kung may dagdag para sa silangang bahagi, kung saan lalong bumababa ang bilang ng mga bata. Kung paano ito iuugnay sa paglipat ng mga kabataan sa silangan ay maaaring maging paksa ng talakayan.",
+            "Itinuturing din ang pagpapagaan ng pasanin sa pera ng mga nag-aalaga ng anak bilang tugon sa mababang bilang ng ipinapanganak, at maaaring maging bakas sa pag-iisip ng mga gawaing magpapadami ng mga bata sa silangan."
+          ]
+        }
+      }
+    },
+    "es": {
+      "lead": "Borrador del plan de más alto nivel de la ciudad, que reúne la dirección y las acciones para el desarrollo de Komaki en los próximos 8 años (años fiscales 2027 a 2034).",
+      "summary": [
+        "Conocido como “Watamachi Plan”, este borrador es el plan que sirve de base al trabajo de la ciudad y abarca los 8 años que van del año fiscal 2027 al 2034.",
+        "La imagen deseada para dentro de 8 años se expresa como “Komaki, siempre ‘mi ciudad’”, y el plan fija como novedad 4 puntos de vista comunes a todas las medidas.",
+        "Las acciones se reorganizaron en 9 pilares de política y 29 ámbitos, y la “Gestión de la ciudad de Komaki” pasó a ser el primer pilar.",
+        "Cada ámbito presenta problemas, imagen deseada, medidas y metas numéricas, y los proyectos concretos se deciden en el plan de ejecución que se elabora cada año.",
+        "Las medidas también tratan la reorganización escolar del distrito de Shinooka, el uso de los terrenos de las escuelas cerradas y la salida de jóvenes de la zona este."
+      ],
+      "points": [
+        {
+          "h": "Plan de más alto nivel de la ciudad, con vigencia de 8 años",
+          "body": "Es el plan de más alto nivel, base de la administración de la ciudad, y abarca del año fiscal 2027 al 2034. Se revisa de acuerdo con el mandato del alcalde y, si hay grandes cambios en la sociedad, cuando sea necesario.",
+          "where": "Versión resumida: Resumen del plan, Período del plan"
+        },
+        {
+          "h": "Nuevo concepto de ciudad y 3 visiones urbanas",
+          "body": "La imagen ideal para dentro de 8 años se expresa como “Komaki, siempre ‘mi ciudad’”. En la estructura del plan hay 3 visiones urbanas: “Ciudad n.º 1 en sueños y desafíos para los niños”, “Ciudad de salud y apoyo mutuo” y “Ciudad de atractivo y vitalidad”.",
+          "where": "Versión resumida: Estructura del plan"
+        },
+        {
+          "h": "4 puntos de vista comunes a todas las medidas",
+          "body": "Son: mejorar el bienestar (well-being), la sostenibilidad que se transmite al futuro, los vínculos y la cocreación, y el desafío de la transformación. La ciudad dice que tendrá siempre presentes estos 4 puntos al pensar, ejecutar y revisar las medidas.",
+          "where": "Versión resumida: 4 puntos de vista comunes en la ejecución del plan"
+        },
+        {
+          "h": "Reorganizado en 9 pilares y 29 ámbitos",
+          "body": "La “Gestión de la ciudad de Komaki” es el primer pilar, seguido de niños, educación y cultura, capacidad de generar ingresos, desarrollo urbano y transporte, vida y vivienda, salud y bienestar, seguridad y tranquilidad, y medio ambiente y convivencia. La ciudad dice que este plan también cumple la función de la estrategia integral de revitalización regional y del plan que marca la dirección de la transformación digital (DX).",
+          "where": "Versión resumida: 9 pilares de política y 29 ámbitos"
+        },
+        {
+          "h": "Reorganización escolar en Shinooka, edificios y terrenos",
+          "body": "El plan dice que es necesario preparar de forma planificada el entorno educativo en los 3 distritos de Habashita, Shinooka y Kitazato. Prevé instalar un centro integral de apoyo a la educación en edificios que dejarán de usarse tras la reorganización de Shinooka, y estudiar el uso de los terrenos de las escuelas cerradas según las necesidades locales.",
+          "where": "Cap. 2: 6 Educación escolar y entorno educativo; 13 Desarrollo urbano"
+        },
+        {
+          "h": "Respuesta a la salida de jóvenes de la zona este",
+          "body": "El texto dice que en la zona este se van más personas de las que llegan en todas las edades, sobre todo a los 20 años y al comienzo de los 30. Las medidas son difundir las actividades de desarrollo comunitario y apoyar actividades autónomas y duraderas.",
+          "where": "Cap. 2: 13 Desarrollo urbano, Principales problemas y medida 3"
+        },
+        {
+          "h": "Comprobar el avance con cifras",
+          "body": "Cada ámbito tiene indicadores representativos y valores meta; la ciudad dice que analizará las diferencias con las metas y sus causas para revisar el plan. Los proyectos concretos se incluirán en el plan de ejecución de cada año.",
+          "where": "Versión resumida: Impulso del plan"
+        }
+      ],
+      "rel": {
+        "east": {
+          "facts": [
+            {
+              "text": "Por distritos de la ciudad, en el distrito de Shinooka la población baja y avanza la tendencia a tener menos niños y más personas mayores. Como trasfondo, el plan menciona que han pasado unos 45 años desde que se ocupó la ciudad nueva de Tokadai y que envejece la generación que llegó en esa misma época.",
+              "where": "Cap. 1 Situación actual de Komaki, ⑤ Población por distrito"
+            },
+            {
+              "text": "En la zona este se van más personas en todas las edades, sobre todo a los 20 años y al comienzo de los 30. El plan busca una zona en la que los jóvenes quieran seguir viviendo o venir a vivir.",
+              "where": "Cap. 2: 13 Desarrollo urbano, Principales problemas"
+            },
+            {
+              "text": "Como medida, menciona difundir y apoyar las actividades de desarrollo comunitario de la zona este. Como indicador, fija “el porcentaje de residentes de 20 y 30 años que quieren seguir viviendo o vivir en la zona este”, con valor que se definirá en el año fiscal 2027.",
+              "where": "Cap. 2: 13 Desarrollo urbano, Medida 3 e indicadores"
+            },
+            {
+              "text": "Señala como problema que en la zona este no hay un centro que atienda a niños enfermos, y dice que estudiará e impulsará la creación de un centro de ese tipo en la zona.",
+              "where": "Cap. 2: 5 Educación infantil y cuidado, Principales problemas y medida 1"
+            }
+          ],
+          "view": [
+            "La salida de jóvenes de la zona este puede leerse como parte de la misma corriente detrás de la caída del número de niños en Shinooka. Como la meta del porcentaje de jóvenes que quieren seguir viviendo en el este se fijará en el año fiscal 2027, la cifra elegida podría ser un punto de debate.",
+            "Que se cree o no un centro de cuidado de niños enfermos en el este puede ser un elemento que las familias con hijos consideren al decidir si viven allí."
+          ]
+        },
+        "edu": {
+          "facts": [
+            {
+              "text": "Con la caída del número de niños, el plan dice que es necesario preparar de forma planificada el entorno educativo en Habashita, Shinooka y Kitazato, los 3 distritos en los que el “Plan de promoción de nuevas escuelas de Komaki” indicó que había que reorganizar las escuelas cuanto antes.",
+              "where": "Cap. 2: 6 Educación escolar y entorno educativo, Principales problemas"
+            },
+            {
+              "text": "Prevé instalar un centro integral de apoyo a la educación aprovechando edificios que dejarán de usarse tras la reorganización escolar de Shinooka.",
+              "where": "Cap. 2: 6 Educación escolar y entorno educativo, Medida 2"
+            },
+            {
+              "text": "Sobre los terrenos de las escuelas que dejarán de usarse por la reorganización de Shinooka, el plan dice que se estudiará su uso según las necesidades locales.",
+              "where": "Cap. 2: 13 Desarrollo urbano, Medida 1"
+            },
+            {
+              "text": "Sobre los consejos regionales por zona de escuela primaria, el plan dice que hay que apoyar también su reorganización en línea con la reorganización escolar.",
+              "where": "Cap. 2: 3 Colaboración, Principales problemas"
+            }
+          ],
+          "view": [
+            "El uso de los edificios (centro de apoyo a la educación) y el de los terrenos están escritos en ámbitos distintos, y el texto no permite saber qué escuela corresponde a cada caso. Cómo se escucharán las necesidades locales podría ser un punto de debate.",
+            "En cuanto a la calidad de la educación, medidas como enriquecer el aprendizaje y apoyar a niños que no asisten a la escuela figuran como medidas de toda la ciudad; hay que observar cómo se aplicarán a las escuelas del este tras la reorganización."
+          ]
+        },
+        "kids": {
+          "facts": [
+            {
+              "text": "La tasa de fecundidad total de Komaki es de 1,39, superior a la del país (1,33) pero 0,05 puntos menor que la de la prefectura de Aichi (1,44).",
+              "where": "Cap. 1 Situación actual de Komaki, ⑦ Tasa de fecundidad total"
+            },
+            {
+              "text": "La población de 0 a 14 años sigue bajando y en 2026 llegó a 16.417 personas.",
+              "where": "Cap. 1 Situación actual de Komaki, ④ Población por edad"
+            },
+            {
+              "text": "La salida es especialmente grande entre los 25 y 34 años, etapa de traslados laborales, cambios de trabajo, matrimonio y nacimientos; el plan dice que es importante impulsar a este grupo a querer vivir en la ciudad cuando elija dónde vivir.",
+              "where": "Cap. 2: 18 Vivienda y residencia, Principales problemas"
+            },
+            {
+              "text": "Para jóvenes recién casados o que crían hijos, el plan dice que apoyará parte de los gastos de compra o construcción de vivienda.",
+              "where": "Cap. 2: 18 Vivienda y residencia, Medida 3"
+            }
+          ],
+          "view": [
+            "El apoyo para adquirir vivienda figura como medida de toda la ciudad, y el texto no permite saber si hay un refuerzo para la zona este, donde el número de niños baja especialmente. Cómo vincularlo con la llegada de jóvenes al este podría ser un punto de debate.",
+            "Aliviar la carga económica de las familias con hijos también se presenta como respuesta a la baja natalidad, lo que puede leerse como una pista al pensar en acciones para aumentar el número de niños en el este."
+          ]
+        }
+      }
+    },
+    "zh": {
+      "lead": "这是市里最高层级规划的草案，汇总了小牧市今后8年（2027至2034财年）的城市建设方向和举措。",
+      "summary": [
+        "这份草案被称为“Watamachi Plan”，是市政工作的基础规划，期间为从2027财年到2034财年的8年。",
+        "它把8年后的理想面貌概括为“小牧，永远是‘我的家园’”，并新定了适用于所有政策的4个共同视角。",
+        "举措被重新整理为9大政策支柱和29个领域，“小牧市的经营”成为第一支柱。",
+        "每个领域都列出了课题、理想面貌、政策和目标数字，具体项目则在每年制定的实施计划中确定。",
+        "政策中也写到了篠冈地区的学校重组、学校旧址的利用，以及东部地区年轻一代迁出的应对。"
+      ],
+      "points": [
+        {
+          "h": "市里最高层级的规划，期间为8年",
+          "body": "这是作为市政运营基础的最高层级规划，对象为2027财年到2034财年。规划会配合市长任期进行修订，社会发生重大变化时也会按需修订。",
+          "where": "简明版 规划概要·规划期间"
+        },
+        {
+          "h": "新的城市理念和3个城市愿景",
+          "body": "8年后的理想面貌被表述为“小牧，永远是‘我的家园’”。规划体系中设有3个城市愿景：“儿童梦想与挑战第一城市”“健康与互助循环城市”“魅力与活力创造城市”。",
+          "where": "简明版 规划体系"
+        },
+        {
+          "h": "适用于所有政策的4个共同视角",
+          "body": "分别是提升幸福感（well-being）、传承给未来的可持续性、联系与共创、挑战转型。市里表示，在思考、实施和修订政策时，始终会意识到这4点。",
+          "where": "简明版 推进规划的4个共同视角"
+        },
+        {
+          "h": "重新整理为9大支柱和29个领域",
+          "body": "以“小牧市的经营”为第一支柱，接下来依次是儿童、教育与文化、赚钱能力、城市建设与交通、生活与居住、健康与福祉、安全与安心、环境与共生。市里表示，这份规划同时兼作地方创生综合战略和指明数字化转型（DX）方向的规划。",
+          "where": "简明版 9大政策支柱·29个领域"
+        },
+        {
+          "h": "篠冈地区的学校重组与校舍、旧址的用途",
+          "body": "规划表示，巾下、篠冈、北里3个地区需要有计划地完善教育环境。计划利用篠冈地区重组后不再使用的校舍设立综合教育支援中心，旧址则结合地区需求研究利用方式。",
+          "where": "第2章 6 学校教育与教育环境、13 市区建设"
+        },
+        {
+          "h": "应对东部地区年轻一代的迁出",
+          "body": "文中写道，东部地区各年龄段都是迁出多于迁入，尤其是20多岁和30岁出头的人群最为明显。政策是宣传城市建设活动的信息，并支持自主、可持续的城市建设活动。",
+          "where": "第2章 13 市区建设 主要课题·政策③"
+        },
+        {
+          "h": "用数字确认进展",
+          "body": "每个领域设置有代表性的指标和目标值，市里表示会分析与目标的差距及其原因并加以修订。具体项目将纳入每年度的实施计划。",
+          "where": "简明版 规划的推进"
+        }
+      ],
+      "rel": {
+        "east": {
+          "facts": [
+            {
+              "text": "按市内各地区来看，篠冈地区人口在减少，孩子变少、老年人变多的趋势在加剧。规划把背景归结为桃花台新城（Tokadai New Town）入住已约45年，同一时期入住的一代人正在老龄化。",
+              "where": "第1章 小牧市的现状 ⑤各地区人口"
+            },
+            {
+              "text": "东部地区各年龄段迁出较多，尤其是20多岁和30岁出头的年轻一代最为明显，规划的目标是建设让年轻一代“想继续住下去”“想来住住看”的地区。",
+              "where": "第2章 13 市区建设 主要课题"
+            },
+            {
+              "text": "作为政策，规划提出宣传并支持东部地区的城市建设活动。指标中设有“希望继续居住或想居住在东部地区的20至30多岁居民的比例”，数值将在2027财年设定。",
+              "where": "第2章 13 市区建设 政策③·指标一览"
+            },
+            {
+              "text": "规划把东部地区没有可接收患病儿童的设施列为课题，并表示将研究、推进在东部地区建设患病儿童保育的据点。",
+              "where": "第2章 5 幼儿教育与保育 主要课题·政策①"
+            }
+          ],
+          "view": [
+            "东部年轻一代的迁出，可以理解为与篠冈地区孩子减少的背景是同一股趋势。由于东部年轻一代想继续居住的比例目标值要到2027财年才确定，这个数字怎么定可能成为讨论的焦点。",
+            "东部能否建成患病儿童保育的据点，可能成为育儿家庭考虑是否住在东部时的参考因素之一。"
+          ]
+        },
+        "edu": {
+          "facts": [
+            {
+              "text": "随着孩子减少，规划表示，在《小牧市新学校建设推进计划》认定需要尽早推进学校重组的巾下、篠冈、北里3个地区，需要有计划地完善教育环境。",
+              "where": "第2章 6 学校教育与教育环境 主要课题"
+            },
+            {
+              "text": "计划利用篠冈地区学校重组后不再使用的校舍，设立综合教育支援中心。",
+              "where": "第2章 6 学校教育与教育环境 政策②"
+            },
+            {
+              "text": "对于篠冈地区学校重组后空出的学校旧址，规划表示将结合地区需求研究利用方式。",
+              "where": "第2章 13 市区建设 政策①"
+            },
+            {
+              "text": "对于按小学学区设立的地区协议会，规划表示也需要支持其随学校重组而重新组建。",
+              "where": "第2章 3 协作 主要课题"
+            }
+          ],
+          "view": [
+            "校舍的利用（综合教育支援中心）和旧址的利用写在不同的领域，从文本中看不出哪所学校属于哪一种。如何倾听地区需求，可能成为讨论的焦点。",
+            "在教育质量方面，充实学习、支援不上学的孩子等被列为全市的政策，重组后如何在东部的学校落实，还需要继续关注。"
+          ]
+        },
+        "kids": {
+          "facts": [
+            {
+              "text": "小牧市的总和生育率为1.39，高于全国的1.33，但比爱知县的1.44低0.05个百分点。",
+              "where": "第1章 小牧市的现状 ⑦总和生育率"
+            },
+            {
+              "text": "0至14岁的人口持续减少，2026年为16,417人。",
+              "where": "第1章 小牧市的现状 ④各年龄段人口"
+            },
+            {
+              "text": "处在工作调动、跳槽、结婚、生育阶段的25至34岁人群迁出尤其多，规划表示在这个年龄段选择居住地时，让他们愿意住在本市的助力很重要。",
+              "where": "第2章 18 住宅与定居 主要课题"
+            },
+            {
+              "text": "规划表示，对新婚或正在育儿的年轻一代，将补助购买或新建住宅所需费用的一部分。",
+              "where": "第2章 18 住宅与定居 政策③"
+            }
+          ],
+          "view": [
+            "住宅购置补助是作为全市政策写的，从文本中看不出对孩子减少尤其明显的东部地区有无额外补助。如何与东部年轻一代的迁入结合起来，可能成为讨论的焦点。",
+            "减轻育儿一代的经济负担也被定位为应对少子化的措施之一，可以作为思考在东部增加孩子的举措时的线索。"
+          ]
+        }
+      }
+    },
+    "id": {
+      "lead": "Rancangan rencana tertinggi kota yang merangkum arah dan upaya pembangunan Komaki selama 8 tahun ke depan (tahun fiskal 2027–2034).",
+      "summary": [
+        "Dikenal sebagai “Watamachi Plan”, rancangan ini adalah rencana yang menjadi dasar pekerjaan kota, dengan jangka 8 tahun dari tahun fiskal 2027 sampai 2034.",
+        "Gambaran yang dituju 8 tahun lagi dinyatakan sebagai “Komaki, selamanya ‘kota saya’”, dan rencana ini menetapkan 4 sudut pandang baru yang dipakai bersama oleh semua kebijakan.",
+        "Upaya disusun ulang menjadi 9 pilar kebijakan dan 29 bidang, dengan “Pengelolaan Kota Komaki” menjadi pilar pertama.",
+        "Tiap bidang memuat masalah, gambaran yang dituju, kebijakan, dan angka target, sedangkan proyek konkret ditentukan dalam rencana pelaksanaan yang dibuat setiap tahun.",
+        "Kebijakan juga mencakup reorganisasi sekolah di distrik Shinooka, pemanfaatan lahan bekas sekolah, dan penanganan perpindahan anak muda keluar dari wilayah timur."
+      ],
+      "points": [
+        {
+          "h": "Rencana tertinggi kota untuk jangka 8 tahun",
+          "body": "Ini adalah rencana tertinggi yang menjadi dasar penyelenggaraan pemerintahan kota, mencakup tahun fiskal 2027 sampai 2034. Rencana ditinjau sesuai masa jabatan wali kota, dan bila ada perubahan besar dalam masyarakat, ditinjau sesuai kebutuhan.",
+          "where": "Versi ringkas: Gambaran rencana, Jangka waktu rencana"
+        },
+        {
+          "h": "Konsep kota baru dan 3 visi kota",
+          "body": "Gambaran ideal 8 tahun lagi dinyatakan sebagai “Komaki, selamanya ‘kota saya’”. Dalam sistematika rencana terdapat 3 visi kota: “Kota No.1 untuk Impian dan Tantangan Anak”, “Kota Sehat dan Saling Mendukung”, dan “Kota Penuh Daya Tarik dan Vitalitas”.",
+          "where": "Versi ringkas: Sistematika rencana"
+        },
+        {
+          "h": "4 sudut pandang bersama untuk semua kebijakan",
+          "body": "Keempatnya adalah peningkatan kesejahteraan (well-being), keberlanjutan untuk masa depan, keterhubungan dan penciptaan bersama, serta tantangan transformasi. Kota menyatakan akan selalu mengingat keempat hal ini saat memikirkan, melaksanakan, dan meninjau kebijakan.",
+          "where": "Versi ringkas: 4 sudut pandang bersama dalam menjalankan rencana"
+        },
+        {
+          "h": "Disusun ulang menjadi 9 pilar dan 29 bidang",
+          "body": "“Pengelolaan Kota Komaki” menjadi pilar pertama, diikuti anak, pendidikan dan budaya, kemampuan menghasilkan pendapatan, pembangunan kota dan transportasi, kehidupan dan perumahan, kesehatan dan kesejahteraan, keselamatan dan rasa aman, serta lingkungan dan hidup berdampingan. Kota menyatakan rencana ini sekaligus berfungsi sebagai strategi umum revitalisasi daerah dan rencana arah transformasi digital (DX).",
+          "where": "Versi ringkas: 9 pilar kebijakan dan 29 bidang"
+        },
+        {
+          "h": "Reorganisasi sekolah Shinooka, serta pemanfaatan gedung dan lahan bekas",
+          "body": "Rencana menyatakan perlunya menata lingkungan pendidikan secara terencana di 3 distrik, yaitu Habashita, Shinooka, dan Kitazato. Direncanakan pendirian pusat dukungan pendidikan terpadu di gedung yang tidak terpakai lagi setelah reorganisasi Shinooka, dan pemanfaatan lahan bekas sekolah akan dikaji sesuai kebutuhan setempat.",
+          "where": "Bab 2: 6 Pendidikan sekolah dan lingkungan pendidikan; 13 Pembangunan kota"
+        },
+        {
+          "h": "Penanganan perpindahan anak muda keluar dari wilayah timur",
+          "body": "Tertulis bahwa di wilayah timur, pada setiap usia yang pindah keluar lebih banyak daripada yang masuk, terutama pada usia 20-an dan awal 30-an. Kebijakannya adalah menyebarkan informasi kegiatan pembangunan komunitas serta mendukung kegiatan yang mandiri dan berkelanjutan.",
+          "where": "Bab 2: 13 Pembangunan kota, Masalah utama dan kebijakan 3"
+        },
+        {
+          "h": "Memastikan kemajuan dengan angka",
+          "body": "Tiap bidang memiliki indikator perwakilan dan nilai target; kota menyatakan akan menganalisis selisih dari target beserta penyebabnya lalu meninjau ulang. Proyek konkret akan dimasukkan ke dalam rencana pelaksanaan tiap tahun.",
+          "where": "Versi ringkas: Menjalankan rencana"
+        }
+      ],
+      "rel": {
+        "east": {
+          "facts": [
+            {
+              "text": "Menurut distrik di dalam kota, di distrik Shinooka jumlah penduduk menurun, anak makin sedikit dan lansia makin banyak. Rencana menyebut latar belakangnya: Tokadai New Town telah dihuni sekitar 45 tahun dan generasi yang masuk pada masa yang sama menua.",
+              "where": "Bab 1 Kondisi Komaki saat ini, ⑤ Penduduk menurut distrik"
+            },
+            {
+              "text": "Di wilayah timur, pada setiap usia lebih banyak yang pindah keluar, terutama pada usia 20-an dan awal 30-an. Rencana bertujuan menjadikan wilayah yang membuat anak muda ingin terus tinggal atau ingin tinggal.",
+              "where": "Bab 2: 13 Pembangunan kota, Masalah utama"
+            },
+            {
+              "text": "Sebagai kebijakan, disebutkan penyebaran informasi dan dukungan bagi kegiatan pembangunan komunitas di wilayah timur. Indikatornya adalah “persentase warga usia 20–30-an yang ingin terus tinggal atau ingin tinggal di wilayah timur”, dengan nilai yang ditetapkan pada tahun fiskal 2027.",
+              "where": "Bab 2: 13 Pembangunan kota, Kebijakan 3 dan daftar indikator"
+            },
+            {
+              "text": "Rencana menyebut masalah bahwa di wilayah timur tidak ada fasilitas yang menangani anak sakit, dan menyatakan akan mengkaji serta mendorong pembangunan pusat penitipan anak sakit di wilayah timur.",
+              "where": "Bab 2: 5 Pendidikan dan penitipan anak usia dini, Masalah utama dan kebijakan 1"
+            }
+          ],
+          "view": [
+            "Perpindahan anak muda wilayah timur dapat dibaca sebagai arus yang sama dengan latar belakang berkurangnya anak di distrik Shinooka. Karena nilai target persentase anak muda yang ingin terus tinggal di timur baru ditetapkan pada tahun fiskal 2027, angka yang ditetapkan bisa menjadi bahan perdebatan.",
+            "Ada tidaknya pusat penitipan anak sakit di timur dapat menjadi salah satu bahan pertimbangan keluarga dengan anak saat memutuskan tinggal di sana."
+          ]
+        },
+        "edu": {
+          "facts": [
+            {
+              "text": "Dengan berkurangnya anak, rencana menyatakan perlunya menata lingkungan pendidikan secara terencana di Habashita, Shinooka, dan Kitazato, 3 distrik yang dinyatakan dalam “Rencana Promosi Sekolah Baru Kota Komaki” perlu segera menjalani reorganisasi sekolah.",
+              "where": "Bab 2: 6 Pendidikan sekolah dan lingkungan pendidikan, Masalah utama"
+            },
+            {
+              "text": "Direncanakan pendirian pusat dukungan pendidikan terpadu dengan memanfaatkan gedung yang tidak terpakai lagi setelah reorganisasi sekolah Shinooka.",
+              "where": "Bab 2: 6 Pendidikan sekolah dan lingkungan pendidikan, Kebijakan 2"
+            },
+            {
+              "text": "Mengenai lahan sekolah yang kosong akibat reorganisasi di Shinooka, rencana menyatakan kajian pemanfaatannya akan dilakukan sesuai kebutuhan setempat.",
+              "where": "Bab 2: 13 Pembangunan kota, Kebijakan 1"
+            },
+            {
+              "text": "Mengenai dewan daerah per wilayah sekolah dasar, rencana menyatakan perlunya mendukung penataan ulang dewan itu seiring reorganisasi sekolah.",
+              "where": "Bab 2: 3 Kolaborasi, Masalah utama"
+            }
+          ],
+          "view": [
+            "Pemanfaatan gedung (pusat dukungan pendidikan) dan pemanfaatan lahan bekas ditulis di bidang yang berbeda, dan dari teks tidak terbaca sekolah mana yang termasuk yang mana. Cara mendengar kebutuhan setempat bisa menjadi bahan perdebatan.",
+            "Dalam hal mutu pendidikan, kebijakan seperti memperkaya pembelajaran dan mendukung anak yang tidak bersekolah dicantumkan untuk seluruh kota; bagaimana penerapannya di sekolah-sekolah timur setelah reorganisasi masih perlu diamati."
+          ]
+        },
+        "kids": {
+          "facts": [
+            {
+              "text": "Angka kelahiran total Komaki adalah 1,39, lebih tinggi dari angka nasional 1,33 tetapi 0,05 poin lebih rendah dari Prefektur Aichi yang 1,44.",
+              "where": "Bab 1 Kondisi Komaki saat ini, ⑦ Angka kelahiran total"
+            },
+            {
+              "text": "Penduduk usia 0–14 tahun terus berkurang dan pada tahun 2026 menjadi 16.417 orang.",
+              "where": "Bab 1 Kondisi Komaki saat ini, ④ Penduduk menurut usia"
+            },
+            {
+              "text": "Perpindahan keluar sangat banyak pada usia 25–34 tahun, masa pindah tugas, pindah kerja, menikah, dan melahirkan; rencana menyatakan penting memberi dorongan agar kelompok usia ini ingin tinggal di kota saat memilih tempat tinggal.",
+              "where": "Bab 2: 18 Perumahan dan menetap, Masalah utama"
+            },
+            {
+              "text": "Bagi anak muda yang baru menikah atau sedang mengasuh anak, rencana menyatakan akan mendukung sebagian biaya pembelian atau pembangunan rumah.",
+              "where": "Bab 2: 18 Perumahan dan menetap, Kebijakan 3"
+            }
+          ],
+          "view": [
+            "Dukungan pembelian rumah ditulis sebagai kebijakan seluruh kota, dan dari teks tidak terbaca ada tidaknya tambahan untuk wilayah timur yang jumlah anaknya berkurang terutama banyak. Cara menghubungkannya dengan masuknya anak muda ke timur bisa menjadi bahan perdebatan.",
+            "Meringankan beban ekonomi generasi pengasuh anak juga ditempatkan sebagai tanggapan atas rendahnya angka kelahiran, dan dapat menjadi petunjuk saat memikirkan upaya menambah anak di timur."
+          ]
+        }
+      }
+    },
+    "ko": {
+      "lead": "고마키시의 앞으로 8년(2027~2034년도) 마을 만들기의 방향과 추진 내용을 정리한, 시의 가장 상위 계획안입니다.",
+      "summary": [
+        "“Watamachi Plan”이라 불리는 시 업무의 토대가 되는 계획안으로, 2027년도부터 2034년도까지 8년간을 대상으로 합니다.",
+        "8년 뒤의 목표 모습을 “언제까지나 ‘나의 마을’ 고마키”라는 말로 나타내고, 모든 시책에 공통되는 4가지 관점을 새로 정했습니다.",
+        "추진 내용은 9개의 정책 기둥과 29개 분야로 다시 정리되었고, “고마키시 경영”이 첫 번째 기둥이 되었습니다.",
+        "분야마다 과제·목표 모습·시책·목표 수치가 제시되며, 구체적인 사업은 해마다 만드는 실시계획에서 정한다고 합니다.",
+        "시노오카 지구의 학교 재편과 옛 학교 터의 활용, 동부 지역 젊은 세대의 전출에 대한 대응도 시책에 적혀 있습니다."
+      ],
+      "points": [
+        {
+          "h": "시의 최상위 계획, 기간은 8년",
+          "body": "시정 운영의 기초가 되는 최상위 계획으로, 2027년도부터 2034년도까지를 대상으로 합니다. 시장 임기에 맞춰 재검토하고, 사회에 큰 변화가 있으면 필요에 따라 재검토한다고 합니다.",
+          "where": "요점판 계획 개요·계획 기간"
+        },
+        {
+          "h": "새로운 마을 콘셉트와 3가지 도시 비전",
+          "body": "8년 뒤의 이상적인 모습을 “언제까지나 ‘나의 마을’ 고마키”로 나타냅니다. “어린이 꿈·도전 No.1 도시”, “건강·서로 돕는 순환 도시”, “매력·활력 창조 도시”의 3가지 도시 비전이 계획 체계에 놓여 있습니다.",
+          "where": "요점판 계획의 체계"
+        },
+        {
+          "h": "모든 시책에 공통되는 4가지 관점",
+          "body": "웰빙 향상, 미래로 잇는 지속 가능성, 연결과 공동 창조, 전환(트랜스포메이션)에 대한 도전의 4가지입니다. 시책을 생각하고, 시행하고, 재검토할 때 항상 이 4가지를 의식한다고 합니다.",
+          "where": "요점판 계획 추진의 4가지 공통 관점"
+        },
+        {
+          "h": "9개의 정책 기둥·29개 분야로 재편",
+          "body": "“고마키시 경영”을 첫 기둥으로 하고, 어린이, 교육과 문화, 돈 버는 힘, 도시 정비와 교통, 생활과 주거, 건강과 복지, 안전과 안심, 환경과 공생으로 이어집니다. 지방 창생 종합전략과 DX의 방향을 보여 주는 계획도 이 계획이 겸한다고 합니다.",
+          "where": "요점판 9개의 정책 기둥·29개 분야"
+        },
+        {
+          "h": "시노오카 지구 학교 재편과 교사·옛 터의 쓰임",
+          "body": "하바시타·시노오카·기타자토 3개 지구에서 계획적으로 교육 환경을 갖출 필요가 있다고 합니다. 시노오카 지구 재편 뒤 쓰이지 않게 되는 교사를 활용해 종합교육지원센터를 설치할 계획이며, 옛 터는 지역의 요구를 고려해 활용을 검토한다고 합니다.",
+          "where": "제2장 6 학교 교육과 교육 환경, 13 시가지 정비"
+        },
+        {
+          "h": "동부 지역 젊은 세대의 전출에 대한 대응",
+          "body": "동부 지역에서는 모든 연령대에서 전출이 전입을 웃돌고, 특히 20대와 30대 초반에서 두드러진다고 적혀 있습니다. 마을 만들기 활동의 정보 발신과, 자립적이고 지속되는 마을 만들기 활동에 대한 지원을 시책으로 합니다.",
+          "where": "제2장 13 시가지 정비 주요 과제·시책③"
+        },
+        {
+          "h": "숫자로 진행 상황 확인",
+          "body": "분야마다 대표 지표와 목표값을 두고, 목표와의 차이와 그 원인을 분석해 재검토한다고 합니다. 구체적인 사업은 해마다의 실시계획에서 자리매김한다고 합니다.",
+          "where": "요점판 계획의 추진"
+        }
+      ],
+      "rel": {
+        "east": {
+          "facts": [
+            {
+              "text": "시 안의 지구별로 보면 시노오카 지구에서는 인구가 줄고 아이는 적고 고령자는 많아지는 흐름이 진행되고 있다고 합니다. 배경으로 도카다이 뉴타운(Tokadai New Town)이 입주 후 약 45년이 지났고, 같은 시기에 입주한 세대가 고령화되고 있는 점을 들고 있습니다.",
+              "where": "제1장 고마키시의 현황 ⑤지구별 인구"
+            },
+            {
+              "text": "동부 지역에서는 모든 연령대에서 전출이 많고, 특히 20대와 30대 초반에서 두드러진다고 하며, 젊은 세대가 “계속 살고 싶다”, “살아 보고 싶다”고 생각하는 지역을 목표로 한다고 합니다.",
+              "where": "제2장 13 시가지 정비 주요 과제"
+            },
+            {
+              "text": "시책으로 동부 지역 마을 만들기 활동의 정보 발신과 활동 지원을 들고 있습니다. 지표로 “동부 지역에 계속 살고 싶거나 살고 싶다고 생각하는 20~30대 주민의 비율”을 두고, 값은 2027년도에 설정한다고 합니다.",
+              "where": "제2장 13 시가지 정비 시책③·지표 일람"
+            },
+            {
+              "text": "동부 지역에 아픈 아이를 돌보는 시설이 없는 점을 과제로 하고, 동부 지역에 그 거점을 정비하는 방안을 검토·추진한다고 합니다.",
+              "where": "제2장 5 유아 교육과 보육 주요 과제·시책①"
+            }
+          ],
+          "view": [
+            "동부 젊은 세대의 전출은 시노오카 지구에서 아이 수가 줄어든 배경과 같은 흐름의 이야기로 읽힙니다. 동부 젊은 세대의 거주 희망 비율 목표값이 2027년도에 정해지므로, 그 숫자가 어떻게 놓이는지가 논점이 될 수 있습니다.",
+            "동부에 아픈 아이 돌봄 거점이 생기는지는 육아 세대가 동부에 살지 생각할 때의 재료 중 하나가 될 수 있다고 읽힙니다."
+          ]
+        },
+        "edu": {
+          "facts": [
+            {
+              "text": "아이 수가 줄어드는 가운데, “고마키시 새로운 학교 만들기 추진 계획”에서 서둘러 학교 재편에 나서야 한다고 한 하바시타·시노오카·기타자토 3개 지구에서 계획적으로 교육 환경을 갖출 필요가 있다고 합니다.",
+              "where": "제2장 6 학교 교육과 교육 환경 주요 과제"
+            },
+            {
+              "text": "시노오카 지구 학교 재편 뒤 쓰이지 않게 되는 교사를 활용해 종합교육지원센터를 두는 것을 계획한다고 합니다.",
+              "where": "제2장 6 학교 교육과 교육 환경 시책②"
+            },
+            {
+              "text": "시노오카 지구 학교 재편으로 생기는 학교 터에 대해 지역의 요구를 고려해 활용 방안 검토를 진행한다고 합니다.",
+              "where": "제2장 13 시가지 정비 시책①"
+            },
+            {
+              "text": "초등학교 구역별 지역협의회에 대해, 학교 재편에 맞춰 지역협의회를 다시 꾸리는 것도 지원할 필요가 있다고 합니다.",
+              "where": "제2장 3 협동 주요 과제"
+            }
+          ],
+          "view": [
+            "교사의 활용(종합교육지원센터)과 옛 터의 활용이 서로 다른 분야에 적혀 있어, 어느 학교가 어느 쪽에 해당하는지는 본문에서 읽을 수 없습니다. 지역의 요구를 어떻게 듣는지가 논점이 될 수 있습니다.",
+            "교육의 질 면에서는 배움의 충실이나 등교 거부 지원 등이 시 전체 시책으로 나열되어 있어, 재편 뒤 동부의 학교에 어떻게 살려지는지 지켜볼 필요가 있다고 읽힙니다."
+          ]
+        },
+        "kids": {
+          "facts": [
+            {
+              "text": "고마키시의 합계출산율은 1.39로 전국의 1.33보다 높지만, 아이치현의 1.44보다 0.05포인트 낮다고 합니다.",
+              "where": "제1장 고마키시의 현황 ⑦합계출산율"
+            },
+            {
+              "text": "0~14세 인구는 계속 줄어 2026년에는 16,417명이 되었다고 합니다.",
+              "where": "제1장 고마키시의 현황 ④연령별 인구"
+            },
+            {
+              "text": "전근·이직·결혼·출산의 시기에 해당하는 25~34세의 전출이 특히 많고, 이 연령대가 거처를 정할 때 시에 살고 싶어지게 하는 뒷받침이 중요하다고 합니다.",
+              "where": "제2장 18 주택과 정주 주요 과제"
+            },
+            {
+              "text": "결혼했을 때나 육아 중인 젊은 세대에게 주택 취득이나 신축에 드는 비용의 일부를 지원한다고 합니다.",
+              "where": "제2장 18 주택과 정주 시책③"
+            }
+          ],
+          "view": [
+            "주택 취득 지원은 시 전체 시책으로 적혀 있어, 아이 수가 특히 줄고 있는 동부 지역에 대한 추가 지원이 있는지는 본문에서 읽을 수 없습니다. 동부로의 젊은 세대 전입에 어떻게 연결하는지가 논점이 될 수 있습니다.",
+            "육아 세대의 경제적 부담을 줄이는 것을 저출산 대응으로도 자리매김하고 있어, 동부에서 아이를 늘리는 활동을 생각할 때의 단서가 된다고 읽힙니다."
+          ]
+        }
+      }
+    },
+    "ne": {
+      "lead": "कोमाकी सहरको आगामी ८ वर्ष (आर्थिक वर्ष २०२७–२०३४) को सहर निर्माणको दिशा र कार्यहरू समेटिएको सहरको सबैभन्दा माथिल्लो योजनाको मस्यौदा।",
+      "summary": [
+        "“Watamachi Plan” भनिने यो मस्यौदा सहरको कामको आधार हुने योजना हो, जसको अवधि आर्थिक वर्ष २०२७ देखि २०३४ सम्मको ८ वर्ष हो।",
+        "८ वर्षपछिको लक्षित रूपलाई “सधैँ ‘मेरो सहर’ कोमाकी” भनेर व्यक्त गरिएको छ, र सबै नीतिमा साझा ४ वटा दृष्टिकोण नयाँ रूपमा तोकिएका छन्।",
+        "कार्यहरूलाई ९ वटा नीतिका स्तम्भ र २९ वटा क्षेत्रमा पुनः मिलाइएको छ, र “कोमाकी सहरको सञ्चालन” पहिलो स्तम्भ बनेको छ।",
+        "प्रत्येक क्षेत्रमा समस्या, लक्षित रूप, नीति र लक्ष्यका अङ्कहरू देखाइएका छन्, र ठोस परियोजना प्रत्येक वर्ष बनाइने कार्यान्वयन योजनामा तय गरिने भनिएको छ।",
+        "शिनोओका क्षेत्रको विद्यालय पुनर्संरचना र पुराना विद्यालयको जग्गाको प्रयोग, तथा पूर्वी क्षेत्रका युवा पुस्ताको बसाइँसराइप्रतिको प्रतिक्रिया पनि नीतिभित्र लेखिएका छन्।"
+      ],
+      "points": [
+        {
+          "h": "सहरको सर्वोच्च योजना, अवधि ८ वर्ष",
+          "body": "सहर सञ्चालनको आधार हुने सर्वोच्च योजना हो, जसले आर्थिक वर्ष २०२७ देखि २०३४ सम्मलाई समेट्छ। मेयरको कार्यकालअनुसार पुनरावलोकन गरिन्छ, र समाजमा ठूलो परिवर्तन आए आवश्यकता अनुसार पुनरावलोकन गर्ने भनिएको छ।",
+          "where": "सारांश संस्करण योजनाको रूपरेखा·योजनाको अवधि"
+        },
+        {
+          "h": "नयाँ सहरको अवधारणा र ३ वटा सहर दृष्टि",
+          "body": "८ वर्षपछिको आदर्श रूपलाई “सधैँ ‘मेरो सहर’ कोमाकी” भनेर व्यक्त गरिएको छ। योजनाको संरचनामा “बालबालिकाको सपना र चुनौतीमा नं. १ सहर”, “स्वास्थ्य र आपसी सहयोगको चक्र सहर”, “आकर्षण र जीवन्तता सिर्जना गर्ने सहर” गरी ३ वटा सहर दृष्टि राखिएका छन्।",
+          "where": "सारांश संस्करण योजनाको संरचना"
+        },
+        {
+          "h": "सबै नीतिमा साझा ४ वटा दृष्टिकोण",
+          "body": "ती हुन् कल्याण (well-being) को सुधार, भविष्यसम्म जोडिने दिगोपन, सम्बन्ध र सहसिर्जना, र रूपान्तरणको चुनौती। नीति सोच्दा, लागू गर्दा र पुनरावलोकन गर्दा सधैँ यी ४ कुरा ध्यानमा राखिने भनिएको छ।",
+          "where": "सारांश संस्करण योजना अघि बढाउँदा ४ वटा साझा दृष्टिकोण"
+        },
+        {
+          "h": "९ वटा स्तम्भ र २९ वटा क्षेत्रमा पुनः मिलाइयो",
+          "body": "“कोमाकी सहरको सञ्चालन” पहिलो स्तम्भ हो, त्यसपछि बालबालिका, शिक्षा र संस्कृति, कमाउने क्षमता, सहर विकास र यातायात, जीवन र आवास, स्वास्थ्य र कल्याण, सुरक्षा र निश्चिन्तता, वातावरण र सहअस्तित्व आउँछन्। स्थानीय पुनर्जीवनको समग्र रणनीति र DX को दिशा देखाउने योजना पनि यही योजनाले समेट्ने भनिएको छ।",
+          "where": "सारांश संस्करण ९ वटा नीतिका स्तम्भ·२९ वटा क्षेत्र"
+        },
+        {
+          "h": "शिनोओका क्षेत्रको विद्यालय पुनर्संरचना र भवन तथा जग्गाको प्रयोग",
+          "body": "हाबाशिता, शिनोओका र किताजातो गरी ३ क्षेत्रमा योजनाबद्ध रूपमा शिक्षाको वातावरण मिलाउनु पर्ने भनिएको छ। शिनोओका क्षेत्रको पुनर्संरचनापछि प्रयोग नहुने विद्यालय भवन प्रयोग गरेर समग्र शिक्षा सहयोग केन्द्र स्थापना गर्ने योजना छ, र पुरानो जग्गा स्थानीय आवश्यकता हेरी प्रयोगबारे विचार गरिने भनिएको छ।",
+          "where": "अध्याय २ ६ विद्यालय शिक्षा र शिक्षाको वातावरण, १३ सहर क्षेत्र विकास"
+        },
+        {
+          "h": "पूर्वी क्षेत्रका युवा पुस्ताको बसाइँसराइप्रतिको प्रतिक्रिया",
+          "body": "पूर्वी क्षेत्रमा सबै उमेर समूहमा बाहिर जानेको सङ्ख्या भित्र आउनेभन्दा बढी छ, विशेष गरी २० को दशक र ३० को दशकको सुरुमा बढी देखिन्छ भनिएको छ। सहर निर्माण गतिविधिको जानकारी प्रवाह र आत्मनिर्भर तथा निरन्तर गतिविधिको सहयोगलाई नीति बनाइएको छ।",
+          "where": "अध्याय २ १३ सहर क्षेत्र विकास मुख्य समस्या·नीति ③"
+        },
+        {
+          "h": "अङ्कबाट प्रगति जाँच्ने",
+          "body": "प्रत्येक क्षेत्रमा प्रतिनिधि सूचक र लक्ष्य मान राखिन्छ, र लक्ष्यसँगको फरक र त्यसको कारण विश्लेषण गरी पुनरावलोकन गर्ने भनिएको छ। ठोस परियोजना प्रत्येक वर्षको कार्यान्वयन योजनामा राखिने भनिएको छ।",
+          "where": "सारांश संस्करण योजनाको कार्यान्वयन"
+        }
+      ],
+      "rel": {
+        "east": {
+          "facts": [
+            {
+              "text": "सहरभित्रका क्षेत्रअनुसार हेर्दा शिनोओका क्षेत्रमा जनसङ्ख्या घटिरहेको छ, बालबालिका कम र वृद्धवृद्धा बढी हुने प्रवृत्ति अघि बढेको छ भनिएको छ। पृष्ठभूमिका रूपमा तोकादाइ न्यू टाउन (Tokadai New Town) मा बसोबास सुरु भएको करिब ४५ वर्ष भयो र उही समयमा आएको पुस्ता वृद्ध हुँदै गएको कुरा उल्लेख छ।",
+              "where": "अध्याय १ कोमाकी सहरको वर्तमान अवस्था ⑤ क्षेत्रअनुसार जनसङ्ख्या"
+            },
+            {
+              "text": "पूर्वी क्षेत्रमा सबै उमेर समूहमा बाहिर जानेको सङ्ख्या बढी छ, विशेष गरी २० को दशक र ३० को दशकको सुरुमा बढी देखिन्छ, र युवा पुस्ताले “बसिरहन चाहने”, “बस्न चाहने” क्षेत्र बनाउने लक्ष्य राखिएको छ।",
+              "where": "अध्याय २ १३ सहर क्षेत्र विकास मुख्य समस्या"
+            },
+            {
+              "text": "नीतिका रूपमा पूर्वी क्षेत्रको सहर निर्माण गतिविधिको जानकारी प्रवाह र गतिविधिको सहयोग उल्लेख छ। सूचकका रूपमा “पूर्वी क्षेत्रमा बसिरहन चाहने वा बस्न चाहने २० र ३० को दशकका बासिन्दाको अनुपात” राखिएको छ, र मान आर्थिक वर्ष २०२७ मा तोकिने भनिएको छ।",
+              "where": "अध्याय २ १३ सहर क्षेत्र विकास नीति ③·सूचक सूची"
+            },
+            {
+              "text": "पूर्वी क्षेत्रमा बिरामी बालबालिका हेर्ने सुविधा नभएकोलाई समस्या मानिएको छ, र पूर्वी क्षेत्रमा त्यसको केन्द्र बनाउने कुराबारे विचार र प्रवर्द्धन गर्ने भनिएको छ।",
+              "where": "अध्याय २ ५ बाल्यकालीन शिक्षा र हेरचाह मुख्य समस्या·नीति ①"
+            }
+          ],
+          "view": [
+            "पूर्वी क्षेत्रका युवा पुस्ताको बसाइँसराइ शिनोओका क्षेत्रमा बालबालिका घटेको पृष्ठभूमिकै प्रवाहको कुरा हो भनेर पढ्न सकिन्छ। पूर्वका युवाहरू बसिरहन चाहने अनुपातको लक्ष्य मान आर्थिक वर्ष २०२७ मा तय हुने भएकाले त्यो अङ्क कसरी राखिन्छ भन्ने बहसको विषय हुन सक्छ।",
+            "पूर्वमा बिरामी बालबालिकाको हेरचाह केन्द्र बन्छ कि बन्दैन भन्ने कुरा बालबालिका भएका परिवारले त्यहाँ बस्ने कि नबस्ने सोच्दा हेर्ने एउटा आधार हुन सक्छ भनेर पढ्न सकिन्छ।"
+          ]
+        },
+        "edu": {
+          "facts": [
+            {
+              "text": "बालबालिका घट्दै गएकाले, “कोमाकी सहर नयाँ विद्यालय निर्माण प्रवर्द्धन योजना” मा चाँडै विद्यालय पुनर्संरचनामा लाग्नुपर्ने भनिएका हाबाशिता, शिनोओका र किताजातो ३ क्षेत्रमा योजनाबद्ध रूपमा शिक्षाको वातावरण मिलाउनु पर्ने भनिएको छ।",
+              "where": "अध्याय २ ६ विद्यालय शिक्षा र शिक्षाको वातावरण मुख्य समस्या"
+            },
+            {
+              "text": "शिनोओका क्षेत्रको विद्यालय पुनर्संरचनापछि प्रयोग नहुने विद्यालय भवन प्रयोग गरेर समग्र शिक्षा सहयोग केन्द्र राख्ने योजना गरिने भनिएको छ।",
+              "where": "अध्याय २ ६ विद्यालय शिक्षा र शिक्षाको वातावरण नीति ②"
+            },
+            {
+              "text": "शिनोओका क्षेत्रको विद्यालय पुनर्संरचनाले खाली हुने विद्यालयको जग्गाबारे स्थानीय आवश्यकता हेरी प्रयोगको विचार अघि बढाइने भनिएको छ।",
+              "where": "अध्याय २ १३ सहर क्षेत्र विकास नीति ①"
+            },
+            {
+              "text": "प्राथमिक विद्यालय क्षेत्रअनुसारका स्थानीय परिषद्बारे, विद्यालय पुनर्संरचनासँगै परिषद्लाई पुनः मिलाउन पनि सहयोग गर्नुपर्ने भनिएको छ।",
+              "where": "अध्याय २ ३ सहकार्य मुख्य समस्या"
+            }
+          ],
+          "view": [
+            "भवनको प्रयोग (शिक्षा सहयोग केन्द्र) र जग्गाको प्रयोग फरक फरक क्षेत्रमा लेखिएका छन्, र कुन विद्यालय कुन अन्तर्गत पर्छ भन्ने कुरा पाठबाट पढ्न सकिँदैन। स्थानीय आवश्यकता कसरी सुनिन्छ भन्ने बहसको विषय हुन सक्छ।",
+            "शिक्षाको गुणस्तरतर्फ, सिकाइको समृद्धि र विद्यालय नजाने बालबालिकालाई सहयोग जस्ता कुरा सम्पूर्ण सहरको नीतिका रूपमा सूचीबद्ध छन्, र पुनर्संरचनापछि पूर्वका विद्यालयमा ती कसरी लागू हुन्छन् भनेर हेर्नुपर्ने देखिन्छ।"
+          ]
+        },
+        "kids": {
+          "facts": [
+            {
+              "text": "कोमाकी सहरको कुल प्रजनन दर १.३९ छ, जुन देशभरको १.३३ भन्दा बढी भए पनि आइची प्रान्तको १.४४ भन्दा ०.०५ बिन्दु कम छ।",
+              "where": "अध्याय १ कोमाकी सहरको वर्तमान अवस्था ⑦ कुल प्रजनन दर"
+            },
+            {
+              "text": "० देखि १४ वर्षको जनसङ्ख्या घट्दै गइरहेको छ, र सन् २०२६ मा १६,४१७ जना भएको भनिएको छ।",
+              "where": "अध्याय १ कोमाकी सहरको वर्तमान अवस्था ④ उमेरअनुसार जनसङ्ख्या"
+            },
+            {
+              "text": "सरुवा, जागिर परिवर्तन, विवाह र सन्तान जन्मने चरणमा पुग्ने २५ देखि ३४ वर्षका मानिसको बाहिर जाने सङ्ख्या विशेष बढी छ, र यो उमेर समूहले बासस्थान रोज्दा सहरमा बस्न मन लाग्ने पृष्ठबल महत्त्वपूर्ण छ भनिएको छ।",
+              "where": "अध्याय २ १८ आवास र स्थायी बसोबास मुख्य समस्या"
+            },
+            {
+              "text": "विवाह गरेका वा बालबालिका हुर्काइरहेका युवा पुस्तालाई घर किन्न वा नयाँ बनाउन लाग्ने खर्चको केही भाग सहयोग गरिने भनिएको छ।",
+              "where": "अध्याय २ १८ आवास र स्थायी बसोबास नीति ③"
+            }
+          ],
+          "view": [
+            "घर प्राप्तिको सहयोग सम्पूर्ण सहरको नीतिका रूपमा लेखिएको छ, र बालबालिका विशेष गरी घटिरहेको पूर्वी क्षेत्रका लागि थप सहयोग छ कि छैन भन्ने कुरा पाठबाट पढ्न सकिँदैन। पूर्वमा युवा पुस्ताको आगमनसँग कसरी जोड्ने भन्ने बहसको विषय हुन सक्छ।",
+            "बालबालिका हुर्काउने पुस्ताको आर्थिक भार घटाउनुलाई जन्मदर घट्ने समस्याको प्रतिक्रियाका रूपमा पनि राखिएको छ, र यो पूर्वमा बालबालिका बढाउने कार्य सोच्दा एउटा सुराग हुन सक्छ भनेर पढ्न सकिन्छ।"
+          ]
+        }
+      }
+    },
+    "tr": {
+      "lead": "Komaki’nin önümüzdeki 8 yıllık (2027–2034 mali yılları) kent geliştirme yönünü ve çalışmalarını bir araya getiren, kentin en üst düzey planının taslağı.",
+      "summary": [
+        "“Watamachi Plan” adıyla anılan bu taslak, kentin işlerinin temelini oluşturan plandır ve 2027 mali yılından 2034 mali yılına kadar 8 yılı kapsar.",
+        "8 yıl sonraki hedef görünüm “Komaki, her zaman ‘benim şehrim’” sözüyle ifade ediliyor ve tüm politikalarda ortak olan 4 bakış açısı yeni olarak belirleniyor.",
+        "Çalışmalar 9 politika sütunu ve 29 alan olarak yeniden düzenlendi; “Komaki Kentinin Yönetimi” ilk sütun oldu.",
+        "Her alanda sorunlar, hedef görünüm, politikalar ve hedef rakamlar gösteriliyor; somut projeler her yıl hazırlanan uygulama planında belirleniyor.",
+        "Politikalar arasında Shinooka bölgesindeki okul yeniden yapılandırması, eski okul arazilerinin kullanımı ve doğu bölgesindeki genç kuşağın dışarı taşınmasına yanıt da yer alıyor."
+      ],
+      "points": [
+        {
+          "h": "Kentin en üst düzey planı, süresi 8 yıl",
+          "body": "Kent yönetiminin temeli olan en üst düzey plandır ve 2027 mali yılından 2034 mali yılına kadar olan dönemi kapsar. Belediye başkanının görev süresine göre gözden geçirilir, toplumda büyük bir değişiklik olursa gerektiğinde gözden geçirilir.",
+          "where": "Özet sürüm Planın genel görünümü, Plan dönemi"
+        },
+        {
+          "h": "Yeni kent konsepti ve 3 kent vizyonu",
+          "body": "8 yıl sonraki ideal görünüm “Komaki, her zaman ‘benim şehrim’” olarak ifade ediliyor. Planın yapısında 3 kent vizyonu yer alıyor: “Çocukların hayalleri ve meydan okumaları bakımından 1 numaralı kent”, “Sağlık ve karşılıklı destek döngüsü kenti”, “Çekicilik ve canlılık yaratan kent”.",
+          "where": "Özet sürüm Planın yapısı"
+        },
+        {
+          "h": "Tüm politikalarda ortak 4 bakış açısı",
+          "body": "Bunlar iyi oluşun (well-being) artırılması, geleceğe aktarılan sürdürülebilirlik, bağlar ve birlikte yaratma, dönüşüme meydan okumadır. Kent, politikaları düşünürken, uygularken ve gözden geçirirken bu 4 noktayı hep gözeteceğini söylüyor.",
+          "where": "Özet sürüm Planın yürütülmesinde 4 ortak bakış açısı"
+        },
+        {
+          "h": "9 sütun ve 29 alana yeniden düzenlendi",
+          "body": "“Komaki Kentinin Yönetimi” ilk sütun; ardından çocuklar, eğitim ve kültür, kazanç gücü, kentsel gelişim ve ulaşım, yaşam ve konut, sağlık ve refah, güvenlik ve huzur, çevre ve birlikte yaşam geliyor. Kent, bu planın aynı zamanda bölgesel canlandırma genel stratejisi ile dijital dönüşüm (DX) yönünü gösteren plan yerine geçeceğini söylüyor.",
+          "where": "Özet sürüm 9 politika sütunu·29 alan"
+        },
+        {
+          "h": "Shinooka okul yeniden yapılandırması ile binaların ve arazilerin kullanımı",
+          "body": "Plan, Habashita, Shinooka ve Kitazato olmak üzere 3 bölgede eğitim ortamının planlı biçimde düzenlenmesi gerektiğini söylüyor. Shinooka bölgesindeki yeniden yapılandırmadan sonra kullanılmayacak okul binalarında bir kapsamlı eğitim destek merkezi kurmayı planlıyor; eski arazilerin kullanımı için yerel ihtiyaçlar dikkate alınarak çalışma yapılacağını belirtiyor.",
+          "where": "Bölüm 2 6 Okul eğitimi ve eğitim ortamı, 13 Kentsel alan geliştirme"
+        },
+        {
+          "h": "Doğu bölgesinde genç kuşağın dışarı taşınmasına yanıt",
+          "body": "Doğu bölgesinde her yaş grubunda dışarı çıkanların girenlerden fazla olduğu, özellikle 20’li yaşlarda ve 30’lu yaşların başında belirgin olduğu yazıyor. Kent geliştirme faaliyetlerinin duyurulması ve özerk, sürekli faaliyetlerin desteklenmesi politika olarak belirlenmiş.",
+          "where": "Bölüm 2 13 Kentsel alan geliştirme Ana sorunlar·Politika ③"
+        },
+        {
+          "h": "İlerlemeyi rakamlarla doğrulamak",
+          "body": "Her alanda temsili göstergeler ve hedef değerler konuyor; hedeften sapmalar ve nedenleri çözümlenip gözden geçiriliyor. Somut projeler her yılın uygulama planında yer alacak.",
+          "where": "Özet sürüm Planın yürütülmesi"
+        }
+      ],
+      "rel": {
+        "east": {
+          "facts": [
+            {
+              "text": "Kent içindeki bölgelere göre bakıldığında Shinooka bölgesinde nüfus azalıyor, çocuklar azalıp yaşlılar çoğalıyor. Arka plan olarak Tokadai New Town’a yerleşilmesinin üzerinden yaklaşık 45 yıl geçtiği ve aynı dönemde yerleşen kuşağın yaşlandığı belirtiliyor.",
+              "where": "Bölüm 1 Komaki’nin bugünkü durumu ⑤ Bölgelere göre nüfus"
+            },
+            {
+              "text": "Doğu bölgesinde her yaş grubunda dışarı çıkanlar fazla, özellikle 20’li yaşlarda ve 30’lu yaşların başında belirgin; genç kuşağın “yaşamaya devam etmek istediği”, “yaşamak istediği” bir bölge hedefleniyor.",
+              "where": "Bölüm 2 13 Kentsel alan geliştirme Ana sorunlar"
+            },
+            {
+              "text": "Politika olarak doğu bölgesindeki kent geliştirme faaliyetlerinin duyurulması ve desteklenmesi sayılıyor. Gösterge olarak “doğu bölgesinde yaşamaya devam etmek veya yaşamak isteyen 20–30’lu yaşlardaki sakinlerin oranı” konuyor; değer 2027 mali yılında belirlenecek.",
+              "where": "Bölüm 2 13 Kentsel alan geliştirme Politika ③·Gösterge listesi"
+            },
+            {
+              "text": "Doğu bölgesinde hasta çocuklara hizmet veren bir tesis bulunmaması sorun olarak ele alınıyor ve doğu bölgesinde bu hizmetin bir merkezinin kurulması konusunda çalışma yapılacağı, bunun ilerletileceği belirtiliyor.",
+              "where": "Bölüm 2 5 Okul öncesi eğitim ve bakım Ana sorunlar·Politika ①"
+            }
+          ],
+          "view": [
+            "Doğu bölgesindeki genç kuşağın dışarı taşınması, Shinooka bölgesinde çocuk sayısının azalmasının arkasındaki akımla aynı konu olarak okunabilir. Doğuda yaşamaya devam etmek isteyen gençlerin oranı için hedef değer 2027 mali yılında belirleneceğinden, bu rakamın nasıl konacağı bir tartışma konusu olabilir.",
+            "Doğuda hasta çocuk bakım merkezinin kurulup kurulmayacağı, çocuklu ailelerin orada yaşamayı düşünürken göz önüne alacağı etkenlerden biri olabilir."
+          ]
+        },
+        "edu": {
+          "facts": [
+            {
+              "text": "Çocuk sayısı azalırken plan, “Komaki Kenti Yeni Okul Oluşturma Planı”nın okul yeniden yapılandırmasına acilen girişilmesi gerektiğini söylediği Habashita, Shinooka ve Kitazato olmak üzere 3 bölgede eğitim ortamının planlı biçimde düzenlenmesi gerektiğini belirtiyor.",
+              "where": "Bölüm 2 6 Okul eğitimi ve eğitim ortamı Ana sorunlar"
+            },
+            {
+              "text": "Shinooka bölgesindeki okul yeniden yapılandırmasından sonra kullanılmayacak okul binalarından yararlanarak kapsamlı bir eğitim destek merkezi kurmayı planlıyor.",
+              "where": "Bölüm 2 6 Okul eğitimi ve eğitim ortamı Politika ②"
+            },
+            {
+              "text": "Shinooka bölgesindeki okul yeniden yapılandırmasıyla boşalacak okul arazileri için, yerel ihtiyaçlar dikkate alınarak kullanım çalışmalarının ilerletileceği belirtiliyor.",
+              "where": "Bölüm 2 13 Kentsel alan geliştirme Politika ①"
+            },
+            {
+              "text": "İlkokul bölgelerine göre kurulan bölge kurulları için, okul yeniden yapılandırmasına uygun olarak kurulların yeniden düzenlenmesinin de desteklenmesi gerektiği belirtiliyor.",
+              "where": "Bölüm 2 3 İş birliği Ana sorunlar"
+            }
+          ],
+          "view": [
+            "Binaların kullanımı (eğitim destek merkezi) ile arazilerin kullanımı ayrı alanlarda yazılmış; hangi okulun hangisine karşılık geldiği metinden anlaşılmıyor. Yerel ihtiyaçların nasıl dinleneceği bir tartışma konusu olabilir.",
+            "Eğitimin niteliği bakımından öğrenmenin zenginleştirilmesi ve okula gitmeyen çocuklara destek gibi konular kentin geneli için sıralanmış; yeniden yapılandırmadan sonra doğudaki okullarda nasıl uygulanacağının izlenmesi gerektiği okunabilir."
+          ]
+        },
+        "kids": {
+          "facts": [
+            {
+              "text": "Komaki’nin toplam doğurganlık hızı 1,39; ülke genelindeki 1,33’ten yüksek ancak Aichi Eyaleti’ndeki 1,44’ten 0,05 puan düşük.",
+              "where": "Bölüm 1 Komaki’nin bugünkü durumu ⑦ Toplam doğurganlık hızı"
+            },
+            {
+              "text": "0–14 yaş nüfusu azalmaya devam ediyor ve 2026’da 16.417 kişi oldu.",
+              "where": "Bölüm 1 Komaki’nin bugünkü durumu ④ Yaşa göre nüfus"
+            },
+            {
+              "text": "İş değişikliği, yer değişikliği, evlilik ve doğum aşamasına gelen 25–34 yaş grubunun dışarı çıkışı özellikle fazla; bu yaş grubu yaşayacağı yeri seçerken kente yerleşmeye istek duymalarını sağlayacak desteğin önemli olduğu belirtiliyor.",
+              "where": "Bölüm 2 18 Konut ve yerleşim Ana sorunlar"
+            },
+            {
+              "text": "Yeni evlenen veya çocuk yetiştiren genç kuşağa konut satın alma veya yeni konut yapma giderlerinin bir kısmının destekleneceği belirtiliyor.",
+              "where": "Bölüm 2 18 Konut ve yerleşim Politika ③"
+            }
+          ],
+          "view": [
+            "Konut edinme desteği kentin geneli için bir politika olarak yazılmış; çocuk sayısının özellikle azaldığı doğu bölgesi için ek bir destek olup olmadığı metinden anlaşılmıyor. Bunun doğuya genç kuşağın gelmesine nasıl bağlanacağı bir tartışma konusu olabilir.",
+            "Çocuk yetiştiren kuşağın ekonomik yükünü hafifletmek, düşük doğum oranına karşı bir önlem olarak da konumlandırılıyor; doğuda çocuk sayısını artıracak çalışmalar düşünülürken bir ipucu olarak okunabilir."
+          ]
+        }
+      }
+    },
+    "my": {
+      "lead": "Komaki မြို့၏ လာမည့် ၈ နှစ် (၂၀၂၇ မှ ၂၀၃၄ ဘဏ္ဍာနှစ်) အတွက် မြို့ပြတည်ဆောက်ရေး လမ်းကြောင်းနှင့် လုပ်ငန်းများကို စုစည်းထားသည့် မြို့၏ အမြင့်ဆုံးစီမံကိန်း မူကြမ်း။",
+      "summary": [
+        "“Watamachi Plan” ဟု ခေါ်သည့် ဤမူကြမ်းသည် မြို့၏ အလုပ်များ၏ အခြေခံဖြစ်သော စီမံကိန်းဖြစ်ပြီး ၂၀၂၇ ဘဏ္ဍာနှစ်မှ ၂၀၃၄ ဘဏ္ဍာနှစ်အထိ ၈ နှစ်ကို ဖုံးလွှမ်းသည်။",
+        "၈ နှစ်အကြာ ရည်မှန်းသည့် ပုံစံကို “Komaki၊ အမြဲ ‘ကျွန်ုပ်တို့မြို့’” ဟူသော စကားဖြင့် ဖော်ပြထားပြီး မူဝါဒအားလုံးတွင် ဘုံဖြစ်သည့် ရှုထောင့် ၄ ခုကို အသစ်သတ်မှတ်ထားသည်။",
+        "လုပ်ငန်းများကို မူဝါဒတိုင် ၉ ခုနှင့် နယ်ပယ် ၂၉ ခုအဖြစ် ပြန်လည်စုစည်းထားပြီး “Komaki မြို့ စီမံခန့်ခွဲမှု” သည် ပထမတိုင်ဖြစ်လာသည်။",
+        "နယ်ပယ်တစ်ခုချင်းစီတွင် ပြဿနာများ၊ ရည်မှန်းချက်၊ မူဝါဒများနှင့် ပစ်မှတ်ကိန်းဂဏန်းများကို ပြထားပြီး တိကျသော စီမံကိန်းများကို နှစ်စဉ်ရေးဆွဲသည့် အကောင်အထည်ဖော်ရေးစီမံကိန်းတွင် ဆုံးဖြတ်မည်ဟု ဆိုသည်။",
+        "Shinooka ဒေသ ကျောင်းပြန်လည်ဖွဲ့စည်းမှု၊ ကျောင်းဟောင်းမြေ အသုံးပြုမှုနှင့် အရှေ့ပိုင်းဒေသ လူငယ်မျိုးဆက် ရွှေ့ပြောင်းထွက်ခွာမှုကို တုံ့ပြန်ခြင်းတို့ကိုလည်း မူဝါဒများအတွင်း ရေးထားသည်။"
+      ],
+      "points": [
+        {
+          "h": "မြို့၏ အမြင့်ဆုံးစီမံကိန်း၊ ကာလ ၈ နှစ်",
+          "body": "မြို့စီမံအုပ်ချုပ်မှု၏ အခြေခံဖြစ်သည့် အမြင့်ဆုံးစီမံကိန်းဖြစ်ပြီး ၂၀၂၇ ဘဏ္ဍာနှစ်မှ ၂၀၃၄ ဘဏ္ဍာနှစ်အထိ ဖုံးလွှမ်းသည်။ မြို့တော်ဝန်၏ သက်တမ်းနှင့်အညီ ပြန်လည်သုံးသပ်ပြီး လူ့အဖွဲ့အစည်းတွင် ကြီးမားသော ပြောင်းလဲမှုရှိပါက လိုအပ်သလို ပြန်လည်သုံးသပ်မည်ဟု ဆိုသည်။",
+          "where": "အကျဉ်းချုပ်ဗားရှင်း စီမံကိန်းအကျဉ်း၊ စီမံကိန်းကာလ"
+        },
+        {
+          "h": "မြို့အသစ်၏ အယူအဆနှင့် မြို့ပြရူပါရုံ ၃ ခု",
+          "body": "၈ နှစ်အကြာ စံပြပုံစံကို “Komaki၊ အမြဲ ‘ကျွန်ုပ်တို့မြို့’” ဟု ဖော်ပြထားသည်။ စီမံကိန်း၏ ဖွဲ့စည်းပုံတွင် “ကလေးများ၏ အိပ်မက်နှင့် စိန်ခေါ်မှု အမှတ် ၁ မြို့”၊ “ကျန်းမာရေးနှင့် အပြန်အလှန်ပံ့ပိုးမှု လည်ပတ်မြို့”၊ “ဆွဲဆောင်မှုနှင့် စွမ်းအင်ဖန်တီးမြို့” ဟူသော မြို့ပြရူပါရုံ ၃ ခု ထည့်ထားသည်။",
+          "where": "အကျဉ်းချုပ်ဗားရှင်း စီမံကိန်း၏ ဖွဲ့စည်းပုံ"
+        },
+        {
+          "h": "မူဝါဒအားလုံးတွင် ဘုံဖြစ်သည့် ရှုထောင့် ၄ ခု",
+          "body": "၎င်းတို့မှာ ကောင်းစားချမ်းသာမှု (well-being) မြှင့်တင်ခြင်း၊ အနာဂတ်သို့ ဆက်လက်ပေးအပ်သည့် ရေရှည်တည်တံ့မှု၊ ချိတ်ဆက်မှုနှင့် အတူတကွဖန်တီးမှု၊ အသွင်ကူးပြောင်းမှု စိန်ခေါ်ခြင်းတို့ဖြစ်သည်။ မူဝါဒများကို စဉ်းစားရာ၊ အကောင်အထည်ဖော်ရာ၊ ပြန်လည်သုံးသပ်ရာတွင် ဤ ၄ ခုကို အမြဲသတိထားမည်ဟု ဆိုသည်။",
+          "where": "အကျဉ်းချုပ်ဗားရှင်း စီမံကိန်းကို တွန်းအားပေးရာတွင် ဘုံရှုထောင့် ၄ ခု"
+        },
+        {
+          "h": "တိုင် ၉ ခုနှင့် နယ်ပယ် ၂၉ ခုအဖြစ် ပြန်စုစည်းခြင်း",
+          "body": "“Komaki မြို့ စီမံခန့်ခွဲမှု” ကို ပထမတိုင်အဖြစ် ထားပြီး ကလေးများ၊ ပညာရေးနှင့် ယဉ်ကျေးမှု၊ ဝင်ငွေရှာနိုင်စွမ်း၊ မြို့ပြတည်ဆောက်မှုနှင့် သယ်ယူပို့ဆောင်ရေး၊ နေထိုင်မှုနှင့် အိမ်ရာ၊ ကျန်းမာရေးနှင့် လူမှုဖူလုံရေး၊ လုံခြုံမှုနှင့် စိတ်ချရမှု၊ ပတ်ဝန်းကျင်နှင့် အတူယှဉ်တွဲနေထိုင်မှု ဟူ၍ ဆက်လာသည်။ ဒေသဖွံ့ဖြိုးရေး အထွေထွေဗျူဟာနှင့် DX လမ်းကြောင်းပြ စီမံကိန်းကိုလည်း ဤစီမံကိန်းက တပါတည်း လုပ်ဆောင်မည်ဟု ဆိုသည်။",
+          "where": "အကျဉ်းချုပ်ဗားရှင်း မူဝါဒတိုင် ၉ ခု၊ နယ်ပယ် ၂၉ ခု"
+        },
+        {
+          "h": "Shinooka ကျောင်းပြန်လည်ဖွဲ့စည်းမှုနှင့် ကျောင်းအဆောက်အအုံ၊ မြေဟောင်း အသုံးပြုမှု",
+          "body": "Habashita၊ Shinooka နှင့် Kitazato ဒေသ ၃ ခုတွင် ပညာရေးပတ်ဝန်းကျင်ကို စီမံကိန်းချ၍ ပြင်ဆင်ရန် လိုအပ်သည်ဟု ဆိုသည်။ Shinooka ဒေသ ပြန်လည်ဖွဲ့စည်းပြီးနောက် မသုံးတော့သည့် ကျောင်းအဆောက်အအုံကို အသုံးပြု၍ ပညာရေးထောက်ပံ့ရေး ဗဟိုဌာနတစ်ခု ထားရှိရန် စီစဉ်ထားပြီး မြေဟောင်းကို ဒေသလိုအပ်ချက်အရ အသုံးပြုမှုကို စဉ်းစားမည်ဟု ဆိုသည်။",
+          "where": "အခန်း ၂ ၆ ကျောင်းပညာရေးနှင့် ပညာရေးပတ်ဝန်းကျင်၊ ၁၃ မြို့ပြဒေသ တည်ဆောက်ရေး"
+        },
+        {
+          "h": "အရှေ့ပိုင်းဒေသ လူငယ်မျိုးဆက် ရွှေ့ပြောင်းထွက်ခွာမှုကို တုံ့ပြန်ခြင်း",
+          "body": "အရှေ့ပိုင်းဒေသတွင် အသက်အုပ်စုတိုင်း၌ ထွက်ခွာသူက ဝင်လာသူထက် များပြီး အထူးသဖြင့် အသက် ၂၀ ကျော်နှင့် ၃၀ ကျော် အစပိုင်းတွင် သိသာသည်ဟု ရေးထားသည်။ မြို့တည်ဆောက်ရေး လှုပ်ရှားမှုများ၏ သတင်းထုတ်ပြန်ခြင်းနှင့် ကိုယ်ပိုင်အားဖြင့် ဆက်လက်ဖြစ်သော လှုပ်ရှားမှုများကို ထောက်ပံ့ခြင်းတို့ကို မူဝါဒအဖြစ် သတ်မှတ်ထားသည်။",
+          "where": "အခန်း ၂ ၁၃ မြို့ပြဒေသ တည်ဆောက်ရေး အဓိကပြဿနာ၊ မူဝါဒ ③"
+        },
+        {
+          "h": "ကိန်းဂဏန်းဖြင့် တိုးတက်မှု စစ်ဆေးခြင်း",
+          "body": "နယ်ပယ်တစ်ခုချင်းစီတွင် ကိုယ်စားပြုညွှန်းကိန်းနှင့် ပစ်မှတ်တန်ဖိုး ထားပြီး ပစ်မှတ်နှင့်ကွာဟချက်နှင့် အကြောင်းရင်းကို ခွဲခြမ်းစိတ်ဖြာ၍ ပြန်လည်သုံးသပ်မည်ဟု ဆိုသည်။ တိကျသော စီမံကိန်းများကို နှစ်စဉ် အကောင်အထည်ဖော်ရေးစီမံကိန်းတွင် ထည့်သွင်းမည်ဟု ဆိုသည်။",
+          "where": "အကျဉ်းချုပ်ဗားရှင်း စီမံကိန်းကို တွန်းအားပေးခြင်း"
+        }
+      ],
+      "rel": {
+        "east": {
+          "facts": [
+            {
+              "text": "မြို့အတွင်း ဒေသအလိုက် ကြည့်လျှင် Shinooka ဒေသတွင် လူဦးရေ ကျဆင်းနေပြီး ကလေးနည်းလာကာ သက်ကြီးရွယ်အိုများလာသည့် လမ်းကြောင်း ဖြစ်နေသည်ဟု ဆိုသည်။ နောက်ခံအဖြစ် Tokadai New Town တွင် နေထိုင်မှုစတင်ပြီး ၄၅ နှစ်ခန့် ကြာပြီဖြစ်ကာ တစ်ချိန်တည်းတွင် ဝင်ရောက်နေထိုင်သည့် မျိုးဆက်များ အသက်ကြီးလာသည်ကို ဖော်ပြထားသည်။",
+              "where": "အခန်း ၁ Komaki မြို့၏ လက်ရှိအခြေအနေ ⑤ ဒေသအလိုက် လူဦးရေ"
+            },
+            {
+              "text": "အရှေ့ပိုင်းဒေသတွင် အသက်အုပ်စုတိုင်း၌ ထွက်ခွာသူ များပြီး အထူးသဖြင့် အသက် ၂၀ ကျော်နှင့် ၃၀ ကျော် အစပိုင်းတွင် သိသာသည်ဟု ဆိုကာ လူငယ်မျိုးဆက်က “ဆက်နေချင်သည်”၊ “နေကြည့်ချင်သည်” ဟု ထင်မြင်သည့် ဒေသကို ရည်မှန်းသည်ဟု ဆိုသည်။",
+              "where": "အခန်း ၂ ၁၃ မြို့ပြဒေသ တည်ဆောက်ရေး အဓိကပြဿနာ"
+            },
+            {
+              "text": "မူဝါဒအဖြစ် အရှေ့ပိုင်းဒေသ၏ မြို့တည်ဆောက်ရေး လှုပ်ရှားမှုများကို သတင်းထုတ်ပြန်ခြင်းနှင့် ထောက်ပံ့ခြင်းကို ဖော်ပြထားသည်။ ညွှန်းကိန်းအဖြစ် “အရှေ့ပိုင်းဒေသတွင် ဆက်နေချင်သော သို့မဟုတ် နေချင်သော အသက် ၂၀ နှင့် ၃၀ ကျော် ဒေသခံများ၏ အချိုး” ကို ထားပြီး တန်ဖိုးကို ၂၀၂၇ ဘဏ္ဍာနှစ်တွင် သတ်မှတ်မည်ဟု ဆိုသည်။",
+              "where": "အခန်း ၂ ၁၃ မြို့ပြဒေသ တည်ဆောက်ရေး မူဝါဒ ③၊ ညွှန်းကိန်းစာရင်း"
+            },
+            {
+              "text": "အရှေ့ပိုင်းဒေသတွင် နေမကောင်းသော ကလေးများကို ထိန်းသိမ်းနိုင်သည့် အဆောက်အအုံ မရှိခြင်းကို ပြဿနာအဖြစ် သတ်မှတ်ပြီး အရှေ့ပိုင်းတွင် ထိုဌာန ဖွဲ့စည်းရန် စဉ်းစားကာ တွန်းအားပေးမည်ဟု ဆိုသည်။",
+              "where": "အခန်း ၂ ၅ မူကြို ပညာရေးနှင့် ကလေးထိန်းသိမ်းမှု အဓိကပြဿနာ၊ မူဝါဒ ①"
+            }
+          ],
+          "view": [
+            "အရှေ့ပိုင်း လူငယ်မျိုးဆက် ထွက်ခွာမှုသည် Shinooka ဒေသတွင် ကလေးအရေအတွက် လျော့ကျသွားသည့် နောက်ခံနှင့် တူညီသော လမ်းကြောင်းဖြစ်သည်ဟု ဖတ်ရှုနိုင်သည်။ အရှေ့တွင် ဆက်နေချင်သည့် လူငယ်အချိုး၏ ပစ်မှတ်တန်ဖိုးကို ၂၀၂၇ ဘဏ္ဍာနှစ်တွင် သတ်မှတ်မည်ဖြစ်သဖြင့် ထိုကိန်းဂဏန်း မည်သို့ထားမည်ကို ဆွေးနွေးစရာ ဖြစ်နိုင်သည်။",
+            "အရှေ့တွင် နေမကောင်းသော ကလေးထိန်းသိမ်းမှု ဌာန ဖြစ်လာမလား ဆိုသည်မှာ ကလေးရှိသော မိသားစုများ ထိုနေရာတွင် နေထိုင်မည်လားဟု စဉ်းစားရာတွင် ထည့်သွင်းစဉ်းစားစရာ တစ်ခု ဖြစ်နိုင်သည်ဟု ဖတ်ရှုနိုင်သည်။"
+          ]
+        },
+        "edu": {
+          "facts": [
+            {
+              "text": "ကလေးအရေအတွက် လျော့ကျလာသည့်အတွက် “Komaki မြို့ ကျောင်းအသစ်တည်ဆောက်ရေး မြှင့်တင်မှုစီမံကိန်း” တွင် ကျောင်းပြန်လည်ဖွဲ့စည်းမှုကို အမြန်စတင်ရန် လိုအပ်သည်ဟု ဆိုခဲ့သည့် Habashita၊ Shinooka၊ Kitazato ဒေသ ၃ ခုတွင် ပညာရေးပတ်ဝန်းကျင်ကို စီမံကိန်းချ၍ ပြင်ဆင်ရန် လိုအပ်သည်ဟု ဆိုသည်။",
+              "where": "အခန်း ၂ ၆ ကျောင်းပညာရေးနှင့် ပညာရေးပတ်ဝန်းကျင် အဓိကပြဿနာ"
+            },
+            {
+              "text": "Shinooka ဒေသ ကျောင်းပြန်လည်ဖွဲ့စည်းပြီးနောက် မသုံးတော့သည့် ကျောင်းအဆောက်အအုံကို အသုံးပြု၍ ပညာရေးထောက်ပံ့ရေး ဗဟိုဌာနတစ်ခု ထားရှိရန် စီစဉ်မည်ဟု ဆိုသည်။",
+              "where": "အခန်း ၂ ၆ ကျောင်းပညာရေးနှင့် ပညာရေးပတ်ဝန်းကျင် မူဝါဒ ②"
+            },
+            {
+              "text": "Shinooka ဒေသ ကျောင်းပြန်လည်ဖွဲ့စည်းမှုကြောင့် ကျန်ရစ်မည့် ကျောင်းမြေများကို ဒေသလိုအပ်ချက်အရ အသုံးပြုမှု စဉ်းစားမှု ဆက်လက်လုပ်ဆောင်မည်ဟု ဆိုသည်။",
+              "where": "အခန်း ၂ ၁၃ မြို့ပြဒေသ တည်ဆောက်ရေး မူဝါဒ ①"
+            },
+            {
+              "text": "မူလတန်းကျောင်းဒေသအလိုက် ဒေသကောင်စီများနှင့်ပတ်သက်၍ ကျောင်းပြန်လည်ဖွဲ့စည်းမှုနှင့်အတူ ကောင်စီများကို ပြန်လည်ဖွဲ့စည်းရာတွင်လည်း ထောက်ပံ့ရန် လိုအပ်သည်ဟု ဆိုသည်။",
+              "where": "အခန်း ၂ ၃ ပူးပေါင်းဆောင်ရွက်မှု အဓိကပြဿနာ"
+            }
+          ],
+          "view": [
+            "အဆောက်အအုံ အသုံးပြုမှု (ပညာရေးထောက်ပံ့ရေးဌာန) နှင့် မြေဟောင်း အသုံးပြုမှုကို နယ်ပယ်အသီးသီးတွင် ရေးထားပြီး မည်သည့်ကျောင်းက မည်သည့်ဘက်နှင့် သက်ဆိုင်သည်ကို စာသားမှ မသိနိုင်ပါ။ ဒေသလိုအပ်ချက်ကို မည်သို့ နားထောင်မည်ဆိုသည်မှာ ဆွေးနွေးစရာ ဖြစ်နိုင်သည်။",
+            "ပညာရေးအရည်အသွေးအနေဖြင့် သင်ယူမှု ပြည့်စုံစေရေးနှင့် ကျောင်းမတက်သည့် ကလေးများကို ထောက်ပံ့ခြင်းစသည်တို့ကို မြို့တစ်ခုလုံးအတွက် မူဝါဒအဖြစ် စာရင်းပြုထားပြီး ပြန်လည်ဖွဲ့စည်းပြီးနောက် အရှေ့ပိုင်းကျောင်းများတွင် မည်သို့ အသုံးချမည်ကို စောင့်ကြည့်ရန် လိုသည်ဟု ဖတ်ရှုနိုင်သည်။"
+          ]
+        },
+        "kids": {
+          "facts": [
+            {
+              "text": "Komaki မြို့၏ စုစုပေါင်း မွေးဖွားနှုန်းမှာ ၁.၃၉ ဖြစ်ပြီး တစ်နိုင်ငံလုံး၏ ၁.၃၃ ထက်များသော်လည်း Aichi ခရိုင်၏ ၁.၄၄ ထက် ၀.၀၅ ရာခိုင်နှုန်းမှတ် နိမ့်သည်ဟု ဆိုသည်။",
+              "where": "အခန်း ၁ Komaki မြို့၏ လက်ရှိအခြေအနေ ⑦ စုစုပေါင်း မွေးဖွားနှုန်း"
+            },
+            {
+              "text": "အသက် ၀ မှ ၁၄ နှစ် လူဦးရေသည် ဆက်လက်လျော့ကျနေပြီး ၂၀၂၆ တွင် ၁၆,၄၁၇ ဦး ဖြစ်လာသည်ဟု ဆိုသည်။",
+              "where": "အခန်း ၁ Komaki မြို့၏ လက်ရှိအခြေအနေ ④ အသက်အလိုက် လူဦးရေ"
+            },
+            {
+              "text": "အလုပ်ပြောင်းရွှေ့ခြင်း၊ အလုပ်ပြောင်းခြင်း၊ လက်ထပ်ခြင်း၊ ကလေးမွေးခြင်း အဆင့်ရောက်သည့် အသက် ၂၅ မှ ၃၄ နှစ်၏ ထွက်ခွာမှု အထူးများပြီး ဤအသက်အုပ်စုက နေရာရွေးချယ်ရာတွင် မြို့၌ နေချင်လာစေရန် အားပေးမှု အရေးကြီးသည်ဟု ဆိုသည်။",
+              "where": "အခန်း ၂ ၁၈ အိမ်ရာနှင့် အခြေချနေထိုင်မှု အဓိကပြဿနာ"
+            },
+            {
+              "text": "လက်ထပ်ထားသော သို့မဟုတ် ကလေးမွေးကာ ကြီးပြင်းစေနေသော လူငယ်မျိုးဆက်များကို အိမ်ဝယ်ယူခြင်း သို့မဟုတ် အသစ်ဆောက်ခြင်းဆိုင်ရာ ကုန်ကျစရိတ်၏ အစိတ်အပိုင်းကို ထောက်ပံ့မည်ဟု ဆိုသည်။",
+              "where": "အခန်း ၂ ၁၈ အိမ်ရာနှင့် အခြေချနေထိုင်မှု မူဝါဒ ③"
+            }
+          ],
+          "view": [
+            "အိမ်ဝယ်ယူမှု ထောက်ပံ့ခြင်းကို မြို့တစ်ခုလုံးအတွက် မူဝါဒအဖြစ် ရေးထားပြီး ကလေးအရေအတွက် အထူးလျော့ကျနေသည့် အရှေ့ပိုင်းဒေသအတွက် ထပ်တိုးထောက်ပံ့မှု ရှိ/မရှိ စာသားမှ မသိနိုင်ပါ။ အရှေ့သို့ လူငယ်မျိုးဆက် ဝင်ရောက်လာမှုနှင့် မည်သို့ ချိတ်ဆက်မည်ဆိုသည်မှာ ဆွေးနွေးစရာ ဖြစ်နိုင်သည်။",
+            "ကလေးမွေးကာ ကြီးပြင်းစေသည့် မျိုးဆက်၏ စီးပွားရေးဝန်ထုပ်ဝန်ပိုးကို လျှော့ပေါ့ပေးခြင်းကို မွေးဖွားနှုန်းကျဆင်းမှုကို တုံ့ပြန်ခြင်းအဖြစ်လည်း ထားရှိထားပြီး အရှေ့တွင် ကလေးများ တိုးပွားစေရန် လုပ်ဆောင်ချက်များ စဉ်းစားရာတွင် အထောက်အကူ ဖြစ်နိုင်သည်ဟု ဖတ်ရှုနိုင်သည်။"
+          ]
+        }
+      }
+    }
+  }
+}
