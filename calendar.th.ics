@@ -771,6 +771,22 @@ DESCRIPTION:วันที่เหล่านี้รวบรวม
 URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=th
 END:VEVENT
 BEGIN:VEVENT
+UID:council-12sy5in-2027-01-26@komaki-east-school-reorg.github.io
+DTSTAMP:20270126T000000Z
+DTSTART:20270126T040000Z
+DTEND:20270126T070000Z
+SUMMARY:大城小学校区地域協議会 シニアのためのスマホ
+ 使い方相談会 (สภาชุมชน)
+DESCRIPTION:วันที่เหล่านี้รวบรวม
+ โดยเว็บไซต์ของผู้อยู่อาศ
+ ัย ประกาศทางการโปรดดูจาก
+ เอกสารที่เมืองส่งมา\n1月26日 13
+ 時～16時
+LOCATION:大草会館
+URL:https://www.city.komaki.aichi.jp/admin/soshiki/kenkouikigai/sasaeai/3
+ /3_2/chiikikyougikaievent/52817.html
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-02-28-komaki-saihen@komaki-east-school-reorg.github.io
 DTSTAMP:20270228T000000Z
 DTSTART;VALUE=DATE:20270201
