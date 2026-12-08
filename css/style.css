@@ -3144,6 +3144,8 @@ main section[id], main h2.section-title[id], #area-map { scroll-margin-top: calc
   .rev-view { border-inline-start: 6px double CanvasText; }
   .nz-tree > li { border-inline-start: 2px solid CanvasText; }
   .nz-end--root { border: 3px solid CanvasText; } .nz-end--stop { border: 1px solid CanvasText; } .nz-end--unk { border: 2px dashed CanvasText; }
+  .nz-gap > div, .nz-test, .nz-ev-l, .nz-mk { border: 1px solid CanvasText; }
+  .nz-mk--part { border: 2px dashed CanvasText; }
   [aria-pressed="true"], [aria-current], .faq-q.open { outline: 2px solid Highlight; outline-offset: -2px; }
   .tts-reading { outline: 2px solid Highlight; }
   ::highlight(tts-sentence) { background: Highlight; color: HighlightText; }

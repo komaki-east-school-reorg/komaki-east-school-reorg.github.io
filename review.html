@@ -87,10 +87,12 @@
     .ask-flow li:last-child { background: var(--primary); color: var(--white); }
     .ask-flow li + li { position: relative; }
     .ask-list { list-style: none; margin: 0 0 1.6rem; padding: 0; counter-reset: ask; display: grid; gap: .8rem; }
-    .ask-list--cont { counter-reset: ask 28; }
-    .ask-list--pref { counter-reset: ask 40; }
-    .ask-list--nat { counter-reset: ask 47; }
+    .ask-list--cont { counter-reset: ask 24; }
+    .ask-list--pref { counter-reset: ask 32; }
+    .ask-list--nat { counter-reset: ask 39; }
     .ask-item { counter-increment: ask; position: relative; background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-sm); padding-block: .9rem .9rem; padding-inline: 3.6rem 1rem; }
+    .ask-item { scroll-margin-top: calc(var(--header-h, 70px) + 1rem); }
+    .ask-item:target { outline: 3px solid var(--accent); outline-offset: 3px; }
     .ask-item::before { content: "Q" counter(ask); position: absolute; inset-inline-start: .8rem; top: .85rem; min-width: 2.2rem; height: 2.2rem; border-radius: 999px; background: var(--accent); color: var(--primary-dark); font-weight: 800; font-size: .82rem; display: flex; align-items: center; justify-content: center; }
     .ask-q { margin: 0 0 .5rem; font-weight: 700; line-height: 1.7; }
     .ask-meta { margin: 0; display: flex; flex-wrap: wrap; gap: .4rem .9rem; align-items: center; font-size: .85rem; }
@@ -629,224 +631,184 @@
       <p class="ask-copy-hint" data-i18n="ask_copy_hint" hidden>聞きたい問いに印を付けると、宛先の部署ごとにまとめてコピーできます。</p>
       <h3 class="rev-subh" data-i18n="rev_o_h1">教育委員会へ</h3>
       <ol class="ask-list">
-        <li class="ask-item">
+        <li class="ask-item" id="ask-o1">
           <p class="ask-q" data-i18n="rev_o1">児童生徒数の将来推計は、出生数・転入転出・住宅供給をどう見込んで出したのですか？</p>
           <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">教育委員会事務局 教育総務課 学校再編推進係</span></span> <a class="ask-rel" href="analysis.html#rev-i1" data-i18n="rev_ask_rel">関連する検証 →</a></p>
         </li>
-        <li class="ask-item">
+        <li class="ask-item" id="ask-o2">
           <p class="ask-q" data-i18n="rev_o2">第2期再編に進むかどうかは、どんな基準で判断するのですか？小規模特認校など、別の道も検討していますか？</p>
           <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">教育委員会事務局 教育総務課 学校再編推進係</span></span> <a class="ask-rel" href="analysis.html#rev-i4" data-i18n="rev_ask_rel">関連する検証 →</a></p>
         </li>
-        <li class="ask-item">
+        <li class="ask-item" id="ask-o12">
           <p class="ask-q" data-i18n="rev_o12">「令和15年に各学年1学級」という見込みは、35人学級が完成することを織り込んだものですか？</p>
           <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">教育委員会事務局 教育総務課 学校再編推進係</span></span> <a class="ask-rel" href="analysis.html#rev-k4" data-i18n="rev_ask_rel">関連する検証 →</a></p>
         </li>
-        <li class="ask-item">
+        <li class="ask-item" id="ask-o16">
           <p class="ask-q" data-i18n="rev_o16">再編後の各校・各学年の学級数と、1学級の人数はどれくらいの見込みですか？</p>
           <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">教育委員会事務局 教育総務課 学校再編推進係</span></span> <a class="ask-rel" href="analysis.html#rev-k4" data-i18n="rev_ask_rel">関連する検証 →</a></p>
         </li>
-        <li class="ask-item">
+        <li class="ask-item" id="ask-o19">
           <p class="ask-q" data-i18n="rev_o19">再編による教育上の効果を、市は何で確かめるのですか？</p>
           <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">教育委員会事務局 教育総務課 学校再編推進係</span></span> <a class="ask-rel" href="analysis.html#rev-k1" data-i18n="rev_ask_rel">関連する検証 →</a></p>
         </li>
-        <li class="ask-item">
+        <li class="ask-item" id="ask-o3">
           <p class="ask-q" data-i18n="rev_o3">閉校となる8校の施設は、学校ごとにいつ、どう使う方針ですか？建物の傷みぐあいと改修にかかる費用はどれくらいですか？</p>
           <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">教育委員会事務局 教育総務課 学校再編推進係</span></span> <a class="ask-rel" href="analysis.html#rev-i6" data-i18n="rev_ask_rel">関連する検証 →</a></p>
         </li>
-        <li class="ask-item">
+        <li class="ask-item" id="ask-o13">
           <p class="ask-q" data-i18n="rev_o13">篠岡小・篠岡中の敷地の広さと校舎の状態はどうですか？別の用途に変えるには、どれくらいの費用がかかりますか？</p>
           <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">教育委員会事務局 教育総務課 学校再編推進係</span></span> <a class="ask-rel" href="analysis.html#rev-h3" data-i18n="rev_ask_rel">関連する検証 →</a></p>
         </li>
-        <li class="ask-item">
+        <li class="ask-item" id="ask-o5">
           <p class="ask-q" data-i18n="rev_o5">スクールバスの利用ガイドラインには何が書かれますか？子どもに任せる範囲はどこまでですか？</p>
           <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">教育委員会事務局 教育総務課 学校再編推進係</span></span> <a class="ask-rel" href="analysis.html#rev-k7" data-i18n="rev_ask_rel">関連する検証 →</a></p>
         </li>
-        <li class="ask-item">
+        <li class="ask-item" id="ask-o40">
           <p class="ask-q" data-i18n="rev_o40">スクールバスを使う子どもが休む日や、バスが運休する日の連絡は、どの仕組みで行いますか？いつから使えますか？</p>
           <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">教育委員会事務局 教育総務課 学校再編推進係</span></span> <a class="ask-rel" href="analysis.html#rev-k7" data-i18n="rev_ask_rel">関連する検証 →</a></p>
         </li>
-        <li class="ask-item">
+        <li class="ask-item" id="ask-o24">
           <p class="ask-q" data-i18n="rev_o24">通う学校と住む地域の避難所が別になることについて、どんな防災教育をしますか？スクールバスに乗っているときの災害には、どう備えますか？</p>
           <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">教育委員会事務局 教育総務課 学校再編推進係</span></span> <a class="ask-rel" href="analysis.html#rev-k7" data-i18n="rev_ask_rel">関連する検証 →</a></p>
         </li>
-        <li class="ask-item">
+        <li class="ask-item" id="ask-o17">
           <p class="ask-q" data-i18n="rev_o17">令和9年度の教職員の配置で、先生の上乗せ（加配）はありますか？</p>
           <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">教育委員会事務局 学校教育課 学校教育係</span></span> <a class="ask-rel" href="analysis.html#rev-k6" data-i18n="rev_ask_rel">関連する検証 →</a></p>
         </li>
-        <li class="ask-item">
+        <li class="ask-item" id="ask-o18">
           <p class="ask-q" data-i18n="rev_o18">地区の子どもの学力は、いまどうなっていますか？再編後の学力・人間力の目標は何ですか？</p>
           <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">教育委員会事務局 学校教育課 学校教育係</span></span> <a class="ask-rel" href="analysis.html#rev-k2" data-i18n="rev_ask_rel">関連する検証 →</a></p>
         </li>
-        <li class="ask-item">
+        <li class="ask-item" id="ask-o20">
           <p class="ask-q" data-i18n="rev_o20">学校再編準備調査研究委員会では、どんな教育目標・教育課程（探究、委員会・行事の組み方、端末の使い方を含む）が決まりましたか？学校運営協議会では何を話し合いますか？</p>
           <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">教育委員会事務局 学校教育課 学校教育係</span></span> <a class="ask-rel" href="analysis.html#rev-k6" data-i18n="rev_ask_rel">関連する検証 →</a></p>
         </li>
-        <li class="ask-item">
+        <li class="ask-item" id="ask-o21">
           <p class="ask-q" data-i18n="rev_o21">再編後の中学校では、どの教科に専門の先生がいますか？</p>
           <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">教育委員会事務局 学校教育課 学校教育係</span></span> <a class="ask-rel" href="analysis.html#rev-m-v1" data-i18n="rev_ask_rel">関連する検証 →</a></p>
         </li>
-        <li class="ask-item">
+        <li class="ask-item" id="ask-o22">
           <p class="ask-q" data-i18n="rev_o22">再編後の各校の養護教諭は何人で、保健室はどんな体制になりますか？</p>
           <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">教育委員会事務局 学校教育課 学校教育係</span></span> <a class="ask-rel" href="analysis.html#rev-k7" data-i18n="rev_ask_rel">関連する検証 →</a></p>
         </li>
-        <li class="ask-item">
+        <li class="ask-item" id="ask-o23">
           <p class="ask-q" data-i18n="rev_o23">医療的ケアが必要な子どもの受け入れとバス通学は、どうなりますか？</p>
           <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">教育委員会事務局 学校教育課 学校教育係</span></span> <a class="ask-rel" href="analysis.html#rev-k7" data-i18n="rev_ask_rel">関連する検証 →</a></p>
         </li>
-        <li class="ask-item">
+        <li class="ask-item" id="ask-o14">
           <p class="ask-q" data-i18n="rev_o14">篠岡地区の中学生は、どの高校へ進んでいますか？高校のあり方（中学校と高校の連携を含む）について、市は県と協議していますか？</p>
           <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">教育委員会事務局 学校教育課 学校教育係</span></span> <a class="ask-rel" href="analysis.html#rev-h1" data-i18n="rev_ask_rel">関連する検証 →</a></p>
         </li>
-        <li class="ask-item">
+        <li class="ask-item" id="ask-o28">
           <p class="ask-q" data-i18n="rev_o28">再編後のPTA（保護者の会）は、もとの学校ごとの会からどうまとめていくのですか？</p>
           <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">教育委員会事務局 教育総務課 学校再編推進係</span></span> <a class="ask-rel" href="analysis.html#rev-k5" data-i18n="rev_ask_rel">関連する検証 →</a></p>
         </li>
-        <li class="ask-item">
+        <li class="ask-item" id="ask-o25">
           <p class="ask-q" data-i18n="rev_o25">各校の校歌・応援歌の作詞者・作曲者と権利の状態はどうなっていますか？録音は残っていますか？閉校後の校旗や記録はどこに保管しますか？</p>
           <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">教育委員会事務局 教育総務課 学校再編推進係</span></span> <a class="ask-rel" href="analysis.html#rev-l-f4" data-i18n="rev_ask_rel">関連する検証 →</a></p>
         </li>
-        <li class="ask-item">
+        <li class="ask-item" id="ask-o26">
           <p class="ask-q" data-i18n="rev_o26">学校再編準備調査研究委員会で、これまでの学校の歌や行事、和太鼓部などの活動の扱いは話し合われていますか？</p>
           <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">教育委員会事務局 教育総務課 学校再編推進係</span></span> <a class="ask-rel" href="analysis.html#rev-l-f5" data-i18n="rev_ask_rel">関連する検証 →</a></p>
         </li>
-        <li class="ask-item">
-          <p class="ask-q" data-i18n="rev_o47">桃花台ニュータウンの「桃花台」という名前は、だれが、どんな経緯で決めましたか？ 命名の記録は残っていますか？</p>
-          <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">教育委員会事務局 文化財課 文化財係</span></span> <a class="ask-rel" href="analysis.html#rev-l-name" data-i18n="rev_ask_rel">関連する検証 →</a></p>
-        </li>
-        <li class="ask-item">
-          <p class="ask-q" data-i18n="rev_o48">林・池之内・上末・下末は、中世にどの荘園に属していましたか？ 味岡荘の範囲を示す史料はありますか？</p>
-          <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">教育委員会事務局 文化財課 文化財係</span></span> <a class="ask-rel" href="shinooka.html#estates" data-i18n="rev_ask_rel">関連する検証 →</a></p>
-        </li>
-        <li class="ask-item">
-          <p class="ask-q" data-i18n="rev_o49">大草と野口の棒の手は、いつ、どこから伝わりましたか？ 中世の篠木荘との関係を示す資料はありますか？</p>
-          <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">教育委員会事務局 文化財課 文化財係</span></span> <a class="ask-rel" href="analysis.html#rev-l-f6" data-i18n="rev_ask_rel">関連する検証 →</a></p>
-        </li>
-        <li class="ask-item">
-          <p class="ask-q" data-i18n="rev_o50">「しのおか学園」の根拠とされた「歴史的な背景」とは、具体的に何を指しますか？ 名前を決めるときに、篠岡村の成り立ちは検討されましたか？</p>
-          <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">教育委員会事務局 教育総務課 学校再編推進係</span></span> <a class="ask-rel" href="shinooka.html#gakuen" data-i18n="rev_ask_rel">関連する検証 →</a></p>
-        </li>
-        <li class="ask-item">
-          <p class="ask-q" data-i18n="rev_o51">明治6年（1873年）の「篠岡学校」の名前は、だれが、どんな理由で付けましたか？ それより前に「篠岡」という呼び名の記録はありますか？</p>
-          <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">教育委員会事務局 文化財課 文化財係</span></span> <a class="ask-rel" href="shinooka.html#before-village" data-i18n="rev_ask_rel">関連する検証 →</a></p>
-        </li>
-        <li class="ask-item">
-          <p class="ask-q" data-i18n="rev_o56">高根遺跡が何の跡なのか、その後の調査や研究でわかったことはありますか？</p>
-          <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">教育委員会事務局 文化財課 文化財係</span></span> <a class="ask-rel" href="history.html#hy-takane" data-i18n="rev_ask_rel">関連する検証 →</a></p>
-        </li>
-        <li class="ask-item">
-          <p class="ask-q" data-i18n="rev_o52">「新篠岡音頭」は、いつ、どんなきっかけで作られましたか？ いまも地域の盆踊りなどで踊られていますか？</p>
-          <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">教育委員会事務局 文化財課 文化財係</span></span> <a class="ask-rel" href="shinooka.html#ondo" data-i18n="rev_ask_rel">関連する検証 →</a></p>
-        </li>
-        <li class="ask-item">
+        <li class="ask-item" id="ask-o53">
           <p class="ask-q" data-i18n="rev_o53">意見募集や説明会の前に、意見で変えられる範囲と変えられない範囲を示す考えはありますか？</p>
           <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">教育委員会事務局 教育総務課 学校再編推進係</span></span> <a class="ask-rel" href="naze.html#why-process" data-i18n="rev_ask_rel">関連する検証 →</a></p>
         </li>
-        <li class="ask-item">
+        <li class="ask-item" id="ask-o54">
           <p class="ask-q" data-i18n="rev_o54">第1期の結果（学び・子どもの様子・地域の変化）を、第2期を判断する前に住民へ報告する予定はありますか？</p>
           <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">教育委員会事務局 教育総務課 学校再編推進係</span></span> <a class="ask-rel" href="naze.html#why-phase2" data-i18n="rev_ask_rel">関連する検証 →</a></p>
         </li>
-        <li class="ask-item">
+        <li class="ask-item" id="ask-o55">
           <p class="ask-q" data-i18n="rev_o55">再編する場合としない場合の費用（建て替え・改修・バス・通学路など）を、並べて比べた資料はありますか？</p>
           <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">教育委員会事務局 教育総務課 学校再編推進係</span></span> <a class="ask-rel" href="naze.html#why-design" data-i18n="rev_ask_rel">関連する検証 →</a></p>
+        </li>
+        <li class="ask-item" id="ask-o57">
+          <p class="ask-q" data-i18n="rev_o57">「一定の学校規模があれば学び合いが進む」という考え方を、第1期の新しい学校で、どんな項目で確かめますか？</p>
+          <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">教育委員会事務局 学校教育課 学校教育係</span></span> <a class="ask-rel" href="naze.html#why-purpose" data-i18n="rev_ask_rel">関連する検証 →</a></p>
         </li>
       </ol>
       <h3 class="rev-subh" data-i18n="rev_o_h2">市長部局へ</h3>
       <ol class="ask-list ask-list--cont">
-        <li class="ask-item">
+        <li class="ask-item" id="ask-o6">
           <p class="ask-q" data-i18n="rev_o6">学校再編の検討に、市長部局はどう関わっていますか？</p>
           <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">市長公室 秘書政策課</span></span> <a class="ask-rel" href="analysis.html#rev-r1" data-i18n="rev_ask_rel">関連する検証 →</a></p>
         </li>
-        <li class="ask-item">
+        <li class="ask-item" id="ask-o4">
           <p class="ask-q" data-i18n="rev_o4">篠岡地区の空き家の数、住宅の供給、年齢別の人口はどう移り変わっていますか？通勤の流れや公共交通の使われ方はどうですか？</p>
           <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">都市政策部 都市計画課 居住推進係</span></span> <a class="ask-rel" href="analysis.html#rev-e3" data-i18n="rev_ask_rel">関連する検証 →</a></p>
         </li>
-        <li class="ask-item">
+        <li class="ask-item" id="ask-o8">
           <p class="ask-q" data-i18n="rev_o8">定住促進の補助金・奨励金は、東部地域でどれだけ使われましたか？</p>
           <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">都市政策部 都市計画課 居住推進係</span></span> <a class="ask-rel" href="analysis.html#rev-e2" data-i18n="rev_ask_rel">関連する検証 →</a></p>
         </li>
-        <li class="ask-item">
+        <li class="ask-item" id="ask-o11">
           <p class="ask-q" data-i18n="rev_o11">東部地域の住宅地の再生について、市は県と協議していますか？</p>
           <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">都市政策部 都市計画課 都市計画係</span></span> <a class="ask-rel" href="analysis.html#rev-n3" data-i18n="rev_ask_rel">関連する検証 →</a></p>
         </li>
-        <li class="ask-item">
+        <li class="ask-item" id="ask-o41">
           <p class="ask-q" data-i18n="rev_o41">県営住宅の空き住戸の活用は、どの団地で、いつから、何戸を対象に進めますか？若い世帯の住まいとして貸す道も検討しますか？</p>
           <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">都市政策部 東部まちづくり推進室</span></span> <a class="ask-rel" href="analysis.html#rev-e7" data-i18n="rev_ask_rel">関連する検証 →</a></p>
         </li>
-        <li class="ask-item">
-          <p class="ask-q" data-i18n="rev_o42">桃花台で店を開く人に求める運用のルール（駐車場、周りへの配慮、住民への説明）は、いつ、どのような形で示されますか？</p>
-          <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">都市政策部 都市計画課 都市計画係</span></span> <a class="ask-rel" href="analysis.html#rev-e7" data-i18n="rev_ask_rel">関連する検証 →</a></p>
-        </li>
-        <li class="ask-item">
+        <li class="ask-item" id="ask-o43">
           <p class="ask-q" data-i18n="rev_o43">東部振興構想の指標に、子どもの数（年少人口や児童数）を加える考えはありますか？</p>
           <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">都市政策部 東部まちづくり推進室</span></span> <a class="ask-rel" href="analysis.html#rev-p8" data-i18n="rev_ask_rel">関連する検証 →</a></p>
         </li>
-        <li class="ask-item">
+        <li class="ask-item" id="ask-o10">
           <p class="ask-q" data-i18n="rev_o10">企業立地の支援制度に、工場・物流以外の業種を対象とする枠はありますか？</p>
           <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">地域活性化営業部 企業立地・次世代産業推進課</span></span> <a class="ask-rel" href="analysis.html#rev-q4" data-i18n="rev_ask_rel">関連する検証 →</a></p>
         </li>
-        <li class="ask-item">
-          <p class="ask-q" data-i18n="rev_o15">誉高校が名古屋市へ移ったあと、小牧市内の校舎がどうなるかを、市は把握していますか？</p>
-          <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">市長公室 秘書政策課</span></span> <a class="ask-rel" href="analysis.html#rev-h2" data-i18n="rev_ask_rel">関連する検証 →</a></p>
-        </li>
-        <li class="ask-item">
-          <p class="ask-q" data-i18n="rev_o44">ファーム拠点が決まった場合、いま総合運動場を使っている住民やチームの活動場所は、どこにどう確保しますか？</p>
-          <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">市長公室 秘書政策課 市政戦略係</span></span> <a class="ask-rel" href="analysis.html#rev-l-f14" data-i18n="rev_ask_rel">関連する検証 →</a></p>
-        </li>
-        <li class="ask-item">
+        <li class="ask-item" id="ask-o45">
           <p class="ask-q" data-i18n="rev_o45">陶小学校の跡地をファーム拠点に使う場合、体育館とグラウンドを地域スポーツと防災の拠点として残すという説明との関係は、どうなりますか？</p>
-          <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">市長公室 秘書政策課 市政戦略係</span></span> <a class="ask-rel" href="analysis.html#rev-l-f14" data-i18n="rev_ask_rel">関連する検証 →</a></p>
-        </li>
-        <li class="ask-item">
-          <p class="ask-q" data-i18n="rev_o46">ファーム誘致が実現した場合の市の費用負担と交通対策の見通しは、いつ示されますか？選ばれなかった場合、陶小学校の跡地はどうしますか？</p>
           <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">市長公室 秘書政策課 市政戦略係</span></span> <a class="ask-rel" href="analysis.html#rev-l-f14" data-i18n="rev_ask_rel">関連する検証 →</a></p>
         </li>
       </ol>
       <h3 class="rev-subh" data-i18n="rev_o_h3">愛知県へ</h3>
       <ol class="ask-list ask-list--pref">
-        <li class="ask-item">
+        <li class="ask-item" id="ask-o29">
           <p class="ask-q" data-i18n="rev_o29">学校を統合したとき、先生の上乗せ（加配）は、どんな基準で配りますか？</p>
           <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">教育委員会事務局 管理部 財務施設課</span></span> <a class="ask-rel" href="analysis.html#rev-k6" data-i18n="rev_ask_rel">関連する検証 →</a></p>
         </li>
-        <li class="ask-item">
+        <li class="ask-item" id="ask-o30">
           <p class="ask-q" data-i18n="rev_o30">1学級の人数の上限を、県としてさらに下げる予定はありますか？</p>
           <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">教育委員会事務局 管理部 財務施設課</span></span> <a class="ask-rel" href="analysis.html#rev-n4" data-i18n="rev_ask_rel">関連する検証 →</a></p>
         </li>
-        <li class="ask-item">
+        <li class="ask-item" id="ask-o31">
           <p class="ask-q" data-i18n="rev_o31">県立高校の再編の中で、東部地域から通える高校の配置をどう考えていますか？中学校と高校の連携を市から相談されたら、どんな協議の場がありますか？</p>
           <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">教育委員会事務局 管理部 財務施設課</span></span> <a class="ask-rel" href="analysis.html#rev-h5" data-i18n="rev_ask_rel">関連する検証 →</a></p>
         </li>
-        <li class="ask-item">
+        <li class="ask-item" id="ask-o32">
           <p class="ask-q" data-i18n="rev_o32">スクールバスで通う子どもの安全について、県としての指針や、市町村への助言はありますか？</p>
           <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">教育委員会事務局 保健体育課 安全グループ</span></span> <a class="ask-rel" href="analysis.html#rev-k7" data-i18n="rev_ask_rel">関連する検証 →</a></p>
         </li>
-        <li class="ask-item">
+        <li class="ask-item" id="ask-o33">
           <p class="ask-q" data-i18n="rev_o33">東部地域の市街化区域と市街化調整区域の線引きを、見直す予定はありますか？</p>
           <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">都市・交通局 都市基盤部 都市計画課 土地利用計画グループ</span></span> <a class="ask-rel" href="analysis.html#rev-r2" data-i18n="rev_ask_rel">関連する検証 →</a></p>
         </li>
-        <li class="ask-item">
+        <li class="ask-item" id="ask-o34">
           <p class="ask-q" data-i18n="rev_o34">桃花台線が廃線になったあと、東部地域の公共交通について、県はどんな対策をとっていますか？</p>
           <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">都市・交通局 都市基盤部 交通対策課</span></span> <a class="ask-rel" href="analysis.html#rev-n3" data-i18n="rev_ask_rel">関連する検証 →</a></p>
         </li>
-        <li class="ask-item">
+        <li class="ask-item" id="ask-o35">
           <p class="ask-q" data-i18n="rev_o35">工場・物流以外の業種（IT・デザイン・文化など）の立地を後押しする、県の制度はありますか？</p>
           <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">経済産業局 産業部 産業立地通商課 立地推進グループ</span></span> <a class="ask-rel" href="analysis.html#rev-q4" data-i18n="rev_ask_rel">関連する検証 →</a></p>
         </li>
       </ol>
       <h3 class="rev-subh" data-i18n="rev_o_h4">国（文部科学省）へ</h3>
       <ol class="ask-list ask-list--nat">
-        <li class="ask-item">
+        <li class="ask-item" id="ask-o36">
           <p class="ask-q" data-i18n="rev_o36">2026年8月に改訂した手引の「広域化・総合化・現代化」は、すでに統合を決めた地区にどう当てはめるのですか？</p>
           <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">初等中等教育局 初等中等教育企画課 教育制度改革室</span></span> <a class="ask-rel" href="analysis.html#rev-n4" data-i18n="rev_ask_rel">関連する検証 →</a></p>
         </li>
-        <li class="ask-item">
+        <li class="ask-item" id="ask-o37">
           <p class="ask-q" data-i18n="rev_o37">統合で通学が長くなる子どもの負担について、国は調べた結果を持っていますか？</p>
           <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">初等中等教育局 初等中等教育企画課 教育制度改革室</span></span> <a class="ask-rel" href="analysis.html#rev-k7" data-i18n="rev_ask_rel">関連する検証 →</a></p>
         </li>
-        <li class="ask-item">
+        <li class="ask-item" id="ask-o38">
           <p class="ask-q" data-i18n="rev_o38">市町村立の中学校と県立高校が連携型の中高一貫教育を始めるとき、国の支援はありますか？</p>
           <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">初等中等教育局 高等学校振興課</span></span> <a class="ask-rel" href="analysis.html#rev-h4" data-i18n="rev_ask_rel">関連する検証 →</a></p>
         </li>
-        <li class="ask-item">
+        <li class="ask-item" id="ask-o39">
           <p class="ask-q" data-i18n="rev_o39">廃校施設を活用するための国の補助や手続きは、これから閉校する学校にも使えますか？</p>
           <p class="ask-meta"><span class="ask-to"><span class="ask-to-l" data-i18n="rev_ask_to">宛先</span><span class="ask-to-d" lang="ja">大臣官房文教施設企画・防災部 施設助成課 振興地域係</span></span> <a class="ask-rel" href="analysis.html#rev-i6" data-i18n="rev_ask_rel">関連する検証 →</a></p>
         </li>
@@ -908,7 +870,7 @@
         </div>
       </div>
       <p class="rev-guide-end"><a href="naze.html" data-i18n="rev_deep_naze">③ なぜなぜ分析：計画の問題点から真因と解決策を探る</a></p>
-      <p class="rev-guide-end"><span data-i18n="rev_guide_last">最後に：</span> <a href="#rev-open" data-i18n="rev_open_short">市・教育委員会・県・国への質問集（53問）</a> ・ <a href="analysis.html#contact" data-i18n="rev_contact_short">問い合わせ先</a></p>
+      <p class="rev-guide-end"><span data-i18n="rev_guide_last">最後に：</span> <a href="#rev-open" data-i18n="rev_open_short">市・教育委員会・県・国への質問集（43問）</a> ・ <a href="analysis.html#contact" data-i18n="rev_contact_short">問い合わせ先</a></p>
     </div>
   </section>
 
