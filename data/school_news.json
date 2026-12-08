@@ -1,8 +1,66 @@
 {
-  "fetched_at": "2026-12-07T03:44:45Z",
+  "fetched_at": "2026-12-08T07:56:31Z",
   "source": "各校公式ホームページ（小牧市立学校）",
   "max_items": 3,
   "schools": [
+    {
+      "slug": "hikarigaoka-e",
+      "level": "elem",
+      "names": {
+        "ja": "光ヶ丘小学校",
+        "ja_kids": "ひかりがおか小学校",
+        "en": "Hikarigaoka Elem. School",
+        "zh": "光之丘小学"
+      },
+      "url": "https://www.komaki-aic.ed.jp/hikarigaoka-e/",
+      "latest_date": "2026-12-08",
+      "items": [
+        {
+          "title": "2・5年生 仲良し仲良し読書",
+          "date": "2026-12-08",
+          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_e/weblog/136776960?tm=20261207170826"
+        },
+        {
+          "title": "AED講習",
+          "date": "2026-12-08",
+          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_e/weblog/136776652?tm=20261207163750"
+        },
+        {
+          "title": "２・５年 仲良し読書",
+          "date": "2026-12-08",
+          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_e/weblog/136776630?tm=20261207163625"
+        }
+      ]
+    },
+    {
+      "slug": "toryo-j",
+      "level": "jhs",
+      "names": {
+        "ja": "桃陵中学校",
+        "ja_kids": "とうりょう中学校",
+        "en": "Toryo Junior High",
+        "zh": "桃陵中学"
+      },
+      "url": "https://www.komaki-aic.ed.jp/toryo-j/",
+      "latest_date": "2026-12-07",
+      "items": [
+        {
+          "title": "【サッカー部】 愛日大会敗退",
+          "date": "2026-12-07",
+          "url": "https://www.komaki-aic.ed.jp/toryo_j/weblog/136777029?tm=20261207171713"
+        },
+        {
+          "title": "陶小の子たちと",
+          "date": "2026-12-07",
+          "url": "https://www.komaki-aic.ed.jp/toryo_j/weblog/136777157?tm=20261207173037"
+        },
+        {
+          "title": "1205 女子バスケットボール部 公式戦初勝利！",
+          "date": "2026-12-06",
+          "url": "https://www.komaki-aic.ed.jp/toryo_j/weblog/136770838?tm=20261206130400"
+        }
+      ]
+    },
     {
       "slug": "sue-e",
       "level": "elem",
@@ -16,19 +74,48 @@
       "latest_date": "2026-12-07",
       "items": [
         {
+          "title": "１２月７日 夢チャレンジ科",
+          "date": "2026-12-07",
+          "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136777095?tm=20261207172251"
+        },
+        {
+          "title": "12/7 今日の給食",
+          "date": "2026-12-07",
+          "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136775865?tm=20261207151532"
+        },
+        {
           "title": "12/4 学校保健委員会 兼 PTA教育講演会",
           "date": "2026-12-07",
           "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136772704?tm=20261207110857"
+        }
+      ]
+    },
+    {
+      "slug": "shinooka-e",
+      "level": "elem",
+      "names": {
+        "ja": "篠岡小学校",
+        "ja_kids": "しのおか小学校",
+        "en": "Shinooka Elem. School",
+        "zh": "篠冈小学"
+      },
+      "url": "https://www.komaki-aic.ed.jp/shinooka-e/",
+      "latest_date": "2026-12-07",
+      "items": [
+        {
+          "title": "夢先生がやってきた",
+          "date": "2026-12-07",
+          "url": "https://www.komaki-aic.ed.jp/shinooka_e2/weblog/136777853?tm=20261207192655"
         },
         {
-          "title": "12/3 福祉実践教室（５年生）",
-          "date": "2026-12-07",
-          "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136772816?tm=20261207110730"
+          "title": "総合：豆腐作り",
+          "date": "2026-12-02",
+          "url": "https://www.komaki-aic.ed.jp/shinooka_e2/weblog/136752752?tm=20261202181311"
         },
         {
-          "title": "１２月３日放課後子ども教室『桃陵中学生と交流』",
-          "date": "2026-12-07",
-          "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136771073?tm=20261206213552"
+          "title": "今回のしのキッズは",
+          "date": "2026-12-02",
+          "url": "https://www.komaki-aic.ed.jp/shinooka_e2/weblog/136746512?tm=20261202093936"
         }
       ]
     },
@@ -62,31 +149,31 @@
       ]
     },
     {
-      "slug": "toryo-j",
+      "slug": "hikarigaoka-j",
       "level": "jhs",
       "names": {
-        "ja": "桃陵中学校",
-        "ja_kids": "とうりょう中学校",
-        "en": "Toryo Junior High",
-        "zh": "桃陵中学"
+        "ja": "光ヶ丘中学校",
+        "ja_kids": "ひかりがおか中学校",
+        "en": "Hikarigaoka Junior High",
+        "zh": "光之丘中学"
       },
-      "url": "https://www.komaki-aic.ed.jp/toryo-j/",
-      "latest_date": "2026-12-06",
+      "url": "https://www.komaki-aic.ed.jp/hikarigaoka-j/",
+      "latest_date": "2026-12-07",
       "items": [
         {
-          "title": "1205 女子バスケットボール部 公式戦初勝利！",
-          "date": "2026-12-06",
-          "url": "https://www.komaki-aic.ed.jp/toryo_j/weblog/136770838?tm=20261206130400"
+          "title": "来年の朝、そこにあるものは？",
+          "date": "2026-12-07",
+          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_j/weblog/136775851?tm=20261207151712"
         },
         {
-          "title": "MY探究",
-          "date": "2026-12-06",
-          "url": "https://www.komaki-aic.ed.jp/toryo_j/weblog/136765345?tm=20261204135614"
+          "title": "雨の日の「ありがとう」",
+          "date": "2026-11-28",
+          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_j/weblog/136730203?tm=20261128121015"
         },
         {
-          "title": "美術作品",
-          "date": "2026-12-02",
-          "url": "https://www.komaki-aic.ed.jp/toryo_j/weblog/136732626?tm=20261202153347"
+          "title": "敗北の悔しさを、明日を変える一歩に。",
+          "date": "2026-11-22",
+          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_j/weblog/136595778?tm=20261122131740"
         }
       ]
     },
@@ -120,64 +207,6 @@
       ]
     },
     {
-      "slug": "hikarigaoka-e",
-      "level": "elem",
-      "names": {
-        "ja": "光ヶ丘小学校",
-        "ja_kids": "ひかりがおか小学校",
-        "en": "Hikarigaoka Elem. School",
-        "zh": "光之丘小学"
-      },
-      "url": "https://www.komaki-aic.ed.jp/hikarigaoka-e/",
-      "latest_date": "2026-12-04",
-      "items": [
-        {
-          "title": "「ありがとうの虹」掲示物の完成",
-          "date": "2026-12-04",
-          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_e/weblog/136765602?tm=20261204141137"
-        },
-        {
-          "title": "６年生 外国語",
-          "date": "2026-12-04",
-          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_e/weblog/136764453?tm=20261204125349"
-        },
-        {
-          "title": "６年生 英語",
-          "date": "2026-12-04",
-          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_e/weblog/136762925?tm=20261204111037"
-        }
-      ]
-    },
-    {
-      "slug": "shinooka-e",
-      "level": "elem",
-      "names": {
-        "ja": "篠岡小学校",
-        "ja_kids": "しのおか小学校",
-        "en": "Shinooka Elem. School",
-        "zh": "篠冈小学"
-      },
-      "url": "https://www.komaki-aic.ed.jp/shinooka-e/",
-      "latest_date": "2026-12-02",
-      "items": [
-        {
-          "title": "総合：豆腐作り",
-          "date": "2026-12-02",
-          "url": "https://www.komaki-aic.ed.jp/shinooka_e2/weblog/136752752?tm=20261202181311"
-        },
-        {
-          "title": "今回のしのキッズは",
-          "date": "2026-12-02",
-          "url": "https://www.komaki-aic.ed.jp/shinooka_e2/weblog/136746512?tm=20261202093936"
-        },
-        {
-          "title": "社会：消防署見学",
-          "date": "2026-12-01",
-          "url": "https://www.komaki-aic.ed.jp/shinooka_e2/weblog/136745529?tm=20261201204956"
-        }
-      ]
-    },
-    {
       "slug": "ohshiro-e",
       "level": "elem",
       "names": {
@@ -203,35 +232,6 @@
           "title": "自国の文化を調べよう",
           "date": "2026-12-02",
           "url": "https://www.komaki-aic.ed.jp/ohshiro_e/weblog/136751966?tm=20261202164858"
-        }
-      ]
-    },
-    {
-      "slug": "hikarigaoka-j",
-      "level": "jhs",
-      "names": {
-        "ja": "光ヶ丘中学校",
-        "ja_kids": "ひかりがおか中学校",
-        "en": "Hikarigaoka Junior High",
-        "zh": "光之丘中学"
-      },
-      "url": "https://www.komaki-aic.ed.jp/hikarigaoka-j/",
-      "latest_date": "2026-11-28",
-      "items": [
-        {
-          "title": "雨の日の「ありがとう」",
-          "date": "2026-11-28",
-          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_j/weblog/136730203?tm=20261128121015"
-        },
-        {
-          "title": "敗北の悔しさを、明日を変える一歩に。",
-          "date": "2026-11-22",
-          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_j/weblog/136595778?tm=20261122131740"
-        },
-        {
-          "title": "全尾張中学軟式野球大会 １回戦突破",
-          "date": "2026-11-21",
-          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_j/weblog/136594509?tm=20261121121040"
         }
       ]
     }
