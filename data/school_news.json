@@ -1,8 +1,95 @@
 {
-  "fetched_at": "2026-12-08T07:56:31Z",
+  "fetched_at": "2026-12-09T06:58:37Z",
   "source": "各校公式ホームページ（小牧市立学校）",
   "max_items": 3,
   "schools": [
+    {
+      "slug": "sue-e",
+      "level": "elem",
+      "names": {
+        "ja": "陶小学校",
+        "ja_kids": "すえ小学校",
+        "en": "Sue Elem. School",
+        "zh": "陶小学"
+      },
+      "url": "https://www.komaki-aic.ed.jp/sue-e/",
+      "latest_date": "2026-12-09",
+      "items": [
+        {
+          "title": "12/9 理科：物のあたたまり方（４年生）",
+          "date": "2026-12-09",
+          "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136787699?tm=20261209113957"
+        },
+        {
+          "title": "12/9 体育：跳び箱を使った運動遊び（１年生）",
+          "date": "2026-12-09",
+          "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136787598?tm=20261209113226"
+        },
+        {
+          "title": "12/8 今日の給食",
+          "date": "2026-12-09",
+          "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136782515?tm=20261208142048"
+        }
+      ]
+    },
+    {
+      "slug": "shinooka-e",
+      "level": "elem",
+      "names": {
+        "ja": "篠岡小学校",
+        "ja_kids": "しのおか小学校",
+        "en": "Shinooka Elem. School",
+        "zh": "篠冈小学"
+      },
+      "url": "https://www.komaki-aic.ed.jp/shinooka-e/",
+      "latest_date": "2026-12-09",
+      "items": [
+        {
+          "title": "今回の放課後子ども教室は",
+          "date": "2026-12-09",
+          "url": "https://www.komaki-aic.ed.jp/shinooka_e2/weblog/136785908?tm=20261209075429"
+        },
+        {
+          "title": "夢先生がやってきた",
+          "date": "2026-12-07",
+          "url": "https://www.komaki-aic.ed.jp/shinooka_e2/weblog/136777853?tm=20261207192655"
+        },
+        {
+          "title": "総合：豆腐作り",
+          "date": "2026-12-02",
+          "url": "https://www.komaki-aic.ed.jp/shinooka_e2/weblog/136752752?tm=20261202181311"
+        }
+      ]
+    },
+    {
+      "slug": "momogaoka-e",
+      "level": "elem",
+      "names": {
+        "ja": "桃ヶ丘小学校",
+        "ja_kids": "ももがおか小学校",
+        "en": "Momogaoka Elem. School",
+        "zh": "桃之丘小学"
+      },
+      "url": "https://www.komaki-aic.ed.jp/momogaoka-e/",
+      "latest_date": "2026-12-08",
+      "items": [
+        {
+          "title": "３年生：校区探検Ⅱ",
+          "date": "2026-12-08",
+          "url": "https://www.komaki-aic.ed.jp/momogaoka_e/weblog/136785303?tm=20261208183818"
+        },
+        {
+          "title": "６年生：薬物乱用防止教室",
+          "date": "2026-12-07",
+          "url": "https://www.komaki-aic.ed.jp/momogaoka_e/weblog/136773630?tm=20261207121042"
+        },
+        {
+          "title": "人権集会 ＆ 校長室読書",
+          "date": "2026-12-04",
+          "url": "https://www.komaki-aic.ed.jp/momogaoka_e/weblog/136767104?tm=20261204155918"
+        }
+      ]
+    },
     {
       "slug": "hikarigaoka-e",
       "level": "elem",
@@ -58,93 +145,6 @@
           "title": "1205 女子バスケットボール部 公式戦初勝利！",
           "date": "2026-12-06",
           "url": "https://www.komaki-aic.ed.jp/toryo_j/weblog/136770838?tm=20261206130400"
-        }
-      ]
-    },
-    {
-      "slug": "sue-e",
-      "level": "elem",
-      "names": {
-        "ja": "陶小学校",
-        "ja_kids": "すえ小学校",
-        "en": "Sue Elem. School",
-        "zh": "陶小学"
-      },
-      "url": "https://www.komaki-aic.ed.jp/sue-e/",
-      "latest_date": "2026-12-07",
-      "items": [
-        {
-          "title": "１２月７日 夢チャレンジ科",
-          "date": "2026-12-07",
-          "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136777095?tm=20261207172251"
-        },
-        {
-          "title": "12/7 今日の給食",
-          "date": "2026-12-07",
-          "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136775865?tm=20261207151532"
-        },
-        {
-          "title": "12/4 学校保健委員会 兼 PTA教育講演会",
-          "date": "2026-12-07",
-          "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136772704?tm=20261207110857"
-        }
-      ]
-    },
-    {
-      "slug": "shinooka-e",
-      "level": "elem",
-      "names": {
-        "ja": "篠岡小学校",
-        "ja_kids": "しのおか小学校",
-        "en": "Shinooka Elem. School",
-        "zh": "篠冈小学"
-      },
-      "url": "https://www.komaki-aic.ed.jp/shinooka-e/",
-      "latest_date": "2026-12-07",
-      "items": [
-        {
-          "title": "夢先生がやってきた",
-          "date": "2026-12-07",
-          "url": "https://www.komaki-aic.ed.jp/shinooka_e2/weblog/136777853?tm=20261207192655"
-        },
-        {
-          "title": "総合：豆腐作り",
-          "date": "2026-12-02",
-          "url": "https://www.komaki-aic.ed.jp/shinooka_e2/weblog/136752752?tm=20261202181311"
-        },
-        {
-          "title": "今回のしのキッズは",
-          "date": "2026-12-02",
-          "url": "https://www.komaki-aic.ed.jp/shinooka_e2/weblog/136746512?tm=20261202093936"
-        }
-      ]
-    },
-    {
-      "slug": "momogaoka-e",
-      "level": "elem",
-      "names": {
-        "ja": "桃ヶ丘小学校",
-        "ja_kids": "ももがおか小学校",
-        "en": "Momogaoka Elem. School",
-        "zh": "桃之丘小学"
-      },
-      "url": "https://www.komaki-aic.ed.jp/momogaoka-e/",
-      "latest_date": "2026-12-07",
-      "items": [
-        {
-          "title": "６年生：薬物乱用防止教室",
-          "date": "2026-12-07",
-          "url": "https://www.komaki-aic.ed.jp/momogaoka_e/weblog/136773630?tm=20261207121042"
-        },
-        {
-          "title": "人権集会 ＆ 校長室読書",
-          "date": "2026-12-04",
-          "url": "https://www.komaki-aic.ed.jp/momogaoka_e/weblog/136767104?tm=20261204155918"
-        },
-        {
-          "title": "３年生: かくれている動物は？",
-          "date": "2026-12-03",
-          "url": "https://www.komaki-aic.ed.jp/momogaoka_e/weblog/136760378?tm=20261203191128"
         }
       ]
     },
