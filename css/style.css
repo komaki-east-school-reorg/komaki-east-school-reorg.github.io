@@ -536,9 +536,9 @@ nav a:hover, nav a.active { background: rgba(255,255,255,.22); color: #fff; text
 .hero .hero-site { margin-top: 1.3rem; margin-bottom: 0; position: relative; }
 .hero .hero-site-link { display: inline-block; padding: .4rem 1.1rem; border: 1.5px solid var(--accent); border-radius: var(--radius-pill); color: var(--accent); font-weight: 700; font-size: .85rem; text-decoration: none; font-family: var(--heading-font); }
 .hero .hero-site-link:hover, .hero .hero-site-link:focus-visible { background: rgba(212,170,48,.18); outline: none; }
-.hero .hero-site-link.hero-quiz-link { background: var(--accent); border-color: var(--accent); color: var(--primary-dark); box-shadow: 0 2px 6px rgba(0,0,0,.28); }
-.hero .hero-site-link.hero-quiz-link:hover { background: #e6c04a; border-color: #e6c04a; }
-.hero .hero-site-link.hero-quiz-link:focus-visible { background: #e6c04a; outline: 2px solid #fff; outline-offset: 2px; }
+.hero .hero-site-link.hero-quiz-link, .hero .hero-site-link.hero-pcg-link { background: var(--accent); border-color: var(--accent); color: var(--primary-dark); box-shadow: 0 2px 6px rgba(0,0,0,.28); }
+.hero .hero-site-link.hero-quiz-link:hover, .hero .hero-site-link.hero-pcg-link:hover { background: #e6c04a; border-color: #e6c04a; }
+.hero .hero-site-link.hero-quiz-link:focus-visible, .hero .hero-site-link.hero-pcg-link:focus-visible { background: #e6c04a; outline: 2px solid #fff; outline-offset: 2px; }
 .page-hero p.page-hero-quiz { margin-top: .85rem; opacity: 1; }
 .page-quiz-link { display: inline-block; max-width: 100%; padding: .45rem 1.15rem; border: 1.5px solid var(--accent); border-radius: var(--radius-pill); background: var(--accent); color: var(--primary-dark); font-weight: 700; font-size: .88rem; line-height: 1.35; text-decoration: none; box-shadow: 0 2px 6px rgba(0,0,0,.28); }
 .page-quiz-link:hover { background: #e6c04a; border-color: #e6c04a; color: var(--primary-dark); }
@@ -3924,7 +3924,7 @@ html.has-share-sticky .to-top { bottom: calc(var(--share-sticky-h, 3.4rem) + .8r
 .east-quiz-wrap { padding: 1.4rem 0; }
 .east-quiz-wrap .east-quiz { margin-top: 0; }
 
-/* トップのページ冒頭：このサイトについて／東部たんけんクイズ（2026-11-22） */
+/* トップのページ冒頭：このサイトについて／東部たんけんクイズ（2026-11-22）／パブコメジェネレータ（2026-12-09） */
 .hero .hero-site { display: flex; flex-wrap: wrap; justify-content: center; gap: .35rem 1.1rem; }
 #east-quiz { scroll-margin-top: calc(var(--header-h, 80px) + .7rem); }
 
@@ -3934,8 +3934,10 @@ html.has-share-sticky .to-top { bottom: calc(var(--share-sticky-h, 3.4rem) + .8r
 .leg-name-list li:last-child { font-weight: 700; color: var(--primary); }
 .leg-src { margin: .5rem 0 0; font-size: .76rem; line-height: 1.5; color: var(--text-muted); overflow-wrap: anywhere; }
 @media (max-width: 560px) {
-  .hero .hero-site { flex-wrap: nowrap; gap: .4rem; }
+  /* このサイトについて／クイズは1行目に等分、ジェネレータは2行目に全幅（2026-12-09） */
+  .hero .hero-site { flex-wrap: wrap; gap: .4rem; }
   .hero .hero-site .hero-site-link { flex: 1 1 0; min-width: 0; padding: .4rem .5rem; font-size: .76rem; line-height: 1.3; text-align: center; overflow-wrap: anywhere; }
+  .hero .hero-site .hero-site-link.hero-pcg-link { flex-basis: 100%; }
 }
 /* トップ：いまの季節の東部はクイズの見出しの中（2026-11-22） */
 .east-quiz .season-line { margin-top: 1rem; padding: .7rem 0 0; background: transparent; border: 0; border-top: 1px solid rgba(255,255,255,.3); }
