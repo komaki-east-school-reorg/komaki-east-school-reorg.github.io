@@ -310,12 +310,12 @@
      ・事実（数字・日付・学校名）は絶対に変えない。割るのは文であって内容ではない。
 
 ■ 対応言語（14言語）
-  【全キー翻訳済み】ja / en / pt / vi / tl / es / zh / id / ko / ne / tr / my
-  【部分翻訳（2026-12-04 追加）】ur（ウルドゥー語・パキスタン・右から左）/ th（タイ語）
+  【全キー翻訳済み】ja / en / pt / vi / tl / es / zh / id / ko / ne / tr / my / ur / th
+  （ur＝ウルドゥー語・パキスタン・右から左、th＝タイ語。2026-12-04 追加、2026-12-10 に全キー揃った）
   ＋ ja-kids（こどもむけ。言語切替の選択肢ではなくトグル）
 
-  ★ 2026-08-13 に tr / my、2026-09-18 に ko / ne が全キー揃った。ur / th は部分翻訳なので
-    i18n.js の PARTIAL と auto_gates.py の PARTIAL_LANGS に入っている（全キー揃ったら外す）。
+  ★ 2026-08-13 に tr / my、2026-09-18 に ko / ne、2026-12-10 に ur / th が全キー揃った。
+    i18n.js の PARTIAL と auto_gates.py の PARTIAL_LANGS はいま空。
     今後あらたに部分翻訳の言語を足すときは、i18n.js の PARTIAL と
     auto_gates.py の PARTIAL_LANGS の両方にコードを入れること。
   ★ 言語を増やすときに直す場所：

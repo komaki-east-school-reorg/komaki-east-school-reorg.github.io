@@ -3,6 +3,13 @@
   "updates": [
     {
       "date": "2026-12-10",
+      "type": "content",
+      "ja": "ウルドゥー語・タイ語を全ページで翻訳",
+      "en": "Urdu and Thai now cover every page",
+      "link": "site.html#translation"
+    },
+    {
+      "date": "2026-12-10",
       "type": "feature",
       "ja": "トップからパブコメジェネレータへの入口を追加",
       "en": "Top page: shortcut to the Public Comment Generator",
