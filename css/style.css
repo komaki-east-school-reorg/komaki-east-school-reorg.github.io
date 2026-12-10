@@ -507,10 +507,14 @@ nav a:hover, nav a.active { background: rgba(255,255,255,.22); color: #fff; text
 }
 /* トップの題名（hero_title）は、横幅が足りるときは改行を消して1行にする（2026-10-06 ユーザー指示）。
    モバイルは辞書の <br> どおり2行。日本語・中国語以外の辞書は <br> の前に空白を入れてあるので、
-   改行を消しても語がくっつかない。日本語は折り返させず1行に保つ（769px 以上なら収まる）。 */
+   改行を消しても語がくっつかない。日本語は折り返させず1行に保つが、右の挿絵に掛からない 1000px 以上だけ。
+   それより狭い幅と、こどもむけ（題名が長い）は辞書の <br> どおり2行（2026-12-10 ユーザー指摘：挿絵に掛かっていた）。 */
 @media (min-width: 769px) {
-  .hero h1[data-i18n-html="hero_title"] br { display: none; }
-  html[lang="ja"] .hero h1[data-i18n-html="hero_title"] { white-space: nowrap; }
+  html:not([lang="ja"]) .hero h1[data-i18n-html="hero_title"] br { display: none; }
+}
+@media (min-width: 1000px) {
+  html[lang="ja"]:not(.kids-mode) .hero h1[data-i18n-html="hero_title"] br { display: none; }
+  html[lang="ja"]:not(.kids-mode) .hero h1[data-i18n-html="hero_title"] { white-space: nowrap; }
 }
 .hero p {
   font-size: clamp(.95rem, 2vw, 1.15rem);
@@ -3926,6 +3930,15 @@ html.has-share-sticky .to-top { bottom: calc(var(--share-sticky-h, 3.4rem) + .8r
 
 /* トップのページ冒頭：このサイトについて／東部たんけんクイズ（2026-11-22）／パブコメジェネレータ（2026-12-09） */
 .hero .hero-site { display: flex; flex-wrap: wrap; justify-content: center; gap: .35rem 1.1rem; }
+/* 561px 以上は3つを1行に並べる（2026-12-10 ユーザー指示：ジェネレータをクイズのすぐ右に、改行なしで）。
+   幅が足りないときはボタンの中で文字を折り返し、ボタンを次の行へ落とさない。PC は左寄せ。 */
+@media (min-width: 561px) {
+  .hero .hero-site { flex-wrap: nowrap; gap: .5rem; max-width: none; }
+  .hero .hero-site .hero-site-link { flex: 0 1 auto; min-width: 0; padding: .4rem .95rem; line-height: 1.35; text-align: center; }
+}
+@media (min-width: 769px) {
+  .hero .hero-site { justify-content: flex-start; }
+}
 #east-quiz { scroll-margin-top: calc(var(--header-h, 80px) + .7rem); }
 
 /* 地域のレガシーのカードの出典（2026-11-22） */
