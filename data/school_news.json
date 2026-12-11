@@ -1,8 +1,37 @@
 {
-  "fetched_at": "2026-12-10T10:38:53Z",
+  "fetched_at": "2026-12-11T11:47:14Z",
   "source": "各校公式ホームページ（小牧市立学校）",
   "max_items": 3,
   "schools": [
+    {
+      "slug": "sue-e",
+      "level": "elem",
+      "names": {
+        "ja": "陶小学校",
+        "ja_kids": "すえ小学校",
+        "en": "Sue Elem. School",
+        "zh": "陶小学"
+      },
+      "url": "https://www.komaki-aic.ed.jp/sue-e/",
+      "latest_date": "2026-12-11",
+      "items": [
+        {
+          "title": "12/10 今日の給食",
+          "date": "2026-12-11",
+          "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136796985?tm=20261210135314"
+        },
+        {
+          "title": "12/9 今日の給食",
+          "date": "2026-12-09",
+          "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136790508?tm=20261209151012"
+        },
+        {
+          "title": "12/9 理科：物のあたたまり方（４年生）",
+          "date": "2026-12-09",
+          "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136787699?tm=20261209113957"
+        }
+      ]
+    },
     {
       "slug": "shinooka-j",
       "level": "jhs",
@@ -13,22 +42,80 @@
         "zh": "篠冈中学"
       },
       "url": "https://www.komaki-aic.ed.jp/shinooka-j/",
-      "latest_date": "2026-12-10",
+      "latest_date": "2026-12-11",
       "items": [
         {
-          "title": "３年生 調理実習",
-          "date": "2026-12-10",
-          "url": "https://www.komaki-aic.ed.jp/shinooka_j/weblog/136795277?tm=20261210115139"
+          "title": "１年生 職業調べオリエンテーション",
+          "date": "2026-12-11",
+          "url": "https://www.komaki-aic.ed.jp/shinooka_j/weblog/136807292?tm=20261211172111"
         },
         {
-          "title": "３年生 進路集会",
-          "date": "2026-12-10",
-          "url": "https://www.komaki-aic.ed.jp/shinooka_j/weblog/136795211?tm=20261210114612"
+          "title": "１年生 朝読書の風景",
+          "date": "2026-12-11",
+          "url": "https://www.komaki-aic.ed.jp/shinooka_j/weblog/136801246?tm=20261211091625"
         },
         {
-          "title": "１年生 懇談会３日目",
-          "date": "2026-12-04",
-          "url": "https://www.komaki-aic.ed.jp/shinooka_j/weblog/136766742?tm=20261204153029"
+          "title": "１年生 トクトクタイム",
+          "date": "2026-12-11",
+          "url": "https://www.komaki-aic.ed.jp/shinooka_j/weblog/136801219?tm=20261211091426"
+        }
+      ]
+    },
+    {
+      "slug": "hikarigaoka-j",
+      "level": "jhs",
+      "names": {
+        "ja": "光ヶ丘中学校",
+        "ja_kids": "ひかりがおか中学校",
+        "en": "Hikarigaoka Junior High",
+        "zh": "光之丘中学"
+      },
+      "url": "https://www.komaki-aic.ed.jp/hikarigaoka-j/",
+      "latest_date": "2026-12-11",
+      "items": [
+        {
+          "title": "夢にときめけ！明日にきらめけ！",
+          "date": "2026-12-11",
+          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_j/weblog/136801026?tm=20261211083933"
+        },
+        {
+          "title": "来年の朝、そこにあるものは？",
+          "date": "2026-12-07",
+          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_j/weblog/136775851?tm=20261207151712"
+        },
+        {
+          "title": "雨の日の「ありがとう」",
+          "date": "2026-11-28",
+          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_j/weblog/136730203?tm=20261128121015"
+        }
+      ]
+    },
+    {
+      "slug": "hikarigaoka-e",
+      "level": "elem",
+      "names": {
+        "ja": "光ヶ丘小学校",
+        "ja_kids": "ひかりがおか小学校",
+        "en": "Hikarigaoka Elem. School",
+        "zh": "光之丘小学"
+      },
+      "url": "https://www.komaki-aic.ed.jp/hikarigaoka-e/",
+      "latest_date": "2026-12-11",
+      "items": [
+        {
+          "title": "１年生 生活 あきのおもちゃパーティー",
+          "date": "2026-12-11",
+          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_e/weblog/136807568?tm=20261211174605"
+        },
+        {
+          "title": "5年生 図工「美しく立つはり金」",
+          "date": "2026-12-11",
+          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_e/weblog/136806475?tm=20261211161922"
+        },
+        {
+          "title": "６年生 外国語",
+          "date": "2026-12-10",
+          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_e/weblog/136794149?tm=20261210100628"
         }
       ]
     },
@@ -91,64 +178,6 @@
       ]
     },
     {
-      "slug": "hikarigaoka-e",
-      "level": "elem",
-      "names": {
-        "ja": "光ヶ丘小学校",
-        "ja_kids": "ひかりがおか小学校",
-        "en": "Hikarigaoka Elem. School",
-        "zh": "光之丘小学"
-      },
-      "url": "https://www.komaki-aic.ed.jp/hikarigaoka-e/",
-      "latest_date": "2026-12-10",
-      "items": [
-        {
-          "title": "６年生 外国語",
-          "date": "2026-12-10",
-          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_e/weblog/136794149?tm=20261210100628"
-        },
-        {
-          "title": "2・5年生 仲良し仲良し読書",
-          "date": "2026-12-08",
-          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_e/weblog/136776960?tm=20261207170826"
-        },
-        {
-          "title": "AED講習",
-          "date": "2026-12-08",
-          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_e/weblog/136776652?tm=20261207163750"
-        }
-      ]
-    },
-    {
-      "slug": "sue-e",
-      "level": "elem",
-      "names": {
-        "ja": "陶小学校",
-        "ja_kids": "すえ小学校",
-        "en": "Sue Elem. School",
-        "zh": "陶小学"
-      },
-      "url": "https://www.komaki-aic.ed.jp/sue-e/",
-      "latest_date": "2026-12-09",
-      "items": [
-        {
-          "title": "12/9 今日の給食",
-          "date": "2026-12-09",
-          "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136790508?tm=20261209151012"
-        },
-        {
-          "title": "12/9 理科：物のあたたまり方（４年生）",
-          "date": "2026-12-09",
-          "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136787699?tm=20261209113957"
-        },
-        {
-          "title": "12/9 体育：跳び箱を使った運動遊び（１年生）",
-          "date": "2026-12-09",
-          "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136787598?tm=20261209113226"
-        }
-      ]
-    },
-    {
       "slug": "toryo-j",
       "level": "jhs",
       "names": {
@@ -174,35 +203,6 @@
           "title": "1205 女子バスケットボール部 公式戦初勝利！",
           "date": "2026-12-06",
           "url": "https://www.komaki-aic.ed.jp/toryo_j/weblog/136770838?tm=20261206130400"
-        }
-      ]
-    },
-    {
-      "slug": "hikarigaoka-j",
-      "level": "jhs",
-      "names": {
-        "ja": "光ヶ丘中学校",
-        "ja_kids": "ひかりがおか中学校",
-        "en": "Hikarigaoka Junior High",
-        "zh": "光之丘中学"
-      },
-      "url": "https://www.komaki-aic.ed.jp/hikarigaoka-j/",
-      "latest_date": "2026-12-07",
-      "items": [
-        {
-          "title": "来年の朝、そこにあるものは？",
-          "date": "2026-12-07",
-          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_j/weblog/136775851?tm=20261207151712"
-        },
-        {
-          "title": "雨の日の「ありがとう」",
-          "date": "2026-11-28",
-          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_j/weblog/136730203?tm=20261128121015"
-        },
-        {
-          "title": "敗北の悔しさを、明日を変える一歩に。",
-          "date": "2026-11-22",
-          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_j/weblog/136595778?tm=20261122131740"
         }
       ]
     },
