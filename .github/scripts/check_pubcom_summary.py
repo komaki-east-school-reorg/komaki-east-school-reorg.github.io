@@ -5,7 +5,7 @@
 信用しない前提で、決まった形と根拠を決定的に確かめる。中身の読みの正しさは検証AIが見る。
 
 検査すること:
-  ・形：必須の12言語（ja / en / pt / vi / tl / es / zh / id / ko / ne / tr / my）がそろい、
+  ・形：必須の14言語（ja / en / pt / vi / tl / es / zh / id / ko / ne / tr / my / ur / th。2026-12-12 に ur / th を追加）がそろい、
     要約・要点・3観点の【事実】と 🔎 の件数がすべての言語で ja と同じ
   ・件数と長さの上限（ja の文字数。ほかの言語は文字の幅が違うので上限を緩める）
   ・【事実】の quote（ja だけ）が sources の資料の本文に実在する（NFKC・空白を除いて照合。
@@ -32,7 +32,7 @@ import unicodedata
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import term_rules  # noqa: E402
 
-LANGS = ("ja", "en", "pt", "vi", "tl", "es", "zh", "id", "ko", "ne", "tr", "my")
+LANGS = ("ja", "en", "pt", "vi", "tl", "es", "zh", "id", "ko", "ne", "tr", "my", "ur", "th")
 RELS = ("east", "edu", "kids")
 SRC_DIR = "data/official_pages/pubcom_cases/"
 

@@ -4963,7 +4963,7 @@ window.KomakiGrade = (function () {
 /* ===== PUBCOM SUMMARY（パブリックコメント案件の要約ページ、pubcom/<ID>.html）=====
    2026-12-06 ユーザー指示。ページは .github/scripts/build_pubcom_pages.py が data/pubcom_summary/<ID>.json から
    作り、静的な本文は日本語。日本語以外では同じ JSON の表示言語の文で [data-pcs] を描き直す
-   （ur / th は en。訳が無いときは en で出し、lang="en" を付けて .pcs-fallback を見せる）。こどもむけは日本語のまま。
+   （訳が無いときは en で出し、lang="en" を付けて .pcs-fallback を見せる）。こどもむけは日本語のまま。
    題名は data-hl（data/headline_i18n.json の訳）。期間は表示言語の日付にし、募集の前・中・後の札、
    募集中だけのジェネレータへのリンク、終わったあとの一文を今日の日付で切り替える。
    【事実】と 🔎 の札は辞書キー（pcs_fact_label / pcs_view_label）なので、ここでは文だけを差し替える。 */
@@ -5028,10 +5028,9 @@ window.KomakiGrade = (function () {
     window.KomakiHeadline.apply(main)
   ]).then(function (res) {
     var langs = (res[0] && res[0].lang) || {};
-    var want = (lang === 'ur' || lang === 'th') ? 'en' : lang;
-    var d = langs[want] || langs.en;
+    var d = langs[lang] || langs.en;
     if (!d) return;
-    var shown = langs[want] ? want : 'en';
+    var shown = langs[lang] ? lang : 'en';
     document.querySelectorAll('[data-pcs]').forEach(function (el) {
       var v = get(d, el.getAttribute('data-pcs'));
       if (typeof v !== 'string' || !v) return;

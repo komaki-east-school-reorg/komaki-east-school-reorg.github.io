@@ -195,6 +195,40 @@
       "avoid": "Shinogi[ -]Sue|Shinoki[ -]Sue|Sue[ -]Shiro|Suejo",
       "use": "Shinogisue / Shinokisue Gakuen, Sueshiro Gakuen",
       "note": "学園名の案（篠城陶学園・陶城学園。shinooka.html#gakuen-ideas）"
+    },
+    {
+      "id": "oshiro-latin",
+      "langs": [
+        "en",
+        "tl",
+        "pt",
+        "es",
+        "vi",
+        "id",
+        "tr",
+        "my"
+      ],
+      "avoid": "\\b(Ojo|Oojo|Ohjo|Ojyo|Ōjō|Daijo)\\b",
+      "use": "Oshiro",
+      "note": "大城（大城小学校）。2026-12-12、パブコメの要約の訳に「Ojo」が入り、英語から10言語に広がっていた"
+    },
+    {
+      "id": "oshiro-ko",
+      "langs": [
+        "ko"
+      ],
+      "avoid": "오조 ?초등학교|오조소학교",
+      "use": "오시로 초등학교",
+      "note": "大城小学校"
+    },
+    {
+      "id": "oshiro-ne",
+      "langs": [
+        "ne"
+      ],
+      "avoid": "ओजो",
+      "use": "ओसिरो",
+      "note": "大城小学校"
     }
   ]
 }
