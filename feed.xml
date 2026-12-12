@@ -6,10 +6,18 @@
   <link rel="self" type="application/atom+xml" href="https://komaki-east-school-reorg.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://komaki-east-school-reorg.github.io/"/>
   <id>https://komaki-east-school-reorg.github.io/</id>
-  <updated>2026-12-10T00:00:00+09:00</updated>
+  <updated>2026-12-12T00:00:00+09:00</updated>
   <author><name>「これがまちつくサイトの解。」THE UNIT（住民有志・非公式）</name></author>
   <icon>https://komaki-east-school-reorg.github.io/favicon.svg</icon>
   <rights>このサイトは「これがまちつくサイトの解。」THE UNIT（住民有志）が運営しており、小牧市・教育委員会とは無関係です。</rights>
+  <entry>
+    <title>14の言語で読めることを、トップと「このサイトについて」に明示</title>
+    <link rel="alternate" type="text/html" href="https://komaki-east-school-reorg.github.io/site.html#languages"/>
+    <id>tag:komaki-east-school-reorg.github.io,2026:bc822d32cced4484</id>
+    <updated>2026-12-12T00:00:00+09:00</updated>
+    <category term="サイトの更新履歴"/>
+    <summary>サイトの更新履歴｜14の言語で読めることを、トップと「このサイトについて」に明示</summary>
+  </entry>
   <entry>
     <title>トップからパブコメジェネレータへの入口を追加</title>
     <link rel="alternate" type="text/html" href="https://komaki-east-school-reorg.github.io/pubcom.html"/>
@@ -321,13 +329,5 @@
     <updated>2026-11-25T00:00:00+09:00</updated>
     <category term="サイトの更新履歴"/>
     <summary>サイトの更新履歴｜このサイトを Ver.1.1 に</summary>
-  </entry>
-  <entry>
-    <title>東部まちづくり：小牧市東部まちづくり審議会委員の公募について</title>
-    <link rel="alternate" type="text/html" href="https://komaki-east-school-reorg.github.io/community.html#community-actions"/>
-    <id>tag:komaki-east-school-reorg.github.io,2026:43d512264b17a3f5</id>
-    <updated>2026-11-24T00:00:00+09:00</updated>
-    <category term="東部まちづくりの動き"/>
-    <summary>東部まちづくりの動き｜東部まちづくり：小牧市東部まちづくり審議会委員の公募について</summary>
   </entry>
 </feed>

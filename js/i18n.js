@@ -782,6 +782,14 @@
     // 組み立てる部分（自動取得コーナーの見出しの訳・日付・ラベル、カレンダー、帯など）は
     // 追従しない。以前はそのまま前の言語で残っていた。?lang= は localStorage より優先されるので、
     // 読み直した先で確実にその言語になる。履歴は増やさない（syncUrl と同じ考え方）。
+    // 言語の一覧（index.html の .lang-band・site.html#languages）のリンクも、選んだ言語を覚える（2026-12-12）。
+    // ?lang= の URL で開くだけだと、次のページで前の言語に戻ってしまうため。いま表示中の言語には印を付ける。
+    document.querySelectorAll('a[data-lang-go]').forEach(function (a) {
+      var v = a.getAttribute('data-lang-go');
+      if (LANGS.indexOf(v) === -1) return;
+      if (v === lang) a.setAttribute('aria-current', 'true');
+      a.addEventListener('click', function () { try { localStorage.setItem('komaki_lang', v); } catch (e) {} });
+    });
     document.querySelectorAll('.lang-select').forEach(function (sel) {
       sel.addEventListener('change', function () {
         var v = LANGS.indexOf(sel.value) !== -1 ? sel.value : DEFAULT;

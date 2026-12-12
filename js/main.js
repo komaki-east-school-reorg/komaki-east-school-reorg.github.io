@@ -171,6 +171,7 @@ window.KomakiCount = (function () {
     ['.share-tags-copy', 'tags/copy'],
     ['.spread-copy', 'tags/example-copy'],
     ['.qr-save', 'qr/save'],
+    ['a[data-lang-go]', function (el) { return 'lang-go/' + el.getAttribute('data-lang-go'); }],
     ['.ics-add, .grade-ics, #grade-ics', 'calendar/add'],
     ['#cal-today', 'calendar/today'],
     ['#cal-next-ev', 'calendar/next-ev'],
@@ -625,7 +626,7 @@ window.KomakiHeadline = (function () {
    関数名は①だけだった頃のまま。以下は①の説明で、②も同じ扱い（タグが「（地域協議会）」）。
    2026-09-26 ユーザー指示：同会の新しい催しはスケジュールに自動で載せる。
    data/tobu_actions.json（毎日自動生成）のうち organizer 付きの催しを、events.json と
-   同じ形（12言語のラベル＋ "day": true）に直して返す。ラベルは見出しの訳
+   同じ形（14言語のラベル＋ "day": true）に直して返す。ラベルは見出しの訳
    （data/headline_i18n.json、毎日自動更新）に「（住民有志）」を足したもの。
    KomakiEvents() は events.json にこれを足したもの。events.json にすでに同じ催しが
    あれば（ja のラベルが題名で始まるもの）足さない — 手で書いた項目が優先。
@@ -7152,7 +7153,7 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
 })();
 
 /* ===== SITE SEARCH（全ページ。2026-11-05 ユーザー指示：過去の提案「サイト内検索」） =====
-   索引は .github/scripts/build_search_index.py が作る data/search/<言語>.json（12言語＋ja-kids）。
+   索引は .github/scripts/build_search_index.py が作る data/search/<言語>.json（14言語＋ja-kids）。
    検索の窓を初めて開いたときに、表示言語（こどもむけなら ja-kids）の索引だけを読み込む。
    ・置き場所：PC はヘッダの言語切替の行（📲 の右。寸法は --hr）、モバイルはハンバーガーメニューの最後
      （モバイルのヘッダには置かない — 📲 と同じく言語のセレクトが狭まるため）。トップ（「いまの状況」の下）と

@@ -24,11 +24,11 @@ quiz.html           東部たんけんクイズの専用ページ（2026-11-22�
 shinooka.html       「篠岡」の名前の由来と当サイトの見解（2026-11-22）。地域のレガシーの「篠岡」カードからリンク
 history.html        東部の記録を読む（2026-11-30）。『東春日井郡誌』と情報誌「飛行船」をもとにした事実のページ。クイズの飛び先でもある
 pubcom.html         パブコメジェネレータ（2026-12-05）。市の意見募集の案件を選び、質問に答えると意見文（該当箇所・要旨・理由・提案）ができる
-404.html            存在しない URL を開いたときに GitHub Pages が返すページ。主なページと12言語への入口（noindex・sitemap 対象外・共有欄なし）。深いパスでも崩れないよう <base href="/"> を持つ。
+404.html            存在しない URL を開いたときに GitHub Pages が返すページ。主なページと14言語への入口（noindex・sitemap 対象外・共有欄なし）。深いパスでも崩れないよう <base href="/"> を持つ。
 
 ■ スタイル
 css/style.css       サイト全体のデザイン・レイアウト・カラー・レスポンシブ対応を定義するスタイルシート。共有ボタン（.share-*）・学年ビュー（.grade-*）・Ctrl+P 用の印刷指定（@media print）もここ。
-qr/                 QRコード。<ページ>.<言語>.svg の132枚（11ページ×12言語）。全ページの共有欄「QR」ボタンが使う。.github/scripts/build_qr.py が生成する。手編集不可。
+qr/                 QRコード。<ページ>.<言語>.svg の252枚（18ページ×14言語）。全ページの共有欄「QR」ボタンが使う。.github/scripts/build_qr.py が生成する。手編集不可。
 .github/scripts/build_event_pages.py 予定ごとの固有ページ（events/*.html）を schedule.html から生成し、各予定に id と固有ページへのリンク、sitemap.xml の EVENTS ブロックを書き込む。--check で鮮度検証（auto_gates.py check 13）。
 .github/scripts/build_feed.py       「最新の動き」の Atom フィード（feed.xml）を生成する。--check で鮮度検証（auto_gates.py check 14）。
 .github/scripts/build_qa_pages.py Q&A の1問ずつのページ（qa/*.html）を辞書と faq.html・bus.html から生成し、各問いに固有ページへのリンク、sitemap.xml の QA ブロックを書く。--check で鮮度検証（auto_gates.py check 13b）。
@@ -36,7 +36,7 @@ qa/                 Q&A の1問ずつのページ（faq-q<N>.html・bus-faq-q<N>
 events/             予定ごとの固有ページ（<開始日>-<N>.html、schedule.html の手書きの予定1件ずつ）。.github/scripts/build_event_pages.py が生成する。手編集不可。
 feed.xml            「最新の動き」の Atom フィード（市のお知らせ・東部の地域協議会の催し・東部まちづくり・更新履歴）。.github/scripts/build_feed.py が生成する。手編集不可。
 sw.js               ウェブアプリ化（ホーム画面に追加）の service worker。同じオリジンの GET だけを network-first で扱い、つながらないときだけ前に開いた内容を返す。
-manifest.<言語>.webmanifest  ウェブアプリのマニフェスト（12言語）。.github/scripts/build_manifest.py が辞書から生成する。手編集不可。
+manifest.<言語>.webmanifest  ウェブアプリのマニフェスト（14言語）。.github/scripts/build_manifest.py が辞書から生成する。手編集不可。
 .github/scripts/build_manifest.py   マニフェスト12枚を生成する。--check で鮮度検証（auto_gates.py check 16）。
 
 ■ JavaScript
@@ -54,7 +54,7 @@ data/official_pages/newsletters/  『篠岡地区学校再編だより』各号�
 data/official_pages/setsumeikai/  保護者等説明会（令和8年6月・6会場）の質疑応答と、意見提出シートの質問と回答・意見と提案のPDF本文（自動生成・手編集不可）。
 data/official_pages/pubcom/       パブリックコメント（令和7年11〜12月・55件）の意見と市の考え方、実施結果概要、計画修正案のPDF本文（自動生成・手編集不可）。
 data/official_pages/gikai/        こまき市議会だよりのPDF本文（自動生成・手編集不可）。紙面が画像のため本文テキストは取り出せず、その旨が記録される。
-data/events.json            カレンダーイベントデータ（日付キー＋12言語ラベル）。schedule.htmlのカレンダーが実行時にfetchして描画。イベントの追加・変更はこのファイルを編集する。
+data/events.json            カレンダーイベントデータ（日付キー＋14言語ラベル）。schedule.htmlのカレンダーが実行時にfetchして描画。イベントの追加・変更はこのファイルを編集する。
 data/site-facts.json        公式ページのスラッグとサイト内反映箇所の対応表（手動管理）。更新検知Issueに「更新候補箇所」を載せるために使用。
 data/school_news.json       再編対象8校の公式ホームページ新着記事（自動生成・手編集不可）。トップページのコーナーが実行時にfetchして描画。
 data/community_events.json  地域協議会イベント案内（自動生成・手編集不可）。community.htmlのコーナーが実行時にfetchして描画。
@@ -107,7 +107,7 @@ img/icon-192.png / icon-512.png / icon-maskable-512.png / icon-180.png  ウェ�
 ■ ページ別辞書（自動生成）
 data/i18n/pages/            各ページが実際に使うキーだけを切り出した辞書（<ページID>.<言語>.json、143ファイル）。
 .github/scripts/build_page_dicts.py が生成する。手編集不可。
-data/search/                サイト内検索の索引（<言語>.json、12言語＋ja-kids、2026-11-05）。
+data/search/                サイト内検索の索引（<言語>.json、14言語＋ja-kids、2026-11-05）。
 .github/scripts/build_search_index.py が生成する。手編集不可。js/main.js の SITE SEARCH が、検索の窓を開いたときに読む。
 data/crosslinks/            関連リンク「あわせて読みたい」（<ページ>.json、2026-11-10）。.github/scripts/build_crosslinks.py が
                             検索の索引の本文の近さから計算して生成する。手編集不可。js/main.js の CROSS LINKS が読む。
@@ -117,7 +117,7 @@ data/crosslinks/            関連リンク「あわせて読みたい」（<ペ
 robots.txt                  クローラ向けの許可設定とサイトマップの所在。全ページ許可。生成AIのクローラ（検索・回答用も学習用も）を名指しで許可（2026-11-24）。
 llms.txt                    生成AI向けのサイト案内（非公式・運営者・事実と見解の書き分け・ページと主な節の一覧）。.github/scripts/build_llms.py が生成。手編集不可。
 llms-full.txt               生成AI向けの本文の全文（日本語、検索の索引から）。build_llms.py が生成。手編集不可。
-sitemap.xml                 全11ページのサイトマップ。各URLに12言語＋x-defaultのhreflang相互参照を付与。
+sitemap.xml                 全11ページのサイトマップ。各URLに14言語＋x-defaultのhreflang相互参照を付与。
                             手動管理のため、ページを追加・削除したらここも更新すること。
 
 ■ GitHub Actions
@@ -177,7 +177,7 @@ CLAUDE.md                      Claude Code向けの開発ガイド。毎回要�
 docs/claude/*.md               CLAUDE.md から分けた詳細（links・i18n・pipelines・ui・pages-community・pages-review・pages-other・contacts・bus-map・seo・gates）。その作業のときに読む。
 CLAUDE_ja.md                   CLAUDE.mdの日本語説明ファイル。日本語話者向けにCLAUDE.mdの内容を解説。
 files.txt                      本ファイル。サイト構成ファイルの一覧と説明を手動管理するインデックス。
-calendar.<lang>.ics 購読できるカレンダー（12言語、自動生成・手編集不可）。schedule.html の「🔔 カレンダーアプリで購読する」から登録する。build_calendar.py が作る。
+calendar.<lang>.ics 購読できるカレンダー（14言語、自動生成・手編集不可）。schedule.html の「🔔 カレンダーアプリで購読する」から登録する。build_calendar.py が作る。
 .github/scripts/build_calendar.py events.json と自動で足す催しから calendar.<lang>.ics を作る。UID は画面の「📅 カレンダーに追加」と同じ。--check あり（auto_gates.py check 25）。
 .github/workflows/quiz-candidates.yml  東部たんけんクイズの候補を週1回 AI が探し Issue にする（サイトは変更しない）
 .github/scripts/quiz_candidates.py  候補を検査して Issue の本文に整える
@@ -186,7 +186,7 @@ data/pubcom_gen/<言語>.json  パブコメジェネレータの質問・選択�
 data/quiz_meta.json  クイズの問題の難しさ（1〜5）と、かんたん→むずかしいに並べたつながり（手で直す）
 data/quiz_facts.json クイズの「組み立てる問題」の元（手で直す）。確かめた事実（町・種類・年・月）と13言語の名前、型 gt_*。js/quiz.js の QUIZ GEN が出題のたびに問題を組み立てる（2026-11-28）
 pubcom/<ID>.html     パブリックコメント案件の要約ページ（2026-12-06、自動生成・手編集不可）。build_pubcom_pages.py が data/pubcom_summary/<ID>.json から作る。外国語は js/main.js の PUBCOM SUMMARY が描き直す
-data/pubcom_summary/<ID>.json  要約ページの中身（pubcom-summary.yml の AI が書き、check_pubcom_summary.py と監査AIを通ったもの）。12言語、【事実】の quote は ja だけで画面には出さない
+data/pubcom_summary/<ID>.json  要約ページの中身（pubcom-summary.yml の AI が書き、check_pubcom_summary.py と監査AIを通ったもの）。14言語、【事実】の quote は ja だけで画面には出さない
 data/pubcom_summary_index.json 要約ページのある案件のページID（自動生成）。council.html#pubcom と pubcom.html が「要約を読む」の有無に使う
 data/official_pages/pubcom_cases/  意見募集の案件の添付PDF（計画案）の本文（自動生成・手編集不可）。fetch_pdf_docs.py の pubcom_cases 群。pubcom-summary.yml だけが取り込む
 .github/workflows/pubcom-summary.yml 要約のない一覧の案件を1件選び、AI の起案（ja・en）→訳（10言語）→機械検査→監査AI→自動マージで要約ページを作る。失敗は Issue 📝

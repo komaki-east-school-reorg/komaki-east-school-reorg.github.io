@@ -22,6 +22,7 @@ import json
 import os
 import re
 import sys
+import unicodedata
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 os.chdir(ROOT)
@@ -241,6 +242,35 @@ def lang_lists():
         if f"?lang={lang}" not in sm:
             out.append(f"sitemap.xml に ?lang={lang} が無い")
     return out
+
+
+def language_counts():
+    """画面に書いた対応言語の数と一覧が、LANGS と合っているか（2026-12-12 ユーザー指示で数を明示したため）。
+    12言語から14言語に増えたとき、フッタに直接書いた一覧や「（12言語）」が古いまま残っていた。"""
+    d = dicts()
+    n, out = len(LANGS), []
+    for lang in LANGS + ["ja-kids"]:
+        for k in ("footer_langs", "langs_band", "langs_h", "langs_lead", "langs_tell", "meta_desc_index", "spread_use1"):
+            if k == "spread_use1" and lang == "ja-kids":
+                continue   # こどもむけは数を書かない
+            digits = "".join(str(unicodedata.digit(c, "")) if c.isdigit() else " " for c in d[lang].get(k, ""))
+            if str(n) not in digits.split():
+                out.append(f"{lang} {k}: 言語の数が {n} でない")
+        names = d[lang].get("footer_langs", "").count("・") + 1
+        if names != n:
+            out.append(f"{lang} footer_langs: 一覧が {names} 言語（{n} のはず）")
+    for p, pat in (("index.html", r'data-lang-go="'), ("site.html", r'data-lang-go="'),
+                   ("404.html", r'<a href="index\.html(?:\?lang=[a-z]+)?" lang="')):
+        got = len(re.findall(pat, read(p)))
+        if got != n:
+            out.append(f"{p}: 言語の一覧が {got} 件（{n} のはず）")
+    for p in sorted(glob.glob("*.html") + glob.glob("events/*.html") + glob.glob("qa/*.html") + glob.glob("pubcom/*.html")):
+        m = re.search(r'data-i18n="footer_langs">([^<]*)<', read(p))
+        if m and m.group(1) != d["ja"]["footer_langs"]:
+            out.append(f"{p}: フッタに直接書いた言語の一覧が辞書と違う")
+    if f"- {n}言語で読めます" not in read("llms.txt"):
+        out.append("llms.txt: 言語の数が違う（build_llms.py）")
+    return cap(out)
 
 
 def meta_desc_length():
@@ -744,6 +774,7 @@ CHECKS = [
     ("使われていない辞書のキー", unused_keys),
     ("訳の抜け（言語・こどもむけ）", missing_translations),
     ("言語の一覧の食い違い", lang_lists),
+    ("対応言語の数の書き方", language_counts),
     ("meta description の長さ", meta_desc_length),
     ("target=_blank に rel=noopener が無い", blank_without_noopener),
     ("画像の属性・挿絵の文字", images),

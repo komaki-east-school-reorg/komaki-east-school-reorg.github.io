@@ -56,7 +56,7 @@ python3 .github/scripts/site_lint.py             # サイトの点検（止め�
 python3 .github/scripts/auto_gates.py            # 全体の検査（「許可されていないファイル」「evidence.json」の NG は人の変更では出てよい。それ以外の NG を無くす）
 ```
 
-辞書（`data/i18n/*.json`）は14言語＋こどもむけの15枚（ur / th は部分翻訳）。新しい文言は最低でも `ja` と `en` に入れます。
+辞書（`data/i18n/*.json`）は14言語＋こどもむけの15枚。新しい文言は最低でも `ja` と `en` に入れます。
 
 ## 5. 触ってはいけないもの
 
