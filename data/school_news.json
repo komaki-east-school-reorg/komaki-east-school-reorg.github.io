@@ -1,8 +1,66 @@
 {
-  "fetched_at": "2026-12-11T11:47:14Z",
+  "fetched_at": "2026-12-12T12:03:12Z",
   "source": "各校公式ホームページ（小牧市立学校）",
   "max_items": 3,
   "schools": [
+    {
+      "slug": "shinooka-j",
+      "level": "jhs",
+      "names": {
+        "ja": "篠岡中学校",
+        "ja_kids": "しのおか中学校",
+        "en": "Shinooka Junior High",
+        "zh": "篠冈中学"
+      },
+      "url": "https://www.komaki-aic.ed.jp/shinooka-j/",
+      "latest_date": "2026-12-12",
+      "items": [
+        {
+          "title": "ジュニア奉仕団 歳末助け合い募金",
+          "date": "2026-12-12",
+          "url": "https://www.komaki-aic.ed.jp/shinooka_j/weblog/136808920?tm=20261212133818"
+        },
+        {
+          "title": "１年生 職業調べオリエンテーション",
+          "date": "2026-12-11",
+          "url": "https://www.komaki-aic.ed.jp/shinooka_j/weblog/136807292?tm=20261211172111"
+        },
+        {
+          "title": "１年生 朝読書の風景",
+          "date": "2026-12-11",
+          "url": "https://www.komaki-aic.ed.jp/shinooka_j/weblog/136801246?tm=20261211091625"
+        }
+      ]
+    },
+    {
+      "slug": "toryo-j",
+      "level": "jhs",
+      "names": {
+        "ja": "桃陵中学校",
+        "ja_kids": "とうりょう中学校",
+        "en": "Toryo Junior High",
+        "zh": "桃陵中学"
+      },
+      "url": "https://www.komaki-aic.ed.jp/toryo-j/",
+      "latest_date": "2026-12-11",
+      "items": [
+        {
+          "title": "１年生 職業新聞発表",
+          "date": "2026-12-11",
+          "url": "https://www.komaki-aic.ed.jp/toryo_j/weblog/136807105?tm=20261211210340"
+        },
+        {
+          "title": "【サッカー部】 愛日大会敗退",
+          "date": "2026-12-07",
+          "url": "https://www.komaki-aic.ed.jp/toryo_j/weblog/136777029?tm=20261207171713"
+        },
+        {
+          "title": "陶小の子たちと",
+          "date": "2026-12-07",
+          "url": "https://www.komaki-aic.ed.jp/toryo_j/weblog/136777157?tm=20261207173037"
+        }
+      ]
+    },
     {
       "slug": "sue-e",
       "level": "elem",
@@ -29,35 +87,6 @@
           "title": "12/9 理科：物のあたたまり方（４年生）",
           "date": "2026-12-09",
           "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136787699?tm=20261209113957"
-        }
-      ]
-    },
-    {
-      "slug": "shinooka-j",
-      "level": "jhs",
-      "names": {
-        "ja": "篠岡中学校",
-        "ja_kids": "しのおか中学校",
-        "en": "Shinooka Junior High",
-        "zh": "篠冈中学"
-      },
-      "url": "https://www.komaki-aic.ed.jp/shinooka-j/",
-      "latest_date": "2026-12-11",
-      "items": [
-        {
-          "title": "１年生 職業調べオリエンテーション",
-          "date": "2026-12-11",
-          "url": "https://www.komaki-aic.ed.jp/shinooka_j/weblog/136807292?tm=20261211172111"
-        },
-        {
-          "title": "１年生 朝読書の風景",
-          "date": "2026-12-11",
-          "url": "https://www.komaki-aic.ed.jp/shinooka_j/weblog/136801246?tm=20261211091625"
-        },
-        {
-          "title": "１年生 トクトクタイム",
-          "date": "2026-12-11",
-          "url": "https://www.komaki-aic.ed.jp/shinooka_j/weblog/136801219?tm=20261211091426"
         }
       ]
     },
@@ -174,35 +203,6 @@
           "title": "６年生：薬物乱用防止教室",
           "date": "2026-12-07",
           "url": "https://www.komaki-aic.ed.jp/momogaoka_e/weblog/136773630?tm=20261207121042"
-        }
-      ]
-    },
-    {
-      "slug": "toryo-j",
-      "level": "jhs",
-      "names": {
-        "ja": "桃陵中学校",
-        "ja_kids": "とうりょう中学校",
-        "en": "Toryo Junior High",
-        "zh": "桃陵中学"
-      },
-      "url": "https://www.komaki-aic.ed.jp/toryo-j/",
-      "latest_date": "2026-12-07",
-      "items": [
-        {
-          "title": "【サッカー部】 愛日大会敗退",
-          "date": "2026-12-07",
-          "url": "https://www.komaki-aic.ed.jp/toryo_j/weblog/136777029?tm=20261207171713"
-        },
-        {
-          "title": "陶小の子たちと",
-          "date": "2026-12-07",
-          "url": "https://www.komaki-aic.ed.jp/toryo_j/weblog/136777157?tm=20261207173037"
-        },
-        {
-          "title": "1205 女子バスケットボール部 公式戦初勝利！",
-          "date": "2026-12-06",
-          "url": "https://www.komaki-aic.ed.jp/toryo_j/weblog/136770838?tm=20261206130400"
         }
       ]
     },
