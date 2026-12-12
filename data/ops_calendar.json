@@ -2,14 +2,6 @@
   "description": "運用カレンダー（人の手でしか直せない、期限つきの作業）。2026-11-08 追加。.github/scripts/check_ops_calendar.py が毎日読み、期限の notice_days 日前になったら Issue（⏰ 運用作業の期限）で知らせる。HTML の data-expires と辞書の data-until はここに書かなくても自動で拾う。一度きりの項目は、済んだらここから消す。repeat（yearly＝毎年 due の月日／monthly＝毎月 due の日）の項目は消さない。covers に自動で拾う項目の id（auto-expires-日付 / auto-until-日付）を書くと、その自動の項目は出さずにこちらの説明で知らせる。一覧を見るには python3 .github/scripts/check_ops_calendar.py --list",
   "items": [
     {
-      "id": "pr-card-tokadai",
-      "due": "2026-12-12",
-      "notice_days": 14,
-      "covers": "auto-expires-2026-12-12",
-      "title": "桃花台を考える会の PR カードが自動で外れる",
-      "how": "index.html・community.html・schedule.html の aside.pr-card（と schedule.html の .pr-section）。次のポスターが届いていれば画像と pr_tk_* を差し替えて data-expires を新しい日付に、無ければ3ページから削除する。"
-    },
-    {
       "id": "reach-search-titles",
       "due": "2026-12-01",
       "notice_days": 7,

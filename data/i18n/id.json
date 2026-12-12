@@ -1207,10 +1207,6 @@
   "actions_lead": "Acara dan kegiatan di wilayah ini. Ada yang dimulai oleh warga atau kelompok setempat, ada yang diumumkan dewan komunitas lewat surat edaran, dan ada yang berasal dari pusat anak di wilayah ini; label pada tiap item menunjukkan siapa pelaksananya. Ini bukan pengumuman resmi kota, jadi pastikan detailnya ke masing-masing sumber.",
   "actions_more": "Lihat bersama info acara dewan komunitas →",
   "actions_note": "Tanggal dan detail dapat berubah. Untuk informasi terbaru dan cara ikut serta, lihat kanal masing-masing kelompok. Informasi resmi soal reorganisasi ada di <a href=\"index.html#news\">“Berita dari situs kota” pada halaman utama</a>.",
-  "pr_tk_h": "Tokadai wo Kangaeru Kai mencari anggota baru",
-  "pr_tk_p": "Kelompok warga yang mengadakan festival musik, ceramah, dan seminar tentang hunian dan rumah kosong. Kelompok ini mencari anggota baru agar kegiatannya berlanjut mulai tahun fiskal berikutnya. Anda boleh sekadar melihat rapat rutinnya pada Sabtu, 12 Desember, pukul 10.00–11.00 (Pusat Komunitas Timur, ruang belajar lantai 2).",
-  "pr_tk_link": "Lihat Instagram (@tokadai_komaki)",
-  "pr_tk_note": "Pemberitahuan dari kelompok warga. Ini bukan perekrutan oleh kota. (Dalam bahasa Jepang)",
   "tobu_actions_h": "Kabar penataan wilayah timur<small>Eastern District Updates</small>",
   "tobu_actions_lead": "Kegiatan di wilayah timur yang diumumkan Kantor Pembangunan Wilayah Timur kota: acara mendatang dan perkembangan dua bulan terakhir.",
   "tobu_actions_note": "🔄 Diambil otomatis setiap hari; judul diterjemahkan otomatis. Setiap judul tertaut ke halaman kota (berbahasa Jepang).",
@@ -2709,7 +2705,7 @@
   "hy_s2_src": "Linimasa: “Hikosen” No. 100 dan edisi 30 tahun. Asal-usul: situs pribadi sejarah lokal. Urban Fair ’91: edisi 30 tahun dan situs “Anokoro Nagoya”. Situs ini belum memeriksa catatan resmi (1991) dan buku Tokadai: Catatan Kota (1998).",
   "meta_title_history": "Membaca Catatan Wilayah Timur – Rencana Penataan Ulang Sekolah Komaki Timur (Shinooka)",
   "pcg_h": "Pembuat Pendapat Konsultasi Publik",
-  "meta_desc_pubcom": "Tulis pendapat untuk konsultasi publik Kota Komaki hanya dengan menjawab pertanyaan. Teks tersusun rapi dan isian Anda tidak keluar dari perangkat.",
+  "meta_desc_pubcom": "Tulis pendapat untuk konsultasi publik (public comment) Kota Komaki hanya dengan menjawab pertanyaan. Tersusun berurutan: bagian, pokok pendapat, usulan perubahan, dan alasan; yang Anda ketik tidak keluar dari perangkat.",
   "pcg_lead": "Pilih rencana yang sedang dimintakan pendapat oleh kota dan jawab pertanyaannya; Anda akan mendapat pendapat dalam bentuk yang mudah diterima dan dipertimbangkan kota. Ada juga kolom bebas. Saat ini hanya untuk Kota Komaki.",
   "pcg_gen_h": "Tulis pendapat Anda<small>Write Your Comment</small>",
   "pcg_gen_lead": "Pilihan hanyalah contoh cara menulis; situs ini tidak menentukan isi pendapat Anda. Kirimkan sendiri teks yang jadi dengan cara yang tertera di halaman kota.",
@@ -2719,7 +2715,7 @@
   "pcg_about_li1": "Konsultasi diambil otomatis setiap hari dari halaman konsultasi publik kota. Semua konsultasi yang sedang dibuka bisa dipilih, apa pun bidangnya.",
   "pcg_about_li2": "Bentuknya mengikuti isian formulir kota (alamat, nama, kategori, pendapat) dan hal yang tidak dianggap pendapat oleh kota (hanya setuju/tidak tanpa alasan; tanpa alamat atau nama).",
   "pcg_about_li3": "Daftar bagian adalah ringkasan singkat situs ini atas nama bab dan butir dalam dokumen kota. Nomor halaman mengikuti daftar isi dokumen.",
-  "pcg_about_li4": "Isian Anda hanya disusun menjadi teks di perangkat ini; tidak disimpan atau dikirim. AI hanya dipakai bila Anda memilihnya.",
+  "pcg_about_li4": "Yang Anda ketik hanya diubah menjadi teks di perangkat ini dan tidak dikirim. Hanya jika Anda memilih “Simpan draf di perangkat ini”, isinya disimpan di perangkat, tanpa alamat dan nama. AI hanya dipakai jika Anda memilihnya.",
   "pcg_more_link": "Lihat semua konsultasi publik (termasuk yang sudah ditutup dan hasilnya) →",
   "pcg_contact_h": "Kontak<small>Who to Contact</small>",
   "rel_pubcom_council": "Lihat daftar konsultasi publik dan hasilnya",
@@ -2758,5 +2754,6 @@
   "langs_li2": "Teks bahasa asing diterjemahkan dengan AI dari bahasa Jepang di situs ini. Jika ada yang sulit dipahami, beri tahu kami lewat <a href=\"#translation\">bagian terjemahan</a>.",
   "langs_li3": "Sebagian besar halaman tautan, seperti dokumen kota dan situs sekolah, berbahasa Jepang. Pada versi Urdu dan Thai, soal kuis muncul dalam bahasa Inggris.",
   "langs_tell_h": "Beri tahu kenalan Anda",
-  "langs_tell": "Informasi tentang reorganisasi sekolah di Komaki bagian timur (Shinooka) bisa dibaca dalam 14 bahasa. https://komaki-east-school-reorg.github.io/site.html#languages"
+  "langs_tell": "Informasi tentang reorganisasi sekolah di Komaki bagian timur (Shinooka) bisa dibaca dalam 14 bahasa. https://komaki-east-school-reorg.github.io/site.html#languages",
+  "pcg_about_li5": "Agar orang menulis dengan kata-katanya sendiri, tidak disediakan contoh teks yang sudah jadi."
 }

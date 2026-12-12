@@ -3613,7 +3613,8 @@ main h2, main h3, main h4 { overflow-wrap: break-word; }
   .event-item > div { min-width: 0; }
 }
 
-/* ===== PR（桃花台を考える会の仲間募集。community / index / schedule、2026-11-02）=====
+/* ===== PR カード（共通の部品。いま載せているカードは無い）=====
+   載せ方・HTML のひな形・終わったときに消すもの：docs/claude/pr-card.md
    画像はポスターそのもの（文字入り）。説明はとなりの文で読めるようにし、画像のリンクは
    読み上げ・Tab から外してある（同じ行き先のリンクが本文にあるため）。 */
 .pr-section { padding-bottom: 0; }
@@ -4144,13 +4145,64 @@ html:lang(ja) .sn-gist { display: none; }
 .pcg-ai-adv[open] > summary { margin-bottom: .6rem; }
 .pcg-reset { background: none; border: 0; padding: 0; color: var(--text-muted); text-decoration: underline; cursor: pointer; font: inherit; font-size: .86rem; }
 .pcg-reset[hidden] { display: none; }
+/* 2026-12-12 高性能化：箇所の中身・修正案・点検・印刷・下書き */
+.pcg-group--list .pcg-choices { flex-direction: column; align-items: stretch; }
+.pcg-info { background: var(--primary-light); border-inline-start: 4px solid var(--primary); border-radius: var(--radius-sm); padding: .8rem 1rem; margin-bottom: 1rem; }
+.pcg-info-h { font-family: var(--heading-font); font-weight: 800; font-size: .88rem; color: var(--primary-dark); margin: 0 0 .25rem; }
+.pcg-info-d { margin: 0 0 .7rem; line-height: 1.75; }
+.pcg-ask { margin: 0; padding-inline-start: 1.2rem; line-height: 1.75; }
+.pcg-op-n { display: inline-block; background: var(--primary); color: #fff; border-radius: var(--radius-pill); font-size: .8rem; padding: .1rem .7rem; margin-inline-end: .5rem; }
+.pcg-select { width: 100%; padding: .5rem .65rem; border: 1px solid var(--border); border-radius: var(--radius-sm); font: inherit; font-size: .95rem; background: #fff; }
+.pcg-select:focus { outline: 3px solid var(--accent); outline-offset: 1px; }
+.pcg-egs .pcg-field, .pcg-fix-fields .pcg-field { border-inline-start: 3px solid var(--accent); padding-inline-start: .8rem; }
+.pcg-op-bar { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; margin-top: .3rem; }
+.pcg-state { min-height: 0; }
+.pcg-state .pcg-warn, .pcg-state .pcg-note { margin: 0; }
+.pcg-mirror { margin: .3rem 0 1rem; border: 1px solid var(--border); border-radius: var(--radius-sm); padding: .6rem .9rem; background: #fff; }
+.pcg-mirror > summary { cursor: pointer; font-weight: 700; color: var(--primary); }
+.pcg-mirror-t { white-space: pre-wrap; overflow-wrap: anywhere; font: inherit; font-size: .92rem; line-height: 1.75; margin: .5rem 0 0; }
+.pcg-tr { margin: 0 0 1rem; }
+.pcg-tr:empty { display: none; }
+.pcg-tr-list { margin: .5rem 0 0; font-size: .9rem; line-height: 1.7; }
+.pcg-tr-list dt { font-weight: 700; margin-top: .5rem; }
+.pcg-tr-list dd { margin: 0; margin-inline-start: 1rem; }
+.pcg-tr-back { color: var(--text-muted); }
+.pcg-check { border: 2px solid var(--border); border-radius: var(--radius-sm); background: #fff; padding: .8rem 1rem; margin: .6rem 0 1rem; }
+.pcg-check-h { font-family: var(--heading-font); font-weight: 800; margin: 0 0 .35rem; }
+.pcg-check ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .35rem; }
+.pcg-check li { font-size: .9rem; line-height: 1.65; padding-inline-start: 1.5rem; position: relative; }
+.pcg-check li::before { position: absolute; inset-inline-start: 0; font-weight: 800; }
+.pcg-check li.is-ng { color: var(--against-color); font-weight: 700; }
+.pcg-check li.is-ng::before { content: "✕"; }
+.pcg-check li.is-warn::before { content: "！"; color: #8a6a00; }
+.pcg-check-ok { margin: 0; color: var(--for-color); font-weight: 700; }
+.pcg-days { font-weight: 800; margin: 0 0 .3rem; }
+.pcg-draft { border-block-start: 1px dashed var(--border); padding-block-start: .9rem; margin: 1rem 0 .4rem; }
+.pcg-draft > .pcg-note { margin-inline-start: .3rem; }
+.pcg-found { background: var(--accent-light); border: 2px solid var(--accent); border-radius: var(--radius); padding: .9rem 1.1rem; }
+.pcg-found p { margin: 0; }
+#pcg-sheet { display: none; }
 .pcg-about { padding-inline-start: 1.2rem; display: grid; gap: .5rem; }
 .pcg-more { margin-top: 1rem; font-weight: 700; }
 .pcg-noscript { padding: 1rem; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--white); }
 @media (forced-colors: active) {
   .pcg-choice:has(input:checked) { outline: 2px solid Highlight; }
   .pcg-case.is-on { outline: 2px solid Highlight; }
+  .pcg-info, .pcg-found { border: 1px solid CanvasText; border-inline-start-width: 4px; }
+  .pcg-op-n { border: 1px solid CanvasText; }
   .pcg-submit { border: 1px solid CanvasText; border-inline-start-width: 4px; }
+}
+@media print {
+  .pcg-printing body > *:not(#pcg-sheet) { display: none !important; }
+  .pcg-printing #pcg-sheet { display: block; color: #000; background: #fff; font-size: 11pt; line-height: 1.7; }
+  #pcg-sheet h1 { font-size: 14pt; text-align: center; margin: 0 0 6mm; color: #000; }
+  #pcg-sheet .pcg-sheet-date { text-align: end; margin: 0 0 3mm; }
+  #pcg-sheet .pcg-sheet-row { display: flex; gap: 6mm; border-bottom: .3mm solid #000; margin: 0 0 2.5mm; min-height: 7mm; }
+  #pcg-sheet .pcg-sheet-row b { min-width: 14mm; }
+  #pcg-sheet .pcg-sheet-row i { font-style: normal; margin-inline-end: 6mm; padding: 0 1.5mm; border: .3mm solid transparent; }
+  #pcg-sheet .pcg-sheet-row i.is-on { border-color: #000; border-radius: 4mm; }
+  #pcg-sheet .pcg-sheet-body { white-space: pre-wrap; border: .3mm solid #000; padding: 4mm; margin-top: 5mm; }
+  #pcg-sheet .pcg-sheet-to { margin: 4mm 0 0; }
 }
 @media print { .pcg-ai, .pcg-bar, .pcg-reset { display: none; } .pcg-out { border: 1px solid #000; min-height: 0; } }
 

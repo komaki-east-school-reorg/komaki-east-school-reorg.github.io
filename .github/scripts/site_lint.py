@@ -723,30 +723,39 @@ def static_seo():
 
 
 def pubcom_gen_topics():
-    """募集中のパブリックコメントに、パブコメジェネレータの論点（data/pubcom_gen/ja.json の cases）があるか（2026-12-06）。
-    ジェネレータは募集中の案件をすべて対象にする（ユーザー指示）ので、新しい案件が拾われたら資料の目次を読んで
-    12言語の data/pubcom_gen/<言語>.json に論点を足す。無くても共通の質問だけで動くので、止めずに知らせる。
-    あわせて、ja にある論点のキーがほかの言語とそろっているかも見る。"""
+    """募集中のパブリックコメントに、パブコメジェネレータの箇所の中身（data/pubcom_gen/cases/<ID>.json）があるか（2026-12-12）。
+    ジェネレータは募集中の案件をすべて対象にする（2026-12-06 ユーザー指示）。無くても共通の質問だけで動くので、止めずに知らせる。
+    中身の形と根拠は auto_gates check 33（check_pubcom_gen.py）が見る。あわせて、画面の文が14言語でそろっているかも見る。"""
     out = []
     try:
         gen = json.load(open("data/pubcom.json", encoding="utf-8")).get("gen", [])
         ja = json.load(open("data/pubcom_gen/ja.json", encoding="utf-8"))
+        en = json.load(open("data/pubcom_gen/en.json", encoding="utf-8"))
     except Exception as e:
         return [f"読めない: {e}"]
     today = datetime.date.today().isoformat()
     for c in gen:
-        if c.get("start", "") <= today <= c.get("end", "") and c.get("id") not in ja.get("cases", {}):
-            out.append(f"{c.get('id')}「{c.get('title', '')}」（{c.get('end')} まで）に論点が無い — 資料の目次から data/pubcom_gen/<言語>.json の cases に足す")
-    for f in sorted(glob.glob("data/pubcom_gen/*.json")):
-        if f.endswith("/ja.json"):
+        if c.get("start", "") <= today <= c.get("end", "") and not os.path.isfile(f"data/pubcom_gen/cases/{c.get('id')}.json"):
+            out.append(f"{c.get('id')}「{c.get('title', '')}」（{c.get('end')} まで）に箇所の中身が無い — "
+                       "📝 の Issue を見るか、docs/claude/pages-other.md の手順で data/pubcom_gen/cases/ に足す")
+    for lang in LANGS[1:]:
+        p = f"data/pubcom_gen/{lang}.json"
+        if not os.path.isfile(p):
+            out.append(f"{p} が無い")
             continue
-        d = json.load(open(f, encoding="utf-8"))
-        for cid, case in ja.get("cases", {}).items():
-            a = [t["k"] for t in case["topics"]]
-            b = [t["k"] for t in d.get("cases", {}).get(cid, {}).get("topics", [])]
-            if a != b:
-                out.append(f"{f}: 案件 {cid} の論点が ja とそろっていない")
-    return out
+        d = json.load(open(p, encoding="utf-8"))
+        for g, want in (("ui", ja["ui"]), ("out", en["out"])):
+            miss = sorted(set(want) - set(d.get(g, {})))
+            extra = sorted(set(d.get(g, {})) - set(want))
+            if miss or extra:
+                out.append(f"{p} {g}: 足りない {miss[:6]} ／ 余分 {extra[:6]}")
+            for k, v in want.items():
+                if g == "ui" and sorted(re.findall(r"\{[a-z]+\}", v)) != sorted(re.findall(r"\{[a-z]+\}", d.get(g, {}).get(k, v))):
+                    out.append(f"{p} {g}.{k}: 波かっこの部分が ja と違う")
+        for g, items in ja["common"].items():
+            if [x["k"] for x in items] != [x["k"] for x in d.get("common", {}).get(g, [])]:
+                out.append(f"{p} common.{g}: 選択肢が ja とそろっていない")
+    return cap(out)
 
 
 def pubcom_summary_missing():
@@ -790,7 +799,7 @@ CHECKS = [
     ("許可する市の URL の記載もれ", permitted_sync),
     ("関連リンクの偏り", crosslink_balance),
     ("静的な構造化データの古さ", static_seo),
-    ("パブコメジェネレータの論点が無い募集中の案件", pubcom_gen_topics),
+    ("パブコメジェネレータの箇所の中身・画面の文", pubcom_gen_topics),
     ("パブコメの要約ページが無い募集中の案件", pubcom_summary_missing),
 ]
 

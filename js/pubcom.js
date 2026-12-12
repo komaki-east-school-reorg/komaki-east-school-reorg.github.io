@@ -1,28 +1,42 @@
-/* ===== PUBCOM GEN（パブコメジェネレータ。pubcom.html。2026-12-05 ユーザー指示） =====
+/* ===== PUBCOM GEN（パブコメジェネレータ。pubcom.html。2026-12-05 ユーザー指示、2026-12-12 高性能化） =====
    市のパブリックコメント（意見募集）の案件を選び、質問に答える（自由記載あり）と、
-   行政が受け取って検討しやすい形（該当箇所 → 意見の要旨 → 理由 → 具体的な提案）の日本語の意見文を組み立てる。
+   行政が受け取って検討しやすい形（該当箇所 → 要旨 → 修正案 → 理由 → 求めること）の日本語の意見文を組み立てる。
    ・案件は data/pubcom.json（build_pubcom.py の生成物）の gen＝絞り込みをしないすべての案件のうち、今日が募集期間内のものだけ
      （終わった案件は選べない。2026-12-06 ユーザー指示「募集中の案件はすべてジェネレータの対象に」。council.html の一覧は items のまま絞る）。?id=<ページID> で直接選べる。
-   ・質問・選択肢・案件ごとの論点は data/pubcom_gen/<言語>.json（手で書く）。l は画面の文、o は意見文に入る
-     日本語（ja.json だけが持つ）。表示言語 → en → ja の順に補う（i18n.js と同じ連鎖）。
-   ・組み立てはこの端末の中だけ（AI なし）。住所・氏名は文に差し込むだけで、保存も送信もしない。
-   ・オプションの AI（ユーザー決定 2026-12-05）：①依頼文をコピーして読者が自分の AI に貼る
+   ・質問・選択肢は data/pubcom_gen/<言語>.json（手で書く）。l は画面の文、o は意見文に入る日本語（ja.json だけが持つ）。
+     案件ごとの箇所の中身（案に書いてあること・使える数字・考えるための問い）は data/pubcom_gen/cases/<ID>.json
+     （1案件1ファイル。形は check_pubcom_gen.py の説明）。表示言語 → en → ja の順に補う（i18n.js と同じ連鎖）。
+   ・組み立てと点検はこの端末の中だけ（AI なし）。住所・氏名は文に差し込むだけで、保存も送信もしない。
+     下書きは「この端末に下書きを残す」を選んだ人だけ localStorage に残す（住所・氏名は入れない。募集が終わったら消す）。
+   ・自由に書いた外国語は、ブラウザ内蔵の翻訳（Translator API）があるときだけ、端末の中で日本語にできる。
+   ・オプションの AI（ユーザー決定 2026-12-05・12-12）：①依頼文をコピーして読者が自分の AI に貼る
      ②読者自身の Claude API キーで、この画面から api.anthropic.com を直接呼ぶ（キーは既定 sessionStorage、
-     「記憶する」を選んだときだけ localStorage）。どちらも住所・氏名を含む頭の部分は送らず、意見の本文だけを渡す。
+     「記憶する」を選んだときだけ localStorage）。どちらも住所・氏名は送らず、意見の本文だけを渡す。
      送り先は auto_gates.py の PERMITTED_HOSTS で、このファイルだけに許してある。
-   ・当サイトの見解は入れない（それは review / analysis だけ）。選択肢は賛否どちらにも偏らないように並べる。 */
+   ・当サイトの見解は入れない（それは review / analysis だけ）。選択肢と問いは賛否どちらにも偏らないように並べる。
+   ・同じ文の大量提出を助けない：完成した模範例や「別の言い回しで作り直す」機能は付けない（2026-12-12）。 */
 (function () {
   var root = document.getElementById('pcg');
   if (!root) return;
   var API_URL = 'https://api.anthropic.com/v1/messages';
   var API_MODEL = 'claude-opus-5-5';
   var KEY_STORE = 'komaki_pcg_key';
+  var DRAFT_STORE = 'komaki_pcg_draft';
+  var LONG = 4000;          // これより長いと、分けて出す方法を案内する（市のフォームの上限は公表されていない）
+  var MAX_SAME = 3;         // 同じ箇所に出せる意見の数
+  var FIX = {add: ['a', 'b'], num: ['a', 'b'], reword: ['a', 'b'], cut: ['a'], keep: ['a']};
   var TAIL = /\s*(に係る意見募集について|に関するパブリックコメント|に係るパブリックコメント|に対する意見募集)$/;   // main.js の PUBCOM_TAIL と同じ
+  // Chrome の Translator API が日本語へ訳せる言語のうち、このサイトにあるもの（使えるかは実行時に確かめる）
+  var TR_LANGS = {en: 1, pt: 1, vi: 1, es: 1, zh: 1, id: 1, ko: 1, tr: 1, th: 1};
 
   var lang = window.KomakiLang ? window.KomakiLang() : 'ja';
-  var JA = null, U = {}, C = {}, TOP = {}, cases = [];
+  var JA = null, EN = null, LO = null, U = {}, C = {}, cases = [];
+  var CASE = {};      // 案件ごとの中身（data/pubcom_gen/cases/<ID>.json）。無い案件は null
   var SUMMARY = {};   // 要約ページのある案件（data/pubcom_summary_index.json）
-  var st = null, aiText = null, aiBusy = false;
+  var st = null, aiBusy = false;
+  var stash = {};     // 案件を選び直しても答えが消えないように、案件ごとにとっておく
+  var who = {resid: '', attrs: {}, attrOther: '', addr: '', name: ''};   // 案件が変わっても同じ人
+  var draftOn = false;
 
   function getJSON(url) {
     return fetch(url).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); });
@@ -34,109 +48,277 @@
     if (text != null) n.textContent = text;
     return n;
   }
+  function count(name) { if (window.KomakiCount) window.KomakiCount('pubcom-gen/' + name); }
   function u(k) { return U[k] != null ? U[k] : ''; }
+  function fill(t, o) { return String(t || '').replace(/\{([a-z]+)\}/g, function (m, k) { return o[k] != null ? o[k] : m; }); }
   function today() {
     var d = new Date();
     return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
   }
-  function fmtDate(iso) {
+  function locale() {
+    return lang === 'ja' ? 'ja-JP' : lang === 'es' ? 'es-419' : lang === 'th' ? 'th-TH-u-ca-gregory' : lang;
+  }
+  function fmtDate(iso, withDay) {
     var d = new Date(iso + 'T00:00:00');
     if (isNaN(d)) return iso || '';
-    var loc = lang === 'ja' ? 'ja-JP' : lang === 'es' ? 'es-419' : lang === 'th' ? 'th-TH-u-ca-gregory' : lang;
-    return d.toLocaleDateString(loc, {year: 'numeric', month: lang === 'ja' ? 'long' : 'short', day: 'numeric'});
+    var o = {year: 'numeric', month: lang === 'ja' ? 'long' : 'short', day: 'numeric'};
+    if (withDay) o.weekday = 'short';
+    return d.toLocaleDateString(locale(), o);
   }
   function jaDate(iso) {
     var p = iso.split('-');
     return +p[0] + '年' + (+p[1]) + '月' + (+p[2]) + '日';
   }
+  function daysLeft(iso) {
+    return Math.round((new Date(iso + 'T00:00:00') - new Date(today() + 'T00:00:00')) / 86400000);
+  }
   function shortTitle(t) { return String(t || '').replace(TAIL, ''); }
 
   /* ---------- 辞書を重ねる ---------- */
   function byKey(list) { var m = {}; (list || []).forEach(function (x) { m[x.k] = x; }); return m; }
-  function merge(ja, en, lo) {
-    var dicts = [lo, en].filter(Boolean);
-    U = Object.assign({}, ja.ui, en ? en.ui : {}, lo ? lo.ui : {});
+  function merge() {
+    var dicts = [LO, EN].filter(Boolean);
+    U = Object.assign({}, JA.ui, EN ? EN.ui : {}, LO ? LO.ui : {});
     C = {};
-    Object.keys(ja.common).forEach(function (g) {
+    Object.keys(JA.common).forEach(function (g) {
       var others = dicts.map(function (d) { return byKey(d.common && d.common[g]); });
-      C[g] = ja.common[g].map(function (x) {
+      C[g] = JA.common[g].map(function (x) {
         var lab = x.l;
         for (var i = 0; i < others.length; i++) { if (others[i][x.k]) { lab = others[i][x.k].l; break; } }
         return {k: x.k, l: lab, o: x.o || x.l};
       });
     });
-    TOP = {};
-    Object.keys(ja.cases || {}).forEach(function (id) {
-      var others = dicts.map(function (d) { return byKey(d.cases && d.cases[id] && d.cases[id].topics); });
-      TOP[id] = ja.cases[id].topics.map(function (x) {
+  }
+  // 表示言語の見出し・文型（「この文の意味」に使う）。無ければ en → ja
+  function outLocal(k) {
+    return (LO && LO.out && LO.out[k]) || (EN && EN.out && EN.out[k]) || JA.out[k] || '';
+  }
+
+  /* ---------- 箇所（案件ごとの中身） ---------- */
+  function topicList() {
+    var c = CASE[st.c], list = [];
+    if (c) {
+      var J = c.lang.ja, full = lang === 'ja' || lang === 'en';
+      var mine = c.lang[lang] || c.lang.en || J, en = c.lang.en || J;
+      list = c.base.map(function (b) {
+        var j = J[b.k], m = mine[b.k] || en[b.k] || j, e = en[b.k] || j;
+        return {
+          k: b.k, p: b.p || '', l: m.l, o: j.l, d: m.d, src: b.src,
+          // 小見出しは市の資料の見出しなので、日本語と英語だけを持つ（ほかの言語では英語を出し、日本語も並べる）
+          sub: (b.sub || []).map(function (s) {
+            return {k: s.k, p: s.p, o: j.sub[s.k], l: (m.sub && m.sub[s.k]) || (e.sub && e.sub[s.k]) || j.sub[s.k]};
+          }),
+          // 使える数字・問いは、訳のあるものだけを出す。言語を切り替える前に選んだものは、文から落とさない（show）
+          n: (b.n || []).map(function (x) {
+            var own = m.n && m.n[x.k];
+            return {k: x.k, o: j.n[x.k], l: own || (e.n && e.n[x.k]) || j.n[x.k], show: !!(full || own)};
+          }),
+          ask: m.ask || []
+        };
+      });
+    } else {
+      // 案件ごとの中身がまだ無い案件：箇所の名前だけ（あれば）
+      var ja = (JA.cases || {})[st.c], others = [LO, EN].filter(Boolean).map(function (d) { return byKey(((d.cases || {})[st.c] || {}).topics); });
+      list = ((ja && ja.topics) || []).map(function (x) {
         var lab = x.l;
         for (var i = 0; i < others.length; i++) { if (others[i][x.k]) { lab = others[i][x.k].l; break; } }
-        return {k: x.k, l: lab, p: x.p || '', o: x.l + (x.p ? '（' + x.p + '）' : '')};
+        return {k: x.k, p: x.p || '', l: lab, o: x.l, d: '', sub: [], n: [], ask: []};
       });
-    });
+    }
+    return list;
   }
+  var _defs = null;
+  function topicDefs() {
+    if (!_defs) {
+      _defs = topicList();
+      _defs.push({k: '_all', p: '', l: u('topic_all'), o: JA.out.all, d: '', sub: [], n: [], ask: []});
+      _defs.push({k: '_other', p: '', l: u('topic_other'), o: '', d: '', sub: [], n: [], ask: []});
+    }
+    return _defs;
+  }
+  function hasContent() { return topicDefs().length > 2; }
+  function kOf(oid) { return oid.split('#')[0]; }
+  function topicDef(oid) { var k = kOf(oid), l = topicDefs(); for (var i = 0; i < l.length; i++) if (l[i].k === k) return l[i]; return null; }
+  function pick(g, k) { var l = C[g] || []; for (var i = 0; i < l.length; i++) if (l[i].k === k) return l[i]; return null; }
+  function caseById(id) { for (var i = 0; i < cases.length; i++) if (cases[i].id === id) return cases[i]; return null; }
 
   /* ---------- 状態 ---------- */
   function fresh(caseId) {
-    return {c: caseId, resid: '', attrs: {}, attrOther: '', order: [], t: {}, addr: '', name: ''};
+    // edited＝手か AI で直した本文。from＝そのときの答えから作った本文（答えが変わったかを見る）
+    return {c: caseId, order: [], t: {}, style: 'list', edited: null, by: '', from: '', tr: {}};
   }
-  function topic(k) {
-    if (!st.t[k]) st.t[k] = {stance: '', summary: '', reasons: {}, reasonFree: '', reqs: {}, reqFree: '', where: ''};
-    return st.t[k];
+  function op(oid) {
+    if (!st.t[oid]) st.t[oid] = {sub: '', stance: '', summary: '', reasons: {}, eg: {}, facts: {}, reasonFree: '',
+                                 reqs: {}, reqFree: '', where: '', fix: '', fa: '', fb: ''};
+    return st.t[oid];
   }
-  function caseById(id) { for (var i = 0; i < cases.length; i++) if (cases[i].id === id) return cases[i]; return null; }
-  function topicDefs() {
-    var list = (TOP[st.c] || []).slice();
-    list.push({k: '_all', l: u('topic_all'), o: JA.out.all});
-    list.push({k: '_other', l: u('topic_other'), o: ''});
-    return list;
+  function sortOrder() {
+    // 並びは一覧の順（読み手＝市の担当者が資料の順に読めるように）
+    var defs = topicDefs().map(function (x) { return x.k; });
+    st.order.sort(function (a, b) {
+      return defs.indexOf(kOf(a)) - defs.indexOf(kOf(b)) || a.localeCompare(b);
+    });
   }
-  function topicDef(k) { var l = topicDefs(); for (var i = 0; i < l.length; i++) if (l[i].k === k) return l[i]; return null; }
-  function pick(g, k) { var l = C[g]; for (var i = 0; i < l.length; i++) if (l[i].k === k) return l[i]; return null; }
 
-  /* ---------- 意見文を組み立てる（日本語） ---------- */
-  function lines(text) {
-    return String(text || '').split(/\r?\n/).map(function (s) { return s.trim(); }).filter(Boolean);
+  /* ---------- 意見文を組み立てる ---------- */
+  var JP_CHAR = /[\u3040-\u30ff]/;          // ひらがな・カタカナ
+  var HAN = /[\u4e00-\u9fff]/;
+  // 自由に書いた文：端末内の翻訳があればそれを使う
+  function ja(text) { var t = String(text || '').trim(); return st.tr[t] || t; }
+  function lines(text) { return String(text || '').split(/\r?\n/).map(function (s) { return s.trim(); }).filter(Boolean); }
+  function dot(s) { return /[。．.!！?？」）)]$/.test(s) ? s : s + '。'; }
+  function plainEnd(s) {   // 箇条書きの「〜ため。」を、文章では「〜考えます。」「〜あります。」に
+    return s.replace(/考えるため。$/, '考えます。').replace(/あるため。$/, 'あります。');
   }
-  function head(withPersonal) {
-    var O = JA.out, B = O.blank, it = caseById(st.c);
-    var out = [O.title.replace('{case}', shortTitle(it ? it.title : '')), ''];
-    out.push(O.date + '：' + jaDate(today()));
-    out.push(O.addr + '：' + (withPersonal && st.addr.trim() ? st.addr.trim() : B));
-    out.push(O.name + '：' + (withPersonal && st.name.trim() ? st.name.trim() : B));
-    var r = st.resid ? pick('resid', st.resid) : null;
-    out.push(O.resid + '：' + (r ? r.o : B));
-    var at = C.attr.filter(function (x) { return st.attrs[x.k]; }).map(function (x) { return x.o; });
-    if (st.attrOther.trim()) at.push(st.attrOther.trim());
-    if (at.length) out.push(O.attr + '：' + at.join('、'));
-    return out.join('\n');
+  function placeText(d, t, o) {
+    if (kOf(d.k) === '_other') return (o ? ja(t.where) : t.where.trim());
+    var s = null;
+    d.sub.forEach(function (x) { if (x.k === t.sub) s = x; });
+    var p = s ? s.p : d.p, name = o ? d.o : d.l;
+    return name + (s ? (o ? '／' : ' / ') + (o ? s.o : s.l) : '') + (p ? (o ? '（' + p + '）' : ' (' + p + ')') : '');
   }
-  function body() {
-    var O = JA.out, B = O.blank, out = [O.count + '：' + st.order.length + O.unit];
-    st.order.forEach(function (k, i) {
-      var d = topicDef(k), t = topic(k);
-      out.push('', O.item.replace('{n}', i + 1));
-      var where = k === '_other' ? (t.where.trim() || B) : d.o;
-      out.push(O.where + '：' + where);
-      var gist = [];
+  function fixText(t, T, f) {
+    if (!t.fix) return '';
+    var a = f(t.fa), b = f(t.fb);
+    if (FIX[t.fix].length === 2) {
+      if (!b) return '';
+      return fill(T('fix_' + t.fix + (a ? '' : '0')), {a: a, b: b});
+    }
+    if (!a && t.fix !== 'keep') return '';
+    return fill(T('fix_' + t.fix + (a ? '' : '0')), {a: a});
+  }
+  // o=true なら提出する日本語、false なら表示言語での意味
+  function compose(o) {
+    var T = o ? function (k) { return JA.out[k] || ''; } : outLocal;
+    var f = o ? ja : function (s) { return String(s || '').trim(); };
+    var key = o ? 'o' : 'l', B = T('blank'), out = [];
+    var sep = o || lang === 'zh' ? '、' : ', ';
+    var at = C.attr.filter(function (x) { return who.attrs[x.k]; }).map(function (x) { return x[key]; });
+    if (who.attrOther.trim()) at.push(f(who.attrOther));
+    if (at.length) out.push(T('attr') + (o ? '：' : ': ') + at.join(sep));
+    st.order.forEach(function (oid, i) {
+      var d = topicDef(oid), t = op(oid);
+      if (!d) return;
+      var place = placeText(d, t, o) || B;
+      var about = place;
+      d.sub.forEach(function (x) { if (x.k === t.sub) about = x[key]; });
+      if (about === place && d.k !== '_other') about = (o ? d.o : d.l).replace(/\s*[（(][^（）()]*[）)]$/, '');
+      var head = f(t.summary).replace(/[。.]$/, '') || fill(T('op_about'), {p: about});
+      if (out.length) out.push('');
+      out.push(fill(T('op'), {n: i + 1, h: head}));
+      out.push(T('where') + place);
       var s = t.stance ? pick('stance', t.stance) : null;
-      if (s) gist.push(s.o);
-      if (t.summary.trim()) gist.push(t.summary.trim());
-      out.push(O.gist + '：' + (gist.length ? gist.join('') : B));
-      var rs = C.reason.filter(function (x) { return t.reasons[x.k]; }).map(function (x) { return '・' + x.o; });
-      lines(t.reasonFree).forEach(function (l) { rs.push('・' + l); });
-      out.push(O.reason + '：');
-      out.push(rs.length ? rs.join('\n') : B);
-      var rq = C.req.filter(function (x) { return t.reqs[x.k]; }).map(function (x) { return '・' + x.o; });
-      lines(t.reqFree).forEach(function (l) { rq.push('・' + l); });
-      if (rq.length) { out.push(O.req + '：'); out.push(rq.join('\n')); }
+      out.push(T('gist') + (s ? s[key] : B));
+      var fx = fixText(t, T, f);
+      if (fx) out.push(T('fix') + fx);
+
+      var rs = [];
+      d.n.forEach(function (x) { if (t.facts[x.k]) rs.push(x[key]); });
+      C.reason.forEach(function (x) {
+        if (!t.reasons[x.k]) return;
+        var eg = f(t.eg[x.k]);
+        var main = st.style === 'text' && o ? plainEnd(x[key]) : x[key];
+        rs.push(main + (eg ? (o ? '' : ' ') + fill(T('eg'), {t: o ? dot(eg) : eg}) : ''));
+      });
+      var free = lines(f(t.reasonFree));
+      if (st.style === 'text') {
+        var para = rs.join(o ? '' : ' ');
+        out.push(T('reason') + (para || free.length ? [para].concat(free.map(function (x) { return o ? dot(x) : x; })).filter(Boolean).join('\n') : B));
+      } else {
+        rs = rs.concat(free);
+        out.push(T('reason') + (rs.length ? '' : B));
+        rs.forEach(function (x) { out.push('・' + x); });
+      }
+      var rq = C.req.filter(function (x) { return t.reqs[x.k]; }).map(function (x) { return x[key]; }).concat(lines(f(t.reqFree)));
+      if (rq.length) {
+        if (st.style === 'text') out.push(T('req') + rq.map(function (x) { return o ? dot(x) : x; }).join(o ? '' : ' '));
+        else { out.push(T('req')); rq.forEach(function (x) { out.push('・' + x); }); }
+      }
     });
     return out.join('\n');
   }
-  function fullText() { return head(true) + '\n\n' + (aiText != null ? aiText : body()); }
-  function aiSource() { return head(false) + '\n\n' + body(); }
+  function body() { return st.edited != null ? st.edited : compose(true); }
+  function head(withPersonal) {
+    var O = JA.out, B = O.blank, it = caseById(st.c);
+    var r = who.resid ? pick('resid', who.resid) : null;
+    return [fill(O.title, {case: shortTitle(it ? it.title : '')}), '',
+            O.date + '：' + jaDate(today()),
+            O.addr + '：' + (withPersonal && who.addr.trim() ? who.addr.trim() : B),
+            O.name + '：' + (withPersonal && who.name.trim() ? who.name.trim() : B),
+            O.resid + '：' + (r ? r.o : B)].join('\n');
+  }
 
-  /* ---------- 画面 ---------- */
+  /* ---------- 出す前の点検（この端末の中で計算する） ---------- */
+  function foreignLeft() {   // 日本語になっていない自由記載
+    if (lang === 'ja') return [];
+    var out = [];
+    function add(s) {
+      var t = String(s || '').trim();
+      if (!t || st.tr[t] || out.indexOf(t) >= 0) return;
+      if (JP_CHAR.test(t)) return;
+      if (lang !== 'zh' && HAN.test(t) && !/[A-Za-z\u00c0-\u024f]{3}/.test(t)) return;
+      if (t.toLowerCase() === t.toUpperCase() && !/[\u0300-\u1fff\u3400-\ud7ff]/.test(t)) return;   // 文字を含まない（数字・記号だけ）
+      out.push(t);
+    }
+    add(who.attrOther);
+    st.order.forEach(function (oid) {
+      var t = op(oid);
+      [t.summary, t.where, t.reasonFree, t.reqFree].forEach(add);
+      if (t.fix) FIX[t.fix].forEach(function (x) { add(t['f' + x]); });
+      Object.keys(t.eg).forEach(function (k) { if (t.reasons[k]) add(t.eg[k]); });
+    });
+    return out;
+  }
+  // 電話番号（0 で始まり、数字が10〜11桁）。年度の範囲や金額を拾わないよう、前後に数字が続くものは外す
+  function hasPhone(text) {
+    var re = /(^|[^\d])(0\d{1,4}[-‐−ー( ]?\d{1,4}[-‐−ー) ]?\d{3,4})(?!\d)/g, m;
+    while ((m = re.exec(text))) {
+      var n = m[2].replace(/\D/g, '').length;
+      if (n === 10 || n === 11) return true;
+      re.lastIndex = m.index + m[1].length + 1;
+    }
+    return false;
+  }
+  // 読者が書いた部分だけ（箇所の名前や、案から選んだ数字の文は除く）
+  function ownText() {
+    var s = st.edited != null ? st.edited : '';
+    st.order.forEach(function (oid) {
+      var t = op(oid), d = topicDef(oid);
+      if (st.edited != null) {
+        if (d) [d.o].concat(d.sub.map(function (x) { return x.o; }), d.n.map(function (x) { return x.o; })).forEach(function (x) { if (x) s = s.split(x).join(''); });
+        return;
+      }
+      s += '\n' + [t.where, t.summary, t.reasonFree, t.reqFree, t.fix ? t.fa + '\n' + t.fb : ''].concat(Object.keys(t.eg).map(function (k) { return t.reasons[k] ? t.eg[k] : ''; })).map(ja).join('\n');
+    });
+    return s;
+  }
+  function checks() {
+    var out = [], text = body();
+    function add(lv, msg) { out.push({lv: lv, msg: msg}); }
+    if (!st.order.length) add('ng', u('pick_topic'));
+    if (!who.addr.trim() || !who.name.trim()) add('ng', u('need_name'));
+    if (!who.resid) add('warn', u('ck_resid'));
+    st.order.forEach(function (oid, i) {
+      var t = op(oid), d = topicDef(oid), n = {n: i + 1};
+      if (st.edited != null) return;   // 手で直した文は、答えの欄からは判断しない
+      if (d && d.k === '_other' && !t.where.trim()) add('ng', fill(u('ck_where'), n));
+      if (!t.stance) add('ng', fill(u('ck_stance'), n));
+      var chosen = Object.keys(t.reasons).some(function (k) { return t.reasons[k]; }) || Object.keys(t.facts).some(function (k) { return t.facts[k]; });
+      var eg = Object.keys(t.eg).some(function (k) { return t.reasons[k] && t.eg[k].trim(); });
+      if (!chosen && !t.reasonFree.trim() && t.stance !== 'ask') add('ng', fill(u('ck_reason'), n));
+      else if (!t.summary.trim() && !t.reasonFree.trim() && !t.reqFree.trim() && !eg && !(t.fix && (t.fa.trim() || t.fb.trim()))) add('warn', fill(u('ck_own'), n));
+    });
+    var plain = text.normalize('NFKC');   // 全角の数字・記号も同じように見る
+    var nm = who.name.normalize('NFKC').replace(/\s/g, ''), flat = plain.replace(/\s/g, '');
+    if (hasPhone(plain) || /[\w.+-]+@[\w-]+\.[\w.]+/.test(plain) || (nm.length >= 2 && flat.indexOf(nm) >= 0)) add('ng', u('ck_private'));
+    if (/修繕|補修|雨漏り|草刈り|草むしり|街灯|電球|落ち葉|陥没|故障|壊れて/.test(ownText())) add('warn', u('ck_repair'));
+    if (foreignLeft().length) add('warn', u('ck_lang'));
+    var len = text.replace(/\s/g, '').length;
+    if (len > LONG) add('warn', fill(u('ck_long'), {n: len}));
+    return out;
+  }
+
+  /* ---------- 画面の部品 ---------- */
   function stepBox(n, title) {
     var box = el('div', 'pcg-step');
     var h = el('h3', 'pcg-step-h');
@@ -146,13 +328,12 @@
     return box;
   }
   var uid = 0;
-  function choice(type, name, label, checked, onChange, disabled) {
+  function choice(type, name, label, checked, onChange) {
     var id = 'pcg-' + (++uid);
     var w = el('label', 'pcg-choice');
     w.setAttribute('for', id);
     var i = el('input');
     i.type = type; i.name = name; i.id = id; i.checked = !!checked;
-    if (disabled) { i.disabled = true; w.classList.add('is-disabled'); }
     i.addEventListener('change', function () { onChange(i.checked); });
     w.appendChild(i);
     w.appendChild(el('span', null, label));
@@ -166,6 +347,7 @@
     l.setAttribute('for', id);
     var i = el(opts.multi ? 'textarea' : 'input');
     i.id = id;
+    i.setAttribute('dir', 'auto');
     if (!opts.multi) i.type = opts.type || 'text';
     if (opts.multi) i.rows = opts.rows || 3;
     if (opts.ph) i.placeholder = opts.ph;
@@ -176,13 +358,19 @@
     w.appendChild(i);
     return w;
   }
-  function group(legend, nodes) {
-    var f = el('fieldset', 'pcg-group');
+  function group(legend, nodes, cls) {
+    var f = el('fieldset', 'pcg-group' + (cls ? ' ' + cls : ''));
     f.appendChild(el('legend', 'pcg-legend', legend));
     var wrap = el('div', 'pcg-choices');
     nodes.forEach(function (n) { wrap.appendChild(n); });
     f.appendChild(wrap);
     return f;
+  }
+  function button(cls, label, onClick) {
+    var b = el('button', cls, label);
+    b.type = 'button';
+    b.addEventListener('click', function () { onClick(b); });
+    return b;
   }
 
   // 案件のページ（市。計画案の資料・意見提出用紙・フォームがある）へのリンク。url は pubcom.json の自動生成の値だけ
@@ -194,10 +382,40 @@
     return a;
   }
 
+  /* ---------- 手順1：案件 ---------- */
+  function openCases() {
+    var now = today();
+    return cases.filter(function (c) { return c.start <= now && c.end >= now; });
+  }
+  function choose(id) {
+    flushDraft();   // 切り替える直前に書いた分も残す
+    if (st && st.c) stash[st.c] = st;
+    st = stash[id] || (draftOn && openDraft(id)) || fresh(id);   // 下書きのある案件は、その続きから
+    _defs = null;
+    if (CASE[id] !== undefined) { fitKeys(); render(); return; }
+    soft('./data/pubcom_gen/cases/' + id + '.json').then(function (d) {
+      CASE[id] = d && d.base && d.lang && d.lang.ja ? d : null;
+      if (st.c === id) { _defs = null; fitKeys(); render(); }
+    });
+  }
+  // 下書きを残したあとで箇所の一覧が変わったとき：無くなった箇所に書いた意見は「その他の箇所」に移し、文を失わない
+  function fitKeys() {
+    var names = st.names || {};
+    st.order = st.order.map(function (oid) {
+      if (topicDef(oid)) return oid;
+      var t = op(oid), n = 1, id = '_other';
+      while (st.t[id] && st.order.indexOf(id) >= 0) id = '_other#' + (++n);
+      delete st.t[oid];
+      t.where = t.where || names[oid] || ''; t.sub = ''; t.facts = {};
+      st.t[id] = t;
+      st.order.push(id);   // 次に空いている番号を探すための目印。下で重なりを除く
+      return id;
+    }).filter(function (x, i, a) { return a.indexOf(x) === i; });
+    sortOrder();
+  }
   function renderCase() {
     var box = stepBox(1, u('step_case'));
-    var now = today();
-    var open = cases.filter(function (c) { return c.start <= now && c.end >= now; });
+    var open = openCases();
     if (!open.length) {
       box.appendChild(el('p', 'pcg-empty', u('case_none')));
       return box;
@@ -205,10 +423,7 @@
     var list = el('div', 'pcg-cases');
     open.forEach(function (c) {   // 選べるのは募集中の案件だけ（終わった案件・これからの案件は council.html#pubcom の一覧で）
       var card = el('div', 'pcg-case' + (st.c === c.id ? ' is-on' : ''));
-      var w = choice('radio', 'pcg-case', '', st.c === c.id, function () {
-        st = fresh(c.id); aiText = null; render();
-        if (window.KomakiCount) window.KomakiCount('pubcom-gen/case');
-      });
+      var w = choice('radio', 'pcg-case', '', st.c === c.id, function () { count('case'); choose(c.id); });
       // 日本語では短い題名を出し、ほかの言語では data/headline_i18n.json の訳（キーは正式な題名）に置き換える
       var span = w.querySelector('span');
       var tt = el('span', 'pcg-case-title', shortTitle(c.title));
@@ -225,16 +440,15 @@
       }
       var ln = caseLink(c, 'pcg-case-link pcg-case-link--card');
       if (ln) meta.appendChild(ln);
+      card.appendChild(meta);
       // 当サイトの要約ページ（pubcom/<ID>.html、2026-12-06）がある案件だけ。期間・担当の行とは別の行に置く
-      var act = null;
       if (SUMMARY[c.id] && /^\d+$/.test(c.id)) {
         var act = el('div', 'pcg-case-actions');
         var sm = el('a', 'pcg-case-summary', u('case_summary') + ' →');
         sm.href = 'pubcom/' + c.id + '.html';
         act.appendChild(sm);
+        card.appendChild(act);
       }
-      card.appendChild(meta);
-      if (act) card.appendChild(act);
       list.appendChild(card);
     });
     box.appendChild(list);
@@ -242,168 +456,475 @@
     return box;
   }
 
+  /* ---------- 手順2：あなたについて ---------- */
   function renderWho() {
     var box = stepBox(2, u('step_who'));
     box.appendChild(group(u('resid_q'), C.resid.map(function (x) {
-      return choice('radio', 'pcg-resid', x.l, st.resid === x.k, function () { st.resid = x.k; update(); });
+      return choice('radio', 'pcg-resid', x.l, who.resid === x.k, function () { who.resid = x.k; update(); });
     })));
     box.appendChild(group(u('attr_q'), C.attr.map(function (x) {
-      return choice('checkbox', 'pcg-attr', x.l, st.attrs[x.k], function (on) { st.attrs[x.k] = on; update(); });
+      return choice('checkbox', 'pcg-attr', x.l, who.attrs[x.k], function (on) { who.attrs[x.k] = on; update(); });
     })));
-    box.appendChild(field(u('attr_other'), st.attrOther, function (v) { st.attrOther = v; update(); }));
+    box.appendChild(field(u('attr_other'), who.attrOther, function (v) { who.attrOther = v; update(); }));
     return box;
   }
 
+  /* ---------- 手順3：意見を出す箇所 ---------- */
+  var topicBox = null;
   function renderTopics() {
-    var box = stepBox(3, u('step_topics'));
+    var box = topicBox || stepBox(3, u('step_topics'));
+    if (topicBox) { while (box.childNodes.length > 1) box.removeChild(box.lastChild); }
+    topicBox = box;
     // 章や項目の名前だけでは中身がわからないので、先に資料（案件のページ）を読めるようにする（2026-12-06 ユーザー指示）
     var read = el('div', 'pcg-read');
-    read.appendChild(el('p', null, u('topics_read')));
+    read.appendChild(el('p', null, u(CASE[st.c] ? 'topics_read2' : 'topics_read')));
     var rl = caseLink(caseById(st.c));
     if (rl) read.appendChild(rl);
     box.appendChild(read);
-    if (!(TOP[st.c] || []).length) box.appendChild(el('p', 'pcg-note', u('topics_none')));
+    if (!hasContent()) box.appendChild(el('p', 'pcg-note', u('topics_none')));
     box.appendChild(group(u('topics_q'), topicDefs().map(function (d) {
-      var label = d.l + (d.p ? '（' + d.p + '）' : '');
-      return choice('checkbox', 'pcg-topic', label, st.order.indexOf(d.k) >= 0, function (on) {
-        var i = st.order.indexOf(d.k);
-        if (on && i < 0) {
-          // 並びは一覧の順（読み手＝市の担当者が資料の順に読めるように）
-          var defs = topicDefs().map(function (x) { return x.k; });
-          st.order.push(d.k);
-          st.order.sort(function (a, b) { return defs.indexOf(a) - defs.indexOf(b); });
-        }
-        if (!on && i >= 0) st.order.splice(i, 1);
-        aiText = null;
+      var label = d.l + (d.p ? (lang === 'ja' ? '（' + d.p + '）' : ' (' + d.p + ')') : '');
+      var on = st.order.some(function (x) { return kOf(x) === d.k; });
+      return choice('checkbox', 'pcg-topic', label, on, function (v) {
+        if (v) { st.order.push(d.k); sortOrder(); }
+        else st.order = st.order.filter(function (x) { return kOf(x) !== d.k; });
         renderEach();
         update();
       });
-    })));
+    }), 'pcg-group--list'));
     return box;
   }
 
+  /* ---------- 手順4：それぞれの意見 ---------- */
   var eachBox = null;
+  function infoBox(d) {   // 案に書いてあること（当サイトの言葉で書き直したもの）と、考えるための問い
+    var box = el('div', 'pcg-info');
+    box.appendChild(el('p', 'pcg-info-h', u('info_h')));
+    box.appendChild(el('p', 'pcg-info-d', d.d));
+    if (d.ask.length) {
+      box.appendChild(el('p', 'pcg-info-h', u('ask_h')));
+      var ul = el('ul', 'pcg-ask');
+      d.ask.forEach(function (x) { ul.appendChild(el('li', null, x)); });
+      box.appendChild(ul);
+    }
+    return box;
+  }
+  function renderFix(t, oid) {
+    var wrap = el('div', 'pcg-fix');
+    var fields = el('div', 'pcg-fix-fields');
+    function draw() {
+      fields.innerHTML = '';
+      if (!t.fix) return;
+      FIX[t.fix].forEach(function (x) {
+        fields.appendChild(field(u('fix_' + t.fix + '_' + x), t['f' + x], function (v) { t['f' + x] = v; update(); }));
+      });
+    }
+    var opts = [choice('radio', 'pcg-fx-' + oid, u('fix_none'), !t.fix, function () { t.fix = ''; draw(); update(); })];
+    Object.keys(FIX).forEach(function (k) {
+      opts.push(choice('radio', 'pcg-fx-' + oid, u('fix_' + k), t.fix === k, function () { t.fix = k; draw(); update(); }));
+    });
+    wrap.appendChild(group(u('fix_q'), opts));
+    wrap.appendChild(fields);
+    draw();
+    return wrap;
+  }
   function renderEach() {
     if (!eachBox) return;
     eachBox.innerHTML = '';
     var h = stepBox(4, u('step_each'));
     while (h.firstChild) eachBox.appendChild(h.firstChild);
     if (!st.order.length) { eachBox.appendChild(el('p', 'pcg-note', u('pick_topic'))); return; }
-    st.order.forEach(function (k, idx) {
-      var d = topicDef(k), t = topic(k);
+    st.order.forEach(function (oid, idx) {
+      var d = topicDef(oid), t = op(oid);
+      if (!d) return;
       var card = el('div', 'pcg-topic');
-      card.appendChild(el('h4', 'pcg-topic-h', (idx + 1) + '. ' + d.l + (d.p ? '（' + d.p + '）' : '')));
-      if (k === '_other') card.appendChild(field(u('topic_other'), t.where, function (v) { t.where = v; update(); }, {ph: u('topic_other_ph')}));
+      var hd = el('h4', 'pcg-topic-h');
+      hd.appendChild(el('span', 'pcg-op-n', fill(u('op_h'), {n: idx + 1})));
+      hd.appendChild(document.createTextNode(d.l + (d.p ? (lang === 'ja' ? '（' + d.p + '）' : ' (' + d.p + ')') : '')));
+      card.appendChild(hd);
+      if (d.d) card.appendChild(infoBox(d));
+      if (d.k === '_other') card.appendChild(field(u('topic_other'), t.where, function (v) { t.where = v; update(); }, {ph: u('topic_other_ph')}));
+      if (d.sub.length) {
+        var sid = 'pcg-' + (++uid), sw = el('div', 'pcg-field'), sl = el('label', 'pcg-label', u('sub_q')), sel = el('select', 'pcg-select');
+        sl.setAttribute('for', sid); sel.id = sid;
+        var o0 = el('option', null, u('sub_all')); o0.value = ''; sel.appendChild(o0);
+        d.sub.forEach(function (x) {
+          // 市の資料の見出しなので、外国語の表示でも日本語を並べる（資料と見比べられるように）
+          var o = el('option', null, (x.l === x.o ? x.o : x.l + ' — ' + x.o) + (lang === 'ja' ? '（' + x.p + '）' : ' (' + x.p + ')'));
+          o.value = x.k; o.selected = t.sub === x.k; sel.appendChild(o);
+        });
+        sel.addEventListener('change', function () { t.sub = sel.value; update(); });
+        sw.appendChild(sl); sw.appendChild(sel); card.appendChild(sw);
+      }
       card.appendChild(group(u('stance_q'), C.stance.map(function (x) {
-        return choice('radio', 'pcg-st-' + k, x.l, t.stance === x.k, function () { t.stance = x.k; update(); });
+        return choice('radio', 'pcg-st-' + oid, x.l, t.stance === x.k, function () { t.stance = x.k; update(); });
       })));
-      card.appendChild(field(u('summary_q'), t.summary, function (v) { t.summary = v; update(); }));
+      card.appendChild(field(u('summary_q'), t.summary, function (v) { t.summary = v; update(); }, {ph: u('summary_ph')}));
+      var facts = d.n.filter(function (x) { return x.show || t.facts[x.k]; });
+      if (facts.length) {
+        card.appendChild(group(u('facts_q'), facts.map(function (x) {
+          return choice('checkbox', 'pcg-nf-' + oid, x.l, t.facts[x.k], function (on) { t.facts[x.k] = on; update(); });
+        }), 'pcg-group--list'));
+      }
+      // 理由：選ぶと「たとえば、どんなことですか」の欄が開き、定型文と自分の言葉が1つにつながる
+      var egs = el('div', 'pcg-egs');
+      function drawEgs() {
+        egs.innerHTML = '';
+        C.reason.forEach(function (x) {
+          if (!t.reasons[x.k]) return;
+          egs.appendChild(field(x.l + ' — ' + u('reason_eg'), t.eg[x.k], function (v) { t.eg[x.k] = v; update(); }));
+        });
+      }
       card.appendChild(group(u('reason_q'), C.reason.map(function (x) {
-        return choice('checkbox', 'pcg-rs-' + k, x.l, t.reasons[x.k], function (on) { t.reasons[x.k] = on; update(); });
+        return choice('checkbox', 'pcg-rs-' + oid, x.l, t.reasons[x.k], function (on) { t.reasons[x.k] = on; drawEgs(); update(); });
       })));
-      card.appendChild(field(u('reason_free'), t.reasonFree, function (v) { t.reasonFree = v; update(); }, {multi: true}));
-      var warn = el('p', 'pcg-warn', u('warn_reason'));
-      warn.setAttribute('data-warn', k);
-      warn.hidden = true;
-      card.appendChild(warn);
+      card.appendChild(egs);
+      drawEgs();
+      card.appendChild(field(u('reason_free'), t.reasonFree, function (v) { t.reasonFree = v; update(); }, {multi: true, rows: 4}));
+      card.appendChild(renderFix(t, oid));
       card.appendChild(group(u('req_q'), C.req.map(function (x) {
-        return choice('checkbox', 'pcg-rq-' + k, x.l, t.reqs[x.k], function (on) { t.reqs[x.k] = on; update(); });
+        return choice('checkbox', 'pcg-rq-' + oid, x.l, t.reqs[x.k], function (on) { t.reqs[x.k] = on; update(); });
       })));
-      card.appendChild(field(u('req_free'), t.reqFree, function (v) { t.reqFree = v; update(); }, {multi: true}));
+      card.appendChild(field(u('req_free'), t.reqFree, function (v) { t.reqFree = v; update(); }, {multi: true, rows: 2}));
+      var bar = el('div', 'pcg-op-bar');
+      var same = st.order.filter(function (x) { return kOf(x) === d.k; });
+      if (same.length < MAX_SAME) {
+        bar.appendChild(button('pcg-reset', '＋ ' + u('op_more'), function () {
+          for (var i = 2; i <= MAX_SAME; i++) {
+            var id = d.k + '#' + i;
+            if (st.order.indexOf(id) < 0) { delete st.t[id]; st.order.push(id); break; }
+          }
+          sortOrder(); renderEach(); update();
+        }));
+      }
+      bar.appendChild(button('pcg-reset', u('op_drop'), function () {
+        st.order = st.order.filter(function (x) { return x !== oid; });
+        delete st.t[oid];
+        renderTopics(); renderEach(); update();
+      }));
+      card.appendChild(bar);
       eachBox.appendChild(card);
     });
   }
 
-  var outArea = null, countEl = null, needEl = null, undoBtn = null, aiMsg = null;
+  /* ---------- 手順5：できあがった意見文 ---------- */
+  var outArea = null, countEl = null, checkBox = null, stateBar = null, mirror = null, trBox = null, aiMsg = null, draftMsg = null;
   function renderOut() {
     var box = stepBox(5, u('step_out'));
+    box.appendChild(group(u('style_q'), ['list', 'text'].map(function (k) {
+      return choice('radio', 'pcg-style', u('style_' + k), st.style === k, function () { st.style = k; update(); });
+    })));
+    outArea = el('textarea', 'pcg-out');
+    outArea.rows = 18;
+    outArea.readOnly = aiBusy;
+    outArea.setAttribute('lang', 'ja');
+    outArea.setAttribute('dir', 'ltr');
+    outArea.setAttribute('aria-label', u('step_out'));
+    outArea.addEventListener('input', function () {
+      if (st.edited == null) st.from = compose(true);
+      st.edited = outArea.value; st.by = 'hand';
+      update(true);
+    });
+    box.appendChild(el('p', 'pcg-note', (lang === 'ja' ? '' : u('lang_note') + ' ') + u('out_hint')));
+    box.appendChild(outArea);
+    stateBar = el('div', 'pcg-state');
+    stateBar.setAttribute('aria-live', 'polite');
+    box.appendChild(stateBar);
+    countEl = el('p', 'pcg-count');
+    box.appendChild(countEl);
+
+    if (lang !== 'ja') {
+      mirror = el('details', 'pcg-mirror');
+      mirror.appendChild(el('summary', null, u('mirror_h')));
+      mirror.appendChild(el('p', 'pcg-note', u('mirror_note')));
+      mirror.appendChild(el('pre', 'pcg-mirror-t'));
+      box.appendChild(mirror);
+      trBox = el('div', 'pcg-tr');
+      box.appendChild(trBox);
+    } else { mirror = trBox = null; }
+
     var row = el('div', 'pcg-person');
-    row.appendChild(field(u('addr'), st.addr, function (v) { st.addr = v; update(); }, {auto: 'street-address'}));
-    row.appendChild(field(u('name'), st.name, function (v) { st.name = v; update(); }, {auto: 'name'}));
+    row.appendChild(field(u('addr'), who.addr, function (v) { who.addr = v; update(); }, {auto: 'street-address'}));
+    row.appendChild(field(u('name'), who.name, function (v) { who.name = v; update(); }, {auto: 'name'}));
     box.appendChild(row);
     box.appendChild(el('p', 'pcg-note', u('private')));
-    if (lang !== 'ja') box.appendChild(el('p', 'pcg-note', u('lang_note')));
-    outArea = el('textarea', 'pcg-out');
-    outArea.readOnly = true;
-    outArea.rows = 16;
-    outArea.setAttribute('lang', 'ja');
-    outArea.setAttribute('aria-label', u('step_out'));
-    box.appendChild(outArea);
-    var bar = el('div', 'pcg-bar');
-    var copy = el('button', 'btn pcg-copy', u('copy'));
-    copy.type = 'button';
-    copy.addEventListener('click', function () {
-      copyText(outArea.value, copy, u('copy'));
-      if (window.KomakiCount) window.KomakiCount('pubcom-gen/copy');
-    });
-    bar.appendChild(copy);
-    countEl = el('span', 'pcg-count');
-    bar.appendChild(countEl);
-    box.appendChild(bar);
-    needEl = el('p', 'pcg-warn', u('need_name'));
-    box.appendChild(needEl);
+
+    checkBox = el('div', 'pcg-check');
+    checkBox.setAttribute('role', 'status');
+    box.appendChild(checkBox);
 
     var it = caseById(st.c);
     var sub = el('div', 'pcg-submit');
     sub.appendChild(el('h4', 'pcg-submit-h', u('submit_h')));
+    if (it) {
+      var left = daysLeft(it.end);
+      sub.appendChild(el('p', 'pcg-days', fill(u(left > 0 ? 'ck_days' : 'ck_today'), {n: left, d: fmtDate(it.end, true)})));
+    }
     if (it && it.submit && it.submit.how) {
       var how = el('p', 'pcg-how', it.submit.how);
       how.setAttribute('lang', 'ja'); how.setAttribute('translate', 'no');
       sub.appendChild(how);
     }
-    sub.appendChild(el('p', 'pcg-note', u('submit_more')));
+    var bar = el('div', 'pcg-bar');
+    bar.appendChild(button('btn pcg-copy', u('copy'), function (b) { copyText(body(), b, u('copy')); count('copy'); }));
     var sl = caseLink(it);
-    if (sl) sub.appendChild(sl);
+    if (sl) bar.appendChild(sl);
+    sub.appendChild(bar);
+    sub.appendChild(el('p', 'pcg-note', u('copy_note')));
+    var bar2 = el('div', 'pcg-bar');
+    bar2.appendChild(button('btn btn-outline pcg-copy-all', u('copy_all'), function (b) { copyText(head(true) + '\n\n' + body(), b, u('copy_all')); count('copy-all'); }));
+    bar2.appendChild(button('btn btn-outline pcg-print', u('print'), function () { count('print'); printSheet(); }));
+    sub.appendChild(bar2);
+    sub.appendChild(el('p', 'pcg-note', u('print_note')));
+    sub.appendChild(el('p', 'pcg-note', u('submit_more')));
     box.appendChild(sub);
     box.appendChild(renderAi());
-    var reset = el('button', 'pcg-reset', u('reset'));
-    reset.type = 'button';
-    reset.addEventListener('click', function () { st = fresh(st.c); aiText = null; render(); });
-    box.appendChild(reset);
+    box.appendChild(renderDraft());
+    box.appendChild(button('pcg-reset', u('reset'), function () {
+      if (!window.confirm(u('reset_confirm'))) return;
+      delete stash[st.c];
+      st = fresh(st.c);
+      saveDraft();
+      render();
+    }));
     return box;
   }
 
+  function renderChecks() {
+    if (!checkBox) return;
+    checkBox.innerHTML = '';
+    checkBox.appendChild(el('p', 'pcg-check-h', u('check_h')));
+    var list = checks();
+    if (!list.length) { checkBox.appendChild(el('p', 'pcg-check-ok', '✓ ' + u('check_ok'))); return; }
+    var ul = el('ul');
+    list.forEach(function (x) { ul.appendChild(el('li', 'is-' + x.lv, x.msg)); });
+    checkBox.appendChild(ul);
+  }
+  function renderState() {
+    if (!stateBar) return;
+    stateBar.innerHTML = '';
+    if (st.edited == null) return;
+    var moved = compose(true) !== st.from;
+    stateBar.appendChild(el('span', moved ? 'pcg-warn' : 'pcg-note', u(moved ? 'out_changed' : st.by === 'ai' ? 'ai_done' : 'out_edited')));
+    stateBar.appendChild(document.createTextNode(' '));
+    stateBar.appendChild(button('pcg-reset', u('rebuild'), function () { st.edited = null; st.by = ''; update(); }));
+  }
+
+  /* ---------- 自由に書いた文を日本語に（ブラウザ内蔵の翻訳。文は端末の外に出ない） ---------- */
+  var trState = null;   // null＝まだ調べていない / false＝使えない / true＝使える
+  function renderTr() {
+    if (!trBox) return;
+    var left = foreignLeft(), done = Object.keys(st.tr).filter(function (k) { return st.tr[k]; });
+    trBox.innerHTML = '';
+    if (!left.length && !done.length) return;
+    trBox.appendChild(el('p', 'pcg-info-h', u('tr_h')));
+    if (trState === null) {
+      trState = false;
+      if (TR_LANGS[lang] && 'Translator' in self) {
+        self.Translator.availability({sourceLanguage: lang, targetLanguage: 'ja'}).then(function (a) {
+          trState = a !== 'unavailable'; renderTr();
+        }).catch(function () {});
+      }
+    }
+    if (left.length) {
+      if (trState) {
+        trBox.appendChild(button('btn btn-outline', u('tr_run'), runTr));
+        trBox.appendChild(el('p', 'pcg-note', u('tr_note')));
+      } else trBox.appendChild(el('p', 'pcg-note', u('tr_no')));
+    }
+    if (done.length) {
+      var dl = el('dl', 'pcg-tr-list');
+      done.forEach(function (k) {
+        dl.appendChild(el('dt', null, k));
+        var j = el('dd', null, st.tr[k]); j.setAttribute('lang', 'ja'); dl.appendChild(j);
+        if (st.back && st.back[k]) dl.appendChild(el('dd', 'pcg-tr-back', u('tr_back') + ' ' + st.back[k]));
+      });
+      trBox.appendChild(dl);
+    }
+  }
+  function runTr(btn) {
+    var list = foreignLeft();
+    btn.disabled = true; btn.textContent = u('tr_running');
+    count('translate');
+    Promise.all([self.Translator.create({sourceLanguage: lang, targetLanguage: 'ja'}),
+                 self.Translator.create({sourceLanguage: 'ja', targetLanguage: lang}).catch(function () { return null; })])
+      .then(function (t) {
+        st.back = st.back || {};
+        return list.reduce(function (p, s) {
+          return p.then(function () { return t[0].translate(s); }).then(function (j) {
+            st.tr[s] = String(j).trim();
+            return t[1] ? t[1].translate(j).then(function (b) { st.back[s] = b; }) : null;
+          });
+        }, Promise.resolve());
+      }).then(function () { update(); })
+      .catch(function () { trBox.appendChild(el('p', 'pcg-warn', u('tr_err'))); btn.disabled = false; btn.textContent = u('tr_run'); });
+  }
+
+  /* ---------- 印刷（A4。市の意見提出用紙と同じ項目の並び） ---------- */
+  function printSheet() {
+    var old = document.getElementById('pcg-sheet');
+    if (old) old.remove();
+    var O = JA.out, it = caseById(st.c), s = el('div');
+    s.id = 'pcg-sheet'; s.setAttribute('lang', 'ja'); s.setAttribute('dir', 'ltr');
+    s.appendChild(el('h1', null, fill(O.title, {case: shortTitle(it ? it.title : '')})));
+    s.appendChild(el('p', 'pcg-sheet-date', jaDate(today())));
+    [[O.addr, who.addr], [O.name, who.name]].forEach(function (x) {
+      var p = el('p', 'pcg-sheet-row'); p.appendChild(el('b', null, x[0])); p.appendChild(el('span', null, x[1].trim())); s.appendChild(p);
+    });
+    var r = el('p', 'pcg-sheet-row'); r.appendChild(el('b', null, O.resid));
+    var rs = el('span');
+    JA.common.resid.forEach(function (x) { rs.appendChild(el('i', who.resid === x.k ? 'is-on' : '', x.o || x.l)); });
+    r.appendChild(rs); s.appendChild(r);
+    s.appendChild(el('div', 'pcg-sheet-body', body()));
+    if (it) s.appendChild(el('p', 'pcg-sheet-to', (it.dept || '') + '　' + jaDate(it.end) + O.until));
+    document.body.appendChild(s);
+    document.documentElement.classList.add('pcg-printing');
+    function done() {
+      document.documentElement.classList.remove('pcg-printing');
+      s.remove();
+      window.removeEventListener('afterprint', done);
+    }
+    window.addEventListener('afterprint', done);
+    window.print();
+  }
+
+  /* ---------- 下書き（選んだ人だけ。住所・氏名は入れない。募集が終わったら消す） ---------- */
+  function readDrafts() {
+    try {
+      var d = JSON.parse(localStorage.getItem(DRAFT_STORE) || 'null');
+      return d && d.v === 2 && d.cases ? d : null;
+    } catch (e) { return null; }
+  }
+  function writeDrafts(d) {
+    try {
+      if (d && Object.keys(d.cases).length) localStorage.setItem(DRAFT_STORE, JSON.stringify(d));
+      else localStorage.removeItem(DRAFT_STORE);
+      return true;
+    } catch (e) { return false; }
+  }
+  function cleanDrafts() {
+    var d = readDrafts();
+    if (!d) return null;
+    Object.keys(d.cases).forEach(function (id) { if (!(d.cases[id].end >= today())) delete d.cases[id]; });
+    writeDrafts(d);
+    return Object.keys(d.cases).length ? d : null;
+  }
+  var opened = {};   // この画面で開いたか書いた下書き。まだ開いていない下書きは、上書きも削除もしない
+  function openDraft(id) {
+    var d = readDrafts(), c = d && d.cases[id];
+    if (!c) return null;
+    opened[id] = true;
+    var w = d.who || {};
+    if (!who.resid) who.resid = w.resid || '';
+    if (!Object.keys(who.attrs).length) who.attrs = w.attrs || {};
+    if (!who.attrOther) who.attrOther = w.attrOther || '';
+    return Object.assign(fresh(id), c.st);
+  }
+  var draftTimer = null;
+  function storeDraft() {
+    draftTimer = null;
+    if (!draftOn || !st || !st.c) return;
+    var d = readDrafts() || {v: 2, cases: {}}, it = caseById(st.c);
+    d.who = {resid: who.resid, attrs: who.attrs, attrOther: who.attrOther};   // 住所・氏名は書かない
+    if (st.order.length) {
+      // 箇所の名前も残す（あとで箇所の一覧が変わっても、どこへの意見かわかるように。fitKeys）
+      st.names = {};
+      st.order.forEach(function (oid) { var t = topicDef(oid); if (t && t.o) st.names[oid] = placeText(t, op(oid), true); });
+      d.cases[st.c] = {end: it ? it.end : today(), at: today(), st: st};
+      opened[st.c] = true;
+    } else if (opened[st.c]) delete d.cases[st.c];
+    var ok = writeDrafts(d);
+    if (draftMsg) draftMsg.textContent = ok && opened[st.c] && d.cases[st.c] ? u('draft_saved') : '';
+    drawFound();
+  }
+  function flushDraft() { if (draftTimer) { clearTimeout(draftTimer); storeDraft(); } }
+  function saveDraft() {
+    if (!draftOn) return;
+    clearTimeout(draftTimer);
+    draftTimer = setTimeout(storeDraft, 500);
+  }
+  window.addEventListener('pagehide', flushDraft);
+  function renderDraft() {
+    var w = el('div', 'pcg-draft');
+    w.appendChild(choice('checkbox', 'pcg-draft', u('draft_on'), draftOn, function (on) {
+      draftOn = on;
+      if (on) {
+        count('draft');
+        // 何も書かずに選んだときは、前の下書きの続きを開く
+        var s = st.order.length || opened[st.c] ? null : openDraft(st.c);
+        if (s) { st = s; fitKeys(); render(); } else saveDraft();
+      } else {
+        clearTimeout(draftTimer); draftTimer = null;
+        var d = readDrafts();
+        if (d) { Object.keys(opened).forEach(function (id) { delete d.cases[id]; }); writeDrafts(d); }
+        opened = {};
+        draftMsg.textContent = '';
+        drawFound();
+      }
+    }));
+    draftMsg = el('span', 'pcg-note');
+    draftMsg.setAttribute('aria-live', 'polite');
+    w.appendChild(draftMsg);
+    w.appendChild(el('p', 'pcg-note', u('draft_note')));
+    return w;
+  }
+  var foundBox = null;
+  function drawFound() {   // 前に残した下書きで、まだ開いていないもの
+    if (!foundBox) return;
+    var d = readDrafts();
+    var ids = d ? openCases().map(function (c) { return c.id; }).filter(function (id) { return d.cases[id] && !opened[id]; }) : [];
+    foundBox.innerHTML = '';
+    foundBox.hidden = !ids.length;
+    ids.forEach(function (id) {
+      var p = el('p'), t = el('span', null, shortTitle(caseById(id).title));
+      t.setAttribute('data-hl', caseById(id).title);
+      p.appendChild(el('b', null, fill(u('draft_found'), {d: fmtDate(d.cases[id].at)}) + ' '));
+      p.appendChild(t);
+      foundBox.appendChild(p);
+      var bar = el('div', 'pcg-bar');
+      bar.appendChild(button('btn', u('draft_open'), function () {
+        flushDraft();
+        draftOn = true;
+        delete stash[id];
+        if (st && st.c === id) st = fresh('');
+        choose(id);
+      }));
+      bar.appendChild(button('pcg-reset', u('draft_del'), function () {
+        var now = readDrafts();
+        if (now) { delete now.cases[id]; writeDrafts(now); }
+        drawFound();
+      }));
+      foundBox.appendChild(bar);
+    });
+    if (ids.length && window.KomakiHeadline) window.KomakiHeadline.apply(foundBox);
+  }
+
+  /* ---------- AI（オプション） ---------- */
+  function aiSource() {
+    var it = caseById(st.c);
+    return '案件：「' + shortTitle(it ? it.title : '') + '」\n\n' + body();
+  }
   function renderAi() {
     var d = el('details', 'pcg-ai');
     d.appendChild(el('summary', null, u('ai_h')));
-    var b1 = el('button', 'btn btn-outline pcg-ai-copy', u('ai_copy'));
-    b1.type = 'button';
-    b1.addEventListener('click', function () {
-      copyText(JA.out.ai_prompt + aiSource(), b1, u('ai_copy'));
-      if (window.KomakiCount) window.KomakiCount('pubcom-gen/ai-copy');
-    });
-    d.appendChild(b1);
+    d.appendChild(button('btn btn-outline pcg-ai-copy', u('ai_copy'), function (b) { copyText(JA.out.ai_prompt + aiSource(), b, u('ai_copy')); count('ai-copy'); }));
     d.appendChild(el('p', 'pcg-note', u('ai_copy_note')));
 
     var adv = el('details', 'pcg-ai-adv');
     adv.appendChild(el('summary', null, u('ai_key_h')));
-    var saved = '';
-    try { saved = sessionStorage.getItem(KEY_STORE) || localStorage.getItem(KEY_STORE) || ''; } catch (e) {}
+    var saved = '', remembered = false;
+    try { saved = sessionStorage.getItem(KEY_STORE) || localStorage.getItem(KEY_STORE) || ''; remembered = !!localStorage.getItem(KEY_STORE); } catch (e) {}
     var kf = field(u('ai_key'), saved, function () {}, {type: 'password', auto: 'off'});
     var keyInput = kf.querySelector('input');
     keyInput.spellcheck = false;
     adv.appendChild(kf);
-    var remembered = false;
-    try { remembered = !!localStorage.getItem(KEY_STORE); } catch (e) {}
     var rem = choice('checkbox', 'pcg-remember', u('ai_remember'), remembered, function () {});
     adv.appendChild(rem);
     adv.appendChild(el('p', 'pcg-note', u('ai_key_note')));
-    var run = el('button', 'btn pcg-ai-run', u('ai_run'));
-    run.type = 'button';
-    var forget = el('button', 'pcg-reset', u('ai_forget'));
-    forget.type = 'button';
-    forget.addEventListener('click', function () {
-      try { sessionStorage.removeItem(KEY_STORE); localStorage.removeItem(KEY_STORE); } catch (e) {}
-      keyInput.value = '';
-      rem.querySelector('input').checked = false;
-    });
     aiMsg = el('p', 'pcg-note pcg-ai-msg');
     aiMsg.setAttribute('aria-live', 'polite');
-    undoBtn = el('button', 'pcg-reset', u('ai_undo'));
-    undoBtn.type = 'button';
-    undoBtn.hidden = aiText == null;
-    undoBtn.addEventListener('click', function () { aiText = null; aiMsg.textContent = ''; update(); });
-    run.addEventListener('click', function () {
+    var bar = el('div', 'pcg-bar');
+    bar.appendChild(button('btn pcg-ai-run', u('ai_run'), function (run) {
       var key = keyInput.value.trim();
       if (!key || aiBusy || !st.order.length) return;
       try {
@@ -411,24 +932,24 @@
         if (rem.querySelector('input').checked) localStorage.setItem(KEY_STORE, key); else localStorage.removeItem(KEY_STORE);
       } catch (e) {}
       callApi(key, run);
-    });
-    var bar = el('div', 'pcg-bar');
-    bar.appendChild(run);
-    bar.appendChild(undoBtn);
-    bar.appendChild(forget);
+    }));
+    bar.appendChild(button('pcg-reset', u('ai_forget'), function () {
+      try { sessionStorage.removeItem(KEY_STORE); localStorage.removeItem(KEY_STORE); } catch (e) {}
+      keyInput.value = '';
+      rem.querySelector('input').checked = false;
+    }));
     adv.appendChild(bar);
     adv.appendChild(aiMsg);
     d.appendChild(adv);
     return d;
   }
-
   function callApi(key, btn) {
     aiBusy = true;
     btn.disabled = true;
+    outArea.readOnly = true;   // 待っている間に直した文を、戻ってきた文で上書きしないように
     aiMsg.textContent = u('ai_running');
-    if (window.KomakiCount) window.KomakiCount('pubcom-gen/ai-key');
-    var source = body();
-    var it = caseById(st.c);
+    count('ai-key');
+    var target = st, from = compose(true);
     fetch(API_URL, {
       method: 'POST',
       headers: {
@@ -444,7 +965,7 @@
         output_config: {effort: 'low'},
         fallbacks: 'default',
         system: JA.out.ai_prompt.trim(),
-        messages: [{role: 'user', content: '案件：「' + shortTitle(it ? it.title : '') + '」\n\n' + source}]
+        messages: [{role: 'user', content: aiSource()}]
       })
     }).then(function (r) {
       return r.json().then(function (j) {
@@ -452,20 +973,22 @@
         return j;
       });
     }).then(function (j) {
-      if (j.stop_reason === 'refusal') throw new Error('refusal');
+      if (j.stop_reason === 'refusal' || j.stop_reason === 'max_tokens') throw new Error(j.stop_reason);
       var text = (j.content || []).filter(function (c) { return c.type === 'text'; }).map(function (c) { return c.text; }).join('').trim();
       if (!text) throw new Error('empty');
-      aiText = text;
-      aiMsg.textContent = u('ai_done');
+      target.edited = text; target.by = 'ai'; target.from = from;
+      aiMsg.textContent = '';
       update();
     }).catch(function (e) {
-      aiMsg.textContent = u('ai_err').replace('{e}', String(e && e.message || e).slice(0, 160));
+      aiMsg.textContent = fill(u('ai_err'), {e: String(e && e.message || e).slice(0, 160)});
     }).then(function () {
       aiBusy = false;
       btn.disabled = false;
+      if (outArea) outArea.readOnly = false;
     });
   }
 
+  /* ---------- コピー ---------- */
   function copyText(text, btn, label) {
     function done() {
       btn.textContent = u('copied');
@@ -486,24 +1009,27 @@
     document.body.removeChild(t);
   }
 
-  function update() {
+  /* ---------- 描き直し ---------- */
+  function update(typing) {
     if (!outArea) return;
-    outArea.value = fullText();
-    countEl.textContent = u('count').replace('{n}', outArea.value.replace(/\s/g, '').length);
-    needEl.hidden = !!(st.addr.trim() && st.name.trim());
-    if (undoBtn) undoBtn.hidden = aiText == null;
-    st.order.forEach(function (k) {
-      var t = topic(k), w = root.querySelector('[data-warn="' + k + '"]');
-      if (!w) return;
-      var has = Object.keys(t.reasons).some(function (x) { return t.reasons[x]; }) || t.reasonFree.trim();
-      w.hidden = !!has || t.stance === 'ask' || !t.stance;
-    });
+    var text = body();
+    if (!typing) outArea.value = text;   // 手で直している最中は、カーソルが飛ばないように入れ直さない
+    countEl.textContent = fill(u('count'), {n: text.replace(/\s/g, '').length});
+    if (mirror) mirror.querySelector('.pcg-mirror-t').textContent = compose(false);
+    renderState();
+    renderChecks();
+    renderTr();
+    saveDraft();
   }
-
   function render() {
     root.innerHTML = '';
-    outArea = null;
+    outArea = checkBox = stateBar = topicBox = null;
+    _defs = null;
+    foundBox = el('div', 'pcg-found');
+    root.appendChild(foundBox);
+    drawFound();
     root.appendChild(renderCase());
+    if (window.KomakiHeadline) window.KomakiHeadline.apply(root);
     if (!st || !st.c) return;
     root.appendChild(renderWho());
     root.appendChild(renderTopics());
@@ -514,25 +1040,26 @@
     update();
   }
 
+  function loadLang() {
+    return Promise.all([lang === 'ja' ? null : soft('./data/pubcom_gen/en.json'),
+                        (lang === 'ja' || lang === 'en') ? null : soft('./data/pubcom_gen/' + lang + '.json')])
+      .then(function (r) { EN = r[0]; LO = lang === 'en' ? r[0] : r[1]; merge(); });
+  }
   function start() {
-    var files = [getJSON('./data/pubcom.json'), getJSON('./data/pubcom_gen/ja.json'),
-                 lang === 'ja' ? null : soft('./data/pubcom_gen/en.json'),
-                 (lang === 'ja' || lang === 'en') ? null : soft('./data/pubcom_gen/' + lang + '.json'),
-                 soft('./data/pubcom_summary_index.json')];
-    Promise.all(files).then(function (r) {
-      var data = r[0];
-      ((r[4] && r[4].ids) || []).forEach(function (x) { SUMMARY[x] = true; });
+    Promise.all([getJSON('./data/pubcom.json'), getJSON('./data/pubcom_gen/ja.json'), soft('./data/pubcom_summary_index.json')]).then(function (r) {
       JA = r[1];
-      merge(JA, r[2], r[3]);
-      cases = (data.gen || data.items || []).slice();   // gen＝絞り込みをしないすべての案件（2026-12-06）
-      var now = today();
+      ((r[2] && r[2].ids) || []).forEach(function (x) { SUMMARY[x] = true; });
+      cases = (r[0].gen || r[0].items || []).slice();   // gen＝絞り込みをしないすべての案件（2026-12-06）
+      return loadLang();
+    }).then(function () {
       var want = null;
       try { want = new URLSearchParams(location.search).get('id'); } catch (e) {}
-      var open = cases.filter(function (c) { return c.start <= now && c.end >= now; });
+      var open = openCases();
       var first = open.filter(function (c) { return c.id === want; })[0] || (open.length === 1 ? open[0] : null);
-      st = fresh(first ? first.id : '');
+      cleanDrafts();
+      st = fresh('');
       root.hidden = false;
-      render();
+      if (first) choose(first.id); else render();
     }).catch(function () {
       var err = document.getElementById('pcg-error');
       if (err) err.hidden = false;
@@ -543,9 +1070,8 @@
     var l = window.KomakiLang ? window.KomakiLang() : 'ja';
     if (l === lang || !JA) return;
     lang = l;
-    Promise.all([lang === 'ja' ? null : soft('./data/pubcom_gen/en.json'),
-                 (lang === 'ja' || lang === 'en') ? null : soft('./data/pubcom_gen/' + lang + '.json')])
-      .then(function (r) { merge(JA, r[0], r[1]); render(); });
+    trState = null;
+    loadLang().then(render);
   });
   start();
 })();

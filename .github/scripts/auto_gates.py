@@ -319,9 +319,6 @@ PERMITTED_INSTAGRAM = {
     # 大にこにこ祭り ニコサイ（主催：にこにこマルシェ。市の東部地域トライアル活動）。
     # 同じく「地域の取組」欄を描くページだけ（2026-11-15 ユーザー指示）
     "instagram.com/2525marche.komaki": ("community.html", "index.html"),
-    # 桃花台を考える会の仲間募集の PR（ポスター画像つき。2026-11-02 ユーザー指示）。
-    # 「地域の取組」欄（community / index）と、同会の音楽まつりが載る schedule.html だけ。
-    "instagram.com/tokadai_komaki": ("community.html", "index.html", "schedule.html"),
     # 校区内で活動している地域クラブ（clubs.html のみ。2026-09-22 ユーザー指示）。
     # いずれもクラブ自身の発信で、計画の内容・数値・日程の根拠には決して使わない。
     "instagram.com/rikimaru_sport_club": ("clubs.html",),
@@ -1148,6 +1145,16 @@ def main():
                 fail(f"{label}: {line}")
         else:
             ok(f"{label}は合格")
+
+    # --- 33. パブコメジェネレータの箇所の中身（サイト全体を検査。2026-12-12 ユーザー指示） ---
+    # data/pubcom_gen/cases/*.json は意見文の【該当箇所】【理由】にそのまま入るので、原文・数字・ページの形・
+    # 14言語のそろい・誘う言い方が無いことを決定的に確かめる。
+    r = subprocess.run([sys.executable, ".github/scripts/check_pubcom_gen.py"], capture_output=True, text=True)
+    if r.returncode != 0:
+        for line in [x for x in (r.stdout + r.stderr).strip().splitlines() if not x.startswith("OK")][:20]:
+            fail(f"パブコメジェネレータ: {line}")
+    else:
+        ok("パブコメジェネレータの箇所の中身は合格")
 
     # --- 14. Atom フィード（feed.xml）が最新（サイト全体を検査） ---
     # build_feed.py がデータと更新履歴から決定的に作る。更新履歴を手で足したら作り直すこと。

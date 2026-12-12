@@ -1207,10 +1207,6 @@
   "actions_lead": "Bölgedeki etkinlikler ve girişimler. Bazılarını bölge sakinleri ya da yerel gruplar başlattı, bazılarını bir bölge konseyi dolaşım duyurusuyla bildiriyor, bazıları da bölgedeki çocuk merkezlerinden geliyor; her birinin üzerindeki etiket kimin yürüttüğünü gösterir. Bunlar belediye duyurusu değildir; ayrıntıları her kaynaktan teyit edin.",
   "actions_more": "Bölge konseyi etkinlikleriyle birlikte gör →",
   "actions_note": "Tarih ve ayrıntılar değişebilir. Güncel bilgi ve katılım için her grubun kendi kanalına bakın. Yeniden yapılandırmaya dair resmî bilgi için ana sayfadaki <a href=\"index.html#news\">“Belediye sitesinden haberler”</a> bölümüne bakın.",
-  "pr_tk_h": "Tokadai wo Kangaeru Kai yeni üyeler arıyor",
-  "pr_tk_p": "Müzik festivalleri, konferanslar ve konut ile boş evler üzerine seminerler düzenleyen bir vatandaş grubu. Çalışmalarını gelecek mali yılda da sürdürmek için yeni üyeler arıyor. 12 Aralık Cumartesi 10.00–11.00 arasındaki düzenli toplantısını yalnızca izlemeye gelebilirsiniz (Doğu Halk Merkezi, 2. kat çalışma odası).",
-  "pr_tk_link": "Instagram’ına bakın (@tokadai_komaki)",
-  "pr_tk_note": "Bir vatandaş grubunun duyurusudur. Şehrin bir üye alımı değildir. (Japonca)",
   "tobu_actions_h": "Doğu bölgesindeki gelişmeler<small>Eastern District Updates</small>",
   "tobu_actions_lead": "Belediyenin Doğu Bölgesi Kalkınma Ofisi’nin duyurduğu doğu bölgesi faaliyetleri: yaklaşan etkinlikler ve son iki aydaki gelişmeler.",
   "tobu_actions_note": "🔄 Her gün otomatik alınır; başlıklar otomatik çevrilir. Her başlık belediyenin sayfasına (Japonca) bağlanır.",
@@ -2709,7 +2705,7 @@
   "hy_s2_src": "Zaman çizelgesi: “Hikosen” 100. sayı ve 30. yıl sayısı. Kuruluş: yerel tarih kişisel sitesi. Urban Fair ’91: 30. yıl sayısı ve “Anokoro Nagoya” sitesi. Bu site resmî kaydı (1991) ve Tokadai: Kentin Kaydı kitabını (1998) henüz görmedi.",
   "meta_title_history": "Doğunun Kayıtlarını Okumak – Komaki Doğu (Shinooka) Okul Yeniden Yapılandırma Planı",
   "pcg_h": "Görüş Metni Oluşturucu",
-  "meta_desc_pubcom": "Yalnızca soruları yanıtlayarak Komaki Belediyesinin görüş toplamasına gönderilecek görüş metnini yazın. Metin düzenli olur ve yazdıklarınız cihazınızdan çıkmaz.",
+  "meta_desc_pubcom": "Komaki Belediyesi'nin halk görüşü (public comment) toplamasına gönderilecek görüş metnini yalnızca soruları yanıtlayarak yazın. Bölüm, ana nokta, önerilen değişiklik ve gerekçeler sırasıyla düzenlenir; yazdıklarınız cihazınızdan çıkmaz.",
   "pcg_lead": "Belediyenin görüş topladığı bir planı seçip soruları yanıtlayın; belediyenin kolayca alıp değerlendirebileceği biçimde bir görüş metni oluşur. Serbest alanlar da var. Şimdilik yalnızca Komaki.",
   "pcg_gen_h": "Görüşünüzü yazın<small>Write Your Comment</small>",
   "pcg_gen_lead": "Seçenekler yalnızca yazım örnekleridir; bu site görüşünüzün içeriğine karar vermez. Hazır metni belediyenin sayfasındaki yolla kendiniz gönderin.",
@@ -2719,7 +2715,7 @@
   "pcg_about_li1": "Görüş toplamalar her gün belediyenin sayfalarından otomatik alınır. Alanı ne olursa olsun, açık olan tüm görüş toplamalar seçilebilir.",
   "pcg_about_li2": "Biçim, belediyenin görüş formundaki alanlara (adres, ad, kategori, görüş) ve belediyenin görüş saymadığı durumlara (gerekçesiz yalnızca evet/hayır; adres veya ad olmaması) dayanır.",
   "pcg_about_li3": "Bölüm listesi, belediye belgelerindeki bölüm ve başlık adlarının bu sitece yapılmış kısa özetidir. Sayfa numaraları belgelerin içindekiler tablosuna göredir.",
-  "pcg_about_li4": "Yazdıklarınız yalnızca bu cihazda metne dönüştürülür; kaydedilmez ve gönderilmez. Yapay zekâ yalnızca siz seçerseniz kullanılır.",
+  "pcg_about_li4": "Yazdıklarınız yalnızca bu cihazda metne dönüştürülür ve gönderilmez. Yalnızca “Bu cihazda taslak sakla” seçeneğini seçerseniz, adres ve ad hariç cihazda saklanır. Yapay zekâ yalnızca siz seçerseniz kullanılır.",
   "pcg_more_link": "Tüm görüş toplamaları gör (kapananlar ve sonuçlar dahil) →",
   "pcg_contact_h": "İletişim<small>Who to Contact</small>",
   "rel_pubcom_council": "Görüş toplamaları ve sonuçları gör",
@@ -2758,5 +2754,6 @@
   "langs_li2": "Yabancı dildeki metinler, bu sitenin Japoncasından yapay zekâ ile çevrildi. Anlaşılması zor bir yer varsa <a href=\"#translation\">çeviri bölümünden</a> bize bildirin.",
   "langs_li3": "Belediye belgeleri ve okul siteleri gibi bağlantıların çoğu Japoncadır. Urduca ve Tayca sürümlerde bilgi yarışması soruları İngilizce görünür.",
   "langs_tell_h": "Tanıdıklarınıza haber verin",
-  "langs_tell": "Komaki’nin doğusundaki (Shinooka) okulların yeniden yapılandırılmasıyla ilgili bilgiler 14 dilde okunabilir. https://komaki-east-school-reorg.github.io/site.html#languages"
+  "langs_tell": "Komaki’nin doğusundaki (Shinooka) okulların yeniden yapılandırılmasıyla ilgili bilgiler 14 dilde okunabilir. https://komaki-east-school-reorg.github.io/site.html#languages",
+  "pcg_about_li5": "Herkes kendi sözleriyle yazsın diye hazır örnek metin bulunmuyor."
 }

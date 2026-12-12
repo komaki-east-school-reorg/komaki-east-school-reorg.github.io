@@ -1207,10 +1207,6 @@
   "actions_lead": "Events and efforts within the district. Some were started by residents or local groups, some are announced by a community council on a paper notice, and some come from the district’s children’s centers; a badge on each shows who is behind it. These are not city announcements, so please check the details with each source.",
   "actions_more": "See these alongside the community council events →",
   "actions_note": "Dates and details may change. For the latest information and to take part, check each group’s own channel. For official information on the reorganization itself, see <a href=\"index.html#news\">“News from the city website” on the top page</a>.",
-  "pr_tk_h": "Tokadai wo Kangaeru Kai is looking for new members",
-  "pr_tk_p": "A citizens’ group that holds music festivals, lectures and seminars on housing and vacant homes. It is looking for new members so that its work can carry on into the next fiscal year. You are welcome just to observe its regular meeting on Saturday 12 December, 10:00–11:00 (East Community Center, 2F study room).",
-  "pr_tk_link": "See its Instagram (@tokadai_komaki)",
-  "pr_tk_note": "A notice from a citizens’ group. This is not a city recruitment. (In Japanese)",
   "tobu_actions_h": "Eastern District Updates<small>東部まちづくりの動き</small>",
   "tobu_actions_lead": "Activities in the eastern district published by the city’s Eastern District Development Office: what is coming up, and what has happened in the last two months.",
   "tobu_actions_note": "🔄 Fetched automatically every day; headings are machine-translated. Each heading links to the city's page (in Japanese).",
@@ -2709,7 +2705,7 @@
   "hy_s2_src": "Timeline: “Hikosen” No. 100 and the 30th anniversary issue. Origins: a local-history personal site, “An Outline of Tokadai New Town.” Urban Fair ’91: the 30th anniversary issue and the site “Anokoro Nagoya.” This site has not yet checked the fair’s official record (1991) or Tokadai: A Record of the Town (1998).",
   "meta_title_history": "Reading the Records of the East – Komaki East School Reorganization",
   "pcg_h": "Public Comment Generator",
-  "meta_desc_pubcom": "Write a comment for a Komaki City public comment period just by answering questions. It is arranged as part, gist, reasons and proposal, and nothing you type leaves your device.",
+  "meta_desc_pubcom": "Write a comment for a Komaki City public comment period just by answering questions. It is arranged as section, main point, proposed change and reasons, and nothing you type leaves your device.",
   "pcg_lead": "Choose a plan the city is asking for comments on and answer the questions, and you get a comment in a form the city can easily receive and consider. There are free-text boxes too. For now, only Komaki City consultations are covered.",
   "pcg_gen_h": "Write Your Comment<small>意見文をつくる</small>",
   "pcg_gen_lead": "The choices are only examples of how to put things; this site does not decide what your comment says. Submit the finished text yourself, using the method on the city's page for the consultation.",
@@ -2719,7 +2715,7 @@
   "pcg_about_li1": "Consultations are picked up automatically every day from the city's public comment pages. Every open consultation can be chosen, whatever its field.",
   "pcg_about_li2": "The layout follows the items on the city's comment form (address, name, category, comment) and the kinds of comments the city says it does not treat as comments (a yes/no with no reasons; no address or name).",
   "pcg_about_li3": "The list of parts is this site's short summary of the chapter and section names in the city's documents. Page numbers follow the documents' tables of contents.",
-  "pcg_about_li4": "What you type is only turned into text on this device; it is not saved or sent. AI is used only if you choose it.",
+  "pcg_about_li4": "What you type is only turned into text on this device and is not sent. It is kept on the device, without your name and address, only if you choose “Keep a draft on this device”. AI is used only if you choose it.",
   "pcg_more_link": "See all public comment periods (including closed ones and published results) →",
   "pcg_contact_h": "Who to Contact<small>問い合わせ先</small>",
   "rel_pubcom_council": "See public comment periods and results",
@@ -2758,5 +2754,6 @@
   "langs_li2": "The foreign-language text was translated with AI from this site’s Japanese. If something is hard to understand, tell us through <a href=\"#translation\">the translation section</a>.",
   "langs_li3": "Most linked pages, such as city documents and school websites, are in Japanese. Quiz questions appear in English in the Urdu and Thai versions.",
   "langs_tell_h": "Tell someone you know",
-  "langs_tell": "Information on the school reorganization in eastern Komaki (Shinooka) is available in 14 languages. https://komaki-east-school-reorg.github.io/site.html#languages"
+  "langs_tell": "Information on the school reorganization in eastern Komaki (Shinooka) is available in 14 languages. https://komaki-east-school-reorg.github.io/site.html#languages",
+  "pcg_about_li5": "There are no finished sample texts, so that people write in their own words."
 }

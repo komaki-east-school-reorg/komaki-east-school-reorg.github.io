@@ -1207,10 +1207,6 @@
   "actions_lead": "Mga kaganapan at gawain sa distrito. May mga sinimulan ng mga residente o lokal na grupo, may mga ipinapaalam ng konseho ng komunidad sa papel na paikot, at may mula sa mga children’s center ng distrito; ang tatak sa bawat isa ay nagsasabi kung sino ang may gawa. Hindi ito mga anunsyo ng lungsod, kaya kumpirmahin ang detalye sa bawat pinagmulan.",
   "actions_more": "Tingnan kasama ang mga okasyon ng konseho ng komunidad →",
   "actions_note": "Maaaring magbago ang petsa at detalye. Para sa pinakabagong impormasyon at pagsali, tingnan ang sariling channel ng bawat grupo. Para sa opisyal na impormasyon, tingnan ang <a href=\"index.html#news\">“Balita mula sa lungsod” sa unang pahina</a>.",
-  "pr_tk_h": "Naghahanap ng bagong miyembro ang Tokadai wo Kangaeru Kai",
-  "pr_tk_p": "Isang grupo ng mga mamamayan na nagdaraos ng music festival, lektyur at seminar tungkol sa pabahay at bakanteng bahay. Naghahanap ito ng bagong miyembro para maipagpatuloy ang gawain mula sa susunod na taon ng piskal. Puwede kang manood lang sa regular na pulong sa Sabado, Disyembre 12, 10:00–11:00 (East Community Center, study room sa 2F).",
-  "pr_tk_link": "Tingnan ang Instagram (@tokadai_komaki)",
-  "pr_tk_note": "Paunawa mula sa isang grupo ng mga mamamayan. Hindi ito recruitment ng lungsod. (Sa Japanese)",
   "tobu_actions_h": "Mga update sa silangang distrito<small>Eastern District Updates</small>",
   "tobu_actions_lead": "Mga gawain sa silangang distrito na inilathala ng Opisina sa Pagpapaunlad ng Silangang Distrito ng lungsod: mga darating na kaganapan at nangyari sa nakaraang dalawang buwan.",
   "tobu_actions_note": "🔄 Awtomatikong kinukuha araw-araw; awtomatikong salin ang mga pamagat. Bawat pamagat ay naka-link sa pahina ng lungsod (sa Japanese).",
@@ -2709,7 +2705,7 @@
   "hy_s2_src": "Timeline: “Hikosen” Blg. 100 at isyu ng ika-30 anibersaryo. Pinagmulan: personal na site ng lokal na kasaysayan. Urban Fair ’91: isyu ng ika-30 anibersaryo at site na “Anokoro Nagoya.” Hindi pa natitingnan ng site na ito ang opisyal na tala (1991) at ang aklat na Tokadai: Tala ng Bayan (1998).",
   "meta_title_history": "Pagbasa sa mga Tala ng Silangan – Plano sa Muling Pagsasaayos ng mga Paaralan sa Silangang Komaki (Shinooka)",
   "pcg_h": "Generator ng Public Comment",
-  "meta_desc_pubcom": "Gumawa ng komento para sa public comment ng Lungsod ng Komaki sa pagsagot lang ng mga tanong. Maayos ang ayos ng teksto at hindi lumalabas sa device mo ang tina-type mo.",
+  "meta_desc_pubcom": "Sumulat ng komento para sa konsultasyon ng publiko (public comment) ng Lungsod ng Komaki sa pamamagitan lang ng pagsagot sa mga tanong. Nakaayos ito ayon sa bahagi, pangunahing punto, iminumungkahing pagbabago at mga dahilan, at hindi lumalabas sa device mo ang tina-type mo.",
   "pcg_lead": "Pumili ng planong humihingi ng opinyon ang lungsod at sagutin ang mga tanong; makakakuha ka ng komentong madaling tanggapin at suriin ng lungsod. May mga malayang kahon din. Sa ngayon, Komaki lang.",
   "pcg_gen_h": "Isulat ang komento mo<small>Write Your Comment</small>",
   "pcg_gen_lead": "Mga halimbawa lang ng pagsulat ang mga pagpipilian; hindi ang site na ito ang nagpapasya ng nilalaman. Ikaw mismo ang magsumite ng teksto sa paraang nakasulat sa pahina ng lungsod.",
@@ -2719,7 +2715,7 @@
   "pcg_about_li1": "Awtomatikong kinukuha araw-araw ang mga konsultasyon mula sa mga pahina ng lungsod. Mapipili ang lahat ng bukas na konsultasyon, anuman ang larangan.",
   "pcg_about_li2": "Sinusunod ng anyo ang mga bahagi ng form ng lungsod (address, pangalan, kategorya, komento) at ang mga hindi itinuturing ng lungsod na komento (sang-ayon/tutol lang na walang dahilan; walang address o pangalan).",
   "pcg_about_li3": "Ang listahan ng mga bahagi ay maikling buod ng site na ito ng mga pangalan ng kabanata at seksiyon sa dokumento ng lungsod. Sumusunod ang pahina sa talaan ng nilalaman.",
-  "pcg_about_li4": "Ginagawang teksto lang sa device na ito ang tina-type mo; hindi ito sine-save o ipinapadala. Ginagamit lang ang AI kung pipiliin mo.",
+  "pcg_about_li4": "Ang tina-type mo ay ginagawa lang na teksto sa device na ito at hindi ipinapadala. Kapag pinili mo lang ang “Mag-iwan ng draft sa device na ito”, mananatili ito sa device, maliban sa address at pangalan mo. Gagamitin lang ang AI kung pipiliin mo.",
   "pcg_more_link": "Tingnan ang lahat ng public comment (kasama ang sarado na at mga resulta) →",
   "pcg_contact_h": "Saan magtanong<small>Who to Contact</small>",
   "rel_pubcom_council": "Tingnan ang mga public comment at resulta",
@@ -2758,5 +2754,6 @@
   "langs_li2": "Isinalin gamit ang AI ang mga teksto sa ibang wika mula sa Japanese ng site na ito. Kung may mahirap intindihin, ipaalam sa amin sa <a href=\"#translation\">bahagi tungkol sa salin</a>.",
   "langs_li3": "Karamihan sa mga naka-link na pahina, gaya ng mga dokumento ng lungsod at website ng mga paaralan, ay nasa Japanese. Sa bersiyong Urdu at Thai, lumalabas sa Ingles ang mga tanong ng quiz.",
   "langs_tell_h": "Ipaalam sa kakilala",
-  "langs_tell": "Mababasa sa 14 wika ang impormasyon tungkol sa muling pagsasaayos ng mga paaralan sa silangang Komaki (Shinooka). https://komaki-east-school-reorg.github.io/site.html#languages"
+  "langs_tell": "Mababasa sa 14 wika ang impormasyon tungkol sa muling pagsasaayos ng mga paaralan sa silangang Komaki (Shinooka). https://komaki-east-school-reorg.github.io/site.html#languages",
+  "pcg_about_li5": "Para sarili mong mga salita ang gamitin, walang inihandang tapos na halimbawang teksto."
 }

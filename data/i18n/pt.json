@@ -1207,10 +1207,6 @@
   "actions_lead": "Eventos e iniciativas no distrito. Alguns foram criados por moradores ou grupos locais, outros são divulgados por um conselho comunitário em circular, e outros vêm dos centros infantis do distrito; um selo em cada um mostra quem está por trás. Não são comunicados da prefeitura; confira os detalhes com cada fonte.",
   "actions_more": "Ver junto com os eventos dos conselhos comunitários →",
   "actions_note": "Datas e detalhes podem mudar. Para informação atualizada e para participar, consulte o canal de cada grupo. Para informação oficial sobre a reorganização, veja <a href=\"index.html#news\">“Notícias do site da prefeitura”, na página inicial</a>.",
-  "pr_tk_h": "O Tokadai wo Kangaeru Kai procura novos membros",
-  "pr_tk_p": "Grupo de cidadãos que organiza festivais de música, palestras e seminários sobre moradia e casas vazias. Está procurando novos membros para continuar as atividades a partir do próximo ano fiscal. Você pode só assistir à reunião regular no sábado, 12 de dezembro, das 10h às 11h (Centro Comunitário Leste, 2º andar, sala de estudos).",
-  "pr_tk_link": "Ver o Instagram (@tokadai_komaki)",
-  "pr_tk_note": "Aviso de um grupo de cidadãos. Não é um recrutamento da prefeitura. (Em japonês)",
   "tobu_actions_h": "Novidades da região leste<small>Eastern District Updates</small>",
   "tobu_actions_lead": "Iniciativas da zona leste publicadas pelo Escritório de Desenvolvimento da Região Leste da cidade: o que vem por aí e o que aconteceu nos últimos dois meses.",
   "tobu_actions_note": "🔄 Obtido automaticamente todos os dias; títulos traduzidos automaticamente. Cada título leva à página da prefeitura (em japonês).",
@@ -2709,7 +2705,7 @@
   "hy_s2_src": "Linha do tempo: “Hikosen” nº 100 e edição de 30 anos. Origens: site pessoal de história local. Urban Fair ’91: edição de 30 anos e o site “Anokoro Nagoya”. Este site ainda não conferiu o registro oficial (1991) nem o livro Tokadai: Registro da Cidade (1998).",
   "meta_title_history": "Lendo os registros do leste – Plano de Reorganização Escolar da Região Leste de Komaki (Shinooka)",
   "pcg_h": "Gerador de Opiniões para Consulta Pública",
-  "meta_desc_pubcom": "Escreva sua opinião para uma consulta pública da Prefeitura de Komaki só respondendo a perguntas. O texto fica organizado e nada do que você digita sai do seu aparelho.",
+  "meta_desc_pubcom": "Escreva uma opinião para uma consulta pública (public comment) da cidade de Komaki só respondendo a perguntas. O texto sai na ordem parte, ponto principal, mudança proposta e motivos, e o que você digita não sai do seu aparelho.",
   "pcg_lead": "Escolha um plano sobre o qual a prefeitura pede opiniões e responda às perguntas: você terá um texto em um formato fácil de a prefeitura receber e analisar. Também há campos livres. Por enquanto, só consultas de Komaki.",
   "pcg_gen_h": "Escrever sua opinião<small>Write Your Comment</small>",
   "pcg_gen_lead": "As opções são só exemplos de redação; este site não decide o conteúdo da sua opinião. Envie o texto você mesmo, pelo meio indicado na página da consulta.",
@@ -2719,7 +2715,7 @@
   "pcg_about_li1": "As consultas são coletadas automaticamente todo dia das páginas de consulta pública da prefeitura. Todas as consultas abertas podem ser escolhidas, de qualquer área.",
   "pcg_about_li2": "O formato segue os itens do formulário da prefeitura (endereço, nome, categoria, opinião) e os casos que a prefeitura não considera (só a favor/contra sem motivo; sem endereço ou nome).",
   "pcg_about_li3": "A lista de partes resume os nomes dos capítulos e itens dos documentos da prefeitura. As páginas seguem o sumário dos documentos.",
-  "pcg_about_li4": "O que você digita só vira texto neste aparelho; não é salvo nem enviado. A IA só é usada se você escolher.",
+  "pcg_about_li4": "O que você digita é apenas transformado em texto neste aparelho e não é enviado. Só se você escolher “Guardar um rascunho neste aparelho”, o conteúdo fica no aparelho, sem endereço e nome. A IA só é usada se você escolher.",
   "pcg_more_link": "Ver todas as consultas (incluindo as encerradas e os resultados) →",
   "pcg_contact_h": "Contatos<small>Who to Contact</small>",
   "rel_pubcom_council": "Ver consultas públicas e resultados",
@@ -2758,5 +2754,6 @@
   "langs_li2": "Os textos em outros idiomas foram traduzidos com IA a partir do japonês deste site. Se algo estiver difícil de entender, avise pela <a href=\"#translation\">seção de tradução</a>.",
   "langs_li3": "A maioria dos links, como documentos da cidade e sites das escolas, leva a páginas em japonês. Nas versões em urdu e tailandês, as perguntas do quiz aparecem em inglês.",
   "langs_tell_h": "Avise um conhecido",
-  "langs_tell": "As informações sobre a reorganização escolar no leste de Komaki (Shinooka) podem ser lidas em 14 idiomas. https://komaki-east-school-reorg.github.io/site.html#languages"
+  "langs_tell": "As informações sobre a reorganização escolar no leste de Komaki (Shinooka) podem ser lidas em 14 idiomas. https://komaki-east-school-reorg.github.io/site.html#languages",
+  "pcg_about_li5": "Para que as pessoas escrevam com as próprias palavras, não há textos de exemplo prontos."
 }

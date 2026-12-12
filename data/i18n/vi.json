@@ -1207,10 +1207,6 @@
   "actions_lead": "Các sự kiện và hoạt động trong khu vực. Có hoạt động do người dân hoặc nhóm địa phương khởi xướng, có hoạt động do hội đồng cộng đồng thông báo qua bảng tin lưu hành, và có hoạt động do các nhà thiếu nhi trong khu vực đăng; nhãn trên mỗi mục cho biết ai thực hiện. Đây không phải thông báo của thành phố, vui lòng xác nhận chi tiết với từng nguồn.",
   "actions_more": "Xem cùng với thông báo sự kiện của hội đồng cộng đồng →",
   "actions_note": "Ngày giờ và nội dung có thể thay đổi. Để biết thông tin mới nhất và đăng ký tham gia, hãy xem kênh của từng nhóm. Thông tin chính thức về việc tái cơ cấu, xem <a href=\"index.html#news\">“Tin từ trang thành phố” ở trang chủ</a>.",
-  "pr_tk_h": "Tokadai wo Kangaeru Kai đang tìm thành viên mới",
-  "pr_tk_p": "Một nhóm hoạt động của người dân, tổ chức lễ hội âm nhạc, buổi nói chuyện và hội thảo về nhà ở, nhà bỏ trống. Nhóm đang tìm thành viên mới để tiếp tục hoạt động từ năm tài chính tới. Bạn có thể chỉ đến tham quan buổi họp định kỳ lúc 10:00–11:00 thứ Bảy 12/12 (Trung tâm Cộng đồng phía Đông, phòng học tầng 2).",
-  "pr_tk_link": "Xem Instagram (@tokadai_komaki)",
-  "pr_tk_note": "Thông báo từ một nhóm người dân. Đây không phải đợt tuyển của thành phố. (Bằng tiếng Nhật)",
   "tobu_actions_h": "Động thái phát triển khu đông<small>Eastern District Updates</small>",
   "tobu_actions_lead": "Các hoạt động ở khu vực phía đông do Phòng Xúc tiến Phát triển Khu Đông của thành phố công bố: sự kiện sắp tới và diễn biến trong hai tháng gần đây.",
   "tobu_actions_note": "🔄 Lấy tự động mỗi ngày; tiêu đề được dịch tự động. Mỗi tiêu đề dẫn đến trang của thành phố (bằng tiếng Nhật).",
@@ -2709,7 +2705,7 @@
   "hy_s2_src": "Niên biểu: “Hikosen” số 100 và số 30 năm. Nguồn gốc: trang cá nhân về lịch sử địa phương. Urban Fair ’91: số 30 năm và trang “Anokoro Nagoya”. Trang này chưa kiểm tra bản ghi chính thức (1991) và sách Tokadai: Ghi chép về thành phố (1998).",
   "meta_title_history": "Đọc những ghi chép về phía đông – Kế hoạch tái tổ chức trường học khu vực phía Đông Komaki (Shinooka)",
   "pcg_h": "Công cụ soạn góp ý",
-  "meta_desc_pubcom": "Soạn góp ý gửi đợt lấy ý kiến của thành phố Komaki chỉ bằng cách trả lời câu hỏi. Văn bản được sắp xếp gọn và nội dung bạn nhập không rời khỏi thiết bị.",
+  "meta_desc_pubcom": "Soạn bài ý kiến gửi đợt lấy ý kiến người dân (public comment) của thành phố Komaki chỉ bằng cách trả lời câu hỏi. Bài được sắp theo thứ tự phần, ý chính, đề xuất sửa và lý do; những gì bạn nhập không rời khỏi thiết bị.",
   "pcg_lead": "Chọn kế hoạch thành phố đang lấy ý kiến và trả lời câu hỏi, bạn sẽ có bản góp ý theo dạng thành phố dễ tiếp nhận và xem xét. Có cả ô ghi tự do. Hiện chỉ áp dụng cho thành phố Komaki.",
   "pcg_gen_h": "Soạn góp ý<small>Write Your Comment</small>",
   "pcg_gen_lead": "Các lựa chọn chỉ là ví dụ cách viết; trang này không quyết định nội dung góp ý. Hãy tự nộp văn bản theo cách ghi trên trang của thành phố.",
@@ -2719,7 +2715,7 @@
   "pcg_about_li1": "Các đợt lấy ý kiến được tự động lấy mỗi ngày từ trang của thành phố. Có thể chọn mọi đợt đang mở, thuộc bất kỳ lĩnh vực nào.",
   "pcg_about_li2": "Bố cục theo các mục trên mẫu góp ý của thành phố (địa chỉ, họ tên, phân loại, ý kiến) và các trường hợp thành phố không xem là ý kiến (chỉ nêu đồng ý/phản đối mà không có lý do; thiếu địa chỉ, họ tên).",
   "pcg_about_li3": "Danh sách các phần là tóm tắt ngắn của trang này về tên chương, mục trong tài liệu của thành phố. Số trang theo mục lục tài liệu.",
-  "pcg_about_li4": "Nội dung bạn nhập chỉ được ghép thành văn bản trên thiết bị này, không lưu và không gửi. AI chỉ dùng khi bạn chọn.",
+  "pcg_about_li4": "Nội dung bạn nhập chỉ được soạn thành văn bản ngay trên thiết bị này và không được gửi đi. Chỉ khi bạn chọn “Lưu bản nháp trên thiết bị này” thì nội dung (trừ địa chỉ và họ tên) mới được giữ lại trên thiết bị. AI chỉ được dùng khi bạn chọn.",
   "pcg_more_link": "Xem tất cả các đợt lấy ý kiến (cả đợt đã kết thúc và kết quả) →",
   "pcg_contact_h": "Nơi liên hệ<small>Who to Contact</small>",
   "rel_pubcom_council": "Xem các đợt lấy ý kiến và kết quả",
@@ -2758,5 +2754,6 @@
   "langs_li2": "Phần tiếng nước ngoài được dịch bằng AI từ tiếng Nhật của trang này. Nếu có chỗ khó hiểu, hãy cho chúng tôi biết ở <a href=\"#translation\">mục về bản dịch</a>.",
   "langs_li3": "Phần lớn trang được liên kết, như tài liệu của thành phố và trang web của trường, là tiếng Nhật. Ở bản tiếng Urdu và tiếng Thái, câu hỏi đố vui hiển thị bằng tiếng Anh.",
   "langs_tell_h": "Báo cho người quen",
-  "langs_tell": "Có thể đọc thông tin về việc tái cơ cấu trường học ở phía Đông Komaki (Shinooka) bằng 14 ngôn ngữ. https://komaki-east-school-reorg.github.io/site.html#languages"
+  "langs_tell": "Có thể đọc thông tin về việc tái cơ cấu trường học ở phía Đông Komaki (Shinooka) bằng 14 ngôn ngữ. https://komaki-east-school-reorg.github.io/site.html#languages",
+  "pcg_about_li5": "Để mọi người viết bằng lời của chính mình, trang không có sẵn văn mẫu hoàn chỉnh."
 }

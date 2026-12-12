@@ -1,365 +1,451 @@
 {
-  "ui": {
-    "step_case": "Aling konsultasyon",
-    "case_none": "Walang bukas na public comment sa ngayon. Kapag nagbukas ang lungsod ng bago, mapipili mo ito rito.",
-    "case_period": "Panahon",
-    "case_dept": "Tanggapan",
-    "case_open": "Buksan ang pahina ng lungsod tungkol dito (Japanese)",
-    "case_summary": "Basahin ang buod ng draft na ito",
-    "step_who": "Tungkol sa iyo",
-    "resid_q": "Kategorya sa comment form ng lungsod (pumili ng isa)",
-    "attr_q": "Mga papel na angkop sa iyo (kahit ilan; puwedeng laktawan)",
-    "attr_other": "Ibang papel (isulat nang malaya)",
-    "step_topics": "Aling bahagi",
-    "topics_q": "Piliin ang mga bahagi ng plano na gusto mong komentuhan (kahit ilan)",
-    "topics_none": "Wala pa kaming listahan ng mga bahagi para dito. Piliin ang “Ang buong plano” o “Ibang bahagi”.",
-    "topic_all": "Ang buong plano",
-    "topic_other": "Ibang bahagi (ikaw ang magsulat)",
-    "topic_other_ph": "hal.: Kabanata II, ang tsart sa p. 12",
-    "step_each": "Ang komento mo sa bawat bahagi",
-    "stance_q": "Ang pananaw mo sa bahaging ito",
-    "summary_q": "Sa isang pangungusap (puwedeng laktawan)",
-    "reason_q": "Mga dahilan (kahit ilan)",
-    "reason_free": "Mas detalyadong dahilan (kalagayan o karanasan mo)",
-    "req_q": "Ano ang gusto mong gawin ng lungsod (kahit ilan)",
-    "req_free": "Konkretong mungkahi (ano ang idaragdag, aling numero ang babaguhin, atbp.)",
-    "warn_reason": "Walang napiling dahilan. Maaaring hindi ituring ng lungsod na komento ang walang dahilan.",
-    "pick_topic": "Pumili ng kahit isang bahagi sa itaas.",
-    "step_out": "Ang tapos mong komento",
-    "addr": "Address",
-    "name": "Pangalan",
-    "private": "Isinisingit lang sa teksto ang address at pangalan. Hindi ito sine-save o ipinapadala.",
-    "need_name": "Bago magsumite, siguraduhing isulat ang address at pangalan. Hindi tinatanggap ang komentong wala nito.",
-    "lang_note": "Nasa Japanese ang tapos na teksto. Ang isinulat mo sa mga malayang kahon ay nananatili sa wikang ginamit mo.",
-    "copy": "Kopyahin ang teksto",
-    "copied": "Nakopya na",
-    "count": "{n} na character",
-    "submit_h": "Paano isumite (mula sa pahina ng lungsod)",
-    "submit_more": "Tingnan sa pahina ng konsultasyon ang detalye, gaya ng kailan gagamitin ang papel na form at kailan ang online form.",
-    "ai_h": "Pagandahin ang teksto gamit ang AI (opsyonal)",
-    "ai_copy": "Kopyahin ang hiling para sa AI",
-    "ai_copy_note": "I-paste sa AI na ginagamit mo (gaya ng Claude) para gawing mas malinaw nang hindi binabago ang kahulugan. Hindi kasama ang address at pangalan.",
-    "ai_key_h": "Pagandahin dito gamit ang sarili mong API key (advanced)",
-    "ai_key": "Claude API key",
-    "ai_remember": "Tandaan sa device na ito",
-    "ai_key_note": "Kapag pinindot ang button, direktang ipapadala sa Anthropic ang komento (walang address at pangalan) at ang key, at ang may-ari ng key ang magbabayad. Walang dumarating sa site na ito.",
-    "ai_run": "Pagandahin gamit ang AI",
-    "ai_running": "Pinoproseso…",
-    "ai_done": "Pinalitan ng bersyon ng AI. Siguraduhing suriin ang nilalaman.",
-    "ai_undo": "Ibalik",
-    "ai_err": "Hindi nagtagumpay ({e})",
-    "ai_forget": "Burahin ang naka-save na key",
-    "reset": "Magsimula muli",
-    "topics_read": "Ang listahan ay mga pangalan ng kabanata at seksiyon ng planong inihanda ng lungsod. Tingnan muna sa mga dokumento sa pahina ng konsultasyon kung ano ang nakasulat sa bawat bahagi bago pumili."
-  },
-  "common": {
-    "resid": [
-      {
-        "k": "live",
-        "l": "Nakatira sa Komaki"
-      },
-      {
-        "k": "work",
-        "l": "Nagtatrabaho sa Komaki"
-      },
-      {
-        "k": "school",
-        "l": "Nag-aaral sa Komaki"
-      },
-      {
-        "k": "other",
-        "l": "Iba pa"
-      }
-    ],
-    "attr": [
-      {
-        "k": "east",
-        "l": "Nakatira sa silangang bahagi (distrito ng Shinooka)"
-      },
-      {
-        "k": "parent",
-        "l": "Magulang ng mag-aaral sa elementarya o junior high"
-      },
-      {
-        "k": "small",
-        "l": "Magulang ng batang hindi pa pumapasok sa paaralan"
-      },
-      {
-        "k": "student",
-        "l": "Mag-aaral"
-      },
-      {
-        "k": "biz",
-        "l": "Nagtatrabaho o may negosyo sa lugar"
-      },
-      {
-        "k": "comm",
-        "l": "Kasali sa lokal na gawain (samahan ng kapitbahayan, boluntaryo, atbp.)"
-      },
-      {
-        "k": "care",
-        "l": "Kasama o nag-aalaga ng matandang kapamilya"
-      }
-    ],
-    "stance": [
-      {
-        "k": "agree",
-        "l": "Sang-ayon"
-      },
-      {
-        "k": "mostly",
-        "l": "Halos sang-ayon, pero humihiling ng pagbabago o dagdag"
-      },
-      {
-        "k": "oppose",
-        "l": "Hindi sang-ayon at humihiling ng muling pagsusuri"
-      },
-      {
-        "k": "ask",
-        "l": "May tanong / humihiling ng paliwanag"
-      }
-    ],
-    "reason": [
-      {
-        "k": "good",
-        "l": "Makabubuti sa pang-araw-araw na buhay"
-      },
-      {
-        "k": "keep",
-        "l": "Mahalagang ituloy ang kasalukuyang mga gawain"
-      },
-      {
-        "k": "data",
-        "l": "Kulang ang datos o paliwanag"
-      },
-      {
-        "k": "local",
-        "l": "Hindi naipakita ang kalagayan ng lugar"
-      },
-      {
-        "k": "child",
-        "l": "Malaki ang epekto sa mga bata at kabataan"
-      },
-      {
-        "k": "elder",
-        "l": "Malaki ang epekto sa matatanda at sa hirap sa transportasyon"
-      },
-      {
-        "k": "measure",
-        "l": "Hindi malinaw ang mga layunin at paano susukatin ang resulta"
-      },
-      {
-        "k": "voice",
-        "l": "Kulang ang pagkakataong pakinggan ang mga residente"
-      },
-      {
-        "k": "cost",
-        "l": "Nag-aalala sa gastos at pananalapi ng lungsod"
-      }
-    ],
-    "req": [
-      {
-        "k": "keep",
-        "l": "Ituloy nang maayos ang patakarang ito"
-      },
-      {
-        "k": "number",
-        "l": "Maglagay ng konkretong numerong target o takdang panahon"
-      },
-      {
-        "k": "explain",
-        "l": "Ipaliwanag sa plano ang pangangatwiran at batayan"
-      },
-      {
-        "k": "local",
-        "l": "Magdagdag ng hakbang na angkop sa kalagayan ng lugar"
-      },
-      {
-        "k": "hear",
-        "l": "Magpaliwanag sa residente o magdaos ng pakikinig ng opinyon"
-      },
-      {
-        "k": "review",
-        "l": "Regular na suriin ang progreso at ilathala ang resulta"
-      }
-    ]
-  },
-  "cases": {
-    "53096": {
-      "topics": [
-        {
-          "k": "intro",
-          "l": "Kabanata I: Panimula (kasama ang patakaran ng mid-term review)"
-        },
-        {
-          "k": "now",
-          "l": "Kabanata II: Kasalukuyang kalagayan at mga hamon ng silangang bahagi"
-        },
-        {
-          "k": "vision",
-          "l": "Kabanata III: Larawan ng hinaharap / Kabanata IV: Mga bisyon"
-        },
-        {
-          "k": "v1kids",
-          "l": "Kabanata V, Bisyon 1, patakaran 2: Kaakit-akit na kapaligiran para sa mga pamilyang may anak"
-        },
-        {
-          "k": "v1infra",
-          "l": "Kabanata V, Bisyon 1, patakaran 5: Mabuting paggamit ng imprastraktura (pampublikong espasyo, transportasyon, bakanteng lupa at pasilidad)"
-        },
-        {
-          "k": "v1other",
-          "l": "Kabanata V, Bisyon 1, patakaran 1, 3 at 4: Matatanda, kabataan, ugnayan ng residente"
-        },
-        {
-          "k": "v2",
-          "l": "Kabanata V, Bisyon 2: Bayang may sari-saring hanapbuhay na tumatagal (agrikultura, komersiyo at industriya, bagong negosyo)"
-        },
-        {
-          "k": "v3",
-          "l": "Kabanata V, Bisyon 3: Bayang gustong dalawin at tirhan (lokal na yaman, pagpapakilala, pabahay, pagtanggap sa bagong residente)"
-        },
-        {
-          "k": "promo",
-          "l": "Kabanata VI: Pagpapatupad (pag-uugnay ng tao, pagpapatuloy ng lokal na gawain, pagsubaybay)"
-        },
-        {
-          "k": "kpi",
-          "l": "Kabanata VII: Mga panukat (KPI at reference indicators)"
-        }
-      ]
+ "ui": {
+  "step_case": "Aling konsultasyon",
+  "case_none": "Walang bukas na public comment sa ngayon. Kapag nagbukas ang lungsod ng bago, mapipili mo ito rito.",
+  "case_period": "Panahon",
+  "case_dept": "Tanggapan",
+  "case_open": "Buksan ang pahina ng lungsod tungkol dito (Japanese)",
+  "case_summary": "Basahin ang buod ng draft na ito",
+  "step_who": "Tungkol sa iyo",
+  "resid_q": "Kategorya sa comment form ng lungsod (pumili ng isa)",
+  "attr_q": "Mga papel na angkop sa iyo (kahit ilan; puwedeng laktawan)",
+  "attr_other": "Ibang papel (isulat nang malaya)",
+  "step_topics": "Aling bahagi",
+  "topics_q": "Piliin ang mga bahagi ng plano na gusto mong komentuhan (kahit ilan)",
+  "topics_none": "Wala pa kaming listahan ng mga bahagi para dito. Piliin ang “Ang buong plano” o “Ibang bahagi”.",
+  "topic_all": "Ang buong plano",
+  "topic_other": "Ibang bahagi (ikaw ang magsulat)",
+  "topic_other_ph": "hal.: Kabanata II, ang tsart sa p. 12",
+  "step_each": "Ang komento mo sa bawat bahagi",
+  "stance_q": "Ang pananaw mo sa bahaging ito",
+  "summary_q": "Sa ilang salita (ito ang magiging pamagat ng komento mo)",
+  "reason_q": "Mga dahilan (kahit ilan)",
+  "reason_free": "Mas detalyadong dahilan (kalagayan o karanasan mo; puwede ring sagot sa mga tanong sa itaas)",
+  "req_q": "Ano ang gusto mong gawin ng lungsod (kahit ilan)",
+  "req_free": "Iba pang hinihiling mo sa lungsod",
+  "pick_topic": "Pumili ng kahit isang bahagi sa itaas.",
+  "step_out": "Ang tapos mong komento",
+  "addr": "Address",
+  "name": "Pangalan",
+  "private": "Isinisingit lang sa teksto ang address at pangalan. Hindi ito sine-save o ipinapadala.",
+  "need_name": "Bago magsumite, siguraduhing isulat ang address at pangalan. Hindi tinatanggap ang komentong wala nito.",
+  "lang_note": "Nasa Japanese ang tapos na teksto. Ang isinulat mo sa mga malayang kahon ay nananatili sa wikang ginamit mo.",
+  "copy": "Kopyahin ang teksto ng komento",
+  "copied": "Nakopya na",
+  "count": "{n} na character",
+  "submit_h": "Paano isumite (mula sa pahina ng lungsod)",
+  "submit_more": "Tingnan sa pahina ng konsultasyon ang detalye, gaya ng kailan gagamitin ang papel na form at kailan ang online form.",
+  "ai_h": "Pagandahin ang teksto gamit ang AI (opsyonal)",
+  "ai_copy": "Kopyahin ang hiling para sa AI",
+  "ai_copy_note": "I-paste sa AI na ginagamit mo (gaya ng Claude) para gawing mas malinaw nang hindi binabago ang kahulugan. Hindi kasama ang address at pangalan.",
+  "ai_key_h": "Pagandahin dito gamit ang sarili mong API key (advanced)",
+  "ai_key": "Claude API key",
+  "ai_remember": "Tandaan sa device na ito",
+  "ai_key_note": "Kapag pinindot ang button, direktang ipapadala sa Anthropic ang komento (walang address at pangalan) at ang key, at ang may-ari ng key ang magbabayad. Walang dumarating sa site na ito.",
+  "ai_run": "Pagandahin gamit ang AI",
+  "ai_running": "Pinoproseso…",
+  "ai_done": "Pinaganda ng AI ang tekstong ito. Siguraduhing suriin ito.",
+  "ai_err": "Hindi nagtagumpay ({e})",
+  "ai_forget": "Burahin ang naka-save na key",
+  "reset": "Magsimula muli",
+  "topics_read": "Ang listahan ay mga pangalan ng kabanata at seksiyon ng planong inihanda ng lungsod. Tingnan muna sa mga dokumento sa pahina ng konsultasyon kung ano ang nakasulat sa bawat bahagi bago pumili.",
+  "topics_read2": "Pumili ng bahagi at lalabas sa ibaba kung ano ang nakasulat sa draft at ilang tanong na pag-isipan. Para sa detalye, tingnan ang mga dokumento sa pahina ng konsultasyon.",
+  "op_h": "Komento {n}",
+  "op_more": "Magdagdag pa ng komento sa bahaging ito",
+  "op_drop": "Alisin ang komentong ito",
+  "info_h": "Ang nakasulat sa draft",
+  "ask_h": "Mga tanong na pag-isipan",
+  "sub_q": "Aling punto sa bahaging ito ang tinutukoy ng komento mo?",
+  "sub_all": "Ang buong bahagi",
+  "facts_q": "Mga numero at nakasulat sa draft na magagamit mong dahilan (piliin para maidagdag sa mga dahilan)",
+  "summary_ph": "Halimbawa: Pakisabi kung hanggang kailan ito gagawin",
+  "reason_eg": "halimbawa?",
+  "fix_q": "Paano mo gustong baguhin ang teksto ng draft (opsyonal)",
+  "fix_none": "Huwag magsulat",
+  "fix_add": "Magdagdag ng mga salita",
+  "fix_num": "Maglagay ng numero o deadline",
+  "fix_reword": "Baguhin ang pagkakasulat",
+  "fix_cut": "Alisin",
+  "fix_keep": "Panatilihin ayon sa kasalukuyan",
+  "fix_add_a": "Pagkatapos ng anong mga salita? (iwanang blangko kung hindi sigurado)",
+  "fix_add_b": "Mga salitang idaragdag",
+  "fix_num_a": "Tungkol saan ang numero o deadline?",
+  "fix_num_b": "Numero o deadline na ilalagay",
+  "fix_reword_a": "Kasalukuyang pagkakasulat (iwanang blangko kung hindi sigurado)",
+  "fix_reword_b": "Bagong pagkakasulat",
+  "fix_cut_a": "Mga salita o hakbang na aalisin",
+  "fix_keep_a": "Mga salita o hakbang na gustong panatilihin (kung blangko, ang buong bahagi)",
+  "style_q": "Anyo ng teksto",
+  "style_list": "Mga bullet point",
+  "style_text": "Mga pangungusap",
+  "out_hint": "Puwede mong direktang i-edit ang teksto sa kahong ito.",
+  "out_edited": "Mano-manong in-edit ang tekstong ito.",
+  "out_changed": "Nagbago ang mga sagot mo, pero nanatili ang in-edit mong teksto.",
+  "rebuild": "Buuin ulit mula sa mga sagot ko",
+  "copy_note": "May magkakahiwalay na kahon ang online form ng lungsod para sa pangalan, address, kategorya at komento. I-paste ang kinopyang teksto sa kahon ng komento.",
+  "copy_all": "Kopyahin lahat, kasama ang pangalan at address",
+  "print": "I-print (A4)",
+  "print_note": "Kapag personal na ihahatid, ipapadala sa koreo o sa fax, hinihiling ng lungsod na gamitin ang sarili nitong form ng komento. Gamitin ang print bilang draft na kokopyahin.",
+  "check_h": "Suriin bago isumite",
+  "check_ok": "Walang nakitang problema.",
+  "ck_resid": "Piliin ang kategorya sa form ng lungsod (gaya ng nakatira sa lungsod).",
+  "ck_where": "Komento {n}: isulat kung aling bahagi ng draft ito.",
+  "ck_stance": "Komento {n}: piliin ang pananaw mo sa bahaging ito.",
+  "ck_reason": "Komento {n}: walang dahilan. Maaaring hindi tanggapin ng lungsod ang komentong walang dahilan.",
+  "ck_own": "Komento {n}: mga nakahandang pangungusap lang ito. Kung magdadagdag ka kahit ilang salita mo, mas luluwag ang pagkaunawa sa kalagayan mo.",
+  "ck_private": "Mukhang may numero ng telepono, email address o pangalan sa teksto. Inilalathala ng lungsod ang mga komento, kaya alisin ito.",
+  "ck_repair": "Maaaring hindi tanggapin ng lungsod ang mga komento tungkol sa pagkukumpuni o pag-aalaga ng iisang pasilidad. Tiyaking tungkol sa nakasulat sa plano ang komento mo.",
+  "ck_lang": "May bahagi ng teksto na hindi pa Japanese. Isalin muna ito sa Japanese bago isumite.",
+  "ck_long": "May {n} na character ang teksto. Kung masyadong mahaba, puwede mo ring isumite nang hiwalay ang bawat komento.",
+  "ck_days": "{n} araw na lang bago ang deadline ({d}).",
+  "ck_today": "Ngayon ang deadline ({d}).",
+  "draft_on": "Mag-iwan ng draft sa device na ito",
+  "draft_note": "Hindi isine-save ang address at pangalan. Kusang binubura ang draft kapag natapos na ang konsultasyon. Huwag itong piliin sa device na ginagamit din ng iba.",
+  "draft_saved": "Na-save ang draft.",
+  "draft_found": "May hindi pa tapos na draft ka ({d}).",
+  "draft_open": "Ituloy ang pagsusulat",
+  "draft_del": "Burahin ang draft",
+  "mirror_h": "Tingnan kung ano ang ibig sabihin ng tekstong ito sa wika mo",
+  "mirror_note": "Ito ay pagsasalin na binuo mula sa mga sagot na pinili mo. Ang isinulat mo nang malaya ay lumalabas ayon sa pagkakasulat mo.",
+  "tr_h": "Gawing Japanese ang malayang isinulat mo",
+  "tr_run": "Isalin sa device na ito",
+  "tr_running": "Isinasalin…",
+  "tr_note": "Gagamitin ang translation feature ng browser mo. Hindi lumalabas sa device na ito ang isinulat mo. Sa unang beses, maaaring matagalan ang pag-download ng mga file sa pagsasalin.",
+  "tr_no": "Hindi magagamit ang pagsasalin sa mismong device sa browser na ito. Maipapasalin mo sa Japanese ang teksto gamit ang hiling sa ilalim ng “Pagandahin ang teksto gamit ang AI” sa ibaba.",
+  "tr_err": "Hindi naisalin. Magagamit mo rin ang hiling sa ilalim ng “Pagandahin ang teksto gamit ang AI” sa ibaba.",
+  "tr_back": "Isinalin pabalik:",
+  "reset_confirm": "Burahin ang lahat ng sagot mo sa konsultasyong ito at magsimulang muli?"
+ },
+ "out": {
+  "attr": "Tungkol sa akin",
+  "op": "Komento {n}: {h}",
+  "op_about": "Tungkol sa “{p}”",
+  "where": "Bahagi: ",
+  "gist": "Pangunahing punto: ",
+  "fix": "Iminumungkahing pagbabago: ",
+  "reason": "Mga dahilan: ",
+  "req": "Mga hiling: ",
+  "eg": "Halimbawa, {t}",
+  "fix_add": "Idagdag ang “{b}” pagkatapos ng “{a}”.",
+  "fix_add0": "Idagdag ang “{b}”.",
+  "fix_num": "Isulat ang “{b}” bilang target o deadline para sa “{a}”.",
+  "fix_num0": "Isulat ang “{b}” bilang target o deadline.",
+  "fix_reword": "Gawing “{b}” ang “{a}”.",
+  "fix_reword0": "Isulat muli ang bahaging ito bilang “{b}”.",
+  "fix_cut": "Alisin ang “{a}”.",
+  "fix_keep": "Panatilihin ang “{a}” gaya ng nasa draft.",
+  "fix_keep0": "Panatilihin ang bahaging ito gaya ng nasa draft.",
+  "blank": "(punan)",
+  "all": "Ang buong plano"
+ },
+ "common": {
+  "resid": [
+   {
+    "k": "live",
+    "l": "Nakatira sa Komaki"
+   },
+   {
+    "k": "work",
+    "l": "Nagtatrabaho sa Komaki"
+   },
+   {
+    "k": "school",
+    "l": "Nag-aaral sa Komaki"
+   },
+   {
+    "k": "other",
+    "l": "Iba pa"
+   }
+  ],
+  "attr": [
+   {
+    "k": "east",
+    "l": "Nakatira sa silangang bahagi (distrito ng Shinooka)"
+   },
+   {
+    "k": "parent",
+    "l": "Magulang ng mag-aaral sa elementarya o junior high"
+   },
+   {
+    "k": "small",
+    "l": "Magulang ng batang hindi pa pumapasok sa paaralan"
+   },
+   {
+    "k": "student",
+    "l": "Mag-aaral"
+   },
+   {
+    "k": "biz",
+    "l": "Nagtatrabaho o may negosyo sa lugar"
+   },
+   {
+    "k": "comm",
+    "l": "Kasali sa lokal na gawain (samahan ng kapitbahayan, boluntaryo, atbp.)"
+   },
+   {
+    "k": "care",
+    "l": "Kasama o nag-aalaga ng matandang kapamilya"
+   }
+  ],
+  "stance": [
+   {
+    "k": "agree",
+    "l": "Sang-ayon"
+   },
+   {
+    "k": "mostly",
+    "l": "Halos sang-ayon, pero humihiling ng pagbabago o dagdag"
+   },
+   {
+    "k": "oppose",
+    "l": "Hindi sang-ayon at humihiling ng muling pagsusuri"
+   },
+   {
+    "k": "ask",
+    "l": "May tanong / humihiling ng paliwanag"
+   }
+  ],
+  "reason": [
+   {
+    "k": "good",
+    "l": "Makabubuti sa pang-araw-araw na buhay"
+   },
+   {
+    "k": "keep",
+    "l": "Mahalagang ituloy ang kasalukuyang mga gawain"
+   },
+   {
+    "k": "data",
+    "l": "Kulang ang datos o paliwanag"
+   },
+   {
+    "k": "local",
+    "l": "Hindi naipakita ang kalagayan ng lugar"
+   },
+   {
+    "k": "child",
+    "l": "Malaki ang epekto sa mga bata at kabataan"
+   },
+   {
+    "k": "elder",
+    "l": "Malaki ang epekto sa matatanda at sa hirap sa transportasyon"
+   },
+   {
+    "k": "measure",
+    "l": "Hindi malinaw ang mga layunin at paano susukatin ang resulta"
+   },
+   {
+    "k": "voice",
+    "l": "Kulang ang pagkakataong pakinggan ang mga residente"
+   },
+   {
+    "k": "cost",
+    "l": "Nag-aalala sa gastos at pananalapi ng lungsod"
+   }
+  ],
+  "req": [
+   {
+    "k": "keep",
+    "l": "Ituloy nang maayos ang patakarang ito"
+   },
+   {
+    "k": "number",
+    "l": "Maglagay ng konkretong numerong target o takdang panahon"
+   },
+   {
+    "k": "explain",
+    "l": "Ipaliwanag sa plano ang pangangatwiran at batayan"
+   },
+   {
+    "k": "local",
+    "l": "Magdagdag ng hakbang na angkop sa kalagayan ng lugar"
+   },
+   {
+    "k": "hear",
+    "l": "Magpaliwanag sa residente o magdaos ng pakikinig ng opinyon"
+   },
+   {
+    "k": "review",
+    "l": "Regular na suriin ang progreso at ilathala ang resulta"
+   }
+  ]
+ },
+ "cases": {
+  "53096": {
+   "topics": [
+    {
+     "k": "intro",
+     "l": "Kabanata I: Panimula (kasama ang patakaran ng mid-term review)"
     },
-    "53093": {
-      "topics": [
-        {
-          "k": "taikou",
-          "l": "Bahagi 1: Balangkas ng edukasyon (pilosopiya, taong nais hubugin, pangunahing layunin)"
-        },
-        {
-          "k": "g1",
-          "l": "Layunin 1: Pag-aaral na humuhubog ng kakayahang magbukas ng hinaharap (hakbang 1–5)"
-        },
-        {
-          "k": "s3",
-          "l": "Hakbang 3: Bagong mga paaralan para sa hinaharap (pagsasaayos ng paaralan, daan papuntang paaralan, school bus)"
-        },
-        {
-          "k": "g2",
-          "l": "Layunin 2: Pagtugon sa iba't ibang pangangailangan (hindi pagpasok, special needs, batang may ugat sa ibang bansa, suporta sa pag-aaral)"
-        },
-        {
-          "k": "g3",
-          "l": "Layunin 3: Ligtas at maayos na kapaligiran sa paaralan (digital na edukasyon, trabaho ng guro, gusali ng paaralan, kaligtasan kasama ang komunidad)"
-        },
-        {
-          "k": "g4",
-          "l": "Layunin 4: Paghubog ng mayamang puso (moral, karanasan at palitan, pagbabasa, kabataan)"
-        },
-        {
-          "k": "g5",
-          "l": "Layunin 5: Panghabambuhay na pag-aaral, kultura at sining, aklatan"
-        },
-        {
-          "k": "g6",
-          "l": "Layunin 6: Palakasan, lakas ng katawan, edukasyon sa pagkain"
-        },
-        {
-          "k": "g7",
-          "l": "Layunin 7: Pagpapasa ng lokal na kasaysayan at kultura (cultural properties, makasaysayang Bundok Komaki)"
-        },
-        {
-          "k": "plan",
-          "l": "Bahagi 2, Kabanata 1: Batayan ng plano / Kabanata 3: Pagpapatupad"
-        }
-      ]
+    {
+     "k": "now",
+     "l": "Kabanata II: Kasalukuyang kalagayan at mga hamon ng silangang bahagi"
     },
-    "53074": {
-      "topics": [
-        {
-          "k": "w0",
-          "l": "Ang buong plano (konsepto ng bayan, tatlong bisyon, apat na karaniwang pananaw)"
-        },
-        {
-          "k": "w1",
-          "l": "Haligi 1: Pamamahala ng Komaki (pananalapi, serbisyo publiko, pakikipagtulungan)"
-        },
-        {
-          "k": "w2",
-          "l": "Haligi 2: Mga bata ngayon at sa hinaharap (suporta sa bata, kabataan at pamilya; maagang edukasyon at daycare)"
-        },
-        {
-          "k": "w3",
-          "l": "Haligi 3: Edukasyon at kultura (edukasyon sa paaralan, Bundok Komaki at pamana, kultura at sining, palakasan)"
-        },
-        {
-          "k": "w4",
-          "l": "Haligi 4: Kakayahang kumita at sigla (pagpapakilala ng lokal na yaman, komersiyo, industriya at negosyo, agrikultura)"
-        },
-        {
-          "k": "w5",
-          "l": "Haligi 5: Pagpapaunlad ng lungsod at transportasyon (bayan, pampublikong transportasyon, kalsada at ilog)"
-        },
-        {
-          "k": "w6",
-          "l": "Haligi 6: Pamumuhay at pabahay (tubig at alkantarilya, parke at luntiang lugar, pabahay at paninirahan)"
-        },
-        {
-          "k": "w7",
-          "l": "Haligi 7: Kalusugan at kapakanan (kalusugan, suporta sa pamumuhay, matatanda at pag-aalaga, may kapansanan, lokal na medisina)"
-        },
-        {
-          "k": "w8",
-          "l": "Haligi 8: Kaligtasan (sakuna, kaligtasan sa trapiko at krimen, bumbero at emergency)"
-        },
-        {
-          "k": "w9",
-          "l": "Haligi 9: Kapaligiran at pakikipamuhay (multikultural at pagkakapantay ng kasarian, basura at enerhiya, kalikasan at kapaligiran)"
-        }
-      ]
+    {
+     "k": "vision",
+     "l": "Kabanata III: Larawan ng hinaharap / Kabanata IV: Mga bisyon"
     },
-    "53002": {
-      "topics": [
-        {
-          "k": "c1",
-          "l": "Kabanata 1–3: Layunin ng plano, kalagayang panlipunan ng pagkakapantay ng kasarian, kasalukuyang kalagayan ng Komaki"
-        },
-        {
-          "k": "c4",
-          "l": "Kabanata 4: Pagbabalik-tanaw sa ika-4 na plano at mga hamon ng Komaki"
-        },
-        {
-          "k": "c5",
-          "l": "Kabanata 5: Pangunahing pilosopiya at balangkas ng mga hakbang"
-        },
-        {
-          "k": "g1a",
-          "l": "Layunin I, direksiyon 1–2: Paglahok ng kababaihan sa pagpapasya at patakaran, balanse ng trabaho at buhay"
-        },
-        {
-          "k": "g1b",
-          "l": "Layunin I, direksiyon 3–4: Pagkakapantay ng kasarian sa trabaho, lugar na pinipili rin ng kababaihan at kabataan"
-        },
-        {
-          "k": "g2",
-          "l": "Layunin II: Pag-unawa at pagbabago ng pananaw sa pagkakapantay ng kasarian (kasama para sa mga bata)"
-        },
-        {
-          "k": "g3a",
-          "l": "Layunin III, direksiyon 1–2: Suporta sa mga taong may iba't ibang hirap, pagkakapantay ng kasarian sa paghahanda sa sakuna"
-        },
-        {
-          "k": "g3b",
-          "l": "Layunin III, direksiyon 3: Paggalang sa karapatang pantao at pagwawakas ng lahat ng karahasan"
-        },
-        {
-          "k": "g3c",
-          "l": "Layunin III, direksiyon 4: Suporta sa kalusugan habambuhay"
-        },
-        {
-          "k": "c7",
-          "l": "Kabanata 7: Pagpapatupad ng plano (sistema, pagtutulungan ng lungsod, residente at negosyo, listahan ng panukat)"
-        }
-      ]
+    {
+     "k": "v1kids",
+     "l": "Kabanata V, Bisyon 1, patakaran 2: Kaakit-akit na kapaligiran para sa mga pamilyang may anak"
+    },
+    {
+     "k": "v1infra",
+     "l": "Kabanata V, Bisyon 1, patakaran 5: Mabuting paggamit ng imprastraktura (pampublikong espasyo, transportasyon, bakanteng lupa at pasilidad)"
+    },
+    {
+     "k": "v1other",
+     "l": "Kabanata V, Bisyon 1, patakaran 1, 3 at 4: Matatanda, kabataan, ugnayan ng residente"
+    },
+    {
+     "k": "v2",
+     "l": "Kabanata V, Bisyon 2: Bayang may sari-saring hanapbuhay na tumatagal (agrikultura, komersiyo at industriya, bagong negosyo)"
+    },
+    {
+     "k": "v3",
+     "l": "Kabanata V, Bisyon 3: Bayang gustong dalawin at tirhan (lokal na yaman, pagpapakilala, pabahay, pagtanggap sa bagong residente)"
+    },
+    {
+     "k": "promo",
+     "l": "Kabanata VI: Pagpapatupad (pag-uugnay ng tao, pagpapatuloy ng lokal na gawain, pagsubaybay)"
+    },
+    {
+     "k": "kpi",
+     "l": "Kabanata VII: Mga panukat (KPI at reference indicators)"
     }
+   ]
+  },
+  "53093": {
+   "topics": [
+    {
+     "k": "taikou",
+     "l": "Bahagi 1: Balangkas ng edukasyon (pilosopiya, taong nais hubugin, pangunahing layunin)"
+    },
+    {
+     "k": "g1",
+     "l": "Layunin 1: Pag-aaral na humuhubog ng kakayahang magbukas ng hinaharap (hakbang 1–5)"
+    },
+    {
+     "k": "s3",
+     "l": "Hakbang 3: Bagong mga paaralan para sa hinaharap (pagsasaayos ng paaralan, daan papuntang paaralan, school bus)"
+    },
+    {
+     "k": "g2",
+     "l": "Layunin 2: Pagtugon sa iba't ibang pangangailangan (hindi pagpasok, special needs, batang may ugat sa ibang bansa, suporta sa pag-aaral)"
+    },
+    {
+     "k": "g3",
+     "l": "Layunin 3: Ligtas at maayos na kapaligiran sa paaralan (digital na edukasyon, trabaho ng guro, gusali ng paaralan, kaligtasan kasama ang komunidad)"
+    },
+    {
+     "k": "g4",
+     "l": "Layunin 4: Paghubog ng mayamang puso (moral, karanasan at palitan, pagbabasa, kabataan)"
+    },
+    {
+     "k": "g5",
+     "l": "Layunin 5: Panghabambuhay na pag-aaral, kultura at sining, aklatan"
+    },
+    {
+     "k": "g6",
+     "l": "Layunin 6: Palakasan, lakas ng katawan, edukasyon sa pagkain"
+    },
+    {
+     "k": "g7",
+     "l": "Layunin 7: Pagpapasa ng lokal na kasaysayan at kultura (cultural properties, makasaysayang Bundok Komaki)"
+    },
+    {
+     "k": "plan",
+     "l": "Bahagi 2, Kabanata 1: Batayan ng plano / Kabanata 3: Pagpapatupad"
+    }
+   ]
+  },
+  "53074": {
+   "topics": [
+    {
+     "k": "w0",
+     "l": "Ang buong plano (konsepto ng bayan, tatlong bisyon, apat na karaniwang pananaw)"
+    },
+    {
+     "k": "w1",
+     "l": "Haligi 1: Pamamahala ng Komaki (pananalapi, serbisyo publiko, pakikipagtulungan)"
+    },
+    {
+     "k": "w2",
+     "l": "Haligi 2: Mga bata ngayon at sa hinaharap (suporta sa bata, kabataan at pamilya; maagang edukasyon at daycare)"
+    },
+    {
+     "k": "w3",
+     "l": "Haligi 3: Edukasyon at kultura (edukasyon sa paaralan, Bundok Komaki at pamana, kultura at sining, palakasan)"
+    },
+    {
+     "k": "w4",
+     "l": "Haligi 4: Kakayahang kumita at sigla (pagpapakilala ng lokal na yaman, komersiyo, industriya at negosyo, agrikultura)"
+    },
+    {
+     "k": "w5",
+     "l": "Haligi 5: Pagpapaunlad ng lungsod at transportasyon (bayan, pampublikong transportasyon, kalsada at ilog)"
+    },
+    {
+     "k": "w6",
+     "l": "Haligi 6: Pamumuhay at pabahay (tubig at alkantarilya, parke at luntiang lugar, pabahay at paninirahan)"
+    },
+    {
+     "k": "w7",
+     "l": "Haligi 7: Kalusugan at kapakanan (kalusugan, suporta sa pamumuhay, matatanda at pag-aalaga, may kapansanan, lokal na medisina)"
+    },
+    {
+     "k": "w8",
+     "l": "Haligi 8: Kaligtasan (sakuna, kaligtasan sa trapiko at krimen, bumbero at emergency)"
+    },
+    {
+     "k": "w9",
+     "l": "Haligi 9: Kapaligiran at pakikipamuhay (multikultural at pagkakapantay ng kasarian, basura at enerhiya, kalikasan at kapaligiran)"
+    }
+   ]
+  },
+  "53002": {
+   "topics": [
+    {
+     "k": "c1",
+     "l": "Kabanata 1–3: Layunin ng plano, kalagayang panlipunan ng pagkakapantay ng kasarian, kasalukuyang kalagayan ng Komaki"
+    },
+    {
+     "k": "c4",
+     "l": "Kabanata 4: Pagbabalik-tanaw sa ika-4 na plano at mga hamon ng Komaki"
+    },
+    {
+     "k": "c5",
+     "l": "Kabanata 5: Pangunahing pilosopiya at balangkas ng mga hakbang"
+    },
+    {
+     "k": "g1a",
+     "l": "Layunin I, direksiyon 1–2: Paglahok ng kababaihan sa pagpapasya at patakaran, balanse ng trabaho at buhay"
+    },
+    {
+     "k": "g1b",
+     "l": "Layunin I, direksiyon 3–4: Pagkakapantay ng kasarian sa trabaho, lugar na pinipili rin ng kababaihan at kabataan"
+    },
+    {
+     "k": "g2",
+     "l": "Layunin II: Pag-unawa at pagbabago ng pananaw sa pagkakapantay ng kasarian (kasama para sa mga bata)"
+    },
+    {
+     "k": "g3a",
+     "l": "Layunin III, direksiyon 1–2: Suporta sa mga taong may iba't ibang hirap, pagkakapantay ng kasarian sa paghahanda sa sakuna"
+    },
+    {
+     "k": "g3b",
+     "l": "Layunin III, direksiyon 3: Paggalang sa karapatang pantao at pagwawakas ng lahat ng karahasan"
+    },
+    {
+     "k": "g3c",
+     "l": "Layunin III, direksiyon 4: Suporta sa kalusugan habambuhay"
+    },
+    {
+     "k": "c7",
+     "l": "Kabanata 7: Pagpapatupad ng plano (sistema, pagtutulungan ng lungsod, residente at negosyo, listahan ng panukat)"
+    }
+   ]
   }
+ }
 }

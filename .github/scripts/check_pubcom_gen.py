@@ -14,6 +14,8 @@
   ・ref は d の出どころが要約ページの要点（data/pubcom_summary/<ID>.json の points の番号）であること、
     dq は d の根拠になる資料の原文。どちらかが要る。quote は数字の根拠になる資料の原文。dq・quote も画面に出さない
   ・lang.ja の l・sub・n は、意見文にもそのまま入る
+  ・sub（市の資料の小見出し）は ja・en だけ。ほかの言語の画面では英語と日本語を並べて出す。
+    n と ask は、ja・en 以外では先頭の2件だけでよい（訳す量を抑えるため。無いものは画面に出さない）
 
 検査すること：言語がそろっているか、件数と並び、長さ、原文（dq・quote）と src の範囲が資料に実在するか、
   ja の数字が資料にあるか、ほかの言語の数字が ja と同じか、URL・タグ、あおる語・当サイトの見解、外国語の表記。
@@ -164,14 +166,16 @@ def check_file(path, rules, want=LANGS):
     pages = {n for t in base for n in re.findall(r"\d+", json.dumps([t.get("p"), t.get("sub")], ensure_ascii=False))}
     ja = lang.get("ja") or {}
 
-    def walk(d, t):
+    def walk(d, t, full=True):
         """箇所1つ分の文を (場所, 種類, 文)。"""
         yield "l", "l", d.get("l")
         yield "d", "d", d.get("d")
         for x in t.get("sub", []):
-            yield f"sub.{x['k']}", "sub", (d.get("sub") or {}).get(x["k"])
+            if full or x["k"] in (d.get("sub") or {}):
+                yield f"sub.{x['k']}", "sub", (d.get("sub") or {}).get(x["k"])
         for x in t.get("n", []):
-            yield f"n.{x['k']}", "n", (d.get("n") or {}).get(x["k"])
+            if full or x["k"] in (d.get("n") or {}):
+                yield f"n.{x['k']}", "n", (d.get("n") or {}).get(x["k"])
         for i, a in enumerate(d.get("ask") or []):
             yield f"ask[{i}]", "ask", a
 
@@ -187,14 +191,19 @@ def check_file(path, rules, want=LANGS):
             w = f"{lg} {k}"
             if set(d) - {"l", "d", "sub", "n", "ask"}:
                 errs.append(f"{w}: 知らないキー {sorted(set(d) - {'l', 'd', 'sub', 'n', 'ask'})}")
-            for g in ("sub", "n"):
-                if sorted(d.get(g) or {}) != sorted(x["k"] for x in t.get(g, [])):
-                    errs.append(f"{w}: {g} のキーが base と違う")
+            full = lg in ("ja", "en")
+            nks, sks = [x["k"] for x in t.get("n", [])], [x["k"] for x in t.get("sub", [])]
+            got_n, got_s = list(d.get("n") or {}), list(d.get("sub") or {})
+            if sorted(got_s) != sorted(sks) and (full or got_s):
+                errs.append(f"{w}: sub のキーが base と違う（ja・en 以外は書かない）")
+            if sorted(got_n) != sorted(nks) and (full or set(got_n) - set(nks) or not set(nks[:2]) <= set(got_n)):
+                errs.append(f"{w}: n のキーが base と違う")
             count("ask", len(d.get("ask") or []), w)
-            if lg != "ja" and len(d.get("ask") or []) != len((ja.get(k) or {}).get("ask") or []):
+            njs = len((ja.get(k) or {}).get("ask") or [])
+            if len(d.get("ask") or []) != njs and (full or len(d.get("ask") or []) > njs):
                 errs.append(f"{w}: ask の件数が ja と違う")
             jaw = {x[0]: x[2] or "" for x in walk(ja.get(k) or {}, t)}
-            for where, kind, s in walk(d, t):
+            for where, kind, s in walk(d, t, full):
                 if not isinstance(s, str) or not s.strip():
                     errs.append(f"{w}: {where} が空")
                     continue
@@ -231,6 +240,13 @@ def main():
     paths = [a for a in sys.argv[1:] if not a.startswith("--")] or sorted(glob.glob(CASE_DIR + "*.json"))
     rules = term_rules.load_rules()
     bad = 0
+    if not any(not a.startswith("--") for a in sys.argv[1:]):   # 画面の文（data/pubcom_gen/<言語>.json）の表記
+        for lg in LANGS[1:]:
+            f = f"data/pubcom_gen/{lg}.json"
+            if os.path.isfile(f):
+                for rule, hit in term_rules.violations(lg, open(f, encoding="utf-8").read(), rules):
+                    bad += 1
+                    print(f"NG: {f}: 表記「{hit}」→ {rule['use']}（{rule['id']}）")
     for p in paths:
         errs = check_file(p, rules, want)
         if errs:

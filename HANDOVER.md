@@ -31,11 +31,11 @@ GitHub の Issue（通知メールが届きます）と、メールで届きま�
 
 ## 3. 人の手でしか直せないこと
 
-- **期限つきの作業**は `data/ops_calendar.json`（PR カードの期限、4月の `BASE_FY`、4月の組織改編、第1期の開校、月初の点検）。HTML の `data-expires` と辞書の `data-until` は自動で拾われます。
+- **期限つきの作業**は `data/ops_calendar.json`（PR カードを載せているときはその期限、4月の `BASE_FY`、4月の組織改編、第1期の開校、月初の点検）。HTML の `data-expires` と辞書の `data-until` は自動で拾われます。
 - **「いまの状況」**（トップの `now_text`）は、状況が動いたら13辞書で書き直します（`CLAUDE.md` の「いまの状況」の節）。
 - **市議会だより**は画像の PDF なので、`council.html` は人が紙面を読んで書き起こします。
 - **Instagram**（地域の取組）は機械で読むことが禁じられているので、人が見て反映します。
-- **パブコメジェネレータの論点**（`data/pubcom_gen/<言語>.json` の `cases`）は手で書きます。新しい意見募集が拾われたら共通の質問だけで動くので、資料の目次を読んで論点を足します（`docs/claude/pages-other.md`）。
+- **パブコメジェネレータの箇所の中身**（`data/pubcom_gen/cases/<ID>.json`）：新しい意見募集が拾われたら、資料を読んで足します（形は `.github/scripts/check_pubcom_gen.py` の冒頭、書き方は `docs/claude/pages-other.md`）。無くても共通の質問だけで動きます。
 
 ## 4. 直すときの手順
 
