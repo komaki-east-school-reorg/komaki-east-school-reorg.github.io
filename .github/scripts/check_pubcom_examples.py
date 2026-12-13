@@ -6,10 +6,10 @@
 
   now … 東部のいま。出どころは ref（ja.json のキー。サイトで確かめ済みの記述）か q（市の資料の原文）。lang.<言語> は t
   ex  … ほかの市の実例。src（リンク先 url・題名 t・本文の控え f）、extra（リンクしない控え。PDF など）、q（根拠の原文）、
-        dref / dq（「小牧との違い」の根拠）、checked（確かめた日）。lang.<言語> は h・t・diff、ja だけ say（意見文の【理由】に入る1文）
+        dref / dq（「小牧との違い」の根拠）、checked（確かめた日）。pop（人口）、lang.<言語> は h・t・like（小牧と似ている点）・diff、ja だけ say（意見文の【理由】に入る1文）
 
 検査すること：14言語のそろいと長さ、q の原文が控えに実在するか、ja の数字が出どころにあるか、ほかの言語の数字が ja にあるか、
-  リンク先が国・県・市の公式ページ（HTML。PDF は不可）か、now の飛び先が実在するか、「小牧との違い」があるか、
+  リンク先が国・県・市の公式ページ（HTML。PDF は不可）か、now の飛び先が実在するか、「小牧と似ている点」「小牧との違い」と人口（pop）があるか、
   会社名・あおる語・誘う言い方・URL・タグ、外国語の表記（term_rules.json）。
 
 使い方: python3 .github/scripts/check_pubcom_examples.py [--langs=ja,en]
@@ -27,7 +27,9 @@ from check_pubcom_summary import BAD_TEXT, HYPE_JA, LANGS, norm, nums  # noqa: E
 
 PATH = "data/pubcom_examples.json"
 SRC_DIR = "data/official_pages/"
-LIMITS = {"now.t": 150, "h": 45, "t": 230, "diff": 130, "say": 150}
+LIMITS = {"now.t": 150, "h": 45, "t": 230, "like": 110, "diff": 130, "say": 150}
+POP = "data/official_pages/examples/soumu-jinko.txt"   # 人口の根拠（総務省の人口表から、使った市だけ）
+POP_MIN = 100000   # 小牧市（約15万人）と比べられる大きさ。過疎の町村の例は「小牧は過疎地とはちがう」と退けられる（2026-12-13 ユーザー指示）
 FACTOR = 4.5
 OFFICIAL = re.compile(r"^https://(?:[a-z0-9-]+\.)*(?:go\.jp|lg\.jp|city\.[a-z-]+(?:\.[a-z-]+)?\.jp|pref\.[a-z-]+\.jp)/[^\s\"'<>]*$")
 COMPANY = re.compile(r"株式会社|有限会社|㈱|Co\., Ltd|Inc\.")
@@ -69,6 +71,7 @@ def check(want=LANGS):
     ja_dict = json.load(open("data/i18n/ja.json", encoding="utf-8"))
     rules = term_rules.load_rules()
     seen = set()
+    pops = set(re.findall(r"^\S+ (\d+)$", open(POP, encoding="utf-8").read(), re.M))
     pending = set(data.get("pending") or [])   # 訳がまだの言語（画面では英語で出る。訳したら消す）
     if pending - set(LANGS[2:]):
         errs.append(f"pending に書けるのは ja・en 以外の言語だけ: {sorted(pending - set(LANGS[2:]))}")
@@ -83,6 +86,8 @@ def check(want=LANGS):
             if not isinstance(d, dict):
                 continue
             need = set(keys) | ({"say"} if kind == "ex" and l == "ja" else set())
+            if l in pending and l not in ("ja", "en"):
+                need -= {"like"} - set(d)   # 「似ている点」の訳がまだの言語（画面では英語）
             if set(d) != need:
                 errs.append(f"{w} {l}: キーが違う（{sorted(set(d) ^ need)}）")
             for k in need & set(d):
@@ -96,13 +101,18 @@ def check(want=LANGS):
                 if BAD_TEXT.search(s) or COMPANY.search(s):
                     errs.append(f"{w} {l}.{k} に URL・タグ・会社名")
                 if l == "ja":
-                    stray = nums(s) - years(src_nums | (diff_nums if k == "diff" else set()))
+                    extra = diff_nums if k == "diff" else set()
+                    if k == "like":   # 人口は総務省の表の数を万の単位に丸めたもの。15＝小牧市
+                        extra = {str(round(x["pop"] / 10000)), "15"} | nums((lang.get("ja") or {}).get("diff", "")) | diff_nums
+                    stray = nums(s) - years(src_nums | extra)
                     if stray:
                         errs.append(f"{w} ja.{k} に出どころに無い数字 {sorted(stray)}")
                     if HYPE_JA.search(s) or LEAD_JA.search(s):
                         errs.append(f"{w} ja.{k} にあおる語・誘う言い方")
                 else:
-                    stray = nums(s) - years(nums((lang.get("ja") or {}).get(k, "")))
+                    jt = (lang.get("ja") or {}).get(k, "")
+                    man = {str(int(n) * 10000) for n in re.findall(r"(\d+)万", jt)}   # 50万円 → 500,000 yen
+                    stray = nums(s) - years(nums(jt)) - man
                     if stray:
                         errs.append(f"{w} {l}.{k} に ja に無い数字 {sorted(stray)}")
                     for rule, hit in term_rules.violations(l, s, rules):
@@ -142,6 +152,10 @@ def check(want=LANGS):
                 if ids is None or (frag and frag not in ids):
                     errs.append(f"{w}: 飛び先が無い（{x.get('link')}）")
                 continue
+            if str(x.get("pop")) not in pops:
+                errs.append(f"{w}: pop（人口）が {POP} の数と合わない（{x.get('pop')}）")
+            elif x["pop"] < POP_MIN:
+                errs.append(f"{w}: 人口 {POP_MIN} 人より小さい市町村の例は使わない（小牧市と比べられる都市から選ぶ）")
             if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(x.get("checked"))):
                 errs.append(f"{w}: checked は YYYY-MM-DD")
             corpus = ""
@@ -163,7 +177,7 @@ def check(want=LANGS):
             for q in x.get("q") or []:
                 if norm(q) not in norm(corpus):
                     errs.append(f"{w}: 原文が控えに無い「{q[:30]}…」")
-            texts(w, kind, x, ("h", "t", "diff"), nums(corpus), refs(w, x.get("dref")) | quoted(w, x.get("dq")))
+            texts(w, kind, x, ("h", "t", "like", "diff"), nums(corpus), refs(w, x.get("dref")) | quoted(w, x.get("dq")))
     return errs
 
 

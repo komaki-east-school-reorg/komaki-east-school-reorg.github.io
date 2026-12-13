@@ -7,9 +7,42 @@
     "53096"
   ],
   "ex": {
+    "53002": {
+      "g32": [
+        "kochi-bosai"
+      ],
+      "g1d": [
+        "otsu-oginosato",
+        "byoji-sogo",
+        "sakai-senboku",
+        "kitakyushu-ouen"
+      ]
+    },
+    "53074": {
+      "w2": [
+        "byoji-sogo",
+        "nagareyama"
+      ],
+      "w5town": [
+        "toyohashi-wakaba",
+        "tama-kitakai",
+        "seto-atochi"
+      ],
+      "w3edu": [
+        "gifu-sojun"
+      ],
+      "w1": [
+        "otsu-oginosato"
+      ],
+      "w6": [
+        "sakai-senboku",
+        "kitakyushu-ouen"
+      ]
+    },
     "53093": {
       "s3": [
         "kasugai-kondankai",
+        "kyoto-rakusai",
         "nagareyama"
       ],
       "plan": [
@@ -25,13 +58,14 @@
     },
     "53096": {
       "v3home": [
-        "kasugai-diy"
+        "kasugai-diy",
+        "sakai-senboku"
       ],
       "v1move": [
         "kasugai-ishiodai"
       ],
       "v1youth": [
-        "shinshiro-wakamono"
+        "toyohashi-wakaba"
       ],
       "v1land": [
         "kasugai-gruppo",

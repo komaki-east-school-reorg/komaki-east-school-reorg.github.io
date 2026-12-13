@@ -542,6 +542,71 @@
      "t": "The draft Community Building Promotion Plan sets a target of cutting the number by which people in their 20s to 40s moving out exceed those moving in from 329 to 100 by fiscal 2034. It gives no separate figure for the eastern area."
     }
    }
+  },
+  {
+   "id": "center-nihongo",
+   "about": "総合教育支援センター・日本語・不登校",
+   "q": [
+    {
+     "f": "data/official_pages/pubcom_cases/53093-kyouikutaikoukyouikusinkoukihonkeikaku.txt",
+     "t": "日本語初期教室や語学相"
+    },
+    {
+     "f": "data/official_pages/pubcom_cases/53093-kyouikutaikoukyouikusinkoukihonkeikaku.txt",
+     "t": "の拠点などを集約した「総合教育支援センター（仮"
+    }
+   ],
+   "link": "pubcom/53093.html#rel-kids",
+   "lang": {
+    "ja": {
+     "t": "教育計画の案は、このセンターに不登校の支援や相談の場を集め、日本語を初めて学ぶ教室や語学の相談を置くことも検討するとしています（その案の p.23・p.26）。"
+    },
+    "en": {
+     "t": "The draft education plan says this center would bring together support and counseling for children not attending school, and that placing beginner Japanese classes and language counseling there will also be studied (pp. 23 and 26 of that draft)."
+    }
+   }
+  },
+  {
+   "id": "bosai-kaigi",
+   "about": "防災・女性の参加",
+   "q": [
+    {
+     "f": "data/official_pages/pubcom_cases/53002-danzyokyoudousankakukihonkeikaku5_4.txt",
+     "t": "本市の防災会議委員の女性比率は、2016年は12.1％でしたが、2025年は5.7％となってい"
+    }
+   ],
+   "link": "pubcom/53002.html#rel-east",
+   "lang": {
+    "ja": {
+     "t": "小牧市の防災会議の委員にしめる女性の割合は、2016年の12.1％から、2025年は5.7％に下がっています（男女共同参画の計画の案 p.10）。"
+    },
+    "en": {
+     "t": "Women made up 12.1% of the members of Komaki’s disaster management council in 2016, but 5.7% in 2025 (p. 10 of the draft gender equality plan)."
+    }
+   }
+  },
+  {
+   "id": "byoji-goal",
+   "about": "病児保育",
+   "q": [
+    {
+     "f": "data/official_pages/pubcom_cases/53002-danzyokyoudousankakukihonkeikaku5_4.txt",
+     "t": "4-②  病児保育施設数"
+    },
+    {
+     "f": "data/official_pages/pubcom_cases/53002-danzyokyoudousankakukihonkeikaku5_4.txt",
+     "t": "ける病児保育の拠点整備に"
+    }
+   ],
+   "link": "pubcom/53002.html#rel-kids",
+   "lang": {
+    "ja": {
+     "t": "男女共同参画の計画の案には、病児保育の施設を、令和13年度までに2つから3つに増やす目標があります。東部地区の拠点は「検討・推進」とされています。"
+    },
+    "en": {
+     "t": "The draft gender equality plan sets a target of raising the number of facilities for sick-child care from 2 to 3 by fiscal 2031. A facility in the eastern area is to be “studied and promoted.”"
+    }
+   }
   }
  ],
  "ex": [
@@ -567,6 +632,7 @@
      "t": "将来的には、中間支援組織を活用することを検討します"
     }
    ],
+   "pop": 305003,
    "q": [
     "この施設は、図書館(東部市民センターの図書室が移転)、児童館、コミュニティカフェ、地域包括支援センター、会議室、体育館などが入る複合施設です",
     "合計62名の市民の皆さんが参加されました",
@@ -578,12 +644,14 @@
      "h": "春日井市：廃校の小学校を、図書館と児童館のある交流の場に",
      "t": "高蔵寺ニュータウンの旧藤山台東小学校を改修し、平成30年4月に「グルッポふじとう」を開きました。図書館、児童館、カフェ、地域包括支援センター、体育館などが入ります。開く前に、運営を手伝う住民の説明会に62人が集まりました。校舎を使えるように、用途地域（土地の使い方の決まり）も変えています。",
      "diff": "運営は、市からまかされたまちづくり会社です。東部振興構想の案では、こうした役目の組織を使うことは「将来的には検討」とされています。",
-     "say": "春日井市では、高蔵寺ニュータウンの廃校になった小学校を改修し、図書館や児童館などの入る「グルッポふじとう」を平成30年4月に開いています（春日井市ホームページ）。"
+     "say": "春日井市では、高蔵寺ニュータウンの廃校になった小学校を改修し、図書館や児童館などの入る「グルッポふじとう」を平成30年4月に開いています（春日井市ホームページ）。",
+     "like": "人口約31万人のとなりの市です。高蔵寺も、桃花台と同じニュータウンです。"
     },
     "en": {
      "h": "Kasugai: a closed elementary school became a gathering place with a library and children’s center",
      "t": "The city renovated the former Fujiyamadai Higashi Elementary School in Kozoji New Town and opened “Gruppo Fujito” in April 2018. It holds a library, a children’s center, a cafe, a community support center for older people and a gym. Before it opened, 62 people came to a meeting for residents who would help run it. The zoning (the rules on land use) was also changed so the building could be used this way.",
-     "diff": "It is run by a community development company commissioned by the city. In the draft Eastern Area Promotion Plan, using an organization of this kind is something to be “studied in the future.”"
+     "diff": "It is run by a community development company commissioned by the city. In the draft Eastern Area Promotion Plan, using an organization of this kind is something to be “studied in the future.”",
+     "like": "Kasugai is a neighboring city of about 310,000. Kozoji, like Tokadai, is a new town."
     },
     "pt": {
      "h": "Kasugai: uma escola primária fechada virou um espaço de convivência com biblioteca e centro infantil",
@@ -677,6 +745,7 @@
     "map_p",
     "now_text"
    ],
+   "pop": 125175,
    "q": [
     "現在未活用の深川小学校跡地を中心とした周辺地域において",
     "地域住民や関係者とともにコンセプトプランを共創しながら作成する",
@@ -691,12 +760,14 @@
      "h": "瀬戸市：7校をまとめたあと、跡地ごとに進み方が分かれた",
      "t": "令和2年の春に、小中学校7校を1校にまとめました。本山中学校の跡地では、翌年4月に私立の小学校が開きました。古瀬戸小学校の跡地は、サッカー場などをつくる事業者が令和5年に決まりました。一方、深川小学校の跡地は令和8年もまだ使われておらず、住民と一緒に使い道の計画をつくり始めたところです。",
      "diff": "瀬戸市は7校を1校に、小牧市の第1期は8校を4校にします。土地の持ち主など、跡地の条件も学校ごとにちがいます。",
-     "say": "瀬戸市では、令和2年に7校を統合したあと、令和8年になっても使い道の計画をつくっている途中の跡地があります（瀬戸市ホームページ）。"
+     "say": "瀬戸市では、令和2年に7校を統合したあと、令和8年になっても使い道の計画をつくっている途中の跡地があります（瀬戸市ホームページ）。",
+     "like": "同じ愛知県の、人口約13万人の市です。小牧市は約15万人で、近い大きさです。"
     },
     "en": {
      "h": "Seto: after 7 schools became one, each former site went its own way",
      "t": "In spring 2020 the city combined 7 elementary and junior high schools into one. A private elementary school opened on the former Motoyama Junior High site the next April. For the former Furuseto Elementary site, an operator that will build a soccer ground was chosen in 2023. The former Fukagawa Elementary site, however, was still unused in 2026, and the city has only begun drawing up a plan for it together with residents.",
-     "diff": "Seto went from 7 schools to 1, while Phase 1 in Komaki goes from 8 to 4. Conditions such as who owns the land also differ from site to site."
+     "diff": "Seto went from 7 schools to 1, while Phase 1 in Komaki goes from 8 to 4. Conditions such as who owns the land also differ from site to site.",
+     "like": "Seto is a city of about 130,000 in the same prefecture, close in size to Komaki (about 150,000)."
     },
     "pt": {
      "h": "Seto: depois que 7 escolas viraram uma, cada terreno seguiu um caminho",
@@ -775,6 +846,7 @@
     "now_text",
     "index_whatis_p2"
    ],
+   "pop": 125175,
    "q": [
     "５校の小学校と２校の中学校を統合して整備された愛知県瀬戸市として初の小中一貫校である",
     "開放的なライブラリーや多目的スペースを学校の中心に配置し、地域と子どもたちの交流が自然と生まれる空間が実現されている"
@@ -784,12 +856,14 @@
      "h": "瀬戸市：統合した学校の真ん中に、地域の人と交わる場所をつくった",
      "t": "令和2年4月に開いた「にじの丘学園」は、小学校5校と中学校2校を統合した、市で初めての小中一貫校です。開放的なライブラリーや多目的スペースを学校の中心に置き、地域の人と子どもの交流が自然に生まれるようにしています。",
      "diff": "瀬戸市は、7校をまとめるときに新しい学校を整備しました。小牧市の第1期は、小学校2校と中学校2校の4校にする計画です。",
-     "say": "瀬戸市の小中一貫校「にじの丘学園」では、地域の人と子どもの交流が生まれるように、ライブラリーや多目的スペースを学校の中心に置いています（文部科学省ホームページ）。"
+     "say": "瀬戸市の小中一貫校「にじの丘学園」では、地域の人と子どもの交流が生まれるように、ライブラリーや多目的スペースを学校の中心に置いています（文部科学省ホームページ）。",
+     "like": "人口約13万人の市で、小牧市（約15万人）と近い大きさです。過疎の地域ではなく、市の中心の近くの学校をまとめました。"
     },
     "en": {
      "h": "Seto: a place to meet local people at the heart of the combined school",
      "t": "Nijinooka Gakuen, opened in April 2020, is the city’s first combined elementary and junior high school, created from 5 elementary and 2 junior high schools. An open library and multipurpose space sit at the center of the school so that local people and children meet naturally.",
-     "diff": "Seto built a new school when it combined the 7. Phase 1 in Komaki will have 4 schools: 2 elementary and 2 junior high."
+     "diff": "Seto built a new school when it combined the 7. Phase 1 in Komaki will have 4 schools: 2 elementary and 2 junior high.",
+     "like": "Seto has about 130,000 people, close in size to Komaki (about 150,000). These were schools near the city center, not in a depopulated area."
     },
     "pt": {
      "h": "Seto: no coração da escola reunida, um lugar para encontrar a comunidade",
@@ -872,6 +946,7 @@
    "extra": [
     "data/official_pages/examples/gifu-tetsumei-hoshin.txt"
    ],
+   "pop": 397364,
    "q": [
     "2021（令和3）年4月",
     "全校生徒40名程度",
@@ -885,12 +960,14 @@
      "h": "岐阜市：廃校の校舎に、不登校を経験した生徒の中学校を開いた",
      "t": "平成29年3月に閉校した小学校の使い道を、地元と話し合い、パブリックコメントもへて決めました。市の課題だった不登校の支援と結びつけ、令和3年4月に「草潤中学校」を開いています。定員は全校で40名ほどで、市内のどこからでも通えます。",
      "diff": "草潤中学校は、授業を受けて卒業する「学校」です。小牧市の案にあるのは「総合教育支援センター」で、学校をつくる計画ではありません。",
-     "say": "岐阜市では、閉校した小学校の校舎を使い、不登校を経験した生徒のための草潤中学校を令和3年4月に開いています（岐阜市ホームページ）。"
+     "say": "岐阜市では、閉校した小学校の校舎を使い、不登校を経験した生徒のための草潤中学校を令和3年4月に開いています（岐阜市ホームページ）。",
+     "like": "人口約40万人の市の中心部にあった学校で、過疎の地域の例ではありません。"
     },
     "en": {
      "h": "Gifu: a closed school building became a junior high school for students who had stopped attending",
      "t": "The city decided how to use an elementary school closed in March 2017 after talks with local people and a public comment period. It linked the building with support for children not attending school, an issue the city was facing, and opened Sojun Junior High School in April 2021. The whole school takes about 40 students, who can come from anywhere in the city.",
-     "diff": "Sojun is a school where students take classes and graduate. What the Komaki draft mentions is a comprehensive education support center, not a new school."
+     "diff": "Sojun is a school where students take classes and graduate. What the Komaki draft mentions is a comprehensive education support center, not a new school.",
+     "like": "The school was in the center of a city of about 400,000, not in a depopulated area."
     },
     "pt": {
      "h": "Gifu: um prédio escolar fechado virou uma escola secundária para estudantes que passaram por um período sem frequentar a escola",
@@ -965,6 +1042,7 @@
      "f": "data/official_pages/examples/kasugai-ishiodai.txt"
     }
    ],
+   "pop": 305003,
    "q": [
     "高齢化率が高く坂も多いことから、免許返納後の日常の移動に困る方が増えることが懸念されています",
     "町内会・地区社協・老人クラブ・民生委員などの有志の方々で、NPO法人「石尾台おでかけサービス協議会」を設立し",
@@ -978,12 +1056,14 @@
      "h": "春日井市：坂の多い団地で、住民のNPOが送り迎えの車を走らせている",
      "t": "高齢化と坂道で、免許を返したあとの移動が心配されていた石尾台地区。町内会や老人クラブなどの有志がNPO法人をつくり、令和4年10月から、家と病院・店・バス停などの間を送り迎えしています。令和5年2月からは、128か所の停留所を自動運転の車で回る仕組みも加わりました。",
      "diff": "車と車庫は市が用意し、自動運転や予約の仕組みは大学や企業が支えています。住民だけで動かしているわけではありません。",
-     "say": "春日井市の石尾台地区では、住民がつくったNPO法人が、市や大学などと協力して、家と病院・店・バス停などの間を車で送り迎えしています（春日井市ホームページ）。"
+     "say": "春日井市の石尾台地区では、住民がつくったNPO法人が、市や大学などと協力して、家と病院・店・バス停などの間を車で送り迎えしています（春日井市ホームページ）。",
+     "like": "人口約31万人のとなりの市です。石尾台は、桃花台と同じように坂の多いニュータウンの中にあります。"
     },
     "en": {
      "h": "Kasugai: in a hilly housing estate, a residents’ nonprofit runs rides",
      "t": "In the Ishiodai district, aging and steep hills raised worries about how people would get around after giving up driving. Volunteers from neighborhood associations, seniors’ clubs and other groups set up a nonprofit, and since October 2022 it has given rides between homes and clinics, shops and bus stops. In February 2023 a self-driving vehicle serving 128 stops was added.",
-     "diff": "The city provides the vehicle and garage, and a university and companies support the self-driving and booking systems. Residents are not running it alone."
+     "diff": "The city provides the vehicle and garage, and a university and companies support the self-driving and booking systems. Residents are not running it alone.",
+     "like": "Kasugai is a neighboring city of about 310,000. Ishiodai is part of a hilly new town, like Tokadai."
     },
     "pt": {
      "h": "Kasugai: num conjunto residencial cheio de ladeiras, uma organização sem fins lucrativos dos moradores faz o transporte de ida e volta",
@@ -1048,14 +1128,14 @@
    }
   },
   {
-   "id": "shinshiro-wakamono",
+   "id": "toyohashi-wakaba",
    "about": "若者のまちづくり参加・高校生",
    "checked": "2026-12-13",
    "src": [
     {
-     "url": "https://www.city.shinshiro.lg.jp/shisei/machidukuri/wakamono-gikai/wakamogikainituite.html",
-     "t": "新城市「新城市若者議会の概要」",
-     "f": "data/official_pages/examples/shinshiro-wakamono.txt"
+     "url": "https://www.city.toyohashi.lg.jp/41836.htm",
+     "t": "豊橋市「豊橋わかば議会」",
+     "f": "data/official_pages/examples/toyohashi-wakaba.txt"
     }
    ],
    "dq": [
@@ -1064,83 +1144,25 @@
      "t": "この制度は、若者（18 歳～39 歳以下の方）で構成される団体から"
     }
    ],
+   "pop": 363320,
    "q": [
-    "平成27年4月1日に設置されました",
-    "予算提案権を持ち、予算の使い道を若者自らが考え政策立案します",
-    "市議会の承認を得て、市の事業として実施されます",
-    "市内に在住、在学および在勤のおおむね16歳から29歳までの若者"
+    "令和２年度に「豊橋わかば議会」をスタートしました",
+    "豊橋市に在住・在学・在勤する 15～25歳の若者20名で構成されます(中学生を除く)",
+    "ワークショップを通して議論を重ね、事業として市に提案する取り組みです"
    ],
    "lang": {
     "ja": {
-     "h": "新城市：若者が使い道を提案できる予算がある",
-     "t": "条例にもとづいて平成27年につくられた「若者議会」で、市内に住む、または通う、おおむね16歳から29歳の人が、まちの課題と解決策を話し合います。予算を提案する権限があり、市議会の承認をへて、市の事業として実行されます。",
-     "diff": "市全体の仕組みで、東部のような一つの地区のものではありません。東部振興構想の案は、18歳から39歳の団体が対象の仙台市の制度を先行事例にあげています。",
-     "say": "新城市では、条例でつくった「若者議会」で、おおむね16歳から29歳の人が予算の使い道を提案し、市議会の承認をへて市の事業にしています（新城市ホームページ）。"
+     "h": "豊橋市：高校生からの若者が、事業を考えて市に提案する",
+     "t": "豊橋市は令和2年度に「わかば議会」を始めました。市内に住むか、通学・通勤する15歳から25歳の人（中学生を除く）20名が、アイデアを出し合い、話し合って事業にまとめ、市に提案します。",
+     "diff": "市全体の仕組みで、中学生は入れません。東部振興構想の案は、18歳から39歳の団体が対象の仙台市の制度を先行事例にあげています。",
+     "say": "豊橋市では、15歳から25歳の若者20名による「わかば議会」が、事業を考えて市に提案しています（豊橋市ホームページ）。",
+     "like": "同じ愛知県の、人口約36万人の市です。"
     },
     "en": {
-     "h": "Shinshiro: a budget whose use young people can propose",
-     "t": "In the Youth Council, set up in 2015 under a city ordinance, people aged about 16 to 29 who live, study or work in the city discuss local issues and solutions. The council has the right to propose a budget, and once the city assembly approves, its ideas are carried out as city projects.",
-     "diff": "It covers the whole city, not one district like the eastern area. As a model case, the draft Eastern Area Promotion Plan names a Sendai program for groups of people aged 18 to 39."
-    },
-    "pt": {
-     "h": "Shinshiro: existe um orçamento cujo uso os jovens podem propor",
-     "t": "No “Conselho da Juventude”, criado em 2015 com base em uma lei municipal, pessoas de cerca de 16 a 29 anos que moram, estudam ou trabalham na cidade discutem os problemas locais e as soluções. O conselho tem o poder de propor um orçamento e, depois da aprovação da câmara municipal, suas ideias são executadas como projetos da prefeitura.",
-     "diff": "É um sistema da cidade inteira, não de um único distrito como a região leste. O rascunho do Plano de Promoção da Região Leste cita como caso anterior um programa de Sendai voltado a grupos de pessoas de 18 a 39 anos."
-    },
-    "es": {
-     "h": "Shinshiro: hay un presupuesto cuyo uso pueden proponer los jóvenes",
-     "t": "En el “Consejo de la Juventud”, creado en 2015 con base en una ordenanza municipal, personas de unos 16 a 29 años que viven, estudian o trabajan en la ciudad conversan sobre los problemas del lugar y sus soluciones. El consejo tiene la facultad de proponer un presupuesto y, una vez que lo aprueba el concejo municipal, sus ideas se llevan a cabo como proyectos de la ciudad.",
-     "diff": "Es un sistema de toda la ciudad, no de un solo distrito como la zona este. Como caso previo, el borrador del Plan de Promoción de la Zona Este menciona un programa de Sendai dirigido a grupos de personas de 18 a 39 años."
-    },
-    "vi": {
-     "h": "Shinshiro: có ngân sách mà người trẻ có thể đề xuất cách dùng",
-     "t": "Trong “Hội đồng Thanh niên” lập năm 2015 theo một điều lệ của thành phố, những người khoảng từ 16 đến 29 tuổi sống, học hoặc làm việc trong thành phố bàn về các vấn đề của địa phương và cách giải quyết. Hội đồng có quyền đề xuất ngân sách, và sau khi hội đồng thành phố phê duyệt, các ý tưởng được thực hiện như dự án của thành phố.",
-     "diff": "Đây là cơ chế của cả thành phố, không phải của riêng một khu như khu vực phía đông. Dự thảo Kế hoạch Thúc đẩy Khu vực Đông nêu làm ví dụ đi trước một chương trình của Sendai dành cho các nhóm người từ 18 đến 39 tuổi."
-    },
-    "tl": {
-     "h": "Shinshiro: may badyet na maaaring ipanukala ng mga kabataan kung paano gagamitin",
-     "t": "Sa “Youth Council,” na itinatag noong 2015 batay sa ordinansa ng lungsod, tinatalakay ng mga taong nasa humigit-kumulang 16 hanggang 29 taong gulang na nakatira, nag-aaral o nagtatrabaho sa lungsod ang mga isyu ng lugar at ang mga solusyon. May karapatan ang konseho na magpanukala ng badyet, at kapag inaprubahan ito ng city assembly, isinasagawa ang mga ideya nito bilang proyekto ng lungsod.",
-     "diff": "Sistema ito ng buong lungsod, hindi ng iisang distrito tulad ng silangang lugar. Bilang naunang halimbawa, binabanggit ng draft ng Eastern Area Promotion Plan ang isang programa ng Sendai para sa mga grupo ng mga taong 18 hanggang 39 taong gulang."
-    },
-    "id": {
-     "h": "Shinshiro: ada anggaran yang penggunaannya boleh diusulkan anak muda",
-     "t": "Dalam “Dewan Pemuda” yang dibentuk pada 2015 berdasarkan peraturan kota, orang berusia sekitar 16 sampai 29 tahun yang tinggal, bersekolah, atau bekerja di kota membahas masalah daerah dan solusinya. Dewan ini berhak mengusulkan anggaran, dan setelah disetujui dewan kota, gagasannya dijalankan sebagai proyek kota.",
-     "diff": "Ini sistem untuk seluruh kota, bukan untuk satu distrik seperti wilayah timur. Sebagai contoh yang lebih dulu ada, rancangan Rencana Promosi Wilayah Timur menyebut program Sendai untuk kelompok orang berusia 18 sampai 39 tahun."
-    },
-    "tr": {
-     "h": "Shinshiro: gençlerin nasıl kullanılacağını önerebildiği bir bütçe var",
-     "t": "2015’te belediye yönetmeliğine dayanarak kurulan “Gençlik Meclisi”nde, şehirde yaşayan, okuyan ya da çalışan yaklaşık 16 ile 29 yaş arasındaki kişiler yöredeki sorunları ve çözümleri tartışıyor. Meclisin bütçe önerme yetkisi var ve belediye meclisi onayladıktan sonra fikirler belediye projesi olarak hayata geçiriliyor.",
-     "diff": "Bu, doğu bölgesi gibi tek bir semtin değil, şehrin tamamının uygulaması. Doğu Bölgesi Teşvik Planı taslağı, önceki bir örnek olarak Sendai’de 18 ile 39 yaş arasındaki kişilerin gruplarına yönelik bir programı gösteriyor."
-    },
-    "zh": {
-     "h": "新城市：设有可由年轻人提议用途的预算",
-     "t": "依据条例于2015年成立的“青年议会”，由住在市内或到市内上学、上班的大约16岁到29岁的人，讨论城镇的课题和解决办法。议会有权提出预算方案，经市议会批准后，作为市的项目实施。",
-     "diff": "这是覆盖全市的制度，不像东部那样只限于一个地区。东部振兴构想的草案把以18岁到39岁的团体为对象的仙台市制度列为先行案例。"
-    },
-    "ko": {
-     "h": "신시로시: 젊은이가 쓰임새를 제안할 수 있는 예산이 있다",
-     "t": "조례에 따라 2015년에 만들어진 「청년 의회」에서는 시 안에 살거나 다니는 대체로 16세부터 29세까지의 사람들이 마을의 과제와 해결책을 이야기합니다. 예산을 제안할 권한이 있으며, 시의회의 승인을 거쳐 시의 사업으로 실행됩니다.",
-     "diff": "시 전체의 제도이며, 동부처럼 한 지구만의 것이 아닙니다. 동부 진흥 구상의 안은 18세부터 39세까지의 단체가 대상인 센다이시의 제도를 선행 사례로 들고 있습니다."
-    },
-    "ne": {
-     "h": "शिन्सिरो नगर: युवाले प्रयोग प्रस्ताव गर्न सक्ने बजेट छ",
-     "t": "नगरको अध्यादेशका आधारमा 2015 मा बनेको “युवा परिषद्” मा नगरमा बस्ने वा नगरमा पढ्न/काम गर्न जाने करिब 16 देखि 29 वर्षका मानिसले सहरका समस्या र समाधानबारे छलफल गर्छन्। यसलाई बजेट प्रस्ताव गर्ने अधिकार छ, र नगर सभाको स्वीकृतिपछि नगरको परियोजनाका रूपमा लागू हुन्छ।",
-     "diff": "यो सम्पूर्ण नगरको व्यवस्था हो, पूर्वी क्षेत्रजस्तो एउटा क्षेत्रको मात्र होइन। पूर्वी क्षेत्र प्रवर्द्धन योजनाको मस्यौदाले 18 देखि 39 वर्षका समूहलाई लक्षित गर्ने सेन्दाइ नगरको व्यवस्थालाई अगुवा उदाहरणका रूपमा उल्लेख गरेको छ।"
-    },
-    "my": {
-     "h": "Shinshiro မြို့: လူငယ်များက အသုံးပြုပုံကို အဆိုပြုနိုင်သော ဘတ်ဂျက်ရှိသည်",
-     "t": "ဥပဒေဖြင့် 2015 တွင် တည်ထောင်ခဲ့သော “လူငယ်ကောင်စီ” တွင် မြို့အတွင်း နေထိုင်သူ သို့မဟုတ် မြို့အတွင်းသို့ ကျောင်း/အလုပ်သွားသူ အသက် 16 မှ 29 ခန့်တို့က မြို့၏ ပြဿနာများနှင့် ဖြေရှင်းနည်းများကို ဆွေးနွေးကြသည်။ ဘတ်ဂျက် အဆိုပြုခွင့် ရှိပြီး မြို့တော်ကောင်စီ၏ အတည်ပြုချက်ရပြီးနောက် မြို့၏ စီမံကိန်းအဖြစ် အကောင်အထည်ဖော်သည်။",
-     "diff": "၎င်းသည် မြို့တစ်ခုလုံးအတွက် စနစ်ဖြစ်ပြီး အရှေ့ဒေသကဲ့သို့ ဒေသတစ်ခုတည်းအတွက် မဟုတ်ပါ။ အရှေ့ဒေသ မြှင့်တင်ရေးစီမံကိန်း မူကြမ်းတွင် အသက် 18 မှ 39 အထိ အဖွဲ့များကို ပစ်မှတ်ထားသော Sendai မြို့၏ စနစ်ကို ရှေ့ပြေးဥပမာအဖြစ် ဖော်ပြထားသည်။"
-    },
-    "ur": {
-     "h": "شن شیرو شہر: ایسا بجٹ ہے جس کے استعمال کی تجویز نوجوان دے سکتے ہیں",
-     "t": "بلدیاتی قاعدے کی بنیاد پر 2015 میں بنائی گئی “نوجوانوں کی کونسل” میں شہر میں رہنے والے یا شہر میں پڑھنے اور کام کرنے آنے والے تقریباً 16 سے 29 سال کے لوگ شہر کے مسائل اور ان کے حل پر بات کرتے ہیں۔ اسے بجٹ تجویز کرنے کا اختیار ہے، اور شہر کی اسمبلی کی منظوری کے بعد یہ تجاویز شہر کے منصوبوں کے طور پر نافذ ہوتی ہیں۔",
-     "diff": "یہ پورے شہر کا نظام ہے، مشرقی علاقے کی طرح کسی ایک علاقے کا نہیں۔ مشرقی علاقے کی ترقیاتی حکمتِ عملی کا مسودہ 18 سے 39 سال کے گروہوں کو ہدف بنانے والے سینڈائی شہر کے نظام کو ابتدائی مثال کے طور پر ذکر کرتا ہے۔"
-    },
-    "th": {
-     "h": "เมืองชินชิโระ: มีงบประมาณที่คนหนุ่มสาวเสนอวิธีใช้ได้",
-     "t": "ใน “สภาเยาวชน” ที่ตั้งขึ้นในปี 2015 ตามข้อบัญญัติ คนอายุประมาณ 16 ถึง 29 ปีที่อาศัยหรือเดินทางไปเรียนหรือทำงานในเมืองจะหารือเรื่องปัญหาของเมืองและทางแก้ สภานี้มีอำนาจเสนองบประมาณ และเมื่อสภาเมืองอนุมัติแล้ว ก็จะดำเนินการเป็นโครงการของเมือง",
-     "diff": "เป็นระบบของทั้งเมือง ไม่ใช่ของพื้นที่เดียวอย่างพื้นที่ตะวันออก ร่างยุทธศาสตร์การพัฒนาพื้นที่ฝั่งตะวันออกยกระบบของเมืองเซนไดที่มุ่งกลุ่มคนอายุ 18 ถึง 39 ปีเป็นกรณีนำร่อง"
+     "h": "Toyohashi: young people from high school age propose city projects",
+     "t": "In fiscal 2020 Toyohashi started the “Wakaba Council.” Twenty people aged 15 to 25 (not junior high students) who live, study or work in the city share ideas, discuss them, shape them into projects and propose them to the city.",
+     "diff": "It covers the whole city, and junior high students cannot join. As a model case, the draft Eastern Area Promotion Plan names a Sendai program for groups of people aged 18 to 39.",
+     "like": "Toyohashi is a city of about 360,000 in the same prefecture."
     }
    }
   },
@@ -1155,6 +1177,7 @@
      "f": "data/official_pages/examples/nagoya-byoji.txt"
     }
    ],
+   "pop": 2310721,
    "q": [
     "名古屋市は近隣自治体と病児・病後児保育施設を相互に利用できるようにするため、相互利用協定を結んでいます",
     "大府市、春日井市、北名古屋市、小牧市",
@@ -1165,12 +1188,14 @@
      "h": "名古屋市と小牧市など：となりの市の病児保育を、おたがいに使える",
      "t": "名古屋市は、小牧市や春日井市など、近くの市や町と協定を結び、病児・病後児を預かる施設をおたがいに使えるようにしています。名古屋市には22の施設があります。",
      "diff": "使い方や料金は、施設のある市の決まりによります。前もって登録や受診が要ることもあります。",
-     "say": "名古屋市は、小牧市を含む近くの市や町と協定を結び、病児・病後児を預かる施設をおたがいに使えるようにしています（名古屋市ホームページ）。"
+     "say": "名古屋市は、小牧市を含む近くの市や町と協定を結び、病児・病後児を預かる施設をおたがいに使えるようにしています（名古屋市ホームページ）。",
+     "like": "小牧市も協定を結んでいる市の一つなので、小牧の家庭にそのまま関わる仕組みです。"
     },
     "en": {
      "h": "Nagoya, Komaki and others: using each other’s care for sick children",
      "t": "Nagoya has agreements with nearby cities and towns, including Komaki and Kasugai, so that families can use each other’s facilities for sick and recovering children. Nagoya has 22 such facilities.",
-     "diff": "How to use them and what they cost follow the rules of the city where the facility is. Registration or a doctor’s visit may be needed beforehand."
+     "diff": "How to use them and what they cost follow the rules of the city where the facility is. Registration or a doctor’s visit may be needed beforehand.",
+     "like": "Komaki is one of the cities in the agreement, so this directly concerns families in Komaki."
     },
     "pt": {
      "h": "Nagoya, Komaki e outras: usar o cuidado de crianças doentes da cidade vizinha",
@@ -1245,6 +1270,7 @@
      "f": "data/official_pages/examples/nagareyama-hakusho.txt"
     }
    ],
+   "pop": 214972,
    "q": [
     "既存の保育所を有効活用し、「送迎保育ステーション」の整備にも取り組んでおり、子どもの送迎に係る保護者負担の大幅な軽減を図ってきた",
     "2017年から６年連続で、全国の市の中での人口増加率１位を記録している",
@@ -1255,12 +1281,14 @@
      "h": "流山市：保育の送り迎えの負担を軽くし、子育て世帯が増えた",
      "t": "千葉県の流山市は、いまある保育所を生かすために「送迎保育ステーション」を整え、働く親の送り迎えの負担を大きく減らしました。都心への便のよさもあって子育て世帯が増え、平成29年から6年続けて、人口の増え方が全国の市で1位でした。",
      "diff": "流山市が伸びたのは、都心へ通える新しい鉄道の開業と、沿線の開発があったからでもあります。桃花台には、桃花台線の廃止から駅がありません。",
-     "say": "流山市では、「送迎保育ステーション」で保育の送り迎えの負担を減らすなどの取組により、子育て世帯が増えています（国土交通白書2024）。"
+     "say": "流山市では、「送迎保育ステーション」で保育の送り迎えの負担を減らすなどの取組により、子育て世帯が増えています（国土交通白書2024）。",
+     "like": "人口約21万人の、大きな都市へ通う人が多い市です。小牧市と同じく、都市の近くにあります。"
     },
     "en": {
      "h": "Nagareyama: lighter childcare drop-offs, and more families with children",
      "t": "Nagareyama in Chiba Prefecture set up “shuttle childcare stations” to make use of existing nurseries, greatly cutting the burden of drop-off and pickup for working parents. Helped also by easy access to central Tokyo, families with children increased, and for 6 years from 2017 the city had the highest population growth rate of any city in Japan.",
-     "diff": "Its growth also came from a new railway to central Tokyo and the development along it. Tokadai has had no station since the Tokadai Line closed."
+     "diff": "Its growth also came from a new railway to central Tokyo and the development along it. Tokadai has had no station since the Tokadai Line closed.",
+     "like": "Nagareyama is a city of about 210,000 where many people commute to a large city. Like Komaki, it is near a major urban area."
     },
     "pt": {
      "h": "Nagareyama: menos peso nas idas e vindas da creche, e mais famílias com crianças",
@@ -1335,6 +1363,7 @@
      "f": "data/official_pages/examples/kasugai-akiya.txt"
     }
    ],
+   "pop": 305003,
    "q": [
     "一般的なUR賃貸住宅が、参加者の皆さんの協力で素敵なDIY住宅に生まれ変わりました",
     "2か月に及ぶ長期のDIYワークショップも無事に終了",
@@ -1346,12 +1375,14 @@
      "h": "春日井市：団地の部屋を、参加した人たちが自分で直した",
      "t": "高蔵寺ニュータウンで、URの賃貸住宅の一室を、参加者が2か月かけてDIY（自分で直すこと）で住みやすくし、モデルルームとして公開しました。空き家や空き地の流通を進める協議会もつくっています。",
      "diff": "高蔵寺の例はURの賃貸住宅です。東部で空きの多い県営住宅は愛知県のものなので、同じことをするには県の考えを確かめる必要があります。",
-     "say": "春日井市の高蔵寺ニュータウンでは、URの賃貸住宅の一室を参加者がDIYで直し、モデルルームとして公開しています（春日井市ホームページ）。"
+     "say": "春日井市の高蔵寺ニュータウンでは、URの賃貸住宅の一室を参加者がDIYで直し、モデルルームとして公開しています（春日井市ホームページ）。",
+     "like": "人口約31万人のとなりの市の、桃花台と同じような大きなニュータウンでのことです。"
     },
     "en": {
      "h": "Kasugai: participants fixed up an apartment themselves",
      "t": "In Kozoji New Town, participants spent 2 months making one UR rental apartment more livable through DIY, and it was opened to the public as a model room. A council to promote the sale and rental of vacant houses and land was also set up.",
-     "diff": "The Kozoji example is a UR rental apartment. The prefectural housing with many vacancies in the eastern area belongs to Aichi Prefecture, so doing the same would depend on the prefecture’s position."
+     "diff": "The Kozoji example is a UR rental apartment. The prefectural housing with many vacancies in the eastern area belongs to Aichi Prefecture, so doing the same would depend on the prefecture’s position.",
+     "like": "This was in a large new town, like Tokadai, in a neighboring city of about 310,000."
     },
     "pt": {
      "h": "Kasugai: os participantes reformaram eles mesmos um apartamento de conjunto habitacional",
@@ -1430,6 +1461,7 @@
     "now_text",
     "status_c15"
    ],
+   "pop": 305003,
    "q": [
     "学校統合の必要性を含め、学校の設置場所、小中一貫教育制度、通学バスなどの具体的な内容について意見交換を行う会として位置づけています",
     "懇談会は令和8年6月から令和8年12月まで月1回開催する予定",
@@ -1440,12 +1472,14 @@
      "h": "春日井市：統合が必要かどうかも含めて、毎月話し合う会",
      "t": "坂下中学校区では、令和8年6月から12月まで、月1回の予定で懇談会を開いています。統合が必要かどうかも含めて、学校の場所、小中一貫、通学バスなどを話し合い、資料と会議録を市のホームページで公開しています。",
      "diff": "坂下中学校区は、統合の計画をつくる前の話し合いです。篠岡地区では第1期の計画がもうあるので、これから話し合えるのは主に第2期のことです。",
-     "say": "春日井市の坂下中学校区では、統合が必要かどうかも含めて月1回の予定で懇談会を開き、資料と会議録を公開しています（春日井市ホームページ）。"
+     "say": "春日井市の坂下中学校区では、統合が必要かどうかも含めて月1回の予定で懇談会を開き、資料と会議録を公開しています（春日井市ホームページ）。",
+     "like": "人口約31万人のとなりの市で、いま小牧市と同じように、子どもの数に合わせた学校の統合を話し合っています。"
     },
     "en": {
      "h": "Kasugai: a monthly forum that also asks whether a merger is needed",
      "t": "In the Sakashita Junior High district, a forum was scheduled once a month from June to December 2026. It discusses the location of the school, combined elementary and junior high education and school buses, as well as whether a merger is needed at all, and its materials and minutes are posted on the city’s website.",
-     "diff": "Sakashita’s talks come before any merger plan is made. Shinooka already has its Phase 1 plan, so what can still be discussed is mainly Phase 2."
+     "diff": "Sakashita’s talks come before any merger plan is made. Shinooka already has its Phase 1 plan, so what can still be discussed is mainly Phase 2.",
+     "like": "Kasugai, a neighboring city of about 310,000, is now discussing school mergers to match the number of children, just as Komaki is."
     }
    }
   },
@@ -1467,6 +1501,7 @@
     "now_text",
     "map_p"
    ],
+   "pop": 2798782,
    "q": [
     "「小学校の配置の適正化に関する検証報告書」を取りまとめました",
     "統合半年後に実施したアンケートの結果を取りまとめるなどし",
@@ -1483,12 +1518,14 @@
      "h": "大阪市：統合の効果と課題を、数字で確かめて公表した",
      "t": "小学校の統合を振り返る報告書を、令和8年6月にまとめました。統合の半年後の子どものアンケートでは「新しい友だちができた」が81.6％でした。学力と体力には、はっきりした差は見られませんでした。通学路の安全については、心配する意見も載せています。",
      "diff": "大阪市が調べたのは小学校の統合です。小牧市の第1期は、中学校もまとめます。",
-     "say": "大阪市は、小学校の統合の半年後に子どもへアンケートを行い、学力・体力や通学路の安全も含めて検証した報告書を公表しています（大阪市ホームページ）。"
+     "say": "大阪市は、小学校の統合の半年後に子どもへアンケートを行い、学力・体力や通学路の安全も含めて検証した報告書を公表しています（大阪市ホームページ）。",
+     "like": "過疎の地域ではなく、大きな都市の例です。子どもが減って学校が小さくなったという理由は、小牧市と同じです。"
     },
     "en": {
      "h": "Osaka: checked the effects of mergers with figures and published them",
      "t": "In June 2026 the city compiled a report looking back on its elementary school mergers. In a survey of children half a year after the mergers, 81.6% said they had made new friends. No clear difference was seen in academic or physical ability. The report also includes concerns about safety on the way to school.",
-     "diff": "Osaka’s report covers elementary schools only. Phase 1 in Komaki also combines junior high schools."
+     "diff": "Osaka’s report covers elementary schools only. Phase 1 in Komaki also combines junior high schools.",
+     "like": "This is a large city, not a depopulated area. The reason is the same as in Komaki: fewer children and smaller schools."
     }
    }
   },
@@ -1503,6 +1540,7 @@
      "f": "data/official_pages/examples/kakegawa-club.txt"
     }
    ],
+   "pop": 114223,
    "q": [
     "掛川市は令和８年夏に部活動がなくなります",
     "「かけがわ地域クラブ」",
@@ -1515,12 +1553,14 @@
      "h": "掛川市：部活動を終える時期を決め、地域クラブに切りかえる",
      "t": "静岡県の掛川市は、令和8年夏に中学校の部活動を終え、「かけがわ地域クラブ」を始めるとしています。受け皿になる約40のクラブは市のスポーツ協会と文化財団が運営し、住民の団体などがつくった60以上のクラブもあります。前もって、小学生と中学生にアンケートもとりました。",
      "diff": "掛川市は、終える時期を先に決めました。小牧市の案は、受け皿づくりと指導者の確保を進めるとし、部活動を終える時期は書いていません。",
-     "say": "掛川市は、令和8年夏に中学校の部活動を終え、スポーツ協会や文化財団が運営する約40の地域クラブなどに切りかえるとしています（掛川市ホームページ）。"
+     "say": "掛川市は、令和8年夏に中学校の部活動を終え、スポーツ協会や文化財団が運営する約40の地域クラブなどに切りかえるとしています（掛川市ホームページ）。",
+     "like": "人口約11万人の市です。小牧市は約15万人で、近い大きさです。"
     },
     "en": {
      "h": "Kakegawa: set a date to end school clubs and switch to community clubs",
      "t": "Kakegawa in Shizuoka Prefecture says junior high school clubs will end in summer 2026 and “Kakegawa Community Clubs” will begin. About 40 clubs replacing them are run by the city’s sports association and cultural foundation, and there are more than 60 others set up by residents’ groups and others. The city also surveyed elementary and junior high students beforehand.",
-     "diff": "Kakegawa set the end date first. The Komaki draft says it will prepare community clubs and instructors, but gives no date for ending school clubs."
+     "diff": "Kakegawa set the end date first. The Komaki draft says it will prepare community clubs and instructors, but gives no date for ending school clubs.",
+     "like": "Kakegawa has about 110,000 people, close in size to Komaki (about 150,000)."
     }
    }
   },
@@ -1541,6 +1581,7 @@
      "t": "日本語初期教室や語学相"
     }
    ],
+   "pop": 363320,
    "q": [
     "初期支援校「みらい」を、市東部にある交通の便のよい豊岡中学校に設置し、来日間もない生徒の初期支援を行った",
     "集住地域にある学校には、バイリンガル相談員を常駐させ",
@@ -1551,12 +1592,264 @@
      "h": "豊橋市：来日したばかりの中学生が、まず日本語を学ぶ場所をつくった",
      "t": "豊橋市は平成30年度、交通の便のよい中学校の中に「みらい」という教室を置き、来日して間もない生徒を支えました。外国語のできる相談員が、外国人の多い学校にいつもいるようにし、進学について考える会には100人をこえる親子が参加しました。",
      "diff": "平成30年度の報告書の内容です。小牧市の案は、日本語初期教室や語学の相談を「総合教育支援センター」に置くことを検討するとしています。",
-     "say": "豊橋市は、交通の便のよい中学校の中に、来日して間もない生徒が日本語を学ぶ場所を置いた例を報告しています（文部科学省ホームページ、平成30年度の報告書）。"
+     "say": "豊橋市は、交通の便のよい中学校の中に、来日して間もない生徒が日本語を学ぶ場所を置いた例を報告しています（文部科学省ホームページ、平成30年度の報告書）。",
+     "like": "同じ愛知県の、人口約36万人の市です。日本語を学ぶ子どもを市の学校で支えている点は、小牧市と同じです。"
     },
     "en": {
      "h": "Toyohashi: a place for newly arrived students to learn Japanese first",
      "t": "In fiscal 2018 Toyohashi set up a class called “Mirai” in a junior high school that is easy to reach, to support students who had just come to Japan. Bilingual counselors were always present at schools with many foreign students, and more than 100 parents and children came to a meeting about going on to high school.",
-     "diff": "This is from a report for fiscal 2018. The Komaki draft says placing beginner Japanese classes and language counseling in the comprehensive education support center will be studied."
+     "diff": "This is from a report for fiscal 2018. The Komaki draft says placing beginner Japanese classes and language counseling in the comprehensive education support center will be studied.",
+     "like": "Toyohashi is a city of about 360,000 in the same prefecture. Like Komaki, it supports children learning Japanese in its city schools."
+    }
+   }
+  },
+  {
+   "id": "kitakyushu-ouen",
+   "about": "若い世帯の住まい・地区をしぼった支援",
+   "checked": "2026-12-13",
+   "src": [
+    {
+     "url": "https://www.city.kitakyushu.lg.jp/contents/07400243_00004.html",
+     "t": "北九州市「若者・子育て持ち家応援メニュー」",
+     "f": "data/official_pages/examples/kitakyushu-ouen.txt"
+    }
+   ],
+   "dref": [
+    "rev_cv9_f"
+   ],
+   "pop": 905635,
+   "q": [
+    "市外からの転入世帯が、新たに住宅を取得する方を応援するため",
+    "令和8年4月1日以降の募集内容",
+    "街なかの区域（PDF形式：769KB）",
+    "最大50万円",
+    "15万円"
+   ],
+   "lang": {
+    "ja": {
+     "h": "北九州市：家を買う若い世帯への補助を、決めた区域にしぼる",
+     "t": "北九州市は令和8年度、市の外から移って家を買う若い世帯や子育て世帯に、最大50万円を補助しています。世帯の人数1人につき15万円です。対象になるのは、市が決めた「街なかの区域」にある住宅だけです。",
+     "diff": "北九州市がしぼったのは、街の中心に近い区域です。人口が減っている団地や地区をしぼった例ではありません。",
+     "say": "北九州市は、市の外から移って家を買う若い世帯や子育て世帯への補助の対象を、市が決めた「街なかの区域」にしぼっています（北九州市ホームページ）。",
+     "like": "人口約91万人の都市の例で、過疎の地域への移住の補助ではありません。子育て世帯に移ってきてほしいという目的は、小牧市の案と同じです。"
+    },
+    "en": {
+     "h": "Kitakyushu: home-buying support for young families limited to set areas",
+     "t": "In fiscal 2026 Kitakyushu pays up to 500,000 yen to young households and families with children who move in from outside the city and buy a home: 150,000 yen per household member. Only homes inside the “central areas” set by the city qualify.",
+     "diff": "The areas Kitakyushu chose are near the city center. This is not an example of limiting support to a housing estate or district that is losing people.",
+     "like": "This is a city of about 910,000, not a scheme for moving to a depopulated area. The aim, attracting families with children, is the same as in the Komaki draft."
+    }
+   }
+  },
+  {
+   "id": "kochi-bosai",
+   "about": "防災・避難所・女性の参加",
+   "checked": "2026-12-13",
+   "src": [
+    {
+     "url": "https://www.gender.go.jp/policy/saigai/program/jirei.html",
+     "t": "内閣府男女共同参画局「取組事例集」高知市",
+     "f": "data/official_pages/examples/gender-bosai.txt"
+    }
+   ],
+   "extra": [
+    "data/official_pages/examples/kochi-bosai.txt"
+   ],
+   "dq": [
+    {
+     "f": "data/official_pages/pubcom_cases/53002-danzyokyoudousankakukihonkeikaku5_4.txt",
+     "t": "災会議は、災害対策基本法に基づき設置される組織"
+    }
+   ],
+   "pop": 308542,
+   "q": [
+    "高知市防災会議条例の一部改正を行い、防災会議の委員定数を１０名増やしまし",
+    "た。このことにより、それまで女性委員がいなかった防災会議に３名の女性委員が参画することになりました",
+    "平成２４年（２０１２）には",
+    "物資配送マニュアルに反映",
+    "育成した女性防災リーダーと連携して市のマニュアルを策定"
+   ],
+   "lang": {
+    "ja": {
+     "h": "高知市：防災を決める会議の席を増やし、女性が加わった",
+     "t": "高知市は平成24年、防災会議の委員の定員を10名増やしました。それまで女性の委員はいませんでしたが、3名が加わりました。防災の講座で学んだ女性たちと市が意見を出し合い、避難所などへ物資を届ける手順書にも生かしています。",
+     "diff": "高知市は、会議の決まり（条例）を変えて席そのものを増やしました。小牧市の案は、女性の参加を広げるとしていますが、席の数にはふれていません。",
+     "say": "高知市は、平成24年に防災会議の委員の定員を10名増やし、それまでいなかった女性の委員が3名加わっています（内閣府男女共同参画局の事例集）。",
+     "like": "人口約31万人の市です。防災会議は、小牧市にも同じ法律にもとづいて置かれています。"
+    },
+    "en": {
+     "h": "Kochi: added seats on the disaster council, and women joined",
+     "t": "In 2012 Kochi added 10 seats to its disaster management council. There had been no women on it, and 3 joined. Women who had taken the city’s disaster courses and the city also shared ideas, which were used in its manual for delivering supplies.",
+     "diff": "Kochi changed the rules (an ordinance) to add seats. The Komaki draft says women’s participation will be expanded but does not mention the number of seats.",
+     "like": "Kochi is a city of about 310,000. Komaki has a disaster management council under the same law."
+    }
+   }
+  },
+  {
+   "id": "otsu-oginosato",
+   "about": "ニュータウンの自治会・女性の役員・担い手",
+   "checked": "2026-12-13",
+   "src": [
+    {
+     "url": "https://www.gender.go.jp/kaigi/kento/chiiki/index.html",
+     "t": "内閣府男女共同参画局「持続可能な自治会活動に向けた男女共同参画の推進」",
+     "f": "data/official_pages/examples/gender-chiiki.txt"
+    }
+   ],
+   "extra": [
+    "data/official_pages/examples/jichikai-report.txt"
+   ],
+   "pop": 343316,
+   "q": [
+    "30年前にできた新興住宅地いわゆるニュー",
+    "仰木の里中央自治会の役員構成は、14人中男性が4人、女性が10人",
+    "仰木の里自治会の役員構成は、14人中男性が6人、女性が8人",
+    "自治会長は毎年代わる自治会がほとんど",
+    "昨年度の役員が、自治会の仕事が多すぎるとし",
+    "てボランティア委員を募り、現役員を手伝ってくれていて",
+    "36",
+    "平成２９年３月"
+   ],
+   "lang": {
+    "ja": {
+     "h": "大津市の仰木の里：ニュータウンで、役員の半分以上が女性",
+     "t": "ニュータウンの仰木の里にある2つの自治会では、役員14人のうち、女性が10人と8人です。会長は毎年代わることが多く、前の年の役員がボランティアとして手伝う工夫もしています。一方で、班長の番が回ってくるのをきっかけに、自治会をやめる人もいるといいます。",
+     "diff": "平成29年3月の報告書にのった聞き取りで、いまの数ではありません。役員に女性が多くても、学区の連合会長は男性が中心だったとしています。",
+     "say": "大津市のニュータウン「仰木の里」には、役員14人のうち10人が女性の自治会があり、前の年の役員が手伝う工夫もしています（内閣府男女共同参画局の報告書、平成29年3月）。",
+     "like": "人口約34万人の市にあるニュータウンで、過疎の地域ではありません。小学校2校の地区という点は、再編後の東部と同じです。"
+    },
+    "en": {
+     "h": "Oginosato in Otsu: a new town where over half the officers are women",
+     "t": "In 2 neighborhood associations in the new town of Oginosato, 10 and 8 of the 14 officers are women. Presidents often change every year, and the previous year’s officers help as volunteers. On the other hand, some people are said to quit the association when their turn as group leader comes.",
+     "diff": "These are interviews in a report from March 2017, not current figures. Even with many women officers, the heads of the district federations were said to be mostly men.",
+     "like": "Oginosato is a new town in a city of about 340,000, not a depopulated area. It is a district with 2 elementary schools, as the eastern area will be after the reorganization."
+    }
+   }
+  },
+  {
+   "id": "kyoto-rakusai",
+   "about": "学校の統合の話し合い・第2期・小中一貫・ニュータウン",
+   "checked": "2026-12-13",
+   "src": [
+    {
+     "url": "https://www.city.kyoto.lg.jp/kyoiku/page/0000254091.html",
+     "t": "京都市教育委員会「洛西陵明小中学校の創設について」",
+     "f": "data/official_pages/examples/kyoto-rakusai.txt"
+    }
+   ],
+   "extra": [
+    "data/official_pages/examples/kyoto-saiko.txt"
+   ],
+   "pop": 1369750,
+   "q": [
+    "平成28年度に竹の里小学校PTA特別委員会が設置された",
+    "令和元年7月31日に統合要望書を教育委員会に提出されました",
+    "令和7年4月に西京区初となる施設一体型小中一貫教育校として洛西陵明小中学校が開校しました",
+    "竹の里・福西の両地域の各家庭に配布されています",
+    "ニュータウンの活性化につなげていくため"
+   ],
+   "lang": {
+    "ja": {
+     "h": "京都市の洛西：PTAと地域が話し合い、たよりを全家庭に配った",
+     "t": "洛西ニュータウンでは、平成28年度に小学校のPTAが委員会をつくり、話し合いを始めました。3校のPTAと地元の地域が合意して、令和元年（2019年）7月に統合の要望書を出し、令和7年4月に小中一貫校が開きました。協議会のたよりは、両地域の各家庭に配られています。",
+     "diff": "洛西では、統合の要望がPTAと地域の側から出ました。小牧市では、市が計画をつくり、説明会などを開いて進めてきました。",
+     "say": "京都市の洛西ニュータウンでは、学校の統合についてPTAと地域が話し合い、協議会のたよりを両地域の各家庭に配っていました（京都市教育委員会ホームページ）。",
+     "like": "大きな市の中にあるニュータウンで、子どもが減って小中学校をまとめた点が、桃花台と同じです。"
+    },
+    "en": {
+     "h": "Rakusai in Kyoto: PTAs and residents held the talks, and every home got the newsletter",
+     "t": "In Rakusai New Town, an elementary school PTA set up a committee in fiscal 2016 and talks began. The PTAs of 3 schools and the local areas agreed and asked for a merger in July 2019, and a combined elementary and junior high school opened in April 2025. The council’s newsletter went to every home in both areas.",
+     "diff": "In Rakusai the request to merge came from the PTAs and residents. In Komaki the city drew up the plan and has held briefings on it.",
+     "like": "This is a new town where elementary and junior high schools were combined because there were fewer children, just as in Tokadai."
+    }
+   }
+  },
+  {
+   "id": "sakai-senboku",
+   "about": "若い世帯の住まい・空き家・ニュータウン",
+   "checked": "2026-12-13",
+   "src": [
+    {
+     "url": "https://www.city.sakai.lg.jp/shisei/toshi/senbokusaisei/kurashi/stock/senboku_kariagehojokin.html",
+     "t": "堺市「泉北ニュータウン版マイホーム借上げ制度補助金」",
+     "f": "data/official_pages/examples/sakai-senboku.txt"
+    }
+   ],
+   "dq": [
+    {
+     "f": "data/official_pages/pubcom_cases/53074-watamachiplan_an.txt",
+     "t": "住宅の取得や新築などに係る経費の一部を支援します"
+    }
+   ],
+   "pop": 809032,
+   "q": [
+    "対象物件の住所が、堺市南区の泉北ニュータウン内に存する戸建て住宅であること",
+    "連続して最低3年間、貸し出すこと",
+    "初回の貸出対象は、市が定める若年層・子育て世代",
+    "補助上限額は50万円となります",
+    "令和8年度予算250万円",
+    "2分の1を乗じた額"
+   ],
+   "lang": {
+    "ja": {
+     "h": "堺市：ニュータウンの空いた家を、若い世帯に貸すと直す費用を補助",
+     "t": "堺市は、泉北ニュータウンの戸建て住宅を若い世帯や子育て世帯に貸す人に、台所や風呂などを直す費用の半分（50万円まで）を補助しています。決められた制度を使って3年以上貸すことなどが条件です。令和8年度の予算は250万円で、先着順です。",
+     "diff": "ニュータウンの中だけを対象にした制度です。小牧市のまちづくり推進計画の案にある若い世帯の住宅への支援は市全体のもので、東部に上乗せがあるかは書かれていません。",
+     "say": "堺市では、泉北ニュータウンの戸建て住宅を若い世帯や子育て世帯に貸す人に、直す費用の半分を50万円まで補助しています（堺市ホームページ）。",
+     "like": "過疎の地域ではなく、桃花台と同じく戸建て住宅のあるニュータウンの空いた家を、若い世帯につなぐ取組です。"
+    },
+    "en": {
+     "h": "Sakai: help with repairs when houses in a new town are rented to young families",
+     "t": "Sakai pays half the cost (up to 500,000 yen) of repairs such as kitchens and baths for owners who rent out a detached house in Senboku New Town to young households or families with children. Conditions include using a set scheme and renting for at least 3 years. The fiscal 2026 budget is 2,500,000 yen, first come, first served.",
+     "diff": "This scheme is only for the new town. In Komaki’s draft city plan, housing support for young families covers the whole city, and it does not say whether the eastern area gets anything extra.",
+     "like": "This is not a depopulated area. Like Tokadai, it is a new town with detached houses, and the aim is to pass empty ones on to young families."
+    }
+   }
+  },
+  {
+   "id": "tama-kitakai",
+   "about": "学校の跡地・居場所・ニュータウン",
+   "checked": "2026-12-13",
+   "src": [
+    {
+     "url": "https://www.city.tama.lg.jp/kenkofukushi/1008238/1008143/1010474/1010478/1004087.html",
+     "t": "多摩市「多摩ふるさと資料館」",
+     "f": "data/official_pages/examples/tama-kitakai.txt"
+    },
+    {
+     "url": "https://www.city.tama.lg.jp/shisei/mayor/houshin/1004526.html",
+     "t": "多摩市「令和4年度施政方針」",
+     "f": "data/official_pages/examples/tama-shisei.txt"
+    }
+   ],
+   "extra": [
+    "data/official_pages/examples/tama-furusato.txt",
+    "data/official_pages/examples/tama-saisei.txt"
+   ],
+   "dref": [
+    "faq_a24"
+   ],
+   "pop": 148248,
+   "q": [
+    "旧北貝取小学校跡地に「多摩ふるさと資料館」がオープンします",
+    "施設は「多摩ふるさと資料館」と「市民活動・交流センター」からなる複合施設です",
+    "多摩市立市民活動・交流センター（KITAKAIさんぽ館）内",
+    "これまで小学校・中学校・高校の廃校が続きまし",
+    "旧北貝取小学校を"
+   ],
+   "lang": {
+    "ja": {
+     "h": "多摩市：ニュータウンの小学校を、資料館と活動の場に直した",
+     "t": "多摩ニュータウンでは子どもが大きく減り、小中学校や高校の廃校が続きました。その一つ、旧北貝取小学校は校舎を改修して、令和4年4月から、まちの歴史を伝える資料館と、市民の活動や交流の場として使われています。",
+     "diff": "校舎を残して使う例です。小牧市は、使う計画の無い校舎は原則として解体し、体育館とグラウンドは残す考えを示しています。",
+     "say": "多摩市では、多摩ニュータウンの廃校になった小学校を改修し、資料館と市民の活動・交流の場にしています（多摩市ホームページ）。",
+     "like": "人口約15万人で、小牧市とほぼ同じ大きさの市です。桃花台と同じように、ニュータウンで学校が閉校しました。"
+    },
+    "en": {
+     "h": "Tama: an elementary school in a new town became a museum and a place for activities",
+     "t": "In Tama New Town the number of children fell sharply, and elementary, junior high and high schools closed one after another. The former Kita-Kaidori Elementary School was renovated and, since April 2022, has been a museum of local history and a place for residents’ activities and exchange.",
+     "diff": "Here the building was kept and used. Komaki has said that buildings with no planned use will in principle be demolished, while gyms and grounds stay.",
+     "like": "Tama has about 150,000 people, almost the same as Komaki. As in Tokadai, schools in its new town have closed."
     }
    }
   }

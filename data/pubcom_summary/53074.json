@@ -5,6 +5,116 @@
     "data/official_pages/pubcom_cases/53074-watamachiplan_an.txt",
     "data/official_pages/pubcom_cases/53074-watamachiplan_point.txt"
   ],
+  "ties": {
+    "east": [
+      {
+        "f": [
+          3
+        ],
+        "now": [
+          "byoji-goal"
+        ],
+        "ex": [
+          "byoji-sogo"
+        ],
+        "k": "w2"
+      },
+      {
+        "f": [
+          1,
+          2
+        ],
+        "now": [
+          "move-reason"
+        ],
+        "ex": [
+          "toyohashi-wakaba"
+        ],
+        "k": "w5town"
+      }
+    ],
+    "edu": [
+      {
+        "f": [
+          1
+        ],
+        "now": [
+          "center-nihongo"
+        ],
+        "ex": [
+          "gifu-sojun"
+        ],
+        "k": "w3edu"
+      },
+      {
+        "f": [
+          2
+        ],
+        "now": [
+          "site-policy"
+        ],
+        "ex": [
+          "tama-kitakai",
+          "seto-atochi"
+        ],
+        "k": "w5town"
+      },
+      {
+        "f": [
+          3
+        ],
+        "now": [
+          "kyogikai"
+        ],
+        "ex": [
+          "otsu-oginosato"
+        ],
+        "k": "w1"
+      }
+    ],
+    "kids": [
+      {
+        "f": [
+          2,
+          3
+        ],
+        "now": [
+          "kenei"
+        ],
+        "ex": [
+          "sakai-senboku",
+          "kitakyushu-ouen"
+        ],
+        "k": "w6"
+      },
+      {
+        "f": [
+          1
+        ],
+        "now": [
+          "move-reason"
+        ],
+        "ex": [
+          "nagareyama"
+        ],
+        "k": "w2"
+      }
+    ]
+  },
+  "pending": [
+    "pt",
+    "vi",
+    "tl",
+    "es",
+    "zh",
+    "id",
+    "ko",
+    "ne",
+    "tr",
+    "my",
+    "ur",
+    "th"
+  ],
   "lang": {
     "ja": {
       "lead": "小牧市のこれから8年間（2027〜2034年度）のまちづくりの方向と取組をまとめた、市でいちばん上の計画の案です。",
@@ -76,9 +186,16 @@
               "quote": "東部地域には病児保育に対応した施設がなく"
             }
           ],
-          "view": [
-            "東部地域の若い世代の転出は、篠岡地区の子どもの数が減った背景と同じ流れの話と読めます。東部の若い世代の住み続けたい割合の目標値が令和9年度に決まるため、その数字がどう置かれるかが論点になりえます。",
-            "病児保育の拠点が東部にできるかどうかは、子育て世代が東部に住むかを考えるときの材料の一つになりうると読めます。"
+          "view": [],
+          "ties": [
+            {
+              "h": "病児保育の拠点は、東部のどこに、いつできるか",
+              "v": "この案では「検討・推進」とされ、場所も時期も、指標の数字もありません。施設を増やす目標は、男女共同参画の計画の案のほうにあります。2つの計画で書き方をそろえるかどうか、東部ならどこに、何時から何時まで開いていれば使えるかを、仕事や通園の事情とあわせて書けます。"
+            },
+            {
+              "h": "東部に「住み続けたい」若い人を、どう増やすか",
+              "v": "「住み続けたい・住みたい」と思う20〜30歳代の割合が指標になりますが、数字は令和9年度に決まるとされています。案があげているのは、情報の発信と活動への支援です。仕事、交通、住まい、遊ぶ場所のうち、何が変われば住み続けたいかを1つ選んで書くと、目標の中身につながります。"
+            }
           ]
         },
         "edu": {
@@ -104,9 +221,20 @@
               "quote": "学校再編に伴う地域協議会の再編についても支援していく必要があります"
             }
           ],
-          "view": [
-            "校舎の活用（総合教育支援センター）と跡地の活用が別々の分野に書かれており、どの学校がどちらに当たるのかは本文からは読み取れません。地域のニーズをどう聞くのかが論点になりえます。",
-            "教育の質の面では、学びの充実や不登校への支援などが市全体の施策として並んでおり、再編後の東部の学校にどう生かされるかを見ていく必要があると読めます。"
+          "view": [],
+          "ties": [
+            {
+              "h": "空く校舎にできる支援センターは、どんな場所になるか",
+              "v": "どの学校の校舎を使うのか、いつ開くのかは書かれていません。市全体の施設になるので、東部の外からどう通うのか、学校が終わったあとや休みの日に地域の人も使えるのかを確かめられます。使う子ども、近くに住む人、それぞれの立場から、望むことと心配なことを分けて書けます。"
+            },
+            {
+              "h": "跡地の使い道を、どんな手順で決めるか",
+              "v": "案は「地域のニーズを踏まえて検討する」としていますが、ニーズをどう聞くのか、いつまでに決めるのかは書かれていません。この計画は市全体の決まりなので、手順への意見に向いています。話し合いの会、アンケート、期限、途中の案の公開など、ほしい手順をあげられます。"
+            },
+            {
+              "h": "学校がまとまったあと、地域協議会をどう組み直すか",
+              "v": "案は、組み直すことへの支援が必要だとしていますが、支援の中身は書かれていません。お金なのか、人なのか、集まる場所なのか、必要なものは地域でちがいます。いまの協議会で続けたい行事と、負担に感じている仕事をあげると、組み直すときに残すものと減らすものが見えてきます。"
+            }
           ]
         },
         "kids": {
@@ -132,9 +260,16 @@
               "quote": "住宅の取得や新築などに係る経費の一部を支援します"
             }
           ],
-          "view": [
-            "住宅の取得への支援は市全体の施策として書かれており、子どもの数が特に減っている東部地域に向けた上乗せがあるかは本文からは読み取れません。東部への若い世代の転入にどうつなげるかが論点になりえます。",
-            "子育て世代の経済的な負担を軽くすることを少子化への対応としても位置づけており、東部で子どもを増やす取組を考えるときの手がかりになると読めます。"
+          "view": [],
+          "ties": [
+            {
+              "h": "住まいの支援は、東部にも届くか",
+              "v": "若い世帯の住宅への支援は市全体のもので、東部に上乗せがあるかは書かれていません。家を買う人だけでなく、借りる人や、空き部屋を直して住む人も対象にするかどうかも考えどころです。地区をしぼるのがよいか、市全体で同じがよいか、理由とあわせて書けます。"
+            },
+            {
+              "h": "子どもが減る中で、何を目標にするか",
+              "v": "0〜14歳の人数が減り続けていることは書かれていますが、指標の一覧に、子どもの数や出生率の目標は見当たりません。待機児童や満足度など、ほかの数字で見る形です。子どもの数を目標に入れるか、暮らしやすさで見るか、どちらがよいと思うかを、子育ての実感とあわせて書けます。"
+            }
           ]
         }
       }
@@ -205,9 +340,16 @@
               "where": "Ch. 2, 5 Early Education and Childcare: Issues, Measure 1"
             }
           ],
-          "view": [
-            "Young people leaving the eastern area can be read as part of the same trend behind the falling number of children in the Shinooka district. Because the target for young residents wanting to stay in the east is to be set in FY2027, what figure is chosen could become a point of discussion.",
-            "Whether a sick-child care base opens in the east can be read as one factor families with children may weigh when deciding whether to live there."
+          "view": [],
+          "ties": [
+            {
+              "h": "Where in the eastern area will sick-child care be set up, and when?",
+              "v": "In this draft it is to be “studied and promoted,” with no place, date or indicator. The target for adding a facility is in the draft gender equality plan instead. You can write whether the two plans should match, and where in the eastern area and at what hours you could use it, along with your work and nursery situation."
+            },
+            {
+              "h": "How can more young people want to keep living in the eastern area?",
+              "v": "The share of people in their 20s and 30s who want to keep living or to live there will be an indicator, but its figure is to be set in fiscal 2027. The draft lists sharing information and supporting activities. Choosing one thing that would make you want to stay (work, transportation, housing or places to spend time) links your comment to what the target should mean."
+            }
           ]
         },
         "edu": {
@@ -229,9 +371,20 @@
               "where": "Ch. 2, 3 Collaboration: Issues"
             }
           ],
-          "view": [
-            "Using school buildings (the education support center) and using former school sites are written in separate fields, and the text does not show which school falls under which. How local needs will be heard could become a point of discussion.",
-            "On education quality, measures such as richer learning and support for children not attending school are listed citywide, and it can be read that how they are applied to the eastern schools after the reorganization is worth watching."
+          "view": [],
+          "ties": [
+            {
+              "h": "What kind of place will the support center in an unused school be?",
+              "v": "The draft does not say which school building will be used or when it will open. As it will serve the whole city, you can ask how people from outside the eastern area will get there, and whether local people can use it after school hours or on days off. Children who would use it and people living nearby can each write what they hope for and what worries them."
+            },
+            {
+              "h": "By what steps will uses for the former school sites be decided?",
+              "v": "The draft says uses will be studied “based on local needs,” but not how those needs will be heard or by when a decision will be made. This is a plan for the whole city, so it suits comments about the process. You can name the steps you want: discussion meetings, surveys, a deadline, or publishing drafts along the way."
+            },
+            {
+              "h": "After schools are combined, how should community councils be reorganized?",
+              "v": "The draft says support for reorganizing them is needed, but not what that support is. Whether it is money, people or a place to meet, needs differ by area. Naming the events you want to keep and the tasks that feel like a burden shows what to keep and what to cut when the councils are reorganized."
+            }
           ]
         },
         "kids": {
@@ -253,9 +406,16 @@
               "where": "Ch. 2, 18 Housing and Settlement: Measure 3"
             }
           ],
-          "view": [
-            "The housing support is written as a citywide measure, and the text does not show any extra support for the eastern area, where the number of children is falling especially fast. How to link it to young families moving into the east could become a point of discussion.",
-            "Easing the financial burden on families raising children is also positioned as a response to the falling birthrate, which can be read as a clue when thinking about increasing children in the east."
+          "view": [],
+          "ties": [
+            {
+              "h": "Will housing support reach the eastern area too?",
+              "v": "Support for young families’ homes covers the whole city, and the draft does not say whether the eastern area gets anything extra. Whether it should also cover people who rent, or who fix up an empty unit to live in, is another point to think about. You can write whether limiting it to certain areas or treating the whole city the same is better, and why."
+            },
+            {
+              "h": "With fewer children, what should the target be?",
+              "v": "The draft says the number of children aged 0 to 14 keeps falling, but its list of indicators shows no target for the number of children or the birth rate. It looks at other figures, such as children waiting for childcare and satisfaction. You can write whether the number of children should be a target or whether ease of living is the better measure, along with your own experience of raising children."
+            }
           ]
         }
       }
@@ -326,10 +486,7 @@
               "where": "Cap. 2: 5 Educação infantil e creches, Principais problemas e medida 1"
             }
           ],
-          "view": [
-            "A saída de jovens da região leste pode ser lida como parte da mesma tendência que está por trás da queda no número de crianças em Shinooka. Como a meta da porcentagem de jovens que querem continuar morando no leste será definida no ano fiscal de 2027, o número escolhido pode se tornar um ponto de discussão.",
-            "Se o polo de cuidado para crianças doentes será criado no leste pode ser lido como um dos fatores que as famílias com filhos consideram ao decidir se moram lá."
-          ]
+          "view": []
         },
         "edu": {
           "facts": [
@@ -350,10 +507,7 @@
               "where": "Cap. 2: 3 Colaboração, Principais problemas"
             }
           ],
-          "view": [
-            "O aproveitamento dos prédios (centro de apoio à educação) e o dos terrenos estão escritos em áreas diferentes, e o texto não permite saber qual escola corresponde a qual. Como as necessidades locais serão ouvidas pode se tornar um ponto de discussão.",
-            "Quanto à qualidade da educação, medidas como ampliar o aprendizado e apoiar crianças que não frequentam a escola aparecem como medidas da cidade toda; pode-se ler que é preciso acompanhar como serão aplicadas às escolas do leste após a reorganização."
-          ]
+          "view": []
         },
         "kids": {
           "facts": [
@@ -374,10 +528,7 @@
               "where": "Cap. 2: 18 Moradia e fixação, Medida 3"
             }
           ],
-          "view": [
-            "O apoio à compra de moradia está escrito como medida para a cidade toda, e o texto não permite saber se há algo a mais para a região leste, onde o número de crianças diminui especialmente. Como ligar isso à chegada de jovens ao leste pode se tornar um ponto de discussão.",
-            "O plano coloca o alívio da carga financeira das famílias com filhos também como resposta à queda da natalidade, o que pode ser lido como uma pista ao pensar em ações para aumentar o número de crianças no leste."
-          ]
+          "view": []
         }
       }
     },
@@ -447,10 +598,7 @@
               "where": "Chương 2: 5 Giáo dục mầm non và giữ trẻ, Vấn đề chính và chính sách 1"
             }
           ],
-          "view": [
-            "Việc người trẻ khu vực phía đông chuyển đi có thể được hiểu là cùng một xu hướng với việc số trẻ em ở Shinooka giảm. Vì giá trị mục tiêu về tỷ lệ người trẻ muốn tiếp tục sống ở phía đông sẽ được đặt trong năm tài chính 2027, con số được đặt ra có thể trở thành một điểm bàn luận.",
-            "Việc khu vực phía đông có cơ sở chăm sóc trẻ ốm hay không có thể là một yếu tố để các gia đình có con cân nhắc khi quyết định có sống ở đó hay không."
-          ]
+          "view": []
         },
         "edu": {
           "facts": [
@@ -471,10 +619,7 @@
               "where": "Chương 2: 3 Hợp tác, Vấn đề chính"
             }
           ],
-          "view": [
-            "Việc dùng tòa nhà (trung tâm hỗ trợ giáo dục) và việc dùng đất trường cũ được viết ở các lĩnh vực khác nhau, và từ văn bản không biết trường nào thuộc trường hợp nào. Cách lắng nghe nhu cầu của địa phương có thể trở thành một điểm bàn luận.",
-            "Về chất lượng giáo dục, các chính sách như làm phong phú việc học và hỗ trợ trẻ không đến trường được nêu cho toàn thành phố; cần theo dõi việc chúng được áp dụng thế nào cho các trường phía đông sau tái cơ cấu."
-          ]
+          "view": []
         },
         "kids": {
           "facts": [
@@ -495,10 +640,7 @@
               "where": "Chương 2: 18 Nhà ở và định cư, Chính sách 3"
             }
           ],
-          "view": [
-            "Hỗ trợ mua nhà được viết là chính sách cho toàn thành phố, và từ văn bản không biết có phần hỗ trợ thêm cho khu vực phía đông, nơi số trẻ em giảm đặc biệt nhiều hay không. Cách gắn việc này với việc người trẻ chuyển đến phía đông có thể trở thành một điểm bàn luận.",
-            "Giảm gánh nặng kinh tế cho thế hệ nuôi con cũng được xem là một cách ứng phó với tỷ lệ sinh thấp, và có thể là gợi ý khi nghĩ đến các việc làm để tăng số trẻ em ở phía đông."
-          ]
+          "view": []
         }
       }
     },
@@ -568,10 +710,7 @@
               "where": "Kab. 2: 5 Edukasyon at pag-aalaga sa maliliit na bata, Pangunahing suliranin at patakaran 1"
             }
           ],
-          "view": [
-            "Ang paglipat palabas ng mga kabataan sa silangan ay maaaring basahin bilang kaparehong daloy ng pagbaba ng bilang ng mga bata sa Shinooka. Dahil itatakda sa taon ng pananalapi 2027 ang target na bahagdan ng mga kabataang gustong manatili sa silangan, ang numerong ilalagay ay maaaring maging paksa ng talakayan.",
-            "Kung magkakaroon ng sentro para sa mga batang may sakit sa silangan ay maaaring maging isa sa mga isinasaalang-alang ng mga pamilyang may anak sa pagpapasya kung titira roon."
-          ]
+          "view": []
         },
         "edu": {
           "facts": [
@@ -592,10 +731,7 @@
               "where": "Kab. 2: 3 Pakikipagtulungan, Pangunahing suliranin"
             }
           ],
-          "view": [
-            "Magkahiwalay na larangan ang pagsulat tungkol sa gamit ng gusali (sentro ng suporta sa edukasyon) at gamit ng lupa, at hindi malinaw sa teksto kung aling paaralan ang alin. Kung paano maririnig ang pangangailangan ng lokal ay maaaring maging paksa ng talakayan.",
-            "Sa kalidad ng edukasyon, nakalista bilang patakaran ng buong lungsod ang mga gaya ng pagpapayaman ng pag-aaral at suporta sa mga batang hindi pumapasok; kailangang bantayan kung paano ito magagamit sa mga paaralan sa silangan pagkatapos ng muling pagsasaayos."
-          ]
+          "view": []
         },
         "kids": {
           "facts": [
@@ -616,10 +752,7 @@
               "where": "Kab. 2: 18 Tirahan at paninirahan, Patakaran 3"
             }
           ],
-          "view": [
-            "Nakasulat ang tulong sa pagbili ng bahay bilang patakaran ng buong lungsod, at hindi malinaw sa teksto kung may dagdag para sa silangang bahagi, kung saan lalong bumababa ang bilang ng mga bata. Kung paano ito iuugnay sa paglipat ng mga kabataan sa silangan ay maaaring maging paksa ng talakayan.",
-            "Itinuturing din ang pagpapagaan ng pasanin sa pera ng mga nag-aalaga ng anak bilang tugon sa mababang bilang ng ipinapanganak, at maaaring maging bakas sa pag-iisip ng mga gawaing magpapadami ng mga bata sa silangan."
-          ]
+          "view": []
         }
       }
     },
@@ -689,10 +822,7 @@
               "where": "Cap. 2: 5 Educación infantil y cuidado, Principales problemas y medida 1"
             }
           ],
-          "view": [
-            "La salida de jóvenes de la zona este puede leerse como parte de la misma corriente detrás de la caída del número de niños en Shinooka. Como la meta del porcentaje de jóvenes que quieren seguir viviendo en el este se fijará en el año fiscal 2027, la cifra elegida podría ser un punto de debate.",
-            "Que se cree o no un centro de cuidado de niños enfermos en el este puede ser un elemento que las familias con hijos consideren al decidir si viven allí."
-          ]
+          "view": []
         },
         "edu": {
           "facts": [
@@ -713,10 +843,7 @@
               "where": "Cap. 2: 3 Colaboración, Principales problemas"
             }
           ],
-          "view": [
-            "El uso de los edificios (centro de apoyo a la educación) y el de los terrenos están escritos en ámbitos distintos, y el texto no permite saber qué escuela corresponde a cada caso. Cómo se escucharán las necesidades locales podría ser un punto de debate.",
-            "En cuanto a la calidad de la educación, medidas como enriquecer el aprendizaje y apoyar a niños que no asisten a la escuela figuran como medidas de toda la ciudad; hay que observar cómo se aplicarán a las escuelas del este tras la reorganización."
-          ]
+          "view": []
         },
         "kids": {
           "facts": [
@@ -737,10 +864,7 @@
               "where": "Cap. 2: 18 Vivienda y residencia, Medida 3"
             }
           ],
-          "view": [
-            "El apoyo para adquirir vivienda figura como medida de toda la ciudad, y el texto no permite saber si hay un refuerzo para la zona este, donde el número de niños baja especialmente. Cómo vincularlo con la llegada de jóvenes al este podría ser un punto de debate.",
-            "Aliviar la carga económica de las familias con hijos también se presenta como respuesta a la baja natalidad, lo que puede leerse como una pista al pensar en acciones para aumentar el número de niños en el este."
-          ]
+          "view": []
         }
       }
     },
@@ -810,10 +934,7 @@
               "where": "第2章 5 幼儿教育与保育 主要课题·政策①"
             }
           ],
-          "view": [
-            "东部年轻一代的迁出，可以理解为与篠冈地区孩子减少的背景是同一股趋势。由于东部年轻一代想继续居住的比例目标值要到2027财年才确定，这个数字怎么定可能成为讨论的焦点。",
-            "东部能否建成患病儿童保育的据点，可能成为育儿家庭考虑是否住在东部时的参考因素之一。"
-          ]
+          "view": []
         },
         "edu": {
           "facts": [
@@ -834,10 +955,7 @@
               "where": "第2章 3 协作 主要课题"
             }
           ],
-          "view": [
-            "校舍的利用（综合教育支援中心）和旧址的利用写在不同的领域，从文本中看不出哪所学校属于哪一种。如何倾听地区需求，可能成为讨论的焦点。",
-            "在教育质量方面，充实学习、支援不上学的孩子等被列为全市的政策，重组后如何在东部的学校落实，还需要继续关注。"
-          ]
+          "view": []
         },
         "kids": {
           "facts": [
@@ -858,10 +976,7 @@
               "where": "第2章 18 住宅与定居 政策③"
             }
           ],
-          "view": [
-            "住宅购置补助是作为全市政策写的，从文本中看不出对孩子减少尤其明显的东部地区有无额外补助。如何与东部年轻一代的迁入结合起来，可能成为讨论的焦点。",
-            "减轻育儿一代的经济负担也被定位为应对少子化的措施之一，可以作为思考在东部增加孩子的举措时的线索。"
-          ]
+          "view": []
         }
       }
     },
@@ -931,10 +1046,7 @@
               "where": "Bab 2: 5 Pendidikan dan penitipan anak usia dini, Masalah utama dan kebijakan 1"
             }
           ],
-          "view": [
-            "Perpindahan anak muda wilayah timur dapat dibaca sebagai arus yang sama dengan latar belakang berkurangnya anak di distrik Shinooka. Karena nilai target persentase anak muda yang ingin terus tinggal di timur baru ditetapkan pada tahun fiskal 2027, angka yang ditetapkan bisa menjadi bahan perdebatan.",
-            "Ada tidaknya pusat penitipan anak sakit di timur dapat menjadi salah satu bahan pertimbangan keluarga dengan anak saat memutuskan tinggal di sana."
-          ]
+          "view": []
         },
         "edu": {
           "facts": [
@@ -955,10 +1067,7 @@
               "where": "Bab 2: 3 Kolaborasi, Masalah utama"
             }
           ],
-          "view": [
-            "Pemanfaatan gedung (pusat dukungan pendidikan) dan pemanfaatan lahan bekas ditulis di bidang yang berbeda, dan dari teks tidak terbaca sekolah mana yang termasuk yang mana. Cara mendengar kebutuhan setempat bisa menjadi bahan perdebatan.",
-            "Dalam hal mutu pendidikan, kebijakan seperti memperkaya pembelajaran dan mendukung anak yang tidak bersekolah dicantumkan untuk seluruh kota; bagaimana penerapannya di sekolah-sekolah timur setelah reorganisasi masih perlu diamati."
-          ]
+          "view": []
         },
         "kids": {
           "facts": [
@@ -979,10 +1088,7 @@
               "where": "Bab 2: 18 Perumahan dan menetap, Kebijakan 3"
             }
           ],
-          "view": [
-            "Dukungan pembelian rumah ditulis sebagai kebijakan seluruh kota, dan dari teks tidak terbaca ada tidaknya tambahan untuk wilayah timur yang jumlah anaknya berkurang terutama banyak. Cara menghubungkannya dengan masuknya anak muda ke timur bisa menjadi bahan perdebatan.",
-            "Meringankan beban ekonomi generasi pengasuh anak juga ditempatkan sebagai tanggapan atas rendahnya angka kelahiran, dan dapat menjadi petunjuk saat memikirkan upaya menambah anak di timur."
-          ]
+          "view": []
         }
       }
     },
@@ -1052,10 +1158,7 @@
               "where": "제2장 5 유아 교육과 보육 주요 과제·시책①"
             }
           ],
-          "view": [
-            "동부 젊은 세대의 전출은 시노오카 지구에서 아이 수가 줄어든 배경과 같은 흐름의 이야기로 읽힙니다. 동부 젊은 세대의 거주 희망 비율 목표값이 2027년도에 정해지므로, 그 숫자가 어떻게 놓이는지가 논점이 될 수 있습니다.",
-            "동부에 아픈 아이 돌봄 거점이 생기는지는 육아 세대가 동부에 살지 생각할 때의 재료 중 하나가 될 수 있다고 읽힙니다."
-          ]
+          "view": []
         },
         "edu": {
           "facts": [
@@ -1076,10 +1179,7 @@
               "where": "제2장 3 협동 주요 과제"
             }
           ],
-          "view": [
-            "교사의 활용(종합교육지원센터)과 옛 터의 활용이 서로 다른 분야에 적혀 있어, 어느 학교가 어느 쪽에 해당하는지는 본문에서 읽을 수 없습니다. 지역의 요구를 어떻게 듣는지가 논점이 될 수 있습니다.",
-            "교육의 질 면에서는 배움의 충실이나 등교 거부 지원 등이 시 전체 시책으로 나열되어 있어, 재편 뒤 동부의 학교에 어떻게 살려지는지 지켜볼 필요가 있다고 읽힙니다."
-          ]
+          "view": []
         },
         "kids": {
           "facts": [
@@ -1100,10 +1200,7 @@
               "where": "제2장 18 주택과 정주 시책③"
             }
           ],
-          "view": [
-            "주택 취득 지원은 시 전체 시책으로 적혀 있어, 아이 수가 특히 줄고 있는 동부 지역에 대한 추가 지원이 있는지는 본문에서 읽을 수 없습니다. 동부로의 젊은 세대 전입에 어떻게 연결하는지가 논점이 될 수 있습니다.",
-            "육아 세대의 경제적 부담을 줄이는 것을 저출산 대응으로도 자리매김하고 있어, 동부에서 아이를 늘리는 활동을 생각할 때의 단서가 된다고 읽힙니다."
-          ]
+          "view": []
         }
       }
     },
@@ -1173,10 +1270,7 @@
               "where": "अध्याय २ ५ बाल्यकालीन शिक्षा र हेरचाह मुख्य समस्या·नीति ①"
             }
           ],
-          "view": [
-            "पूर्वी क्षेत्रका युवा पुस्ताको बसाइँसराइ शिनोओका क्षेत्रमा बालबालिका घटेको पृष्ठभूमिकै प्रवाहको कुरा हो भनेर पढ्न सकिन्छ। पूर्वका युवाहरू बसिरहन चाहने अनुपातको लक्ष्य मान आर्थिक वर्ष २०२७ मा तय हुने भएकाले त्यो अङ्क कसरी राखिन्छ भन्ने बहसको विषय हुन सक्छ।",
-            "पूर्वमा बिरामी बालबालिकाको हेरचाह केन्द्र बन्छ कि बन्दैन भन्ने कुरा बालबालिका भएका परिवारले त्यहाँ बस्ने कि नबस्ने सोच्दा हेर्ने एउटा आधार हुन सक्छ भनेर पढ्न सकिन्छ।"
-          ]
+          "view": []
         },
         "edu": {
           "facts": [
@@ -1197,10 +1291,7 @@
               "where": "अध्याय २ ३ सहकार्य मुख्य समस्या"
             }
           ],
-          "view": [
-            "भवनको प्रयोग (शिक्षा सहयोग केन्द्र) र जग्गाको प्रयोग फरक फरक क्षेत्रमा लेखिएका छन्, र कुन विद्यालय कुन अन्तर्गत पर्छ भन्ने कुरा पाठबाट पढ्न सकिँदैन। स्थानीय आवश्यकता कसरी सुनिन्छ भन्ने बहसको विषय हुन सक्छ।",
-            "शिक्षाको गुणस्तरतर्फ, सिकाइको समृद्धि र विद्यालय नजाने बालबालिकालाई सहयोग जस्ता कुरा सम्पूर्ण सहरको नीतिका रूपमा सूचीबद्ध छन्, र पुनर्संरचनापछि पूर्वका विद्यालयमा ती कसरी लागू हुन्छन् भनेर हेर्नुपर्ने देखिन्छ।"
-          ]
+          "view": []
         },
         "kids": {
           "facts": [
@@ -1221,10 +1312,7 @@
               "where": "अध्याय २ १८ आवास र स्थायी बसोबास नीति ③"
             }
           ],
-          "view": [
-            "घर प्राप्तिको सहयोग सम्पूर्ण सहरको नीतिका रूपमा लेखिएको छ, र बालबालिका विशेष गरी घटिरहेको पूर्वी क्षेत्रका लागि थप सहयोग छ कि छैन भन्ने कुरा पाठबाट पढ्न सकिँदैन। पूर्वमा युवा पुस्ताको आगमनसँग कसरी जोड्ने भन्ने बहसको विषय हुन सक्छ।",
-            "बालबालिका हुर्काउने पुस्ताको आर्थिक भार घटाउनुलाई जन्मदर घट्ने समस्याको प्रतिक्रियाका रूपमा पनि राखिएको छ, र यो पूर्वमा बालबालिका बढाउने कार्य सोच्दा एउटा सुराग हुन सक्छ भनेर पढ्न सकिन्छ।"
-          ]
+          "view": []
         }
       }
     },
@@ -1294,10 +1382,7 @@
               "where": "Bölüm 2 5 Okul öncesi eğitim ve bakım Ana sorunlar·Politika ①"
             }
           ],
-          "view": [
-            "Doğu bölgesindeki genç kuşağın dışarı taşınması, Shinooka bölgesinde çocuk sayısının azalmasının arkasındaki akımla aynı konu olarak okunabilir. Doğuda yaşamaya devam etmek isteyen gençlerin oranı için hedef değer 2027 mali yılında belirleneceğinden, bu rakamın nasıl konacağı bir tartışma konusu olabilir.",
-            "Doğuda hasta çocuk bakım merkezinin kurulup kurulmayacağı, çocuklu ailelerin orada yaşamayı düşünürken göz önüne alacağı etkenlerden biri olabilir."
-          ]
+          "view": []
         },
         "edu": {
           "facts": [
@@ -1318,10 +1403,7 @@
               "where": "Bölüm 2 3 İş birliği Ana sorunlar"
             }
           ],
-          "view": [
-            "Binaların kullanımı (eğitim destek merkezi) ile arazilerin kullanımı ayrı alanlarda yazılmış; hangi okulun hangisine karşılık geldiği metinden anlaşılmıyor. Yerel ihtiyaçların nasıl dinleneceği bir tartışma konusu olabilir.",
-            "Eğitimin niteliği bakımından öğrenmenin zenginleştirilmesi ve okula gitmeyen çocuklara destek gibi konular kentin geneli için sıralanmış; yeniden yapılandırmadan sonra doğudaki okullarda nasıl uygulanacağının izlenmesi gerektiği okunabilir."
-          ]
+          "view": []
         },
         "kids": {
           "facts": [
@@ -1342,10 +1424,7 @@
               "where": "Bölüm 2 18 Konut ve yerleşim Politika ③"
             }
           ],
-          "view": [
-            "Konut edinme desteği kentin geneli için bir politika olarak yazılmış; çocuk sayısının özellikle azaldığı doğu bölgesi için ek bir destek olup olmadığı metinden anlaşılmıyor. Bunun doğuya genç kuşağın gelmesine nasıl bağlanacağı bir tartışma konusu olabilir.",
-            "Çocuk yetiştiren kuşağın ekonomik yükünü hafifletmek, düşük doğum oranına karşı bir önlem olarak da konumlandırılıyor; doğuda çocuk sayısını artıracak çalışmalar düşünülürken bir ipucu olarak okunabilir."
-          ]
+          "view": []
         }
       }
     },
@@ -1415,10 +1494,7 @@
               "where": "အခန်း ၂ ၅ မူကြို ပညာရေးနှင့် ကလေးထိန်းသိမ်းမှု အဓိကပြဿနာ၊ မူဝါဒ ①"
             }
           ],
-          "view": [
-            "အရှေ့ပိုင်း လူငယ်မျိုးဆက် ထွက်ခွာမှုသည် Shinooka ဒေသတွင် ကလေးအရေအတွက် လျော့ကျသွားသည့် နောက်ခံနှင့် တူညီသော လမ်းကြောင်းဖြစ်သည်ဟု ဖတ်ရှုနိုင်သည်။ အရှေ့တွင် ဆက်နေချင်သည့် လူငယ်အချိုး၏ ပစ်မှတ်တန်ဖိုးကို ၂၀၂၇ ဘဏ္ဍာနှစ်တွင် သတ်မှတ်မည်ဖြစ်သဖြင့် ထိုကိန်းဂဏန်း မည်သို့ထားမည်ကို ဆွေးနွေးစရာ ဖြစ်နိုင်သည်။",
-            "အရှေ့တွင် နေမကောင်းသော ကလေးထိန်းသိမ်းမှု ဌာန ဖြစ်လာမလား ဆိုသည်မှာ ကလေးရှိသော မိသားစုများ ထိုနေရာတွင် နေထိုင်မည်လားဟု စဉ်းစားရာတွင် ထည့်သွင်းစဉ်းစားစရာ တစ်ခု ဖြစ်နိုင်သည်ဟု ဖတ်ရှုနိုင်သည်။"
-          ]
+          "view": []
         },
         "edu": {
           "facts": [
@@ -1439,10 +1515,7 @@
               "where": "အခန်း ၂ ၃ ပူးပေါင်းဆောင်ရွက်မှု အဓိကပြဿနာ"
             }
           ],
-          "view": [
-            "အဆောက်အအုံ အသုံးပြုမှု (ပညာရေးထောက်ပံ့ရေးဌာန) နှင့် မြေဟောင်း အသုံးပြုမှုကို နယ်ပယ်အသီးသီးတွင် ရေးထားပြီး မည်သည့်ကျောင်းက မည်သည့်ဘက်နှင့် သက်ဆိုင်သည်ကို စာသားမှ မသိနိုင်ပါ။ ဒေသလိုအပ်ချက်ကို မည်သို့ နားထောင်မည်ဆိုသည်မှာ ဆွေးနွေးစရာ ဖြစ်နိုင်သည်။",
-            "ပညာရေးအရည်အသွေးအနေဖြင့် သင်ယူမှု ပြည့်စုံစေရေးနှင့် ကျောင်းမတက်သည့် ကလေးများကို ထောက်ပံ့ခြင်းစသည်တို့ကို မြို့တစ်ခုလုံးအတွက် မူဝါဒအဖြစ် စာရင်းပြုထားပြီး ပြန်လည်ဖွဲ့စည်းပြီးနောက် အရှေ့ပိုင်းကျောင်းများတွင် မည်သို့ အသုံးချမည်ကို စောင့်ကြည့်ရန် လိုသည်ဟု ဖတ်ရှုနိုင်သည်။"
-          ]
+          "view": []
         },
         "kids": {
           "facts": [
@@ -1463,10 +1536,7 @@
               "where": "အခန်း ၂ ၁၈ အိမ်ရာနှင့် အခြေချနေထိုင်မှု မူဝါဒ ③"
             }
           ],
-          "view": [
-            "အိမ်ဝယ်ယူမှု ထောက်ပံ့ခြင်းကို မြို့တစ်ခုလုံးအတွက် မူဝါဒအဖြစ် ရေးထားပြီး ကလေးအရေအတွက် အထူးလျော့ကျနေသည့် အရှေ့ပိုင်းဒေသအတွက် ထပ်တိုးထောက်ပံ့မှု ရှိ/မရှိ စာသားမှ မသိနိုင်ပါ။ အရှေ့သို့ လူငယ်မျိုးဆက် ဝင်ရောက်လာမှုနှင့် မည်သို့ ချိတ်ဆက်မည်ဆိုသည်မှာ ဆွေးနွေးစရာ ဖြစ်နိုင်သည်။",
-            "ကလေးမွေးကာ ကြီးပြင်းစေသည့် မျိုးဆက်၏ စီးပွားရေးဝန်ထုပ်ဝန်ပိုးကို လျှော့ပေါ့ပေးခြင်းကို မွေးဖွားနှုန်းကျဆင်းမှုကို တုံ့ပြန်ခြင်းအဖြစ်လည်း ထားရှိထားပြီး အရှေ့တွင် ကလေးများ တိုးပွားစေရန် လုပ်ဆောင်ချက်များ စဉ်းစားရာတွင် အထောက်အကူ ဖြစ်နိုင်သည်ဟု ဖတ်ရှုနိုင်သည်။"
-          ]
+          "view": []
         }
       }
     },
@@ -1536,10 +1606,7 @@
               "where": "باب 2، 5 ابتدائی تعلیم اور بچوں کی نگہداشت: مسائل، اقدام 1"
             }
           ],
-          "view": [
-            "مشرقی علاقے سے نوجوانوں کے جانے کو اسی رجحان کا حصہ سمجھا جا سکتا ہے جو شینوؤکا ضلع میں بچوں کی تعداد گھٹنے کے پیچھے ہے۔ چونکہ مشرق میں رہنے کے خواہشمند نوجوان رہائشیوں کا ہدف مالی سال 2027 میں طے ہونا ہے، اس لیے کون سا عدد چنا جاتا ہے، یہ بحث کا نکتہ بن سکتا ہے۔",
-            "مشرق میں بیمار بچوں کی نگہداشت کا مرکز کھلتا ہے یا نہیں، اسے ایسا ایک عنصر سمجھا جا سکتا ہے جسے بچوں والے خاندان وہاں رہنے کا فیصلہ کرتے وقت تولتے ہیں۔"
-          ]
+          "view": []
         },
         "edu": {
           "facts": [
@@ -1560,10 +1627,7 @@
               "where": "باب 2، 3 اشتراکِ عمل: مسائل"
             }
           ],
-          "view": [
-            "اسکول کی عمارتوں (تعلیمی معاونت مرکز) کا استعمال اور اسکولوں کی سابقہ جگہوں کا استعمال الگ شعبوں میں لکھے گئے ہیں، اور متن یہ نہیں بتاتا کہ کون سا اسکول کس کے تحت آتا ہے۔ مقامی ضروریات کیسے سنی جائیں گی، یہ بحث کا نکتہ بن سکتا ہے۔",
-            "تعلیم کے معیار کے بارے میں، زیادہ بھرپور سیکھنے اور اسکول نہ آنے والے بچوں کی مدد جیسے اقدامات پورے شہر کے لیے درج ہیں، اور سمجھا جا سکتا ہے کہ تنظیمِ نو کے بعد انہیں مشرقی اسکولوں پر کیسے لاگو کیا جاتا ہے، یہ دیکھنے کے لائق ہے۔"
-          ]
+          "view": []
         },
         "kids": {
           "facts": [
@@ -1584,10 +1648,7 @@
               "where": "باب 2، 18 رہائش اور آبادکاری: اقدام 3"
             }
           ],
-          "view": [
-            "رہائش کی مدد کو پورے شہر کے اقدام کے طور پر لکھا گیا ہے، اور متن میں مشرقی علاقے کے لیے، جہاں بچوں کی تعداد خاص طور پر تیزی سے گھٹ رہی ہے، کوئی اضافی مدد نظر نہیں آتی۔ اسے مشرق میں آنے والے نوجوان خاندانوں سے کیسے جوڑا جائے، یہ بحث کا نکتہ بن سکتا ہے۔",
-            "بچوں کی پرورش کرنے والے خاندانوں پر مالی بوجھ کم کرنا بھی گھٹتی شرحِ پیدائش کے جواب کے طور پر رکھا گیا ہے، جسے مشرق میں بچوں کی تعداد بڑھانے کے بارے میں سوچتے وقت ایک سراغ سمجھا جا سکتا ہے۔"
-          ]
+          "view": []
         }
       }
     },
@@ -1657,10 +1718,7 @@
               "where": "บทที่ 2 ข้อ 5 การศึกษาปฐมวัยและการดูแลเด็ก: ปัญหา มาตรการที่ 1"
             }
           ],
-          "view": [
-            "การย้ายออกของคนหนุ่มสาวจากพื้นที่ตะวันออกอ่านได้ว่าเป็นส่วนหนึ่งของแนวโน้มเดียวกับที่ทำให้จำนวนเด็กในเขตชิโนโอกะลดลง เนื่องจากเป้าหมายสัดส่วนคนหนุ่มสาวที่อยากอยู่ต่อในฝั่งตะวันออกจะกำหนดในปีงบประมาณ 2027 ตัวเลขที่เลือกจึงอาจเป็นประเด็นพูดคุย",
-            "การที่จะมีศูนย์ดูแลเด็กป่วยเปิดในฝั่งตะวันออกหรือไม่ อ่านได้ว่าเป็นปัจจัยหนึ่งที่ครอบครัวที่มีเด็กอาจชั่งน้ำหนักเมื่อตัดสินใจว่าจะอยู่ที่นั่นหรือไม่"
-          ]
+          "view": []
         },
         "edu": {
           "facts": [
@@ -1681,10 +1739,7 @@
               "where": "บทที่ 2 ข้อ 3 ความร่วมมือ: ปัญหา"
             }
           ],
-          "view": [
-            "การใช้อาคารเรียน (ศูนย์สนับสนุนการศึกษา) และการใช้พื้นที่โรงเรียนเดิมเขียนไว้ในสาขาแยกกัน และตัวบทไม่ได้ระบุว่าโรงเรียนใดอยู่ภายใต้อะไร วิธีรับฟังความต้องการของท้องถิ่นอาจเป็นประเด็นพูดคุย",
-            "ในด้านคุณภาพการศึกษา มาตรการอย่างการเรียนรู้ที่เข้มข้นขึ้นและการสนับสนุนเด็กที่ไม่ไปโรงเรียนระบุไว้ระดับทั้งเมือง และอ่านได้ว่าควรจับตาว่าจะนำไปใช้กับโรงเรียนในฝั่งตะวันออกอย่างไรหลังการปรับโครงสร้าง"
-          ]
+          "view": []
         },
         "kids": {
           "facts": [
@@ -1705,10 +1760,7 @@
               "where": "บทที่ 2 ข้อ 18 ที่อยู่อาศัยและการตั้งถิ่นฐาน: มาตรการที่ 3"
             }
           ],
-          "view": [
-            "การสนับสนุนด้านที่อยู่อาศัยเขียนไว้เป็นมาตรการระดับทั้งเมือง และตัวบทไม่แสดงการสนับสนุนเพิ่มเติมสำหรับพื้นที่ตะวันออกที่จำนวนเด็กลดลงเร็วเป็นพิเศษ วิธีเชื่อมโยงกับครอบครัวหนุ่มสาวที่ย้ายเข้าฝั่งตะวันออกอาจเป็นประเด็นพูดคุย",
-            "การลดภาระทางการเงินของครอบครัวที่เลี้ยงดูเด็กก็ถูกวางเป็นการตอบสนองต่ออัตราการเกิดที่ลดลงด้วย ซึ่งอ่านได้ว่าเป็นเบาะแสเมื่อคิดเรื่องการเพิ่มจำนวนเด็กในฝั่งตะวันออก"
-          ]
+          "view": []
         }
       }
     }

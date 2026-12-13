@@ -137,6 +137,7 @@ def tie_cards(cid, key, r, ties, lib, case, k):
             rows.append(f'''            <div class="pcs-ex">
               <p class="pcs-ex-h"><strong data-i18n="pcs_ex_label">{k("pcs_ex_label")}</strong><span data-pcx="ex.{eid}.h">{E(j["h"])}</span></p>
               <p data-pcx="ex.{eid}.t">{E(j["t"])}</p>
+              <p class="pcs-ex-like"><strong data-i18n="pcs_like_label">{k("pcs_like_label")}</strong><span data-pcx="ex.{eid}.like">{E(j["like"])}</span></p>
               <p class="pcs-ex-diff"><strong data-i18n="pcs_diff_label">{k("pcs_diff_label")}</strong><span data-pcx="ex.{eid}.diff">{E(j["diff"])}</span></p>
               <p class="pcs-where"><span data-i18n="pcs_ex_src">{k("pcs_ex_src")}</span>{src}</p>
             </div>''')

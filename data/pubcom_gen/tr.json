@@ -64,6 +64,7 @@
   "sub_all": "Bölümün tamamı",
   "facts_q": "Gerekçe olarak kullanabileceğiniz taslaktaki rakamlar ve ifadeler (seçerseniz gerekçeye eklenir)",
   "ex_q": "Başka şehirlerden örnekler (seçerseniz kaynağıyla birlikte gerekçeye eklenir)",
+  "ex_like": "Komaki’ye benzeyen yanı: ",
   "ex_diff": "Komaki’den farkı: ",
   "summary_ph": "Örnek: Bunun ne zamana kadar yapılacağını yazın",
   "reason_eg": "örneğin ne gibi?",

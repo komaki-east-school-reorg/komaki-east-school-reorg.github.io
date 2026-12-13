@@ -5045,7 +5045,7 @@ window.KomakiGrade = (function () {
     if (lib) document.querySelectorAll('[data-pcx]').forEach(function (el) {
       var a = el.getAttribute('data-pcx').split('.');   // now.<id>.t ／ ex.<id>.h|t|diff
       var x = (lib[a[0]] || []).filter(function (y) { return y.id === a[1]; })[0];
-      var own = x && x.lang[lang], v = own || (x && x.lang.en);
+      var own = x && x.lang[lang] && x.lang[lang][a[2]] ? x.lang[lang] : null, v = own || (x && x.lang.en);
       if (!v || !v[a[2]]) return;
       el.textContent = v[a[2]];
       if (own) el.removeAttribute('lang'); else { el.setAttribute('lang', 'en'); el.setAttribute('dir', 'ltr'); }

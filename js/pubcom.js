@@ -126,7 +126,7 @@
           ex: ((EXMAP[st.c] || {})[b.k] || []).map(function (id) {
             var x = EX[id]; if (!x) return null;
             var w = x.lang[lang] || x.lang.en;
-            return {k: id, o: x.lang.ja.say, l: lang === 'ja' ? x.lang.ja.say : w.t, h: w.h, t: w.t, diff: w.diff, src: x.src};
+            return {k: id, o: x.lang.ja.say, l: lang === 'ja' ? x.lang.ja.say : w.t, h: w.h, t: w.t, like: w.like || x.lang.en.like, diff: w.diff, src: x.src};
           }).filter(Boolean)
         };
       });
@@ -597,7 +597,7 @@
         d.ex.forEach(function (x) {
           nodes.push(choice('checkbox', 'pcg-ex-' + oid, x.h, t.exs[x.k], function (on) { t.exs[x.k] = on; update(); }));
           var p = el('p', 'pcg-ex-d', x.t + ' ');
-          p.appendChild(el('span', 'pcg-ex-diff', u('ex_diff') + x.diff));
+          p.appendChild(el('span', 'pcg-ex-diff', u('ex_like') + x.like + ' ' + u('ex_diff') + x.diff));
           x.src.slice(0, 2).forEach(function (s) {
             p.appendChild(document.createTextNode(' '));
             var a = el('a', null, s.t); a.href = s.url; a.target = '_blank'; a.rel = 'noopener'; a.setAttribute('lang', 'ja'); a.setAttribute('translate', 'no');

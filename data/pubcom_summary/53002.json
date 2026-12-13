@@ -5,6 +5,98 @@
     "data/official_pages/pubcom_cases/53002-danzyokyoudousankakukihonkeikaku5_4.txt",
     "data/official_pages/pubcom_cases/53002-danzyokyoudousankakukihonkeikaku5_4gaiyou.txt"
   ],
+  "ties": {
+    "east": [
+      {
+        "f": [
+          2
+        ],
+        "now": [
+          "bosai-kaigi"
+        ],
+        "ex": [
+          "kochi-bosai"
+        ],
+        "k": "g32"
+      },
+      {
+        "f": [
+          1
+        ],
+        "now": [
+          "kyogikai"
+        ],
+        "ex": [
+          "otsu-oginosato"
+        ],
+        "k": "g1d"
+      }
+    ],
+    "edu": [
+      {
+        "f": [
+          1
+        ],
+        "now": [
+          "gakuen"
+        ],
+        "ex": [],
+        "k": "g22"
+      },
+      {
+        "f": [
+          2
+        ],
+        "now": [
+          "univ"
+        ],
+        "ex": [],
+        "k": "g22"
+      }
+    ],
+    "kids": [
+      {
+        "f": [
+          3
+        ],
+        "now": [
+          "byoji-none"
+        ],
+        "ex": [
+          "byoji-sogo"
+        ],
+        "k": "g1d"
+      },
+      {
+        "f": [
+          1,
+          2
+        ],
+        "now": [
+          "move-reason"
+        ],
+        "ex": [
+          "sakai-senboku",
+          "kitakyushu-ouen"
+        ],
+        "k": "g1d"
+      }
+    ]
+  },
+  "pending": [
+    "pt",
+    "vi",
+    "tl",
+    "es",
+    "zh",
+    "id",
+    "ko",
+    "ne",
+    "tr",
+    "my",
+    "ur",
+    "th"
+  ],
   "lang": {
     "ja": {
       "lead": "男女が性別にかかわらず力を発揮し、安心して暮らせる小牧市をめざして、2027年度から5年間に市が取り組むことをまとめた計画の案です。",
@@ -71,9 +163,16 @@
               "quote": "地区防災訓練実施に伴う女性の参加率"
             }
           ],
-          "view": [
-            "東部地区の名前が出てくるのは病児保育の拠点の1か所で、場所や時期はまだ書かれていません。子育て世代の多い桃花台・篠岡で、どこに置かれるかが論点になりえます。",
-            "自治会や地区の防災訓練への女性の参加は、学校の統合で学校区が変わる東部の地域活動にも関係する目標だと読めます。"
+          "view": [],
+          "ties": [
+            {
+              "h": "避難所や防災のことを、だれが決めているか",
+              "v": "案には、訓練への女性の参加率や、防災会議の女性の委員の割合に目標があります。訓練に出る人を増やすことと、決める人を増やすことは別の話です。閉校する学校の体育館は、これからも避難所に使われる見込みです。着替え、授乳、トイレなど、決める場で話してほしいことを具体的に書けます。"
+            },
+            {
+              "h": "自治会や地域協議会で、女性が決める側に入れるか",
+              "v": "案は、区長のうち女性の割合に目標を置かず、毎年の実績を見るとしています。東部では、地域協議会を組み直す時期と重なります。会議の時間、役員の仕事の量、2人で分けるやり方など、何が変われば引き受けやすいかを書くと、数字だけでは見えない理由が伝わります。"
+            }
           ]
         },
         "edu": {
@@ -99,9 +198,16 @@
               "quote": "第５次小牧市男女共同参画基本計画"
             }
           ],
-          "view": [
-            "性教育やキャリア教育は市内すべての学校が対象なので、2027年4月に開く新しい学校でも、これらの目標が引き続き行われるかが確かめどころになりえます。",
-            "学校の数が変わると「実施校率」の分母も変わるため、再編の後の数字の読み方には注意が要ると読めます。"
+          "view": [],
+          "ties": [
+            {
+              "h": "体と性の学びを、新しい学校でどう続けるか",
+              "v": "案の指標は、授業を行う学校の割合です。どの学年で、どんな内容を、だれが教えるのかは、この計画の案からは読み取れません。東部では、もとの学校がちがう子どもたちが同じ教室に集まります。学んでほしいこと、家庭に前もって知らせてほしいことを書けます。"
+            },
+            {
+              "h": "進路を、性別や住む場所でせばめないために",
+              "v": "職業体験は100％の学校で行うことを保つ目標です。体験できる仕事の種類や、行き先の選び方は書かれていません。近くの大学が減る東部で、どんな仕事や人に出会わせたいか、働く人として自分が学校に協力できることがあるかを書くと、具体的な話になります。"
+            }
           ]
         },
         "kids": {
@@ -127,9 +233,16 @@
               "quote": "放課後児童クラブの受入体制を充実し"
             }
           ],
-          "view": [
-            "若い世代の住宅支援や転出を減らす目標は、子どもの数が減っている東部にとっても、子育て世代が住み続けるかどうかに関わる道筋だと読めます。",
-            "支援が市内のどこで使われるかによって東部への効き方は変わるので、地域ごとの数字が示されるかが論点になりえます。"
+          "view": [],
+          "ties": [
+            {
+              "h": "急な病気のときや放課後に、子どもを預けられるか",
+              "v": "病児保育の施設を2つから3つに増やす目標があり、東部地区の拠点は検討・推進とされています。放課後児童クラブの利用率の目標は24.1％から25.0％です。働く時間と合っているか、申し込みのしやすさ、費用のうち、使えなかった理由を書くと、数を増やすだけでは足りない点が伝わります。"
+            },
+            {
+              "h": "若い世帯への住まいの支援を、どこに届けるか",
+              "v": "20〜40歳代の転出を減らす目標は市全体の数字で、地区ごとの数字はありません。市の調査で、移り先を選んだ理由の上位は通勤・通学と公共交通でした。住まいへの支援と、通いやすさのどちらを先にしてほしいか、住む場所を選んだときの経験から書けます。"
+            }
           ]
         }
       }
@@ -196,9 +309,16 @@
               "where": "Chapter 6: Basic Goal III, Direction 2"
             }
           ],
-          "view": [
-            "The eastern district is named only once, for the sick-child care base, and no location or timing is given yet. Where it goes could become a question in Tokadai and Shinooka, where many families with children live.",
-            "Women's participation in neighborhood associations and district disaster drills can be read as touching community life in the east, where school districts change with the school mergers."
+          "view": [],
+          "ties": [
+            {
+              "h": "Who decides about shelters and disaster preparedness?",
+              "v": "The draft has targets for women’s participation in drills and for the share of women on the disaster council. Having more people join drills is different from having more people decide. Gyms of the closing schools are expected to stay in use as shelters. You can write what you want discussed where decisions are made: changing clothes, nursing, toilets and so on."
+            },
+            {
+              "h": "Can women join those who decide in neighborhood associations and community councils?",
+              "v": "The draft sets no target for the share of women ward heads and will look at the yearly figure. In the eastern area, this comes at the time when community councils are being reorganized. Writing what would make the role easier to accept (meeting times, the amount of work, sharing it between two people) conveys reasons that figures alone do not show."
+            }
           ]
         },
         "edu": {
@@ -220,9 +340,16 @@
               "where": "Whole text"
             }
           ],
-          "view": [
-            "Sex education and career education cover every school in the city, so a point to check could be whether these targets carry on at the new schools opening in April 2027.",
-            "When the number of schools changes, so does the base of each \"share of schools\" figure, so the numbers after the reorganization may need careful reading."
+          "view": [],
+          "ties": [
+            {
+              "h": "How should learning about the body and sex continue in the new schools?",
+              "v": "The draft’s indicator is the share of schools holding the lessons. Which grade learns what, and from whom, cannot be read from this draft. In the eastern area, children from different schools will share a classroom. You can write what you want children to learn, and what families should be told beforehand."
+            },
+            {
+              "h": "So that gender and where you live do not narrow your future path",
+              "v": "The target is to keep work experience at 100% of schools. The draft does not say what kinds of work can be tried or how places are chosen. With fewer universities nearby, writing what jobs and people you want children in the eastern area to meet, and whether you could help a school as someone who works, makes the comment concrete."
+            }
           ]
         },
         "kids": {
@@ -244,9 +371,16 @@
               "where": "Chapter 6: Basic Goal I, Direction 4-②"
             }
           ],
-          "view": [
-            "Housing support for young households and the out-migration target can be read as a path that affects whether families with children stay in the east, where the number of children is falling.",
-            "How much this helps the east depends on where in the city the support is used, so whether figures by area are shown could become a question."
+          "view": [],
+          "ties": [
+            {
+              "h": "Is there somewhere to leave children after school or when they suddenly fall ill?",
+              "v": "There is a target of raising sick-child care facilities from 2 to 3, and a facility in the eastern area is to be studied and promoted. The target for use of after-school clubs goes from 24.1% to 25.0%. Writing why you could not use them (working hours, how hard it is to apply, or cost) shows what adding numbers alone will not solve."
+            },
+            {
+              "h": "Where should housing support for young families go?",
+              "v": "The target for fewer people in their 20s to 40s moving out is a figure for the whole city, with none by district. In the city’s survey, the top reasons for choosing where to move were commuting and public transportation. You can write, from your experience of choosing a home, whether housing support or easier commuting should come first."
+            }
           ]
         }
       }
@@ -313,10 +447,7 @@
               "where": "Capítulo 6: Meta básica III, direção 2"
             }
           ],
-          "view": [
-            "A região leste aparece citada só uma vez, na base de cuidado de crianças doentes, e ainda não há local nem prazo. Onde ela ficará pode virar uma questão em Tokadai e Shinooka, onde vivem muitas famílias com crianças.",
-            "A participação das mulheres nas associações de moradores e nos treinamentos de desastres pode ser lida como algo ligado à vida comunitária no leste, onde os distritos escolares mudam com a fusão das escolas."
-          ]
+          "view": []
         },
         "edu": {
           "facts": [
@@ -337,10 +468,7 @@
               "where": "Texto inteiro"
             }
           ],
-          "view": [
-            "Educação sexual e orientação profissional abrangem todas as escolas da cidade; por isso, um ponto a verificar pode ser se essas metas continuam nas novas escolas que abrem em abril de 2027.",
-            "Quando o número de escolas muda, muda também a base de cada número de “proporção de escolas”; por isso, os números depois da reorganização podem exigir cuidado na leitura."
-          ]
+          "view": []
         },
         "kids": {
           "facts": [
@@ -361,10 +489,7 @@
               "where": "Capítulo 6: Meta básica I, direção 4-②"
             }
           ],
-          "view": [
-            "O apoio à moradia de jovens e a meta de reduzir as saídas podem ser lidos como um caminho que influencia se as famílias com crianças ficam no leste, onde o número de crianças está caindo.",
-            "O efeito no leste depende de em que parte da cidade o apoio for usado; por isso, saber se serão mostrados números por região pode virar uma questão."
-          ]
+          "view": []
         }
       }
     },
@@ -430,10 +555,7 @@
               "where": "Chương 6: Mục tiêu cơ bản III, hướng 2"
             }
           ],
-          "view": [
-            "Khu vực phía đông chỉ được nhắc đến một lần, ở cơ sở chăm sóc trẻ ốm, và chưa ghi địa điểm hay thời gian. Đặt ở đâu có thể trở thành vấn đề ở Tokadai và Shinooka, nơi có nhiều gia đình có con nhỏ.",
-            "Việc phụ nữ tham gia hội tự quản và diễn tập phòng chống thiên tai có thể được hiểu là mục tiêu liên quan đến hoạt động cộng đồng ở phía đông, nơi các khu vực tuyển sinh thay đổi do sáp nhập trường."
-          ]
+          "view": []
         },
         "edu": {
           "facts": [
@@ -454,10 +576,7 @@
               "where": "Toàn văn"
             }
           ],
-          "view": [
-            "Giáo dục giới tính và hướng nghiệp áp dụng cho mọi trường trong thành phố, nên điều cần xác nhận có thể là các mục tiêu này có tiếp tục ở những trường mới mở vào tháng 4 năm 2027 hay không.",
-            "Khi số trường thay đổi thì mẫu số của “tỷ lệ trường thực hiện” cũng đổi, nên có thể cần thận trọng khi đọc các con số sau tái cơ cấu."
-          ]
+          "view": []
         },
         "kids": {
           "facts": [
@@ -478,10 +597,7 @@
               "where": "Chương 6: Mục tiêu cơ bản I, hướng 4-②"
             }
           ],
-          "view": [
-            "Hỗ trợ nhà ở cho thế hệ trẻ và mục tiêu giảm người chuyển đi có thể được hiểu là con đường ảnh hưởng đến việc các gia đình có con có ở lại phía đông, nơi số trẻ em đang giảm, hay không.",
-            "Hiệu quả đối với phía đông thay đổi tùy việc hỗ trợ được dùng ở đâu trong thành phố, nên việc có công bố số liệu theo từng khu vực hay không có thể là một vấn đề."
-          ]
+          "view": []
         }
       }
     },
@@ -547,10 +663,7 @@
               "where": "Kabanata 6: Pangunahing Layunin III, direksyon 2"
             }
           ],
-          "view": [
-            "Isang beses lang binanggit ang silangang distrito, sa base ng pag-aalaga ng maysakit na bata, at wala pang lugar o panahon. Kung saan ito ilalagay ay maaaring maging isyu sa Tokadai at Shinooka, kung saan maraming pamilyang may anak.",
-            "Ang partisipasyon ng kababaihan sa mga samahan ng kapitbahayan at sa disaster drill ng distrito ay mababasa bilang may kaugnayan sa buhay-komunidad sa silangan, kung saan nagbabago ang mga school district dahil sa pagsasanib ng mga paaralan."
-          ]
+          "view": []
         },
         "edu": {
           "facts": [
@@ -571,10 +684,7 @@
               "where": "Buong teksto"
             }
           ],
-          "view": [
-            "Sakop ng sex education at career education ang lahat ng paaralan sa lungsod, kaya maaaring bagay na tingnan kung magpapatuloy ang mga target na ito sa mga bagong paaralang magbubukas sa Abril 2027.",
-            "Kapag nagbago ang bilang ng mga paaralan, nagbabago rin ang batayan ng bawat numero ng “bahagi ng mga paaralan,” kaya maaaring kailangan ng ingat sa pagbasa ng mga numero pagkatapos ng reorganisasyon."
-          ]
+          "view": []
         },
         "kids": {
           "facts": [
@@ -595,10 +705,7 @@
               "where": "Kabanata 6: Pangunahing Layunin I, direksyon 4-②"
             }
           ],
-          "view": [
-            "Ang tulong sa tirahan ng mga kabataan at ang target na bawasan ang paglipat palabas ay mababasa bilang daang nakaaapekto sa kung mananatili ang mga pamilyang may anak sa silangan, kung saan bumababa ang bilang ng mga bata.",
-            "Nakasalalay ang epekto sa silangan sa kung saang bahagi ng lungsod gagamitin ang tulong, kaya maaaring maging isyu kung ipapakita ang mga numero kada lugar."
-          ]
+          "view": []
         }
       }
     },
@@ -664,10 +771,7 @@
               "where": "Capítulo 6: Meta básica III, dirección 2"
             }
           ],
-          "view": [
-            "La zona este aparece una sola vez, en la base de cuidado de niños enfermos, y aún no se indican lugar ni fecha. Dónde se ubique puede ser un tema en Tokadai y Shinooka, donde viven muchas familias con niños.",
-            "La participación de las mujeres en las juntas vecinales y en los simulacros de desastre puede leerse como parte de la vida comunitaria del este, donde los distritos escolares cambian con la fusión de escuelas."
-          ]
+          "view": []
         },
         "edu": {
           "facts": [
@@ -688,10 +792,7 @@
               "where": "Texto completo"
             }
           ],
-          "view": [
-            "La educación sexual y la orientación profesional abarcan todas las escuelas de la ciudad; por eso, un punto por verificar puede ser si estas metas continúan en las nuevas escuelas que abren en abril de 2027.",
-            "Cuando cambia el número de escuelas, cambia también la base de cada cifra de “proporción de escuelas”; por eso, las cifras posteriores a la reorganización pueden requerir una lectura cuidadosa."
-          ]
+          "view": []
         },
         "kids": {
           "facts": [
@@ -712,10 +813,7 @@
               "where": "Capítulo 6: Meta básica I, dirección 4-②"
             }
           ],
-          "view": [
-            "El apoyo de vivienda a los jóvenes y la meta de reducir las salidas pueden leerse como un camino que influye en si las familias con niños se quedan en el este, donde baja el número de niños.",
-            "El efecto en el este depende de en qué parte de la ciudad se use el apoyo; por eso, saber si se mostrarán cifras por zona puede ser un tema."
-          ]
+          "view": []
         }
       }
     },
@@ -781,10 +879,7 @@
               "where": "第6章 基本目标Ⅲ 措施方向2"
             }
           ],
-          "view": [
-            "东部地区只在病儿保育据点这一处被提到，地点和时间尚未写明。在育儿家庭多的桃花台、篠冈，设在哪里可能成为议题。",
-            "女性参与自治会和地区防灾演练，可以看作与东部的地区活动有关的目标，东部的学区正随学校合并而变化。"
-          ]
+          "view": []
         },
         "edu": {
           "facts": [
@@ -805,10 +900,7 @@
               "where": "正文整体"
             }
           ],
-          "view": [
-            "性教育和职业教育面向市内所有学校，因此在2027年4月开办的新学校里这些目标能否继续落实，可能是需要确认的地方。",
-            "学校数量变化后，“实施学校比例”的分母也会变，因此重组之后的数字需要谨慎解读。"
-          ]
+          "view": []
         },
         "kids": {
           "facts": [
@@ -829,10 +921,7 @@
               "where": "第6章 基本目标Ⅰ 措施方向4-②"
             }
           ],
-          "view": [
-            "对年轻一代的住房支持和减少迁出的目标，可以看作关系到育儿家庭是否继续住在孩子数量在减少的东部的一条途径。",
-            "这些支持用在市内哪些地方，会改变对东部的效果，因此是否公布分地区的数字，可能成为议题。"
-          ]
+          "view": []
         }
       }
     },
@@ -898,10 +987,7 @@
               "where": "Bab 6: Tujuan Dasar III, arah 2"
             }
           ],
-          "view": [
-            "Distrik timur hanya disebut sekali, pada basis perawatan anak sakit, dan lokasi serta waktunya belum ditulis. Di mana basis itu ditempatkan bisa menjadi persoalan di Tokadai dan Shinooka, tempat banyak keluarga dengan anak.",
-            "Partisipasi perempuan dalam rukun warga dan latihan bencana distrik dapat dibaca sebagai target yang berkaitan dengan kegiatan masyarakat di timur, tempat zona sekolah berubah karena penggabungan sekolah."
-          ]
+          "view": []
         },
         "edu": {
           "facts": [
@@ -922,10 +1008,7 @@
               "where": "Seluruh teks"
             }
           ],
-          "view": [
-            "Pendidikan seks dan pendidikan karier mencakup semua sekolah di kota, sehingga hal yang perlu diperiksa bisa jadi apakah target ini berlanjut di sekolah-sekolah baru yang dibuka pada April 2027.",
-            "Bila jumlah sekolah berubah, dasar setiap angka “persentase sekolah” ikut berubah, sehingga angka setelah reorganisasi mungkin perlu dibaca dengan hati-hati."
-          ]
+          "view": []
         },
         "kids": {
           "facts": [
@@ -946,10 +1029,7 @@
               "where": "Bab 6: Tujuan Dasar I, arah 4-②"
             }
           ],
-          "view": [
-            "Dukungan tempat tinggal bagi generasi muda dan target mengurangi pindah keluar dapat dibaca sebagai jalan yang memengaruhi apakah keluarga dengan anak tetap tinggal di timur, tempat jumlah anak menurun.",
-            "Pengaruhnya bagi timur bergantung pada bagian kota mana dukungan itu dipakai, sehingga apakah angka per wilayah akan ditunjukkan bisa menjadi persoalan."
-          ]
+          "view": []
         }
       }
     },
@@ -1015,10 +1095,7 @@
               "where": "제6장 기본목표 Ⅲ 시책 방향 2"
             }
           ],
-          "view": [
-            "동부 지구의 이름이 나오는 곳은 아픈 아이 돌봄 거점 한 군데뿐이며, 장소와 시기는 아직 적혀 있지 않습니다. 육아 세대가 많은 도카다이·시노오카의 어디에 두느냐가 쟁점이 될 수 있습니다.",
-            "자치회와 지구 방재훈련에 대한 여성의 참여는 학교 통합으로 학구가 바뀌는 동부의 지역 활동과도 관련된 목표로 읽을 수 있습니다."
-          ]
+          "view": []
         },
         "edu": {
           "facts": [
@@ -1039,10 +1116,7 @@
               "where": "본문 전체"
             }
           ],
-          "view": [
-            "성교육과 진로교육은 시내 모든 학교가 대상이므로, 2027년 4월에 문을 여는 새 학교에서도 이 목표들이 계속 이어지는지가 확인할 점이 될 수 있습니다.",
-            "학교 수가 바뀌면 「실시 학교 비율」의 분모도 바뀌므로, 재편 뒤의 수치를 읽을 때는 주의가 필요하다고 읽을 수 있습니다."
-          ]
+          "view": []
         },
         "kids": {
           "facts": [
@@ -1063,10 +1137,7 @@
               "where": "제6장 기본목표 Ⅰ 시책 방향 4-②"
             }
           ],
-          "view": [
-            "젊은 세대의 주거 지원과 전출을 줄이는 목표는 아이가 줄고 있는 동부에서도 육아 세대가 계속 사느냐와 관련된 길이라고 읽을 수 있습니다.",
-            "지원이 시내 어디에서 쓰이느냐에 따라 동부에 미치는 효과가 달라지므로, 지역별 수치가 제시되는지가 쟁점이 될 수 있습니다."
-          ]
+          "view": []
         }
       }
     },
@@ -1132,10 +1203,7 @@
               "where": "अध्याय ६: आधारभूत लक्ष्य III, दिशा २"
             }
           ],
-          "view": [
-            "पूर्वी क्षेत्रको नाम बिरामी बालबालिका हेरचाह केन्द्रको एउटै ठाउँमा आएको छ, र ठाउँ वा समय अझै लेखिएको छैन। बालबालिका भएका परिवार धेरै रहेको तोकादाइ र शिनोओकामा यो कहाँ राखिन्छ भन्ने कुरा बहसको विषय हुन सक्छ।",
-            "टोल समिति र टोलको विपद् अभ्यासमा महिलाको सहभागिता, विद्यालय एकीकरणले विद्यालय क्षेत्र बदलिने पूर्वका सामुदायिक गतिविधिसँग पनि सम्बन्धित लक्ष्यका रूपमा पढ्न सकिन्छ।"
-          ]
+          "view": []
         },
         "edu": {
           "facts": [
@@ -1156,10 +1224,7 @@
               "where": "सम्पूर्ण पाठ"
             }
           ],
-          "view": [
-            "यौन शिक्षा र करिअर शिक्षा सहरका सबै विद्यालयमा लागू हुने भएकाले २०२७ को अप्रिलमा खुल्ने नयाँ विद्यालयमा पनि यी लक्ष्य जारी रहन्छन् कि रहँदैनन् भन्ने जाँच्नुपर्ने कुरा हुन सक्छ।",
-            "विद्यालयको सङ्ख्या बदलिँदा “विद्यालय अनुपात” को आधार पनि बदलिन्छ, त्यसैले पुनर्संरचनापछिका सङ्ख्या पढ्दा होसियार हुनुपर्ने हुन सक्छ।"
-          ]
+          "view": []
         },
         "kids": {
           "facts": [
@@ -1180,10 +1245,7 @@
               "where": "अध्याय ६: आधारभूत लक्ष्य I, दिशा ४-②"
             }
           ],
-          "view": [
-            "युवा पुस्ताको आवास सहयोग र बाहिरिने सङ्ख्या घटाउने लक्ष्यलाई, बालबालिका घट्दै गएको पूर्वमा बालबालिका भएका परिवार बसिरहन्छन् कि रहँदैनन् भन्ने कुरासँग जोडिएको बाटोका रूपमा पढ्न सकिन्छ।",
-            "सहयोग सहरको कुन ठाउँमा प्रयोग हुन्छ भन्नेमा पूर्वमा पर्ने असर फरक पर्छ, त्यसैले क्षेत्रअनुसारका सङ्ख्या देखाइन्छ कि भन्ने कुरा बहसको विषय हुन सक्छ।"
-          ]
+          "view": []
         }
       }
     },
@@ -1249,10 +1311,7 @@
               "where": "6. Bölüm: Temel Hedef III, yön 2"
             }
           ],
-          "view": [
-            "Doğu bölgesi yalnızca bir yerde, hasta çocuk bakımı merkezi için anılıyor ve yer ile zaman henüz yazılmamış. Merkezin nereye kurulacağı, çocuklu ailelerin çok olduğu Tokadai ve Shinooka’da bir tartışma konusu olabilir.",
-            "Kadınların mahalle derneklerine ve mahalle afet tatbikatlarına katılımı, okul birleşmeleriyle okul bölgelerinin değiştiği doğudaki toplumsal etkinliklerle ilgili bir hedef olarak okunabilir."
-          ]
+          "view": []
         },
         "edu": {
           "facts": [
@@ -1273,10 +1332,7 @@
               "where": "Metnin tamamı"
             }
           ],
-          "view": [
-            "Cinsel eğitim ve kariyer eğitimi şehirdeki bütün okulları kapsıyor; bu yüzden Nisan 2027’de açılacak yeni okullarda da bu hedeflerin sürüp sürmediği kontrol edilecek bir nokta olabilir.",
-            "Okul sayısı değişince her “okul oranı” sayısının tabanı da değişir; bu yüzden yeniden yapılanma sonrasındaki sayıları okurken dikkatli olmak gerekebilir."
-          ]
+          "view": []
         },
         "kids": {
           "facts": [
@@ -1297,10 +1353,7 @@
               "where": "6. Bölüm: Temel Hedef I, yön 4-②"
             }
           ],
-          "view": [
-            "Genç hanelere konut desteği ve dışarı göçü azaltma hedefi, çocuk sayısının azaldığı doğuda çocuklu ailelerin kalıp kalmamasını etkileyen bir yol olarak okunabilir.",
-            "Desteğin şehrin neresinde kullanılacağı doğudaki etkiyi değiştirir; bu yüzden bölgelere göre sayıların gösterilip gösterilmeyeceği bir tartışma konusu olabilir."
-          ]
+          "view": []
         }
       }
     },
@@ -1366,10 +1419,7 @@
               "where": "အခန်း ၆။ အခြေခံရည်မှန်းချက် III၊ ဦးတည်ချက် ၂"
             }
           ],
-          "view": [
-            "အရှေ့ပိုင်းဒေသကို နာမကျန်းကလေးစောင့်ရှောက်ရေး ဌာန၌သာ တစ်နေရာတည်း ဖော်ပြထားပြီး တည်နေရာနှင့် အချိန် မရေးရသေးပါ။ ကလေးရှိသောမိသားစု များသည့် Tokadai နှင့် Shinooka တွင် ၎င်းကို ဘယ်နေရာထားမည်ဆိုသည်မှာ ငြင်းခုံစရာ ဖြစ်နိုင်သည်။",
-            "ရပ်ကွက်အသင်းများနှင့် ရပ်ကွက်ဘေးအန္တရာယ်လေ့ကျင့်ခန်းတွင် အမျိုးသမီးပါဝင်မှုကို ကျောင်းပေါင်းစည်းမှုကြောင့် ကျောင်းစီမံခန့်ခွဲမှုဒေသများ ပြောင်းလဲနေသည့် အရှေ့ပိုင်း၏ ဒေသလှုပ်ရှားမှုနှင့်ပါ ဆက်စပ်သော ပစ်မှတ်အဖြစ် ဖတ်နိုင်သည်။"
-          ]
+          "view": []
         },
         "edu": {
           "facts": [
@@ -1390,10 +1440,7 @@
               "where": "စာသားတစ်ခုလုံး"
             }
           ],
-          "view": [
-            "လိင်ပညာနှင့် အသက်မွေးဝမ်းကျောင်းပညာသည် မြို့တွင်းကျောင်းအားလုံးနှင့် ဆိုင်သောကြောင့် ၂၀၂၇ ဧပြီတွင် ဖွင့်မည့် ကျောင်းသစ်များတွင်ပါ ဤပစ်မှတ်များ ဆက်လက်ရှိမရှိ ကို စစ်ဆေးစရာ ဖြစ်နိုင်သည်။",
-            "ကျောင်းအရေအတွက် ပြောင်းလျှင် “ကျောင်းအချိုး” ကိန်းဂဏန်းတစ်ခုစီ၏ အခြေခံလည်း ပြောင်းသည်၊ ထို့ကြောင့် ပြန်လည်ဖွဲ့စည်းပြီးနောက် ကိန်းဂဏန်းများကို ဖတ်ရာတွင် သတိထားရန် လိုနိုင်သည်။"
-          ]
+          "view": []
         },
         "kids": {
           "facts": [
@@ -1414,10 +1461,7 @@
               "where": "အခန်း ၆။ အခြေခံရည်မှန်းချက် I၊ ဦးတည်ချက် ၄-②"
             }
           ],
-          "view": [
-            "လူငယ်မျိုးဆက်အတွက် အိမ်ရာအထောက်အပံ့နှင့် ပြောင်းထွက်မှု လျှော့ချရန် ပစ်မှတ်ကို ကလေးအရေအတွက် လျော့နည်းလာသော အရှေ့ပိုင်းတွင် ကလေးရှိသောမိသားစုများ ဆက်နေမည်လားဆိုသည်နှင့် ဆက်စပ်သော လမ်းကြောင်းအဖြစ် ဖတ်နိုင်သည်။",
-            "ထောက်ပံ့မှုကို မြို့၏ ဘယ်နေရာတွင် သုံးသည်ဆိုသည့်အပေါ်မူတည်၍ အရှေ့ပိုင်းအပေါ် သက်ရောက်မှု ကွာခြားမည်ဖြစ်ရာ ဒေသအလိုက် ကိန်းဂဏန်း ပြသမည်လားဆိုသည်မှာ ငြင်းခုံစရာ ဖြစ်နိုင်သည်။"
-          ]
+          "view": []
         }
       }
     },
@@ -1483,10 +1527,7 @@
               "where": "باب 6: بنیادی ہدف III، سمت 2"
             }
           ],
-          "view": [
-            "مشرقی ضلع کا نام صرف ایک بار آیا ہے، بیمار بچوں کی نگہداشت کے مرکز کے لیے، اور ابھی کوئی جگہ یا وقت نہیں بتایا گیا۔ یہ کہاں بنے گا، یہ ٹوکادائی اور شینوؤکا میں، جہاں بچوں والے بہت سے خاندان رہتے ہیں، ایک سوال بن سکتا ہے۔",
-            "محلہ ایسوسی ایشنوں اور علاقائی آفاتی مشقوں میں خواتین کی شرکت کو مشرق کی کمیونٹی زندگی سے متعلق سمجھا جا سکتا ہے، جہاں اسکولوں کے انضمام کے ساتھ اسکول کے علاقے بدل رہے ہیں۔"
-          ]
+          "view": []
         },
         "edu": {
           "facts": [
@@ -1507,10 +1548,7 @@
               "where": "پورا متن"
             }
           ],
-          "view": [
-            "جنسی تعلیم اور کیریئر تعلیم شہر کے ہر اسکول پر لاگو ہوتی ہیں، اس لیے ایک بات جانچنے کی یہ ہو سکتی ہے کہ کیا یہ اہداف اپریل 2027 میں کھلنے والے نئے اسکولوں میں بھی جاری رہتے ہیں۔",
-            "جب اسکولوں کی تعداد بدلتی ہے تو ہر “اسکولوں کے تناسب” کے عدد کی بنیاد بھی بدل جاتی ہے، اس لیے تنظیمِ نو کے بعد کے اعداد کو احتیاط سے پڑھنے کی ضرورت پڑ سکتی ہے۔"
-          ]
+          "view": []
         },
         "kids": {
           "facts": [
@@ -1531,10 +1569,7 @@
               "where": "باب 6: بنیادی ہدف I، سمت 4-②"
             }
           ],
-          "view": [
-            "نوجوان گھرانوں کے لیے رہائش کی مدد اور نقل مکانی کے ہدف کو ایسا راستہ سمجھا جا سکتا ہے جو اس بات پر اثر ڈالتا ہے کہ مشرق میں، جہاں بچوں کی تعداد گھٹ رہی ہے، بچوں والے خاندان ٹھہرتے ہیں یا نہیں۔",
-            "اس سے مشرق کو کتنا فائدہ ہوتا ہے، یہ اس پر منحصر ہے کہ شہر کے کس حصے میں مدد استعمال ہوتی ہے، اس لیے علاقے کے لحاظ سے اعداد دکھائے جاتے ہیں یا نہیں، یہ ایک سوال بن سکتا ہے۔"
-          ]
+          "view": []
         }
       }
     },
@@ -1600,10 +1635,7 @@
               "where": "บทที่ 6: เป้าหมายพื้นฐาน III แนวทางที่ 2"
             }
           ],
-          "view": [
-            "เขตตะวันออกถูกระบุชื่อเพียงครั้งเดียว คือเรื่องศูนย์ดูแลเด็กป่วย และยังไม่ระบุที่ตั้งหรือเวลา ที่ตั้งอาจกลายเป็นคำถามในโทกาไดและชิโนโอกะ ซึ่งมีครอบครัวที่มีเด็กอยู่มาก",
-            "การมีส่วนร่วมของผู้หญิงในสมาคมชุมชนและการซ้อมรับมือภัยพิบัติระดับเขตอ่านได้ว่าเกี่ยวข้องกับชีวิตชุมชนในฝั่งตะวันออก ซึ่งเขตโรงเรียนเปลี่ยนไปตามการควบรวมโรงเรียน"
-          ]
+          "view": []
         },
         "edu": {
           "facts": [
@@ -1624,10 +1656,7 @@
               "where": "ตัวบททั้งหมด"
             }
           ],
-          "view": [
-            "เพศศึกษาและการแนะแนวอาชีพครอบคลุมทุกโรงเรียนในเมือง จึงอาจมีประเด็นให้ตรวจสอบว่าเป้าหมายเหล่านี้ดำเนินต่อไปในโรงเรียนใหม่ที่เปิดในเดือนเมษายน 2027 หรือไม่",
-            "เมื่อจำนวนโรงเรียนเปลี่ยน ฐานของตัวเลข “สัดส่วนโรงเรียน” แต่ละตัวก็เปลี่ยนไปด้วย จึงอาจต้องอ่านตัวเลขหลังการปรับโครงสร้างอย่างระมัดระวัง"
-          ]
+          "view": []
         },
         "kids": {
           "facts": [
@@ -1648,10 +1677,7 @@
               "where": "บทที่ 6: เป้าหมายพื้นฐาน I แนวทางที่ 4-②"
             }
           ],
-          "view": [
-            "การสนับสนุนที่อยู่อาศัยสำหรับครัวเรือนหนุ่มสาวและเป้าหมายการย้ายออกอ่านได้ว่าเป็นเส้นทางที่ส่งผลต่อการที่ครอบครัวที่มีเด็กจะอยู่ต่อในฝั่งตะวันออกหรือไม่ ซึ่งจำนวนเด็กกำลังลดลง",
-            "ประโยชน์ที่ฝั่งตะวันออกจะได้รับมากน้อยเพียงใดขึ้นอยู่กับว่าการสนับสนุนถูกใช้ในส่วนใดของเมือง การแสดงตัวเลขแยกตามพื้นที่หรือไม่จึงอาจกลายเป็นคำถาม"
-          ]
+          "view": []
         }
       }
     }
