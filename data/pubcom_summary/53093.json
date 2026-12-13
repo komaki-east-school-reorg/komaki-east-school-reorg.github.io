@@ -4,6 +4,111 @@
   "sources": [
     "data/official_pages/pubcom_cases/53093-kyouikutaikoukyouikusinkoukihonkeikaku.txt"
   ],
+  "ties": {
+    "east": [
+      {
+        "f": [
+          2
+        ],
+        "now": [
+          "phase2"
+        ],
+        "ex": [
+          "kasugai-kondankai"
+        ],
+        "k": "s3"
+      },
+      {
+        "f": [
+          4,
+          5
+        ],
+        "now": [
+          "bus-free"
+        ],
+        "ex": [],
+        "k": "s13"
+      }
+    ],
+    "edu": [
+      {
+        "f": [
+          2
+        ],
+        "now": [
+          "kitai"
+        ],
+        "ex": [
+          "osaka-kensho"
+        ],
+        "k": "plan"
+      },
+      {
+        "f": [
+          1
+        ],
+        "now": [
+          "gakuen"
+        ],
+        "ex": [
+          "seto-nijinooka"
+        ],
+        "k": "s4"
+      },
+      {
+        "f": [
+          4
+        ],
+        "now": [
+          "bukatsu"
+        ],
+        "ex": [
+          "kakegawa-club"
+        ],
+        "k": "s4"
+      }
+    ],
+    "kids": [
+      {
+        "f": [
+          4
+        ],
+        "now": [
+          "shien-center"
+        ],
+        "ex": [
+          "toyohashi-mirai"
+        ],
+        "k": "g2"
+      },
+      {
+        "f": [
+          3
+        ],
+        "now": [
+          "tenshutsu-goal"
+        ],
+        "ex": [
+          "nagareyama"
+        ],
+        "k": "s3"
+      }
+    ]
+  },
+  "pending": [
+    "pt",
+    "vi",
+    "tl",
+    "es",
+    "zh",
+    "id",
+    "ko",
+    "ne",
+    "tr",
+    "my",
+    "ur",
+    "th"
+  ],
   "lang": {
     "ja": {
       "lead": "小牧市の教育の大もとの考え方（教育大綱）と、令和9年度から10年間に進める教育の取り組み（教育振興基本計画）をまとめた案です。",
@@ -73,11 +178,28 @@
               "text": "学校地域コーディネーターは、再編のあとも学校・家庭・地域がつながるよう、学校と調整して人数を決めて派遣するとしています。",
               "where": "第2部 第2章 施策5 具体的な取組",
               "quote": "学校再編後も学校・家庭・地域の連携"
+            },
+            {
+              "text": "再編で遠くから通う児童のためのスクールバスは安全の確保が最優先で、送り迎えのときの安全対策を進める必要があるとしています。",
+              "where": "p.34",
+              "quote": "学校再編に伴う遠距離通学への対応として運行するスクールバスにおいては、児童の安全確保が最優先事項となるため、送迎時における児童の安全対策を進める必要があります。"
+            },
+            {
+              "text": "通学路パトロールボランティアは減る傾向にあり、人材の確保が課題だとしています。",
+              "where": "p.34",
+              "quote": "通学路パトロールボランティアは減少傾向にあり、人材確保が課題です。"
             }
           ],
-          "view": [
-            "桃花台ニュータウンや東部市民センターなど、東部地域そのものの名前は本文に見当たりません。東部では学校の話し合いが地域の話し合いの場にもなってきたため、第2期の協議がいつ、どんな形で開かれるかが論点になりえます。",
-            "学校区が広がると、地域の見守りやコーディネーターの役割も変わると読めます。再編後の地域と学校のつながり方を、地域の側からも考える材料になります。"
+          "view": [],
+          "ties": [
+            {
+              "h": "第2期の話し合いに、いつ、だれが加われるか",
+              "v": "案は改めて住民と協議するとしていますが、子どもの数がどのくらいになったら第2期を考えるのか、協議をいつ始めるのかは書かれていません。会の回数、夜や休日に開くか、中学生や子育て中の人も加われるか、記録を公開するかなど、望む形を具体的に書けます。"
+            },
+            {
+              "h": "遠くなる通学を、だれがどう見守るか",
+              "v": "案は、バスの安全対策と、見守りボランティアの募集の強化をあげています。バスの乗り場をだれが見守るのか、バスの対象にならない子の長い道のりをどうするのかは書かれていません。お子さんが通る道や時間、自分が手伝えることを書くと、場所に合った話になります。"
+            }
           ]
         },
         "edu": {
@@ -101,12 +223,27 @@
               "text": "子どもの数が減ると、子ども同士が関わり合って学ぶ機会や活動の幅がせまくなることを心配しています。",
               "where": "第2部 第2章 施策3 現状・課題",
               "quote": "学ぶ機会や活動の幅が狭まるなど大きな影響を与えることが懸念されます"
+            },
+            {
+              "text": "令和13年度までの国の改革期間を見すえ、中学校の部活動を支える地域の受け皿づくりと指導者の確保を進めるとしています。",
+              "where": "p.21",
+              "quote": "国が示す令和８年度から令和13年度までの改革実行期間を見据え、中学校部活動の地域展開に向けて、地域の受け皿づくりや指導人材の確保"
             }
           ],
-          "view": [
-            "第2期を検討するかどうかは子どもの数の動きを見て決まる書き方なので、篠岡地区の子どもの数がこれからどうなるかが、第2期の検討に直接かかわると読めます。",
-            "再編についての指標は計画を何地区でつくったかの数で、再編後の学びの様子を測るものではありません。再編した学校の教育の質をどう確かめるかが論点になりえます。",
-            "小中一貫教育の検討は「建て替えるとき」と結びつけて書かれているため、篠岡地区で検討される時期は第2期の進め方とも関わると読めます。"
+          "view": [],
+          "ties": [
+            {
+              "h": "再編してよかったかを、何で確かめるか",
+              "v": "再編についての指標は「計画をつくった地区の数」です。ほかの指標も、令和7年度の値と、増やすか減らすかの矢印で示され、いくつにするかの数字はありません。友だち関係、授業のわかりやすさ、通学の負担など、前と後で比べてほしいことをあげられます。"
+            },
+            {
+              "h": "小学校と中学校の9年間を、どうつなげるか",
+              "v": "案が小中一貫教育の導入を検討するとしているのは、建物を建て替えるときです。それより前に、第1期の4校でどこまで進めるのかを確かめられます。先生の行き来、いっしょの行事、学習の進め方など、期待することと心配なことを分けて書くと伝わりやすくなります。"
+            },
+            {
+              "h": "中学校の部活動を、これからだれが支えるか",
+              "v": "案は受け皿と指導者の確保をあげていますが、どの種目を残すのか、送り迎えや費用をどうするのかは書かれていません。東部では、再編と部活動の切りかえの時期が重なります。続けたい種目と、家で出せる時間や費用の目安を書くと、検討の材料になります。"
+            }
           ]
         },
         "kids": {
@@ -130,11 +267,23 @@
               "text": "子どもの数の減少に合わせて、学校施設の総量を適正にする必要があるとしています。",
               "where": "第2部 第2章 施策3・施策12 現状・課題",
               "quote": "施設の総量の適正化を図る必要があります"
+            },
+            {
+              "text": "日本語の指導が必要な児童生徒の数は、市全体の児童生徒が減る中でも、多いまま続く傾向だとしています。",
+              "where": "p.26",
+              "quote": "本市の小中学校に通う、日本語指導が必要な児童生徒数は、市全体の児童生徒が減少する中にあっても、高止まり傾向となっています。"
             }
           ],
-          "view": [
-            "この案は子どもの数が減ることを前提に学校の数を合わせる書き方で、子どもや子育て世代を増やすための目標は本文に見当たりません。",
-            "給食費の無償化など子育ての負担を軽くする取り組みは、子育て世代が住む場所を選ぶときの材料の一つになりうると読めます。東部の学校や地域の良さをどう伝えるかと合わせて考える余地があります。"
+          "view": [],
+          "ties": [
+            {
+              "h": "日本語をこれから学ぶ子が、安心して通えるか",
+              "v": "案は、日本語初期教室や語学の相談を「総合教育支援センター」に置くことも検討するとしています。そのセンターは、別の計画の案では篠岡地区の空く校舎に計画されています。市のあちこちから通えるか、学校の中でも学べるかなど、通う子の側から見て必要なことを書けます。"
+            },
+            {
+              "h": "学校をまとめる計画と、子どもを増やす取組はつながっているか",
+              "v": "この案は、子どもの数が減ることに合わせて学校の数や広さを決める書き方です。子どもや子育て世帯を増やす目標は、別の計画にあります。2つをどうつなげるか、東部の学校のどんな良さを伝えれば住む人が増えると思うかを、自分の経験から書けます。"
+            }
           ]
         }
       }
@@ -203,11 +352,26 @@
             {
               "text": "School–community coordinators will continue to be sent, in numbers set with the schools, so that schools, families and the community stay connected after reorganization.",
               "where": "Part 2, Ch. 2, Measure 5, specific actions"
+            },
+            {
+              "text": "On p. 34, the draft says safety is the top priority for school buses for children who must travel farther after reorganization, and that safety measures for pick-up and drop-off are needed.",
+              "where": "p.34"
+            },
+            {
+              "text": "On p. 34, the draft says the number of school route patrol volunteers is falling, and that finding people is an issue.",
+              "where": "p.34"
             }
           ],
-          "view": [
-            "The names of the eastern area itself, such as Tokadai New Town or the East Community Center, do not appear in the text. Since school talks in the east have also served as a place for community discussion, when and how phase 2 talks are held could become a point of discussion.",
-            "As school districts grow, the roles of community watch volunteers and coordinators may also change. This can be material for thinking, from the community side, about how schools and the community stay connected after reorganization."
+          "view": [],
+          "ties": [
+            {
+              "h": "When, and by whom, can Phase 2 be discussed?",
+              "v": "The draft says residents will be consulted again, but not how few children would lead the city to consider Phase 2, or when talks would begin. You can describe what you want: how many meetings, whether they are held in the evening or on days off, whether junior high students and parents of small children can join, and whether records are made public."
+            },
+            {
+              "h": "Who will watch over longer trips to school, and how?",
+              "v": "The draft lists bus safety measures and stronger recruitment of patrol volunteers. It does not say who will watch over the bus stops, or what will be done for children with a long way to go who cannot use the bus. Writing about the roads and times your child uses, and what you could help with, makes the comment fit the place."
+            }
           ]
         },
         "edu": {
@@ -227,12 +391,26 @@
             {
               "text": "It is concerned that fewer children will narrow the chances for children to learn from each other and the range of activities.",
               "where": "Part 2, Ch. 2, Measure 3, current situation"
+            },
+            {
+              "text": "On p. 21, the draft says that, with the national reform period through fiscal 2031 in view, the city will build up local groups and find coaches to support junior high school club activities.",
+              "where": "p.21"
             }
           ],
-          "view": [
-            "Because whether phase 2 is considered depends on trends in the number of children, how the number of children in Shinooka changes can be read as directly tied to phase 2.",
-            "The reorganization indicator counts how many districts have plans, not how learning goes after reorganization. How to check the quality of education at reorganized schools could become a point of discussion.",
-            "Since combined elementary–junior high education is linked to rebuilding, when it is considered in Shinooka can be read as related to how phase 2 proceeds."
+          "view": [],
+          "ties": [
+            {
+              "h": "How will we know whether the reorganization was a good thing?",
+              "v": "The indicator for the reorganization is “the number of districts with a plan.” Other indicators too show only the fiscal 2025 value and an arrow for up or down, with no target figure. You can name what should be compared before and after: friendships, how well lessons are understood, the burden of getting to school, and so on."
+            },
+            {
+              "h": "How should the 9 years of elementary and junior high school be connected?",
+              "v": "The draft says introducing combined education will be studied when buildings are rebuilt. You can ask how far it will go before that, at the 4 schools of Phase 1. Separating what you hope for from what worries you (teachers moving between schools, shared events, ways of learning) makes your comment easier to follow."
+            },
+            {
+              "h": "Who will support junior high school clubs from now on?",
+              "v": "The draft mentions community clubs and instructors, but not which activities will be kept or how rides and costs will be handled. In the eastern area, the reorganization and the change in clubs come at the same time. Writing which activities your child wants to continue, and the time and money your family can manage, gives the city something to work with."
+            }
           ]
         },
         "kids": {
@@ -252,11 +430,22 @@
             {
               "text": "It says the total amount of school facilities needs to be right-sized in line with the decline in children.",
               "where": "Part 2, Ch. 2, Measures 3 and 12, current situation"
+            },
+            {
+              "text": "On p. 26, the draft says the number of students who need Japanese instruction tends to stay high even as the total number of students in the city falls.",
+              "where": "p.26"
             }
           ],
-          "view": [
-            "This draft assumes fewer children and adjusts the number of schools to match; no goal for increasing children or child-raising households appears in the text.",
-            "Measures that ease the cost of raising children, such as free school lunches, can be read as one factor when child-raising households choose where to live. There is room to consider this together with how to convey the strengths of schools and communities in the east."
+          "view": [],
+          "ties": [
+            {
+              "h": "Can children who are just starting to learn Japanese attend with peace of mind?",
+              "v": "The draft says placing beginner Japanese classes and language counseling in the “comprehensive education support center” will also be studied. In another plan’s draft, that center is planned in an unused school building in Shinooka. You can write what is needed from the child’s point of view: whether it can be reached from all over the city, or whether classes can also be held inside schools."
+            },
+            {
+              "h": "Are the plan to combine schools and efforts to have more children linked?",
+              "v": "This draft sets the number and size of schools to match a falling number of children. Targets for having more children and families are in a different plan. You can write from your own experience how the two should be linked, and which strengths of schools in the eastern area would bring more people to live here."
+            }
           ]
         }
       }
@@ -325,12 +514,17 @@
             {
               "text": "Os coordenadores escola–comunidade continuarão sendo enviados, em número definido com as escolas, para que escolas, famílias e comunidade sigam conectadas após a reorganização.",
               "where": "Parte 2, Cap. 2, Medida 5, ações concretas"
+            },
+            {
+              "text": "Na p. 34 do rascunho, consta que, para as crianças que vão ter de percorrer um trajeto maior depois da reorganização, a segurança é a prioridade máxima no ônibus escolar, e que são necessárias medidas de segurança no embarque e desembarque.",
+              "where": "p.34"
+            },
+            {
+              "text": "Na p. 34 do rascunho, consta que o número de voluntários que fazem a patrulha dos trajetos escolares está diminuindo e que encontrar pessoas é um desafio.",
+              "where": "p.34"
             }
           ],
-          "view": [
-            "Os nomes da própria região leste, como o Tokadai New Town ou o Centro Comunitário do Leste, não aparecem no texto. Como as conversas sobre as escolas no leste também serviram de espaço de diálogo da comunidade, quando e de que forma as conversas da segunda fase serão realizadas pode virar um ponto de debate.",
-            "Com a ampliação dos distritos escolares, o papel da vigilância comunitária e dos coordenadores também pode mudar. Isso pode ser material para pensar, do lado da comunidade, como escolas e comunidade ficarão conectadas após a reorganização."
-          ]
+          "view": []
         },
         "edu": {
           "facts": [
@@ -349,13 +543,13 @@
             {
               "text": "Há preocupação de que menos crianças reduzam as oportunidades de aprender umas com as outras e a variedade das atividades.",
               "where": "Parte 2, Cap. 2, Medida 3, situação atual"
+            },
+            {
+              "text": "Na p. 21 do rascunho, consta que, com vistas ao período de reforma nacional até o ano fiscal de 2031, a cidade vai preparar grupos locais e buscar instrutores para apoiar as atividades de clube das escolas secundárias.",
+              "where": "p.21"
             }
           ],
-          "view": [
-            "Como o estudo da segunda fase depende da evolução do número de crianças, o que acontecer com esse número em Shinooka pode ser lido como ligado diretamente à segunda fase.",
-            "O indicador de reorganização conta em quantos distritos há planos, e não como é o aprendizado depois da reorganização. Como verificar a qualidade da educação nas escolas reorganizadas pode virar um ponto de debate.",
-            "Como o ensino integrado fundamental–médio está ligado à reconstrução, o momento em que será estudado em Shinooka pode ser lido como relacionado ao andamento da segunda fase."
-          ]
+          "view": []
         },
         "kids": {
           "facts": [
@@ -374,12 +568,13 @@
             {
               "text": "Diz que é preciso ajustar o total das instalações escolares à queda no número de crianças.",
               "where": "Parte 2, Cap. 2, Medidas 3 e 12, situação atual"
+            },
+            {
+              "text": "Na p. 26 do rascunho, consta que o número de alunos que precisam de aulas de japonês tende a continuar alto, mesmo com a queda do total de alunos da cidade.",
+              "where": "p.26"
             }
           ],
-          "view": [
-            "Este rascunho parte da ideia de que haverá menos crianças e ajusta o número de escolas a isso; não aparece no texto nenhuma meta para aumentar as crianças ou as famílias com filhos.",
-            "Medidas que reduzem o custo de criar filhos, como a merenda gratuita, podem ser lidas como um fator na escolha de onde morar das famílias com filhos. Há espaço para pensar nisso junto com a forma de transmitir as qualidades das escolas e da comunidade do leste."
-          ]
+          "view": []
         }
       }
     },
@@ -447,12 +642,17 @@
             {
               "text": "Điều phối viên trường học – địa phương sẽ tiếp tục được cử đến, với số lượng định ra cùng nhà trường, để nhà trường, gia đình và cộng đồng vẫn gắn kết sau tái cơ cấu.",
               "where": "Phần 2, Chương 2, Biện pháp 5, hành động cụ thể"
+            },
+            {
+              "text": "Ở tr. 34 của dự thảo có nêu rằng với trẻ phải đi xa hơn sau tái cơ cấu, an toàn là ưu tiên hàng đầu của xe buýt trường học, và cần các biện pháp an toàn khi đưa đón.",
+              "where": "p.34"
+            },
+            {
+              "text": "Ở tr. 34 của dự thảo có nêu rằng số tình nguyện viên tuần tra đường đến trường đang giảm và việc tìm người là một vấn đề.",
+              "where": "p.34"
             }
           ],
-          "view": [
-            "Tên của khu vực phía đông, như Khu đô thị mới Tokadai hay Trung tâm Cộng đồng phía Đông, không xuất hiện trong văn bản. Vì các cuộc bàn về trường học ở phía đông cũng là nơi cộng đồng thảo luận, việc khi nào và theo hình thức nào các cuộc trao đổi giai đoạn 2 được tổ chức có thể trở thành một điểm bàn luận.",
-            "Khi khu vực trường học rộng ra, vai trò của việc trông giữ trẻ trong cộng đồng và của điều phối viên cũng có thể thay đổi. Đây có thể là chất liệu để suy nghĩ, từ phía cộng đồng, về cách trường học và cộng đồng gắn kết sau tái cơ cấu."
-          ]
+          "view": []
         },
         "edu": {
           "facts": [
@@ -471,13 +671,13 @@
             {
               "text": "Văn bản lo ngại rằng khi trẻ ít đi, cơ hội trẻ học hỏi lẫn nhau và phạm vi hoạt động sẽ bị thu hẹp.",
               "where": "Phần 2, Chương 2, Biện pháp 3, hiện trạng"
+            },
+            {
+              "text": "Ở tr. 21 của dự thảo có nêu rằng, hướng tới thời kỳ cải cách của quốc gia đến năm tài khóa 2031, thành phố sẽ tạo các nhóm địa phương và tìm người hướng dẫn để hỗ trợ hoạt động câu lạc bộ ở trường trung học cơ sở.",
+              "where": "p.21"
             }
           ],
-          "view": [
-            "Vì việc có xem xét giai đoạn 2 hay không phụ thuộc vào diễn biến số trẻ, nên số trẻ ở Shinooka thay đổi thế nào có thể được hiểu là liên quan trực tiếp đến giai đoạn 2.",
-            "Chỉ tiêu về tái cơ cấu đếm số khu vực đã lập kế hoạch, chứ không đo việc học sau tái cơ cấu. Cách kiểm tra chất lượng giáo dục ở các trường đã tái cơ cấu có thể trở thành một điểm bàn luận.",
-            "Vì giáo dục liên thông tiểu học – trung học cơ sở được gắn với việc xây lại trường, thời điểm xem xét ở Shinooka có thể được hiểu là liên quan đến cách tiến hành giai đoạn 2."
-          ]
+          "view": []
         },
         "kids": {
           "facts": [
@@ -496,12 +696,13 @@
             {
               "text": "Văn bản nêu rằng cần điều chỉnh tổng quy mô cơ sở vật chất trường học cho phù hợp với số trẻ giảm.",
               "where": "Phần 2, Chương 2, Biện pháp 3 và 12, hiện trạng"
+            },
+            {
+              "text": "Ở tr. 26 của dự thảo có nêu rằng số học sinh cần được dạy tiếng Nhật có xu hướng vẫn ở mức cao, dù tổng số học sinh trong thành phố đang giảm.",
+              "where": "p.26"
             }
           ],
-          "view": [
-            "Dự thảo này lấy việc số trẻ giảm làm tiền đề và điều chỉnh số trường cho phù hợp; trong văn bản không thấy mục tiêu làm tăng số trẻ hay số hộ nuôi con nhỏ.",
-            "Các biện pháp giảm gánh nặng nuôi con như miễn phí bữa ăn học đường có thể được hiểu là một yếu tố khi các hộ nuôi con chọn nơi sống. Có chỗ để cân nhắc cùng với cách truyền tải điểm tốt của trường học và cộng đồng phía đông."
-          ]
+          "view": []
         }
       }
     },
@@ -569,12 +770,17 @@
             {
               "text": "Patuloy na ipapadala ang mga school–community coordinator, sa bilang na itatakda kasama ang mga paaralan, upang manatiling magkaugnay ang mga paaralan, pamilya at komunidad pagkatapos ng reorganization.",
               "where": "Bahagi 2, Kab. 2, Hakbang 5, tiyak na gagawin"
+            },
+            {
+              "text": "Sa p. 34 ng draft, nakasaad na ang kaligtasan ang pinakamataas na prayoridad sa school bus para sa mga batang kailangang bumiyahe nang mas malayo pagkatapos ng reorganisasyon, at kailangan ng mga hakbang sa kaligtasan sa paghatid at pagsundo.",
+              "where": "p.34"
+            },
+            {
+              "text": "Sa p. 34 ng draft, nakasaad na bumababa ang bilang ng mga boluntaryong nagpapatrolya sa daan papunta sa paaralan, at isang isyu ang paghahanap ng mga tao.",
+              "where": "p.34"
             }
           ],
-          "view": [
-            "Hindi lumilitaw sa teksto ang mga pangalan ng silangang lugar mismo, tulad ng Tokadai New Town o ang East Community Center. Dahil naging lugar din ng pag-uusap ng komunidad ang mga usapan tungkol sa paaralan sa silangan, maaaring maging usapin kung kailan at paano gaganapin ang mga usapan sa ikalawang yugto.",
-            "Habang lumalawak ang mga school district, maaari ring magbago ang papel ng pagbabantay ng komunidad at ng mga coordinator. Maaari itong maging batayan sa pag-iisip, mula sa panig ng komunidad, kung paano mananatiling magkaugnay ang mga paaralan at komunidad pagkatapos ng reorganization."
-          ]
+          "view": []
         },
         "edu": {
           "facts": [
@@ -593,13 +799,13 @@
             {
               "text": "Nag-aalala ito na kapag kaunti na ang mga bata, liliit ang pagkakataong matuto sila sa isa't isa at ang saklaw ng mga gawain.",
               "where": "Bahagi 2, Kab. 2, Hakbang 3, kasalukuyang kalagayan"
+            },
+            {
+              "text": "Sa p. 21 ng draft, nakasaad na, habang nakatingin sa panahon ng pambansang reporma hanggang fiscal year 2031, bubuo ang lungsod ng mga lokal na grupo at maghahanap ng mga coach para suportahan ang mga club activity sa junior high school.",
+              "where": "p.21"
             }
           ],
-          "view": [
-            "Dahil nakadepende sa takbo ng bilang ng mga bata kung pag-aaralan ang ikalawang yugto, mababasa na direktang konektado sa ikalawang yugto ang pagbabago ng bilang ng mga bata sa Shinooka.",
-            "Binibilang ng indikasyon sa reorganization kung ilang distrito ang may plano, hindi kung paano ang pag-aaral pagkatapos ng reorganization. Maaaring maging usapin kung paano susuriin ang kalidad ng edukasyon sa mga paaralang na-reorganize.",
-            "Dahil nakaugnay sa muling pagtatayo ang pinagsamang edukasyon ng elementarya at junior high, mababasa na may kaugnayan sa takbo ng ikalawang yugto ang panahon kung kailan ito pag-aaralan sa Shinooka."
-          ]
+          "view": []
         },
         "kids": {
           "facts": [
@@ -618,12 +824,13 @@
             {
               "text": "Sinasabi nitong kailangang iangkop ang kabuuang dami ng pasilidad ng paaralan sa pagbaba ng bilang ng mga bata.",
               "where": "Bahagi 2, Kab. 2, Mga Hakbang 3 at 12, kasalukuyang kalagayan"
+            },
+            {
+              "text": "Sa p. 26 ng draft, nakasaad na malamang na manatiling marami ang mga estudyanteng nangangailangan ng pagtuturo ng Japanese, kahit bumababa ang kabuuang bilang ng mga estudyante sa lungsod.",
+              "where": "p.26"
             }
           ],
-          "view": [
-            "Ipinapalagay ng draft na ito na bababa ang bilang ng mga bata at iniaangkop ang bilang ng mga paaralan dito; walang lumilitaw sa teksto na layuning dagdagan ang mga bata o ang mga pamilyang nagpapalaki ng anak.",
-            "Ang mga hakbang na nagpapagaan ng gastos sa pagpapalaki ng anak, tulad ng libreng school lunch, ay mababasa bilang isa sa mga salik kapag pumipili ng titirhan ang mga pamilyang may anak. May puwang itong pag-isipan kasama ng kung paano maipapakilala ang kabutihan ng mga paaralan at komunidad sa silangan."
-          ]
+          "view": []
         }
       }
     },
@@ -691,12 +898,17 @@
             {
               "text": "Los coordinadores escuela–comunidad seguirán siendo enviados, en un número que se fijará con las escuelas, para que escuelas, familias y comunidad sigan conectadas tras la reorganización.",
               "where": "Parte 2, Cap. 2, Medida 5, acciones concretas"
+            },
+            {
+              "text": "En la p. 34 del borrador se indica que, para los niños que tendrán que viajar más lejos tras la reorganización, la seguridad es la prioridad máxima en el bus escolar, y que hacen falta medidas de seguridad al subir y bajar.",
+              "where": "p.34"
+            },
+            {
+              "text": "En la p. 34 del borrador se indica que el número de voluntarios que patrullan los caminos escolares está disminuyendo y que conseguir personas es un problema.",
+              "where": "p.34"
             }
           ],
-          "view": [
-            "Los nombres de la propia zona este, como Tokadai New Town o el Centro Comunitario del Este, no aparecen en el texto. Como las conversaciones sobre las escuelas en el este también han servido de espacio de diálogo comunitario, cuándo y de qué forma se realicen las conversaciones de la segunda fase podría ser un punto de discusión.",
-            "A medida que los distritos escolares se amplíen, también podrían cambiar los papeles de la vigilancia comunitaria y de los coordinadores. Esto puede servir para pensar, desde la comunidad, cómo se mantendrá la conexión entre escuelas y comunidad tras la reorganización."
-          ]
+          "view": []
         },
         "edu": {
           "facts": [
@@ -715,13 +927,13 @@
             {
               "text": "Le preocupa que, con menos niños, se reduzcan las oportunidades de aprender unos de otros y la variedad de actividades.",
               "where": "Parte 2, Cap. 2, Medida 3, situación actual"
+            },
+            {
+              "text": "En la p. 21 del borrador se indica que, con la vista puesta en el período de reforma nacional hasta el año fiscal 2031, la ciudad creará grupos locales y buscará entrenadores para apoyar las actividades de club de las escuelas secundarias.",
+              "where": "p.21"
             }
           ],
-          "view": [
-            "Como que se estudie o no la segunda fase depende de la evolución del número de niños, cómo cambie ese número en Shinooka puede leerse como directamente ligado a la segunda fase.",
-            "El indicador de reorganización cuenta en cuántos distritos hay planes, no cómo es el aprendizaje después de la reorganización. Cómo comprobar la calidad de la educación en las escuelas reorganizadas podría ser un punto de discusión.",
-            "Como la educación integrada primaria–secundaria se vincula a la reconstrucción, el momento en que se estudie en Shinooka puede leerse como relacionado con el avance de la segunda fase."
-          ]
+          "view": []
         },
         "kids": {
           "facts": [
@@ -740,12 +952,13 @@
             {
               "text": "Dice que hay que ajustar el total de instalaciones escolares a la disminución de niños.",
               "where": "Parte 2, Cap. 2, Medidas 3 y 12, situación actual"
+            },
+            {
+              "text": "En la p. 26 del borrador se indica que el número de estudiantes que necesitan clases de japonés tiende a seguir alto, aunque disminuya el total de estudiantes de la ciudad.",
+              "where": "p.26"
             }
           ],
-          "view": [
-            "Este borrador parte de que habrá menos niños y ajusta el número de escuelas a ello; en el texto no aparece ninguna meta para aumentar los niños o los hogares con hijos.",
-            "Las medidas que alivian el costo de criar hijos, como el almuerzo escolar gratuito, pueden leerse como un factor cuando los hogares con hijos eligen dónde vivir. Hay espacio para pensarlo junto con cómo transmitir las virtudes de las escuelas y de la comunidad del este."
-          ]
+          "view": []
         }
       }
     },
@@ -813,12 +1026,17 @@
             {
               "text": "学校地区协调员将与学校协商确定人数后派遣，使学校、家庭和地区在重组之后仍保持联系。",
               "where": "第2部分 第2章 措施5 具体举措"
+            },
+            {
+              "text": "草案第34页写到，为因重组而要从较远处上学的儿童配备的校车，把确保安全放在第一位，需要推进接送时的安全对策。",
+              "where": "p.34"
+            },
+            {
+              "text": "草案第34页写到，护学志愿者（上学路巡逻）有减少的趋势，确保人员是个课题。",
+              "where": "p.34"
             }
           ],
-          "view": [
-            "文中没有出现桃花台新城、东部市民中心等东部地区本身的名称。由于东部的学校商议也一直是地区商议的场合，第2期的商议何时、以何种形式召开，可能成为一个议题。",
-            "学区扩大后，地区守护和协调员的作用也可能随之改变。这可以成为从地区一方思考重组后地区与学校如何保持联系的材料。"
-          ]
+          "view": []
         },
         "edu": {
           "facts": [
@@ -837,13 +1055,13 @@
             {
               "text": "文中担心，儿童人数减少会使孩子们相互交流学习的机会和活动的范围变窄。",
               "where": "第2部分 第2章 措施3 现状"
+            },
+            {
+              "text": "草案第21页写到，着眼于到2031年度为止的国家改革期，推进建立由地区支持初中社团活动的承接机制，并确保指导者。",
+              "where": "p.21"
             }
           ],
-          "view": [
-            "是否研究第2期取决于儿童人数的变化，因此篠冈地区今后儿童人数如何变化，可以理解为与第2期的研究直接相关。",
-            "关于重组的指标是制定了几个地区规划的数量，并不衡量重组后的学习情况。如何确认重组后学校的教育质量，可能成为一个议题。",
-            "小初一贯教育的研究与“重建时”联系在一起，因此在篠冈地区研究的时间点可以理解为也与第2期的推进方式有关。"
-          ]
+          "view": []
         },
         "kids": {
           "facts": [
@@ -862,12 +1080,13 @@
             {
               "text": "文中写到，需要根据儿童人数的减少使学校设施的总量保持适当。",
               "where": "第2部分 第2章 措施3・措施12 现状"
+            },
+            {
+              "text": "草案第26页显示，需要日语指导的学生人数，即使在全市学生减少的情况下，仍呈持续较多的趋势。",
+              "where": "p.26"
             }
           ],
-          "view": [
-            "本草案以儿童人数减少为前提来调整学校数量，文中没有看到增加儿童或育儿家庭的目标。",
-            "午餐费免费等减轻养育负担的举措，可以理解为育儿家庭选择居住地时的考虑因素之一。可以结合如何传达东部学校和地区的优点一并思考。"
-          ]
+          "view": []
         }
       }
     },
@@ -935,12 +1154,17 @@
             {
               "text": "Koordinator sekolah–masyarakat akan terus dikirim, dengan jumlah yang ditetapkan bersama sekolah, agar sekolah, keluarga, dan masyarakat tetap terhubung setelah penataan.",
               "where": "Bagian 2, Bab 2, Langkah 5, tindakan konkret"
+            },
+            {
+              "text": "Pada hlm. 34 rancangan disebutkan bahwa bagi anak yang harus menempuh jarak lebih jauh setelah reorganisasi, keselamatan adalah prioritas utama bus sekolah, dan langkah keselamatan saat antar-jemput diperlukan.",
+              "where": "p.34"
+            },
+            {
+              "text": "Pada hlm. 34 rancangan disebutkan bahwa jumlah relawan patroli jalan ke sekolah cenderung menurun dan mencari orang menjadi masalah.",
+              "where": "p.34"
             }
           ],
-          "view": [
-            "Nama kawasan timur itu sendiri, seperti Tokadai New Town atau East Community Center, tidak muncul dalam teks. Karena pembicaraan sekolah di timur juga menjadi wadah diskusi masyarakat, kapan dan dalam bentuk apa pembicaraan tahap 2 diadakan dapat menjadi bahan diskusi.",
-            "Seiring melebarnya wilayah sekolah, peran pengawasan masyarakat dan koordinator juga mungkin berubah. Ini dapat menjadi bahan berpikir, dari sisi masyarakat, tentang bagaimana sekolah dan masyarakat tetap terhubung setelah penataan."
-          ]
+          "view": []
         },
         "edu": {
           "facts": [
@@ -959,13 +1183,13 @@
             {
               "text": "Dikhawatirkan bahwa jika anak berkurang, kesempatan anak belajar satu sama lain dan ragam kegiatan akan menyempit.",
               "where": "Bagian 2, Bab 2, Langkah 3, kondisi saat ini"
+            },
+            {
+              "text": "Pada hlm. 21 rancangan disebutkan bahwa, dengan memandang masa reformasi nasional hingga tahun fiskal 2031, kota akan menyiapkan kelompok setempat dan mencari pelatih untuk mendukung kegiatan klub SMP.",
+              "where": "p.21"
             }
           ],
-          "view": [
-            "Karena dikajinya tahap 2 bergantung pada perkembangan jumlah anak, perubahan jumlah anak di Shinooka dapat dibaca berkaitan langsung dengan tahap 2.",
-            "Indikator penataan ulang menghitung berapa wilayah yang sudah memiliki rencana, bukan bagaimana pembelajaran setelah penataan. Cara memastikan mutu pendidikan di sekolah yang telah ditata dapat menjadi bahan diskusi.",
-            "Karena pendidikan terpadu SD–SMP dikaitkan dengan pembangunan ulang, waktu pengkajiannya di Shinooka dapat dibaca berkaitan dengan cara tahap 2 dijalankan."
-          ]
+          "view": []
         },
         "kids": {
           "facts": [
@@ -984,12 +1208,13 @@
             {
               "text": "Dikatakan bahwa jumlah total fasilitas sekolah perlu disesuaikan dengan penurunan jumlah anak.",
               "where": "Bagian 2, Bab 2, Langkah 3 dan 12, kondisi saat ini"
+            },
+            {
+              "text": "Pada hlm. 26 rancangan disebutkan bahwa jumlah siswa yang memerlukan pengajaran bahasa Jepang cenderung tetap banyak, meskipun jumlah seluruh siswa di kota menurun.",
+              "where": "p.26"
             }
           ],
-          "view": [
-            "Rancangan ini berangkat dari anggapan bahwa anak akan berkurang dan menyesuaikan jumlah sekolah; tidak ada tujuan untuk menambah anak atau keluarga yang membesarkan anak dalam teks.",
-            "Langkah yang meringankan biaya membesarkan anak, seperti makan siang sekolah gratis, dapat dibaca sebagai salah satu pertimbangan keluarga beranak saat memilih tempat tinggal. Ada ruang untuk memikirkannya bersama cara menyampaikan keunggulan sekolah dan masyarakat di timur."
-          ]
+          "view": []
         }
       }
     },
@@ -1057,12 +1282,17 @@
             {
               "text": "학교 지역 코디네이터는 재편 뒤에도 학교・가정・지역이 이어지도록, 학교와 조정해 인원을 정해 파견한다고 합니다.",
               "where": "제2부 제2장 시책 5 구체적 추진 내용"
+            },
+            {
+              "text": "초안 34쪽에서는 재편으로 멀리서 다니게 되는 아동을 위한 스쿨버스는 안전 확보가 최우선이며, 승하차 때의 안전 대책을 추진할 필요가 있다고 합니다.",
+              "where": "p.34"
+            },
+            {
+              "text": "초안 34쪽에서는 통학로 순찰 자원봉사자가 줄어드는 경향이어서 인력 확보가 과제라고 합니다.",
+              "where": "p.34"
             }
           ],
-          "view": [
-            "도카다이 뉴타운이나 동부시민센터 등 동부 지역 자체의 이름은 본문에 보이지 않습니다. 동부에서는 학교 논의가 지역의 논의 자리 구실도 해 왔으므로, 제2기 협의가 언제 어떤 형태로 열리는지가 논점이 될 수 있습니다.",
-            "학구가 넓어지면 지역의 지킴이 활동과 코디네이터의 역할도 달라질 수 있다고 읽을 수 있습니다. 재편 뒤 지역과 학교가 어떻게 이어질지를 지역 쪽에서도 생각해 볼 재료가 됩니다."
-          ]
+          "view": []
         },
         "edu": {
           "facts": [
@@ -1081,13 +1311,13 @@
             {
               "text": "아이 수가 줄면 아이들끼리 서로 어울리며 배우는 기회와 활동의 폭이 좁아지는 것을 걱정하고 있습니다.",
               "where": "제2부 제2장 시책 3 현황"
+            },
+            {
+              "text": "초안 21쪽에서는 2031학년도까지의 국가 개혁 기간을 내다보고, 중학교 부활동을 뒷받침하는 지역의 수용 체계 만들기와 지도자 확보를 추진한다고 합니다.",
+              "where": "p.21"
             }
           ],
-          "view": [
-            "제2기를 검토할지는 아이 수의 움직임을 보고 정하는 서술이므로, 시노오카 지구의 아이 수가 앞으로 어떻게 될지가 제2기 검토에 직접 관련된다고 읽을 수 있습니다.",
-            "재편에 관한 지표는 계획을 몇 개 지구에서 만들었는지의 수이며, 재편 뒤 배움의 모습을 재는 것은 아닙니다. 재편한 학교의 교육의 질을 어떻게 확인할지가 논점이 될 수 있습니다.",
-            "초중 일관 교육 검토는 \"새로 지을 때\"와 연결되어 적혀 있으므로, 시노오카 지구에서 검토되는 시기는 제2기 추진 방식과도 관련된다고 읽을 수 있습니다."
-          ]
+          "view": []
         },
         "kids": {
           "facts": [
@@ -1106,12 +1336,13 @@
             {
               "text": "아이 수의 감소에 맞춰 학교 시설의 총량을 적정하게 할 필요가 있다고 합니다.",
               "where": "제2부 제2장 시책 3・시책 12 현황"
+            },
+            {
+              "text": "초안 26쪽에서는 일본어 지도가 필요한 학생 수는 시 전체의 학생이 줄어드는 가운데에서도 많은 상태가 계속되는 경향이라고 합니다.",
+              "where": "p.26"
             }
           ],
-          "view": [
-            "이 안은 아이 수가 줄어드는 것을 전제로 학교 수를 맞추는 서술이며, 아이나 육아 세대를 늘리기 위한 목표는 본문에 보이지 않습니다.",
-            "급식비 무상화 등 육아 부담을 덜어 주는 사업은 육아 세대가 살 곳을 고를 때의 재료 중 하나가 될 수 있다고 읽을 수 있습니다. 동부의 학교와 지역의 좋은 점을 어떻게 알릴지와 함께 생각해 볼 여지가 있습니다."
-          ]
+          "view": []
         }
       }
     },
@@ -1179,12 +1410,17 @@
             {
               "text": "Yeniden düzenlemeden sonra da okul, aile ve bölgenin bağlantılı kalması için okul–bölge koordinatörleri, okullarla sayısı belirlenerek görevlendirilmeye devam edecek.",
               "where": "Bölüm 2, Böl. 2, Tedbir 5, somut adımlar"
+            },
+            {
+              "text": "Taslağın 34. sayfasında, yeniden yapılandırmadan sonra daha uzağa gitmesi gereken çocuklar için okul servisinde güvenliğin en öncelikli konu olduğu ve bindirme-indirme sırasında güvenlik önlemlerinin gerektiği yazıyor.",
+              "where": "p.34"
+            },
+            {
+              "text": "Taslağın 34. sayfasında, okul yolu devriye gönüllülerinin sayısının azalma eğiliminde olduğu ve insan bulmanın bir sorun olduğu yazıyor.",
+              "where": "p.34"
             }
           ],
-          "view": [
-            "Tokadai New Town veya East Community Center gibi doğu bölgesinin kendi adları metinde geçmiyor. Doğuda okul görüşmeleri aynı zamanda bölgenin de görüşme zemini olduğundan, ikinci aşama görüşmelerinin ne zaman ve hangi biçimde yapılacağı bir tartışma konusu olabilir.",
-            "Okul bölgeleri genişledikçe bölgedeki gözetim ve koordinatörlerin rolü de değişebilir. Bu, yeniden düzenlemeden sonra bölge ile okulun nasıl bağlantılı kalacağını bölge tarafından da düşünmek için bir malzeme olabilir."
-          ]
+          "view": []
         },
         "edu": {
           "facts": [
@@ -1203,13 +1439,13 @@
             {
               "text": "Çocuk sayısı azalırsa çocukların birbirleriyle ilişki kurarak öğrenme fırsatlarının ve etkinlik alanının daralmasından endişe ediliyor.",
               "where": "Bölüm 2, Böl. 2, Tedbir 3, mevcut durum"
+            },
+            {
+              "text": "Taslağın 21. sayfasında, 2031 mali yılına kadar süren ulusal reform dönemi gözetilerek ortaokul kulüp etkinliklerini destekleyecek yerel grupların oluşturulacağı ve eğitmenlerin bulunacağı yazıyor.",
+              "where": "p.21"
             }
           ],
-          "view": [
-            "İkinci aşamanın ele alınıp alınmayacağı çocuk sayısındaki gidişe bağlı yazıldığı için, Shinooka'da çocuk sayısının nasıl değişeceği ikinci aşamanın incelenmesiyle doğrudan ilgili okunabilir.",
-            "Yeniden düzenleme göstergesi kaç bölgede plan yapıldığını sayıyor; yeniden düzenlemeden sonra öğrenmenin nasıl gittiğini ölçmüyor. Yeniden düzenlenen okullardaki eğitimin kalitesinin nasıl doğrulanacağı bir tartışma konusu olabilir.",
-            "İlkokul–ortaokul bütünleşik eğitimin incelenmesi \"yeniden yapılırken\" ile bağlantılı yazıldığı için, Shinooka'da ne zaman ele alınacağı ikinci aşamanın ilerleyişiyle de ilgili okunabilir."
-          ]
+          "view": []
         },
         "kids": {
           "facts": [
@@ -1228,12 +1464,13 @@
             {
               "text": "Okul tesislerinin toplam miktarının çocuk sayısındaki azalmaya göre ayarlanması gerektiği söyleniyor.",
               "where": "Bölüm 2, Böl. 2, Tedbir 3 ve 12, mevcut durum"
+            },
+            {
+              "text": "Taslağın 26. sayfasında, şehirdeki toplam öğrenci sayısı azalırken bile Japonca öğretimine ihtiyaç duyan öğrenci sayısının yüksek kalma eğiliminde olduğu yazıyor.",
+              "where": "p.26"
             }
           ],
-          "view": [
-            "Bu taslak çocuk sayısının azalacağını varsayıp okul sayısını ona göre ayarlıyor; çocuk veya çocuklu hane sayısını artırmaya yönelik bir hedef metinde görünmüyor.",
-            "Ücretsiz okul yemeği gibi çocuk yetiştirme yükünü hafifleten çalışmalar, çocuklu ailelerin nerede yaşayacağını seçerken bir etken olabilir diye okunabilir. Doğudaki okulların ve bölgenin iyi yönlerinin nasıl anlatılacağıyla birlikte düşünmeye yer var."
-          ]
+          "view": []
         }
       }
     },
@@ -1301,12 +1538,17 @@
             {
               "text": "पुनर्संरचनापछि पनि विद्यालय, परिवार र समुदाय जोडिइरहून् भनेर विद्यालय–समुदाय संयोजकलाई विद्यालयसँग समन्वय गरी संख्या तय गरेर पठाइनेछ।",
               "where": "भाग २, अध्याय २, उपाय ५, ठोस कार्य"
+            },
+            {
+              "text": "मस्यौदाको पृष्ठ 34 मा पुनर्संरचनाका कारण टाढाबाट आउने बालबालिकाका लागि स्कुल बसमा सुरक्षा सबैभन्दा पहिलो प्राथमिकता हो, र चढाउने–झार्ने बेलाको सुरक्षा उपाय अघि बढाउनुपर्ने भनिएको छ।",
+              "where": "p.34"
+            },
+            {
+              "text": "मस्यौदाको पृष्ठ 34 मा विद्यालय जाने बाटोमा गस्ती गर्ने स्वयंसेवक घट्दै गएका छन्, र जनशक्ति जुटाउनु समस्या हो भनिएको छ।",
+              "where": "p.34"
             }
           ],
-          "view": [
-            "तोकादाइ नयाँ सहर वा पूर्वी सामुदायिक केन्द्र जस्ता पूर्वी क्षेत्रकै नाम मूल पाठमा देखिँदैन। पूर्वमा विद्यालयबारेको छलफल समुदायको छलफलको थलो पनि बन्दै आएकाले दोस्रो चरणको छलफल कहिले र कस्तो रूपमा हुन्छ भन्ने कुरा बहसको विषय बन्न सक्छ।",
-            "विद्यालय क्षेत्र फराकिलो भएपछि समुदायको निगरानी र संयोजकको भूमिका पनि बदलिन सक्छ भनेर बुझ्न सकिन्छ। पुनर्संरचनापछि समुदाय र विद्यालय कसरी जोडिइरहने भन्ने कुरा समुदायको तर्फबाट पनि सोच्ने सामग्री हुन सक्छ।"
-          ]
+          "view": []
         },
         "edu": {
           "facts": [
@@ -1325,13 +1567,13 @@
             {
               "text": "बालबालिका घटेमा उनीहरूले एकअर्कासँग मिलेर सिक्ने अवसर र गतिविधिको दायरा साँघुरिने चिन्ता व्यक्त गरिएको छ।",
               "where": "भाग २, अध्याय २, उपाय ३, हालको अवस्था"
+            },
+            {
+              "text": "मस्यौदाको पृष्ठ 21 मा आर्थिक वर्ष 2031 सम्मको राष्ट्रिय सुधार अवधिलाई ध्यानमा राखेर माध्यमिक विद्यालयका क्लब गतिविधिलाई सघाउने स्थानीय व्यवस्था र प्रशिक्षक जुटाउने काम अघि बढाइने भनिएको छ।",
+              "where": "p.21"
             }
           ],
-          "view": [
-            "दोस्रो चरण विचार गर्ने कि नगर्ने बालबालिकाको संख्याको चालमा भर पर्ने गरी लेखिएकाले शिनोओका क्षेत्रमा बालबालिकाको संख्या अब कस्तो हुन्छ भन्ने कुरा दोस्रो चरणको विचारसँग प्रत्यक्ष जोडिएको भनेर बुझ्न सकिन्छ।",
-            "पुनर्संरचनाको सूचकले कति क्षेत्रमा योजना बन्यो भन्ने गणना गर्छ, पुनर्संरचनापछिको सिकाइ कस्तो छ भन्ने मापन गर्दैन। पुनर्संरचना गरिएका विद्यालयमा शिक्षाको गुणस्तर कसरी जाँच गर्ने भन्ने बहसको विषय बन्न सक्छ।",
-            "प्राथमिक–माध्यमिक एकीकृत शिक्षाको विचार \"पुनर्निर्माण गर्दा\" सँग जोडेर लेखिएकाले शिनोओकामा यो कहिले विचार हुन्छ भन्ने कुरा दोस्रो चरण कसरी अघि बढ्छ भन्नेसँग पनि सम्बन्धित भनेर बुझ्न सकिन्छ।"
-          ]
+          "view": []
         },
         "kids": {
           "facts": [
@@ -1350,12 +1592,13 @@
             {
               "text": "बालबालिका घटेसँगै विद्यालय संरचनाको कुल परिमाण उपयुक्त बनाउनुपर्ने भनिएको छ।",
               "where": "भाग २, अध्याय २, उपाय ३ र १२, हालको अवस्था"
+            },
+            {
+              "text": "मस्यौदाको पृष्ठ 26 मा जापानी भाषा सिकाउनुपर्ने विद्यार्थीको संख्या सहरभरि विद्यार्थी घटिरहेको बेला पनि धेरै नै रहिरहने प्रवृत्ति देखिएको भनिएको छ।",
+              "where": "p.26"
             }
           ],
-          "view": [
-            "यो मस्यौदा बालबालिका घट्ने कुरालाई मानेर विद्यालयको संख्या मिलाउने गरी लेखिएको छ; बालबालिका वा बच्चा हुर्काउने परिवार बढाउने लक्ष्य मूल पाठमा देखिँदैन।",
-            "निःशुल्क विद्यालय खाना जस्ता बच्चा हुर्काउने भार हल्का पार्ने कामहरू बच्चा भएका परिवारले बस्ने ठाउँ रोज्दा एउटा आधार बन्न सक्छन् भनेर बुझ्न सकिन्छ। पूर्वका विद्यालय र समुदायका राम्रा पक्ष कसरी बताउने भन्ने कुरासँगै सोच्ने ठाउँ छ।"
-          ]
+          "view": []
         }
       }
     },
@@ -1423,12 +1666,17 @@
             {
               "text": "ပြန်လည်ဖွဲ့စည်းပြီးနောက်တွင်ပါ ကျောင်း၊ မိသားစုနှင့် ရပ်ရွာ ဆက်စပ်နေစေရန် ကျောင်း–ရပ်ရွာ ညှိနှိုင်းရေးမှူးများကို ကျောင်းများနှင့် ညှိနှိုင်း၍ အရေအတွက်သတ်မှတ်ကာ စေလွှတ်မည်။",
               "where": "အပိုင်း ၂၊ အခန်း ၂၊ အစီအမံ ၅၊ တိကျသော လုပ်ဆောင်ချက်များ"
+            },
+            {
+              "text": "မူကြမ်း စာမျက်နှာ 34 တွင် ပြန်လည်ဖွဲ့စည်းမှုကြောင့် ပိုဝေးသောနေရာမှ လာရမည့် ကလေးများအတွက် ကျောင်းကားတွင် လုံခြုံရေးကို ပထမဦးစားပေးရမည်ဖြစ်ပြီး ပို့ဆောင်ခြင်း၊ ကြိုဆိုခြင်းအချိန်၏ လုံခြုံရေးအစီအမံများကို တိုးမြှင့်ရန် လိုအပ်သည်ဟု ဆိုသည်။",
+              "where": "p.34"
+            },
+            {
+              "text": "မူကြမ်း စာမျက်နှာ 34 တွင် ကျောင်းသွားလမ်း ကင်းလှည့်သော စေတနာ့ဝန်ထမ်းများ လျော့နည်းလာနေပြီး လူအင်အား ရှာဖွေရန်မှာ စိန်ခေါ်မှုဖြစ်သည်ဟု ဆိုသည်။",
+              "where": "p.34"
             }
           ],
-          "view": [
-            "Tokadai New Town သို့မဟုတ် East Community Center ကဲ့သို့ အရှေ့ဒေသ၏ အမည်များသည် စာသားတွင် မတွေ့ရပါ။ အရှေ့ဘက်တွင် ကျောင်းဆွေးနွေးပွဲများသည် ရပ်ရွာဆွေးနွေးရာနေရာလည်း ဖြစ်လာခဲ့သဖြင့် ဒုတိယအဆင့် ဆွေးနွေးပွဲများကို မည်သည့်အချိန်၊ မည်သည့်ပုံစံဖြင့် ကျင်းပမည်ဆိုသည်မှာ ဆွေးနွေးစရာ ဖြစ်နိုင်သည်။",
-            "ကျောင်းဒေသများ ကျယ်လာသည်နှင့်အမျှ ရပ်ရွာစောင့်ကြည့်မှုနှင့် ညှိနှိုင်းရေးမှူးများ၏ အခန်းကဏ္ဍလည်း ပြောင်းလဲနိုင်သည်ဟု ဖတ်နိုင်သည်။ ပြန်လည်ဖွဲ့စည်းပြီးနောက် ရပ်ရွာနှင့် ကျောင်း မည်သို့ ဆက်စပ်နေမည်ကို ရပ်ရွာဘက်မှလည်း စဉ်းစားရန် ပစ္စည်းဖြစ်နိုင်သည်။"
-          ]
+          "view": []
         },
         "edu": {
           "facts": [
@@ -1447,13 +1695,13 @@
             {
               "text": "ကလေးများ လျော့နည်းလာပါက ကလေးချင်း အပြန်အလှန် သင်ယူနိုင်သော အခွင့်အလမ်းများနှင့် လှုပ်ရှားမှုအတိုင်းအတာ ကျဉ်းမြောင်းလာမည်ကို စိုးရိမ်သည်။",
               "where": "အပိုင်း ၂၊ အခန်း ၂၊ အစီအမံ ၃၊ လက်ရှိအခြေအနေ"
+            },
+            {
+              "text": "မူကြမ်း စာမျက်နှာ 21 တွင် 2031 ဘဏ္ဍာရေးနှစ်အထိ နိုင်ငံတော်၏ ပြုပြင်ပြောင်းလဲရေး ကာလကို ရှုမြင်၍ အလယ်တန်းကျောင်း ကလပ်လှုပ်ရှားမှုများကို ပံ့ပိုးသော ဒေသ၏ လက်ခံစနစ်ဖန်တီးခြင်းနှင့် နည်းပြများ ရှာဖွေခြင်းကို ဆောင်ရွက်မည်ဟု ဆိုသည်။",
+              "where": "p.21"
             }
           ],
-          "view": [
-            "ဒုတိယအဆင့်ကို စဉ်းစားမည်၊ မစဉ်းစားမည်သည် ကလေးအရေအတွက်၏ အပြောင်းအလဲအပေါ် မူတည်၍ ရေးထားသဖြင့် ရှိနိုအိုကာတွင် ကလေးအရေအတွက် နောက်ပိုင်း မည်သို့ ဖြစ်လာမည်ဆိုသည်မှာ ဒုတိယအဆင့် စဉ်းစားမှုနှင့် တိုက်ရိုက်ဆက်စပ်သည်ဟု ဖတ်နိုင်သည်။",
-            "ပြန်လည်ဖွဲ့စည်းမှုဆိုင်ရာ ညွှန်းကိန်းသည် ဒေသမည်မျှတွင် အစီအစဉ်ရေးဆွဲပြီးသည်ကို ရေတွက်ခြင်းဖြစ်ပြီး ပြန်လည်ဖွဲ့စည်းပြီးနောက် သင်ယူမှု မည်သို့ရှိသည်ကို တိုင်းတာခြင်း မဟုတ်ပါ။ ပြန်လည်ဖွဲ့စည်းထားသော ကျောင်းများ၏ ပညာရေးအရည်အသွေးကို မည်သို့ စစ်ဆေးမည်ဆိုသည်မှာ ဆွေးနွေးစရာ ဖြစ်နိုင်သည်။",
-            "မူလတန်း–အလယ်တန်း ပေါင်းစပ်ပညာရေး စဉ်းစားခြင်းကို \"ပြန်လည်ဆောက်လုပ်သည့်အခါ\" နှင့် ဆက်စပ်၍ ရေးထားသဖြင့် ရှိနိုအိုကာတွင် စဉ်းစားမည့်အချိန်သည် ဒုတိယအဆင့် ဆောင်ရွက်ပုံနှင့်လည်း ဆက်စပ်သည်ဟု ဖတ်နိုင်သည်။"
-          ]
+          "view": []
         },
         "kids": {
           "facts": [
@@ -1472,12 +1720,13 @@
             {
               "text": "ကလေးအရေအတွက် ကျဆင်းမှုနှင့်အညီ ကျောင်းအဆောက်အအုံ စုစုပေါင်းပမာဏကို သင့်လျော်အောင် ညှိရန် လိုအပ်သည်ဟု ဆိုသည်။",
               "where": "အပိုင်း ၂၊ အခန်း ၂၊ အစီအမံ ၃ နှင့် ၁၂၊ လက်ရှိအခြေအနေ"
+            },
+            {
+              "text": "မူကြမ်း စာမျက်နှာ 26 တွင် ဂျပန်ဘာသာ သင်ကြားပေးရန်လိုသော ကျောင်းသားအရေအတွက်သည် မြို့တစ်မြို့လုံး၏ ကျောင်းသားများ လျော့နည်းနေသည့်ကြားမှ များပြားနေဆဲ ဖြစ်သည့် လမ်းကြောင်းရှိသည်ဟု ဆိုသည်။",
+              "where": "p.26"
             }
           ],
-          "view": [
-            "ဤမူကြမ်းသည် ကလေးအရေအတွက် လျော့နည်းလာမည်ဟု ယူဆ၍ ကျောင်းအရေအတွက်ကို ညှိထားသော ရေးသားပုံဖြစ်ပြီး ကလေးများ သို့မဟုတ် ကလေးမွေးမြူသော မိသားစုများ တိုးပွားစေရန် ရည်မှန်းချက်ကို စာသားတွင် မတွေ့ရပါ။",
-            "အခမဲ့ကျောင်းနေ့လယ်စာကဲ့သို့ ကလေးမွေးမြူရေး ကုန်ကျစရိတ်ကို လျှော့ပေးသော လုပ်ငန်းများသည် ကလေးရှိသော မိသားစုများ နေထိုင်ရာနေရာ ရွေးချယ်ရာတွင် အကြောင်းရင်းတစ်ခု ဖြစ်နိုင်သည်ဟု ဖတ်နိုင်သည်။ အရှေ့ဘက်ရှိ ကျောင်းများနှင့် ရပ်ရွာ၏ ကောင်းမွန်သောအချက်များကို မည်သို့ ပြောပြမည်ဆိုသည်နှင့်အတူ စဉ်းစားစရာ နေရာရှိသည်။"
-          ]
+          "view": []
         }
       }
     },
@@ -1545,12 +1794,17 @@
             {
               "text": "اسکولوں کے ساتھ طے کردہ تعداد میں اسکول–برادری رابطہ کار بھیجے جاتے رہیں گے، تاکہ تنظیمِ نو کے بعد بھی اسکول، خاندان اور برادری جڑے رہیں۔",
               "where": "حصہ 2، باب 2، اقدام 5، مخصوص اقدامات"
+            },
+            {
+              "text": "مسودے کے صفحہ 34 پر ہے کہ تنظیمِ نو کی وجہ سے دور سے آنے والے بچوں کے لیے اسکول بس میں حفاظت کو سب سے پہلی ترجیح دی جائے گی، اور بس میں چڑھنے اترنے کے وقت کی حفاظتی تدابیر آگے بڑھانا ضروری ہے۔",
+              "where": "p.34"
+            },
+            {
+              "text": "مسودے کے صفحہ 34 پر ہے کہ اسکول کے راستے پر گشت کرنے والے رضاکار کم ہو رہے ہیں، اور افراد کا انتظام ایک مسئلہ ہے۔",
+              "where": "p.34"
             }
           ],
-          "view": [
-            "مشرقی علاقے کے اپنے نام، جیسے ٹوکادائی نیو ٹاؤن یا مشرقی کمیونٹی سینٹر، متن میں نہیں آتے۔ چونکہ مشرق میں اسکولوں کی بات چیت برادری کے مباحثے کی جگہ بھی رہی ہے، اس لیے مرحلہ 2 کی بات چیت کب اور کیسے ہو، یہ بحث کا نکتہ بن سکتا ہے۔",
-            "جیسے جیسے اسکولوں کے علاقے بڑے ہوں گے، علاقے کی نگرانی کرنے والے رضاکاروں اور رابطہ کاروں کا کردار بھی بدل سکتا ہے۔ یہ اس بارے میں برادری کی طرف سے سوچنے کا مواد بن سکتا ہے کہ تنظیمِ نو کے بعد اسکول اور برادری کیسے جڑے رہیں۔"
-          ]
+          "view": []
         },
         "edu": {
           "facts": [
@@ -1569,13 +1823,13 @@
             {
               "text": "اسے تشویش ہے کہ بچوں کی تعداد کم ہونے سے بچوں کے ایک دوسرے سے سیکھنے کے مواقع اور سرگرمیوں کا دائرہ تنگ ہو جائے گا۔",
               "where": "حصہ 2، باب 2، اقدام 3، موجودہ صورتِ حال"
+            },
+            {
+              "text": "مسودے کے صفحہ 21 پر ہے کہ مالی سال 2031 تک قومی اصلاحاتی مدت کو سامنے رکھ کر مڈل اسکول کی کلب سرگرمیوں کو سہارا دینے والا علاقائی نظام بنایا جائے گا اور رہنما تلاش کیے جائیں گے۔",
+              "where": "p.21"
             }
           ],
-          "view": [
-            "چونکہ مرحلہ 2 پر غور ہونا یا نہ ہونا بچوں کی تعداد کے رجحانات پر منحصر ہے، اس لیے شینوؤکا میں بچوں کی تعداد کیسے بدلتی ہے، اسے مرحلہ 2 سے براہِ راست جڑا ہوا سمجھا جا سکتا ہے۔",
-            "تنظیمِ نو کا اشاریہ یہ گنتا ہے کہ کتنے علاقوں کے پاس منصوبے ہیں، یہ نہیں کہ تنظیمِ نو کے بعد پڑھائی کیسی چلتی ہے۔ تنظیمِ نو والے اسکولوں میں تعلیم کا معیار کیسے جانچا جائے، یہ بحث کا نکتہ بن سکتا ہے۔",
-            "چونکہ مربوط پرائمری–مڈل اسکول تعلیم کا تعلق دوبارہ تعمیر سے ہے، اس لیے شینوؤکا میں اس پر کب غور ہوتا ہے، اسے مرحلہ 2 کے آگے بڑھنے کے طریقے سے متعلق سمجھا جا سکتا ہے۔"
-          ]
+          "view": []
         },
         "kids": {
           "facts": [
@@ -1594,12 +1848,13 @@
             {
               "text": "اس میں کہا گیا ہے کہ بچوں کی تعداد میں کمی کے مطابق اسکول کی سہولیات کی مجموعی مقدار کو مناسب سطح پر لانا ضروری ہے۔",
               "where": "حصہ 2، باب 2، اقدامات 3 اور 12، موجودہ صورتِ حال"
+            },
+            {
+              "text": "مسودے کے صفحہ 26 پر ہے کہ جاپانی زبان سکھانے کی ضرورت والے طلبہ کی تعداد شہر بھر میں طلبہ کم ہونے کے باوجود زیادہ ہی رہنے کا رجحان ہے۔",
+              "where": "p.26"
             }
           ],
-          "view": [
-            "یہ مسودہ بچوں کی تعداد کم ہونے کو مان کر اسکولوں کی تعداد اس کے مطابق ایڈجسٹ کرتا ہے؛ متن میں بچوں یا بچوں کی پرورش کرنے والے گھرانوں کو بڑھانے کا کوئی ہدف نظر نہیں آتا۔",
-            "بچوں کی پرورش کا خرچ کم کرنے والے اقدامات، جیسے مفت اسکول لنچ، کو اس وقت ایک عنصر سمجھا جا سکتا ہے جب بچوں کی پرورش کرنے والے گھرانے رہنے کی جگہ چنتے ہیں۔ مشرق میں اسکولوں اور برادریوں کی خوبیاں پہنچانے کے طریقے کے ساتھ مل کر اس پر غور کرنے کی گنجائش ہے۔"
-          ]
+          "view": []
         }
       }
     },
@@ -1667,12 +1922,17 @@
             {
               "text": "จะส่งผู้ประสานงานโรงเรียนกับชุมชนต่อไปตามจำนวนที่กำหนดร่วมกับโรงเรียน เพื่อให้โรงเรียน ครอบครัว และชุมชนยังเชื่อมโยงกันหลังการปรับโครงสร้าง",
               "where": "ส่วนที่ 2 บทที่ 2 มาตรการที่ 5 การดำเนินการเฉพาะ"
+            },
+            {
+              "text": "ร่างหน้า 34 ระบุว่ารถรับส่งนักเรียนสำหรับเด็กที่ต้องเดินทางไกลขึ้นเพราะการปรับโครงสร้างให้ความปลอดภัยเป็นอันดับแรก และต้องดำเนินมาตรการความปลอดภัยขณะขึ้นลงรถ",
+              "where": "p.34"
+            },
+            {
+              "text": "ร่างหน้า 34 ระบุว่าอาสาสมัครลาดตระเวนเส้นทางไปโรงเรียนมีแนวโน้มลดลง และการหาคนเป็นปัญหา",
+              "where": "p.34"
             }
           ],
-          "view": [
-            "ชื่อของพื้นที่ตะวันออกเอง เช่น เมืองใหม่โทกาไดหรือศูนย์ชุมชนฝั่งตะวันออก ไม่ปรากฏในตัวบท เนื่องจากการพูดคุยเรื่องโรงเรียนในฝั่งตะวันออกเป็นเวทีหารือของชุมชนด้วย จึงอาจเป็นประเด็นพูดคุยว่าการพูดคุยระยะที่ 2 จะจัดเมื่อใดและอย่างไร",
-            "เมื่อเขตโรงเรียนขยายใหญ่ขึ้น บทบาทของอาสาสมัครเฝ้าระวังในชุมชนและผู้ประสานงานก็อาจเปลี่ยนไปด้วย นี่อาจเป็นข้อมูลสำหรับคิดจากฝั่งชุมชนว่าโรงเรียนกับชุมชนจะเชื่อมโยงกันอย่างไรหลังการปรับโครงสร้าง"
-          ]
+          "view": []
         },
         "edu": {
           "facts": [
@@ -1691,13 +1951,13 @@
             {
               "text": "มีความกังวลว่าเมื่อเด็กน้อยลง โอกาสที่เด็กจะเรียนรู้จากกันและขอบเขตของกิจกรรมจะแคบลง",
               "where": "ส่วนที่ 2 บทที่ 2 มาตรการที่ 3 สถานการณ์ปัจจุบัน"
+            },
+            {
+              "text": "ร่างหน้า 21 ระบุว่าโดยมองช่วงการปฏิรูประดับชาติจนถึงปีงบประมาณ 2031 จะสร้างระบบรองรับในชุมชนเพื่อสนับสนุนกิจกรรมชมรมของโรงเรียนมัธยมต้น และหาผู้ฝึกสอน",
+              "where": "p.21"
             }
           ],
-          "view": [
-            "เนื่องจากการพิจารณาระยะที่ 2 ขึ้นอยู่กับแนวโน้มจำนวนเด็ก จำนวนเด็กในชิโนโอกะที่เปลี่ยนไปจึงอ่านได้ว่าเกี่ยวข้องโดยตรงกับระยะที่ 2",
-            "ตัวชี้วัดการปรับโครงสร้างนับว่ามีกี่เขตที่มีแผน ไม่ได้นับว่าการเรียนเป็นอย่างไรหลังการปรับโครงสร้าง วิธีตรวจสอบคุณภาพการศึกษาในโรงเรียนที่ปรับโครงสร้างแล้วอาจเป็นประเด็นพูดคุย",
-            "เนื่องจากการศึกษาประถม–มัธยมต้นแบบต่อเนื่องเชื่อมโยงกับการสร้างอาคารใหม่ การพิจารณาในชิโนโอกะเมื่อใดจึงอ่านได้ว่าเกี่ยวข้องกับความคืบหน้าของระยะที่ 2"
-          ]
+          "view": []
         },
         "kids": {
           "facts": [
@@ -1716,12 +1976,13 @@
             {
               "text": "ระบุว่าต้องปรับปริมาณสิ่งอำนวยความสะดวกของโรงเรียนทั้งหมดให้เหมาะสมกับจำนวนเด็กที่ลดลง",
               "where": "ส่วนที่ 2 บทที่ 2 มาตรการที่ 3 และ 12 สถานการณ์ปัจจุบัน"
+            },
+            {
+              "text": "ร่างหน้า 26 ระบุว่าจำนวนนักเรียนที่ต้องได้รับการสอนภาษาญี่ปุ่นมีแนวโน้มอยู่ในระดับสูงต่อไป แม้นักเรียนทั้งเมืองจะลดลง",
+              "where": "p.26"
             }
           ],
-          "view": [
-            "ร่างนี้ตั้งสมมติฐานว่าเด็กจะน้อยลงและปรับจำนวนโรงเรียนให้สอดคล้อง ในตัวบทไม่ปรากฏเป้าหมายเรื่องการเพิ่มเด็กหรือครัวเรือนที่เลี้ยงดูเด็ก",
-            "มาตรการที่ลดภาระค่าเลี้ยงดูเด็ก เช่น อาหารกลางวันที่โรงเรียนฟรี อ่านได้ว่าเป็นปัจจัยหนึ่งเมื่อครัวเรือนที่เลี้ยงดูเด็กเลือกที่อยู่ จึงมีที่ว่างให้พิจารณาเรื่องนี้ควบคู่กับวิธีสื่อสารจุดเด่นของโรงเรียนและชุมชนในฝั่งตะวันออก"
-          ]
+          "view": []
         }
       }
     }

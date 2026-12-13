@@ -52,7 +52,8 @@ def body(path, errs, w):
         return "", ""
     text = open(path, encoding="utf-8").read()
     head, _, main = text.partition("\n---\n")
-    up = "".join(x[4:] for x in head.split("\n") if x.startswith("更新日:"))   # ページの更新日も、時点の根拠に使う
+    # ページの表題（「平成30年度…報告書」など）と更新日も、時点の根拠に使う
+    up = " ".join(x[4:] for x in head.split("\n") if x.startswith(("更新日:", "表題:")))
     return head.split("\n", 1)[0].strip(), main + "\n" + up
 
 
