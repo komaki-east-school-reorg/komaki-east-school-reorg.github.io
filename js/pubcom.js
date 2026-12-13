@@ -9,7 +9,9 @@
    ・組み立てと点検はこの端末の中だけ（AI なし）。住所・氏名は文に差し込むだけで、保存も送信もしない。
      下書きは「この端末に下書きを残す」を選んだ人だけ localStorage に残す（住所・氏名は入れない。募集が終わったら消す）。
    ・自由に書いた外国語は、ブラウザ内蔵の翻訳（Translator API）があるときだけ、端末の中で日本語にできる。
-   ・オプションの AI（ユーザー決定 2026-12-05・12-12）：①依頼文をコピーして読者が自分の AI に貼る
+   ・オプションの AI（ユーザー決定 2026-12-05・12-12）：できることは、足りない点を質問する・読者の答えだけで下書きする・
+     文を整える、の3つまで。渡すのは読者の答えと、選んだ箇所の計画案の本文（src の範囲。公開されている市の資料）。
+     使い方は2通り：①依頼文をコピーして読者が自分の AI に貼る
      ②読者自身の Claude API キーで、この画面から api.anthropic.com を直接呼ぶ（キーは既定 sessionStorage、
      「記憶する」を選んだときだけ localStorage）。どちらも住所・氏名は送らず、意見の本文だけを渡す。
      送り先は auto_gates.py の PERMITTED_HOSTS で、このファイルだけに許してある。
@@ -22,6 +24,10 @@
   var API_MODEL = 'claude-opus-5-5';
   var KEY_STORE = 'komaki_pcg_key';
   var DRAFT_STORE = 'komaki_pcg_draft';
+  var PLAN_DIR = './data/official_pages/pubcom_cases/';
+  var PLAN_EACH = 5000, PLAN_ALL = 15000;   // AI に渡す計画案の本文の長さ（1か所・全部の字数）
+  var LANG_JA = {ja: '日本語', en: '英語', pt: 'ポルトガル語（ブラジル）', vi: 'ベトナム語', tl: 'フィリピノ語', es: 'スペイン語（中南米）', zh: '中国語（簡体字）',
+                 id: 'インドネシア語', ko: '韓国語', ne: 'ネパール語', tr: 'トルコ語', my: 'ビルマ語', ur: 'ウルドゥー語', th: 'タイ語'};
   var LONG = 4000;          // これより長いと、分けて出す方法を案内する（市のフォームの上限は公表されていない）
   var MAX_SAME = 3;         // 同じ箇所に出せる意見の数
   var FIX = {add: ['a', 'b'], num: ['a', 'b'], reword: ['a', 'b'], cut: ['a'], keep: ['a']};
@@ -145,7 +151,7 @@
   /* ---------- 状態 ---------- */
   function fresh(caseId) {
     // edited＝手か AI で直した本文。from＝そのときの答えから作った本文（答えが変わったかを見る）
-    return {c: caseId, order: [], t: {}, style: 'list', edited: null, by: '', from: '', tr: {}};
+    return {c: caseId, order: [], t: {}, style: 'list', edited: null, by: '', from: '', tr: {}, qa: [], stray: []};
   }
   function op(oid) {
     if (!st.t[oid]) st.t[oid] = {sub: '', stance: '', summary: '', reasons: {}, eg: {}, facts: {}, reasonFree: '',
@@ -311,6 +317,8 @@
     var plain = text.normalize('NFKC');   // 全角の数字・記号も同じように見る
     var nm = who.name.normalize('NFKC').replace(/\s/g, ''), flat = plain.replace(/\s/g, '');
     if (hasPhone(plain) || /[\w.+-]+@[\w-]+\.[\w.]+/.test(plain) || (nm.length >= 2 && flat.indexOf(nm) >= 0)) add('ng', u('ck_private'));
+    var lost = (st.stray || []).filter(function (n) { return numbers(plain).indexOf(n) >= 0; });
+    if (st.edited != null && lost.length) add('warn', fill(u('ck_ainum'), {n: lost.slice(0, 6).join(', ')}));
     if (/修繕|補修|雨漏り|草刈り|草むしり|街灯|電球|落ち葉|陥没|故障|壊れて/.test(ownText())) add('warn', u('ck_repair'));
     if (foreignLeft().length) add('warn', u('ck_lang'));
     var len = text.replace(/\s/g, '').length;
@@ -900,14 +908,61 @@
   }
 
   /* ---------- AI（オプション） ---------- */
-  function aiSource() {
-    var it = caseById(st.c);
-    return '案件：「' + shortTitle(it ? it.title : '') + '」\n\n' + body();
+  var PLAN = {};   // 計画案の本文（1度読んだら使い回す）
+  function squash(x) { return String(x || '').normalize('NFKC').replace(/\s/g, ''); }
+  // 本文の行から、from の行〜 to の行の手前を取り出す（check_pubcom_gen.py の excerpt() と同じ比べ方）
+  function excerpt(text, from, to) {
+    var rows = text.split('\n'), a = squash(from), b = squash(to), i = 0, start = -1;
+    for (; i < rows.length; i++) if (squash(rows[i]) === a) { start = i; break; }
+    if (start < 0) return '';
+    if (to == null) return rows.slice(start).join('\n');
+    for (i = start + 1; i < rows.length; i++) if (squash(rows[i]) === b) return rows.slice(start, i).join('\n');
+    return '';
   }
+  // 選んだ箇所の計画案の本文。読めなければ空のまま進む（答えだけでも使えるように）
+  function planText() {
+    var seen = {}, list = [];
+    st.order.forEach(function (oid) {
+      var d = topicDef(oid);
+      if (d && d.src && !seen[d.k]) { seen[d.k] = true; list.push(d); }
+    });
+    var each = Math.min(PLAN_EACH, Math.floor(PLAN_ALL / Math.max(1, list.length)));
+    return Promise.all(list.map(function (d) {
+      var f = d.src.f;
+      if (!/^[\w.-]+\.txt$/.test(f)) return '';
+      PLAN[f] = PLAN[f] || fetch(PLAN_DIR + f).then(function (r) { return r.ok ? r.text() : ''; }).catch(function () { return ''; });
+      return PLAN[f].then(function (t) {
+        var x = excerpt(t.split('\n---\n').slice(1).join('\n---\n') || t, d.src.from, d.src.to);
+        if (!x) return '';
+        return '〔' + d.o + '（' + d.p + '）〕\n' + (x.length > each ? x.slice(0, each) + '\n（長いので、ここまで）' : x);
+      });
+    })).then(function (a) { return a.filter(Boolean).join('\n\n'); });
+  }
+  function aiSource(plan, qa) {
+    var it = caseById(st.c);
+    var out = ['案件：「' + shortTitle(it ? it.title : '') + '」', '', '＝＝ 住民の答え ＝＝', body()];
+    if (qa) {
+      var a = st.qa.filter(function (x) { return x.a.trim(); });
+      if (a.length) out.push('', '＝＝ 質問と住民の答え ＝＝', a.map(function (x) { return '（意見' + x.n + '）問：' + x.q + '\n答：' + x.a.trim(); }).join('\n'));
+    }
+    if (plan) out.push('', '＝＝ 計画案の該当部分（市の資料。数字だけの行はページ番号） ＝＝', plan);
+    return out.join('\n');
+  }
+  function prompt(k) { return fill(JA.out[k], {lang: LANG_JA[lang] || '日本語'}).trim(); }
+  function numbers(t) { return (String(t || '').normalize('NFKC').replace(/(\d),(?=\d{3})/g, '$1').match(/\d+(?:\.\d+)?/g) || []); }
+
+  var qsBox = null;
   function renderAi() {
     var d = el('details', 'pcg-ai');
     d.appendChild(el('summary', null, u('ai_h')));
-    d.appendChild(button('btn btn-outline pcg-ai-copy', u('ai_copy'), function (b) { copyText(JA.out.ai_prompt + aiSource(), b, u('ai_copy')); count('ai-copy'); }));
+    d.appendChild(el('p', 'pcg-ai-lead', u('ai_note')));
+    var row = el('div', 'pcg-bar');
+    row.appendChild(button('btn btn-outline pcg-ai-talk', u('ai_talk'), function (b) {
+      planText().then(function (p) { copyText(prompt('p_talk') + '\n\n' + aiSource(p), b, u('ai_talk')); });
+      count('ai-talk');
+    }));
+    row.appendChild(button('btn btn-outline pcg-ai-copy', u('ai_copy'), function (b) { copyText(prompt('ai_prompt') + '\n\n' + aiSource(''), b, u('ai_copy')); count('ai-copy'); }));
+    d.appendChild(row);
     d.appendChild(el('p', 'pcg-note', u('ai_copy_note')));
 
     var adv = el('details', 'pcg-ai-adv');
@@ -923,16 +978,20 @@
     adv.appendChild(el('p', 'pcg-note', u('ai_key_note')));
     aiMsg = el('p', 'pcg-note pcg-ai-msg');
     aiMsg.setAttribute('aria-live', 'polite');
-    var bar = el('div', 'pcg-bar');
-    bar.appendChild(button('btn pcg-ai-run', u('ai_run'), function (run) {
+    function withKey(run) {
       var key = keyInput.value.trim();
-      if (!key || aiBusy || !st.order.length) return;
+      if (!key || aiBusy || !st.order.length) { if (!key) keyInput.focus(); return; }
       try {
         sessionStorage.setItem(KEY_STORE, key);
         if (rem.querySelector('input').checked) localStorage.setItem(KEY_STORE, key); else localStorage.removeItem(KEY_STORE);
       } catch (e) {}
-      callApi(key, run);
-    }));
+      run(key);
+    }
+    qsBox = el('div', 'pcg-ai-qs');
+    qsBox.run = function (b) { withKey(function (key) { aiDraft(key, b); }); };
+    var bar = el('div', 'pcg-bar');
+    bar.appendChild(button('btn pcg-ai-ask', u('ai_ask'), function (b) { withKey(function (key) { aiAsk(key, b); }); }));
+    bar.appendChild(button('btn btn-outline pcg-ai-run', u('ai_run'), function (b) { withKey(function (key) { aiTidy(key, b); }); }));
     bar.appendChild(button('pcg-reset', u('ai_forget'), function () {
       try { sessionStorage.removeItem(KEY_STORE); localStorage.removeItem(KEY_STORE); } catch (e) {}
       keyInput.value = '';
@@ -940,17 +999,27 @@
     }));
     adv.appendChild(bar);
     adv.appendChild(aiMsg);
+    adv.appendChild(qsBox);
+    renderQs();
     d.appendChild(adv);
+    if (st.qa.length) { d.open = adv.open = true; }
     return d;
   }
-  function callApi(key, btn) {
-    aiBusy = true;
-    btn.disabled = true;
-    outArea.readOnly = true;   // 待っている間に直した文を、戻ってきた文で上書きしないように
-    aiMsg.textContent = u('ai_running');
+  function renderQs() {   // AI からの質問と、読者の答え
+    if (!qsBox) return;
+    qsBox.innerHTML = '';
+    if (!st.qa.length) return;
+    qsBox.appendChild(el('p', 'pcg-info-h', u('ai_qs_h')));
+    st.qa.forEach(function (x) {
+      qsBox.appendChild(field(fill(u('op_h'), {n: x.n}) + '：' + x.q, x.a, function (v) { x.a = v; saveDraft(); }, {multi: true, rows: 2}));
+    });
+    qsBox.appendChild(button('btn pcg-ai-draft', u('ai_draft'), function (b) { qsBox.run(b); }));
+  }
+  function callApi(key, system, content, schema) {   // 返すのは文字列。住所・氏名は content に入れないこと
     count('ai-key');
-    var target = st, from = compose(true);
-    fetch(API_URL, {
+    var conf = {effort: 'low'};
+    if (schema) conf.format = {type: 'json_schema', schema: schema};
+    return fetch(API_URL, {
       method: 'POST',
       headers: {
         'content-type': 'application/json',
@@ -962,10 +1031,10 @@
       body: JSON.stringify({
         model: API_MODEL,
         max_tokens: 16000,
-        output_config: {effort: 'low'},
+        output_config: conf,
         fallbacks: 'default',
-        system: JA.out.ai_prompt.trim(),
-        messages: [{role: 'user', content: aiSource()}]
+        system: system,
+        messages: [{role: 'user', content: content}]
       })
     }).then(function (r) {
       return r.json().then(function (j) {
@@ -976,16 +1045,60 @@
       if (j.stop_reason === 'refusal' || j.stop_reason === 'max_tokens') throw new Error(j.stop_reason);
       var text = (j.content || []).filter(function (c) { return c.type === 'text'; }).map(function (c) { return c.text; }).join('').trim();
       if (!text) throw new Error('empty');
-      target.edited = text; target.by = 'ai'; target.from = from;
-      aiMsg.textContent = '';
-      update();
-    }).catch(function (e) {
+      return text;
+    });
+  }
+  function aiEnd(p, btn) {
+    aiBusy = true;
+    btn.disabled = true;
+    if (outArea) outArea.readOnly = true;   // 待っている間に直した文を、戻ってきた文で上書きしないように
+    aiMsg.textContent = u('ai_running');
+    p.then(function () { aiMsg.textContent = ''; }, function (e) {
       aiMsg.textContent = fill(u('ai_err'), {e: String(e && e.message || e).slice(0, 160)});
     }).then(function () {
       aiBusy = false;
       btn.disabled = false;
       if (outArea) outArea.readOnly = false;
     });
+  }
+  function putText(target, text, from, source) {   // AI の文を「できあがった意見文」に入れる。もとに無い数字を覚えておき、点検で知らせる
+    var known = numbers(source);
+    target.edited = text; target.by = 'ai'; target.from = from;
+    // 見出しの番号（意見1…）は数えない
+    target.stray = numbers(text.replace(/意見\s*\d+/g, '')).filter(function (n, i, a) { return known.indexOf(n) < 0 && a.indexOf(n) === i; });
+    update();
+  }
+  function aiTidy(key, btn) {
+    var target = st, from = compose(true), src = aiSource('');
+    aiEnd(callApi(key, prompt('ai_prompt'), src).then(function (t) { putText(target, t, from, src); }), btn);
+  }
+  function aiAsk(key, btn) {
+    var target = st, max = st.order.length;
+    count('ai-ask');
+    aiEnd(planText().then(function (p) {
+      return callApi(key, prompt('p_ask'), aiSource(p), {
+        type: 'object', additionalProperties: false, required: ['questions'],
+        properties: {questions: {type: 'array', items: {
+          type: 'object', additionalProperties: false, required: ['n', 'q'],
+          properties: {n: {type: 'integer', description: '意見の番号'}, q: {type: 'string', description: '質問の文'}}
+        }}}
+      });
+    }).then(function (t) {
+      var list = (JSON.parse(t).questions || []).filter(function (x) { return x && x.q; }).slice(0, 6);
+      if (!list.length) throw new Error('empty');
+      // 前の質問への答えは残す
+      var old = target.qa.filter(function (x) { return x.a.trim(); });
+      target.qa = old.concat(list.map(function (x) { return {n: Math.min(Math.max(1, x.n | 0), max), q: String(x.q), a: ''}; }));
+      if (target === st) { renderQs(); saveDraft(); var f = qsBox.querySelectorAll('textarea')[old.length]; if (f) f.focus(); }
+    }), btn);
+  }
+  function aiDraft(key, btn) {
+    var target = st, from = compose(true);
+    count('ai-draft');
+    aiEnd(planText().then(function (p) {
+      var src = aiSource(p, true);
+      return callApi(key, prompt('p_draft'), src).then(function (t) { putText(target, t, from, src); });
+    }), btn);
   }
 
   /* ---------- コピー ---------- */

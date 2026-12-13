@@ -1,0 +1,3051 @@
+{
+ "id": "53093",
+ "made": "2026-12-13",
+ "sources": [
+  "data/official_pages/pubcom_cases/53093-kyouikutaikoukyouikusinkoukihonkeikaku.txt"
+ ],
+ "base": [
+  {
+   "k": "taikou",
+   "p": "p.1〜12",
+   "src": {
+    "f": "53093-kyouikutaikoukyouikusinkoukihonkeikaku.txt",
+    "from": "第１部  第２次小牧市教育大綱",
+    "to": "第２章"
+   },
+   "dq": "計画期間は、令和９年度から令和18年度までの10年間とします。なお、本市の教育を取り巻く現状や課題、国や社会の動向等の変化に適切に対応するため、計画期間の開始から５年目となる令和13年度を目途に中間見直しを行います。",
+   "sub": [
+    {
+     "k": "a",
+     "p": "p.3〜4"
+    },
+    {
+     "k": "b",
+     "p": "p.4〜5"
+    },
+    {
+     "k": "c",
+     "p": "p.9"
+    },
+    {
+     "k": "d",
+     "p": "p.10"
+    },
+    {
+     "k": "e",
+     "p": "p.11"
+    },
+    {
+     "k": "f",
+     "p": "p.11"
+    },
+    {
+     "k": "g",
+     "p": "p.12"
+    }
+   ],
+   "n": [
+    {
+     "k": "n1",
+     "quote": "計画期間は、令和９年度から令和18年度までの10年間とします。なお、本市の教育を取り巻く現状や課題、国や社会の動向等の変化に適切に対応するため、計画期間の開始から５年目となる令和13年度を目途に中間見直しを行います。"
+    },
+    {
+     "k": "n2",
+     "quote": "アンケート調査（児童生徒・保護者・教員）、教員との意見交換会、総合教育会議を実施の上、策定を行いました。"
+    },
+    {
+     "k": "n3",
+     "quote": "郷土の歴史を礎に、市民とともに愛と夢、生きる力を育みます。"
+    }
+   ]
+  },
+  {
+   "k": "s1",
+   "p": "p.13〜16",
+   "src": {
+    "f": "53093-kyouikutaikoukyouikusinkoukihonkeikaku.txt",
+    "from": "第２章",
+    "to": "施策３  未来を見据えた新たな学校づくりの推進"
+   },
+   "dq": "市単独非常勤講師の配置を拡充する等、学びの質を高めるための指導体制を強化していくことを検討します。",
+   "sub": [
+    {
+     "k": "a",
+     "p": "p.14"
+    },
+    {
+     "k": "b",
+     "p": "p.14"
+    },
+    {
+     "k": "c",
+     "p": "p.14"
+    },
+    {
+     "k": "d",
+     "p": "p.14"
+    },
+    {
+     "k": "e",
+     "p": "p.15"
+    },
+    {
+     "k": "f",
+     "p": "p.15"
+    },
+    {
+     "k": "g",
+     "p": "p.16"
+    },
+    {
+     "k": "h",
+     "p": "p.16"
+    }
+   ],
+   "n": [
+    {
+     "k": "n1",
+     "quote": "研修等により教員の指導力向上を図るとともに市単独非常勤講師の配置を拡充する等、学びの質を高めるための指導体制を強化していくことを検討します。"
+    },
+    {
+     "k": "n2",
+     "quote": "アンケート調査結果によると、将来の夢や目標を「持っている」と回答した割合は約６割にとどまっており"
+    },
+    {
+     "k": "n3",
+     "quote": "一方で、児童生徒は協働的に学んではいますが、学びの深まりという点では課題も見られます。"
+    }
+   ]
+  },
+  {
+   "k": "s3",
+   "p": "p.17〜18",
+   "src": {
+    "f": "53093-kyouikutaikoukyouikusinkoukihonkeikaku.txt",
+    "from": "施策３  未来を見据えた新たな学校づくりの推進",
+    "to": "施策４  校種間連携の推進"
+   },
+   "dq": "特に児童生徒数の減少が著しい篠岡地区について令和８年２月に再編計画を策定し、第１期再編計画として令和９年４月に小学校５校、中学校３校を小学校２校、中学校２校に再編することとしました。また、今後の児童生徒の減少や学校施設の老朽化の状況を見ながら第２期再編計画を検討することとしています。",
+   "sub": [
+    {
+     "k": "a",
+     "p": "p.17"
+    },
+    {
+     "k": "b",
+     "p": "p.17"
+    },
+    {
+     "k": "c",
+     "p": "p.17"
+    },
+    {
+     "k": "d",
+     "p": "p.17"
+    },
+    {
+     "k": "e",
+     "p": "p.17"
+    },
+    {
+     "k": "f",
+     "p": "p.18"
+    },
+    {
+     "k": "g",
+     "p": "p.18"
+    }
+   ],
+   "n": [
+    {
+     "k": "n1",
+     "quote": "第２期の学校再編を具体的に進めていく段階で改めて地域住民との協議を行います。"
+    },
+    {
+     "k": "n2",
+     "quote": "第１期再編計画として令和９年４月に小学校５校、中学校３校を小学校２校、中学校２校に再編することとしました。また、今後の児童生徒の減少や学校施設の老朽化の状況を見ながら第２期再編計画を検討することとしています。"
+    },
+    {
+     "k": "n3",
+     "quote": "学校再編により通学区域の変更が想定されるため、通学路の安全確保や通学距離等を十分に検証し、通学区域等の検討を進めていく必要があります。"
+    }
+   ]
+  },
+  {
+   "k": "s4",
+   "p": "p.19〜21",
+   "src": {
+    "f": "53093-kyouikutaikoukyouikusinkoukihonkeikaku.txt",
+    "from": "施策４  校種間連携の推進",
+    "to": "多様な教育ニーズに対応した一人ひとりを大切にする"
+   },
+   "dq": "学校再編に伴い、施設を建て替える際には学校再編計画の検討と併せて、学校施設整備基本構想・基本計画を策定する中で、小中一貫教育の導入も含めた具体的な検討を進めていきます。",
+   "sub": [
+    {
+     "k": "a",
+     "p": "p.19"
+    },
+    {
+     "k": "b",
+     "p": "p.19"
+    },
+    {
+     "k": "c",
+     "p": "p.19"
+    },
+    {
+     "k": "d",
+     "p": "p.20"
+    },
+    {
+     "k": "e",
+     "p": "p.20"
+    },
+    {
+     "k": "f",
+     "p": "p.21"
+    },
+    {
+     "k": "g",
+     "p": "p.21"
+    },
+    {
+     "k": "h",
+     "p": "p.21"
+    },
+    {
+     "k": "i",
+     "p": "p.21"
+    }
+   ],
+   "n": [
+    {
+     "k": "n1",
+     "quote": "学校再編に伴い、施設を建て替える際には学校再編計画の検討と併せて、学校施設整備基本構想・基本計画を策定する中で、小中一貫教育の導入も含めた具体的な検討を進めていきます。"
+    },
+    {
+     "k": "n2",
+     "quote": "国が示す令和８年度から令和13年度までの改革実行期間を見据え、中学校部活動の地域展開に向けて、地域の受け皿づくりや指導人材の確保"
+    },
+    {
+     "k": "n3",
+     "quote": "コーディネーターの固定化による後継者不足が懸念されています。また、学校再編にともなうコーディネーターの配置方法について検討を進める必要があります。"
+    }
+   ]
+  },
+  {
+   "k": "g2",
+   "p": "p.22〜28",
+   "src": {
+    "f": "53093-kyouikutaikoukyouikusinkoukihonkeikaku.txt",
+    "from": "多様な教育ニーズに対応した一人ひとりを大切にする",
+    "to": "未来につなげる、安全・安心で充実した教育環境"
+   },
+   "ref": 4,
+   "sub": [
+    {
+     "k": "a",
+     "p": "p.22〜23"
+    },
+    {
+     "k": "b",
+     "p": "p.23"
+    },
+    {
+     "k": "c",
+     "p": "p.24〜25"
+    },
+    {
+     "k": "d",
+     "p": "p.25"
+    },
+    {
+     "k": "e",
+     "p": "p.26"
+    },
+    {
+     "k": "f",
+     "p": "p.26"
+    },
+    {
+     "k": "g",
+     "p": "p.27"
+    },
+    {
+     "k": "h",
+     "p": "p.27"
+    },
+    {
+     "k": "i",
+     "p": "p.28"
+    }
+   ],
+   "n": [
+    {
+     "k": "n1",
+     "quote": "本市の小中学校に通う、日本語指導が必要な児童生徒数は、市全体の児童生徒が減少する中にあっても、高止まり傾向となっています。"
+    },
+    {
+     "k": "n2",
+     "quote": "障がいのある児童生徒への特別支援教育を「重要（非常に重要＋重要）」と捉える割合が約７割となっている一方、満足度は約３割に留まっています。"
+    },
+    {
+     "k": "n3",
+     "quote": "スクールソーシャルワーカーの拠点などを集約した「総合教育支援センター（仮称）」の整備に向けて調査・研究を行います。"
+    }
+   ]
+  },
+  {
+   "k": "g3",
+   "p": "p.29〜33",
+   "src": {
+    "f": "53093-kyouikutaikoukyouikusinkoukihonkeikaku.txt",
+    "from": "未来につなげる、安全・安心で充実した教育環境",
+    "to": "施策13  地域と連携した安全な環境づくり"
+   },
+   "dq": "学校施設は、老朽化による改修等が生じやすい築30年以上の建物が全体の約80％を占めており、耐震性や防犯性を含めた安全・安心な教育環境の維持・向上のため、今後、大規模な改修工事等が必要になります。",
+   "sub": [
+    {
+     "k": "a",
+     "p": "p.29〜30"
+    },
+    {
+     "k": "b",
+     "p": "p.30"
+    },
+    {
+     "k": "c",
+     "p": "p.30"
+    },
+    {
+     "k": "d",
+     "p": "p.31〜32"
+    },
+    {
+     "k": "e",
+     "p": "p.32"
+    },
+    {
+     "k": "f",
+     "p": "p.33"
+    },
+    {
+     "k": "g",
+     "p": "p.33"
+    },
+    {
+     "k": "h",
+     "p": "p.33"
+    },
+    {
+     "k": "i",
+     "p": "p.33"
+    }
+   ],
+   "n": [
+    {
+     "k": "n1",
+     "quote": "学校施設は、老朽化による改修等が生じやすい築30年以上の建物が全体の約80％を占めており、耐震性や防犯性を含めた安全・安心な教育環境の維持・向上のため、今後、大規模な改修工事等が必要になります。"
+    },
+    {
+     "k": "n2",
+     "quote": "学校施設の安全性について「重要」と回答した保護者の割合が９割以上と高くなっている一方、満足度は約６割となっています。"
+    },
+    {
+     "k": "n3",
+     "quote": "ＩＣＴは学習の可能性を広げる有効な手段である一方で、過度な依存や利用方法によっては、児童生徒の言語能力や書く力、対面でのコミュニケーション能力の育成に影響を及ぼすことも懸念されています。"
+    }
+   ]
+  },
+  {
+   "k": "s13",
+   "p": "p.34",
+   "src": {
+    "f": "53093-kyouikutaikoukyouikusinkoukihonkeikaku.txt",
+    "from": "施策13  地域と連携した安全な環境づくり",
+    "to": "一人ひとりのウェルビーイングを高める豊かな心の"
+   },
+   "ref": 3,
+   "sub": [
+    {
+     "k": "a",
+     "p": "p.34"
+    },
+    {
+     "k": "b",
+     "p": "p.34"
+    },
+    {
+     "k": "c",
+     "p": "p.34"
+    },
+    {
+     "k": "d",
+     "p": "p.34"
+    },
+    {
+     "k": "e",
+     "p": "p.34"
+    }
+   ],
+   "n": [
+    {
+     "k": "n1",
+     "quote": "学校再編に伴う遠距離通学への対応として運行するスクールバスにおいては、児童の安全確保が最優先事項となるため、送迎時における児童の安全対策を進める必要があります。"
+    },
+    {
+     "k": "n2",
+     "quote": "通学路パトロールボランティアは減少傾向にあり、人材確保が課題です。"
+    },
+    {
+     "k": "n3",
+     "quote": "登下校時の児童生徒の安全を確保するため、看板や標識の設置及びカラー塗装を行います。"
+    }
+   ]
+  },
+  {
+   "k": "g4",
+   "p": "p.35〜40",
+   "src": {
+    "f": "53093-kyouikutaikoukyouikusinkoukihonkeikaku.txt",
+    "from": "一人ひとりのウェルビーイングを高める豊かな心の",
+    "to": "生涯にわたり学び、活躍できるまちづくり"
+   },
+   "dq": "アンケート調査結果では、学校の授業後や休日に本を「ほとんど読まない」と回答した児童生徒の割合が約３割となっています。",
+   "sub": [
+    {
+     "k": "a",
+     "p": "p.36"
+    },
+    {
+     "k": "b",
+     "p": "p.36"
+    },
+    {
+     "k": "c",
+     "p": "p.36"
+    },
+    {
+     "k": "d",
+     "p": "p.37"
+    },
+    {
+     "k": "e",
+     "p": "p.39"
+    },
+    {
+     "k": "f",
+     "p": "p.39"
+    },
+    {
+     "k": "g",
+     "p": "p.39"
+    },
+    {
+     "k": "h",
+     "p": "p.40"
+    },
+    {
+     "k": "i",
+     "p": "p.40"
+    }
+   ],
+   "n": [
+    {
+     "k": "n1",
+     "quote": "こどもたちの様子や人間関係をきめ細かく把握する体制により、いじめ認知件数は増加していますが、今後も学校、関係機関と連携しながら、いじめの未然防止、早期発見、早期対応に取り組む必要があります。"
+    },
+    {
+     "k": "n2",
+     "quote": "アンケート調査結果では、学校の授業後や休日に本を「ほとんど読まない」と回答した児童生徒の割合が約３割となっています。"
+    },
+    {
+     "k": "n3",
+     "quote": "自分に「よいところがある（そう思う・どちらかといえばそう思う）」と肯定的に回答した児童生徒の割合は約８割となっています。"
+    }
+   ]
+  },
+  {
+   "k": "g5",
+   "p": "p.41〜46",
+   "src": {
+    "f": "53093-kyouikutaikoukyouikusinkoukihonkeikaku.txt",
+    "from": "生涯にわたり学び、活躍できるまちづくり",
+    "to": "誰もが参加できるスポーツ活動の展開と健やかな体の"
+   },
+   "dq": "令和８年４月１日から、市民センター図書室にＩＣＴ機器を導入し、貸出・返却を利用者自身で行えるようにした上で、利用の少ない午後５時～午後８時を無人で運営することとしました。",
+   "sub": [
+    {
+     "k": "a",
+     "p": "p.41〜42"
+    },
+    {
+     "k": "b",
+     "p": "p.41"
+    },
+    {
+     "k": "c",
+     "p": "p.42"
+    },
+    {
+     "k": "d",
+     "p": "p.42・p.44"
+    },
+    {
+     "k": "e",
+     "p": "p.43〜44"
+    },
+    {
+     "k": "f",
+     "p": "p.44"
+    },
+    {
+     "k": "g",
+     "p": "p.45〜46"
+    },
+    {
+     "k": "h",
+     "p": "p.45"
+    },
+    {
+     "k": "i",
+     "p": "p.46"
+    }
+   ],
+   "n": [
+    {
+     "k": "n1",
+     "quote": "増加し続ける図書館の管理運営費の削減を図るため、令和８年４月１日から、市民センター図書室にＩＣＴ機器を導入し、貸出・返却を利用者自身で行えるようにした上で、利用の少ない午後５時～午後８時を無人で運営することとしました。"
+    },
+    {
+     "k": "n2",
+     "quote": "働く世代や子育て世帯においては、仕事や家庭の事情などにより、学習できる時間や場所が限られており、講座への参加などの学習機会が得られにくい状況が見られます。"
+    },
+    {
+     "k": "n3",
+     "quote": "市民会館では施設・設備の老朽化が進んでおり、安全で快適な利用環境の維持・向上が課題となっています。"
+    }
+   ]
+  },
+  {
+   "k": "g6",
+   "p": "p.47〜51",
+   "src": {
+    "f": "53093-kyouikutaikoukyouikusinkoukihonkeikaku.txt",
+    "from": "誰もが参加できるスポーツ活動の展開と健やかな体の",
+    "to": "郷土の歴史・文化の保存と次世代への継承"
+   },
+   "dq": "スポーツを実施する時間や機会を確保しにくい働く世代や子育て世代、女性などが、生活状況に応じて無理なく体を動かせるよう、既存事業の内容や実施方法を工夫するとともに、日常生活の中で取り組める運動や身近なスポーツ活動に関する情報を発信します。",
+   "sub": [
+    {
+     "k": "a",
+     "p": "p.48"
+    },
+    {
+     "k": "b",
+     "p": "p.48"
+    },
+    {
+     "k": "c",
+     "p": "p.49"
+    },
+    {
+     "k": "d",
+     "p": "p.49"
+    },
+    {
+     "k": "e",
+     "p": "p.50"
+    },
+    {
+     "k": "f",
+     "p": "p.50"
+    },
+    {
+     "k": "g",
+     "p": "p.51"
+    },
+    {
+     "k": "h",
+     "p": "p.51"
+    },
+    {
+     "k": "i",
+     "p": "p.51"
+    }
+   ],
+   "n": [
+    {
+     "k": "n1",
+     "quote": "５年前と比較して児童生徒の「健康・体力」が低下していると感じる教職員の割合が４割半ばとなっており"
+    },
+    {
+     "k": "n2",
+     "quote": "残食率の改善には、食育の充実、児童生徒が食べやすい献立の工夫などを総合的に進める必要があります。"
+    },
+    {
+     "k": "n3",
+     "quote": "スポーツ施設の整備や機能の見直しに当たっては、民間による施設やサービスの提供状況も踏まえ、公共施設が担う役割や必要な機能を検討します。"
+    }
+   ]
+  },
+  {
+   "k": "g7",
+   "p": "p.52〜57",
+   "src": {
+    "f": "53093-kyouikutaikoukyouikusinkoukihonkeikaku.txt",
+    "from": "郷土の歴史・文化の保存と次世代への継承",
+    "to": "第３章   計画の推進体制"
+   },
+   "dq": "市内企業などによる保護活動に対する理解や参加は得られるようになってきたものの、除草作業や自生周りの草刈など継続的に行う作業の担い手は、不足しています。",
+   "sub": [
+    {
+     "k": "a",
+     "p": "p.52〜53"
+    },
+    {
+     "k": "b",
+     "p": "p.52"
+    },
+    {
+     "k": "c",
+     "p": "p.53"
+    },
+    {
+     "k": "d",
+     "p": "p.54"
+    },
+    {
+     "k": "e",
+     "p": "p.54"
+    },
+    {
+     "k": "f",
+     "p": "p.55"
+    },
+    {
+     "k": "g",
+     "p": "p.55"
+    },
+    {
+     "k": "h",
+     "p": "p.56〜57"
+    },
+    {
+     "k": "i",
+     "p": "p.57"
+    }
+   ],
+   "n": [
+    {
+     "k": "n1",
+     "quote": "除草作業や自生周りの草刈など継続的に行う作業の担い手は、不足しています。"
+    },
+    {
+     "k": "n2",
+     "quote": "本市においても、維持・管理ができなくなっているものもあるなど、次世代への継承が課題となっています。"
+    },
+    {
+     "k": "n3",
+     "quote": "現在では巨木化・老木化が進んでおり、落枝や倒木が相次いでいます。"
+    }
+   ]
+  },
+  {
+   "k": "plan",
+   "p": "p.58〜73",
+   "src": {
+    "f": "53093-kyouikutaikoukyouikusinkoukihonkeikaku.txt",
+    "from": "第３章   計画の推進体制",
+    "to": "２  策定の経過"
+   },
+   "dq": "毎年度、担当課が推進状況や課題等を整理して自己評価を行い、その結果を教育委員会事務局が取りまとめ、外部委員会において推進状況の確認・評価を行います。そしてその結果を議会に報告し、広く市民や保護者等に公表するとともに、必要に応じて改善を図り",
+   "sub": [
+    {
+     "k": "a",
+     "p": "p.58"
+    },
+    {
+     "k": "b",
+     "p": "p.58"
+    },
+    {
+     "k": "c",
+     "p": "p.58"
+    },
+    {
+     "k": "d",
+     "p": "p.59"
+    },
+    {
+     "k": "e",
+     "p": "p.60〜61"
+    },
+    {
+     "k": "f",
+     "p": "p.62〜65"
+    },
+    {
+     "k": "g",
+     "p": "p.66〜68"
+    },
+    {
+     "k": "h",
+     "p": "p.69〜73"
+    }
+   ],
+   "n": [
+    {
+     "k": "n1",
+     "quote": "そしてその結果を議会に報告し、広く市民や保護者等に公表するとともに、必要に応じて改善を図り、次年度以降の施策・事業の展開に反映させながら、より良い教育行政の推進に努めます。なお、この点検・評価は、教育委員会基本方針（下図のPlan（計画））に重点施策として位置付けた取組を対象として実施しますが"
+    },
+    {
+     "k": "n2",
+     "quote": "施策３  地区別の学校再編計画の策定数"
+    },
+    {
+     "k": "n3",
+     "quote": "計画期間中においても、必要に応じて適宜新たな課題に適切に対応できるよう、施策・取組の検討を進め、迅速な対応を図ります。"
+    }
+   ]
+  }
+ ],
+ "lang": {
+  "ja": {
+   "taikou": {
+    "l": "第1部 教育大綱（基本理念・基本目標）、第2部 第1章 計画の位置づけと期間",
+    "d": "愛と夢、生きる力を育てることを教育の基本理念にし、めざす人の姿を3つ、基本目標を7つあげています。計画の期間は令和9年度から令和18年度までの10年間で、5年目の令和13年度をめどに中間の見直しをするとしています。",
+    "sub": {
+     "a": "基本理念と目指す人間像",
+     "b": "基本目標（7つ）",
+     "c": "計画策定の背景と趣旨",
+     "d": "計画の位置づけ",
+     "e": "計画の期間",
+     "f": "策定の体制",
+     "g": "26の施策の体系"
+    },
+    "n": {
+     "n1": "案の p.11 では、計画の期間を令和9年度から令和18年度までの10年間とし、令和13年度をめどに中間の見直しをするとしています。",
+     "n2": "案の p.11 では、児童生徒・保護者・教員へのアンケートや、教員との意見交換会などをへて計画をつくったとしています。",
+     "n3": "案の p.3 では、郷土の歴史をもとに、愛と夢、生きる力を育てることを教育の基本理念としています。"
+    },
+    "ask": [
+     "10年後、まちの子どもたちに身についていてほしい力は何ですか。",
+     "10年の計画を途中で見直すとき、どんなことを確かめてほしいですか。",
+     "学校や教育について思っていることを、ふだんどんな方法で伝えていますか。"
+    ]
+   },
+   "s1": {
+    "l": "基本目標1 施策1・2 「学び合う学び」と探究の授業、英語教育、キャリア教育",
+    "d": "子どもどうしが学び合う授業と、自分で問いを見つけて調べる「探究的な活動」を進めるとしています。市が独自に配置する非常勤講師を増やすなど、指導の体制を強めることを検討するとしています。英語の授業の改善、職場体験などのキャリア教育、スポーツ選手から話を聞く「夢の教室」もあげています。",
+    "sub": {
+     "a": "「学び合う学び」の推進と探究的な活動の充実を図る授業",
+     "b": "特色ある学校づくりの推進",
+     "c": "外部人材の活用",
+     "d": "学びの質を高める指導体制の強化（市単独の非常勤講師）",
+     "e": "小中学校における英語教育の推進",
+     "f": "社会的・職業的自立をめざしたキャリア教育の推進",
+     "g": "「夢の教室」の実施",
+     "h": "こども夢・チャレンジ事業の展開"
+    },
+    "n": {
+     "n1": "案の p.14 では、市が独自に配置する非常勤講師を増やすなど、指導の体制を強めることを検討するとしています。",
+     "n2": "案の p.15 では、アンケートで将来の夢や目標を「持っている」と答えた割合は約6割だったと示しています。",
+     "n3": "案の p.13 では、「学び合う学び」に20年以上取り組んできた一方、学びの深まりには課題も見られるとしています。"
+    },
+    "ask": [
+     "お子さんの授業の様子を見て、先生の人数をどう感じますか。",
+     "学校の授業で「もっと知りたい」と思うのは、どんなときですか。",
+     "職場体験や英語の授業について、よかったことや変えてほしいことはありますか。"
+    ]
+   },
+   "s3": {
+    "l": "施策3 未来を見据えた新たな学校づくりの推進（学校再編・通学路・スクールバス）",
+    "d": "篠岡地区では、第1期として令和9年4月に小学校5校を2校に、中学校3校を2校に再編することにしたと書いています。第2期は、児童生徒の減り方や校舎の古さを見ながら検討し、具体的に進める段階で改めて地域住民と協議するとしています。巾下・北里地区でも協議をして再編計画づくりを進めるとしています。通学路の合同点検と対策を行い、スクールバスを入れるときは安全で安定した運行の体制づくりに努めるとしています。",
+    "sub": {
+     "a": "現状・課題：児童生徒数の減少と学校施設の老朽化",
+     "b": "現状・課題：篠岡地区の学校再編（第1期・第2期）",
+     "c": "現状・課題：通学区域の変更と通学路・通学距離の検証",
+     "d": "適正規模・適正配置に関する地域協議・計画策定：篠岡地区の第2期",
+     "e": "適正規模・適正配置に関する地域協議・計画策定：巾下地区・北里地区",
+     "f": "通学路の交通安全対策の実施",
+     "g": "スクールバス導入の検討"
+    },
+    "n": {
+     "n1": "案の p.17 では、篠岡地区の第2期の学校再編を具体的に進める段階で、改めて地域住民との協議を行うとしています。",
+     "n2": "案の p.17 では、小学校5校と中学校3校を2校ずつにする令和9年4月の第1期に続き、児童生徒の減少や校舎の老朽化を見ながら第2期を検討するとしています。",
+     "n3": "案の p.17 では、北里・巾下地区の検討で、再編による通学区域の変更を想定し、通学路の安全や通学距離などを十分に検証する必要があるとしています。"
+    },
+    "ask": [
+     "いまの学校までの道のりや時間はどのくらいですか。再編のあとはどう変わりますか。",
+     "第2期の再編について地域で話し合うとき、いつ、どんな形なら参加しやすいですか。",
+     "人数の多い学校と少ない学校のそれぞれで、よかったことや困ったことはありますか。"
+    ]
+   },
+   "s4": {
+    "l": "基本目標1 施策4・5 小中一貫教育、学校と地域の連携、放課後、部活動の地域展開",
+    "d": "再編で学校を建て替えるときは、小中一貫教育を取り入れることも含めて検討するとしています。幼児期から高校までの学びのつながりを強め、学校と地域をつなぐコーディネーターの派遣や、放課後に安全に過ごせる場づくりを行うとしています。中学校の部活動を地域で支えるための受け皿づくりや、指導者の確保もあげています。",
+    "sub": {
+     "a": "学びの連続性を意識した教育の推進",
+     "b": "小中一貫教育に向けた調査・研究",
+     "c": "教育・保育の質の向上（幼保小の接続）",
+     "d": "コミュニティ・スクールの推進",
+     "e": "学校地域コーディネーター派遣事業の実施",
+     "f": "放課後子ども教室の実施",
+     "g": "放課後子ども総合プランの実施",
+     "h": "中学校部活動の地域展開への対応",
+     "i": "家庭教育支援の充実"
+    },
+    "n": {
+     "n1": "案の p.19 では、学校再編で施設を建て替えるときに、小中一貫教育の導入も含めて具体的に検討するとしています。",
+     "n2": "案の p.21 では、令和13年度までの国の改革期間を見すえ、中学校の部活動を支える地域の受け皿づくりと指導者の確保を進めるとしています。",
+     "n3": "案の p.20 では、学校地域コーディネーターの後継者不足が心配され、再編に伴う配置の方法も検討が必要だとしています。"
+    },
+    "ask": [
+     "お子さんが放課後に過ごす場所は、いまどこですか。過ごしやすいと感じていますか。",
+     "中学校の部活動を地域で行うことになったら、お子さんやご家庭の生活はどう変わりますか。",
+     "小学校と中学校の9年間を続けて学ぶ形について、よいと思う点や気になる点はありますか。"
+    ]
+   },
+   "g2": {
+    "l": "基本目標2 多様な教育ニーズへの対応（不登校、特別支援教育、外国にルーツを持つ子ども、就学・進学の支援）",
+    "d": "一人ひとりの事情に合わせた教育を2つめの基本目標にしています。不登校の子への支援、特別支援教育、日本語の指導が必要な子への教育、経済的に苦しい家庭への就学援助などを並べています。",
+    "sub": {
+     "a": "施策6 不登校児童生徒への支援の充実",
+     "b": "総合教育支援センター（仮称）の整備",
+     "c": "施策7 特別支援教育体制の充実",
+     "d": "通級指導教室の実施",
+     "e": "施策8 外国にルーツを持つ児童生徒への教育の推進",
+     "f": "日本語初期教室の整備",
+     "g": "施策9 学習支援「駒来塾」",
+     "h": "施策9 就学援助（給食費・学用品費などの援助）",
+     "i": "施策9 学校給食費の無償化、私立高校等授業料の補助"
+    },
+    "n": {
+     "n1": "案の p.26 では、日本語の指導が必要な児童生徒の数は、市全体の児童生徒が減る中でも、多いまま続く傾向だとしています。",
+     "n2": "案の p.24 では、アンケートで特別支援教育を「重要」とした割合は約7割、満足度は約3割だったと示しています。",
+     "n3": "案の p.23 では、不登校の支援や相談の場を集めた「総合教育支援センター（仮称）」の整備に向けて調査・研究をするとしています。"
+    },
+    "ask": [
+     "学校や子どものことで困ったとき、どこに、だれに相談していますか。",
+     "日本語がまだ得意でない子どもや保護者にとって、学校のどんな場面が難しいですか。",
+     "支援の必要な子どもが学校で受けている手助けについて、よい点や気になる点はありますか。"
+    ]
+   },
+   "g3": {
+    "l": "基本目標3 施策10〜12 教育DX・ICT、教職員の働き方改革、学校施設",
+    "d": "1人1台のタブレットを授業に生かしながら、手書きや対話、実験などの体験も大切にするとしています。教員の業務量を管理し、忙しさを減らす取り組みも進めるとしています。学校の建物は築30年以上が全体の約80％をしめ、計画的な改修や、児童生徒の数に合わせて施設の総量を適正にすることが必要だとしています。",
+    "sub": {
+     "a": "施策10 教育DX・ICT活用教育の推進",
+     "b": "情報モラル教育、デジタル・シティズンシップ教育",
+     "c": "生成AIの活用促進",
+     "d": "施策11 教職員等の働き方改革の推進と資質や指導力の向上",
+     "e": "水泳授業の民間委託",
+     "f": "施策12 安全・安心な学校施設づくりの推進",
+     "g": "学校施設長寿命化計画の見直し",
+     "h": "学校施設の設備改修",
+     "i": "教材等備品の整備・充実"
+    },
+    "n": {
+     "n1": "案の p.33 では、築30年以上の学校の建物が全体の約80％をしめ、今後、大規模な改修工事などが必要になるとしています。",
+     "n2": "案の p.33 では、学校施設の安全性を「重要」と答えた保護者は9割以上、満足度は約6割だったと示しています。",
+     "n3": "案の p.29 では、ICTは学びの可能性を広げる一方、頼りすぎると書く力や対面で話す力に影響する心配もあるとしています。"
+    },
+    "ask": [
+     "学校の建物で、古さや使いにくさを感じた所や、直ってよかった所はありますか。",
+     "お子さんのタブレットの使い方を見て、よいと思うことや心配なことは何ですか。",
+     "先生の忙しさや、先生が子どもと向き合う時間について、感じていることはありますか。"
+    ]
+   },
+   "s13": {
+    "l": "基本目標3 施策13 地域と連携した安全な環境づくり（通学路・スクールバス・見守り）",
+    "d": "通学路の合同点検、看板や標識、色の塗装で登下校の安全を守るとしています。再編で遠くから通う子のためのスクールバスは安全を最優先にし、見守りのボランティアが減っていることも課題に挙げています。",
+    "sub": {
+     "a": "児童生徒の安全意識の向上（セルフディフェンス講座）",
+     "b": "地域ぐるみの見守り体制の強化",
+     "c": "自転車の安全で適正な利用に関する啓発",
+     "d": "通学路の交通安全対策の実施",
+     "e": "スクールバス導入の検討"
+    },
+    "n": {
+     "n1": "案の p.34 では、再編で遠くから通う児童のためのスクールバスは安全の確保が最優先で、送り迎えのときの安全対策を進める必要があるとしています。",
+     "n2": "案の p.34 では、通学路パトロールボランティアは減る傾向にあり、人材の確保が課題だとしています。",
+     "n3": "案の p.34 では、登下校の安全のため、通学路に看板や標識を設け、カラー塗装を行うとしています。"
+    },
+    "ask": [
+     "スクールバスに乗るとしたら、乗り場の場所や時間は、どんな形だと使いやすいですか。",
+     "お子さんの通学路で、気をつけてほしい場所や、安心して歩ける場所はどこですか。",
+     "登下校の見守りをしたことはありますか。続けやすい点や続けにくい点は何でしたか。"
+    ]
+   },
+   "g4": {
+    "l": "基本目標4 豊かな心の育成（道徳・社会性、体験・交流、読書、青少年健全育成）",
+    "d": "命や性、人権についての学び、いじめの早い発見と対応、自然体験や北海道八雲町との学習交流、読書に親しむ機会づくり、あいさつ運動など地域と協力した活動をあげています。休みの日などに本を「ほとんど読まない」と答えた児童生徒が約3割いることや、自分に「よいところがある」と思う児童生徒が約8割いることも示しています。",
+    "sub": {
+     "a": "生命（いのち）の安全教育の推進",
+     "b": "道徳教育・人権教育の推進",
+     "c": "いじめの未然防止、早期発見、早期対応",
+     "d": "学校外活動・体験活動の充実、八雲町児童生徒との学習交流",
+     "e": "学校における読書活動の推進",
+     "f": "ブックスタート事業、おはなし会やイベントの実施",
+     "g": "電子書籍の活用の検討",
+     "h": "小牧市少年センターにおける活動の充実",
+     "i": "小牧市青少年健全育成市民会議の支援"
+    },
+    "n": {
+     "n1": "案の p.35 では、子どもの様子をきめ細かくつかむ体制によりいじめの認知件数は増えていて、今後も早い発見と対応が必要だとしています。",
+     "n2": "案の p.38 では、授業のあとや休日に本を「ほとんど読まない」と答えた児童生徒が約3割だったと示しています。",
+     "n3": "案の p.37 では、自分に「よいところがある」と思う児童生徒は、どちらかといえばを含めて約8割だったと示しています。"
+    },
+    "ask": [
+     "お子さんやあなた自身が、学校で困ったときに話せる相手はだれですか。",
+     "ふだん本を手に取るきっかけは、学校、図書館、家庭などのどこにありますか。",
+     "自然体験や地域の行事、ほかのまちとの交流で、心に残っていることはありますか。"
+    ]
+   },
+   "g5": {
+    "l": "基本目標5 生涯学習・文化芸術・図書館",
+    "d": "夜間や休日、短時間、託児つき、オンラインなど、参加しやすい講座を組み合わせるとしています。公演や展覧会、こども・若者の文化体験、発表の機会を設け、施設は計画的に改修するとしています。図書館では、市民センター図書室にICT機器を入れて自分で貸出・返却できるようにし、午後5時から8時を無人で運営することとしたと書いています。",
+    "sub": {
+     "a": "施策18 生涯学習環境の充実",
+     "b": "社会の変化に応じた学習機会の充実",
+     "c": "学びのコーディネート機能の充実（こまなびサロン）",
+     "d": "利用しやすい施設環境の整備",
+     "e": "施策19 文化・芸術に親しむ環境づくり",
+     "f": "こども・若者の文化・芸術体験と継続的な活動の充実",
+     "g": "施策20 図書館サービスの充実",
+     "h": "図書館資料の充実、デジタル資料の充実",
+     "i": "図書館・各図書室等の連携"
+    },
+    "n": {
+     "n1": "案の p.45 では、図書館の費用を減らすため、令和8年4月から市民センター図書室の午後5時〜8時を無人で運営することとしたと示しています。",
+     "n2": "案の p.41 では、働く世代や子育て世帯は学べる時間や場所が限られ、講座などに参加しにくい状況が見られるとしています。",
+     "n3": "案の p.43 では、市民会館は施設や設備の老朽化が進み、安全で快適に使える状態を保つことなどが課題だとしています。"
+    },
+    "ask": [
+     "図書館や市民センター図書室を、いつ、どんなときに使いますか。",
+     "講座やサークルに参加するとしたら、どんな時間や場所、内容がよいですか。",
+     "市内で音楽や美術、演劇などにふれる機会は、いまどのくらいありますか。"
+    ]
+   },
+   "g6": {
+    "l": "基本目標6 スポーツ・体力づくり・食育",
+    "d": "子どもから高齢者まで、年齢や体力などに応じて参加できる教室や大会を行い、時間をとりにくい働く世代や子育て世代なども体を動かしやすいよう工夫するとしています。体育の授業などを通じた子どもの体力づくりも進めるとしています。給食では、食育、食物アレルギーへの対応、地元の農作物を提供する農家を増やすことをあげています。",
+    "sub": {
+     "a": "ライフステージや関心に応じたスポーツ機会の充実",
+     "b": "スポーツによる健康・体力づくりの推進",
+     "c": "地域スポーツを支える人材・団体との連携",
+     "d": "安全で持続可能なスポーツ施設環境の整備",
+     "e": "施策22 こどもの体力の向上・健やかな体づくり",
+     "f": "運動系部活動における支援体制の整備",
+     "g": "栄養教諭・学校栄養職員等による食育・給食指導の充実",
+     "h": "食物アレルギーへの対応",
+     "i": "給食における地産地消"
+    },
+    "n": {
+     "n1": "案の p.50 では、5年前とくらべて児童生徒の健康・体力が下がったと感じる教職員が4割半ばだったと示しています。",
+     "n2": "案の p.51 では、給食の食べ残しの割合を改善するには、食育や食べやすい献立の工夫などが必要だとしています。",
+     "n3": "案の p.49 では、スポーツ施設の整備や見直しでは、民間の施設の状況もふまえて公共施設の役割を検討するとしています。"
+    },
+    "ask": [
+     "あなたやご家族が体を動かす場所は、いまどこですか。使いやすいと感じますか。",
+     "お子さんは、給食について家でどんな話をしますか。",
+     "あなたの子どものころと今とで、外で体を動かして遊ぶ時間はどう違いますか。"
+    ]
+   },
+   "g7": {
+    "l": "基本目標7 郷土の歴史・文化の継承（文化財、史跡小牧山）",
+    "d": "文化財の指定や調査、伝統芸能などの記録と情報の発信を進めるとしています。大草のマメナシ自生地は、草刈りなどを続ける担い手が足りないとし、保護活動に新しく加わる人を増やすよう進めるとしています。こまき歴史発見館の活用、小牧山の大手道の整備、古くなった木の管理などもあげています。",
+    "sub": {
+     "a": "施策24 伝統文化の継承と文化財の保護・魅力の発信",
+     "b": "埋蔵文化財の調査・記録保存",
+     "c": "地域の伝統文化・伝統芸能の継承・保存",
+     "d": "「大草のマメナシ自生地」の保護",
+     "e": "古文書・歴史に関する講座等の開催",
+     "f": "民俗資料の活用",
+     "g": "こまき歴史発見館の周知・活用",
+     "h": "施策26 史跡小牧山の整備・活用",
+     "i": "小牧山の適切な維持管理"
+    },
+    "n": {
+     "n1": "案の p.54 では、大草のマメナシ自生地は、除草や草刈りなどを続ける担い手が不足しているとしています。",
+     "n2": "案の p.52 では、市内に残る伝統文化・芸能には維持や管理ができなくなっているものもあり、受け継ぐことが課題だとしています。",
+     "n3": "案の p.56 では、小牧山の木は大きく古くなり、枝が落ちたり木が倒れたりすることが相次いでいるとしています。"
+    },
+    "ask": [
+     "地域のお祭りや昔からの行事に、どんなかかわりがありますか。",
+     "大草のマメナシや小牧山などを訪ねて、印象に残ったことは何ですか。",
+     "地域の歴史や自然について、子どもたちに伝えたいことや見せたい場所はありますか。"
+    ]
+   },
+   "plan": {
+    "l": "第2部 第3章 計画の推進体制（点検・評価、指標の一覧）、資料編",
+    "d": "毎年度、重点施策にした取り組みについて担当課が自己評価し、外部の委員会が確かめ、結果を議会に報告して公表するとしています。ほかの取り組みも担当課が自己評価するとしています。指標の一覧では、施策ごとに令和7年度の値と、めざす方向を矢印で示しています。資料編には、これまでの取組状況や用語の説明があります。",
+    "sub": {
+     "a": "計画の周知と各種情報の収集・発信",
+     "b": "関係機関等との協働による推進体制",
+     "c": "変化する社会情勢や新たな課題等への対応",
+     "d": "PDCAサイクルによる推進（毎年度の点検・評価と公表）",
+     "e": "評価指標の考え方、指標一覧",
+     "f": "資料編 これまでの取組状況",
+     "g": "資料編 策定の経過、検討組織",
+     "h": "資料編 用語集"
+    },
+    "n": {
+     "n1": "案の p.59 では、毎年度の点検・評価は重点施策にした取り組みを対象に行い、結果を議会に報告して公表するとしています。",
+     "n2": "案の p.60 では、施策3（新たな学校づくり）の成果をはかる指標を「地区別の学校再編計画の策定数」としています。",
+     "n3": "案の p.58 では、計画の期間中も、必要に応じて新しい課題に対応できるよう施策や取り組みの検討を進めるとしています。"
+    },
+    "ask": [
+     "この計画がうまく進んだかどうかを、あなたなら何を見て確かめますか。",
+     "市の取り組みの結果は、どんな方法で知らせてもらうと受け取りやすいですか。",
+     "この10年ほどで、市の学校や教育のどこが変わったと感じますか。"
+    ]
+   }
+  },
+  "en": {
+   "taikou": {
+    "l": "Part 1: Education Charter (basic philosophy, basic goals) / Part 2, Chapter 1: Position and period of the plan",
+    "d": "The basic philosophy is to nurture love, dreams and the strength to live. The draft names 3 images of the people the city hopes to raise and 7 basic goals. The plan runs for 10 years, from fiscal 2027 to fiscal 2036, with a midterm review around fiscal 2031, its 5th year.",
+    "sub": {
+     "a": "Basic philosophy and the people the city hopes to raise",
+     "b": "The 7 basic goals",
+     "c": "Background and purpose of the plan",
+     "d": "Position of the plan",
+     "e": "Period of the plan",
+     "f": "How the plan was drawn up",
+     "g": "Overview of the 26 measures"
+    },
+    "n": {
+     "n1": "On p. 11, the draft says the plan will run for 10 years, from fiscal 2027 to fiscal 2036, with a midterm review around fiscal 2031.",
+     "n2": "On p. 11, the draft says the plan was drawn up after surveys of students, parents and teachers, and after talks with teachers.",
+     "n3": "On p. 3, the draft says its basic philosophy is to nurture love, dreams and the strength to live, building on local history."
+    },
+    "ask": [
+     "What abilities do you hope the children of this city will have in 10 years?",
+     "When the 10-year plan is reviewed partway through, what would you like the city to check?",
+     "How do you usually share your thoughts about schools and education?"
+    ]
+   },
+   "s1": {
+    "l": "Basic goal 1, measures 1 and 2: “Learning together” and inquiry-based lessons, English education, career education",
+    "d": "The draft promotes lessons in which children learn from each other, and inquiry-based activities in which they find and look into their own questions. It says the city will consider stronger teaching support, such as more part-time teachers placed by the city itself. It also lists better English lessons, career education such as work experience, and the “Dream Classroom,” where athletes talk to children.",
+    "sub": {
+     "a": "Lessons built on “learning together” and richer inquiry-based activities",
+     "b": "Schools with their own character",
+     "c": "Making use of people from outside the school",
+     "d": "Stronger teaching support (part-time teachers placed by the city)",
+     "e": "English education at elementary and junior high schools",
+     "f": "Career education",
+     "g": "The “Dream Classroom”",
+     "h": "Children’s dream and challenge programs"
+    },
+    "n": {
+     "n1": "On p. 14, the draft says the city will consider stronger teaching support, such as more part-time teachers placed by the city itself.",
+     "n2": "On p. 15, the draft says about six in ten of those surveyed answered that they have a dream or goal for the future.",
+     "n3": "On p. 13, the draft says schools have practiced “learning together” for more than 20 years, but that there are still issues with how deep the learning goes."
+    },
+    "ask": [
+     "When you see your child’s lessons, how do you feel about the number of teachers?",
+     "When do lessons at school make you, or your child, want to learn more?",
+     "Is there anything you liked, or would like to change, about work experience or English lessons?"
+    ]
+   },
+   "s3": {
+    "l": "Measure 3: Building new schools for the future (school reorganization, school routes, school buses)",
+    "d": "The draft says that in Shinooka, as phase 1, 5 elementary schools will become 2 and 3 junior high schools will become 2 in April 2027. Phase 2 will be considered while watching the decline in students and the aging of buildings, with new talks with local residents when it moves to a concrete stage. Talks and work on reorganization plans will also go ahead in Habashita and Kitazato. School routes will be jointly inspected and made safer, and when school buses are introduced, the city will work to set up safe and stable operation.",
+    "sub": {
+     "a": "Current situation and issues: fewer students and aging school buildings",
+     "b": "Current situation and issues: school reorganization in Shinooka (phases 1 and 2)",
+     "c": "Current situation and issues: changes to school districts, and checks on school routes and distances",
+     "d": "Local talks and planning on school size and location: phase 2 in Shinooka",
+     "e": "Local talks and planning on school size and location: Habashita and Kitazato",
+     "f": "Traffic safety on school routes",
+     "g": "Considering the introduction of school buses"
+    },
+    "n": {
+     "n1": "On p. 17, the draft says new talks with local residents will be held when phase 2 of the school reorganization in Shinooka moves to a concrete stage.",
+     "n2": "On p. 17, the draft says that after phase 1 in April 2027, when 5 elementary and 3 junior high schools become 2 each, phase 2 will be considered while watching the decline in students and the aging of buildings.",
+     "n3": "On p. 17, for the Kitazato and Habashita districts, the draft says school zones are expected to change with reorganization, so the safety of school routes and the distance to school must be examined carefully."
+    },
+    "ask": [
+     "How far is it to school now, and how long does it take? How will that change after the reorganization?",
+     "When phase 2 is discussed in the community, what time and what format would make it easy for you to join?",
+     "Have you had good experiences, or difficulties, at a large school or at a small school?"
+    ]
+   },
+   "s4": {
+    "l": "Basic goal 1, measures 4 and 5: Combined elementary–junior high education, school–community ties, after-school hours, moving club activities to the community",
+    "d": "When schools are rebuilt due to reorganization, the draft says combined elementary–junior high education will be among the options considered. It aims for stronger links in learning from early childhood through high school, and says the city will send coordinators who connect schools and the community and provide safe places to spend time after school. It also lists finding local groups and coaches so that junior high school club activities can be supported by the community.",
+    "sub": {
+     "a": "Education that keeps learning connected",
+     "b": "Studying combined elementary–junior high education",
+     "c": "Better early childhood education and care (links with elementary school)",
+     "d": "Community schools",
+     "e": "Sending school–community coordinators",
+     "f": "After-school classes for children",
+     "g": "Comprehensive after-school plan (after-school classes and children’s clubs)",
+     "h": "Moving junior high school club activities to the community",
+     "i": "Support for education at home"
+    },
+    "n": {
+     "n1": "On p. 19, the draft says that when buildings are rebuilt due to reorganization, introducing combined elementary–junior high education will be considered in concrete terms.",
+     "n2": "On p. 21, the draft says that, with the national reform period through fiscal 2031 in view, the city will build up local groups and find coaches to support junior high school club activities.",
+     "n3": "On p. 20, the draft says there are concerns about finding successors for school–community coordinators, and that how to place them after reorganization needs to be considered."
+    },
+    "ask": [
+     "Where does your child spend time after school now? Is it a comfortable place?",
+     "If junior high school club activities move to the community, how would life change for your child and family?",
+     "What do you like, or wonder about, in a school where children learn for 9 years from elementary through junior high?"
+    ]
+   },
+   "g2": {
+    "l": "Basic goal 2: Meeting diverse educational needs (school non-attendance, special needs education, children with roots abroad, support for schooling)",
+    "d": "Education suited to each child's situation is the second basic goal. It lists support for children who do not attend school, special needs education, education for children who need Japanese instruction, and school-cost aid for families with financial difficulties.",
+    "sub": {
+     "a": "Measure 6: Support for children who do not attend school",
+     "b": "Setting up a comprehensive education support center (provisional name)",
+     "c": "Measure 7: Special needs education",
+     "d": "Resource rooms for children in regular classes",
+     "e": "Measure 8: Education for children with roots abroad",
+     "f": "Beginner Japanese classes",
+     "g": "Measure 9: “Komaki Juku” study support",
+     "h": "Measure 9: School-cost aid (school lunches, supplies and more)",
+     "i": "Measure 9: Free school lunches and aid for private high school tuition"
+    },
+    "n": {
+     "n1": "On p. 26, the draft says the number of students who need Japanese instruction tends to stay high even as the total number of students in the city falls.",
+     "n2": "On p. 24, the draft says about seven in ten of those surveyed saw special needs education as “important,” while about three in ten were satisfied.",
+     "n3": "On p. 23, the draft says the city will study setting up a “comprehensive education support center (provisional name)” that brings together support and counseling for children who do not attend school."
+    },
+    "ask": [
+     "When you have a problem with school or your child, where and with whom do you talk about it?",
+     "What parts of school life are hard for children and parents who are still learning Japanese?",
+     "What do you find good, or wonder about, in the help that children with special needs get at school?"
+    ]
+   },
+   "g3": {
+    "l": "Basic goal 3, measures 10–12: Education DX and ICT, teachers’ working conditions, school buildings",
+    "d": "The draft says lessons will make use of one tablet per student while still valuing handwriting, discussion and hands-on activities such as experiments. Teachers’ workloads will be managed and steps taken to make them less busy. About 80% of school buildings are 30 or more years old, and the draft says planned repairs are needed, as well as bringing the total amount of facilities in line with the number of students.",
+    "sub": {
+     "a": "Measure 10: Education DX and the use of ICT",
+     "b": "Education in online manners and digital citizenship",
+     "c": "Use of generative AI",
+     "d": "Measure 11: Teachers’ working conditions and teaching skills",
+     "e": "Swimming lessons run with private companies",
+     "f": "Measure 12: Safe and secure school buildings",
+     "g": "Review of the plan to extend the life of school buildings",
+     "h": "Repairs to school facilities",
+     "i": "Teaching materials and equipment"
+    },
+    "n": {
+     "n1": "On p. 33, the draft says about 80% of school buildings are 30 or more years old, and that large-scale repairs will be needed.",
+     "n2": "On p. 33, the draft says more than nine in ten parents answered that the safety of school buildings is “important,” while about six in ten were satisfied.",
+     "n3": "On p. 29, the draft says ICT widens the possibilities of learning, but that relying on it too much may affect writing skills and face-to-face communication."
+    },
+    "ask": [
+     "Are there parts of the school buildings that feel old or hard to use, or parts you were glad to see repaired?",
+     "When you see how your child uses a tablet, what do you find good, and what worries you?",
+     "How do you feel about how busy teachers are, and the time they have for each child?"
+    ]
+   },
+   "s13": {
+    "l": "Basic goal 3, measure 13: Safety together with the community (school routes, school buses, community watch)",
+    "d": "Safety on the way to and from school will be kept through joint inspections, signs and colored road markings. School buses for children who must travel farther after reorganization will put safety first, and the decline in volunteer patrols is noted as an issue.",
+    "sub": {
+     "a": "Raising children’s safety awareness (self-defense classes)",
+     "b": "Stronger community watch",
+     "c": "Safe and proper use of bicycles",
+     "d": "Traffic safety on school routes",
+     "e": "Considering the introduction of school buses"
+    },
+    "n": {
+     "n1": "On p. 34, the draft says safety is the top priority for school buses for children who must travel farther after reorganization, and that safety measures for pick-up and drop-off are needed.",
+     "n2": "On p. 34, the draft says the number of school route patrol volunteers is falling, and that finding people is an issue.",
+     "n3": "On p. 34, the draft says signs and colored road markings will be put on school routes to keep children safe on the way to and from school."
+    },
+    "ask": [
+     "If your child were to take a school bus, what stop locations and times would be easy to use?",
+     "On your child’s route to school, where do you want drivers and children to be careful, and where does it feel safe to walk?",
+     "Have you ever helped watch over children on the way to and from school? What made it easy or hard to continue?"
+    ]
+   },
+   "g4": {
+    "l": "Basic goal 4: Nurturing a rich heart (morals and social skills, hands-on activities, reading, youth development)",
+    "d": "The draft lists learning about life, sexuality and human rights, finding and responding to bullying early, nature activities and learning exchanges with Yakumo in Hokkaido, chances to enjoy reading, and activities with the community such as greeting campaigns. It also notes that about three in ten students “hardly ever read” books after school or on days off, and that about eight in ten feel they have good points.",
+    "sub": {
+     "a": "Education on the safety of life",
+     "b": "Moral education and human rights education",
+     "c": "Preventing bullying, finding it early and responding early",
+     "d": "Hands-on activities and learning exchanges with children in Yakumo",
+     "e": "Reading at school",
+     "f": "Bookstart, storytelling sessions and events",
+     "g": "Considering the use of e-books",
+     "h": "Activities of the Komaki City Youth Center",
+     "i": "Support for the citizens’ council on youth development"
+    },
+    "n": {
+     "n1": "On p. 35, the draft says the number of recognized bullying cases has risen because children are watched more closely, and that early detection and response are still needed.",
+     "n2": "On p. 38, the draft says about three in ten students answered that they “hardly ever read” books after school or on days off.",
+     "n3": "On p. 37, the draft says about eight in ten students feel they have good points (including those who “somewhat” agree)."
+    },
+    "ask": [
+     "Who can your child, or you, talk to when there is a problem at school?",
+     "Where do you or your children usually come across books: at school, at the library, at home or somewhere else?",
+     "Do you have memories of nature activities, local events or exchanges with other towns?"
+    ]
+   },
+   "g5": {
+    "l": "Basic goal 5: Lifelong learning, culture and the arts, libraries",
+    "d": "The draft combines courses that are easy to join, such as those held at night or on days off, short courses, courses with childcare and online courses. It says there will be performances, exhibitions, cultural experiences for children and young people, and chances to present their work, and that facilities will be repaired in a planned way. It also says community center library rooms now have ICT equipment for self-service borrowing and returns, and run without staff from 5 to 8 p.m.",
+    "sub": {
+     "a": "Measure 18: Lifelong learning",
+     "b": "Learning opportunities that fit a changing society",
+     "c": "Help with finding courses and groups (Komanabi Salon)",
+     "d": "Facilities that are easy to use",
+     "e": "Measure 19: Enjoying culture and the arts",
+     "f": "Culture and arts for children and young people",
+     "g": "Measure 20: Library services",
+     "h": "Library materials and digital materials",
+     "i": "Cooperation between the library and library rooms"
+    },
+    "n": {
+     "n1": "On p. 45, the draft says that, to cut library costs, community center library rooms run without staff from 5 to 8 p.m. from April 2026.",
+     "n2": "On p. 41, the draft says working people and families raising children have limited time and places to learn, and find it hard to join courses.",
+     "n3": "On p. 43, the draft says the facilities and equipment of the civic hall are aging, and that keeping it safe and comfortable is an issue."
+    },
+    "ask": [
+     "When, and for what, do you use the library or the community center library rooms?",
+     "If you were to join a course or a club, what time, place and content would suit you?",
+     "How often do you get to enjoy music, art or theater in the city now?"
+    ]
+   },
+   "g6": {
+    "l": "Basic goal 6: Sports, physical fitness, food education",
+    "d": "The draft says there will be classes and events that people of all ages can join according to their age and fitness, with adjustments so that working people and parents, who have little time, can be active too. It also aims to improve children’s fitness through PE lessons and other activities. For school lunches, it lists food education, handling food allergies, and finding more farmers to supply local produce.",
+    "sub": {
+     "a": "Sports for every stage of life and interest",
+     "b": "Health and fitness through sports",
+     "c": "Working with people and groups that support local sports",
+     "d": "Safe and sustainable sports facilities",
+     "e": "Measure 22: Children’s fitness and healthy bodies",
+     "f": "Support for sports clubs at school",
+     "g": "Food education by nutrition teachers and school dietitians",
+     "h": "Handling food allergies",
+     "i": "Local produce in school lunches"
+    },
+    "n": {
+     "n1": "On p. 50, the draft says between four and five in ten teachers and staff feel that students’ health and fitness have declined compared with 5 years ago.",
+     "n2": "On p. 51, the draft says that reducing leftovers from school lunches requires food education, menus that are easy to eat and other steps.",
+     "n3": "On p. 49, the draft says that when sports facilities are built or reviewed, the role of public facilities will be considered in light of what private facilities offer."
+    },
+    "ask": [
+     "Where do you and your family exercise now? Is it easy to use?",
+     "What does your child say at home about school lunches?",
+     "How does the time children spend playing outside now differ from when you were a child?"
+    ]
+   },
+   "g7": {
+    "l": "Basic goal 7: Passing on local history and culture (cultural properties, Mt. Komaki historic site)",
+    "d": "The draft says cultural properties will be designated and studied, and traditional performing arts recorded and shared. For the natural Mamenashi habitat in Okusa, it says there are not enough people to keep up work such as cutting grass, and aims to bring in new people to help protect it. It also lists making use of the Komaki History Discovery Museum, work on the main approach path (Otemichi) at Mt. Komaki and the care of old trees there.",
+    "sub": {
+     "a": "Measure 24: Passing on traditional culture and protecting cultural properties",
+     "b": "Surveys and records of buried cultural properties",
+     "c": "Passing on local traditional culture and performing arts",
+     "d": "Protecting the natural Mamenashi habitat in Okusa",
+     "e": "Courses on old documents and history",
+     "f": "Use of folk materials",
+     "g": "Komaki History Discovery Museum",
+     "h": "Measure 26: The Mt. Komaki historic site",
+     "i": "Care of Mt. Komaki"
+    },
+    "n": {
+     "n1": "On p. 54, the draft says the natural Mamenashi habitat in Okusa does not have enough people to keep up weeding and grass cutting.",
+     "n2": "On p. 52, the draft says some of the traditional culture and performing arts left in the city can no longer be kept up, and that passing them on is an issue.",
+     "n3": "On p. 56, the draft says the trees on Mt. Komaki have grown large and old, and that branches and trees keep falling."
+    },
+    "ask": [
+     "What connection do you have with local festivals and traditional events?",
+     "What has stayed with you from visits to places such as the Mamenashi trees in Okusa or Mt. Komaki?",
+     "Is there anything about local history and nature you want to tell children, or any place you want to show them?"
+    ]
+   },
+   "plan": {
+    "l": "Part 2, Chapter 3: How the plan is carried out (checks and evaluation, list of indicators) / Appendix",
+    "d": "Each fiscal year, the department in charge evaluates the actions chosen as priority measures, an outside committee checks them, and the results are reported to the city council and made public. Departments will also evaluate the other actions themselves. The list of indicators shows the fiscal 2025 value for the measures and uses arrows to show the direction the city is aiming for. The appendix has a look back at progress so far and explanations of terms.",
+    "sub": {
+     "a": "Making the plan known and gathering information",
+     "b": "Working together with other organizations",
+     "c": "Responding to social change and new issues",
+     "d": "PDCA cycle (yearly checks, evaluation and publication)",
+     "e": "How indicators are used, and the list of indicators",
+     "f": "Appendix: Progress so far",
+     "g": "Appendix: How the plan was made, and who discussed it",
+     "h": "Appendix: Glossary"
+    },
+    "n": {
+     "n1": "On p. 59, the draft says the yearly checks and evaluation will cover actions chosen as priority measures, and that the results will be reported to the city council and made public.",
+     "n2": "On p. 60, the draft says the indicator for measure 3 (building new schools) is “the number of district school reorganization plans made.”",
+     "n3": "On p. 58, the draft says that even during the plan period, measures and actions will be considered as needed so that new issues can be handled."
+    },
+    "ask": [
+     "What would you look at to tell whether this plan is going well?",
+     "What way of sharing the results of the city’s work would be easy for you to receive?",
+     "Over the past 10 years or so, what do you feel has changed in the city’s schools and education?"
+    ]
+   }
+  },
+  "pt": {
+   "taikou": {
+    "l": "Parte 1: Carta da Educação (filosofia básica e metas básicas) / Parte 2, Cap. 1: Posição e período do plano",
+    "d": "A filosofia básica é cultivar o amor, os sonhos e a força para viver. O rascunho apresenta 3 imagens das pessoas que a cidade deseja formar e 7 metas básicas. O plano dura 10 anos, do ano fiscal de 2027 ao de 2036, com uma revisão intermediária por volta do ano fiscal de 2031, o 5º ano.",
+    "n": {
+     "n1": "Na p. 11 do rascunho, consta que o plano vai durar 10 anos, do ano fiscal de 2027 ao de 2036, com uma revisão intermediária por volta do ano fiscal de 2031.",
+     "n2": "Na p. 11 do rascunho, consta que o plano foi elaborado depois de pesquisas com alunos, responsáveis e professores e de conversas com professores."
+    },
+    "ask": [
+     "Que capacidades você gostaria que as crianças da cidade tivessem daqui a 10 anos?",
+     "Quando o plano de 10 anos for revisto no meio do caminho, o que você gostaria que a cidade verificasse?"
+    ]
+   },
+   "s1": {
+    "l": "Meta básica 1, medidas 1 e 2: “Aprender juntos” e aulas de investigação, ensino de inglês, educação para a carreira",
+    "d": "O rascunho promove aulas em que as crianças aprendem umas com as outras e atividades de investigação, em que elas buscam e pesquisam suas próprias perguntas. Diz que a cidade vai estudar reforçar o apoio ao ensino, por exemplo com mais professores temporários contratados pela própria cidade. Também cita melhorias nas aulas de inglês, educação para a carreira como experiências de trabalho e a “Sala de Aula dos Sonhos”, em que atletas conversam com as crianças.",
+    "n": {
+     "n1": "Na p. 14 do rascunho, consta que a cidade vai estudar reforçar o apoio ao ensino, por exemplo com mais professores temporários contratados pela própria cidade.",
+     "n2": "Na p. 15 do rascunho, consta que cerca de seis em cada dez pessoas da pesquisa responderam que têm um sonho ou meta para o futuro."
+    },
+    "ask": [
+     "Quando você vê as aulas do seu filho, o que acha do número de professores?",
+     "Em que momentos as aulas da escola fazem você, ou seu filho, querer saber mais?"
+    ]
+   },
+   "s3": {
+    "l": "Medida 3: Construção de novas escolas pensando no futuro (reorganização das escolas, trajetos escolares, ônibus escolar)",
+    "d": "O rascunho diz que, em Shinooka, como fase 1, 5 escolas primárias passarão a ser 2 e 3 escolas secundárias passarão a ser 2 em abril de 2027. A fase 2 será estudada observando a queda no número de alunos e o envelhecimento dos prédios, com nova conversa com os moradores quando for avançar de forma concreta. Também continuarão as conversas e o trabalho sobre planos de reorganização em Habashita e Kitazato. Os trajetos escolares serão inspecionados em conjunto e tornados mais seguros, e, quando o ônibus escolar for introduzido, a cidade vai se esforçar para montar uma operação segura e estável.",
+    "n": {
+     "n1": "Na p. 17 do rascunho, consta que haverá nova conversa com os moradores quando a fase 2 da reorganização das escolas em Shinooka avançar de forma concreta.",
+     "n2": "Na p. 17 do rascunho, consta que, depois da fase 1 de abril de 2027, em que 5 escolas primárias e 3 secundárias passam a ser 2 de cada, a fase 2 será estudada observando a queda no número de alunos e o envelhecimento dos prédios."
+    },
+    "ask": [
+     "Qual é a distância até a escola hoje e quanto tempo leva? Como isso vai mudar depois da reorganização?",
+     "Quando a fase 2 for discutida na comunidade, em que horário e de que forma seria fácil para você participar?"
+    ]
+   },
+   "s4": {
+    "l": "Meta básica 1, medidas 4 e 5: Ensino integrado fundamental–médio, laços entre escola e comunidade, horário após a aula, atividades de clube na comunidade",
+    "d": "O rascunho diz que, quando as escolas forem reconstruídas por causa da reorganização, o ensino integrado entre a escola primária e a secundária estará entre as opções estudadas. Busca reforçar a ligação do aprendizado desde a primeira infância até o ensino médio e diz que a cidade vai enviar coordenadores que ligam a escola e a comunidade e oferecer lugares seguros para passar o tempo depois da aula. Também cita a busca por grupos locais e instrutores para que as atividades de clube das escolas secundárias possam ser apoiadas pela comunidade.",
+    "n": {
+     "n1": "Na p. 19 do rascunho, consta que, quando os prédios forem reconstruídos por causa da reorganização, a introdução do ensino integrado entre a escola primária e a secundária será estudada de forma concreta.",
+     "n2": "Na p. 21 do rascunho, consta que, com vistas ao período de reforma nacional até o ano fiscal de 2031, a cidade vai preparar grupos locais e buscar instrutores para apoiar as atividades de clube das escolas secundárias."
+    },
+    "ask": [
+     "Onde seu filho passa o tempo depois da aula hoje? É um lugar confortável?",
+     "Se as atividades de clube da escola secundária passarem para a comunidade, como a vida do seu filho e da sua família mudaria?"
+    ]
+   },
+   "g2": {
+    "l": "Meta básica 2: Atender a necessidades educacionais diversas (crianças que não frequentam a escola, educação especial, crianças com raízes no exterior, apoio à matrícula e ao prosseguimento dos estudos)",
+    "d": "A educação adequada à situação de cada criança é a segunda meta básica. Lista apoio a crianças que não frequentam a escola, educação especial, educação para crianças que precisam de aulas de japonês e auxílio escolar a famílias com dificuldades financeiras.",
+    "n": {
+     "n1": "Na p. 26 do rascunho, consta que o número de alunos que precisam de aulas de japonês tende a continuar alto, mesmo com a queda do total de alunos da cidade.",
+     "n2": "Na p. 24 do rascunho, consta que cerca de sete em cada dez pessoas da pesquisa consideraram a educação especial “importante”, enquanto cerca de três em cada dez estavam satisfeitas."
+    },
+    "ask": [
+     "Quando você tem um problema com a escola ou com seu filho, com quem e onde você conversa?",
+     "Que momentos da vida escolar são difíceis para crianças e responsáveis que ainda estão aprendendo japonês?"
+    ]
+   },
+   "g3": {
+    "l": "Meta básica 3, medidas 10 a 12: Educação digital e TIC, condições de trabalho dos professores, prédios escolares",
+    "d": "O rascunho diz que as aulas vão aproveitar um tablet por aluno, sem deixar de valorizar a escrita à mão, o diálogo e atividades práticas como experimentos. A carga de trabalho dos professores será controlada e serão tomadas medidas para reduzir a correria. Cerca de 80% dos prédios escolares têm 30 anos ou mais, e o rascunho diz que são necessárias reformas planejadas, além de ajustar o total de instalações ao número de alunos.",
+    "n": {
+     "n1": "Na p. 33 do rascunho, consta que cerca de 80% dos prédios escolares têm 30 anos ou mais e que serão necessárias grandes obras de reforma.",
+     "n2": "Na p. 33 do rascunho, consta que mais de nove em cada dez responsáveis responderam que a segurança dos prédios escolares é “importante”, e cerca de seis em cada dez estavam satisfeitos."
+    },
+    "ask": [
+     "Há partes dos prédios da escola que parecem velhas ou difíceis de usar, ou partes cuja reforma você achou boa?",
+     "Quando você vê como seu filho usa o tablet, o que acha bom e o que preocupa?"
+    ]
+   },
+   "s13": {
+    "l": "Meta básica 3, medida 13: Segurança em conjunto com a comunidade (trajetos escolares, ônibus escolar, vigilância)",
+    "d": "A segurança no caminho de ida e volta será mantida com vistorias conjuntas, placas e sinalização e pintura colorida. O ônibus escolar para crianças que virão de mais longe após a reorganização terá a segurança em primeiro lugar, e a diminuição dos voluntários que acompanham as crianças é citada como desafio.",
+    "n": {
+     "n1": "Na p. 34 do rascunho, consta que, para as crianças que vão ter de percorrer um trajeto maior depois da reorganização, a segurança é a prioridade máxima no ônibus escolar, e que são necessárias medidas de segurança no embarque e desembarque.",
+     "n2": "Na p. 34 do rascunho, consta que o número de voluntários que fazem a patrulha dos trajetos escolares está diminuindo e que encontrar pessoas é um desafio."
+    },
+    "ask": [
+     "Se seu filho fosse de ônibus escolar, que locais e horários de embarque seriam fáceis de usar?",
+     "No caminho do seu filho para a escola, onde você quer que motoristas e crianças tenham cuidado e onde é seguro caminhar?"
+    ]
+   },
+   "g4": {
+    "l": "Meta básica 4: Formação de um coração rico (moral e habilidades sociais, atividades práticas, leitura, formação saudável de jovens)",
+    "d": "O rascunho cita o aprendizado sobre a vida, a sexualidade e os direitos humanos, a detecção e o tratamento precoces do bullying, atividades na natureza e intercâmbio de aprendizado com Yakumo, em Hokkaido, oportunidades de gostar de ler e atividades com a comunidade, como campanhas de cumprimento. Também mostra que cerca de três em cada dez alunos “quase nunca leem” livros depois da aula ou nos dias de folga, e que cerca de oito em cada dez sentem que têm qualidades.",
+    "n": {
+     "n1": "Na p. 35 do rascunho, consta que o número de casos de bullying reconhecidos aumentou porque as crianças são acompanhadas de perto, e que a detecção e o tratamento precoces continuam necessários.",
+     "n2": "Na p. 38 do rascunho, consta que cerca de três em cada dez alunos responderam que “quase nunca leem” livros depois da aula ou nos dias de folga."
+    },
+    "ask": [
+     "Com quem seu filho, ou você, pode conversar quando há um problema na escola?",
+     "Onde você ou seus filhos costumam ter contato com livros: na escola, na biblioteca, em casa ou em outro lugar?"
+    ]
+   },
+   "g5": {
+    "l": "Meta básica 5: Aprendizado ao longo da vida, cultura e artes, bibliotecas",
+    "d": "O rascunho combina cursos fáceis de frequentar, como os realizados à noite ou em dias de folga, cursos curtos, cursos com serviço de cuidado de crianças e cursos on-line. Diz que haverá apresentações, exposições, experiências culturais para crianças e jovens e oportunidades de apresentar trabalhos, e que as instalações serão reformadas de forma planejada. Diz também que as salas de biblioteca dos centros comunitários agora têm equipamentos de TIC para empréstimo e devolução sem ajuda e funcionam sem funcionários das 5 às 8 da noite.",
+    "n": {
+     "n1": "Na p. 45 do rascunho, consta que, para reduzir os custos das bibliotecas, as salas de biblioteca dos centros comunitários funcionam sem funcionários das 5 às 8 da noite desde abril de 2026.",
+     "n2": "Na p. 41 do rascunho, consta que quem trabalha e famílias com filhos têm pouco tempo e poucos lugares para aprender e têm dificuldade de participar de cursos."
+    },
+    "ask": [
+     "Quando e para que você usa a biblioteca ou as salas de biblioteca dos centros comunitários?",
+     "Se fosse participar de um curso ou de um clube, que horário, local e conteúdo seriam bons para você?"
+    ]
+   },
+   "g6": {
+    "l": "Meta básica 6: Esportes, condicionamento físico, educação alimentar",
+    "d": "O rascunho diz que haverá aulas e eventos de que pessoas de todas as idades poderão participar conforme a idade e a condição física, com ajustes para que quem trabalha e quem cria filhos, com pouco tempo, também possa se exercitar. Também busca melhorar a condição física das crianças por meio das aulas de educação física e de outras atividades. Quanto à merenda escolar, cita a educação alimentar, o atendimento a alergias alimentares e o aumento do número de agricultores que forneçam produtos locais.",
+    "n": {
+     "n1": "Na p. 50 do rascunho, consta que pouco mais de quatro em cada dez professores e funcionários sentem que a saúde e a condição física dos alunos pioraram em comparação com 5 anos atrás.",
+     "n2": "Na p. 51 do rascunho, consta que, para reduzir as sobras da merenda escolar, são necessárias educação alimentar, cardápios mais fáceis de comer e outras medidas."
+    },
+    "ask": [
+     "Onde você e sua família se exercitam hoje? É um lugar fácil de usar?",
+     "O que seu filho conta em casa sobre a merenda escolar?"
+    ]
+   },
+   "g7": {
+    "l": "Meta básica 7: Transmissão da história e da cultura locais (bens culturais, sítio histórico do Monte Komaki)",
+    "d": "O rascunho diz que bens culturais serão designados e pesquisados e que as artes cênicas tradicionais serão registradas e divulgadas. Sobre o habitat natural de Mamenashi em Okusa, diz que faltam pessoas para continuar trabalhos como o corte da grama e busca trazer novas pessoas para ajudar a protegê-lo. Também cita o aproveitamento do Museu de Descobertas da História de Komaki, as obras na trilha principal de acesso (Otemichi) do Monte Komaki e o cuidado com as árvores antigas de lá.",
+    "n": {
+     "n1": "Na p. 54 do rascunho, consta que o habitat natural de Mamenashi em Okusa não tem pessoas suficientes para continuar a capinar e cortar a grama.",
+     "n2": "Na p. 52 do rascunho, consta que parte da cultura tradicional e das artes cênicas que restam na cidade já não consegue ser mantida e que transmiti-las é um desafio."
+    },
+    "ask": [
+     "Que ligação você tem com os festivais locais e os eventos tradicionais?",
+     "O que ficou na sua memória das visitas a lugares como as árvores Mamenashi de Okusa ou o Monte Komaki?"
+    ]
+   },
+   "plan": {
+    "l": "Parte 2, Cap. 3: Como o plano será conduzido (verificação e avaliação, lista de indicadores) / Anexos",
+    "d": "A cada ano fiscal, o departamento responsável avalia as ações escolhidas como medidas prioritárias, um comitê externo as verifica e os resultados são informados à câmara municipal e divulgados. Os departamentos também avaliam por conta própria as demais ações. A lista de indicadores mostra o valor do ano fiscal de 2025 para cada medida e usa setas para indicar a direção que a cidade pretende seguir. Os anexos trazem um balanço do que foi feito até agora e explicações de termos.",
+    "n": {
+     "n1": "Na p. 59 do rascunho, consta que a verificação e a avaliação anuais abrangerão as ações escolhidas como medidas prioritárias e que os resultados serão informados à câmara municipal e divulgados.",
+     "n2": "Na p. 60 do rascunho, consta que o indicador da medida 3 (construção de novas escolas) é “o número de planos de reorganização escolar por região elaborados”."
+    },
+    "ask": [
+     "O que você observaria para saber se este plano está indo bem?",
+     "De que forma seria fácil para você receber os resultados do trabalho da cidade?"
+    ]
+   }
+  },
+  "vi": {
+   "taikou": {
+    "l": "Phần 1: Hiến chương Giáo dục (triết lý cơ bản, mục tiêu cơ bản) / Phần 2, Chương 1: Vị trí và thời gian của kế hoạch",
+    "d": "Triết lý cơ bản là nuôi dưỡng tình yêu thương, ước mơ và sức mạnh để sống. Dự thảo nêu 3 hình mẫu con người mà thành phố mong muốn và 7 mục tiêu cơ bản. Kế hoạch kéo dài 10 năm, từ năm tài khóa 2027 đến năm tài khóa 2036, dự kiến xem xét lại giữa kỳ vào khoảng năm tài khóa 2031, tức năm thứ 5.",
+    "n": {
+     "n1": "Ở tr. 11 của dự thảo có nêu rằng kế hoạch kéo dài 10 năm, từ năm tài khóa 2027 đến năm tài khóa 2036, và sẽ xem xét lại giữa kỳ vào khoảng năm tài khóa 2031.",
+     "n2": "Ở tr. 11 của dự thảo có nêu rằng kế hoạch được xây dựng sau các cuộc khảo sát học sinh, phụ huynh và giáo viên cùng các buổi trao đổi với giáo viên."
+    },
+    "ask": [
+     "Bạn mong những năng lực nào ở trẻ em của thành phố sau 10 năm nữa?",
+     "Khi kế hoạch 10 năm được xem xét lại giữa chừng, bạn muốn thành phố kiểm tra những điều gì?"
+    ]
+   },
+   "s1": {
+    "l": "Mục tiêu cơ bản 1, biện pháp 1 và 2: “Cùng học với nhau” và các giờ học tìm tòi, giáo dục tiếng Anh, giáo dục hướng nghiệp",
+    "d": "Dự thảo thúc đẩy các giờ học để trẻ học hỏi lẫn nhau và các hoạt động tìm tòi, trong đó trẻ tự tìm ra câu hỏi và tìm hiểu. Dự thảo nói thành phố sẽ xem xét tăng cường hỗ trợ giảng dạy, chẳng hạn tăng số giáo viên bán thời gian do thành phố tự bố trí. Dự thảo cũng nêu việc cải thiện giờ học tiếng Anh, giáo dục hướng nghiệp như trải nghiệm công việc, và “Lớp học ước mơ” để các vận động viên nói chuyện với trẻ.",
+    "n": {
+     "n1": "Ở tr. 14 của dự thảo có nêu rằng thành phố sẽ xem xét tăng cường hỗ trợ giảng dạy, chẳng hạn tăng số giáo viên bán thời gian do thành phố tự bố trí.",
+     "n2": "Ở tr. 15 của dự thảo có nêu rằng khoảng sáu phần mười số người được khảo sát trả lời là có ước mơ hoặc mục tiêu cho tương lai."
+    },
+    "ask": [
+     "Khi nhìn các giờ học của con, bạn thấy số lượng giáo viên như thế nào?",
+     "Trong những lúc nào, giờ học ở trường khiến bạn hoặc con bạn muốn tìm hiểu thêm?"
+    ]
+   },
+   "s3": {
+    "l": "Biện pháp 3: Xây dựng các trường học mới hướng tới tương lai (tái cơ cấu trường học, đường đến trường, xe buýt trường học)",
+    "d": "Dự thảo nêu rằng ở Shinooka, như giai đoạn 1, vào tháng 4 năm 2027, 5 trường tiểu học sẽ thành 2 trường và 3 trường trung học cơ sở sẽ thành 2 trường. Giai đoạn 2 sẽ được xem xét dựa trên mức giảm số học sinh và độ cũ của các tòa nhà, và sẽ trao đổi lại với người dân địa phương khi tiến hành cụ thể. Việc trao đổi và xây dựng kế hoạch tái cơ cấu cũng sẽ được tiến hành ở Habashita và Kitazato. Đường đến trường sẽ được kiểm tra chung và làm cho an toàn hơn, và khi đưa xe buýt trường học vào, thành phố sẽ cố gắng xây dựng cách vận hành an toàn và ổn định.",
+    "n": {
+     "n1": "Ở tr. 17 của dự thảo có nêu rằng sẽ trao đổi lại với người dân địa phương khi giai đoạn 2 của việc tái cơ cấu trường học ở Shinooka được tiến hành cụ thể.",
+     "n2": "Ở tr. 17 của dự thảo có nêu rằng sau giai đoạn 1 vào tháng 4 năm 2027, khi 5 trường tiểu học và 3 trường trung học cơ sở thành 2 trường mỗi cấp, giai đoạn 2 sẽ được xem xét dựa trên mức giảm số học sinh và độ cũ của các tòa nhà."
+    },
+    "ask": [
+     "Hiện nay từ nhà đến trường bao xa và mất bao lâu? Sau tái cơ cấu điều đó sẽ thay đổi thế nào?",
+     "Khi giai đoạn 2 được bàn trong cộng đồng, thời gian và hình thức nào sẽ giúp bạn dễ tham gia?"
+    ]
+   },
+   "s4": {
+    "l": "Mục tiêu cơ bản 1, biện pháp 4 và 5: Giáo dục liên thông tiểu học – trung học cơ sở, gắn kết nhà trường và cộng đồng, thời gian sau giờ học, đưa hoạt động câu lạc bộ ra cộng đồng",
+    "d": "Dự thảo nói khi xây lại trường vì tái cơ cấu, giáo dục liên thông tiểu học – trung học cơ sở sẽ nằm trong các phương án được xem xét. Dự thảo muốn tăng cường sự nối tiếp việc học từ thời thơ ấu đến hết trung học phổ thông, nói thành phố sẽ cử điều phối viên nối nhà trường với cộng đồng và tạo nơi an toàn để trẻ ở lại sau giờ học. Dự thảo cũng nêu việc tìm các nhóm địa phương và người hướng dẫn để cộng đồng có thể hỗ trợ hoạt động câu lạc bộ ở trường trung học cơ sở.",
+    "n": {
+     "n1": "Ở tr. 19 của dự thảo có nêu rằng khi xây lại tòa nhà vì tái cơ cấu, việc đưa vào giáo dục liên thông tiểu học – trung học cơ sở sẽ được xem xét cụ thể.",
+     "n2": "Ở tr. 21 của dự thảo có nêu rằng, hướng tới thời kỳ cải cách của quốc gia đến năm tài khóa 2031, thành phố sẽ tạo các nhóm địa phương và tìm người hướng dẫn để hỗ trợ hoạt động câu lạc bộ ở trường trung học cơ sở."
+    },
+    "ask": [
+     "Hiện nay sau giờ học con bạn ở đâu? Đó có phải là nơi dễ chịu không?",
+     "Nếu hoạt động câu lạc bộ ở trường trung học cơ sở chuyển ra cộng đồng, cuộc sống của con và gia đình bạn sẽ thay đổi thế nào?"
+    ]
+   },
+   "g2": {
+    "l": "Mục tiêu cơ bản 2: Đáp ứng các nhu cầu giáo dục đa dạng (trẻ không đến trường, giáo dục đặc biệt, trẻ có gốc gác nước ngoài, hỗ trợ nhập học và học lên)",
+    "d": "Giáo dục phù hợp với hoàn cảnh từng trẻ là mục tiêu cơ bản thứ hai. Văn bản liệt kê hỗ trợ trẻ không đến trường, giáo dục đặc biệt, giáo dục cho trẻ cần học tiếng Nhật và trợ cấp đi học cho gia đình khó khăn về kinh tế.",
+    "n": {
+     "n1": "Ở tr. 26 của dự thảo có nêu rằng số học sinh cần được dạy tiếng Nhật có xu hướng vẫn ở mức cao, dù tổng số học sinh trong thành phố đang giảm.",
+     "n2": "Ở tr. 24 của dự thảo có nêu rằng khoảng bảy phần mười số người được khảo sát coi giáo dục đặc biệt là “quan trọng”, trong khi khoảng ba phần mười hài lòng."
+    },
+    "ask": [
+     "Khi gặp khó khăn về trường học hay về con, bạn trao đổi ở đâu và với ai?",
+     "Những tình huống nào ở trường là khó đối với trẻ và phụ huynh còn chưa giỏi tiếng Nhật?"
+    ]
+   },
+   "g3": {
+    "l": "Mục tiêu cơ bản 3, biện pháp 10 đến 12: Chuyển đổi số giáo dục và ICT, cách làm việc của giáo viên, cơ sở vật chất trường học",
+    "d": "Dự thảo nói các giờ học sẽ tận dụng mỗi học sinh một máy tính bảng, đồng thời vẫn coi trọng viết tay, đối thoại và các trải nghiệm như thí nghiệm. Khối lượng công việc của giáo viên sẽ được quản lý và có các biện pháp để giảm bớt sự bận rộn. Khoảng 80% tòa nhà trường học đã qua 30 năm trở lên, và dự thảo nói cần sửa chữa có kế hoạch, cũng như điều chỉnh tổng lượng cơ sở vật chất cho phù hợp với số học sinh.",
+    "n": {
+     "n1": "Ở tr. 33 của dự thảo có nêu rằng khoảng 80% tòa nhà trường học đã qua 30 năm trở lên và sau này cần các công trình sửa chữa lớn.",
+     "n2": "Ở tr. 33 của dự thảo có nêu rằng hơn chín phần mười phụ huynh trả lời độ an toàn của tòa nhà trường học là “quan trọng”, còn khoảng sáu phần mười hài lòng."
+    },
+    "ask": [
+     "Bạn có thấy chỗ nào của tòa nhà trường học cũ kỹ hoặc khó dùng, hay chỗ nào được sửa lại mà bạn thấy vui không?",
+     "Khi nhìn con dùng máy tính bảng, bạn thấy điều gì tốt và điều gì đáng lo?"
+    ]
+   },
+   "s13": {
+    "l": "Mục tiêu cơ bản 3, biện pháp 13: Môi trường an toàn cùng cộng đồng (đường đến trường, xe buýt trường học, trông nom)",
+    "d": "An toàn khi đi và về từ trường sẽ được giữ bằng việc kiểm tra chung, biển báo và sơn màu trên đường. Xe buýt trường học cho trẻ phải đi xa hơn sau tái cơ cấu sẽ đặt an toàn lên hàng đầu, và việc số tình nguyện viên trông giữ giảm đi được nêu là một vấn đề.",
+    "n": {
+     "n1": "Ở tr. 34 của dự thảo có nêu rằng với trẻ phải đi xa hơn sau tái cơ cấu, an toàn là ưu tiên hàng đầu của xe buýt trường học, và cần các biện pháp an toàn khi đưa đón.",
+     "n2": "Ở tr. 34 của dự thảo có nêu rằng số tình nguyện viên tuần tra đường đến trường đang giảm và việc tìm người là một vấn đề."
+    },
+    "ask": [
+     "Nếu con bạn đi xe buýt trường học, điểm đón và giờ đón như thế nào thì dễ dùng?",
+     "Trên đường con bạn đến trường, chỗ nào bạn muốn người lái xe và trẻ em cần chú ý, và chỗ nào đi bộ thấy yên tâm?"
+    ]
+   },
+   "g4": {
+    "l": "Mục tiêu cơ bản 4: Nuôi dưỡng tâm hồn phong phú (đạo đức và kỹ năng xã hội, trải nghiệm và giao lưu, đọc sách, nuôi dưỡng lành mạnh thanh thiếu niên)",
+    "d": "Dự thảo nêu việc học về sự sống, giới tính và nhân quyền, phát hiện và xử lý sớm tình trạng bắt nạt, hoạt động thiên nhiên và giao lưu học tập với Yakumo ở Hokkaido, tạo cơ hội yêu thích đọc sách, và các hoạt động cùng cộng đồng như phong trào chào hỏi. Dự thảo cũng cho biết khoảng ba phần mười học sinh “hầu như không đọc” sách sau giờ học hoặc vào ngày nghỉ, và khoảng tám phần mười học sinh nghĩ rằng mình có điểm tốt.",
+    "n": {
+     "n1": "Ở tr. 35 của dự thảo có nêu rằng số vụ bắt nạt được ghi nhận đã tăng vì có cách nắm bắt tình hình trẻ kỹ lưỡng, và sau này vẫn cần phát hiện, xử lý sớm.",
+     "n2": "Ở tr. 38 của dự thảo có nêu rằng khoảng ba phần mười học sinh trả lời “hầu như không đọc” sách sau giờ học hoặc vào ngày nghỉ."
+    },
+    "ask": [
+     "Khi có vấn đề ở trường, con bạn hoặc bạn có thể nói chuyện với ai?",
+     "Bạn hoặc các con thường tiếp xúc với sách ở đâu: ở trường, thư viện, ở nhà hay nơi khác?"
+    ]
+   },
+   "g5": {
+    "l": "Mục tiêu cơ bản 5: Học tập suốt đời, văn hóa nghệ thuật, thư viện",
+    "d": "Dự thảo kết hợp các khóa học dễ tham gia như khóa học buổi tối hoặc ngày nghỉ, khóa ngắn, khóa có giữ trẻ và khóa trực tuyến. Dự thảo nói sẽ có biểu diễn, triển lãm, trải nghiệm văn hóa cho trẻ em và thanh niên cùng cơ hội trình bày tác phẩm, và các cơ sở sẽ được sửa chữa có kế hoạch. Dự thảo cũng nói các phòng thư viện ở trung tâm cộng đồng nay có thiết bị ICT để tự mượn và trả sách, và hoạt động không có nhân viên từ 5 giờ đến 8 giờ tối.",
+    "n": {
+     "n1": "Ở tr. 45 của dự thảo có nêu rằng, để giảm chi phí thư viện, từ tháng 4 năm 2026 các phòng thư viện ở trung tâm cộng đồng hoạt động không có nhân viên từ 5 giờ đến 8 giờ tối.",
+     "n2": "Ở tr. 41 của dự thảo có nêu rằng người đang đi làm và các gia đình nuôi con nhỏ có ít thời gian và địa điểm để học, và khó tham gia các khóa học."
+    },
+    "ask": [
+     "Bạn dùng thư viện hoặc phòng thư viện ở trung tâm cộng đồng khi nào và vào việc gì?",
+     "Nếu tham gia một khóa học hoặc câu lạc bộ, thời gian, địa điểm và nội dung nào sẽ phù hợp với bạn?"
+    ]
+   },
+   "g6": {
+    "l": "Mục tiêu cơ bản 6: Thể thao, rèn luyện thể lực, giáo dục dinh dưỡng",
+    "d": "Dự thảo nói sẽ có các lớp và sự kiện mà mọi lứa tuổi đều tham gia được theo độ tuổi và thể lực, với những điều chỉnh để người đi làm và người nuôi con nhỏ vốn ít thời gian cũng dễ vận động. Dự thảo cũng nhằm nâng thể lực của trẻ qua giờ thể dục và các hoạt động khác. Về bữa ăn học đường, dự thảo nêu giáo dục dinh dưỡng, ứng phó với dị ứng thực phẩm và tăng số nông dân cung cấp nông sản địa phương.",
+    "n": {
+     "n1": "Ở tr. 50 của dự thảo có nêu rằng hơn bốn phần mười một chút giáo viên và nhân viên cảm thấy sức khỏe và thể lực của học sinh đã giảm so với 5 năm trước.",
+     "n2": "Ở tr. 51 của dự thảo có nêu rằng để giảm lượng đồ ăn thừa của bữa ăn học đường, cần giáo dục dinh dưỡng, thực đơn dễ ăn và các biện pháp khác."
+    },
+    "ask": [
+     "Hiện nay bạn và gia đình vận động ở đâu? Chỗ đó có dễ dùng không?",
+     "Ở nhà, con bạn nói gì về bữa ăn ở trường?"
+    ]
+   },
+   "g7": {
+    "l": "Mục tiêu cơ bản 7: Gìn giữ lịch sử và văn hóa địa phương (di sản văn hóa, di tích núi Komaki)",
+    "d": "Dự thảo nói sẽ chỉ định và khảo sát di sản văn hóa, ghi chép và phổ biến các loại hình biểu diễn truyền thống. Về nơi mọc tự nhiên của cây Mamenashi ở Okusa, dự thảo nói thiếu người tiếp tục các việc như cắt cỏ và muốn tăng số người mới tham gia bảo vệ. Dự thảo cũng nêu việc tận dụng Bảo tàng Khám phá Lịch sử Komaki, công trình ở lối lên chính (Otemichi) của núi Komaki và việc chăm sóc những cây cổ thụ ở đó.",
+    "n": {
+     "n1": "Ở tr. 54 của dự thảo có nêu rằng nơi mọc tự nhiên của cây Mamenashi ở Okusa thiếu người tiếp tục việc nhổ cỏ và cắt cỏ.",
+     "n2": "Ở tr. 52 của dự thảo có nêu rằng một số văn hóa và nghệ thuật biểu diễn truyền thống còn lại trong thành phố không còn duy trì được nữa, và việc truyền lại là một vấn đề."
+    },
+    "ask": [
+     "Bạn có gắn bó thế nào với các lễ hội và sự kiện truyền thống ở địa phương?",
+     "Khi đến thăm những nơi như cây Mamenashi ở Okusa hay núi Komaki, bạn nhớ điều gì?"
+    ]
+   },
+   "plan": {
+    "l": "Phần 2, Chương 3: Cách thực hiện kế hoạch (kiểm tra, đánh giá, danh sách chỉ tiêu) / Phụ lục",
+    "d": "Mỗi năm tài khóa, bộ phận phụ trách tự đánh giá các hoạt động được chọn làm biện pháp trọng điểm, một ủy ban bên ngoài kiểm tra, và kết quả được báo cáo với hội đồng thành phố rồi công bố. Các bộ phận cũng tự đánh giá những hoạt động còn lại. Danh sách chỉ tiêu cho biết giá trị của năm tài khóa 2025 theo từng biện pháp và dùng mũi tên để chỉ hướng thành phố nhắm tới. Phần phụ lục có tình hình thực hiện từ trước đến nay và phần giải thích thuật ngữ.",
+    "n": {
+     "n1": "Ở tr. 59 của dự thảo có nêu rằng việc kiểm tra, đánh giá hằng năm nhắm vào các hoạt động được chọn làm biện pháp trọng điểm, và kết quả sẽ được báo cáo với hội đồng thành phố rồi công bố.",
+     "n2": "Ở tr. 60 của dự thảo có nêu rằng chỉ tiêu đo kết quả của biện pháp 3 (xây dựng trường học mới) là “số kế hoạch tái cơ cấu trường học theo từng khu vực được lập”."
+    },
+    "ask": [
+     "Bạn sẽ nhìn vào điều gì để biết kế hoạch này có tiến triển tốt hay không?",
+     "Kết quả công việc của thành phố được thông báo bằng cách nào thì bạn dễ tiếp nhận?"
+    ]
+   }
+  },
+  "tl": {
+   "taikou": {
+    "l": "Bahagi 1: Education Charter (pangunahing pilosopiya at pangunahing layunin) / Bahagi 2, Kabanata 1: Posisyon at panahon ng plano",
+    "d": "Ang pangunahing pilosopiya ay ang pagpapalaki ng pagmamahal, mga pangarap at lakas na mabuhay. Ipinapakita ng draft ang 3 larawan ng mga taong nais palakihin ng lungsod at 7 pangunahing layunin. Tatagal ang plano nang 10 taon, mula fiscal year 2027 hanggang fiscal year 2036, na may midterm review sa bandang fiscal year 2031, ang ika-5 taon.",
+    "n": {
+     "n1": "Sa p. 11 ng draft, nakasaad na tatagal ang plano nang 10 taon, mula fiscal year 2027 hanggang fiscal year 2036, na may midterm review sa bandang fiscal year 2031.",
+     "n2": "Sa p. 11 ng draft, nakasaad na ginawa ang plano matapos ang mga survey sa mga estudyante, magulang at guro, at mga pag-uusap sa mga guro."
+    },
+    "ask": [
+     "Anong mga kakayahan ang inaasahan mong taglay ng mga bata sa lungsod pagkalipas ng 10 taon?",
+     "Kapag sinuri ang 10-taong plano sa kalagitnaan nito, ano ang gusto mong tingnan ng lungsod?"
+    ]
+   },
+   "s1": {
+    "l": "Pangunahing layunin 1, mga hakbang 1 at 2: “Sama-samang pag-aaral” at mga aralin sa pagsisiyasat, edukasyon sa Ingles, edukasyon sa karera",
+    "d": "Isinusulong ng draft ang mga aralin kung saan natututo ang mga bata sa isa’t isa, at mga gawaing pagsisiyasat kung saan sila mismo ang naghahanap at nag-aaral ng sarili nilang mga tanong. Sinasabi nitong pag-aaralan ng lungsod ang pagpapalakas ng suporta sa pagtuturo, tulad ng pagdaragdag ng mga part-time na guro na itinalaga mismo ng lungsod. Binabanggit din ang mas mahusay na mga aralin sa Ingles, edukasyon sa karera tulad ng karanasan sa trabaho, at ang “Dream Classroom,” kung saan nakikipag-usap ang mga atleta sa mga bata.",
+    "n": {
+     "n1": "Sa p. 14 ng draft, nakasaad na pag-aaralan ng lungsod ang pagpapalakas ng suporta sa pagtuturo, tulad ng pagdaragdag ng mga part-time na guro na itinalaga mismo ng lungsod.",
+     "n2": "Sa p. 15 ng draft, nakasaad na humigit-kumulang anim sa bawat sampung nasurvey ang sumagot na may pangarap o layunin sila para sa hinaharap."
+    },
+    "ask": [
+     "Kapag nakikita mo ang mga aralin ng anak mo, ano ang pakiramdam mo sa dami ng mga guro?",
+     "Kailan ka, o ang anak mo, nagnanais na matuto pa nang higit mula sa mga aralin sa paaralan?"
+    ]
+   },
+   "s3": {
+    "l": "Hakbang 3: Pagbuo ng mga bagong paaralan para sa hinaharap (reorganisasyon ng mga paaralan, daan papunta sa paaralan, school bus)",
+    "d": "Nakasaad sa draft na sa Shinooka, bilang yugto 1, magiging 2 ang 5 elementarya at magiging 2 ang 3 junior high school sa Abril 2027. Pag-aaralan ang yugto 2 habang tinitingnan ang pagbaba ng bilang ng mga estudyante at ang katandaan ng mga gusali, at makikipag-usap muli sa mga residente kapag naging kongkreto na ito. Itutuloy rin ang mga pag-uusap at ang paggawa ng mga plano sa reorganisasyon sa Habashita at Kitazato. Magkakasamang iinspeksyunin at gagawing mas ligtas ang mga daan papunta sa paaralan, at kapag nagpasok ng school bus, pagsisikapan ng lungsod na bumuo ng ligtas at matatag na operasyon.",
+    "n": {
+     "n1": "Sa p. 17 ng draft, nakasaad na makikipag-usap muli sa mga residente kapag naging kongkreto na ang yugto 2 ng reorganisasyon ng mga paaralan sa Shinooka.",
+     "n2": "Sa p. 17 ng draft, nakasaad na pagkatapos ng yugto 1 sa Abril 2027, kapag naging tig-2 ang 5 elementarya at 3 junior high school, pag-aaralan ang yugto 2 habang tinitingnan ang pagbaba ng bilang ng mga estudyante at ang katandaan ng mga gusali."
+    },
+    "ask": [
+     "Gaano kalayo ang paaralan ngayon at gaano katagal ang biyahe? Paano ito magbabago pagkatapos ng reorganisasyon?",
+     "Kapag pinag-usapan sa komunidad ang yugto 2, anong oras at anong anyo ang magpapadali sa iyong makilahok?"
+    ]
+   },
+   "s4": {
+    "l": "Pangunahing layunin 1, mga hakbang 4 at 5: Pinagsamang edukasyon ng elementarya at junior high, ugnayan ng paaralan at komunidad, oras pagkatapos ng klase, paglipat ng mga club activity sa komunidad",
+    "d": "Sinasabi ng draft na kapag muling itinayo ang mga paaralan dahil sa reorganisasyon, kasama sa pag-aaralan ang pinagsamang edukasyon ng elementarya at junior high. Layunin nitong palakasin ang ugnayan ng pag-aaral mula maagang pagkabata hanggang high school, at sinasabi nitong magpapadala ang lungsod ng mga coordinator na nag-uugnay sa paaralan at komunidad at magbibigay ng ligtas na lugar na mapaglalagian pagkatapos ng klase. Binabanggit din ang paghahanap ng mga lokal na grupo at coach para masuportahan ng komunidad ang mga club activity sa junior high school.",
+    "n": {
+     "n1": "Sa p. 19 ng draft, nakasaad na kapag muling itinayo ang mga gusali dahil sa reorganisasyon, pag-aaralan nang kongkreto ang pagpapasok ng pinagsamang edukasyon ng elementarya at junior high.",
+     "n2": "Sa p. 21 ng draft, nakasaad na, habang nakatingin sa panahon ng pambansang reporma hanggang fiscal year 2031, bubuo ang lungsod ng mga lokal na grupo at maghahanap ng mga coach para suportahan ang mga club activity sa junior high school."
+    },
+    "ask": [
+     "Saan ginugugol ng anak mo ang oras pagkatapos ng klase ngayon? Maginhawa ba ang lugar na iyon?",
+     "Kung ililipat sa komunidad ang mga club activity sa junior high school, paano magbabago ang buhay ng anak mo at ng pamilya ninyo?"
+    ]
+   },
+   "g2": {
+    "l": "Pangunahing layunin 2: Pagtugon sa magkakaibang pangangailangang pang-edukasyon (mga batang hindi pumapasok sa paaralan, special needs education, mga batang may pinagmulan sa ibang bansa, suporta sa pag-aaral at pagpapatuloy)",
+    "d": "Ang edukasyong angkop sa kalagayan ng bawat bata ang pangalawang pangunahing layunin. Nakalista ang suporta sa mga batang hindi pumapasok sa paaralan, special needs education, edukasyon para sa mga batang nangangailangan ng pagtuturo ng Japanese, at tulong sa pag-aaral para sa mga pamilyang nahihirapan sa pera.",
+    "n": {
+     "n1": "Sa p. 26 ng draft, nakasaad na malamang na manatiling marami ang mga estudyanteng nangangailangan ng pagtuturo ng Japanese, kahit bumababa ang kabuuang bilang ng mga estudyante sa lungsod.",
+     "n2": "Sa p. 24 ng draft, nakasaad na humigit-kumulang pito sa bawat sampung nasurvey ang nagsabing “mahalaga” ang special needs education, habang humigit-kumulang tatlo sa bawat sampu ang nasiyahan."
+    },
+    "ask": [
+     "Kapag may problema ka sa paaralan o sa anak mo, saan at kanino ka nakikipag-usap?",
+     "Anong mga bahagi ng buhay sa paaralan ang mahirap para sa mga bata at magulang na nag-aaral pa ng Japanese?"
+    ]
+   },
+   "g3": {
+    "l": "Pangunahing layunin 3, mga hakbang 10 hanggang 12: Education DX at ICT, kalagayan sa trabaho ng mga guro, mga gusali ng paaralan",
+    "d": "Sinasabi ng draft na gagamitin sa mga aralin ang isang tablet para sa bawat estudyante, habang pinahahalagahan pa rin ang pagsusulat sa kamay, pag-uusap at mga karanasang tulad ng eksperimento. Pamamahalaan ang dami ng trabaho ng mga guro at gagawa ng mga hakbang para mabawasan ang kanilang pagiging abala. Humigit-kumulang 80% ng mga gusali ng paaralan ay 30 taon na o mas matanda, at sinasabi ng draft na kailangan ang planadong pagkukumpuni, pati ang pag-aangkop ng kabuuang dami ng mga pasilidad sa bilang ng mga estudyante.",
+    "n": {
+     "n1": "Sa p. 33 ng draft, nakasaad na humigit-kumulang 80% ng mga gusali ng paaralan ay 30 taon na o mas matanda, at kakailanganin ang malalaking pagkukumpuni.",
+     "n2": "Sa p. 33 ng draft, nakasaad na mahigit siyam sa bawat sampung magulang ang sumagot na “mahalaga” ang kaligtasan ng mga gusali ng paaralan, at humigit-kumulang anim sa bawat sampu ang nasiyahan."
+    },
+    "ask": [
+     "May mga bahagi ba ng gusali ng paaralan na luma o mahirap gamitin sa pakiramdam mo, o mga bahaging natuwa ka na naayos?",
+     "Kapag nakikita mo kung paano ginagamit ng anak mo ang tablet, ano ang maganda sa tingin mo at ano ang ikinababahala mo?"
+    ]
+   },
+   "s13": {
+    "l": "Pangunahing layunin 3, hakbang 13: Ligtas na kapaligirang binubuo kasama ang komunidad (daan papunta sa paaralan, school bus, pagbabantay)",
+    "d": "Pananatilihin ang kaligtasan sa pagpasok at pag-uwi sa pamamagitan ng sama-samang inspeksyon, mga karatula at may kulay na marka sa daan. Kaligtasan ang uunahin sa school bus para sa mga batang manggagaling sa mas malayo pagkatapos ng reorganization, at binabanggit na hamon ang pagbaba ng bilang ng mga boluntaryong nagbabantay.",
+    "n": {
+     "n1": "Sa p. 34 ng draft, nakasaad na ang kaligtasan ang pinakamataas na prayoridad sa school bus para sa mga batang kailangang bumiyahe nang mas malayo pagkatapos ng reorganisasyon, at kailangan ng mga hakbang sa kaligtasan sa paghatid at pagsundo.",
+     "n2": "Sa p. 34 ng draft, nakasaad na bumababa ang bilang ng mga boluntaryong nagpapatrolya sa daan papunta sa paaralan, at isang isyu ang paghahanap ng mga tao."
+    },
+    "ask": [
+     "Kung sasakay ng school bus ang anak mo, anong mga lugar at oras ng sakayan ang madaling gamitin?",
+     "Sa daan ng anak mo papunta sa paaralan, saan mo gustong mag-ingat ang mga drayber at mga bata, at saan ka panatag na maglakad?"
+    ]
+   },
+   "g4": {
+    "l": "Pangunahing layunin 4: Pagpapalaki ng mayamang puso (moralidad at kasanayang panlipunan, mga karanasan at palitan, pagbabasa, malusog na paglaki ng kabataan)",
+    "d": "Binabanggit ng draft ang pag-aaral tungkol sa buhay, sekswalidad at karapatang pantao, maagang pagtuklas at pagtugon sa bullying, mga gawain sa kalikasan at palitan ng pag-aaral sa Yakumo sa Hokkaido, mga pagkakataong masiyahan sa pagbabasa, at mga gawaing kasama ang komunidad tulad ng mga kampanya sa pagbati. Binabanggit din nito na humigit-kumulang tatlo sa bawat sampung estudyante ang “halos hindi nagbabasa” ng libro pagkatapos ng klase o sa mga araw na walang pasok, at humigit-kumulang walo sa bawat sampu ang nakadaramang may mabuti silang katangian.",
+    "n": {
+     "n1": "Sa p. 35 ng draft, nakasaad na dumami ang kinilalang kaso ng bullying dahil malapit na binabantayan ang mga bata, at kailangan pa rin ang maagang pagtuklas at pagtugon.",
+     "n2": "Sa p. 38 ng draft, nakasaad na humigit-kumulang tatlo sa bawat sampung estudyante ang sumagot na “halos hindi nagbabasa” ng libro pagkatapos ng klase o sa mga araw na walang pasok."
+    },
+    "ask": [
+     "Sino ang makakausap ng anak mo, o ikaw, kapag may problema sa paaralan?",
+     "Saan ka o ang mga anak mo karaniwang nakakatagpo ng mga libro: sa paaralan, sa aklatan, sa bahay o sa iba pang lugar?"
+    ]
+   },
+   "g5": {
+    "l": "Pangunahing layunin 5: Panghabambuhay na pag-aaral, kultura at sining, mga aklatan",
+    "d": "Pinagsasama ng draft ang mga kursong madaling salihan, tulad ng mga kursong sa gabi o sa mga araw na walang pasok, maiikling kurso, kursong may childcare at online na kurso. Sinasabi nitong magkakaroon ng mga pagtatanghal, eksibisyon, karanasang pangkultura para sa mga bata at kabataan, at mga pagkakataong magpakita ng gawa, at planadong kukumpunihin ang mga pasilidad. Sinasabi rin nitong may kagamitang ICT na ngayon ang mga silid-aklatan sa mga community center para sa sariling paghiram at pagsauli, at tumatakbo ang mga ito nang walang kawani mula 5 hanggang 8 ng gabi.",
+    "n": {
+     "n1": "Sa p. 45 ng draft, nakasaad na, para mabawasan ang gastos ng mga aklatan, tumatakbo nang walang kawani ang mga silid-aklatan sa mga community center mula 5 hanggang 8 ng gabi simula Abril 2026.",
+     "n2": "Sa p. 41 ng draft, nakasaad na limitado ang oras at lugar na mapag-aaralan ng mga nagtatrabaho at ng mga pamilyang may anak, at nahihirapan silang sumali sa mga kurso."
+    },
+    "ask": [
+     "Kailan at para saan mo ginagamit ang aklatan o ang mga silid-aklatan sa community center?",
+     "Kung sasali ka sa isang kurso o club, anong oras, lugar at nilalaman ang babagay sa iyo?"
+    ]
+   },
+   "g6": {
+    "l": "Pangunahing layunin 6: Palakasan, lakas ng katawan, edukasyon sa pagkain",
+    "d": "Sinasabi ng draft na magkakaroon ng mga klase at kaganapang masasalihan ng mga tao sa lahat ng edad ayon sa kanilang edad at lakas ng katawan, at may mga pag-aayos para makagalaw din ang mga nagtatrabaho at mga magulang na kaunti ang oras. Layunin din nitong pagandahin ang lakas ng katawan ng mga bata sa pamamagitan ng mga klase sa PE at iba pang gawain. Para sa school lunch, binabanggit nito ang edukasyon sa pagkain, pagtugon sa food allergy, at paghahanap ng mas maraming magsasakang magbibigay ng lokal na ani.",
+    "n": {
+     "n1": "Sa p. 50 ng draft, nakasaad na mahigit apat sa bawat sampung guro at kawani ang nakadarama na bumaba ang kalusugan at lakas ng katawan ng mga estudyante kumpara noong 5 taon na ang nakararaan.",
+     "n2": "Sa p. 51 ng draft, nakasaad na para mabawasan ang tirang pagkain sa school lunch, kailangan ang edukasyon sa pagkain, mga menu na madaling kainin at iba pang hakbang."
+    },
+    "ask": [
+     "Saan kayo ng pamilya mo nag-eehersisyo ngayon? Madali bang gamitin ang lugar?",
+     "Ano ang sinasabi ng anak mo sa bahay tungkol sa school lunch?"
+    ]
+   },
+   "g7": {
+    "l": "Pangunahing layunin 7: Pagpapasa ng lokal na kasaysayan at kultura (mga cultural property, makasaysayang lugar ng Bundok Komaki)",
+    "d": "Sinasabi ng draft na itatalaga at pag-aaralan ang mga cultural property, at itatala at ibabahagi ang mga tradisyonal na sining ng pagtatanghal. Tungkol sa likas na tirahan ng Mamenashi sa Okusa, sinasabi nitong kulang ang mga taong magpapatuloy sa mga gawaing tulad ng paggapas ng damo, at layunin nitong dagdagan ang mga bagong taong sasali sa pagprotekta rito. Binabanggit din ang paggamit ng Komaki History Discovery Museum, ang gawain sa pangunahing daan paakyat (Otemichi) sa Bundok Komaki at ang pag-aalaga sa mga lumang puno roon.",
+    "n": {
+     "n1": "Sa p. 54 ng draft, nakasaad na kulang ang mga taong magpapatuloy sa pagbubunot at paggapas ng damo sa likas na tirahan ng Mamenashi sa Okusa.",
+     "n2": "Sa p. 52 ng draft, nakasaad na hindi na naitataguyod ang ilan sa mga tradisyonal na kultura at sining ng pagtatanghal na natitira sa lungsod, at isang isyu ang pagpapasa ng mga ito."
+    },
+    "ask": [
+     "Anong kaugnayan mo sa mga lokal na pista at tradisyonal na kaganapan?",
+     "Ano ang nanatili sa isip mo mula sa pagbisita sa mga lugar tulad ng mga puno ng Mamenashi sa Okusa o sa Bundok Komaki?"
+    ]
+   },
+   "plan": {
+    "l": "Bahagi 2, Kabanata 3: Paano isasagawa ang plano (pagsusuri at pagtatasa, listahan ng mga indicator) / Apendise",
+    "d": "Bawat fiscal year, tinatasa ng departamentong namamahala ang mga gawaing pinili bilang mga prayoridad na hakbang, sinusuri ito ng isang panlabas na komite, at iniuulat ang mga resulta sa city council at ginagawang pampubliko. Tatasahin din ng mga departamento ang iba pang gawain. Ipinapakita ng listahan ng mga indicator ang halaga noong fiscal year 2025 para sa bawat hakbang at gumagamit ng mga arrow para ipakita ang direksyong nais marating ng lungsod. May balik-tanaw sa mga nagawa na at mga paliwanag ng mga termino ang apendise.",
+    "n": {
+     "n1": "Sa p. 59 ng draft, nakasaad na saklaw ng taunang pagsusuri at pagtatasa ang mga gawaing pinili bilang mga prayoridad na hakbang, at iuulat ang mga resulta sa city council at gagawing pampubliko.",
+     "n2": "Sa p. 60 ng draft, nakasaad na ang indicator para sa hakbang 3 (pagbuo ng mga bagong paaralan) ay “ang bilang ng mga plano sa reorganisasyon ng paaralan sa bawat distrito na nagawa.”"
+    },
+    "ask": [
+     "Ano ang titingnan mo para malaman kung maayos ang takbo ng planong ito?",
+     "Anong paraan ng pagbabahagi ng mga resulta ng gawain ng lungsod ang madali mong matatanggap?"
+    ]
+   }
+  },
+  "es": {
+   "taikou": {
+    "l": "Parte 1: Carta de Educación (filosofía básica y metas básicas) / Parte 2, cap. 1: Posición y período del plan",
+    "d": "La filosofía básica es cultivar el amor, los sueños y la fuerza para vivir. El borrador presenta 3 imágenes de las personas que la ciudad desea formar y 7 metas básicas. El plan dura 10 años, del año fiscal 2027 al año fiscal 2036, con una revisión intermedia hacia el año fiscal 2031, su quinto año.",
+    "n": {
+     "n1": "En la p. 11 del borrador se indica que el plan durará 10 años, del año fiscal 2027 al año fiscal 2036, con una revisión intermedia hacia el año fiscal 2031.",
+     "n2": "En la p. 11 del borrador se indica que el plan se elaboró después de encuestas a estudiantes, padres y docentes, y de conversaciones con los docentes."
+    },
+    "ask": [
+     "¿Qué capacidades le gustaría que tuvieran los niños de la ciudad dentro de 10 años?",
+     "Cuando se revise a mitad de camino el plan de 10 años, ¿qué le gustaría que la ciudad verificara?"
+    ]
+   },
+   "s1": {
+    "l": "Meta básica 1, medidas 1 y 2: “Aprender juntos” y clases de indagación, enseñanza de inglés, educación para la carrera",
+    "d": "El borrador impulsa clases en las que los niños aprenden unos de otros y actividades de indagación en las que ellos mismos buscan e investigan sus preguntas. Dice que la ciudad estudiará reforzar el apoyo a la enseñanza, por ejemplo con más docentes de tiempo parcial contratados por la propia ciudad. También menciona mejorar las clases de inglés, la educación para la carrera como las experiencias de trabajo, y el “Aula de los Sueños”, donde deportistas conversan con los niños.",
+    "n": {
+     "n1": "En la p. 14 del borrador se indica que la ciudad estudiará reforzar el apoyo a la enseñanza, por ejemplo con más docentes de tiempo parcial contratados por la propia ciudad.",
+     "n2": "En la p. 15 del borrador se indica que unas seis de cada diez personas encuestadas respondieron que tienen un sueño o una meta para el futuro."
+    },
+    "ask": [
+     "Cuando ve las clases de su hijo, ¿qué piensa del número de docentes?",
+     "¿En qué momentos las clases de la escuela le hacen querer saber más a usted o a su hijo?"
+    ]
+   },
+   "s3": {
+    "l": "Medida 3: Construcción de nuevas escuelas pensando en el futuro (reorganización de las escuelas, caminos escolares, bus escolar)",
+    "d": "El borrador dice que, en Shinooka, como fase 1, en abril de 2027 5 escuelas primarias pasarán a ser 2 y 3 secundarias pasarán a ser 2. La fase 2 se estudiará observando la disminución de estudiantes y el envejecimiento de los edificios, con nuevas conversaciones con los vecinos cuando se concrete. También seguirán las conversaciones y el trabajo sobre planes de reorganización en Habashita y Kitazato. Los caminos escolares se inspeccionarán en conjunto y se harán más seguros, y cuando se introduzca el bus escolar, la ciudad procurará crear una operación segura y estable.",
+    "n": {
+     "n1": "En la p. 17 del borrador se indica que habrá nuevas conversaciones con los vecinos cuando la fase 2 de la reorganización de las escuelas de Shinooka se concrete.",
+     "n2": "En la p. 17 del borrador se indica que, después de la fase 1 de abril de 2027, en que 5 escuelas primarias y 3 secundarias pasan a ser 2 de cada tipo, la fase 2 se estudiará observando la disminución de estudiantes y el envejecimiento de los edificios."
+    },
+    "ask": [
+     "¿A qué distancia está ahora la escuela y cuánto tiempo toma llegar? ¿Cómo cambiará eso después de la reorganización?",
+     "Cuando la fase 2 se hable en la comunidad, ¿qué horario y qué formato le facilitarían participar?"
+    ]
+   },
+   "s4": {
+    "l": "Meta básica 1, medidas 4 y 5: Educación integrada primaria–secundaria, vínculos entre escuela y comunidad, horas después de clases, actividades de club en la comunidad",
+    "d": "El borrador dice que, cuando se reconstruyan escuelas por la reorganización, la educación integrada entre primaria y secundaria estará entre las opciones que se estudiarán. Busca reforzar la continuidad del aprendizaje desde la primera infancia hasta el bachillerato, y dice que la ciudad enviará coordinadores que conecten la escuela y la comunidad y ofrecerá lugares seguros para pasar el tiempo después de clases. También menciona buscar grupos locales y entrenadores para que la comunidad pueda apoyar las actividades de club de las escuelas secundarias.",
+    "n": {
+     "n1": "En la p. 19 del borrador se indica que, cuando se reconstruyan edificios por la reorganización, se estudiará de forma concreta la introducción de la educación integrada entre primaria y secundaria.",
+     "n2": "En la p. 21 del borrador se indica que, con la vista puesta en el período de reforma nacional hasta el año fiscal 2031, la ciudad creará grupos locales y buscará entrenadores para apoyar las actividades de club de las escuelas secundarias."
+    },
+    "ask": [
+     "¿Dónde pasa su hijo el tiempo después de clases ahora? ¿Es un lugar cómodo?",
+     "Si las actividades de club de la secundaria pasan a la comunidad, ¿cómo cambiaría la vida de su hijo y de su familia?"
+    ]
+   },
+   "g2": {
+    "l": "Meta básica 2: Atención a necesidades educativas diversas (niños que no asisten a la escuela, educación especial, niños con raíces en el extranjero, apoyo para la escolarización y la continuación de estudios)",
+    "d": "La educación adecuada a la situación de cada niño es la segunda meta básica. Enumera el apoyo a niños que no asisten a la escuela, la educación especial, la educación para niños que necesitan clases de japonés y la ayuda escolar para familias con dificultades económicas.",
+    "n": {
+     "n1": "En la p. 26 del borrador se indica que el número de estudiantes que necesitan clases de japonés tiende a seguir alto, aunque disminuya el total de estudiantes de la ciudad.",
+     "n2": "En la p. 24 del borrador se indica que unas siete de cada diez personas encuestadas consideraron “importante” la educación especial, mientras que unas tres de cada diez estaban satisfechas."
+    },
+    "ask": [
+     "Cuando tiene un problema con la escuela o con su hijo, ¿dónde y con quién lo conversa?",
+     "¿Qué momentos de la vida escolar son difíciles para los niños y los padres que todavía están aprendiendo japonés?"
+    ]
+   },
+   "g3": {
+    "l": "Meta básica 3, medidas 10 a 12: Educación digital y TIC, condiciones de trabajo de los docentes, edificios escolares",
+    "d": "El borrador dice que las clases aprovecharán una tableta por estudiante, sin dejar de valorar la escritura a mano, el diálogo y las actividades prácticas como los experimentos. Se controlará la carga de trabajo de los docentes y se tomarán medidas para reducir su exceso de ocupación. Cerca del 80% de los edificios escolares tiene 30 años o más, y el borrador dice que se necesitan reparaciones planificadas, además de ajustar el total de instalaciones al número de estudiantes.",
+    "n": {
+     "n1": "En la p. 33 del borrador se indica que cerca del 80% de los edificios escolares tiene 30 años o más y que serán necesarias grandes obras de reparación.",
+     "n2": "En la p. 33 del borrador se indica que más de nueve de cada diez padres respondieron que la seguridad de los edificios escolares es “importante”, y unos seis de cada diez estaban satisfechos."
+    },
+    "ask": [
+     "¿Hay partes de los edificios escolares que le parezcan viejas o difíciles de usar, o partes que le alegró ver reparadas?",
+     "Cuando ve cómo usa su hijo la tableta, ¿qué le parece bueno y qué le preocupa?"
+    ]
+   },
+   "s13": {
+    "l": "Meta básica 3, medida 13: Seguridad junto con la comunidad (caminos escolares, bus escolar, vigilancia)",
+    "d": "La seguridad en el trayecto a la escuela se mantendrá con inspecciones conjuntas, letreros y marcas de color en el camino. El bus escolar para los niños que vendrán de más lejos tras la reorganización priorizará la seguridad, y se menciona como problema la disminución de voluntarios que vigilan el trayecto.",
+    "n": {
+     "n1": "En la p. 34 del borrador se indica que, para los niños que tendrán que viajar más lejos tras la reorganización, la seguridad es la prioridad máxima en el bus escolar, y que hacen falta medidas de seguridad al subir y bajar.",
+     "n2": "En la p. 34 del borrador se indica que el número de voluntarios que patrullan los caminos escolares está disminuyendo y que conseguir personas es un problema."
+    },
+    "ask": [
+     "Si su hijo tomara el bus escolar, ¿qué lugares y horarios de parada le resultarían fáciles de usar?",
+     "En el camino de su hijo a la escuela, ¿dónde quiere que los conductores y los niños tengan cuidado y dónde se siente seguro caminar?"
+    ]
+   },
+   "g4": {
+    "l": "Meta básica 4: Formación de un corazón rico (moral y habilidades sociales, experiencias, lectura, formación sana de jóvenes)",
+    "d": "El borrador menciona el aprendizaje sobre la vida, la sexualidad y los derechos humanos, la detección y atención tempranas del acoso escolar, las actividades en la naturaleza y los intercambios de aprendizaje con Yakumo, en Hokkaido, las oportunidades para disfrutar de la lectura y las actividades con la comunidad, como las campañas de saludo. También señala que unos tres de cada diez estudiantes “casi nunca leen” libros después de clases o en días libres, y que unos ocho de cada diez sienten que tienen cualidades.",
+    "n": {
+     "n1": "En la p. 35 del borrador se indica que ha aumentado el número de casos de acoso escolar reconocidos porque se observa de cerca a los niños, y que sigue siendo necesaria la detección y atención tempranas.",
+     "n2": "En la p. 38 del borrador se indica que unos tres de cada diez estudiantes respondieron que “casi nunca leen” libros después de clases o en días libres."
+    },
+    "ask": [
+     "¿Con quién puede hablar su hijo, o usted, cuando hay un problema en la escuela?",
+     "¿Dónde suele encontrarse usted o sus hijos con los libros: en la escuela, en la biblioteca, en casa o en otro lugar?"
+    ]
+   },
+   "g5": {
+    "l": "Meta básica 5: Aprendizaje a lo largo de la vida, cultura y artes, bibliotecas",
+    "d": "El borrador combina cursos fáciles de seguir, como los que se dan de noche o en días libres, cursos cortos, cursos con servicio de cuidado de niños y cursos en línea. Dice que habrá espectáculos, exposiciones, experiencias culturales para niños y jóvenes y oportunidades para presentar trabajos, y que las instalaciones se repararán de forma planificada. También dice que las salas de biblioteca de los centros comunitarios ahora tienen equipos de TIC para prestar y devolver libros por cuenta propia y funcionan sin personal de las 5 a las 8 de la tarde.",
+    "n": {
+     "n1": "En la p. 45 del borrador se indica que, para reducir los costos de las bibliotecas, las salas de biblioteca de los centros comunitarios funcionan sin personal de las 5 a las 8 de la tarde desde abril de 2026.",
+     "n2": "En la p. 41 del borrador se indica que las personas que trabajan y las familias con hijos tienen poco tiempo y pocos lugares para aprender, y les resulta difícil participar en cursos."
+    },
+    "ask": [
+     "¿Cuándo y para qué usa la biblioteca o las salas de biblioteca de los centros comunitarios?",
+     "Si fuera a participar en un curso o en un club, ¿qué horario, lugar y contenido le convendrían?"
+    ]
+   },
+   "g6": {
+    "l": "Meta básica 6: Deportes, condición física, educación alimentaria",
+    "d": "El borrador dice que habrá clases y eventos en los que podrán participar personas de todas las edades según su edad y condición física, con ajustes para que quienes trabajan y quienes crían hijos, que tienen poco tiempo, también puedan moverse. También busca mejorar la condición física de los niños mediante las clases de educación física y otras actividades. Respecto del almuerzo escolar, menciona la educación alimentaria, la atención a las alergias alimentarias y aumentar el número de agricultores que proporcionen productos locales.",
+    "n": {
+     "n1": "En la p. 50 del borrador se indica que poco más de cuatro de cada diez docentes y personal sienten que la salud y la condición física de los estudiantes han empeorado en comparación con hace 5 años.",
+     "n2": "En la p. 51 del borrador se indica que, para reducir las sobras del almuerzo escolar, hacen falta educación alimentaria, menús más fáciles de comer y otras medidas."
+    },
+    "ask": [
+     "¿Dónde hacen ejercicio usted y su familia ahora? ¿Es un lugar fácil de usar?",
+     "¿Qué dice su hijo en casa sobre el almuerzo escolar?"
+    ]
+   },
+   "g7": {
+    "l": "Meta básica 7: Transmisión de la historia y la cultura locales (bienes culturales, sitio histórico del monte Komaki)",
+    "d": "El borrador dice que se designarán y estudiarán bienes culturales y que se registrarán y difundirán las artes escénicas tradicionales. Sobre el hábitat natural de Mamenashi en Okusa, dice que faltan personas para seguir con tareas como cortar el pasto y busca que se sumen nuevas personas a protegerlo. También menciona aprovechar el Museo de Descubrimiento de la Historia de Komaki, las obras en el camino principal de acceso (Otemichi) del monte Komaki y el cuidado de los árboles viejos de ese lugar.",
+    "n": {
+     "n1": "En la p. 54 del borrador se indica que el hábitat natural de Mamenashi en Okusa no tiene suficientes personas para seguir con el desmalezado y el corte del pasto.",
+     "n2": "En la p. 52 del borrador se indica que parte de la cultura y las artes escénicas tradicionales que quedan en la ciudad ya no pueden mantenerse y que transmitirlas es un problema."
+    },
+    "ask": [
+     "¿Qué relación tiene con las fiestas locales y los eventos tradicionales?",
+     "¿Qué le quedó en la memoria de sus visitas a lugares como los árboles Mamenashi de Okusa o el monte Komaki?"
+    ]
+   },
+   "plan": {
+    "l": "Parte 2, cap. 3: Cómo se llevará a cabo el plan (verificación y evaluación, lista de indicadores) / Anexos",
+    "d": "Cada año fiscal, el departamento a cargo evalúa las acciones elegidas como medidas prioritarias, un comité externo las verifica y los resultados se informan al concejo municipal y se hacen públicos. Los departamentos también evalúan por sí mismos las demás acciones. La lista de indicadores muestra el valor del año fiscal 2025 para cada medida y usa flechas para indicar la dirección que la ciudad busca. Los anexos incluyen un repaso de lo hecho hasta ahora y explicaciones de términos.",
+    "n": {
+     "n1": "En la p. 59 del borrador se indica que la verificación y evaluación anuales abarcarán las acciones elegidas como medidas prioritarias y que los resultados se informarán al concejo municipal y se harán públicos.",
+     "n2": "En la p. 60 del borrador se indica que el indicador de la medida 3 (construcción de nuevas escuelas) es “el número de planes de reorganización escolar por zona elaborados”."
+    },
+    "ask": [
+     "¿Qué miraría usted para saber si este plan va bien?",
+     "¿De qué forma le resultaría fácil recibir los resultados del trabajo de la ciudad?"
+    ]
+   }
+  },
+  "zh": {
+   "taikou": {
+    "l": "第1部 教育大纲（基本理念、基本目标）、第2部 第1章 计划的定位与期限",
+    "d": "以培育爱、梦想和生存能力为教育的基本理念，列出3种期望培养的人才形象和7项基本目标。计划期为2027年度至2036年度的10年，预定在第5年的2031年度前后进行中期评估。",
+    "n": {
+     "n1": "草案第11页写到，计划期为2027年度至2036年度的10年，预定在2031年度前后进行中期评估。",
+     "n2": "草案第11页写到，计划是在对学生、家长和教师进行问卷调查，并与教师交换意见等之后制定的。"
+    },
+    "ask": [
+     "10年后，您希望本市的孩子们具备什么样的能力？",
+     "10年的计划在中途评估时，您希望确认哪些方面？"
+    ]
+   },
+   "s1": {
+    "l": "基本目标1 措施1・2 “互学共进的学习”与探究式课堂、英语教育、职业教育",
+    "d": "提出推进孩子们相互学习的课堂，以及自己发现问题并去调查的“探究性活动”。还提出研究增加由市自行配备的非全职教师等，加强教学体制。同时列出改进英语课、职场体验等职业教育，以及听运动员讲话的“梦想课堂”。",
+    "n": {
+     "n1": "草案第14页写到，将研究增加由市自行配备的非全职教师等，加强教学体制。",
+     "n2": "草案第15页显示，在问卷中回答“有”将来的梦想或目标的比例约为六成。"
+    },
+    "ask": [
+     "看到孩子上课的情形，您觉得老师的人数怎么样？",
+     "在学校的课上，您是在什么时候想要“多了解一些”？"
+    ]
+   },
+   "s3": {
+    "l": "措施3 面向未来推进新的学校建设（学校重组、上学路、校车）",
+    "d": "文中写到，篠冈地区已决定在2027年4月作为第1期，把5所小学重组为2所，3所中学重组为2所。第2期将观察儿童人数减少的情况和校舍的老化程度来研究，具体推进的阶段会再次与当地居民商议。北里・巾下地区也将通过商议推进重组计划的制定。还将联合排查上学路并采取对策，引入校车时努力建立安全、稳定的运行体制。",
+    "n": {
+     "n1": "草案第17页写到，在具体推进篠冈地区第2期学校重组的阶段，会再次与当地居民商议。",
+     "n2": "草案第17页写到，继2027年4月把5所小学和3所中学各重组为2所的第1期之后，将观察儿童人数的减少和校舍的老化来研究第2期。"
+    },
+    "ask": [
+     "您现在去学校的路程和时间大概是多少？重组之后会有什么变化？",
+     "在当地讨论第2期重组时，什么时间、什么形式您比较方便参加？"
+    ]
+   },
+   "s4": {
+    "l": "基本目标1 措施4・5 小初一贯教育、学校与地区合作、放学后、初中社团活动的地区化",
+    "d": "因学校重组而重建学校时，将包括引入小初一贯教育在内一并研究。加强从幼儿期到高中的学习衔接，派遣连接学校与地区的协调员，营造放学后可以安全度过的场所。还提出为由地区支持初中社团活动建立承接机制并确保指导者。",
+    "n": {
+     "n1": "草案第19页写到，因学校重组而重建设施时，将包括引入小初一贯教育在内进行具体研究。",
+     "n2": "草案第21页写到，着眼于到2031年度为止的国家改革期，推进建立由地区支持初中社团活动的承接机制，并确保指导者。"
+    },
+    "ask": [
+     "您的孩子放学后现在在哪里度过？您觉得待得舒服吗？",
+     "如果初中的社团活动改由地区来开展，您的孩子和家里的生活会有什么变化？"
+    ]
+   },
+   "g2": {
+    "l": "基本目标2 应对多样化的教育需求（不上学、特别支援教育、有外国背景的儿童、就学与升学支援）",
+    "d": "适合每个孩子情况的教育是第2项基本目标。文中列出了对不上学孩子的支持、特殊教育、对需要日语教学的孩子的教育，以及对经济困难家庭的就学援助等。",
+    "n": {
+     "n1": "草案第26页显示，需要日语指导的学生人数，即使在全市学生减少的情况下，仍呈持续较多的趋势。",
+     "n2": "草案第24页显示，在问卷中认为特别支援教育“重要”的比例约为七成，满意度约为三成。"
+    },
+    "ask": [
+     "在学校或孩子的事情上遇到困难时，您向谁、在哪里咨询？",
+     "对日语还不太熟练的孩子和家长来说，学校里哪些场合比较困难？"
+    ]
+   },
+   "g3": {
+    "l": "基本目标3 措施10〜12 教育数字化・ICT、教职工工作方式改革、学校设施",
+    "d": "提出在课堂上用好一人一台平板电脑的同时，也重视书写、对话和实验等体验。还将管理教师的业务量，推进减轻繁忙的举措。学校建筑中使用30年以上的约占整体的80%，文中认为需要有计划地改修，并根据学生人数使设施的总量保持适当。",
+    "n": {
+     "n1": "草案第33页写到，使用30年以上的学校建筑约占整体的80%，今后需要进行大规模改修工程等。",
+     "n2": "草案第33页显示，认为学校设施的安全性“重要”的家长在九成以上，满意度约为六成。"
+    },
+    "ask": [
+     "在学校建筑中，有没有您觉得老旧或不好用的地方，或者修好后令您高兴的地方？",
+     "看到孩子使用平板电脑的情形，您觉得有什么好的方面或担心的方面？"
+    ]
+   },
+   "s13": {
+    "l": "基本目标3 措施13 与地区合作营造安全的环境（上学路・校车・守护）",
+    "d": "通过联合排查上学路、设置标牌和标志、涂色等方式保障上下学安全。重组后为从较远处上学的孩子提供的校车将把安全放在第一位，文中还把护学志愿者减少列为课题。",
+    "n": {
+     "n1": "草案第34页写到，为因重组而要从较远处上学的儿童配备的校车，把确保安全放在第一位，需要推进接送时的安全对策。",
+     "n2": "草案第34页写到，护学志愿者（上学路巡逻）有减少的趋势，确保人员是个课题。"
+    },
+    "ask": [
+     "如果要坐校车，上车地点和时间怎样安排，对您来说比较方便？",
+     "在孩子的上学路上，有哪些地方希望加以留意，或哪些地方走起来让人放心？"
+    ]
+   },
+   "g4": {
+    "l": "基本目标4 培养丰富的心灵（道德与社会性、体验与交流、阅读、青少年健全成长）",
+    "d": "列出了关于生命、性和人权的学习，尽早发现并应对欺凌，自然体验和与北海道八云町的学习交流，营造亲近读书的机会，以及问候运动等与地区合作的活动。同时显示，休息日等“几乎不读书”的学生约占三成，认为自己“有优点”的学生约占八成。",
+    "n": {
+     "n1": "草案第35页写到，由于有细致掌握孩子情况的体制，欺凌的认定数量在增加，今后仍需要尽早发现并应对。",
+     "n2": "草案第38页显示，放学后或休息日“几乎不读书”的学生约占三成。"
+    },
+    "ask": [
+     "当您的孩子或您自己在学校遇到困难时，可以和谁说？",
+     "平时拿起一本书的契机，主要来自学校、图书馆还是家里？"
+    ]
+   },
+   "g5": {
+    "l": "基本目标5 终身学习、文化艺术、图书馆",
+    "d": "提出把夜间、休息日、短时间、有托管、线上等便于参加的讲座组合起来。举办演出和展览，提供儿童・青年的文化体验和发表机会，并有计划地改修设施。图书馆方面，写到在市民中心图书室引进ICT设备，让人自己借还，并决定将下午5点至8点改为无人运营。",
+    "n": {
+     "n1": "草案第45页显示，为削减图书馆的费用，已决定自2026年4月起，将市民中心图书室下午5点至8点改为无人运营。",
+     "n2": "草案第41页写到，在职一代和育儿家庭可用于学习的时间和场所有限，呈现出难以参加讲座等的状况。"
+    },
+    "ask": [
+     "您什么时候、在什么情况下会使用图书馆或市民中心图书室？",
+     "如果要参加讲座或兴趣小组，什么时间、地点和内容比较合适？"
+    ]
+   },
+   "g6": {
+    "l": "基本目标6 体育・增强体质・食育",
+    "d": "提出举办从孩子到老年人都能根据年龄和体力参加的教室和比赛，并想办法让难以抽出时间的在职一代和育儿一代也便于活动身体。还将通过体育课等推进孩子的体质增强。学校午餐方面，列出了食育、食物过敏应对，以及增加提供本地农产品的农户。",
+    "n": {
+     "n1": "草案第50页显示，与5年前相比，感到学生健康・体质下降的教职工约占四成半。",
+     "n2": "草案第51页写到，要改善学校午餐的剩饭比例，需要食育和在菜单上下功夫使之更易食用等措施。"
+    },
+    "ask": [
+     "您和家人现在在哪里活动身体？用起来方便吗？",
+     "您的孩子在家会聊起学校午餐的什么事？"
+    ]
+   },
+   "g7": {
+    "l": "基本目标7 传承乡土历史文化（文化财、史迹小牧山）",
+    "d": "提出推进文化财的指定和调查、传统技艺等的记录和信息发布。大草的豆梨自生地缺少继续割草等工作的人手，因此要增加新加入保护活动的人。还列出了充分利用小牧历史发现馆、整备小牧山的大手道、管理老化的树木等。",
+    "n": {
+     "n1": "草案第54页写到，大草的豆梨自生地缺少继续除草、割草等工作的人手。",
+     "n2": "草案第52页写到，市内留存的传统文化・技艺中，有的已无法维持和管理，传承下去是个课题。"
+    },
+    "ask": [
+     "您和地区的节日、传统活动有什么样的关联？",
+     "去大草的豆梨或小牧山等地走访时，给您留下深刻印象的是什么？"
+    ]
+   },
+   "plan": {
+    "l": "第2部 第3章 计划的推进体制（检查・评估、指标一览）、资料篇",
+    "d": "写到每个年度，对作为重点措施的举措，由负责科室自我评估，由外部委员会确认，并将结果向议会报告并公布。其他举措也由负责科室自我评估。指标一览按措施列出2025年度的数值，并用箭头表示期望的方向。资料篇中有以往的举措情况和术语说明。",
+    "n": {
+     "n1": "草案第59页写到，每个年度的检查・评估以作为重点措施的举措为对象，结果向议会报告并公布。",
+     "n2": "草案第60页写到，衡量措施3（新的学校建设）成效的指标是“各地区学校重组计划的制定数”。"
+    },
+    "ask": [
+     "要判断这个计划是否顺利推进，您会看什么？",
+     "市的举措结果，用什么方法告知，您比较容易接收？"
+    ]
+   }
+  },
+  "id": {
+   "taikou": {
+    "l": "Bagian 1: Piagam Pendidikan (filosofi dasar, tujuan dasar) / Bagian 2, Bab 1: Kedudukan dan jangka waktu rencana",
+    "d": "Filosofi dasarnya adalah menumbuhkan cinta, mimpi, dan kekuatan untuk hidup. Rancangan ini menyebut 3 gambaran sosok yang ingin dibentuk kota dan 7 tujuan dasar. Rencana berlangsung 10 tahun, dari tahun fiskal 2027 hingga tahun fiskal 2036, dengan tinjauan tengah periode sekitar tahun fiskal 2031, yaitu tahun ke-5.",
+    "n": {
+     "n1": "Pada hlm. 11 rancangan disebutkan bahwa rencana berlangsung 10 tahun, dari tahun fiskal 2027 hingga tahun fiskal 2036, dengan tinjauan tengah periode sekitar tahun fiskal 2031.",
+     "n2": "Pada hlm. 11 rancangan disebutkan bahwa rencana disusun setelah survei kepada siswa, orang tua, dan guru serta pertemuan bertukar pendapat dengan guru."
+    },
+    "ask": [
+     "Kemampuan apa yang Anda harapkan dimiliki anak-anak kota ini 10 tahun lagi?",
+     "Saat rencana 10 tahun ditinjau di tengah jalan, apa yang ingin Anda minta kota periksa?"
+    ]
+   },
+   "s1": {
+    "l": "Tujuan dasar 1, langkah 1 dan 2: “Belajar bersama” dan pelajaran penelusuran, pendidikan bahasa Inggris, pendidikan karier",
+    "d": "Rancangan ini mendorong pelajaran tempat anak-anak saling belajar dan kegiatan penelusuran tempat mereka menemukan dan menelaah pertanyaan sendiri. Disebutkan bahwa kota akan mengkaji penguatan dukungan pengajaran, misalnya dengan menambah guru paruh waktu yang ditempatkan sendiri oleh kota. Rancangan ini juga menyebut perbaikan pelajaran bahasa Inggris, pendidikan karier seperti pengalaman kerja, dan “Kelas Mimpi”, tempat para atlet berbicara kepada anak-anak.",
+    "n": {
+     "n1": "Pada hlm. 14 rancangan disebutkan bahwa kota akan mengkaji penguatan dukungan pengajaran, misalnya dengan menambah guru paruh waktu yang ditempatkan sendiri oleh kota.",
+     "n2": "Pada hlm. 15 rancangan disebutkan bahwa sekitar enam dari sepuluh orang yang disurvei menjawab bahwa mereka memiliki mimpi atau tujuan untuk masa depan."
+    },
+    "ask": [
+     "Saat melihat pelajaran anak Anda, bagaimana perasaan Anda tentang jumlah gurunya?",
+     "Kapan pelajaran di sekolah membuat Anda atau anak Anda ingin tahu lebih banyak?"
+    ]
+   },
+   "s3": {
+    "l": "Langkah 3: Membangun sekolah baru yang memandang masa depan (reorganisasi sekolah, jalan ke sekolah, bus sekolah)",
+    "d": "Rancangan ini menyebut bahwa di Shinooka, sebagai tahap 1, pada April 2027 5 SD akan menjadi 2 dan 3 SMP akan menjadi 2. Tahap 2 akan dikaji sambil melihat penurunan jumlah siswa dan usia gedung, dan akan berbicara lagi dengan warga setempat saat dijalankan secara konkret. Pembicaraan dan penyusunan rencana reorganisasi juga akan berlanjut di Habashita dan Kitazato. Jalan ke sekolah akan diperiksa bersama dan dibuat lebih aman, dan saat bus sekolah diperkenalkan, kota akan berusaha membangun sistem operasi yang aman dan stabil.",
+    "n": {
+     "n1": "Pada hlm. 17 rancangan disebutkan bahwa akan ada pembicaraan baru dengan warga setempat saat tahap 2 reorganisasi sekolah di Shinooka dijalankan secara konkret.",
+     "n2": "Pada hlm. 17 rancangan disebutkan bahwa setelah tahap 1 pada April 2027, saat 5 SD dan 3 SMP menjadi masing-masing 2, tahap 2 akan dikaji sambil melihat penurunan jumlah siswa dan usia gedung."
+    },
+    "ask": [
+     "Seberapa jauh jarak ke sekolah sekarang dan berapa lama waktunya? Bagaimana hal itu akan berubah setelah reorganisasi?",
+     "Saat tahap 2 dibicarakan di masyarakat, waktu dan bentuk seperti apa yang membuat Anda mudah ikut serta?"
+    ]
+   },
+   "s4": {
+    "l": "Tujuan dasar 1, langkah 4 dan 5: Pendidikan terpadu SD–SMP, hubungan sekolah dan masyarakat, waktu setelah sekolah, pemindahan kegiatan klub ke masyarakat",
+    "d": "Rancangan ini menyebut bahwa saat sekolah dibangun ulang karena reorganisasi, pendidikan terpadu SD–SMP termasuk pilihan yang dikaji. Rancangan ini ingin memperkuat kesinambungan belajar dari masa kanak-kanak hingga SMA, dan menyebut kota akan mengirim koordinator yang menghubungkan sekolah dan masyarakat serta menyediakan tempat yang aman untuk menghabiskan waktu setelah sekolah. Rancangan ini juga menyebut upaya mencari kelompok setempat dan pelatih agar kegiatan klub SMP dapat didukung oleh masyarakat.",
+    "n": {
+     "n1": "Pada hlm. 19 rancangan disebutkan bahwa saat gedung dibangun ulang karena reorganisasi, penerapan pendidikan terpadu SD–SMP akan dikaji secara konkret.",
+     "n2": "Pada hlm. 21 rancangan disebutkan bahwa, dengan memandang masa reformasi nasional hingga tahun fiskal 2031, kota akan menyiapkan kelompok setempat dan mencari pelatih untuk mendukung kegiatan klub SMP."
+    },
+    "ask": [
+     "Di mana anak Anda menghabiskan waktu setelah sekolah sekarang? Apakah tempatnya nyaman?",
+     "Jika kegiatan klub SMP dipindahkan ke masyarakat, bagaimana kehidupan anak dan keluarga Anda akan berubah?"
+    ]
+   },
+   "g2": {
+    "l": "Tujuan dasar 2: Menanggapi beragam kebutuhan pendidikan (anak yang tidak bersekolah, pendidikan khusus, anak berlatar belakang luar negeri, dukungan masuk sekolah dan melanjutkan pendidikan)",
+    "d": "Pendidikan yang sesuai dengan keadaan tiap anak adalah tujuan dasar kedua. Dicantumkan dukungan bagi anak yang tidak bersekolah, pendidikan khusus, pendidikan bagi anak yang memerlukan pengajaran bahasa Jepang, dan bantuan biaya sekolah bagi keluarga yang kesulitan secara ekonomi.",
+    "n": {
+     "n1": "Pada hlm. 26 rancangan disebutkan bahwa jumlah siswa yang memerlukan pengajaran bahasa Jepang cenderung tetap banyak, meskipun jumlah seluruh siswa di kota menurun.",
+     "n2": "Pada hlm. 24 rancangan disebutkan bahwa sekitar tujuh dari sepuluh orang yang disurvei menganggap pendidikan khusus “penting”, sedangkan sekitar tiga dari sepuluh merasa puas."
+    },
+    "ask": [
+     "Saat Anda punya masalah dengan sekolah atau anak, di mana dan dengan siapa Anda berkonsultasi?",
+     "Bagian mana dari kehidupan sekolah yang sulit bagi anak dan orang tua yang masih belajar bahasa Jepang?"
+    ]
+   },
+   "g3": {
+    "l": "Tujuan dasar 3, langkah 10 sampai 12: DX pendidikan dan TIK, cara kerja guru, gedung sekolah",
+    "d": "Rancangan ini menyebut bahwa pelajaran akan memanfaatkan satu tablet untuk setiap siswa, sambil tetap menghargai menulis tangan, dialog, dan pengalaman langsung seperti percobaan. Beban kerja guru akan dikelola dan langkah untuk mengurangi kesibukan akan dijalankan. Sekitar 80% gedung sekolah berusia 30 tahun atau lebih, dan rancangan ini menyebut perlunya perbaikan terencana serta penyesuaian total fasilitas dengan jumlah siswa.",
+    "n": {
+     "n1": "Pada hlm. 33 rancangan disebutkan bahwa sekitar 80% gedung sekolah berusia 30 tahun atau lebih dan akan diperlukan perbaikan besar.",
+     "n2": "Pada hlm. 33 rancangan disebutkan bahwa lebih dari sembilan dari sepuluh orang tua menjawab bahwa keselamatan gedung sekolah “penting”, sedangkan sekitar enam dari sepuluh merasa puas."
+    },
+    "ask": [
+     "Adakah bagian gedung sekolah yang terasa tua atau sulit digunakan, atau bagian yang Anda senang melihatnya diperbaiki?",
+     "Saat melihat cara anak Anda memakai tablet, apa yang Anda anggap baik dan apa yang Anda khawatirkan?"
+    ]
+   },
+   "s13": {
+    "l": "Tujuan dasar 3, langkah 13: Lingkungan aman bersama masyarakat (jalan ke sekolah, bus sekolah, pengawasan)",
+    "d": "Keselamatan pergi-pulang sekolah dijaga dengan pemeriksaan bersama, papan dan rambu, serta cat berwarna di jalan. Bus sekolah bagi anak yang datang dari tempat lebih jauh setelah penataan akan mengutamakan keselamatan, dan berkurangnya relawan pengawas disebut sebagai masalah.",
+    "n": {
+     "n1": "Pada hlm. 34 rancangan disebutkan bahwa bagi anak yang harus menempuh jarak lebih jauh setelah reorganisasi, keselamatan adalah prioritas utama bus sekolah, dan langkah keselamatan saat antar-jemput diperlukan.",
+     "n2": "Pada hlm. 34 rancangan disebutkan bahwa jumlah relawan patroli jalan ke sekolah cenderung menurun dan mencari orang menjadi masalah."
+    },
+    "ask": [
+     "Jika anak Anda naik bus sekolah, di mana titik naik dan jam seperti apa yang mudah digunakan?",
+     "Di jalan anak Anda ke sekolah, di mana Anda ingin pengemudi dan anak-anak berhati-hati, dan di mana Anda merasa aman berjalan?"
+    ]
+   },
+   "g4": {
+    "l": "Tujuan dasar 4: Menumbuhkan hati yang kaya (moral dan keterampilan sosial, pengalaman dan pertukaran, membaca, pembinaan sehat remaja)",
+    "d": "Rancangan ini menyebut pembelajaran tentang kehidupan, seksualitas, dan hak asasi manusia, deteksi serta penanganan dini perundungan, kegiatan alam dan pertukaran belajar dengan Yakumo di Hokkaido, kesempatan menyukai membaca, dan kegiatan bersama masyarakat seperti gerakan menyapa. Rancangan ini juga menunjukkan bahwa sekitar tiga dari sepuluh siswa “hampir tidak pernah membaca” buku setelah sekolah atau pada hari libur, dan sekitar delapan dari sepuluh siswa merasa punya hal yang baik pada diri mereka.",
+    "n": {
+     "n1": "Pada hlm. 35 rancangan disebutkan bahwa jumlah kasus perundungan yang teridentifikasi meningkat karena kondisi anak diamati dengan cermat, dan deteksi serta penanganan dini tetap diperlukan.",
+     "n2": "Pada hlm. 38 rancangan disebutkan bahwa sekitar tiga dari sepuluh siswa menjawab “hampir tidak pernah membaca” buku setelah sekolah atau pada hari libur."
+    },
+    "ask": [
+     "Dengan siapa anak Anda, atau Anda, dapat berbicara saat ada masalah di sekolah?",
+     "Di mana Anda atau anak-anak Anda biasanya bertemu buku: di sekolah, perpustakaan, rumah, atau tempat lain?"
+    ]
+   },
+   "g5": {
+    "l": "Tujuan dasar 5: Pembelajaran sepanjang hayat, budaya dan seni, perpustakaan",
+    "d": "Rancangan ini memadukan kursus yang mudah diikuti, seperti kursus malam hari atau hari libur, kursus singkat, kursus dengan penitipan anak, dan kursus daring. Disebutkan akan ada pertunjukan, pameran, pengalaman budaya bagi anak dan remaja, serta kesempatan menampilkan karya, dan fasilitas akan diperbaiki secara terencana. Disebutkan pula bahwa ruang perpustakaan di pusat komunitas kini memiliki perangkat TIK untuk meminjam dan mengembalikan sendiri, dan beroperasi tanpa petugas pukul 5 sampai 8 malam.",
+    "n": {
+     "n1": "Pada hlm. 45 rancangan disebutkan bahwa, untuk menekan biaya perpustakaan, ruang perpustakaan di pusat komunitas beroperasi tanpa petugas pukul 5 sampai 8 malam sejak April 2026.",
+     "n2": "Pada hlm. 41 rancangan disebutkan bahwa mereka yang bekerja dan keluarga yang membesarkan anak memiliki waktu dan tempat belajar yang terbatas serta sulit mengikuti kursus."
+    },
+    "ask": [
+     "Kapan dan untuk apa Anda menggunakan perpustakaan atau ruang perpustakaan di pusat komunitas?",
+     "Jika Anda ikut kursus atau klub, waktu, tempat, dan isi seperti apa yang cocok bagi Anda?"
+    ]
+   },
+   "g6": {
+    "l": "Tujuan dasar 6: Olahraga, kebugaran, pendidikan gizi",
+    "d": "Rancangan ini menyebut akan ada kelas dan acara yang dapat diikuti orang dari segala usia sesuai usia dan kebugaran, dengan penyesuaian agar mereka yang bekerja dan orang tua yang waktunya terbatas juga mudah bergerak. Rancangan ini juga ingin meningkatkan kebugaran anak melalui pelajaran olahraga dan kegiatan lain. Untuk makan siang sekolah, rancangan ini menyebut pendidikan gizi, penanganan alergi makanan, dan menambah petani yang menyediakan hasil bumi setempat.",
+    "n": {
+     "n1": "Pada hlm. 50 rancangan disebutkan bahwa sedikit lebih dari empat dari sepuluh guru dan staf merasa kesehatan dan kebugaran siswa menurun dibandingkan 5 tahun lalu.",
+     "n2": "Pada hlm. 51 rancangan disebutkan bahwa untuk mengurangi sisa makan siang sekolah, diperlukan pendidikan gizi, menu yang mudah dimakan, dan langkah lainnya."
+    },
+    "ask": [
+     "Di mana Anda dan keluarga berolahraga sekarang? Apakah tempatnya mudah digunakan?",
+     "Apa yang dikatakan anak Anda di rumah tentang makan siang sekolah?"
+    ]
+   },
+   "g7": {
+    "l": "Tujuan dasar 7: Mewariskan sejarah dan budaya setempat (cagar budaya, situs bersejarah Gunung Komaki)",
+    "d": "Rancangan ini menyebut bahwa cagar budaya akan ditetapkan dan diteliti, serta seni pertunjukan tradisional dicatat dan disebarkan. Tentang habitat alami Mamenashi di Okusa, rancangan ini menyebut kekurangan orang untuk melanjutkan pekerjaan seperti memotong rumput dan ingin menambah orang baru yang ikut melindunginya. Rancangan ini juga menyebut pemanfaatan Museum Penemuan Sejarah Komaki, pekerjaan pada jalan masuk utama (Otemichi) di Gunung Komaki, dan perawatan pohon tua di sana.",
+    "n": {
+     "n1": "Pada hlm. 54 rancangan disebutkan bahwa habitat alami Mamenashi di Okusa kekurangan orang untuk melanjutkan pencabutan dan pemotongan rumput.",
+     "n2": "Pada hlm. 52 rancangan disebutkan bahwa sebagian budaya dan seni pertunjukan tradisional yang tersisa di kota tidak lagi dapat dipertahankan, dan mewariskannya menjadi masalah."
+    },
+    "ask": [
+     "Apa keterkaitan Anda dengan festival setempat dan acara tradisional?",
+     "Apa yang membekas bagi Anda dari kunjungan ke tempat seperti pohon Mamenashi di Okusa atau Gunung Komaki?"
+    ]
+   },
+   "plan": {
+    "l": "Bagian 2, Bab 3: Cara rencana dijalankan (pemeriksaan dan evaluasi, daftar indikator) / Lampiran",
+    "d": "Setiap tahun fiskal, bagian yang bertanggung jawab menilai sendiri kegiatan yang dipilih sebagai langkah prioritas, komite luar memeriksanya, dan hasilnya dilaporkan kepada dewan kota serta diumumkan. Bagian-bagian juga menilai sendiri kegiatan lainnya. Daftar indikator menunjukkan nilai tahun fiskal 2025 untuk setiap langkah dan memakai tanda panah untuk menunjukkan arah yang dituju kota. Lampiran memuat tinjauan pelaksanaan sejauh ini dan penjelasan istilah.",
+    "n": {
+     "n1": "Pada hlm. 59 rancangan disebutkan bahwa pemeriksaan dan evaluasi setiap tahun mencakup kegiatan yang dipilih sebagai langkah prioritas, dan hasilnya dilaporkan kepada dewan kota serta diumumkan.",
+     "n2": "Pada hlm. 60 rancangan disebutkan bahwa indikator untuk langkah 3 (membangun sekolah baru) adalah “jumlah rencana reorganisasi sekolah per wilayah yang disusun”."
+    },
+    "ask": [
+     "Apa yang akan Anda lihat untuk mengetahui apakah rencana ini berjalan baik?",
+     "Dengan cara apa hasil kerja kota mudah Anda terima?"
+    ]
+   }
+  },
+  "ko": {
+   "taikou": {
+    "l": "제1부 교육 대강(기본 이념·기본 목표), 제2부 제1장 계획의 위치와 기간",
+    "d": "사랑과 꿈, 살아가는 힘을 기르는 것을 교육의 기본 이념으로 삼고, 지향하는 인간상 3가지와 기본 목표 7가지를 들고 있습니다. 계획 기간은 2027학년도부터 2036학년도까지 10년이며, 5년째인 2031학년도를 기준으로 중간 점검을 한다고 합니다.",
+    "n": {
+     "n1": "초안 11쪽에서는 계획 기간을 2027학년도부터 2036학년도까지 10년으로 하고, 2031학년도를 기준으로 중간 점검을 한다고 합니다.",
+     "n2": "초안 11쪽에서는 학생·보호자·교원 대상 설문조사와 교원과의 의견 교환회 등을 거쳐 계획을 만들었다고 합니다."
+    },
+    "ask": [
+     "10년 뒤, 마을 아이들이 갖추었으면 하는 힘은 무엇입니까?",
+     "10년 계획을 중간에 점검할 때, 어떤 점을 확인해 주기를 바랍니까?"
+    ]
+   },
+   "s1": {
+    "l": "기본 목표1 시책1·2 '서로 배우는 배움'과 탐구 수업, 영어 교육, 진로 교육",
+    "d": "아이들끼리 서로 배우는 수업과, 스스로 질문을 찾아 조사하는 '탐구적 활동'을 추진한다고 합니다. 시가 독자적으로 배치하는 비상근 강사를 늘리는 등 지도 체제를 강화하는 것을 검토한다고 합니다. 영어 수업 개선, 직장 체험 등 진로 교육, 운동선수의 이야기를 듣는 '꿈의 교실'도 들고 있습니다.",
+    "n": {
+     "n1": "초안 14쪽에서는 시가 독자적으로 배치하는 비상근 강사를 늘리는 등 지도 체제를 강화하는 것을 검토한다고 합니다.",
+     "n2": "초안 15쪽에서는 설문에서 장래의 꿈이나 목표를 '가지고 있다'고 답한 비율이 약 6할이었다고 나타내고 있습니다."
+    },
+    "ask": [
+     "자녀의 수업 모습을 보고 선생님 수를 어떻게 느끼십니까?",
+     "학교 수업에서 '더 알고 싶다'고 생각하는 것은 어떤 때입니까?"
+    ]
+   },
+   "s3": {
+    "l": "시책3 미래를 내다본 새로운 학교 만들기(학교 재편·통학로·스쿨버스)",
+    "d": "시노오카 지구에서는 제1기로 2027년 4월에 초등학교 5개교를 2개교로, 중학교 3개교를 2개교로 재편하기로 했다고 적혀 있습니다. 제2기는 아이 수의 감소 정도와 건물의 노후 정도를 보면서 검토하고, 구체적으로 추진하는 단계에서 다시 지역 주민과 협의한다고 합니다. 하바시타·기타자토 지구에서도 협의를 하여 재편 계획 만들기를 진행한다고 합니다. 통학로 합동 점검과 대책을 시행하고, 스쿨버스를 도입할 때는 안전하고 안정적인 운행 체제를 만들도록 노력한다고 합니다.",
+    "n": {
+     "n1": "초안 17쪽에서는 시노오카 지구의 제2기 학교 재편을 구체적으로 추진하는 단계에서 다시 지역 주민과 협의한다고 합니다.",
+     "n2": "초안 17쪽에서는 초등학교 5개교와 중학교 3개교를 각각 2개교로 하는 2027년 4월의 제1기에 이어, 아이 수의 감소와 건물의 노후를 보면서 제2기를 검토한다고 합니다."
+    },
+    "ask": [
+     "지금 학교까지 가는 길과 시간은 어느 정도입니까? 재편 뒤에는 어떻게 달라집니까?",
+     "제2기 재편에 대해 지역에서 이야기할 때, 언제 어떤 형태라면 참여하기 쉽습니까?"
+    ]
+   },
+   "s4": {
+    "l": "기본 목표1 시책4·5 초중 일관 교육, 학교와 지역의 연계, 방과후, 부활동의 지역 전환",
+    "d": "재편으로 학교를 새로 지을 때는 초중 일관 교육 도입도 포함해 검토한다고 합니다. 유아기부터 고등학교까지 배움의 연결을 강화하고, 학교와 지역을 잇는 코디네이터 파견과 방과후에 안전하게 지낼 수 있는 장소 만들기를 한다고 합니다. 중학교 부활동을 지역에서 뒷받침하기 위한 수용 체계 만들기와 지도자 확보도 들고 있습니다.",
+    "n": {
+     "n1": "초안 19쪽에서는 학교 재편으로 시설을 새로 지을 때 초중 일관 교육 도입도 포함해 구체적으로 검토한다고 합니다.",
+     "n2": "초안 21쪽에서는 2031학년도까지의 국가 개혁 기간을 내다보고, 중학교 부활동을 뒷받침하는 지역의 수용 체계 만들기와 지도자 확보를 추진한다고 합니다."
+    },
+    "ask": [
+     "자녀가 방과후에 지내는 곳은 지금 어디입니까? 지내기 편하다고 느끼십니까?",
+     "중학교 부활동을 지역에서 하게 되면 자녀와 가정의 생활은 어떻게 달라집니까?"
+    ]
+   },
+   "g2": {
+    "l": "기본 목표2 다양한 교육 요구에 대응(등교 거부, 특별지원교육, 외국에 뿌리를 둔 아이, 취학·진학 지원)",
+    "d": "한 사람 한 사람의 사정에 맞춘 교육을 두 번째 기본 목표로 하고 있습니다. 등교하지 않는 아이 지원, 특별지원교육, 일본어 지도가 필요한 아이를 위한 교육, 경제적으로 어려운 가정에 대한 취학 지원 등을 나열하고 있습니다.",
+    "n": {
+     "n1": "초안 26쪽에서는 일본어 지도가 필요한 학생 수는 시 전체의 학생이 줄어드는 가운데에서도 많은 상태가 계속되는 경향이라고 합니다.",
+     "n2": "초안 24쪽에서는 설문에서 특별지원교육을 '중요'하다고 답한 비율이 약 7할, 만족도는 약 3할이었다고 나타내고 있습니다."
+    },
+    "ask": [
+     "학교나 아이 일로 곤란할 때, 어디에 누구와 상담하고 있습니까?",
+     "일본어가 아직 서툰 아이나 보호자에게 학교의 어떤 장면이 어렵습니까?"
+    ]
+   },
+   "g3": {
+    "l": "기본 목표3 시책10~12 교육 DX·ICT, 교직원 근무 방식 개혁, 학교 시설",
+    "d": "1인 1대 태블릿을 수업에 활용하면서 손으로 쓰기, 대화, 실험 같은 체험도 소중히 한다고 합니다. 교원의 업무량을 관리하고 바쁨을 줄이는 노력도 진행한다고 합니다. 학교 건물은 지은 지 30년 이상이 전체의 약 80%를 차지하며, 계획적인 개수와 학생 수에 맞춘 시설 총량의 적정화가 필요하다고 합니다.",
+    "n": {
+     "n1": "초안 33쪽에서는 지은 지 30년 이상인 학교 건물이 전체의 약 80%를 차지하며, 앞으로 대규모 개수 공사 등이 필요하다고 합니다.",
+     "n2": "초안 33쪽에서는 학교 시설의 안전성을 '중요'하다고 답한 보호자가 9할 이상, 만족도는 약 6할이었다고 나타내고 있습니다."
+    },
+    "ask": [
+     "학교 건물에서 낡았거나 쓰기 불편하다고 느낀 곳, 또는 고쳐져서 좋았던 곳이 있습니까?",
+     "자녀가 태블릿을 쓰는 모습을 보고 좋다고 생각하는 점이나 걱정되는 점은 무엇입니까?"
+    ]
+   },
+   "s13": {
+    "l": "기본 목표3 시책13 지역과 연계한 안전한 환경 만들기(통학로·스쿨버스·지킴이)",
+    "d": "통학로 합동 점검, 안내판과 표지, 색 도장으로 등하교 안전을 지킨다고 합니다. 재편으로 멀리서 다니게 되는 아이를 위한 스쿨버스는 안전을 최우선으로 하며, 지킴이 자원봉사자가 줄고 있는 것도 과제로 들고 있습니다.",
+    "n": {
+     "n1": "초안 34쪽에서는 재편으로 멀리서 다니게 되는 아동을 위한 스쿨버스는 안전 확보가 최우선이며, 승하차 때의 안전 대책을 추진할 필요가 있다고 합니다.",
+     "n2": "초안 34쪽에서는 통학로 순찰 자원봉사자가 줄어드는 경향이어서 인력 확보가 과제라고 합니다."
+    },
+    "ask": [
+     "스쿨버스를 탄다면 승차 장소와 시간이 어떤 형태일 때 이용하기 편합니까?",
+     "자녀의 통학로에서 조심해 주었으면 하는 곳이나 안심하고 걸을 수 있는 곳은 어디입니까?"
+    ]
+   },
+   "g4": {
+    "l": "기본 목표4 풍부한 마음 기르기(도덕·사회성, 체험·교류, 독서, 청소년 건전 육성)",
+    "d": "생명과 성, 인권에 대한 배움, 따돌림의 조기 발견과 대응, 자연 체험과 홋카이도 야쿠모초와의 학습 교류, 독서와 친해질 기회 만들기, 인사 운동 등 지역과 협력한 활동을 들고 있습니다. 휴일 등에 책을 '거의 읽지 않는다'고 답한 학생이 약 3할 있다는 것, 자신에게 '좋은 점이 있다'고 생각하는 학생이 약 8할 있다는 것도 나타내고 있습니다.",
+    "n": {
+     "n1": "초안 35쪽에서는 아이들의 모습을 세심하게 파악하는 체제 덕분에 따돌림 인지 건수는 늘고 있으며, 앞으로도 조기 발견과 대응이 필요하다고 합니다.",
+     "n2": "초안 38쪽에서는 수업 후나 휴일에 책을 '거의 읽지 않는다'고 답한 학생이 약 3할이었다고 나타내고 있습니다."
+    },
+    "ask": [
+     "자녀나 본인이 학교에서 곤란할 때 이야기할 수 있는 상대는 누구입니까?",
+     "평소 책을 손에 드는 계기는 학교, 도서관, 가정 중 어디에 있습니까?"
+    ]
+   },
+   "g5": {
+    "l": "기본 목표5 평생 학습·문화 예술·도서관",
+    "d": "야간이나 휴일, 짧은 시간, 보육 포함, 온라인 등 참여하기 쉬운 강좌를 조합한다고 합니다. 공연과 전시회, 어린이·청년의 문화 체험, 발표 기회를 마련하고 시설은 계획적으로 개수한다고 합니다. 도서관에서는 시민센터 도서실에 ICT 기기를 도입해 스스로 대출·반납할 수 있게 하고, 오후 5시부터 8시까지를 무인으로 운영하기로 했다고 적혀 있습니다.",
+    "n": {
+     "n1": "초안 45쪽에서는 도서관 비용을 줄이기 위해 2026년 4월부터 시민센터 도서실의 오후 5시~8시를 무인으로 운영하기로 했다고 나타내고 있습니다.",
+     "n2": "초안 41쪽에서는 일하는 세대와 육아 세대는 배울 수 있는 시간과 장소가 한정되어 강좌 등에 참여하기 어려운 상황이 보인다고 합니다."
+    },
+    "ask": [
+     "도서관이나 시민센터 도서실을 언제, 어떤 때에 이용합니까?",
+     "강좌나 동호회에 참여한다면 어떤 시간과 장소, 내용이 좋겠습니까?"
+    ]
+   },
+   "g6": {
+    "l": "기본 목표6 스포츠·체력 만들기·식육",
+    "d": "어린이부터 고령자까지 연령과 체력 등에 맞게 참여할 수 있는 교실과 대회를 열고, 시간을 내기 어려운 일하는 세대와 육아 세대도 몸을 움직이기 쉽도록 궁리한다고 합니다. 체육 수업 등을 통한 아이들의 체력 만들기도 진행한다고 합니다. 급식에서는 식육, 식품 알레르기 대응, 지역 농산물을 제공하는 농가를 늘리는 것을 들고 있습니다.",
+    "n": {
+     "n1": "초안 50쪽에서는 5년 전과 비교해 학생의 건강·체력이 떨어졌다고 느끼는 교직원이 4할 중반이었다고 나타내고 있습니다.",
+     "n2": "초안 51쪽에서는 급식 잔반 비율을 개선하려면 식육과 먹기 쉬운 식단 궁리 등이 필요하다고 합니다."
+    },
+    "ask": [
+     "본인이나 가족이 몸을 움직이는 곳은 지금 어디입니까? 이용하기 편하다고 느낍니까?",
+     "자녀는 급식에 대해 집에서 어떤 이야기를 합니까?"
+    ]
+   },
+   "g7": {
+    "l": "기본 목표7 향토의 역사·문화 계승(문화재, 사적 고마키산)",
+    "d": "문화재 지정과 조사, 전통 예능 등의 기록과 정보 발신을 추진한다고 합니다. 오쿠사의 마메나시 자생지는 풀베기 등을 계속할 일손이 부족하다며, 보호 활동에 새로 참여하는 사람을 늘리도록 추진한다고 합니다. 고마키 역사 발견관 활용, 고마키산 오테미치 정비, 오래된 나무 관리 등도 들고 있습니다.",
+    "n": {
+     "n1": "초안 54쪽에서는 오쿠사의 마메나시 자생지는 제초와 풀베기 등을 계속할 일손이 부족하다고 합니다.",
+     "n2": "초안 52쪽에서는 시내에 남은 전통 문화·예능 중에는 유지와 관리를 할 수 없게 된 것도 있어, 이어 가는 것이 과제라고 합니다."
+    },
+    "ask": [
+     "지역 축제나 오래된 행사와 어떤 관계가 있습니까?",
+     "오쿠사의 마메나시나 고마키산 등을 찾아가서 인상에 남은 것은 무엇입니까?"
+    ]
+   },
+   "plan": {
+    "l": "제2부 제3장 계획의 추진 체제(점검·평가, 지표 일람), 자료편",
+    "d": "매년도 중점 시책으로 삼은 사업에 대해 담당 과가 자기 평가를 하고, 외부 위원회가 확인하며, 결과를 의회에 보고하고 공표한다고 합니다. 다른 사업도 담당 과가 자기 평가를 한다고 합니다. 지표 일람에서는 시책별로 2025학년도 값과 목표 방향을 화살표로 나타내고 있습니다. 자료편에는 지금까지의 추진 상황과 용어 설명이 있습니다.",
+    "n": {
+     "n1": "초안 59쪽에서는 매년도 점검·평가는 중점 시책으로 삼은 사업을 대상으로 하며, 결과를 의회에 보고하고 공표한다고 합니다.",
+     "n2": "초안 60쪽에서는 시책3(새로운 학교 만들기)의 성과를 재는 지표를 '지구별 학교 재편 계획 수립 수'로 하고 있습니다."
+    },
+    "ask": [
+     "이 계획이 잘 진행되었는지를 당신은 무엇을 보고 확인하겠습니까?",
+     "시의 사업 결과를 어떤 방법으로 알려 주면 받아들이기 쉽습니까?"
+    ]
+   }
+  },
+  "ne": {
+   "taikou": {
+    "l": "भाग 1 शिक्षा बडापत्र (मूल दर्शन, आधारभूत लक्ष्य), भाग 2, अध्याय 1 योजनाको स्थान र अवधि",
+    "d": "माया, सपना र बाँच्ने शक्ति हुर्काउने कुरालाई शिक्षाको मूल दर्शन बनाइएको छ, र हुर्काउन चाहिएका व्यक्तिका 3 स्वरूप तथा 7 वटा आधारभूत लक्ष्य राखिएका छन्। योजनाको अवधि आर्थिक वर्ष 2027 देखि आर्थिक वर्ष 2036 सम्मको 10 वर्ष हो, र 5 औं वर्ष आर्थिक वर्ष 2031 को आसपास मध्यावधि समीक्षा गर्ने भनिएको छ।",
+    "n": {
+     "n1": "मस्यौदाको पृष्ठ 11 मा योजनाको अवधि आर्थिक वर्ष 2027 देखि आर्थिक वर्ष 2036 सम्मको 10 वर्ष हुने र आर्थिक वर्ष 2031 को आसपास मध्यावधि समीक्षा गरिने भनिएको छ।",
+     "n2": "मस्यौदाको पृष्ठ 11 मा विद्यार्थी, अभिभावक र शिक्षकहरूको सर्वेक्षण तथा शिक्षकहरूसँगको छलफल आदिपछि योजना बनाइएको भनिएको छ।"
+    },
+    "ask": [
+     "10 वर्षपछि सहरका बालबालिकामा कस्तो क्षमता भएको तपाईं चाहनुहुन्छ?",
+     "10 वर्षको योजना बीचमा समीक्षा गर्दा कुन कुरा जाँच्नुपर्छ जस्तो लाग्छ?"
+    ]
+   },
+   "s1": {
+    "l": "आधारभूत लक्ष्य 1, उपाय 1–2: “सँगै सिक्ने सिकाइ” र अन्वेषणमूलक कक्षा, अंग्रेजी शिक्षा, करियर शिक्षा",
+    "d": "बालबालिकाले एकअर्काबाट सिक्ने कक्षा र आफैँ प्रश्न खोजेर अध्ययन गर्ने “अन्वेषणमूलक गतिविधि” अघि बढाइने भनिएको छ। सहरले आफ्नै तर्फबाट खटाउने अंशकालीन शिक्षक बढाउने जस्ता तरिकाले शिक्षण व्यवस्था बलियो बनाउने कुरा विचार गरिने भनिएको छ। अंग्रेजी कक्षा सुधार, कार्यस्थल अनुभव जस्ता करियर शिक्षा, र खेलाडीको कुरा सुन्ने “सपनाको कक्षा” पनि उल्लेख छन्।",
+    "n": {
+     "n1": "मस्यौदाको पृष्ठ 14 मा सहरले आफ्नै तर्फबाट खटाउने अंशकालीन शिक्षक बढाउने जस्ता तरिकाले शिक्षण व्यवस्था बलियो बनाउने कुरा विचार गरिने भनिएको छ।",
+     "n2": "मस्यौदाको पृष्ठ 15 मा सर्वेक्षणमा भविष्यको सपना वा लक्ष्य “छ” भन्नेको अनुपात लगभग 6 दशांश भएको देखाइएको छ।"
+    },
+    "ask": [
+     "तपाईंका छोराछोरीको कक्षाको अवस्था हेर्दा शिक्षकको संख्या कस्तो लाग्छ?",
+     "विद्यालयको पढाइमा “अझ जान्न मन लाग्ने” कस्तो बेला हुन्छ?"
+    ]
+   },
+   "s3": {
+    "l": "उपाय 3: भविष्यलाई हेरेर नयाँ विद्यालय बनाउने (विद्यालय पुनर्संरचना, विद्यालय जाने बाटो, स्कुल बस)",
+    "d": "सिनोओका क्षेत्रमा पहिलो चरणको रूपमा 2027 अप्रिलमा 5 प्राथमिक विद्यालयलाई 2 र 3 निम्न माध्यमिक विद्यालयलाई 2 बनाउने तय गरिएको लेखिएको छ। दोस्रो चरण बालबालिका घटेको र भवन पुरानो भएको हेरेर विचार गरिन्छ, र ठोस रूपमा अघि बढाउँदा फेरि स्थानीय बासिन्दासँग छलफल गरिन्छ। हाबाशिता र कितासातो क्षेत्रमा पनि छलफल गरेर पुनर्संरचना योजना बनाइन्छ। विद्यालय जाने बाटोको संयुक्त निरीक्षण र उपाय गरिन्छ, र स्कुल बस ल्याउँदा सुरक्षित र स्थिर सञ्चालन व्यवस्था बनाउन प्रयास गरिन्छ।",
+    "n": {
+     "n1": "मस्यौदाको पृष्ठ 17 मा सिनोओका क्षेत्रको दोस्रो चरणको विद्यालय पुनर्संरचना ठोस रूपमा अघि बढाउँदा फेरि स्थानीय बासिन्दासँग छलफल गरिने भनिएको छ।",
+     "n2": "मस्यौदाको पृष्ठ 17 मा 2027 अप्रिलमा 5 प्राथमिक र 3 निम्न माध्यमिक विद्यालयलाई दुई–दुई बनाउने पहिलो चरणपछि, बालबालिका घट्दै गएको र भवन पुरानो हुँदै गएको हेरेर दोस्रो चरण विचार गरिने भनिएको छ।"
+    },
+    "ask": [
+     "अहिले विद्यालयसम्म पुग्ने बाटो र समय कति छ? पुनर्संरचनापछि कस्तो फरक पर्छ?",
+     "दोस्रो चरणको पुनर्संरचनाबारे क्षेत्रमा छलफल हुँदा कुन समय र कस्तो तरिकामा भाग लिन सजिलो हुन्छ?"
+    ]
+   },
+   "s4": {
+    "l": "आधारभूत लक्ष्य 1, उपाय 4–5: प्राथमिक–माध्यमिक एकीकृत शिक्षा, विद्यालय र समुदायको सहकार्य, विद्यालयपछिको समय, क्लब गतिविधिलाई समुदायमा लैजाने",
+    "d": "पुनर्संरचनाका कारण विद्यालय नयाँ बनाउँदा प्राथमिक–माध्यमिक एकीकृत शिक्षा लागू गर्ने कुरा समेत विचार गरिने भनिएको छ। बाल्यकालदेखि उच्च माध्यमिकसम्मको सिकाइको सम्बन्ध बलियो बनाउने, विद्यालय र समुदायलाई जोड्ने संयोजक पठाउने, र विद्यालयपछि सुरक्षित रूपमा बस्न सकिने ठाउँ बनाउने भनिएको छ। माध्यमिक विद्यालयका क्लब गतिविधिलाई समुदायले सघाउने व्यवस्था र प्रशिक्षक जुटाउने कुरा पनि उल्लेख छन्।",
+    "n": {
+     "n1": "मस्यौदाको पृष्ठ 19 मा विद्यालय पुनर्संरचनाका कारण भवन नयाँ बनाउँदा प्राथमिक–माध्यमिक एकीकृत शिक्षा लागू गर्ने कुरा समेत ठोस रूपमा विचार गरिने भनिएको छ।",
+     "n2": "मस्यौदाको पृष्ठ 21 मा आर्थिक वर्ष 2031 सम्मको राष्ट्रिय सुधार अवधिलाई ध्यानमा राखेर माध्यमिक विद्यालयका क्लब गतिविधिलाई सघाउने स्थानीय व्यवस्था र प्रशिक्षक जुटाउने काम अघि बढाइने भनिएको छ।"
+    },
+    "ask": [
+     "तपाईंका छोराछोरी विद्यालयपछि अहिले कहाँ बस्छन्? त्यहाँ बस्न सजिलो लाग्छ?",
+     "माध्यमिक विद्यालयका क्लब गतिविधि समुदायले चलाउने भयो भने छोराछोरी र परिवारको दैनिकी कस्तो फरक पर्छ?"
+    ]
+   },
+   "g2": {
+    "l": "आधारभूत लक्ष्य 2: विविध शैक्षिक आवश्यकता (विद्यालय नजाने, विशेष शिक्षा, विदेशी जरा भएका बालबालिका, भर्ना र पढाइ सहयोग)",
+    "d": "प्रत्येक बालबालिकाको अवस्था अनुसारको शिक्षा दोस्रो आधारभूत लक्ष्य हो। विद्यालय नजाने बालबालिकालाई सहयोग, विशेष शिक्षा, जापानी भाषा सिकाउनुपर्ने बालबालिकाका लागि शिक्षा, र आर्थिक रूपमा कठिन परिवारलाई विद्यालय सहायता सूचीबद्ध छन्।",
+    "n": {
+     "n1": "मस्यौदाको पृष्ठ 26 मा जापानी भाषा सिकाउनुपर्ने विद्यार्थीको संख्या सहरभरि विद्यार्थी घटिरहेको बेला पनि धेरै नै रहिरहने प्रवृत्ति देखिएको भनिएको छ।",
+     "n2": "मस्यौदाको पृष्ठ 24 मा सर्वेक्षणमा विशेष शिक्षालाई “महत्त्वपूर्ण” भन्नेको अनुपात लगभग 7 दशांश र सन्तुष्टि लगभग 3 दशांश भएको देखाइएको छ।"
+    },
+    "ask": [
+     "विद्यालय वा बालबालिकाको कुरामा समस्या हुँदा तपाईं कहाँ र कसलाई सोध्नुहुन्छ?",
+     "जापानी भाषा अझै राम्रो नआएका बालबालिका र अभिभावकलाई विद्यालयका कुन अवस्थामा गाह्रो हुन्छ?"
+    ]
+   },
+   "g3": {
+    "l": "आधारभूत लक्ष्य 3, उपाय 10–12: शिक्षामा डिजिटल (DX/ICT), शिक्षकको कार्य शैली सुधार, विद्यालय भवन",
+    "d": "प्रति विद्यार्थी 1 ट्याबलेट कक्षामा उपयोग गर्दै हातले लेख्ने, संवाद र प्रयोग जस्ता अनुभवलाई पनि महत्त्व दिइने भनिएको छ। शिक्षकको कामको मात्रा व्यवस्थापन गरी व्यस्तता घटाउने प्रयास पनि अघि बढाइने छ। विद्यालयका भवनमध्ये 30 वर्ष वा सोभन्दा पुराना करिब 80% छन्, र योजनाबद्ध मर्मत तथा विद्यार्थी संख्या अनुसार भवनको कुल परिमाण उपयुक्त बनाउन आवश्यक छ भनिएको छ।",
+    "n": {
+     "n1": "मस्यौदाको पृष्ठ 33 मा 30 वर्ष वा सोभन्दा पुराना विद्यालय भवन करिब 80% छन्, र अब ठूला मर्मत कार्य आदि आवश्यक पर्ने भनिएको छ।",
+     "n2": "मस्यौदाको पृष्ठ 33 मा विद्यालय भवनको सुरक्षालाई “महत्त्वपूर्ण” भन्ने अभिभावक 9 दशांशभन्दा बढी र सन्तुष्टि लगभग 6 दशांश भएको देखाइएको छ।"
+    },
+    "ask": [
+     "विद्यालयको भवनमा पुरानो वा प्रयोग गर्न गाह्रो लागेको ठाउँ, वा मर्मत भएर राम्रो लागेको ठाउँ छ?",
+     "तपाईंका छोराछोरीले ट्याबलेट चलाएको हेर्दा के राम्रो लाग्छ वा के चिन्ता लाग्छ?"
+    ]
+   },
+   "s13": {
+    "l": "आधारभूत लक्ष्य 3, उपाय 13: समुदायसँग मिलेर सुरक्षित वातावरण (विद्यालय जाने बाटो, स्कुल बस, निगरानी)",
+    "d": "संयुक्त निरीक्षण, पोस्टर तथा चिन्ह र रङ्गको चिन्हले विद्यालय आउजाउको सुरक्षा गरिन्छ। पुनर्संरचनापछि टाढाबाट आउने बालबालिकाका लागि स्कुल बसमा सुरक्षालाई पहिलो प्राथमिकता दिइन्छ, र निगरानी गर्ने स्वयंसेवक घट्दै गएको कुरा समस्याका रूपमा उल्लेख छ।",
+    "n": {
+     "n1": "मस्यौदाको पृष्ठ 34 मा पुनर्संरचनाका कारण टाढाबाट आउने बालबालिकाका लागि स्कुल बसमा सुरक्षा सबैभन्दा पहिलो प्राथमिकता हो, र चढाउने–झार्ने बेलाको सुरक्षा उपाय अघि बढाउनुपर्ने भनिएको छ।",
+     "n2": "मस्यौदाको पृष्ठ 34 मा विद्यालय जाने बाटोमा गस्ती गर्ने स्वयंसेवक घट्दै गएका छन्, र जनशक्ति जुटाउनु समस्या हो भनिएको छ।"
+    },
+    "ask": [
+     "स्कुल बसमा चढ्नुपर्‍यो भने चढ्ने ठाउँ र समय कस्तो भए प्रयोग गर्न सजिलो हुन्छ?",
+     "तपाईंका छोराछोरीको विद्यालय जाने बाटोमा कुन ठाउँमा होसियार हुनुपर्छ जस्तो लाग्छ, वा कुन ठाउँमा ढुक्कसँग हिँड्न सकिन्छ?"
+    ]
+   },
+   "g4": {
+    "l": "आधारभूत लक्ष्य 4: समृद्ध मनको विकास (नैतिकता र सामाजिकता, अनुभव र आदानप्रदान, पठन, युवाको स्वस्थ विकास)",
+    "d": "जीवन, यौनिकता र मानव अधिकारबारे सिकाइ, बदमासीको छिटो पहिचान र कारबाही, प्रकृति अनुभव र होक्काइदोको याकुमो नगरसँग सिकाइ आदानप्रदान, पुस्तक पढ्ने अवसर बनाउने, अभिवादन अभियान जस्ता समुदायसँग मिलेका गतिविधि उल्लेख छन्। बिदाको दिन आदि पुस्तक “लगभग पढ्दै नपढ्ने” विद्यार्थी लगभग 3 दशांश र आफूमा “राम्रो पक्ष छ” भन्ने विद्यार्थी लगभग 8 दशांश भएको पनि देखाइएको छ।",
+    "n": {
+     "n1": "मस्यौदाको पृष्ठ 35 मा बालबालिकाको अवस्था बारीकीसँग बुझ्ने व्यवस्थाका कारण बदमासीको पहिचान भएको संख्या बढेको छ, र अब पनि छिटो पहिचान र कारबाही आवश्यक छ भनिएको छ।",
+     "n2": "मस्यौदाको पृष्ठ 38 मा कक्षापछि वा बिदाको दिन पुस्तक “लगभग पढ्दै नपढ्ने” विद्यार्थी लगभग 3 दशांश रहेको देखाइएको छ।"
+    },
+    "ask": [
+     "तपाईंका छोराछोरी वा तपाईं आफूलाई विद्यालयमा समस्या हुँदा कसँग कुरा गर्न सकिन्छ?",
+     "सामान्यतया किताब हातमा लिने मौका विद्यालय, पुस्तकालय, घर आदिमध्ये कहाँबाट आउँछ?"
+    ]
+   },
+   "g5": {
+    "l": "आधारभूत लक्ष्य 5: आजीवन सिकाइ, कला-संस्कृति, पुस्तकालय",
+    "d": "राति, बिदाको दिन, छोटो समय, बालबालिका स्याहार सहित, अनलाइन जस्ता भाग लिन सजिलो कक्षा मिलाइने भनिएको छ। प्रदर्शन र प्रदर्शनी, बालबालिका र युवाको सांस्कृतिक अनुभव र प्रस्तुतिको अवसर बनाइने, र भवन योजनाबद्ध रूपमा मर्मत गरिने भनिएको छ। पुस्तकालयमा नागरिक केन्द्रको पुस्तक कोठामा ICT उपकरण राखेर आफैँ लिने–फिर्ता गर्न मिल्ने बनाइने र अपराह्न 5 बजेदेखि 8 बजेसम्म कर्मचारीविना चलाउने तय गरिएको लेखिएको छ।",
+    "n": {
+     "n1": "मस्यौदाको पृष्ठ 45 मा पुस्तकालयको खर्च घटाउन 2026 अप्रिलदेखि नागरिक केन्द्रको पुस्तक कोठा अपराह्न 5 बजेदेखि 8 बजेसम्म कर्मचारीविना चलाउने तय गरिएको देखाइएको छ।",
+     "n2": "मस्यौदाको पृष्ठ 41 मा काम गर्ने उमेरका र बालबालिका हुर्काउने परिवारलाई सिक्ने समय र ठाउँ सीमित हुने भएकाले कक्षा आदिमा भाग लिन गाह्रो भएको देखिएको भनिएको छ।"
+    },
+    "ask": [
+     "पुस्तकालय वा नागरिक केन्द्रको पुस्तक कोठा तपाईं कहिले, कस्तो बेला प्रयोग गर्नुहुन्छ?",
+     "कक्षा वा क्लबमा भाग लिने हो भने कस्तो समय, ठाउँ र विषय राम्रो हुन्छ?"
+    ]
+   },
+   "g6": {
+    "l": "आधारभूत लक्ष्य 6: खेलकुद, शारीरिक क्षमता, खाद्य शिक्षा",
+    "d": "बालबालिकादेखि वृद्धवृद्धासम्म उमेर र शारीरिक अवस्था अनुसार भाग लिन सकिने कक्षा र प्रतियोगिता गरिने, र समय निकाल्न गाह्रो पर्ने काम गर्ने उमेरका र बालबालिका हुर्काउने परिवारले पनि शरीर चलाउन सजिलो होस् भनी मिलाइने भनिएको छ। शारीरिक शिक्षा कक्षा आदिबाट बालबालिकाको शारीरिक क्षमता बढाउने काम पनि अघि बढाइन्छ। विद्यालय खानामा खाद्य शिक्षा, खाद्य एलर्जीसँग सम्बन्धित व्यवस्था, र स्थानीय कृषि उत्पादन दिने किसान बढाउने कुरा उल्लेख छन्।",
+    "n": {
+     "n1": "मस्यौदाको पृष्ठ 50 मा 5 वर्षअघिको तुलनामा विद्यार्थीको स्वास्थ्य र शारीरिक क्षमता घटेको महसुस गर्ने शिक्षक–कर्मचारी साढे 4 दशांश रहेको देखाइएको छ।",
+     "n2": "मस्यौदाको पृष्ठ 51 मा विद्यालय खानाको बाँकी रहने अनुपात सुधार्न खाद्य शिक्षा र खान सजिलो हुने मेनुमा ध्यान दिनुपर्ने भनिएको छ।"
+    },
+    "ask": [
+     "तपाईं वा परिवारका सदस्य अहिले कहाँ शरीर चलाउनुहुन्छ? प्रयोग गर्न सजिलो लाग्छ?",
+     "तपाईंका छोराछोरी विद्यालय खानाबारे घरमा के कुरा गर्छन्?"
+    ]
+   },
+   "g7": {
+    "l": "आधारभूत लक्ष्य 7: स्थानीय इतिहास र संस्कृतिको हस्तान्तरण (सांस्कृतिक सम्पदा, कोमाकी पहाड ऐतिहासिक स्थल)",
+    "d": "सांस्कृतिक सम्पदा तोक्ने र सर्वेक्षण गर्ने, परम्परागत कला आदिको अभिलेख र जानकारी प्रवाह अघि बढाइने भनिएको छ। ओकुसाको मामेनासी (जङ्गली नाशपाती) उम्रने ठाउँमा घाँस काट्ने जस्ता काम जारी राख्ने मानिस अपुग भएको भनिएको छ, र संरक्षण गतिविधिमा नयाँ सामेल हुने मानिस बढाउने कुरा अघि बढाइने छ। कोमाकी इतिहास खोज भवनको उपयोग, कोमाकी पहाडको ओतेमिचि बाटो मर्मत, पुराना रूख व्यवस्थापन आदि पनि उल्लेख छन्।",
+    "n": {
+     "n1": "मस्यौदाको पृष्ठ 54 मा ओकुसाको मामेनासी उम्रने ठाउँमा झारपात र घाँस काट्ने जस्ता काम जारी राख्ने मानिस अपुग भएको भनिएको छ।",
+     "n2": "मस्यौदाको पृष्ठ 52 मा सहरमा बाँकी रहेका परम्परागत संस्कृति र कलामध्ये कतिपय कायम राख्न र व्यवस्थापन गर्न नसकिने भएका छन्, र तिनलाई हस्तान्तरण गर्नु चुनौती हो भनिएको छ।"
+    },
+    "ask": [
+     "स्थानीय चाडपर्व र पुराना कार्यक्रमसँग तपाईंको कस्तो सम्बन्ध छ?",
+     "ओकुसाको मामेनासी वा कोमाकी पहाड जस्ता ठाउँ घुम्दा तपाईंलाई के कुरा सम्झना रह्यो?"
+    ]
+   },
+   "plan": {
+    "l": "भाग 2, अध्याय 3: योजना कार्यान्वयन व्यवस्था (जाँच र मूल्याङ्कन, सूचकको सूची), परिशिष्ट",
+    "d": "हरेक आर्थिक वर्ष प्राथमिकता दिइएका कामबारे जिम्मेवार शाखाले आफैँ मूल्याङ्कन गर्ने, बाहिरी समितिले जाँच्ने, र नतिजा सभामा जानकारी गराई सार्वजनिक गरिने भनिएको छ। अन्य कामको पनि जिम्मेवार शाखाले आफैँ मूल्याङ्कन गर्छ। सूचकको सूचीमा हरेक उपाय अनुसार आर्थिक वर्ष 2025 को मान र चाहिएको दिशा तीरले देखाइएको छ। परिशिष्टमा अहिलेसम्मका कामको अवस्था र शब्दावली छन्।",
+    "n": {
+     "n1": "मस्यौदाको पृष्ठ 59 मा हरेक आर्थिक वर्षको जाँच र मूल्याङ्कन प्राथमिकता दिइएका कामलाई लक्षित गरी गरिने, र नतिजा सभामा जानकारी गराई सार्वजनिक गरिने भनिएको छ।",
+     "n2": "मस्यौदाको पृष्ठ 60 मा उपाय 3 (नयाँ विद्यालय निर्माण) को नतिजा नाप्ने सूचक “क्षेत्रअनुसार विद्यालय पुनर्संरचना योजना बनेको संख्या” राखिएको छ।"
+    },
+    "ask": [
+     "यो योजना सफल भयो कि भएन भनेर तपाईं के हेरेर जाँच्नुहुन्छ?",
+     "सहरका कामको नतिजा कसरी जानकारी पाउँदा बुझ्न सजिलो हुन्छ?"
+    ]
+   }
+  },
+  "tr": {
+   "taikou": {
+    "l": "Bölüm 1: Eğitim Tüzüğü (temel felsefe, temel hedefler) / Bölüm 2, Kısım 1: Planın konumu ve süresi",
+    "d": "Temel felsefe, sevgiyi, hayalleri ve yaşama gücünü beslemektir. Taslak, şehrin yetiştirmek istediği insanlara dair 3 tablo ve 7 temel hedef sıralıyor. Plan, 2027 mali yılından 2036 mali yılına kadar 10 yıl sürüyor; 5. yıl olan 2031 mali yılı civarında ara gözden geçirme öngörülüyor.",
+    "n": {
+     "n1": "Taslağın 11. sayfasında, planın 2027 mali yılından 2036 mali yılına kadar 10 yıl süreceği ve 2031 mali yılı civarında ara gözden geçirme yapılacağı yazıyor.",
+     "n2": "Taslağın 11. sayfasında, planın öğrencilere, velilere ve öğretmenlere yapılan anketlerden ve öğretmenlerle yapılan görüş alışverişlerinden sonra hazırlandığı yazıyor."
+    },
+    "ask": [
+     "10 yıl sonra şehrin çocuklarında hangi yeteneklerin olmasını istersiniz?",
+     "10 yıllık plan yolun ortasında gözden geçirilirken şehrin neleri kontrol etmesini istersiniz?"
+    ]
+   },
+   "s1": {
+    "l": "Temel hedef 1, tedbir 1 ve 2: “Birlikte öğrenme” ve araştırma dersleri, İngilizce eğitimi, kariyer eğitimi",
+    "d": "Taslak, çocukların birbirinden öğrendiği dersleri ve kendi sorularını bulup araştırdıkları araştırma etkinliklerini destekliyor. Şehrin, kendi görevlendirdiği yarı zamanlı öğretmenlerin sayısını artırmak gibi, öğretim desteğini güçlendirmeyi inceleyeceğini söylüyor. Ayrıca daha iyi İngilizce dersleri, iş deneyimi gibi kariyer eğitimi ve sporcuların çocuklarla konuştuğu “Hayal Sınıfı” sayılıyor.",
+    "n": {
+     "n1": "Taslağın 14. sayfasında, şehrin kendi görevlendirdiği yarı zamanlı öğretmenlerin sayısını artırmak gibi, öğretim desteğini güçlendirmeyi inceleyeceği yazıyor.",
+     "n2": "Taslağın 15. sayfasında, ankete katılanların yaklaşık on kişiden altısının gelecek için bir hayali ya da hedefi olduğunu söylediği yazıyor."
+    },
+    "ask": [
+     "Çocuğunuzun derslerini görünce öğretmen sayısı hakkında ne düşünüyorsunuz?",
+     "Okuldaki dersler sizi ya da çocuğunuzu hangi anlarda daha fazla öğrenmek istetiyor?"
+    ]
+   },
+   "s3": {
+    "l": "Tedbir 3: Geleceği gözeten yeni okulların kurulması (okul yeniden yapılandırması, okul yolları, okul servisi)",
+    "d": "Taslak, Shinooka’da birinci aşama olarak Nisan 2027’de 5 ilkokulun 2’ye, 3 ortaokulun 2’ye düşürüleceğini söylüyor. İkinci aşama, öğrenci sayısındaki azalma ve binaların eskimesi izlenerek ele alınacak; somut olarak ilerletilirken yerel halkla yeniden görüşülecek. Habashita ve Kitazato’da da görüşmeler ve yeniden yapılandırma planı hazırlıkları sürecek. Okul yolları ortaklaşa denetlenip daha güvenli hale getirilecek, okul servisi getirilirken şehir güvenli ve istikrarlı bir işleyiş kurmaya çalışacak.",
+    "n": {
+     "n1": "Taslağın 17. sayfasında, Shinooka’daki okul yeniden yapılandırmasının ikinci aşaması somut olarak ilerletilirken yerel halkla yeniden görüşüleceği yazıyor.",
+     "n2": "Taslağın 17. sayfasında, Nisan 2027’deki birinci aşamadan, yani 5 ilkokul ile 3 ortaokulun ikişere düşürülmesinden sonra, ikinci aşamanın öğrenci sayısındaki azalma ve binaların eskimesi izlenerek ele alınacağı yazıyor."
+    },
+    "ask": [
+     "Şu anda okula uzaklık ne kadar ve ne kadar sürüyor? Yeniden düzenlemeden sonra bu nasıl değişecek?",
+     "İkinci aşama toplumda konuşulurken hangi saat ve hangi biçim katılmanızı kolaylaştırır?"
+    ]
+   },
+   "s4": {
+    "l": "Temel hedef 1, tedbir 4 ve 5: İlkokul–ortaokul bütünleşik eğitimi, okul ile toplum bağı, okul sonrası saatler, kulüp etkinliklerinin topluma aktarılması",
+    "d": "Taslak, yeniden yapılandırma nedeniyle okullar yeniden yapılırken ilkokul–ortaokul bütünleşik eğitiminin de ele alınacak seçenekler arasında olduğunu söylüyor. Erken çocukluktan liseye kadar öğrenmenin sürekliliğini güçlendirmeyi amaçlıyor; şehrin okul ile toplumu bağlayan koordinatörler göndereceğini ve okuldan sonra güvenle vakit geçirilecek yerler sağlayacağını belirtiyor. Ortaokul kulüp etkinliklerinin toplum tarafından desteklenebilmesi için yerel gruplar ve eğitmenler bulunmasını da sayıyor.",
+    "n": {
+     "n1": "Taslağın 19. sayfasında, yeniden yapılandırma nedeniyle binalar yeniden yapılırken ilkokul–ortaokul bütünleşik eğitiminin getirilmesinin de somut olarak ele alınacağı yazıyor.",
+     "n2": "Taslağın 21. sayfasında, 2031 mali yılına kadar süren ulusal reform dönemi gözetilerek ortaokul kulüp etkinliklerini destekleyecek yerel grupların oluşturulacağı ve eğitmenlerin bulunacağı yazıyor."
+    },
+    "ask": [
+     "Çocuğunuz şu anda okul çıkışında vaktini nerede geçiriyor? Orası rahat bir yer mi?",
+     "Ortaokul kulüp etkinlikleri topluma aktarılırsa çocuğunuzun ve ailenizin hayatı nasıl değişir?"
+    ]
+   },
+   "g2": {
+    "l": "Temel hedef 2: Çeşitli eğitim ihtiyaçlarına yanıt (okula gitmeyen çocuklar, özel eğitim, yurt dışı kökenli çocuklar, okula kayıt ve eğitimi sürdürme desteği)",
+    "d": "Her çocuğun durumuna uygun eğitim ikinci temel hedeftir. Okula gitmeyen çocuklara destek, özel eğitim, Japonca öğretimine ihtiyaç duyan çocuklar için eğitim ve ekonomik olarak zorlanan ailelere okul yardımı sayılıyor.",
+    "n": {
+     "n1": "Taslağın 26. sayfasında, şehirdeki toplam öğrenci sayısı azalırken bile Japonca öğretimine ihtiyaç duyan öğrenci sayısının yüksek kalma eğiliminde olduğu yazıyor.",
+     "n2": "Taslağın 24. sayfasında, ankete katılanların yaklaşık on kişiden yedisinin özel eğitimi “önemli” bulduğu, yaklaşık on kişiden üçünün ise memnun olduğu yazıyor."
+    },
+    "ask": [
+     "Okulla ya da çocuğunuzla ilgili bir sorun yaşadığınızda kime ve nerede danışıyorsunuz?",
+     "Japoncası henüz yeterli olmayan çocuklar ve veliler için okul hayatının hangi anları zor?"
+    ]
+   },
+   "g3": {
+    "l": "Temel hedef 3, tedbir 10 ile 12: Eğitimde dijital dönüşüm ve BİT, öğretmenlerin çalışma biçimi, okul binaları",
+    "d": "Taslak, derslerin öğrenci başına bir tableti kullanacağını; el yazısı, diyalog ve deney gibi deneyimlere de değer verileceğini söylüyor. Öğretmenlerin iş yükü yönetilecek ve yoğunluklarını azaltacak adımlar atılacak. Okul binalarının yaklaşık %80’i 30 yıl ya da daha eski ve taslak, planlı onarımların yanı sıra tesislerin toplam miktarının öğrenci sayısına göre ayarlanmasının gerektiğini söylüyor.",
+    "n": {
+     "n1": "Taslağın 33. sayfasında, okul binalarının yaklaşık %80’inin 30 yıl ya da daha eski olduğu ve büyük onarım çalışmalarının gerekeceği yazıyor.",
+     "n2": "Taslağın 33. sayfasında, velilerin on kişiden dokuzundan fazlasının okul binalarının güvenliğini “önemli” bulduğu, yaklaşık on kişiden altısının ise memnun olduğu yazıyor."
+    },
+    "ask": [
+     "Okul binalarında eski ya da kullanışsız gelen bölümler, ya da onarıldığına sevindiğiniz yerler var mı?",
+     "Çocuğunuzun tableti nasıl kullandığını görünce neyi iyi buluyor, neyi kaygı verici buluyorsunuz?"
+    ]
+   },
+   "s13": {
+    "l": "Temel hedef 3, tedbir 13: Toplumla birlikte güvenli ortam (okul yolları, okul servisi, gözetim)",
+    "d": "Okula gidiş-gelişin güvenliği ortak denetimler, tabelalar ve işaretler ile renkli boyalarla korunacak. Yeniden düzenlemeden sonra uzaktan gelecek çocuklar için okul servisinde güvenlik önceliklidir; çocukları gözleyen gönüllülerin azalması da sorun olarak belirtiliyor.",
+    "n": {
+     "n1": "Taslağın 34. sayfasında, yeniden yapılandırmadan sonra daha uzağa gitmesi gereken çocuklar için okul servisinde güvenliğin en öncelikli konu olduğu ve bindirme-indirme sırasında güvenlik önlemlerinin gerektiği yazıyor.",
+     "n2": "Taslağın 34. sayfasında, okul yolu devriye gönüllülerinin sayısının azalma eğiliminde olduğu ve insan bulmanın bir sorun olduğu yazıyor."
+    },
+    "ask": [
+     "Çocuğunuz okul servisine binecek olsa, hangi durak yerleri ve saatler kullanımı kolaylaştırır?",
+     "Çocuğunuzun okul yolunda sürücülerin ve çocukların nerede dikkatli olmasını istersiniz, nerede yürümek size güvenli geliyor?"
+    ]
+   },
+   "g4": {
+    "l": "Temel hedef 4: Zengin bir gönül yetiştirme (ahlak ve toplumsal beceriler, deneyim ve etkileşim, okuma, gençlerin sağlıklı gelişimi)",
+    "d": "Taslak; yaşam, cinsellik ve insan hakları üzerine öğrenmeyi, zorbalığın erken fark edilip ele alınmasını, doğa etkinliklerini ve Hokkaido’daki Yakumo ile öğrenci buluşmalarını, okumaktan hoşlanma fırsatlarını ve selamlaşma kampanyaları gibi toplumla yapılan etkinlikleri sayıyor. Ayrıca öğrencilerin yaklaşık on kişiden üçünün okuldan sonra ya da tatil günlerinde kitabı “neredeyse hiç okumadığını”, yaklaşık on kişiden sekizinin ise kendinde iyi yönler olduğunu düşündüğünü gösteriyor.",
+    "n": {
+     "n1": "Taslağın 35. sayfasında, çocukların durumu yakından izlendiği için tespit edilen zorbalık vakalarının arttığı ve erken fark etme ile ele almanın sonrasında da gerektiği yazıyor.",
+     "n2": "Taslağın 38. sayfasında, öğrencilerin yaklaşık on kişiden üçünün okuldan sonra ya da tatil günlerinde kitabı “neredeyse hiç okumadığını” söylediği yazıyor."
+    },
+    "ask": [
+     "Okulda bir sorun olduğunda çocuğunuz ya da siz kiminle konuşabilirsiniz?",
+     "Siz ya da çocuklarınız kitaplarla genellikle nerede karşılaşıyorsunuz: okulda, kütüphanede, evde ya da başka bir yerde?"
+    ]
+   },
+   "g5": {
+    "l": "Temel hedef 5: Yaşam boyu öğrenme, kültür ve sanat, kütüphaneler",
+    "d": "Taslak, gece ya da tatil günlerinde yapılan kurslar, kısa kurslar, çocuk bakımlı kurslar ve çevrimiçi kurslar gibi katılması kolay kursları bir araya getiriyor. Gösteriler, sergiler, çocuklar ve gençler için kültürel deneyimler ile çalışmaları sunma fırsatları olacağını ve tesislerin planlı biçimde onarılacağını söylüyor. Ayrıca toplum merkezlerindeki kütüphane odalarında artık kendi kendine ödünç alma ve iade için BİT donanımı olduğunu ve akşam 5 ile 8 arasında personelsiz çalıştığını belirtiyor.",
+    "n": {
+     "n1": "Taslağın 45. sayfasında, kütüphane giderlerini azaltmak için Nisan 2026’dan itibaren toplum merkezlerindeki kütüphane odalarının akşam 5 ile 8 arasında personelsiz çalıştığı yazıyor.",
+     "n2": "Taslağın 41. sayfasında, çalışanların ve çocuklu ailelerin öğrenmek için zamanının ve yerinin sınırlı olduğu ve kurslara katılmakta zorlandığı yazıyor."
+    },
+    "ask": [
+     "Kütüphaneyi ya da toplum merkezindeki kütüphane odalarını ne zaman ve ne için kullanıyorsunuz?",
+     "Bir kursa ya da kulübe katılacak olsanız hangi saat, yer ve içerik size uyar?"
+    ]
+   },
+   "g6": {
+    "l": "Temel hedef 6: Spor, beden gücü, beslenme eğitimi",
+    "d": "Taslak, her yaştan insanın yaşına ve beden gücüne göre katılabileceği sınıflar ve etkinlikler olacağını, vakti az olan çalışanların ve çocuk yetiştiren ebeveynlerin de hareket edebilmesi için düzenlemeler yapılacağını söylüyor. Beden eğitimi dersleri ve diğer etkinliklerle çocukların beden gücünü artırmayı da amaçlıyor. Okul yemeği için beslenme eğitimini, gıda alerjilerine yaklaşımı ve yerel ürün sağlayan çiftçilerin sayısını artırmayı sayıyor.",
+    "n": {
+     "n1": "Taslağın 50. sayfasında, öğretmen ve personelin on kişiden dördünden biraz fazlasının, öğrencilerin sağlığının ve beden gücünün 5 yıl öncesine göre düştüğünü hissettiği yazıyor.",
+     "n2": "Taslağın 51. sayfasında, okul yemeklerindeki artıkları azaltmak için beslenme eğitimi, kolay yenen menüler ve başka adımların gerektiği yazıyor."
+    },
+    "ask": [
+     "Siz ve aileniz şu anda nerede spor yapıyorsunuz? Orası kullanımı kolay bir yer mi?",
+     "Çocuğunuz evde okul yemeği hakkında neler söylüyor?"
+    ]
+   },
+   "g7": {
+    "l": "Temel hedef 7: Yerel tarih ve kültürün aktarılması (kültürel varlıklar, Komaki Dağı tarihî alanı)",
+    "d": "Taslak, kültürel varlıkların belirleneceğini ve inceleneceğini, geleneksel sahne sanatlarının kayda geçirilip duyurulacağını söylüyor. Okusa’daki doğal Mamenashi yaşam alanı için ot biçme gibi işleri sürdürecek yeterli insan bulunmadığını belirtiyor ve korumaya katılacak yeni insanların artırılmasını amaçlıyor. Ayrıca Komaki Tarih Keşif Müzesi’nin kullanılmasını, Komaki Dağı’ndaki ana yaklaşım yolunun (Otemichi) düzenlenmesini ve oradaki eski ağaçların bakımını sayıyor.",
+    "n": {
+     "n1": "Taslağın 54. sayfasında, Okusa’daki doğal Mamenashi yaşam alanında ot yolma ve ot biçme gibi işleri sürdürecek yeterli insan bulunmadığı yazıyor.",
+     "n2": "Taslağın 52. sayfasında, şehirde kalan geleneksel kültür ve sahne sanatlarından bazılarının artık sürdürülemediği ve bunları aktarmanın bir sorun olduğu yazıyor."
+    },
+    "ask": [
+     "Yerel şenlikler ve geleneksel etkinliklerle nasıl bir bağınız var?",
+     "Okusa’daki Mamenashi ağaçları ya da Komaki Dağı gibi yerleri ziyaret ettiğinizde aklınızda ne kaldı?"
+    ]
+   },
+   "plan": {
+    "l": "Bölüm 2, Kısım 3: Planın yürütülmesi (kontrol ve değerlendirme, gösterge listesi) / Ekler",
+    "d": "Her mali yıl, sorumlu birim öncelikli tedbir olarak seçilen çalışmaları kendi değerlendirir, dışarıdan bir komite kontrol eder ve sonuçlar şehir meclisine bildirilip kamuya açıklanır. Birimler diğer çalışmaları da kendileri değerlendirir. Gösterge listesi, her tedbir için 2025 mali yılındaki değeri gösterir ve şehrin hedeflediği yönü oklarla belirtir. Ekler, şimdiye kadarki uygulamaların bir özetini ve terimlerin açıklamalarını içerir.",
+    "n": {
+     "n1": "Taslağın 59. sayfasında, her yılki kontrol ve değerlendirmenin öncelikli tedbir olarak seçilen çalışmaları kapsayacağı ve sonuçların şehir meclisine bildirilip kamuya açıklanacağı yazıyor.",
+     "n2": "Taslağın 60. sayfasında, tedbir 3’ün (yeni okulların kurulması) göstergesinin “hazırlanan bölge bazlı okul yeniden yapılandırma planı sayısı” olduğu yazıyor."
+    },
+    "ask": [
+     "Bu planın iyi gidip gitmediğini anlamak için neye bakardınız?",
+     "Şehrin çalışmalarının sonuçlarını hangi yolla öğrenmek sizin için kolay olur?"
+    ]
+   }
+  },
+  "my": {
+   "taikou": {
+    "l": "အပိုင်း 1 ပညာရေး ပဋိညာဉ်စာတမ်း (အခြေခံအတွေး၊ အခြေခံပန်းတိုင်)၊ အပိုင်း 2 အခန်း 1 အစီအစဉ်၏ နေရာနှင့် ကာလ",
+    "d": "ချစ်ခြင်းမေတ္တာ၊ အိပ်မက်နှင့် အသက်ရှင်နိုင်စွမ်းကို မွေးမြူခြင်းကို ပညာရေး၏ အခြေခံအတွေးအဖြစ် ထားပြီး ပုံသွင်းလိုသော လူပုံစံ 3 ခုနှင့် အခြေခံပန်းတိုင် 7 ခုကို ဖော်ပြထားသည်။ အစီအစဉ်ကာလသည် 2027 ဘဏ္ဍာရေးနှစ်မှ 2036 ဘဏ္ဍာရေးနှစ်အထိ 10 နှစ်ဖြစ်ပြီး 5 နှစ်မြောက်ဖြစ်သော 2031 ဘဏ္ဍာရေးနှစ်ဝန်းကျင်တွင် အလယ်ပိုင်း ပြန်လည်သုံးသပ်မည်ဟု ဆိုသည်။",
+    "n": {
+     "n1": "မူကြမ်း စာမျက်နှာ 11 တွင် အစီအစဉ်ကာလကို 2027 ဘဏ္ဍာရေးနှစ်မှ 2036 ဘဏ္ဍာရေးနှစ်အထိ 10 နှစ်အဖြစ် သတ်မှတ်ပြီး 2031 ဘဏ္ဍာရေးနှစ်ဝန်းကျင်တွင် အလယ်ပိုင်း ပြန်လည်သုံးသပ်မည်ဟု ဆိုသည်။",
+     "n2": "မူကြမ်း စာမျက်နှာ 11 တွင် ကျောင်းသား၊ မိဘနှင့် ဆရာများ စစ်တမ်းနှင့် ဆရာများနှင့် သဘောထားဖလှယ်ပွဲများ စသည်တို့ကို ပြုလုပ်ပြီးမှ အစီအစဉ်ကို ရေးဆွဲခဲ့သည်ဟု ဆိုသည်။"
+    },
+    "ask": [
+     "10 နှစ်အကြာတွင် မြို့၏ ကလေးများ ဘာစွမ်းရည်တွေ ရှိစေချင်ပါသလဲ။",
+     "10 နှစ်အစီအစဉ်ကို အလယ်တွင် ပြန်လည်သုံးသပ်ရာတွင် ဘာတွေကို စစ်ဆေးစေချင်ပါသလဲ။"
+    ]
+   },
+   "s1": {
+    "l": "အခြေခံပန်းတိုင် 1၊ အစီအမံ 1–2 \"အတူသင်ယူသော သင်ယူမှု\" နှင့် စူးစမ်းလေ့လာရေး သင်ခန်းစာ၊ အင်္ဂလိပ်စာ ပညာရေး၊ အလုပ်အကိုင်လမ်းညွှန် ပညာရေး",
+    "d": "ကလေးများ အချင်းချင်း သင်ယူသော သင်ခန်းစာများနှင့် မိမိကိုယ်တိုင် မေးခွန်းရှာ၍ လေ့လာသော \"စူးစမ်းလေ့လာရေး လုပ်ဆောင်ချက်\" များကို တိုးမြှင့်မည်ဟု ဆိုသည်။ မြို့ကိုယ်တိုင် ခန့်ထားသော အချိန်ပိုင်းဆရာများ တိုးခြင်းစသည်ဖြင့် သင်ကြားရေးစနစ်ကို ခိုင်မာစေရန် စဉ်းစားမည်ဟု ဆိုသည်။ အင်္ဂလိပ်စာသင်ခန်းစာ တိုးတက်စေခြင်း၊ အလုပ်ခွင်အတွေ့အကြုံ စသည့် အလုပ်အကိုင်လမ်းညွှန် ပညာရေးနှင့် အားကစားသမားများ၏ စကားကို နားထောင်သော \"အိပ်မက်သင်ခန်းစာ\" တို့ကိုလည်း ဖော်ပြထားသည်။",
+    "n": {
+     "n1": "မူကြမ်း စာမျက်နှာ 14 တွင် မြို့ကိုယ်တိုင် ခန့်ထားသော အချိန်ပိုင်းဆရာများ တိုးခြင်းစသည်ဖြင့် သင်ကြားရေးစနစ်ကို ခိုင်မာစေရန် စဉ်းစားမည်ဟု ဆိုသည်။",
+     "n2": "မူကြမ်း စာမျက်နှာ 15 တွင် စစ်တမ်း၌ အနာဂတ်အိပ်မက် သို့မဟုတ် ရည်မှန်းချက် \"ရှိသည်\" ဟု ဖြေသူ အချိုးမှာ ဆယ်ပုံအနက် 6 ပုံခန့်ဖြစ်သည်ဟု ပြထားသည်။"
+    },
+    "ask": [
+     "သင့်ကလေး၏ သင်ခန်းစာပုံစံကို ကြည့်ရာတွင် ဆရာအရေအတွက်ကို ဘယ်လိုခံစားရပါသလဲ။",
+     "ကျောင်းသင်ခန်းစာတွင် \"ပိုသိချင်တယ်\" ဟု ခံစားရသည်မှာ ဘယ်လိုအချိန်မျိုးပါလဲ။"
+    ]
+   },
+   "s3": {
+    "l": "အစီအမံ 3 အနာဂတ်ကို ရှုမြင်သော ကျောင်းသစ်တည်ဆောက်ခြင်း (ကျောင်းပြန်လည်ဖွဲ့စည်းရေး၊ ကျောင်းသွားလမ်း၊ ကျောင်းကား)",
+    "d": "Shinookaဒေသတွင် ပထမအဆင့်အဖြစ် 2027 ခုနှစ် ဧပြီလ၌ မူလတန်းကျောင်း 5 ကျောင်းကို 2 ကျောင်း၊ အလယ်တန်းကျောင်း 3 ကျောင်းကို 2 ကျောင်း ဖြစ်စေရန် ဆုံးဖြတ်ထားသည်ဟု ရေးထားသည်။ ဒုတိယအဆင့်ကို ကလေးအရေအတွက် ကျဆင်းပုံနှင့် အဆောက်အအုံ ဟောင်းနွမ်းပုံကို ကြည့်၍ စဉ်းစားမည်ဖြစ်ပြီး တိကျစွာ ဆောင်ရွက်သည့်အခါ ဒေသခံများနှင့် ထပ်မံ ဆွေးနွေးမည်ဟု ဆိုသည်။ Habashita နှင့် Kitazato ဒေသများတွင်လည်း ဆွေးနွေး၍ ပြန်လည်ဖွဲ့စည်းရေး အစီအစဉ်ရေးဆွဲမည်ဟု ဆိုသည်။ ကျောင်းသွားလမ်းများကို ပူးတွဲစစ်ဆေး၍ ဆောင်ရွက်မည်ဖြစ်ပြီး ကျောင်းကား ထည့်သွင်းသည့်အခါ လုံခြုံပြီး တည်ငြိမ်သော လည်ပတ်ရေးစနစ် ဖော်ဆောင်ရန် ကြိုးစားမည်ဟု ဆိုသည်။",
+    "n": {
+     "n1": "မူကြမ်း စာမျက်နှာ 17 တွင် Shinookaဒေသ၏ ဒုတိယအဆင့် ကျောင်းပြန်လည်ဖွဲ့စည်းမှုကို တိကျစွာ ဆောင်ရွက်သည့်အခါ ဒေသခံများနှင့် ထပ်မံ ဆွေးနွေးမည်ဟု ဆိုသည်။",
+     "n2": "မူကြမ်း စာမျက်နှာ 17 တွင် 2027 ခုနှစ် ဧပြီလ၌ မူလတန်းကျောင်း 5 ကျောင်းနှင့် အလယ်တန်းကျောင်း 3 ကျောင်းကို နှစ်ကျောင်းစီ ဖြစ်စေမည့် ပထမအဆင့်ပြီးနောက် ကလေးအရေအတွက် ကျဆင်းမှုနှင့် အဆောက်အအုံ ဟောင်းနွမ်းမှုကို ကြည့်၍ ဒုတိယအဆင့်ကို စဉ်းစားမည်ဟု ဆိုသည်။"
+    },
+    "ask": [
+     "ယခု ကျောင်းသို့ သွားသည့်လမ်းနှင့် ကြာချိန်မှာ ဘယ်လောက်ရှိပါသလဲ။ ပြန်လည်ဖွဲ့စည်းပြီးနောက် ဘယ်လိုပြောင်းမည်ဟု ထင်ပါသလဲ။",
+     "ဒုတိယအဆင့် ပြန်လည်ဖွဲ့စည်းမှုအကြောင်း ဒေသတွင် ဆွေးနွေးလျှင် ဘယ်အချိန်၊ ဘယ်ပုံစံမျိုးဖြင့် ပါဝင်ရလွယ်ပါသလဲ။"
+    ]
+   },
+   "s4": {
+    "l": "အခြေခံပန်းတိုင် 1၊ အစီအမံ 4–5 မူလတန်း–အလယ်တန်း ပေါင်းစပ်ပညာရေး၊ ကျောင်းနှင့် ဒေသ ပူးပေါင်းမှု၊ ကျောင်းဆင်းချိန်နောက်ပိုင်း၊ ကျောင်းကလပ်လှုပ်ရှားမှုများကို ဒေသသို့ လွှဲပြောင်းခြင်း",
+    "d": "ပြန်လည်ဖွဲ့စည်းမှုကြောင့် ကျောင်းကို ပြန်လည်ဆောက်လုပ်သည့်အခါ မူလတန်း–အလယ်တန်း ပေါင်းစပ်ပညာရေး ထည့်သွင်းခြင်းကိုပါ စဉ်းစားမည်ဟု ဆိုသည်။ ငယ်ရွယ်ချိန်မှ အထက်တန်းအထိ သင်ယူမှု ဆက်စပ်မှုကို ခိုင်မာစေခြင်း၊ ကျောင်းနှင့် ဒေသကို ချိတ်ဆက်ပေးသော ညှိနှိုင်းသူများ စေလွှတ်ခြင်းနှင့် ကျောင်းဆင်းပြီးနောက် လုံခြုံစွာ နေနိုင်သော နေရာများ ဖန်တီးခြင်းကို ဆောင်ရွက်မည်ဟု ဆိုသည်။ အလယ်တန်းကျောင်း ကလပ်လှုပ်ရှားမှုများကို ဒေသက ပံ့ပိုးနိုင်ရန် လက်ခံနိုင်သော စနစ်ဖန်တီးခြင်းနှင့် နည်းပြများ ရှာဖွေခြင်းကိုလည်း ဖော်ပြထားသည်။",
+    "n": {
+     "n1": "မူကြမ်း စာမျက်နှာ 19 တွင် ကျောင်းပြန်လည်ဖွဲ့စည်းမှုကြောင့် အဆောက်အအုံများ ပြန်လည်ဆောက်လုပ်သည့်အခါ မူလတန်း–အလယ်တန်း ပေါင်းစပ်ပညာရေး ထည့်သွင်းခြင်းကိုပါ တိကျစွာ စဉ်းစားမည်ဟု ဆိုသည်။",
+     "n2": "မူကြမ်း စာမျက်နှာ 21 တွင် 2031 ဘဏ္ဍာရေးနှစ်အထိ နိုင်ငံတော်၏ ပြုပြင်ပြောင်းလဲရေး ကာလကို ရှုမြင်၍ အလယ်တန်းကျောင်း ကလပ်လှုပ်ရှားမှုများကို ပံ့ပိုးသော ဒေသ၏ လက်ခံစနစ်ဖန်တီးခြင်းနှင့် နည်းပြများ ရှာဖွေခြင်းကို ဆောင်ရွက်မည်ဟု ဆိုသည်။"
+    },
+    "ask": [
+     "သင့်ကလေး ကျောင်းဆင်းပြီးနောက် ယခု ဘယ်မှာ နေပါသလဲ။ နေရလွယ်သည်ဟု ခံစားရပါသလား။",
+     "အလယ်တန်းကျောင်း ကလပ်လှုပ်ရှားမှုများကို ဒေသက လုပ်ဆောင်လာလျှင် သင့်ကလေးနှင့် မိသားစု၏ ဘဝ ဘယ်လိုပြောင်းမည်ဟု ထင်ပါသလဲ။"
+    ]
+   },
+   "g2": {
+    "l": "အခြေခံပန်းတိုင် 2 ပညာရေးလိုအပ်ချက် မျိုးစုံကို ဖြည့်ဆည်းခြင်း (ကျောင်းမတက်ခြင်း၊ အထူးပညာရေး၊ နိုင်ငံခြားနောက်ခံရှိသော ကလေး၊ ကျောင်းတက်ရေးနှင့် ပညာဆက်လက်သင်ယူရေး အကူအညီ)",
+    "d": "ကလေးတစ်ဦးချင်းစီ၏ အခြေအနေနှင့် ကိုက်ညီသော ပညာရေးသည် ဒုတိယ အခြေခံရည်မှန်းချက်ဖြစ်သည်။ ကျောင်းမတက်သော ကလေးများအတွက် ပံ့ပိုးမှု၊ အထူးပညာရေး၊ ဂျပန်ဘာသာ သင်ကြားရန်လိုသော ကလေးများအတွက် ပညာရေးနှင့် စီးပွားရေးအခက်အခဲရှိသော မိသားစုများအတွက် ကျောင်းတက်ရန် ထောက်ပံ့မှုတို့ကို စာရင်းပြုထားသည်။",
+    "n": {
+     "n1": "မူကြမ်း စာမျက်နှာ 26 တွင် ဂျပန်ဘာသာ သင်ကြားပေးရန်လိုသော ကျောင်းသားအရေအတွက်သည် မြို့တစ်မြို့လုံး၏ ကျောင်းသားများ လျော့နည်းနေသည့်ကြားမှ များပြားနေဆဲ ဖြစ်သည့် လမ်းကြောင်းရှိသည်ဟု ဆိုသည်။",
+     "n2": "မူကြမ်း စာမျက်နှာ 24 တွင် စစ်တမ်း၌ အထူးပညာရေးကို \"အရေးကြီးသည်\" ဟု ဖြေသူ အချိုးမှာ ဆယ်ပုံအနက် 7 ပုံခန့်၊ ကျေနပ်မှုမှာ ဆယ်ပုံအနက် 3 ပုံခန့်ဖြစ်သည်ဟု ပြထားသည်။"
+    },
+    "ask": [
+     "ကျောင်း သို့မဟုတ် ကလေးကိစ္စတွင် အခက်အခဲရှိလျှင် ဘယ်မှာ ဘယ်သူ့ကို တိုင်ပင်ပါသလဲ။",
+     "ဂျပန်စကား မကျွမ်းကျင်သေးသော ကလေးနှင့် မိဘများအတွက် ကျောင်း၏ ဘယ်အခြေအနေများတွင် ခက်ခဲပါသလဲ။"
+    ]
+   },
+   "g3": {
+    "l": "အခြေခံပန်းတိုင် 3 အစီအမံ 10–12 ပညာရေး DX·ICT၊ ဆရာများ၏ အလုပ်လုပ်ပုံ ပြုပြင်ရေး၊ ကျောင်းအဆောက်အအုံ",
+    "d": "ကျောင်းသားတစ်ဦးလျှင် တက်ဘလက်တစ်လုံးကို သင်ခန်းစာတွင် အသုံးချရင်း လက်ရေးရေးခြင်း၊ ဆွေးနွေးခြင်းနှင့် စမ်းသပ်ခြင်းကဲ့သို့ အတွေ့အကြုံများကိုလည်း တန်ဖိုးထားမည်ဟု ဆိုသည်။ ဆရာများ၏ အလုပ်ပမာဏကို စီမံ၍ အလုပ်များမှုကို လျှော့ချရန် ဆောင်ရွက်မည်ဟုလည်း ဆိုသည်။ ကျောင်းအဆောက်အအုံများအနက် အသက် 30 နှစ်နှင့်အထက်သည် စုစုပေါင်း၏ 80% ခန့်ရှိပြီး စီစဉ်ထားသော ပြုပြင်မွမ်းမံမှုနှင့် ကျောင်းသားအရေအတွက်နှင့်ကိုက်ညီအောင် အဆောက်အအုံစုစုပေါင်းပမာဏကို သင့်လျော်စေရန် လိုအပ်သည်ဟု ဆိုသည်။",
+    "n": {
+     "n1": "မူကြမ်း စာမျက်နှာ 33 တွင် အသက် 30 နှစ်နှင့်အထက် ကျောင်းအဆောက်အအုံများသည် စုစုပေါင်း၏ 80% ခန့်ရှိပြီး နောက်ပိုင်းတွင် ကြီးမားသော ပြုပြင်မွမ်းမံမှု လုပ်ငန်းများ လိုအပ်မည်ဟု ဆိုသည်။",
+     "n2": "မူကြမ်း စာမျက်နှာ 33 တွင် ကျောင်းအဆောက်အအုံ၏ လုံခြုံမှုကို \"အရေးကြီးသည်\" ဟု ဖြေသော မိဘများမှာ ဆယ်ပုံအနက် 9 ပုံကျော်၊ ကျေနပ်မှုမှာ ဆယ်ပုံအနက် 6 ပုံခန့်ဖြစ်သည်ဟု ပြထားသည်။"
+    },
+    "ask": [
+     "ကျောင်းအဆောက်အအုံတွင် ဟောင်းနွမ်းသည်၊ သုံးရခက်သည်ဟု ခံစားရသောနေရာ၊ သို့မဟုတ် ပြုပြင်ပြီးနောက် ကောင်းသွားသောနေရာ ရှိပါသလား။",
+     "သင့်ကလေး တက်ဘလက်သုံးနေပုံကို ကြည့်ရာတွင် ကောင်းသည်ဟု ထင်သည့်အချက် သို့မဟုတ် စိုးရိမ်သည့်အချက်က ဘာလဲ။"
+    ]
+   },
+   "s13": {
+    "l": "အခြေခံပန်းတိုင် 3 အစီအမံ 13 ဒေသနှင့် ပူးပေါင်း၍ လုံခြုံသော ပတ်ဝန်းကျင်ဖန်တီးခြင်း (ကျောင်းသွားလမ်း၊ ကျောင်းကား၊ စောင့်ကြည့်ခြင်း)",
+    "d": "ပူးတွဲစစ်ဆေးမှု၊ ဆိုင်းဘုတ်များနှင့် အမှတ်အသားများ၊ အရောင်ခြယ်သခြင်းဖြင့် ကျောင်းအသွားအပြန် လုံခြုံရေးကို ထိန်းသိမ်းမည်။ ပြန်လည်ဖွဲ့စည်းပြီးနောက် ပိုဝေးသောနေရာမှ လာရမည့် ကလေးများအတွက် ကျောင်းကားတွင် လုံခြုံရေးကို ဦးစားပေးမည်ဖြစ်ပြီး စောင့်ကြည့်ပေးသော စေတနာ့ဝန်ထမ်းများ လျော့နည်းလာခြင်းကိုလည်း ပြဿနာအဖြစ် ဖော်ပြထားသည်။",
+    "n": {
+     "n1": "မူကြမ်း စာမျက်နှာ 34 တွင် ပြန်လည်ဖွဲ့စည်းမှုကြောင့် ပိုဝေးသောနေရာမှ လာရမည့် ကလေးများအတွက် ကျောင်းကားတွင် လုံခြုံရေးကို ပထမဦးစားပေးရမည်ဖြစ်ပြီး ပို့ဆောင်ခြင်း၊ ကြိုဆိုခြင်းအချိန်၏ လုံခြုံရေးအစီအမံများကို တိုးမြှင့်ရန် လိုအပ်သည်ဟု ဆိုသည်။",
+     "n2": "မူကြမ်း စာမျက်နှာ 34 တွင် ကျောင်းသွားလမ်း ကင်းလှည့်သော စေတနာ့ဝန်ထမ်းများ လျော့နည်းလာနေပြီး လူအင်အား ရှာဖွေရန်မှာ စိန်ခေါ်မှုဖြစ်သည်ဟု ဆိုသည်။"
+    },
+    "ask": [
+     "ကျောင်းကားစီးရမည်ဆိုလျှင် စီးရာနေရာနှင့် အချိန်မှာ ဘယ်လိုပုံစံဆိုလျှင် သုံးရလွယ်ပါသလဲ။",
+     "သင့်ကလေး၏ ကျောင်းသွားလမ်းတွင် ဂရုစိုက်စေချင်သောနေရာ သို့မဟုတ် စိတ်အေးလက်အေး လျှောက်သွားနိုင်သောနေရာ ဘယ်နေရာလဲ။"
+    ]
+   },
+   "g4": {
+    "l": "အခြေခံပန်းတိုင် 4 ကြွယ်ဝသော စိတ်နှလုံး ပျိုးထောင်ခြင်း (ကိုယ်ကျင့်တရားနှင့် လူမှုရေး၊ အတွေ့အကြုံနှင့် အပြန်အလှန်ဆက်ဆံမှု၊ စာဖတ်ခြင်း၊ လူငယ်ကောင်းစား ပျိုးထောင်ခြင်း)",
+    "d": "အသက်၊ လိင်နှင့် လူ့အခွင့်အရေးအကြောင်း သင်ယူမှု၊ ညှဉ်းဆဲခြင်းကို စောစီးစွာ ရှာဖွေတုံ့ပြန်ခြင်း၊ သဘာဝအတွေ့အကြုံနှင့် ဟော့ကိုင်ဒို Yakumo မြို့နှင့် သင်ယူမှု လဲလှယ်ခြင်း၊ စာဖတ်ရန် အခွင့်အလမ်းများ ဖန်တီးခြင်း၊ နှုတ်ခွန်းဆက်ရေး လှုပ်ရှားမှုကဲ့သို့ ဒေသနှင့် ပူးပေါင်းသော လုပ်ဆောင်ချက်များကို ဖော်ပြထားသည်။ အားလပ်ရက်စသည်တွင် စာအုပ် \"ဘာမှ မဖတ်သလောက်\" ဟု ဖြေသော ကျောင်းသားများမှာ ဆယ်ပုံအနက် 3 ပုံခန့်၊ မိမိတွင် \"ကောင်းသောအချက်ရှိသည်\" ဟု ထင်သော ကျောင်းသားများမှာ ဆယ်ပုံအနက် 8 ပုံခန့်ရှိသည်ကိုလည်း ပြထားသည်။",
+    "n": {
+     "n1": "မူကြမ်း စာမျက်နှာ 35 တွင် ကလေးများ၏ အခြေအနေကို အသေးစိတ်နားလည်သော စနစ်ကြောင့် ညှဉ်းဆဲမှု သတိပြုမိသော အရေအတွက် တိုးလာနေပြီး နောက်ပိုင်းတွင်လည်း စောစီးစွာ ရှာဖွေတုံ့ပြန်ရန် လိုအပ်သည်ဟု ဆိုသည်။",
+     "n2": "မူကြမ်း စာမျက်နှာ 38 တွင် သင်ခန်းစာပြီးနောက် သို့မဟုတ် အားလပ်ရက်တွင် စာအုပ် \"ဘာမှ မဖတ်သလောက်\" ဟု ဖြေသော ကျောင်းသားများမှာ ဆယ်ပုံအနက် 3 ပုံခန့်ဖြစ်သည်ဟု ပြထားသည်။"
+    },
+    "ask": [
+     "သင့်ကလေး သို့မဟုတ် သင်ကိုယ်တိုင် ကျောင်းတွင် အခက်အခဲရှိလျှင် စကားပြောနိုင်သူ ဘယ်သူရှိပါသလဲ။",
+     "ပုံမှန်အားဖြင့် စာအုပ်ကို ကိုင်လိုက်ဖြစ်သည့် အကြောင်းရင်းက ကျောင်း၊ စာကြည့်တိုက်၊ အိမ် ဘယ်နေရာမှ လာပါသလဲ။"
+    ]
+   },
+   "g5": {
+    "l": "အခြေခံပန်းတိုင် 5 တစ်သက်တာသင်ယူမှု၊ ယဉ်ကျေးမှုနှင့် အနုပညာ၊ စာကြည့်တိုက်",
+    "d": "ညအချိန်၊ အားလပ်ရက်၊ အချိန်တို၊ ကလေးထိန်းပါဝင်သော၊ အွန်လိုင်းကဲ့သို့ ပါဝင်ရလွယ်သော သင်တန်းများကို ပေါင်းစပ်မည်ဟု ဆိုသည်။ ဖျော်ဖြေပွဲများနှင့် ပြပွဲများ၊ ကလေးနှင့် လူငယ်များ၏ ယဉ်ကျေးမှုအတွေ့အကြုံနှင့် ဖော်ပြခွင့်များ ဖန်တီးပေးပြီး အဆောက်အအုံများကို စီစဉ်ထားသည့်အတိုင်း ပြုပြင်မွမ်းမံမည်ဟု ဆိုသည်။ စာကြည့်တိုက်တွင် ရပ်ရွာစင်တာ စာကြည့်ခန်းများတွင် ICT ကိရိယာများထည့်၍ ကိုယ်တိုင် ငှားရမ်း၊ ပြန်အပ်နိုင်စေပြီး ညနေ 5 နာရီမှ 8 နာရီအထိ ဝန်ထမ်းမရှိဘဲ လည်ပတ်ရန် ဆုံးဖြတ်ထားသည်ဟု ရေးထားသည်။",
+    "n": {
+     "n1": "မူကြမ်း စာမျက်နှာ 45 တွင် စာကြည့်တိုက်စရိတ် လျှော့ချရန် 2026 ခုနှစ် ဧပြီလမှစ၍ ရပ်ရွာစင်တာ စာကြည့်ခန်း၏ ညနေ 5 နာရီမှ 8 နာရီအထိကို ဝန်ထမ်းမရှိဘဲ လည်ပတ်ရန် ဆုံးဖြတ်ထားသည်ဟု ပြထားသည်။",
+     "n2": "မူကြမ်း စာမျက်နှာ 41 တွင် အလုပ်လုပ်သောအရွယ်နှင့် ကလေးပြုစုသော မိသားစုများသည် သင်ယူနိုင်သော အချိန်နှင့် နေရာ ကန့်သတ်ချက်ရှိသဖြင့် သင်တန်းစသည်တို့တွင် ပါဝင်ရခက်ခဲသည့် အခြေအနေကို တွေ့ရသည်ဟု ဆိုသည်။"
+    },
+    "ask": [
+     "စာကြည့်တိုက် သို့မဟုတ် ရပ်ရွာစင်တာ စာကြည့်ခန်းကို ဘယ်အချိန်၊ ဘယ်လိုအခါမျိုးတွင် သုံးပါသလဲ။",
+     "သင်တန်း သို့မဟုတ် အသင်းတွင် ပါဝင်မည်ဆိုလျှင် ဘယ်လိုအချိန်၊ နေရာနှင့် အကြောင်းအရာမျိုး ကောင်းပါမလဲ။"
+    ]
+   },
+   "g6": {
+    "l": "အခြေခံပန်းတိုင် 6 အားကစား၊ ကိုယ်ခန္ဓာကြံ့ခိုင်မှု၊ အစားအစာပညာရေး",
+    "d": "ကလေးမှ သက်ကြီးရွယ်အိုအထိ အသက်နှင့် ကိုယ်အားကိုက်ညီစွာ ပါဝင်နိုင်သော သင်တန်းများနှင့် ပြိုင်ပွဲများ ကျင်းပပြီး အချိန်ရဖို့ခက်သော အလုပ်လုပ်သောအရွယ်နှင့် ကလေးပြုစုသော မိသားစုများလည်း ကိုယ်လက်လှုပ်ရှားရလွယ်စေရန် စီစဉ်မည်ဟု ဆိုသည်။ ကာယပညာသင်ခန်းစာစသည်ဖြင့် ကလေးများ၏ ကိုယ်ခန္ဓာကြံ့ခိုင်မှုကိုလည်း မြှင့်တင်မည်ဟု ဆိုသည်။ ကျောင်းနေ့လယ်စာတွင် အစားအစာပညာရေး၊ အစားအစာ ဓာတ်မတည့်မှု တုံ့ပြန်ခြင်းနှင့် ဒေသထွက် စိုက်ပျိုးရေးထုတ်ကုန် ပေးသော လယ်သမားများ တိုးလာအောင်ပြုခြင်းတို့ကို ဖော်ပြထားသည်။",
+    "n": {
+     "n1": "မူကြမ်း စာမျက်နှာ 50 တွင် လွန်ခဲ့သော 5 နှစ်နှင့်နှိုင်းယှဉ်လျှင် ကျောင်းသားများ၏ ကျန်းမာရေးနှင့် ကိုယ်ခန္ဓာကြံ့ခိုင်မှု ကျဆင်းသည်ဟု ခံစားရသော ဆရာ၊ ဝန်ထမ်းများမှာ ဆယ်ပုံအနက် 4 ပုံခွဲခန့်ရှိသည်ဟု ပြထားသည်။",
+     "n2": "မူကြမ်း စာမျက်နှာ 51 တွင် ကျောင်းနေ့လယ်စာ ကျန်ရစ်မှုအချိုးကို တိုးတက်စေရန် အစားအစာပညာရေးနှင့် စားရလွယ်သော မီနူးများ စီစဉ်ခြင်း စသည်တို့ လိုအပ်သည်ဟု ဆိုသည်။"
+    },
+    "ask": [
+     "သင် သို့မဟုတ် မိသားစုဝင်များ ယခု ဘယ်မှာ ကိုယ်လက်လှုပ်ရှားပါသလဲ။ သုံးရလွယ်သည်ဟု ခံစားရပါသလား။",
+     "သင့်ကလေး ကျောင်းနေ့လယ်စာအကြောင်း အိမ်တွင် ဘာတွေပြောပါသလဲ။"
+    ]
+   },
+   "g7": {
+    "l": "အခြေခံပန်းတိုင် 7 ဒေသ၏ သမိုင်းနှင့် ယဉ်ကျေးမှု လက်ဆင့်ကမ်းခြင်း (ယဉ်ကျေးမှုအမွေ၊ Komaki တောင် သမိုင်းဝင်နေရာ)",
+    "d": "ယဉ်ကျေးမှုအမွေများကို သတ်မှတ်ခြင်းနှင့် စစ်တမ်းကောက်ခြင်း၊ ရိုးရာအနုပညာများ၏ မှတ်တမ်းတင်ခြင်းနှင့် သတင်းထုတ်ပြန်ခြင်းကို တိုးမြှင့်မည်ဟု ဆိုသည်။ Okusa ရှိ Mamenashi (တောပေါက် သစ်တော်ပင်) ပေါက်ရာနေရာတွင် မြက်ရိတ်ခြင်းကဲ့သို့ လုပ်ငန်းကို ဆက်လက်လုပ်မည့်သူ မလုံလောက်ဟု ဆိုပြီး ထိန်းသိမ်းရေးလုပ်ငန်းတွင် အသစ်ပါဝင်သူများ တိုးလာစေရန် ဆောင်ရွက်မည်ဟု ဆိုသည်။ Komaki သမိုင်းရှာဖွေရေးရုံး အသုံးချခြင်း၊ Komaki တောင်၏ Otemichi လမ်းပြုပြင်ခြင်း၊ ဟောင်းနွမ်းလာသော သစ်ပင်များ စီမံခြင်းတို့ကိုလည်း ဖော်ပြထားသည်။",
+    "n": {
+     "n1": "မူကြမ်း စာမျက်နှာ 54 တွင် Okusa ရှိ Mamenashi ပေါက်ရာနေရာတွင် မြက်ပေါင်းနှုတ်ခြင်း၊ မြက်ရိတ်ခြင်းကဲ့သို့ လုပ်ငန်းကို ဆက်လက်လုပ်မည့်သူ မလုံလောက်ဟု ဆိုသည်။",
+     "n2": "မူကြမ်း စာမျက်နှာ 52 တွင် မြို့တွင်း ကျန်ရှိသော ရိုးရာယဉ်ကျေးမှုနှင့် အနုပညာများအနက် ထိန်းသိမ်း၊ စီမံရန် မဖြစ်နိုင်တော့သောအရာများ ရှိပြီး လက်ဆင့်ကမ်းခြင်းသည် စိန်ခေါ်မှုဖြစ်သည်ဟု ဆိုသည်။"
+    },
+    "ask": [
+     "ဒေသ၏ ပွဲတော်များနှင့် ရိုးရာအခမ်းအနားများနှင့် သင်၌ ဘယ်လိုဆက်စပ်မှုရှိပါသလဲ။",
+     "Okusa ရှိ Mamenashi သို့မဟုတ် Komaki တောင်စသည့်နေရာများကို သွားရောက်လည်ပတ်ရာတွင် စိတ်ထဲ အထင်ကျန်ခဲ့သည်မှာ ဘာလဲ။"
+    ]
+   },
+   "plan": {
+    "l": "အပိုင်း 2 အခန်း 3 အစီအစဉ်၏ အကောင်အထည်ဖော်ရေးစနစ် (စစ်ဆေးခြင်းနှင့် အကဲဖြတ်ခြင်း၊ ညွှန်ပြချက်များစာရင်း)၊ ကိုးကားစာတမ်းများ",
+    "d": "နှစ်စဉ် ဦးစားပေးအစီအမံအဖြစ် သတ်မှတ်ထားသော လုပ်ငန်းများကို တာဝန်ရှိဌာနက ကိုယ်တိုင်အကဲဖြတ်ပြီး ပြင်ပကော်မတီက စစ်ဆေးကာ ရလဒ်ကို လွှတ်တော်သို့ တင်ပြပြီး ထုတ်ပြန်မည်ဟု ဆိုသည်။ အခြားလုပ်ငန်းများကိုလည်း တာဝန်ရှိဌာနက ကိုယ်တိုင်အကဲဖြတ်သည်။ ညွှန်ပြချက်စာရင်းတွင် အစီအမံအလိုက် 2025 ဘဏ္ဍာရေးနှစ်၏ တန်ဖိုးနှင့် ရည်မှန်းသောဦးတည်ချက်ကို မျှားဖြင့် ပြထားသည်။ ကိုးကားစာတမ်းများတွင် ယခုအထိ ဆောင်ရွက်မှုအခြေအနေနှင့် စကားလုံးရှင်းလင်းချက်များ ပါသည်။",
+    "n": {
+     "n1": "မူကြမ်း စာမျက်နှာ 59 တွင် နှစ်စဉ် စစ်ဆေးအကဲဖြတ်ခြင်းကို ဦးစားပေးအစီအမံအဖြစ် သတ်မှတ်ထားသော လုပ်ငန်းများအပေါ် ပြုလုပ်ပြီး ရလဒ်ကို လွှတ်တော်သို့ တင်ပြကာ ထုတ်ပြန်မည်ဟု ဆိုသည်။",
+     "n2": "မူကြမ်း စာမျက်နှာ 60 တွင် အစီအမံ 3 (ကျောင်းသစ်တည်ဆောက်ခြင်း) ၏ အောင်မြင်မှုကို တိုင်းတာသော ညွှန်ပြချက်ကို \"ဒေသအလိုက် ကျောင်းပြန်လည်ဖွဲ့စည်းရေး အစီအစဉ် ရေးဆွဲပြီးသည့် အရေအတွက်\" ဟု သတ်မှတ်ထားသည်။"
+    },
+    "ask": [
+     "ဤအစီအစဉ် အောင်မြင်စွာ ဖြစ်မဖြစ်ကို သင်ဘာကို ကြည့်၍ စစ်ဆေးမလဲ။",
+     "မြို့၏ လုပ်ငန်းရလဒ်များကို ဘယ်နည်းဖြင့် သိရလျှင် လက်ခံရလွယ်ပါသလဲ။"
+    ]
+   }
+  },
+  "ur": {
+   "taikou": {
+    "l": "حصہ 1 تعلیمی منشور (بنیادی فلسفہ، بنیادی اہداف)، حصہ 2 باب 1 منصوبے کا مقام اور مدت",
+    "d": "محبت، خواب اور جینے کی طاقت کو پروان چڑھانا تعلیم کا بنیادی فلسفہ ہے، اور مسودے میں پرورش کے لیے مطلوب افراد کی 3 صورتیں اور 7 بنیادی اہداف دیے گئے ہیں۔ منصوبے کی مدت مالی سال 2027 سے مالی سال 2036 تک 10 سال ہے، اور پانچویں سال یعنی مالی سال 2031 کے آس پاس درمیانی نظرِ ثانی کا ذکر ہے۔",
+    "n": {
+     "n1": "مسودے کے صفحہ 11 پر منصوبے کی مدت مالی سال 2027 سے مالی سال 2036 تک 10 سال بتائی گئی ہے، اور مالی سال 2031 کے آس پاس درمیانی نظرِ ثانی کا ذکر ہے۔",
+     "n2": "مسودے کے صفحہ 11 پر بتایا گیا ہے کہ منصوبہ طلبہ، والدین اور اساتذہ کے سروے اور اساتذہ کے ساتھ تبادلۂ خیال وغیرہ کے بعد بنایا گیا۔"
+    },
+    "ask": [
+     "10 سال بعد آپ شہر کے بچوں میں کون سی صلاحیتیں دیکھنا چاہیں گے؟",
+     "10 سال کے منصوبے کی درمیان میں نظرِ ثانی ہو تو آپ کس بات کی جانچ چاہیں گے؟"
+    ]
+   },
+   "s1": {
+    "l": "بنیادی ہدف 1، اقدامات 1–2: “مل کر سیکھنا” اور تحقیقی اسباق، انگریزی تعلیم، پیشہ ورانہ رہنمائی",
+    "d": "ایسے اسباق کو آگے بڑھانے کا ذکر ہے جن میں بچے ایک دوسرے سے سیکھتے ہیں، اور “تحقیقی سرگرمیاں” جن میں بچے خود سوال تلاش کر کے جانچ کرتے ہیں۔ شہر کی طرف سے اپنے طور پر مقرر کیے جانے والے جزوقتی اساتذہ بڑھانے جیسے طریقوں سے تدریسی نظام مضبوط کرنے پر غور کا ذکر ہے۔ انگریزی کے اسباق میں بہتری، کام کی جگہ کے تجربات جیسی پیشہ ورانہ رہنمائی، اور کھلاڑیوں کی باتیں سننے والی “خوابوں کی کلاس” بھی درج ہیں۔",
+    "n": {
+     "n1": "مسودے کے صفحہ 14 پر شہر کی طرف سے اپنے طور پر مقرر کیے جانے والے جزوقتی اساتذہ بڑھانے جیسے طریقوں سے تدریسی نظام مضبوط کرنے پر غور کا ذکر ہے۔",
+     "n2": "مسودے کے صفحہ 15 پر دکھایا گیا ہے کہ سروے میں مستقبل کا خواب یا ہدف “ہے” کہنے والوں کا تناسب دس میں سے تقریباً چھ تھا۔"
+    },
+    "ask": [
+     "اپنے بچے کی کلاس کی صورتِ حال دیکھ کر آپ کو اساتذہ کی تعداد کیسی لگتی ہے؟",
+     "اسکول کے اسباق میں آپ کو کب “اور جاننے” کا دل کرتا ہے؟"
+    ]
+   },
+   "s3": {
+    "l": "اقدام 3: مستقبل کو دیکھتے ہوئے نئے اسکولوں کی تعمیر (اسکولوں کی تنظیمِ نو، اسکول کے راستے، اسکول بسیں)",
+    "d": "بتایا گیا ہے کہ شینوؤکا میں مرحلہ 1 کے طور پر اپریل 2027 میں 5 پرائمری اسکولوں کو 2 میں اور 3 مڈل اسکولوں کو 2 میں بدلنے کا فیصلہ کیا گیا ہے۔ مرحلہ 2 پر بچوں کی تعداد میں کمی اور عمارتوں کے پرانے ہونے کو دیکھتے ہوئے غور کیا جائے گا، اور اسے ٹھوس طور پر آگے بڑھاتے وقت مقامی رہائشیوں سے دوبارہ بات چیت ہوگی۔ ہاباشیتا اور کیتازاتو میں بھی بات چیت کر کے تنظیمِ نو کا منصوبہ بنایا جائے گا۔ اسکول کے راستوں کا مشترکہ معائنہ اور اقدامات کیے جائیں گے، اور اسکول بس شروع کرتے وقت محفوظ اور مستحکم نظام بنانے کی کوشش کی جائے گی۔",
+    "n": {
+     "n1": "مسودے کے صفحہ 17 پر ہے کہ شینوؤکا میں مرحلہ 2 کی تنظیمِ نو کو ٹھوس طور پر آگے بڑھاتے وقت مقامی رہائشیوں سے دوبارہ بات چیت ہوگی۔",
+     "n2": "مسودے کے صفحہ 17 پر ہے کہ اپریل 2027 میں 5 پرائمری اور 3 مڈل اسکولوں کو دو دو بنانے والے مرحلہ 1 کے بعد، بچوں کی تعداد میں کمی اور عمارتوں کے پرانے ہونے کو دیکھتے ہوئے مرحلہ 2 پر غور کیا جائے گا۔"
+    },
+    "ask": [
+     "اس وقت اسکول تک کا راستہ اور وقت کتنا ہے؟ تنظیمِ نو کے بعد اس میں کیا فرق پڑے گا؟",
+     "مرحلہ 2 کی تنظیمِ نو پر علاقے میں بات ہو تو کس وقت اور کس شکل میں شریک ہونا آپ کے لیے آسان ہوگا؟"
+    ]
+   },
+   "s4": {
+    "l": "بنیادی ہدف 1، اقدامات 4–5: پرائمری–مڈل مربوط تعلیم، اسکول اور علاقے کا تعاون، اسکول کے بعد کا وقت، مڈل اسکول کی کلب سرگرمیاں علاقے کو منتقل کرنا",
+    "d": "تنظیمِ نو کی وجہ سے اسکول نئے بنائے جائیں تو مربوط پرائمری–مڈل تعلیم شروع کرنے پر بھی غور کا ذکر ہے۔ ابتدائی عمر سے ہائی اسکول تک سیکھنے کا تسلسل مضبوط کرنا، اسکول اور علاقے کو جوڑنے والے کوآرڈینیٹر بھیجنا، اور اسکول کے بعد محفوظ طور پر وقت گزارنے کی جگہیں بنانا درج ہے۔ مڈل اسکول کی کلب سرگرمیوں کو علاقے کی مدد سے چلانے کے لیے نظام بنانا اور رہنما تلاش کرنا بھی شامل ہے۔",
+    "n": {
+     "n1": "مسودے کے صفحہ 19 پر ہے کہ تنظیمِ نو کی وجہ سے عمارتیں نئی بناتے وقت مربوط پرائمری–مڈل تعلیم شروع کرنے پر بھی ٹھوس طور پر غور کیا جائے گا۔",
+     "n2": "مسودے کے صفحہ 21 پر ہے کہ مالی سال 2031 تک قومی اصلاحاتی مدت کو سامنے رکھ کر مڈل اسکول کی کلب سرگرمیوں کو سہارا دینے والا علاقائی نظام بنایا جائے گا اور رہنما تلاش کیے جائیں گے۔"
+    },
+    "ask": [
+     "آپ کا بچہ اسکول کے بعد اس وقت کہاں وقت گزارتا ہے؟ کیا وہاں رہنا آسان لگتا ہے؟",
+     "مڈل اسکول کی کلب سرگرمیاں علاقے میں ہونے لگیں تو آپ کے بچے اور گھر کی روزمرہ زندگی میں کیا تبدیلی آئے گی؟"
+    ]
+   },
+   "g2": {
+    "l": "بنیادی ہدف 2: متنوع تعلیمی ضروریات (اسکول سے غیر حاضری، خصوصی ضروریات کی تعلیم، بیرونِ ملک سے تعلق رکھنے والے بچے، داخلے اور تعلیم جاری رکھنے میں مدد)",
+    "d": "ہر بچے کی صورتِ حال کے مطابق تعلیم دوسرا بنیادی ہدف ہے۔ اس میں اسکول نہ آنے والے بچوں کی مدد، خصوصی ضروریات کی تعلیم، جاپانی زبان سکھانے کی ضرورت والے بچوں کی تعلیم، اور مالی مشکلات والے خاندانوں کے لیے اسکول کے اخراجات میں مدد شامل ہے۔",
+    "n": {
+     "n1": "مسودے کے صفحہ 26 پر ہے کہ جاپانی زبان سکھانے کی ضرورت والے طلبہ کی تعداد شہر بھر میں طلبہ کم ہونے کے باوجود زیادہ ہی رہنے کا رجحان ہے۔",
+     "n2": "مسودے کے صفحہ 24 پر دکھایا گیا ہے کہ سروے میں خصوصی ضروریات کی تعلیم کو “اہم” کہنے والوں کا تناسب دس میں سے تقریباً سات اور اطمینان کا تناسب دس میں سے تقریباً تین تھا۔"
+    },
+    "ask": [
+     "اسکول یا بچے کے معاملے میں مشکل ہو تو آپ کہاں اور کس سے مشورہ کرتے ہیں؟",
+     "جن بچوں اور والدین کو جاپانی زبان ابھی ٹھیک سے نہیں آتی، ان کے لیے اسکول کے کن مواقع پر مشکل ہوتی ہے؟"
+    ]
+   },
+   "g3": {
+    "l": "بنیادی ہدف 3، اقدامات 10–12: تعلیم میں ڈیجیٹل (DX/ICT)، اساتذہ کے کام کے طریقے میں اصلاح، اسکول کی عمارتیں",
+    "d": "ہر طالب علم کے لیے ایک ٹیبلٹ کلاس میں استعمال کرتے ہوئے ہاتھ سے لکھنے، گفتگو اور تجربات جیسی سرگرمیوں کو بھی اہمیت دینے کا ذکر ہے۔ اساتذہ کے کام کی مقدار کو سنبھال کر مصروفیت کم کرنے کی کوششیں بھی آگے بڑھائی جائیں گی۔ اسکول کی عمارتوں میں سے تقریباً 80% کی عمر 30 سال یا اس سے زیادہ ہے، اور منصوبہ بند مرمت اور طلبہ کی تعداد کے مطابق عمارتوں کی مجموعی مقدار کو مناسب بنانا ضروری بتایا گیا ہے۔",
+    "n": {
+     "n1": "مسودے کے صفحہ 33 پر ہے کہ اسکول کی تقریباً 80% عمارتیں 30 سال یا اس سے زیادہ پرانی ہیں، اور آگے بڑی مرمتی کاموں وغیرہ کی ضرورت ہوگی۔",
+     "n2": "مسودے کے صفحہ 33 پر دکھایا گیا ہے کہ اسکول کی عمارتوں کی حفاظت کو “اہم” کہنے والے والدین دس میں سے نو سے زیادہ تھے، اور اطمینان کا تناسب دس میں سے تقریباً چھ تھا۔"
+    },
+    "ask": [
+     "اسکول کی عمارت میں کوئی جگہ آپ کو پرانی یا استعمال میں مشکل لگی، یا مرمت کے بعد اچھی لگی؟",
+     "اپنے بچے کو ٹیبلٹ استعمال کرتے دیکھ کر آپ کو کون سی بات اچھی لگتی ہے یا کس بات کی فکر ہوتی ہے؟"
+    ]
+   },
+   "s13": {
+    "l": "بنیادی ہدف 3، اقدام 13: علاقے کے تعاون سے محفوظ ماحول (اسکول کے راستے، اسکول بسیں، نگرانی)",
+    "d": "اسکول آنے جانے کی حفاظت مشترکہ معائنوں، نشانات اور رنگین سڑک کے نشانات کے ذریعے برقرار رکھی جائے گی۔ تنظیمِ نو کے بعد جن بچوں کو زیادہ دور جانا ہوگا ان کے لیے اسکول بسیں حفاظت کو سب سے مقدم رکھیں گی، اور رضاکار گشتی ٹیموں میں کمی کو ایک مسئلے کے طور پر درج کیا گیا ہے۔",
+    "n": {
+     "n1": "مسودے کے صفحہ 34 پر ہے کہ تنظیمِ نو کی وجہ سے دور سے آنے والے بچوں کے لیے اسکول بس میں حفاظت کو سب سے پہلی ترجیح دی جائے گی، اور بس میں چڑھنے اترنے کے وقت کی حفاظتی تدابیر آگے بڑھانا ضروری ہے۔",
+     "n2": "مسودے کے صفحہ 34 پر ہے کہ اسکول کے راستے پر گشت کرنے والے رضاکار کم ہو رہے ہیں، اور افراد کا انتظام ایک مسئلہ ہے۔"
+    },
+    "ask": [
+     "اگر اسکول بس میں سفر کرنا پڑے تو سوار ہونے کی جگہ اور وقت کیسا ہو تو آپ کے لیے آسان ہوگا؟",
+     "آپ کے بچے کے اسکول کے راستے میں کون سی جگہ احتیاط کی متقاضی ہے، یا کہاں آپ بے فکر ہو کر چل سکتے ہیں؟"
+    ]
+   },
+   "g4": {
+    "l": "بنیادی ہدف 4: بھرپور دل کی پرورش (اخلاق اور سماجی مہارتیں، عملی سرگرمیاں اور میل جول، مطالعہ، نوجوانوں کی صحت مند نشوونما)",
+    "d": "زندگی، جنسی تعلیم اور انسانی حقوق کی تعلیم، غنڈہ گردی کی جلد نشاندہی اور اس پر کارروائی، فطرت کے تجربات اور ہوکائیڈو کے یاکومو قصبے کے ساتھ سیکھنے کا تبادلہ، مطالعے کے مواقع بنانا، اور سلام مہم جیسی علاقے کے تعاون سے سرگرمیاں درج ہیں۔ یہ بھی دکھایا گیا ہے کہ چھٹی کے دن وغیرہ میں کتاب “تقریباً نہ پڑھنے” والے طلبہ دس میں سے تقریباً تین ہیں، اور خود میں “اچھی بات ہے” سمجھنے والے طلبہ دس میں سے تقریباً آٹھ ہیں۔",
+    "n": {
+     "n1": "مسودے کے صفحہ 35 پر ہے کہ بچوں کی حالت کو باریکی سے جاننے کے نظام کی وجہ سے غنڈہ گردی کے تسلیم شدہ واقعات کی تعداد بڑھی ہے، اور آگے بھی جلد نشاندہی اور کارروائی ضروری ہے۔",
+     "n2": "مسودے کے صفحہ 38 پر دکھایا گیا ہے کہ کلاس کے بعد یا چھٹی کے دن کتاب “تقریباً نہ پڑھنے” والے طلبہ دس میں سے تقریباً تین تھے۔"
+    },
+    "ask": [
+     "آپ کے بچے یا آپ کو اسکول میں مشکل ہو تو کس سے بات کی جا سکتی ہے؟",
+     "عام طور پر کتاب ہاتھ میں لینے کا موقع اسکول، لائبریری یا گھر میں سے کہاں سے ملتا ہے؟"
+    ]
+   },
+   "g5": {
+    "l": "بنیادی ہدف 5: تاحیات تعلیم، ثقافت اور فنون، لائبریری",
+    "d": "رات، چھٹی کے دن، مختصر وقت، بچوں کی دیکھ بھال کے ساتھ، اور آن لائن جیسے آسانی سے شرکت والے کورسز کو ملانے کا ذکر ہے۔ پرفارمنس اور نمائشیں، بچوں اور نوجوانوں کے ثقافتی تجربات اور پیش کش کے مواقع بنائے جائیں گے، اور عمارتوں کی منصوبہ بند مرمت ہوگی۔ لائبریری کے بارے میں لکھا ہے کہ کمیونٹی سینٹر کی لائبریری میں ICT آلات لگا کر خود کتاب لینے اور واپس کرنے کی سہولت دی جائے گی، اور شام 5 بجے سے 8 بجے تک بغیر عملے کے چلانے کا فیصلہ کیا گیا ہے۔",
+    "n": {
+     "n1": "مسودے کے صفحہ 45 پر دکھایا گیا ہے کہ لائبریری کے اخراجات کم کرنے کے لیے اپریل 2026 سے کمیونٹی سینٹر کی لائبریری شام 5 بجے سے 8 بجے تک بغیر عملے کے چلانے کا فیصلہ کیا گیا ہے۔",
+     "n2": "مسودے کے صفحہ 41 پر ہے کہ کام کرنے کی عمر کے اور بچوں والے گھرانوں کے پاس سیکھنے کا وقت اور جگہ محدود ہے، اس لیے کورسز وغیرہ میں شرکت مشکل نظر آتی ہے۔"
+    },
+    "ask": [
+     "آپ لائبریری یا کمیونٹی سینٹر کی لائبریری کب اور کن موقعوں پر استعمال کرتے ہیں؟",
+     "کسی کورس یا گروپ میں شریک ہوں تو کون سا وقت، جگہ اور موضوع بہتر ہوگا؟"
+    ]
+   },
+   "g6": {
+    "l": "بنیادی ہدف 6: کھیل، جسمانی صحت، خوراک کی تعلیم",
+    "d": "بچوں سے بزرگوں تک عمر اور جسمانی حالت کے مطابق شریک ہونے والی کلاسیں اور مقابلے کرانے، اور وقت نکالنے میں دشواری والے کام کرنے کی عمر کے اور بچوں والے گھرانوں کے لیے بھی جسمانی سرگرمی آسان بنانے کا ذکر ہے۔ جسمانی تعلیم کے اسباق وغیرہ سے بچوں کی جسمانی صحت بڑھانے کا کام بھی آگے بڑھے گا۔ اسکول کے کھانے میں خوراک کی تعلیم، کھانے کی الرجی سے نمٹنا، اور مقامی زرعی پیداوار فراہم کرنے والے کسان بڑھانا درج ہیں۔",
+    "n": {
+     "n1": "مسودے کے صفحہ 50 پر دکھایا گیا ہے کہ پانچ سال پہلے کے مقابلے میں طلبہ کی صحت اور جسمانی صلاحیت کم ہونے کا احساس رکھنے والے تدریسی عملے کا تناسب دس میں سے ساڑھے چار کے قریب تھا۔",
+     "n2": "مسودے کے صفحہ 51 پر ہے کہ اسکول کے کھانے میں بچنے والے کھانے کا تناسب بہتر بنانے کے لیے خوراک کی تعلیم اور آسانی سے کھائے جانے والے مینو پر توجہ ضروری ہے۔"
+    },
+    "ask": [
+     "آپ یا آپ کے گھر والے اس وقت کہاں جسمانی سرگرمی کرتے ہیں؟ کیا وہ جگہ استعمال میں آسان لگتی ہے؟",
+     "آپ کا بچہ اسکول کے کھانے کے بارے میں گھر میں کیا بات کرتا ہے؟"
+    ]
+   },
+   "g7": {
+    "l": "بنیادی ہدف 7: مقامی تاریخ اور ثقافت کو آگے منتقل کرنا (ثقافتی ورثہ، ماؤنٹ کوماکی کا تاریخی مقام)",
+    "d": "ثقافتی ورثے کی نامزدگی اور سروے، اور روایتی فنون وغیرہ کے ریکارڈ اور معلومات کی ترسیل آگے بڑھانے کا ذکر ہے۔ اوکوسا میں مامےناشی (جنگلی ناشپاتی) اگنے کی جگہ پر گھاس کاٹنے جیسے کام جاری رکھنے والے لوگ کم بتائے گئے ہیں، اور تحفظ کی سرگرمیوں میں نئے شامل ہونے والے بڑھانے کا ذکر ہے۔ کوماکی تاریخ دریافت مرکز کا استعمال، ماؤنٹ کوماکی کے اوتیمیچی راستے کی بحالی، اور پرانے درختوں کی دیکھ بھال بھی درج ہیں۔",
+    "n": {
+     "n1": "مسودے کے صفحہ 54 پر ہے کہ اوکوسا میں مامےناشی اگنے کی جگہ پر جھاڑیاں اور گھاس کاٹنے جیسے کام جاری رکھنے والے لوگوں کی کمی ہے۔",
+     "n2": "مسودے کے صفحہ 52 پر ہے کہ شہر میں باقی روایتی ثقافت اور فنون میں سے کچھ کو برقرار رکھنا اور سنبھالنا ممکن نہیں رہا، اور انہیں آگے منتقل کرنا ایک چیلنج ہے۔"
+    },
+    "ask": [
+     "علاقے کے میلوں اور پرانی تقریبات سے آپ کا کیا تعلق ہے؟",
+     "اوکوسا کے مامےناشی یا ماؤنٹ کوماکی جیسی جگہوں پر جا کر آپ کو کیا بات یاد رہی؟"
+    ]
+   },
+   "plan": {
+    "l": "حصہ 2 باب 3: منصوبے پر عمل کا نظام (جانچ اور جائزہ، اشاریوں کی فہرست)، ضمیمہ",
+    "d": "ہر مالی سال ترجیحی اقدامات میں شامل کاموں کا متعلقہ شعبہ خود جائزہ لے گا، بیرونی کمیٹی جانچے گی، اور نتائج اسمبلی کو بتا کر شائع کیے جائیں گے۔ دوسرے کاموں کا بھی متعلقہ شعبہ خود جائزہ لیتا ہے۔ اشاریوں کی فہرست میں ہر اقدام کے لیے مالی سال 2025 کی قدر اور مطلوبہ سمت تیر سے دکھائی گئی ہے۔ ضمیمے میں اب تک کے کاموں کی صورتِ حال اور اصطلاحات کی وضاحت ہے۔",
+    "n": {
+     "n1": "مسودے کے صفحہ 59 پر ہے کہ ہر مالی سال کی جانچ اور جائزہ ترجیحی اقدامات میں شامل کاموں کے لیے ہوگا، اور نتائج اسمبلی کو بتا کر شائع کیے جائیں گے۔",
+     "n2": "مسودے کے صفحہ 60 پر اقدام 3 (نئے اسکولوں کی تعمیر) کے نتائج ناپنے کا اشاریہ “علاقے کے لحاظ سے اسکولوں کی تنظیمِ نو کے منصوبوں کی تعداد” رکھا گیا ہے۔"
+    },
+    "ask": [
+     "یہ منصوبہ کامیاب رہا یا نہیں، یہ جانچنے کے لیے آپ کیا دیکھیں گے؟",
+     "شہر کے کاموں کے نتائج آپ کو کس طریقے سے بتائے جائیں تو سمجھنا آسان ہوگا؟"
+    ]
+   }
+  },
+  "th": {
+   "taikou": {
+    "l": "ส่วนที่ 1 กฎบัตรการศึกษา (ปรัชญาพื้นฐาน เป้าหมายพื้นฐาน) ส่วนที่ 2 บทที่ 1 ฐานะและระยะเวลาของแผน",
+    "d": "ร่างนี้กำหนดให้การบ่มเพาะความรัก ความฝัน และพลังในการใช้ชีวิตเป็นปรัชญาพื้นฐานของการศึกษา พร้อมระบุภาพของคนที่หวังจะบ่มเพาะ 3 ข้อ และเป้าหมายพื้นฐาน 7 ข้อ แผนมีระยะเวลา 10 ปี ตั้งแต่ปีงบประมาณ 2027 ถึงปีงบประมาณ 2036 และระบุว่าจะทบทวนกลางแผนราวปีงบประมาณ 2031 ซึ่งเป็นปีที่ 5",
+    "n": {
+     "n1": "ร่างหน้า 11 ระบุว่าแผนมีระยะเวลา 10 ปี ตั้งแต่ปีงบประมาณ 2027 ถึงปีงบประมาณ 2036 และจะทบทวนกลางแผนราวปีงบประมาณ 2031",
+     "n2": "ร่างหน้า 11 ระบุว่าแผนนี้จัดทำขึ้นหลังจากการสำรวจความเห็นของนักเรียน ผู้ปกครอง และครู รวมถึงการแลกเปลี่ยนความเห็นกับครู"
+    },
+    "ask": [
+     "อีก 10 ปีข้างหน้า คุณอยากให้เด็ก ๆ ในเมืองมีความสามารถอะไรบ้าง",
+     "เมื่อมีการทบทวนแผน 10 ปีกลางทาง คุณอยากให้ตรวจสอบเรื่องอะไร"
+    ]
+   },
+   "s1": {
+    "l": "เป้าหมายพื้นฐานที่ 1 มาตรการที่ 1–2 “การเรียนรู้ร่วมกัน” และชั้นเรียนแบบสืบค้น การศึกษาภาษาอังกฤษ การศึกษาเพื่ออาชีพ",
+    "d": "ระบุว่าจะส่งเสริมชั้นเรียนที่เด็กเรียนรู้จากกันและกัน และ “กิจกรรมแบบสืบค้น” ที่เด็กหาคำถามและค้นคว้าด้วยตนเอง นอกจากนี้จะพิจารณาเสริมระบบการสอน เช่น เพิ่มครูพิเศษแบบไม่เต็มเวลาที่เมืองจัดหาเอง และยังกล่าวถึงการปรับปรุงชั้นเรียนภาษาอังกฤษ การศึกษาเพื่ออาชีพ เช่น การฝึกประสบการณ์ในที่ทำงาน และ “ห้องเรียนแห่งความฝัน” ที่ฟังเรื่องราวจากนักกีฬา",
+    "n": {
+     "n1": "ร่างหน้า 14 ระบุว่าจะพิจารณาเสริมระบบการสอน เช่น เพิ่มครูพิเศษแบบไม่เต็มเวลาที่เมืองจัดหาเอง",
+     "n2": "ร่างหน้า 15 แสดงว่าในการสำรวจ ผู้ตอบว่า “มี” ความฝันหรือเป้าหมายในอนาคตมีสัดส่วนประมาณหกในสิบ"
+    },
+    "ask": [
+     "เมื่อดูการเรียนของลูก คุณรู้สึกอย่างไรกับจำนวนครู",
+     "ในชั้นเรียนที่โรงเรียน คุณรู้สึกว่า “อยากรู้เพิ่ม” เมื่อไร"
+    ]
+   },
+   "s3": {
+    "l": "มาตรการที่ 3 การสร้างโรงเรียนใหม่เพื่ออนาคต (การปรับโครงสร้างโรงเรียน เส้นทางไปโรงเรียน รถรับส่งนักเรียน)",
+    "d": "ระบุว่าที่ชิโนโอกะได้กำหนดระยะที่ 1 ในเดือนเมษายน 2027 โดยปรับโรงเรียนประถม 5 แห่งเป็น 2 แห่ง และโรงเรียนมัธยมต้น 3 แห่งเป็น 2 แห่ง ส่วนระยะที่ 2 จะพิจารณาโดยดูจำนวนเด็กที่ลดลงและความเก่าของอาคาร และเมื่อจะดำเนินการจริงจะหารือกับผู้อยู่อาศัยในพื้นที่อีกครั้ง ที่คิตาซาโตะและฮาบาชิตะก็จะหารือเพื่อจัดทำแผนปรับโครงสร้างเช่นกัน มีการตรวจเส้นทางไปโรงเรียนร่วมกันและดำเนินมาตรการ และเมื่อนำรถรับส่งนักเรียนมาใช้จะพยายามสร้างระบบที่ปลอดภัยและมั่นคง",
+    "n": {
+     "n1": "ร่างหน้า 17 ระบุว่าเมื่อจะดำเนินการปรับโครงสร้างโรงเรียนระยะที่ 2 ที่ชิโนโอกะจริงจัง จะหารือกับผู้อยู่อาศัยในพื้นที่อีกครั้ง",
+     "n2": "ร่างหน้า 17 ระบุว่าหลังระยะที่ 1 ในเดือนเมษายน 2027 ที่ปรับโรงเรียนประถม 5 แห่งและมัธยมต้น 3 แห่งให้เหลือ 2 แห่งเท่ากัน จะพิจารณาระยะที่ 2 โดยดูจำนวนเด็กที่ลดลงและความเก่าของอาคาร"
+    },
+    "ask": [
+     "ตอนนี้เส้นทางและเวลาไปโรงเรียนเป็นอย่างไร หลังปรับโครงสร้างจะเปลี่ยนไปอย่างไร",
+     "หากพื้นที่จะหารือเรื่องการปรับโครงสร้างระยะที่ 2 ช่วงเวลาและรูปแบบแบบใดที่คุณเข้าร่วมได้สะดวก"
+    ]
+   },
+   "s4": {
+    "l": "เป้าหมายพื้นฐานที่ 1 มาตรการที่ 4–5 การศึกษาประถม–มัธยมต้นแบบต่อเนื่อง ความร่วมมือระหว่างโรงเรียนกับชุมชน เวลาหลังเลิกเรียน การถ่ายโอนกิจกรรมชมรมให้ชุมชน",
+    "d": "ระบุว่าเมื่อสร้างโรงเรียนใหม่เนื่องจากการปรับโครงสร้าง จะพิจารณานำการศึกษาประถม–มัธยมต้นแบบต่อเนื่องมาใช้ด้วย จะเสริมความเชื่อมโยงของการเรียนรู้ตั้งแต่วัยเด็กเล็กถึงมัธยมปลาย ส่งผู้ประสานงานที่เชื่อมโรงเรียนกับชุมชน และสร้างสถานที่ที่เด็กใช้เวลาหลังเลิกเรียนได้อย่างปลอดภัย และยังกล่าวถึงการสร้างระบบรองรับให้ชุมชนช่วยสนับสนุนกิจกรรมชมรมของโรงเรียนมัธยมต้น และการหาผู้ฝึกสอน",
+    "n": {
+     "n1": "ร่างหน้า 19 ระบุว่าเมื่อสร้างอาคารใหม่เนื่องจากการปรับโครงสร้างโรงเรียน จะพิจารณาอย่างเป็นรูปธรรมรวมถึงการนำการศึกษาประถม–มัธยมต้นแบบต่อเนื่องมาใช้",
+     "n2": "ร่างหน้า 21 ระบุว่าโดยมองช่วงการปฏิรูประดับชาติจนถึงปีงบประมาณ 2031 จะสร้างระบบรองรับในชุมชนเพื่อสนับสนุนกิจกรรมชมรมของโรงเรียนมัธยมต้น และหาผู้ฝึกสอน"
+    },
+    "ask": [
+     "ตอนนี้ลูกของคุณใช้เวลาหลังเลิกเรียนที่ไหน คุณรู้สึกว่าอยู่ได้สบายไหม",
+     "หากกิจกรรมชมรมของโรงเรียนมัธยมต้นดำเนินการโดยชุมชน ชีวิตของลูกและครอบครัวจะเปลี่ยนไปอย่างไร"
+    ]
+   },
+   "g2": {
+    "l": "เป้าหมายพื้นฐานที่ 2 การตอบสนองความต้องการทางการศึกษาที่หลากหลาย (การไม่มาโรงเรียน การศึกษาสำหรับผู้มีความต้องการพิเศษ เด็กที่มีรากเหง้าจากต่างประเทศ การสนับสนุนการเข้าเรียนและการศึกษาต่อ)",
+    "d": "การศึกษาที่เหมาะกับสถานการณ์ของเด็กแต่ละคนเป็นเป้าหมายพื้นฐานข้อที่สอง รวมถึงการสนับสนุนเด็กที่ไม่ไปโรงเรียน การศึกษาสำหรับผู้มีความต้องการพิเศษ การศึกษาสำหรับเด็กที่ต้องเรียนภาษาญี่ปุ่นเพิ่ม และเงินช่วยเหลือค่าใช้จ่ายการเรียนสำหรับครอบครัวที่มีปัญหาทางการเงิน",
+    "n": {
+     "n1": "ร่างหน้า 26 ระบุว่าจำนวนนักเรียนที่ต้องได้รับการสอนภาษาญี่ปุ่นมีแนวโน้มอยู่ในระดับสูงต่อไป แม้นักเรียนทั้งเมืองจะลดลง",
+     "n2": "ร่างหน้า 24 แสดงว่าในการสำรวจ ผู้ที่เห็นว่าการศึกษาสำหรับผู้มีความต้องการพิเศษ “สำคัญ” มีสัดส่วนประมาณเจ็ดในสิบ และความพึงพอใจประมาณสามในสิบ"
+    },
+    "ask": [
+     "เมื่อมีปัญหาเรื่องโรงเรียนหรือเด็ก คุณปรึกษาใครและที่ไหน",
+     "สำหรับเด็กและผู้ปกครองที่ยังไม่ถนัดภาษาญี่ปุ่น สถานการณ์ใดที่โรงเรียนเป็นเรื่องยาก"
+    ]
+   },
+   "g3": {
+    "l": "เป้าหมายพื้นฐานที่ 3 มาตรการที่ 10–12 การศึกษาดิจิทัล (DX/ICT) การปฏิรูปวิธีทำงานของครู อาคารเรียน",
+    "d": "ระบุว่าจะใช้แท็บเล็ตคนละ 1 เครื่องในชั้นเรียน พร้อมให้ความสำคัญกับประสบการณ์ เช่น การเขียนด้วยมือ การสนทนา และการทดลอง จะบริหารปริมาณงานของครูและลดความยุ่งด้วย อาคารเรียนประมาณ 80% มีอายุ 30 ปีขึ้นไป และระบุว่าต้องมีการปรับปรุงตามแผนและทำให้ปริมาณอาคารทั้งหมดเหมาะสมกับจำนวนนักเรียน",
+    "n": {
+     "n1": "ร่างหน้า 33 ระบุว่าอาคารเรียนประมาณ 80% มีอายุ 30 ปีขึ้นไป และต่อไปจะต้องมีงานปรับปรุงขนาดใหญ่เป็นต้น",
+     "n2": "ร่างหน้า 33 แสดงว่าผู้ปกครองที่เห็นว่าความปลอดภัยของอาคารเรียน “สำคัญ” มีมากกว่าเก้าในสิบ และความพึงพอใจประมาณหกในสิบ"
+    },
+    "ask": [
+     "ในอาคารเรียน มีตรงไหนที่คุณรู้สึกว่าเก่าหรือใช้ยาก หรือที่ซ่อมแล้วรู้สึกดีขึ้นไหม",
+     "เมื่อเห็นลูกใช้แท็บเล็ต คุณคิดว่ามีข้อดีหรือข้อกังวลอะไร"
+    ]
+   },
+   "s13": {
+    "l": "เป้าหมายพื้นฐานที่ 3 มาตรการที่ 13 การสร้างสภาพแวดล้อมที่ปลอดภัยร่วมกับชุมชน (เส้นทางไปโรงเรียน รถรับส่งนักเรียน การดูแลเฝ้าระวัง)",
+    "d": "ความปลอดภัยระหว่างเดินทางไปและกลับจากโรงเรียนจะรักษาไว้ด้วยการตรวจสอบร่วมกัน ป้าย และเครื่องหมายสีบนถนน รถรับส่งนักเรียนสำหรับเด็กที่ต้องเดินทางไกลขึ้นหลังการปรับโครงสร้างจะให้ความปลอดภัยเป็นอันดับแรก และระบุว่าจำนวนอาสาสมัครลาดตระเวนที่ลดลงเป็นปัญหา",
+    "n": {
+     "n1": "ร่างหน้า 34 ระบุว่ารถรับส่งนักเรียนสำหรับเด็กที่ต้องเดินทางไกลขึ้นเพราะการปรับโครงสร้างให้ความปลอดภัยเป็นอันดับแรก และต้องดำเนินมาตรการความปลอดภัยขณะขึ้นลงรถ",
+     "n2": "ร่างหน้า 34 ระบุว่าอาสาสมัครลาดตระเวนเส้นทางไปโรงเรียนมีแนวโน้มลดลง และการหาคนเป็นปัญหา"
+    },
+    "ask": [
+     "หากต้องนั่งรถรับส่งนักเรียน จุดขึ้นรถและเวลาแบบใดที่คุณใช้ได้สะดวก",
+     "บนเส้นทางไปโรงเรียนของลูก มีจุดไหนที่อยากให้ระวัง หรือจุดไหนที่เดินได้อย่างสบายใจ"
+    ]
+   },
+   "g4": {
+    "l": "เป้าหมายพื้นฐานที่ 4 การบ่มเพาะจิตใจที่งดงาม (ศีลธรรมและทักษะทางสังคม กิจกรรมลงมือทำและการแลกเปลี่ยน การอ่าน การพัฒนาเยาวชน)",
+    "d": "ระบุการเรียนรู้เรื่องชีวิต เพศ และสิทธิมนุษยชน การพบและรับมือการรังแกตั้งแต่เนิ่น ๆ ประสบการณ์ธรรมชาติและการแลกเปลี่ยนการเรียนรู้กับเมืองยากุโมะในฮอกไกโด การสร้างโอกาสให้ใกล้ชิดหนังสือ และกิจกรรมที่ร่วมกับชุมชน เช่น การรณรงค์ทักทาย นอกจากนี้ยังแสดงว่านักเรียนที่ตอบว่า “แทบไม่อ่านหนังสือ” ในวันหยุดเป็นต้นมีประมาณสามในสิบ และนักเรียนที่คิดว่าตนเอง “มีข้อดี” มีประมาณแปดในสิบ",
+    "n": {
+     "n1": "ร่างหน้า 35 ระบุว่าจากระบบที่ติดตามสถานการณ์ของเด็กอย่างละเอียด จำนวนเหตุการณ์รังแกที่รับรู้เพิ่มขึ้น และต่อไปยังต้องพบและรับมือตั้งแต่เนิ่น ๆ",
+     "n2": "ร่างหน้า 38 แสดงว่านักเรียนที่ตอบว่า “แทบไม่อ่านหนังสือ” หลังเลิกเรียนหรือในวันหยุดมีประมาณสามในสิบ"
+    },
+    "ask": [
+     "เมื่อลูกหรือตัวคุณเองมีปัญหาที่โรงเรียน มีใครที่คุยด้วยได้บ้าง",
+     "โอกาสที่ปกติคุณหยิบหนังสือขึ้นมา มาจากที่ไหน เช่น โรงเรียน ห้องสมุด หรือที่บ้าน"
+    ]
+   },
+   "g5": {
+    "l": "เป้าหมายพื้นฐานที่ 5 การเรียนรู้ตลอดชีวิต วัฒนธรรมและศิลปะ ห้องสมุด",
+    "d": "ระบุว่าจะผสมผสานหลักสูตรที่เข้าร่วมง่าย เช่น ช่วงกลางคืน วันหยุด ช่วงเวลาสั้น มีบริการดูแลเด็ก และออนไลน์ จะจัดการแสดงและนิทรรศการ โอกาสสัมผัสวัฒนธรรมและแสดงผลงานของเด็กและเยาวชน และปรับปรุงอาคารตามแผน ส่วนห้องสมุด ระบุว่าจะติดตั้งอุปกรณ์ ICT ในห้องสมุดของศูนย์ชุมชนให้ยืมและคืนเองได้ และได้กำหนดให้เปิดโดยไม่มีเจ้าหน้าที่ตั้งแต่ 5 โมงเย็นถึง 8 โมงเย็น",
+    "n": {
+     "n1": "ร่างหน้า 45 แสดงว่าเพื่อลดค่าใช้จ่ายของห้องสมุด ได้กำหนดให้ห้องสมุดของศูนย์ชุมชนเปิดโดยไม่มีเจ้าหน้าที่ตั้งแต่ 5 โมงเย็นถึง 8 โมงเย็น ตั้งแต่เดือนเมษายน 2026",
+     "n2": "ร่างหน้า 41 ระบุว่าวัยทำงานและครอบครัวที่เลี้ยงเด็กมีเวลาและสถานที่เรียนรู้จำกัด จึงเข้าร่วมหลักสูตรต่าง ๆ ได้ยาก"
+    },
+    "ask": [
+     "คุณใช้ห้องสมุดหรือห้องสมุดของศูนย์ชุมชนเมื่อไรและในโอกาสแบบไหน",
+     "หากจะเข้าร่วมหลักสูตรหรือกลุ่มกิจกรรม เวลา สถานที่ และเนื้อหาแบบใดที่เหมาะ"
+    ]
+   },
+   "g6": {
+    "l": "เป้าหมายพื้นฐานที่ 6 กีฬา สมรรถภาพทางกาย การศึกษาด้านอาหาร",
+    "d": "ระบุว่าจะจัดชั้นเรียนและการแข่งขันที่เข้าร่วมได้ตามอายุและสภาพร่างกาย ตั้งแต่เด็กจนถึงผู้สูงอายุ และหาวิธีให้วัยทำงานและครอบครัวที่เลี้ยงเด็กซึ่งมีเวลาน้อยขยับร่างกายได้ง่ายขึ้น จะเสริมสมรรถภาพทางกายของเด็กผ่านวิชาพลศึกษาเป็นต้น ส่วนอาหารกลางวัน ระบุเรื่องการศึกษาด้านอาหาร การรับมือภูมิแพ้อาหาร และการเพิ่มเกษตรกรที่ส่งผลผลิตท้องถิ่น",
+    "n": {
+     "n1": "ร่างหน้า 50 แสดงว่าบุคลากรทางการศึกษาที่รู้สึกว่าสุขภาพและสมรรถภาพทางกายของนักเรียนลดลงเมื่อเทียบกับ 5 ปีก่อน มีประมาณสี่ครึ่งในสิบ",
+     "n2": "ร่างหน้า 51 ระบุว่าการปรับปรุงสัดส่วนอาหารกลางวันที่เหลือ ต้องอาศัยการศึกษาด้านอาหารและการปรับเมนูให้กินง่าย"
+    },
+    "ask": [
+     "ตอนนี้คุณหรือคนในครอบครัวออกกำลังกายที่ไหน รู้สึกว่าใช้สะดวกไหม",
+     "ลูกของคุณพูดเรื่องอาหารกลางวันที่โรงเรียนอย่างไรเมื่ออยู่บ้าน"
+    ]
+   },
+   "g7": {
+    "l": "เป้าหมายพื้นฐานที่ 7 การสืบทอดประวัติศาสตร์และวัฒนธรรมท้องถิ่น (มรดกวัฒนธรรม แหล่งประวัติศาสตร์ภูเขาโคมากิ)",
+    "d": "ระบุว่าจะส่งเสริมการขึ้นทะเบียนและสำรวจมรดกวัฒนธรรม การบันทึกและเผยแพร่ข้อมูลศิลปะการแสดงดั้งเดิม ที่โอคุสะ พื้นที่ที่มาเมะนาชิ (ลูกแพร์ป่า) ขึ้นเองตามธรรมชาติขาดคนทำงานต่อเนื่อง เช่น ตัดหญ้า จึงจะเพิ่มคนที่เข้ามาร่วมงานอนุรักษ์ใหม่ และยังกล่าวถึงการใช้ประโยชน์หอค้นพบประวัติศาสตร์โคมากิ การปรับปรุงทางโอเตะมิจิของภูเขาโคมากิ และการดูแลต้นไม้เก่า",
+    "n": {
+     "n1": "ร่างหน้า 54 ระบุว่าพื้นที่ที่มาเมะนาชิขึ้นเองตามธรรมชาติที่โอคุสะขาดคนทำงานต่อเนื่อง เช่น กำจัดวัชพืชและตัดหญ้า",
+     "n2": "ร่างหน้า 52 ระบุว่าวัฒนธรรมและศิลปะดั้งเดิมที่เหลืออยู่ในเมืองบางอย่างรักษาและดูแลต่อไปไม่ได้ และการสืบทอดเป็นความท้าทาย"
+    },
+    "ask": [
+     "คุณมีความเกี่ยวข้องอย่างไรกับงานเทศกาลและประเพณีเก่าแก่ของท้องถิ่น",
+     "เมื่อไปเยี่ยมชมมาเมะนาชิที่โอคุสะหรือภูเขาโคมากิ มีอะไรที่ประทับใจ"
+    ]
+   },
+   "plan": {
+    "l": "ส่วนที่ 2 บทที่ 3 ระบบการขับเคลื่อนแผน (การตรวจสอบและประเมินผล รายการตัวชี้วัด) ภาคผนวก",
+    "d": "ระบุว่าทุกปีงบประมาณ หน่วยงานที่รับผิดชอบจะประเมินตนเองสำหรับงานที่กำหนดเป็นมาตรการสำคัญ คณะกรรมการภายนอกตรวจสอบ และรายงานผลต่อสภาแล้วเปิดเผย งานอื่นหน่วยงานที่รับผิดชอบก็ประเมินตนเองเช่นกัน ในรายการตัวชี้วัดแสดงค่าของปีงบประมาณ 2025 ของแต่ละมาตรการและทิศทางที่ต้องการด้วยลูกศร ภาคผนวกมีสถานการณ์การดำเนินงานที่ผ่านมาและคำอธิบายศัพท์",
+    "n": {
+     "n1": "ร่างหน้า 59 ระบุว่าการตรวจสอบและประเมินผลประจำปีงบประมาณทำกับงานที่กำหนดเป็นมาตรการสำคัญ และรายงานผลต่อสภาแล้วเปิดเผย",
+     "n2": "ร่างหน้า 60 กำหนดตัวชี้วัดผลของมาตรการที่ 3 (การสร้างโรงเรียนใหม่) ว่า “จำนวนแผนปรับโครงสร้างโรงเรียนรายพื้นที่ที่จัดทำแล้ว”"
+    },
+    "ask": [
+     "คุณจะดูอะไรเพื่อตรวจว่าแผนนี้ดำเนินไปได้ดีหรือไม่",
+     "ผลการดำเนินงานของเมืองควรแจ้งให้ทราบด้วยวิธีใดจึงจะรับได้ง่าย"
+    ]
+   }
+  }
+ }
+}

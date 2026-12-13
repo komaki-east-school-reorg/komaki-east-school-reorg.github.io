@@ -3,6 +3,20 @@
   "updates": [
     {
       "date": "2026-12-13",
+      "type": "feature",
+      "ja": "パブコメジェネレータに、AI が足りない点を質問して下書きする機能を追加",
+      "en": "Public Comment Generator: AI can ask what is missing and draft from your answers",
+      "link": "pubcom.html"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "content",
+      "ja": "パブコメジェネレータに、教育大綱・教育振興基本計画（案）の要点と問いを追加",
+      "en": "Public Comment Generator: key points and questions for the draft education plan",
+      "link": "pubcom.html"
+    },
+    {
+      "date": "2026-12-13",
       "type": "content",
       "ja": "パブコメジェネレータに、東部振興構想（案）の要点と考える問いを追加",
       "en": "Public Comment Generator: key points and questions for the Eastern Area Promotion Plan draft",
