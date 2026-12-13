@@ -111,16 +111,6 @@
     ]
   },
   "pending": [
-    "pt",
-    "vi",
-    "tl",
-    "es",
-    "zh",
-    "id",
-    "ko",
-    "ne",
-    "tr",
-    "my",
     "ur",
     "th"
   ],
@@ -525,7 +515,21 @@
               "where": "p.53"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Dá para ligar casas e quartos vazios a quem quer morar aqui?",
+              "v": "O indicador de referência do rascunho conta o número de consultas sobre moradia. Quantas casas foram de fato aproveitadas não entra nos indicadores. Escrever para que você quer usá-las (moradia para famílias com filhos ou um lugar de convivência da comunidade) e onde deixa claro o que você quer que a prefeitura converse com a província."
+            },
+            {
+              "h": "Dá para continuar morando na região leste depois de parar de dirigir?",
+              "v": "O rascunho também cita serviços de transporte de ida e volta e apoio ao deslocamento pela ajuda mútua entre os moradores. Se os próprios moradores forem dirigir ou atender as reservas, o ponto a verificar é como a prefeitura vai apoiar custos como veículos e seguro. Mais ônibus ou transporte dentro do distrito? Escrever também o destino e o horário torna o comentário concreto."
+            },
+            {
+              "h": "Os jovens podem decidir por conta própria as coisas da região leste?",
+              "v": "Existe um indicador que conta projetos, mas o rascunho não diz o que os jovens podem decidir (orçamento, local, tema). O indicador conta a participação de jovens até a idade universitária, então você também pode dizer se quer um sistema em que alunos da escola secundária e do ensino médio possam fazer propostas por conta própria. Se você é jovem, escrever uma única coisa que gostaria de tentar na região leste já basta."
+            }
+          ]
         },
         "edu": {
           "facts": [
@@ -550,7 +554,21 @@
               "where": "p.37"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "O que fazer com os terrenos das escolas fechadas?",
+              "v": "O rascunho não diz o terreno de qual escola será decidido, até quando e com quem. Se você quer que um prédio seja mantido, indicar um uso e quem o usaria dá à prefeitura algo para considerar. Se prefere que seja demolido e vire uma praça ou algo parecido, também pode dar os seus motivos da mesma forma."
+            },
+            {
+              "h": "Dá para criar na região leste um lugar para crianças que têm dificuldade de ir à escola?",
+              "v": "O mesmo tema da região leste aparece dividido nos rascunhos de 2 planos. Você pode perguntar como os “lugares de aprendizado fora da escola” se ligam ao centro planejado para um prédio escolar que ficará vazio. Escrever a distância que dá para percorrer, o horário de funcionamento e os adultos que você gostaria que estivessem lá torna concreto o que você deseja."
+            },
+            {
+              "h": "Mesmo com a mudança das escolas, a comunidade e a escola podem continuar ligadas?",
+              "v": "O rascunho diz que vai promover o intercâmbio, mas não diz quem vai continuá-lo, nem como, nas 4 novas escolas. Citar, entre os eventos e as atividades de cuidado com as crianças mantidos nas escolas atuais, quais você quer manter e quais podem mudar leva à conversa sobre a passagem para a nova etapa."
+            }
+          ]
         },
         "kids": {
           "facts": [
@@ -571,7 +589,17 @@
               "where": "Cap. VII Indicadores, 1. KPI"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "No dia em que a criança está com febre, dá para deixá-la em algum lugar na região leste?",
+              "v": "O rascunho diz “tornar mais fácil de usar”, e o rascunho do Plano de Promoção do Desenvolvimento Comunitário diz “estudar e promover a criação de um ponto na região leste”: os dois falam de formas diferentes. Você pode escolher e escrever o que é mais importante entre o local, o número de vagas, o horário de funcionamento e o prazo. Também pode pedir que as instalações da cidade vizinha fiquem mais fáceis de usar."
+            },
+            {
+              "h": "Por que os jovens saem da região leste?",
+              "v": "Na pesquisa da prefeitura, os motivos mais citados foram o deslocamento para o trabalho ou a escola e o transporte público. O ponto a verificar é como o apoio à criação dos filhos no rascunho se liga às medidas para facilitar o deslocamento até o trabalho. Seja você alguém que continuou na região leste ou que saiu, escrever o que pesou na decisão mostra motivos que os números sozinhos não mostram."
+            }
+          ]
         }
       }
     },
@@ -645,7 +673,21 @@
               "where": "p.53"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Có thể nối nhà trống, phòng trống với người muốn đến ở không?",
+              "v": "Chỉ số tham khảo của dự thảo đếm số lượt tư vấn về nhà ở. Có bao nhiêu căn đã được tận dụng thì không nằm trong chỉ số. Nếu bạn viết muốn dùng vào việc gì (nhà cho gia đình có con hay nơi sinh hoạt của cộng đồng) và ở đâu, bạn sẽ nói rõ được mình muốn thành phố bàn gì với tỉnh."
+            },
+            {
+              "h": "Khi không còn lái xe nữa, có thể tiếp tục sống ở khu vực phía đông không?",
+              "v": "Dự thảo cũng nêu các dịch vụ đưa đón và hỗ trợ đi lại nhờ cư dân giúp nhau. Nếu chính cư dân lái xe hoặc nhận đặt xe, điểm cần xem là thành phố sẽ hỗ trợ các chi phí như xe và bảo hiểm thế nào. Tăng chuyến xe buýt, hay đưa đón trong khu? Nếu viết cả nơi đến và khung giờ thì ý kiến sẽ cụ thể hơn."
+            },
+            {
+              "h": "Người trẻ có thể tự quyết định về khu vực phía đông không?",
+              "v": "Có chỉ số đếm số dự án, nhưng dự thảo không ghi người trẻ được quyết định những gì (ngân sách, địa điểm, chủ đề). Chỉ số đếm sự tham gia của người trẻ đến độ tuổi đại học, nên bạn cũng có thể viết có muốn một cơ chế để học sinh THCS và THPT tự đề xuất hay không. Nếu bạn là người trẻ, chỉ cần viết một điều bạn muốn thử ở khu vực phía đông cũng đủ để truyền đạt."
+            }
+          ]
         },
         "edu": {
           "facts": [
@@ -670,7 +712,21 @@
               "where": "p.37"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Khu đất của các trường đã đóng cửa sẽ dùng vào việc gì?",
+              "v": "Dự thảo không ghi khu đất của trường nào, sẽ quyết định trước khi nào và cùng với ai. Nếu bạn muốn giữ lại tòa nhà, nêu cách dùng và người sẽ dùng sẽ cho thành phố tư liệu để xem xét. Nếu bạn muốn phá đi để làm quảng trường hay không gian mở, bạn cũng có thể kèm lý do theo cách tương tự."
+            },
+            {
+              "h": "Có thể lập ở khu vực phía đông một nơi cho trẻ khó đến trường không?",
+              "v": "Cùng một vấn đề của khu vực phía đông được viết rải ra trong dự thảo của 2 kế hoạch. Bạn có thể hỏi “nơi học ngoài trường học” liên hệ thế nào với trung tâm dự định đặt trong tòa nhà trường sắp bỏ trống. Nếu viết phạm vi có thể đi đến, giờ mở cửa, và những người lớn bạn muốn có mặt ở đó thì điều bạn mong muốn sẽ cụ thể hơn."
+            },
+            {
+              "h": "Dù trường thay đổi, địa phương và trường học có tiếp tục gắn bó không?",
+              "v": "Dự thảo nói sẽ thúc đẩy giao lưu, nhưng không ghi ai sẽ tiếp tục và tiếp tục thế nào ở 4 trường mới. Nếu bạn nêu tên những sự kiện và hoạt động trông nom trẻ đã được duy trì ở các trường hiện nay mà bạn muốn giữ lại, và những điều có thể thay đổi, sẽ dẫn đến câu chuyện bàn giao."
+            }
+          ]
         },
         "kids": {
           "facts": [
@@ -691,7 +747,17 @@
               "where": "Chương VII Chỉ số, 1. KPI"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Hôm trẻ bị sốt, có nơi nào ở khu vực phía đông để gửi không?",
+              "v": "Dự thảo viết “làm cho dễ sử dụng hơn”, còn dự thảo Kế hoạch Thúc đẩy Xây dựng Cộng đồng viết “xem xét, thúc đẩy việc đặt một điểm ở khu vực phía đông”, cách viết khác nhau. Bạn có thể chọn viết điều quan trọng nhất trong địa điểm, sức chứa, giờ mở cửa và thời hạn. Bạn cũng có thể đề nghị làm cho cơ sở của thành phố bên cạnh dễ dùng hơn."
+            },
+            {
+              "h": "Vì sao người trẻ rời khỏi khu vực phía đông?",
+              "v": "Trong khảo sát của thành phố, các lý do đứng đầu là đi làm, đi học và giao thông công cộng. Điểm cần xem là việc hỗ trợ nuôi con trong dự thảo gắn với các biện pháp giúp đi làm thuận tiện như thế nào. Dù bạn tiếp tục sống ở khu vực phía đông hay đã rời đi, viết ra điều quyết định sẽ truyền đạt được những lý do mà riêng các con số không cho thấy."
+            }
+          ]
         }
       }
     },
@@ -765,7 +831,21 @@
               "where": "p.53"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Maiuugnay ba ang mga bakanteng bahay at kuwarto sa mga taong gustong tumira rito?",
+              "v": "Ang binibilang ng reference indicator ng draft ay ang bilang ng mga konsultasyon tungkol sa tirahan. Hindi kasama sa mga indicator kung ilang bahay ang nagamit. Kung isusulat mo kung para saan mo gustong gamitin ang mga ito (tirahan ng mga pamilyang may anak o lugar ng komunidad) at saan, malinaw na maipapahayag kung ano ang gusto mong pag-usapan ng lungsod at ng prepektura."
+            },
+            {
+              "h": "Makakapanatili bang nakatira sa silangang lugar kahit hindi na nagmamaneho?",
+              "v": "Binabanggit din ng draft ang mga serbisyong sundo-hatid at ang suporta sa paglalakbay sa pamamagitan ng pagtutulungan ng mga residente. Kung ang mga residente mismo ang magmamaneho o tatanggap ng reserbasyon, dapat suriin kung paano susuportahan ng lungsod ang mga gastos tulad ng sasakyan at insurance. Mas maraming bus ba, o sundo-hatid sa loob ng distrito? Magiging konkreto ang komento kung isusulat din ang pupuntahan at oras ng araw."
+            },
+            {
+              "h": "Makapagpapasya ba ang mga kabataan tungkol sa silangang lugar nang sila mismo?",
+              "v": "May indicator na bumibilang ng mga proyekto, ngunit hindi sinasabi ng draft kung ano ang maipapasya ng mga kabataan (badyet, lugar, tema). Ang binibilang ng indicator ay ang paglahok ng mga kabataan hanggang sa edad ng unibersidad, kaya maaari mo ring sabihin kung gusto mo ng sistema kung saan makakapagpanukala nang kusa ang mga mag-aaral ng junior high at high school. Kung bata ka mismo, sapat nang magsulat ng isang bagay na gusto mong subukan sa silangang lugar."
+            }
+          ]
         },
         "edu": {
           "facts": [
@@ -790,7 +870,21 @@
               "where": "p.37"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Ano ang gagamitin sa mga lupa ng mga saradong paaralan?",
+              "v": "Hindi sinasabi ng draft kung aling lupa ng paaralan ang pagpapasyahan, hanggang kailan, at kasama sino. Kung gusto mong panatilihin ang isang gusali, ang pagbanggit ng gamit at ng gagamit nito ay nagbibigay sa lungsod ng mapag-iisipan. Kung mas gusto mong gibain ito at gawing bukas na espasyo, maaari ka ring magdagdag ng mga dahilan sa gayon ding paraan."
+            },
+            {
+              "h": "Makakagawa ba ng lugar sa silangang lugar para sa mga batang nahihirapang pumasok sa paaralan?",
+              "v": "Ang parehong isyu ng silangang lugar ay nakasulat nang hiwalay sa mga draft ng 2 plano. Maaari mong itanong kung paano nauugnay ang “mga lugar ng pag-aaral sa labas ng paaralan” sa sentrong pinaplanong ilagay sa gusali ng paaralang mababakante. Kung isusulat mo ang layong mapupuntahan, ang oras ng pagbubukas at ang mga nakatatandang gusto mong naroon, magiging mas konkreto ang gusto mo."
+            },
+            {
+              "h": "Kahit magbago ang mga paaralan, mananatili bang magkaugnay ang komunidad at paaralan?",
+              "v": "Sinasabi ng draft na itataguyod ang palitan, ngunit hindi nito sinasabi kung sino at paano ito ipagpapatuloy sa 4 na bagong paaralan. Kung babanggitin mo, sa mga kaganapan at pagbabantay sa mga bata na ipinagpatuloy sa mga kasalukuyang paaralan, kung alin ang gusto mong manatili at alin ang puwedeng magbago, makakatulong ito sa usapan ng paglilipat."
+            }
+          ]
         },
         "kids": {
           "facts": [
@@ -811,7 +905,17 @@
               "where": "Kabanata VII Mga indikasyon, 1. KPI"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Sa araw na nilagnat ang bata, may mapag-iiwanan ba sa silangang lugar?",
+              "v": "Sinasabi ng draft na “gagawing mas madaling gamitin,” at ng draft ng Community Development Promotion Plan na “pag-aaralan at itataguyod ang paglalagay ng sentro sa silangang lugar,” kaya magkaiba ang pagkakasulat. Maaari mong piliin at isulat ang pinakamahalaga sa lugar, kapasidad, oras ng pagbubukas at deadline. Maaari ka ring humiling na gawing mas madaling gamitin ang pasilidad ng kalapit na lungsod."
+            },
+            {
+              "h": "Bakit umaalis ang mga kabataan sa silangang lugar?",
+              "v": "Sa survey ng lungsod, ang mga nangunguna ay ang pagpasok sa trabaho o paaralan at ang pampublikong transportasyon. Dapat suriin kung paano nauugnay ang suporta sa pagpapalaki ng anak sa draft at ang mga hakbang para mas madaling makapasok sa trabaho. Nanatili ka man sa silangang lugar o umalis, ang pagsulat ng nagpasya sa iyo ay nagpapahayag ng mga dahilang hindi nakikita sa mga numero lamang."
+            }
+          ]
         }
       }
     },
@@ -885,7 +989,21 @@
               "where": "p.53"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "¿Se pueden conectar las casas y los cuartos vacíos con las personas que quieren vivir aquí?",
+              "v": "El indicador de referencia del borrador cuenta el número de consultas sobre vivienda. Cuántas viviendas se aprovecharon no figura entre los indicadores. Si usted escribe para qué quiere usarlas (vivienda para familias con niños o un lugar de encuentro de la comunidad) y dónde, queda claro qué quiere que la ciudad converse con la prefectura."
+            },
+            {
+              "h": "¿Se puede seguir viviendo en la zona este después de dejar de manejar?",
+              "v": "El borrador también menciona servicios de traslado y apoyo a la movilidad mediante la ayuda mutua entre los residentes. Si los propios residentes van a manejar o a recibir las reservas, un punto por verificar es cómo apoyará la ciudad costos como los del vehículo y el seguro. ¿Más buses, o traslados dentro del distrito? Si escribe también el destino y el horario, el comentario se vuelve concreto."
+            },
+            {
+              "h": "¿Pueden los jóvenes decidir por sí mismos sobre la zona este?",
+              "v": "Hay un indicador que cuenta proyectos, pero el borrador no dice qué pueden decidir los jóvenes (presupuesto, lugar, tema). El indicador cuenta la participación de jóvenes hasta la edad universitaria, así que usted también puede decir si quiere un sistema en el que los estudiantes de secundaria y bachillerato puedan hacer propuestas por su cuenta. Si usted es joven, basta con escribir una cosa que le gustaría probar en la zona este."
+            }
+          ]
         },
         "edu": {
           "facts": [
@@ -910,7 +1028,21 @@
               "where": "p.37"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "¿Para qué se usarán los terrenos de las escuelas cerradas?",
+              "v": "El borrador no dice el terreno de qué escuela se decidirá, para cuándo ni con quién. Si usted quiere que se conserve un edificio, nombrar un uso y quiénes lo usarían le da a la ciudad algo que considerar. Si prefiere que se derribe y se convierta en un espacio abierto, también puede añadir sus razones de la misma manera."
+            },
+            {
+              "h": "¿Se puede crear en la zona este un lugar para los niños a quienes les cuesta ir a la escuela?",
+              "v": "El mismo tema de la zona este aparece dividido entre los borradores de 2 planes. Usted puede preguntar cómo se conectan los “lugares de aprendizaje fuera de la escuela” con el centro planeado en un edificio escolar que quedará vacío. Si escribe a qué distancia se puede llegar, el horario de atención y los adultos que le gustaría que estuvieran allí, lo que desea se vuelve más concreto."
+            },
+            {
+              "h": "Aunque cambien las escuelas, ¿pueden seguir unidos el barrio y la escuela?",
+              "v": "El borrador dice que se promoverá el intercambio, pero no dice quién lo continuará ni cómo en las 4 nuevas escuelas. Si usted nombra, entre los eventos y las actividades de cuidado de los niños que se han mantenido en las escuelas actuales, cuáles quiere conservar y cuáles pueden cambiar, eso lleva a la conversación sobre cómo traspasarlos."
+            }
+          ]
         },
         "kids": {
           "facts": [
@@ -931,7 +1063,17 @@
               "where": "Cap. VII Indicadores, 1. KPI"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "¿Se puede dejar al niño en la zona este el día que tiene fiebre?",
+              "v": "El borrador dice “hacerlo más fácil de usar”, y el borrador del Plan de Promoción del Desarrollo Comunitario dice “estudiar y promover un punto en la zona este”: lo escriben de formas distintas. Usted puede elegir y escribir lo más importante entre el lugar, el cupo, el horario de atención y el plazo. También puede pedir que sea más fácil usar las instalaciones de la ciudad vecina."
+            },
+            {
+              "h": "¿Por qué los jóvenes se van de la zona este?",
+              "v": "En la encuesta de la ciudad, los motivos principales fueron el traslado al trabajo o a la escuela y el transporte público. Un punto por verificar es cómo se conectan el apoyo a la crianza del borrador y las medidas para facilitar el traslado al trabajo. Tanto si usted siguió viviendo en la zona este como si se fue, escribir qué fue lo decisivo muestra razones que las cifras solas no muestran."
+            }
+          ]
         }
       }
     },
@@ -1005,7 +1147,21 @@
               "where": "p.53"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "能否把空房子和空房间与想住的人联系起来",
+              "v": "草案的参考指标统计的是住房咨询的件数，并不包括有多少套房子得到了利用。是想把它们用作育儿家庭的住所，还是地区的活动场所？写明用途和地点，就能传达希望市与县商量什么。"
+            },
+            {
+              "h": "不再开车之后，还能继续在东部生活吗",
+              "v": "草案也提到了接送服务以及居民互助的出行支援。如果由居民来开车、负责受理，需要确认的是市将如何承担车辆和保险的费用。是增加公交班次，还是地区内的接送？写明目的地和时间段，会更具体。"
+            },
+            {
+              "h": "年轻人能否自己决定东部的事",
+              "v": "草案有统计项目数量的指标，但没有写年轻人能决定什么（预算、地点、主题）。指标统计的是大学生以下年轻人的参与，所以也可以写写是否希望有让初中生、高中生自己提议的机制。如果您自己就是年轻人，只写一件想在东部尝试的事，也能传达出来。"
+            }
+          ]
         },
         "edu": {
           "facts": [
@@ -1030,7 +1186,21 @@
               "where": "p.37"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "关闭学校的旧址，用来做什么",
+              "v": "草案没有写哪所学校的旧址、到何时为止、与谁商量决定。如果希望保留校舍，写明用途和使用者，就能成为研究的材料。如果希望拆掉校舍改成广场等，也可以同样附上理由。"
+            },
+            {
+              "h": "能否在东部为难以去学校的孩子建一个容身之处",
+              "v": "东部的同一件事，分写在2项计划的草案里。可以询问“学校以外的学习场所”与计划设在空出校舍里的中心是如何衔接的。写明孩子能到达的范围、开放时间、希望有什么样的成年人在，期望的样子就会更具体。"
+            },
+            {
+              "h": "学校变了，地区与学校还能保持联系吗",
+              "v": "草案说要促进交流，但没有写在新的4所学校里由谁、怎样继续。现在的学校一直延续的活动和看护中，哪些想保留、哪些可以改变，把名称写出来，就能引出交接的讨论。"
+            }
+          ]
         },
         "kids": {
           "facts": [
@@ -1051,7 +1221,17 @@
               "where": "Ⅶ 指标 1．KPI"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "孩子发烧的那天，在东部能托付到哪里",
+              "v": "这份草案写的是“使其更容易使用”，城镇建设推进计划的草案写的是“研究并推进在东部设置据点”，两者写法不同。地点、名额、开放时间、到何时为止，可以选择对自己最重要的写下来。也可以提出希望更方便地使用邻近城市设施的意见。"
+            },
+            {
+              "h": "年轻一代为什么离开东部",
+              "v": "市的调查中排在前列的是上下班、上下学和公共交通。草案中的育儿支援，与让通勤更方便的举措如何衔接，是需要确认的地方。不论是一直住在东部的人，还是离开的人，写下起决定作用的原因，就能传达仅凭数字看不到的理由。"
+            }
+          ]
         }
       }
     },
@@ -1125,7 +1305,21 @@
               "where": "p.53"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Bisakah rumah dan kamar kosong dihubungkan dengan orang yang ingin tinggal?",
+              "v": "Indikator acuan dalam rancangan menghitung jumlah konsultasi tentang tempat tinggal. Berapa banyak rumah yang termanfaatkan tidak termasuk dalam indikator. Jika Anda menulis untuk apa ingin memakainya (hunian keluarga dengan anak atau tempat berkumpul warga) dan di mana, akan tersampaikan apa yang Anda ingin kota bicarakan dengan prefektur."
+            },
+            {
+              "h": "Bisakah tetap tinggal di wilayah timur setelah tidak lagi menyetir?",
+              "v": "Rancangan juga menyebut layanan antar-jemput dan dukungan mobilitas lewat tolong-menolong antarwarga. Jika warga sendiri yang menyetir atau menerima pemesanan, hal yang perlu diperiksa adalah bagaimana kota mendukung biaya seperti kendaraan dan asuransi. Menambah bus, atau antar-jemput di dalam distrik? Jika Anda menulis juga tujuan dan jam pemakaiannya, komentar menjadi konkret."
+            },
+            {
+              "h": "Bisakah anak muda memutuskan sendiri hal-hal tentang wilayah timur?",
+              "v": "Ada indikator yang menghitung proyek, tetapi rancangan tidak menyebut apa yang boleh diputuskan anak muda (anggaran, tempat, tema). Indikator menghitung keterlibatan anak muda sampai usia kuliah, jadi Anda juga bisa menulis apakah Anda menginginkan sistem agar siswa SMP dan SMA dapat mengusulkan sendiri. Jika Anda sendiri masih muda, cukup menulis satu hal yang ingin Anda coba di wilayah timur."
+            }
+          ]
         },
         "edu": {
           "facts": [
@@ -1150,7 +1344,21 @@
               "where": "p.37"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Akan dipakai untuk apa lahan bekas sekolah yang ditutup?",
+              "v": "Rancangan tidak menyebut lahan sekolah mana yang akan diputuskan, kapan, dan bersama siapa. Jika Anda ingin sebuah gedung dipertahankan, menyebut pemanfaatan dan siapa yang memakainya memberi bahan pertimbangan bagi kota. Jika Anda lebih suka gedung dibongkar dan dijadikan lapangan terbuka, Anda juga dapat menambahkan alasan dengan cara yang sama."
+            },
+            {
+              "h": "Bisakah dibuat tempat bagi anak yang sulit pergi ke sekolah di wilayah timur?",
+              "v": "Persoalan yang sama untuk wilayah timur tertulis terpisah dalam rancangan 2 rencana. Anda dapat menanyakan bagaimana “tempat belajar di luar sekolah” terhubung dengan pusat yang direncanakan di gedung sekolah yang akan kosong. Jika Anda menulis jangkauan yang bisa dicapai, jam buka, dan orang dewasa yang Anda harapkan ada di sana, gambaran yang Anda inginkan menjadi konkret."
+            },
+            {
+              "h": "Meski sekolah berubah, bisakah warga dan sekolah tetap terhubung?",
+              "v": "Rancangan menyebut akan mendorong pertukaran, tetapi tidak menyebut siapa yang melanjutkan dan bagaimana di 4 sekolah baru. Jika Anda menyebut, di antara acara dan kegiatan pengawasan anak yang berlangsung di sekolah-sekolah sekarang, mana yang ingin dipertahankan dan mana yang boleh berubah, itu akan mengarah pada pembicaraan tentang pengalihan."
+            }
+          ]
         },
         "kids": {
           "facts": [
@@ -1171,7 +1379,17 @@
               "where": "Bab VII Indikator, 1. KPI"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Pada hari anak demam, adakah tempat menitipkannya di wilayah timur?",
+              "v": "Rancangan menulis “membuatnya lebih mudah dipakai”, sedangkan rancangan Rencana Promosi Pembangunan Komunitas menulis “mengkaji dan mendorong penempatan satu titik di wilayah timur”; cara penulisannya berbeda. Anda dapat memilih dan menulis yang paling penting di antara tempat, daya tampung, jam buka, dan batas waktu. Anda juga dapat meminta agar fasilitas di kota tetangga dibuat lebih mudah dipakai."
+            },
+            {
+              "h": "Mengapa generasi muda meninggalkan wilayah timur?",
+              "v": "Dalam survei kota, alasan teratas adalah bekerja atau bersekolah dan angkutan umum. Hal yang perlu diperiksa adalah bagaimana dukungan pengasuhan dalam rancangan terhubung dengan upaya memudahkan perjalanan ke tempat kerja. Baik Anda tetap tinggal di wilayah timur maupun pergi, menulis apa yang menentukan keputusan akan menyampaikan alasan yang tidak terlihat hanya dari angka."
+            }
+          ]
         }
       }
     },
@@ -1245,7 +1463,21 @@
               "where": "p.53"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "빈집과 빈방을 살고 싶은 사람과 이어 줄 수 있을까",
+              "v": "안의 참고 지표로 세는 것은 주거 상담의 건수입니다. 몇 채가 활용되었는지는 지표에 들어 있지 않습니다. 육아 세대의 집으로 하고 싶은지, 지역의 쉼터로 하고 싶은지, 쓰임새와 장소를 쓰면 현과 무엇을 상의해 주길 바라는지가 전해집니다."
+            },
+            {
+              "h": "차를 운전하지 않게 되어도 동부에서 계속 살 수 있을까",
+              "v": "안은 송영 서비스와 주민끼리의 도움에 의한 이동 지원도 들고 있습니다. 주민이 운전과 접수를 맡는다면, 차와 보험 비용을 시가 어떻게 뒷받침하는지가 확인할 점입니다. 버스 편을 늘릴지, 지구 안의 송영인지, 목적지와 시간대까지 쓰면 구체적이 됩니다."
+            },
+            {
+              "h": "젊은이가 동부의 일을 스스로 정할 수 있을까",
+              "v": "세는 지표는 있지만, 젊은이가 무엇을 정할 수 있는지(예산, 장소, 주제)는 쓰여 있지 않습니다. 지표로 세는 것은 대학생까지의 젊은이의 참여이므로, 중학생·고등학생이 스스로 제안할 수 있는 체계를 바라는지도 쓸 수 있습니다. 젊은 사람 본인이라면, 동부에서 해 보고 싶은 것을 하나 쓰는 것만으로도 전해집니다."
+            }
+          ]
         },
         "edu": {
           "facts": [
@@ -1270,7 +1502,21 @@
               "where": "p.37"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "폐교한 학교의 터를 무엇에 쓸까",
+              "v": "안에는 어느 학교의 터를, 언제까지, 누구와 정할지가 쓰여 있지 않습니다. 교사를 써 주길 바란다면, 쓰임새와 쓸 사람을 들면 검토의 재료가 됩니다. 교사를 허물어 광장 등으로 만들어 주길 바란다는 의견에도, 같은 식으로 이유를 덧붙일 수 있습니다."
+            },
+            {
+              "h": "학교에 가기 어려운 아이의 쉼터를 동부에 만들 수 있을까",
+              "v": "동부의 같은 이야기가 2개 계획의 안에 나뉘어 쓰여 있습니다. 「학교 밖의 배움터」와, 비게 되는 교사에 계획된 센터가 어떻게 이어지는지를 물을 수 있습니다. 다닐 수 있는 범위, 열려 있는 시간, 있어 주길 바라는 어른을 쓰면, 바라는 모습이 구체적이 됩니다."
+            },
+            {
+              "h": "학교가 바뀌어도 지역과 학교가 이어져 있을 수 있을까",
+              "v": "안은 교류를 늘린다고 하지만, 새 4개 학교에서 누가 어떻게 이어 갈지는 쓰여 있지 않습니다. 지금 학교에서 이어져 온 행사와 지켜보기 활동 가운데 남기고 싶은 것, 바꿔도 되는 것의 이름을 들면 인계 이야기로 이어집니다."
+            }
+          ]
         },
         "kids": {
           "facts": [
@@ -1291,7 +1537,17 @@
               "where": "제7장 지표 1. KPI"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "아이가 열이 난 날, 동부에서 맡길 수 있을까",
+              "v": "이 안은 「이용하기 쉽게 한다」, 마을 만들기 추진 계획 안은 「동부에 거점을 두는 것을 검토·추진」으로 쓰는 방식이 다릅니다. 장소, 정원, 여는 시간, 언제까지 가운데 가장 중요한 것을 골라 쓸 수 있습니다. 이웃 시의 시설을 쓰기 쉽게 해 달라는 의견도 낼 수 있습니다."
+            },
+            {
+              "h": "젊은 세대는 왜 동부를 떠날까",
+              "v": "시의 조사에서 상위였던 것은 통근·통학과 대중교통이었습니다. 안의 육아 지원과 통근하기 쉽게 하는 대책이 어떻게 이어지는지가 확인할 점입니다. 동부에 계속 산 사람도, 떠난 사람도 결정적인 이유를 쓰면, 숫자만으로는 보이지 않는 이유가 전해집니다."
+            }
+          ]
         }
       }
     },
@@ -1365,7 +1621,21 @@
               "where": "p.53"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "खाली घर र खाली कोठा बस्न चाहने मानिससँग जोड्न सकिन्छ कि?",
+              "v": "मस्यौदाको सन्दर्भ सूचकले गन्ने कुरा आवाससम्बन्धी परामर्शको संख्या हो। कति घर प्रयोगमा आए भन्ने कुरा सूचकमा पर्दैन। बालबच्चा भएका परिवारको आवास बनाउने हो कि स्थानीय भेटघाटको ठाउँ बनाउने हो, प्रयोग र ठाउँ लेख्दा प्रिफेक्चरसँग नगरले के कुरा गरोस् भन्ने चाहना बुझाउन सकिन्छ।"
+            },
+            {
+              "h": "गाडी नचलाउन थालेपछि पनि पूर्वी क्षेत्रमा बस्न सकिन्छ कि?",
+              "v": "मस्यौदाले ल्याउने–पुर्‍याउने सेवा र बासिन्दाबीचको आपसी सहयोगबाट हुने आवतजावत सहयोगको पनि उल्लेख गरेको छ। बासिन्दाले गाडी चलाउने र बुकिङ लिने हो भने गाडी र बीमाको खर्च नगरले कसरी थाम्छ भन्ने जाँच्नुपर्ने बुँदा हो। बस सेवा बढाउने हो कि क्षेत्रभित्रै ल्याउने–पुर्‍याउने हो, गन्तव्य र समयसम्म लेख्दा कुरा ठोस हुन्छ।"
+            },
+            {
+              "h": "युवाले पूर्वी क्षेत्रका कुरा आफैँ निर्णय गर्न सक्छन् कि?",
+              "v": "गन्ने सूचक त छ, तर युवाले के कुरा निर्णय गर्न पाउँछन् (बजेट, ठाउँ, विषय) भन्ने लेखिएको छैन। सूचकले गन्ने कुरा विश्वविद्यालय तहसम्मका युवाको सहभागिता भएकाले निम्न माध्यमिक र उच्च माध्यमिकका विद्यार्थीले आफैँ प्रस्ताव राख्न मिल्ने व्यवस्था चाहिन्छ कि चाहिँदैन भन्ने पनि लेख्न सकिन्छ। आफैँ युवा हुनुहुन्छ भने पूर्वी क्षेत्रमा गरेर हेर्न चाहेको एउटा कुरा लेख्दा पनि पुग्छ।"
+            }
+          ]
         },
         "edu": {
           "facts": [
@@ -1390,7 +1660,21 @@
               "where": "p.37"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "बन्द भएका विद्यालयको जग्गा के कामका लागि प्रयोग गर्ने?",
+              "v": "मस्यौदामा कुन विद्यालयको जग्गा कहिलेसम्म र कोसँग मिलेर तय गर्ने भन्ने लेखिएको छैन। विद्यालय भवन प्रयोग गरियोस् भन्ने चाहनुहुन्छ भने प्रयोग र प्रयोगकर्ता उल्लेख गर्दा विचार गर्ने सामग्री बन्छ। भवन भत्काएर खुला मैदान आदि बनाइयोस् भन्ने राय पनि त्यसै गरी कारणसहित राख्न सकिन्छ।"
+            },
+            {
+              "h": "विद्यालय जान गाह्रो मान्ने बालबालिकाका लागि पूर्वी क्षेत्रमा बस्ने ठाउँ बनाउन सकिन्छ कि?",
+              "v": "पूर्वी क्षेत्रको एउटै विषय 2 वटा योजनाको मस्यौदामा छुट्टाछुट्टै लेखिएको छ। “विद्यालयबाहिरका सिकाइका ठाउँ” र खाली हुने विद्यालय भवनमा योजना गरिएको केन्द्र कसरी जोडिन्छन् भनी सोध्न सकिन्छ। बालबालिका पुग्न सक्ने दायरा, खुला रहने समय र उपस्थित हुनुपर्ने वयस्क लेख्दा चाहेको स्वरूप ठोस हुन्छ।"
+            },
+            {
+              "h": "विद्यालय बदलिए पनि समुदाय र विद्यालयबीचको सम्बन्ध रहिरहन सक्छ कि?",
+              "v": "मस्यौदाले आदानप्रदान बढाउने भनेको छ, तर नयाँ 4 वटा विद्यालयमा कसले कसरी निरन्तरता दिने भन्ने लेखिएको छैन। अहिलेका विद्यालयमा चल्दै आएका कार्यक्रम र सुरक्षा निगरानीमध्ये राख्न चाहेका र परिवर्तन गर्दा हुने कुराको नाम लिँदा हस्तान्तरणको कुरामा जोडिन्छ।"
+            }
+          ]
         },
         "kids": {
           "facts": [
@@ -1411,7 +1695,17 @@
               "where": "अध्याय VII सूचक, १. KPI"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "बच्चालाई ज्वरो आएको दिन पूर्वी क्षेत्रमा राख्न सकिन्छ कि?",
+              "v": "यो मस्यौदामा “प्रयोग गर्न सजिलो बनाइने”, र सामुदायिक विकास प्रवर्द्धन योजनाको मस्यौदामा “पूर्वी क्षेत्रमा केन्द्र राख्ने कुरा अध्ययन र प्रवर्द्धन गरिने” भनेर फरक ढंगले लेखिएको छ। ठाउँ, क्षमता, खुला हुने समय र कहिलेसम्म भन्ने कुरामध्ये सबैभन्दा महत्त्वपूर्ण लाग्ने कुरा रोजेर लेख्न सकिन्छ। छिमेकी नगरका सुविधा प्रयोग गर्न सजिलो बनाइयोस् भन्ने राय पनि दिन सकिन्छ।"
+            },
+            {
+              "h": "युवा पुस्ताले पूर्वी क्षेत्र किन छाड्छन्?",
+              "v": "नगरको सर्वेक्षणमा माथिल्लो कारण कामकाज वा विद्यालय जाने सुविधा र सार्वजनिक यातायात थिए। मस्यौदाको बालबच्चा हुर्काउने सहयोग र आवतजावत सजिलो बनाउने प्रयासबीच कसरी सम्बन्ध छ भन्ने जाँच्नुपर्ने बुँदा हो। पूर्वी क्षेत्रमै बसिरहने मानिसले होस् वा छाड्ने मानिसले, निर्णायक कारण लेख्दा सङ्ख्याले मात्र नदेखिने कारण बुझाउन सकिन्छ।"
+            }
+          ]
         }
       }
     },
@@ -1485,7 +1779,21 @@
               "where": "p.53"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Boş evler ve odalar, yaşamak isteyenlerle buluşturulabilir mi?",
+              "v": "Taslağın referans göstergesi konut danışmanlığı sayısını sayıyor. Kaç evin kullanıma kazandırıldığı göstergelerde yok. Onları ne için kullanmak istediğinizi (çocuklu aileler için konut mu, yöre için bir buluşma yeri mi) ve nerede olduğunu yazarsanız, belediyenin prefektörlükle neyi konuşmasını istediğiniz anlaşılır."
+            },
+            {
+              "h": "Araba kullanmayı bıraktıktan sonra da doğuda yaşamaya devam edilebilir mi?",
+              "v": "Taslak, götür-getir hizmetlerini ve sakinlerin birbirine yardımıyla ulaşım desteğini de sayıyor. Sürüş ya da rezervasyon işini sakinler üstlenecekse, araç ve sigorta gibi masrafları belediyenin nasıl destekleyeceği kontrol edilecek noktadır. Otobüs seferleri mi artırılsın, yoksa semt içi götür-getir mi? Gidilecek yeri ve saat dilimini de yazarsanız yorum somut olur."
+            },
+            {
+              "h": "Gençler doğu bölgesiyle ilgili kararları kendileri verebilir mi?",
+              "v": "Projeleri sayan bir gösterge var, ama gençlerin neye karar verebileceği (bütçe, yer, konu) taslakta yazmıyor. Gösterge üniversite yaşına kadar gençlerin katılımını sayıyor; bu yüzden ortaokul ve lise öğrencilerinin kendi önerilerini getirebileceği bir düzen isteyip istemediğinizi de yazabilirsiniz. Gençseniz, doğuda denemek istediğiniz tek bir şeyi yazmanız bile yeter."
+            }
+          ]
         },
         "edu": {
           "facts": [
@@ -1510,7 +1818,21 @@
               "where": "p.37"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Kapanan okulların arazileri ne için kullanılacak?",
+              "v": "Taslakta hangi okulun arazisine, ne zamana kadar ve kiminle karar verileceği yazmıyor. Bir binanın kalmasını istiyorsanız, bir kullanım ve kullanacak kişileri belirtmek belediyeye düşünecek bir malzeme verir. Binanın yıkılıp açık alan yapılmasını tercih ediyorsanız, aynı şekilde gerekçelerinizi ekleyebilirsiniz."
+            },
+            {
+              "h": "Okula gitmekte zorlanan çocuklar için doğuda bir yer yapılabilir mi?",
+              "v": "Doğuyla ilgili aynı konu 2 planın taslağında ayrı ayrı yazılmış. “Okul dışındaki öğrenme yerleri”nin, boşalacak bir okul binasına planlanan merkezle nasıl bağlantılı olduğunu sorabilirsiniz. Gidilebilecek mesafeyi, açık olacağı saatleri ve orada bulunmasını istediğiniz yetişkinleri yazarsanız, istediğiniz şey somutlaşır."
+            },
+            {
+              "h": "Okullar değişse de yöre ile okul bağını sürdürebilir mi?",
+              "v": "Taslak buluşmaları teşvik edeceğini söylüyor, ama yeni 4 okulda bunu kimin nasıl sürdüreceği yazmıyor. Mevcut okullarda süregelen etkinlikler ve çocukları gözetme faaliyetlerinden kalmasını istediklerinizi ve değişebileceklerini belirtirseniz, bu devir konuşmasına yol açar."
+            }
+          ]
         },
         "kids": {
           "facts": [
@@ -1531,7 +1853,17 @@
               "where": "Bölüm VII Göstergeler, 1. KPI"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Çocuğun ateşlendiği gün, doğuda bırakılabilecek bir yer var mı?",
+              "v": "Taslak “kullanımı kolaylaştırılacak” diyor; Toplum Geliştirme Teşvik Planı taslağı ise “doğuda bir merkez kurulması incelenecek ve teşvik edilecek” diyor; yazılış biçimleri farklı. Yer, kontenjan, açık olunan saatler ve süre arasından en önemlisini seçip yazabilirsiniz. Komşu şehrin tesislerinin kullanımının kolaylaştırılmasını da isteyebilirsiniz."
+            },
+            {
+              "h": "Genç kuşak doğu bölgesinden neden ayrılıyor?",
+              "v": "Belediyenin anketinde başta gelen nedenler işe ya da okula gidiş ve toplu taşımaydı. Taslaktaki çocuk yetiştirme desteğinin, işe gidişi kolaylaştırma çabalarıyla nasıl bağlantılı olduğu kontrol edilecek noktadır. Doğuda yaşamaya devam etmiş de olsanız, ayrılmış da olsanız, belirleyici olanı yazmanız yalnızca sayılarla görülemeyen nedenleri anlatır."
+            }
+          ]
         }
       }
     },
@@ -1605,7 +1937,21 @@
               "where": "p.53"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "လူမနေသောအိမ်နှင့် အခန်းလွတ်များကို နေချင်သူများနှင့် ချိတ်ဆက်ပေးနိုင်မလား",
+              "v": "မူကြမ်း၏ ရည်ညွှန်းညွှန်းကိန်းက ရေတွက်သည်မှာ အိမ်ရာဆိုင်ရာ အကြံဉာဏ်တောင်းခံမှု အရေအတွက် ဖြစ်သည်။ အိမ်ဘယ်နှစ်လုံး အသုံးချနိုင်ခဲ့သည်ကို ညွှန်းကိန်းတွင် မထည့်ထားပါ။ ကလေးရှိသောမိသားစုများ၏ နေအိမ်အဖြစ် လိုချင်သလား၊ ဒေသ၏ တွေ့ဆုံရာနေရာအဖြစ် လိုချင်သလား၊ အသုံးပြုပုံနှင့် နေရာကို ရေးပါက ခရိုင်နှင့် မြို့က ဘာကို ညှိနှိုင်းစေလိုကြောင်း ပေါ်လွင်စေသည်။"
+            },
+            {
+              "h": "ကားမမောင်းတော့ပါက အရှေ့ဒေသတွင် ဆက်လက်နေထိုင်နိုင်မလား",
+              "v": "မူကြမ်းတွင် ပို့ဆောင်ရေးဝန်ဆောင်မှုများနှင့် ဒေသခံများ အချင်းချင်း ကူညီခြင်းဖြင့် သွားလာရေးကို ထောက်ပံ့ခြင်းကိုလည်း ဖော်ပြထားသည်။ ဒေသခံများက ကားမောင်းခြင်းနှင့် လက်ခံခြင်းကို တာဝန်ယူလျှင် ကားနှင့် အာမခံကြေးကို မြို့က မည်သို့ ထောက်ပံ့မည်ကို စစ်ဆေးရမည့် အချက်ဖြစ်သည်။ ဘတ်စ်ကားခရီးစဉ် တိုးမလား၊ ဒေသအတွင်း ပို့ဆောင်ခြင်းလားဆိုသည်ကို သွားမည့်နေရာနှင့် အချိန်အပိုင်းအခြားအထိ ရေးပါက ပိုတိကျသည်။"
+            },
+            {
+              "h": "လူငယ်များက အရှေ့ဒေသ၏ ကိစ္စများကို ကိုယ်တိုင်ဆုံးဖြတ်နိုင်မလား",
+              "v": "ရေတွက်သော ညွှန်းကိန်းရှိသော်လည်း လူငယ်များက ဘာတွေ ဆုံးဖြတ်နိုင်သည် (ဘတ်ဂျက်၊ နေရာ၊ ခေါင်းစဉ်) ကို မရေးထားပါ။ ညွှန်းကိန်းက ရေတွက်သည်မှာ တက္ကသိုလ်ကျောင်းသားအထိ လူငယ်များ၏ ပါဝင်မှု ဖြစ်သဖြင့် အလယ်တန်းနှင့် အထက်တန်းကျောင်းသားများက ကိုယ်တိုင်အဆိုပြုနိုင်သော စနစ်ကို လိုချင်မလားဆိုသည်ကိုလည်း ရေးနိုင်သည်။ လူငယ်ကိုယ်တိုင်ဖြစ်ပါက အရှေ့ဒေသတွင် စမ်းကြည့်ချင်သည့်အရာ တစ်ခုကို ရေးရုံဖြင့်လည်း ပေါ်လွင်သည်။"
+            }
+          ]
         },
         "edu": {
           "facts": [
@@ -1630,7 +1976,21 @@
               "where": "p.37"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "ပိတ်သွားသော ကျောင်းများ၏ ကျောင်းဟောင်းမြေကို ဘာအတွက် သုံးမလဲ",
+              "v": "မူကြမ်းတွင် မည်သည့်ကျောင်း၏ မြေကို၊ ဘယ်အချိန်အထိ၊ ဘယ်သူနှင့် ဆုံးဖြတ်မည်ဟု မရေးထားပါ။ ကျောင်းအဆောက်အအုံကို ဆက်သုံးစေလိုပါက အသုံးပြုပုံနှင့် အသုံးပြုမည့်သူကို ဖော်ပြခြင်းက စဉ်းစားရန် အချက်အလက် ဖြစ်လာသည်။ အဆောက်အအုံကို ဖျက်ပြီး ကွင်းပြင် စသည် လုပ်စေလိုသော အကြံပြုချက်ကိုလည်း ထိုနည်းတူ အကြောင်းပြချက်နှင့်အတူ ထည့်နိုင်သည်။"
+            },
+            {
+              "h": "ကျောင်းသွားရန် ခက်ခဲသော ကလေးများအတွက် နေရာကို အရှေ့ဒေသတွင် ဖန်တီးနိုင်မလား",
+              "v": "အရှေ့ဒေသ၏ တူညီသော ကိစ္စကို စီမံကိန်း 2 ခု၏ မူကြမ်းတွင် ခွဲ၍ ရေးထားသည်။ “ကျောင်းပြင်ပ သင်ယူရာနေရာများ” နှင့် အသုံးမပြုတော့သော ကျောင်းအဆောက်အအုံတွင် စီစဉ်ထားသော စင်တာတို့ မည်သို့ ဆက်စပ်သည်ကို မေးနိုင်သည်။ ကလေးများ လာနိုင်သော အကွာအဝေး၊ ဖွင့်ချိန်နှင့် ရှိစေလိုသော လူကြီးများကို ရေးပါက လိုလားသောပုံစံ ပိုတိကျလာသည်။"
+            },
+            {
+              "h": "ကျောင်းများ ပြောင်းလဲသွားလည်း ဒေသနှင့် ကျောင်း ဆက်စပ်နေနိုင်မလား",
+              "v": "မူကြမ်းတွင် အပြန်အလှန်ဆက်ဆံရေးကို မြှင့်တင်မည်ဟု ဆိုသော်လည်း ကျောင်းအသစ် 4 ကျောင်းတွင် ဘယ်သူက မည်သို့ ဆက်လက်ထမ်းဆောင်မည်ကို မရေးထားပါ။ ယခုကျောင်းများတွင် ဆက်လက်ကျင်းပလာသော ပွဲများနှင့် ကလေးများကို စောင့်ရှောက်ကြည့်ရှုမှုများအနက် ဆက်ထားလိုသည့်အရာ၊ ပြောင်းလဲနိုင်သည့်အရာတို့၏ အမည်ကို ဖော်ပြပါက လွှဲပြောင်းမှု ဆွေးနွေးချက်သို့ ဆက်စပ်သွားသည်။"
+            }
+          ]
         },
         "kids": {
           "facts": [
@@ -1651,7 +2011,17 @@
               "where": "အခန်း VII အညွှန်းများ၊ ၁။ KPI"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "ကလေးဖျားနာသောနေ့တွင် အရှေ့ဒေသတွင် အပ်နှံနိုင်မလား",
+              "v": "ဤမူကြမ်းတွင် “အသုံးပြုရ လွယ်ကူစေမည်” ဟုလည်းကောင်း၊ ရပ်ရွာဖွံ့ဖြိုးရေး မြှင့်တင်ရေးစီမံကိန်း မူကြမ်းတွင် “အရှေ့ဒေသတွင် စခန်းတစ်ခု ထားရှိရန် လေ့လာကာ မြှင့်တင်မည်” ဟုလည်းကောင်း ရေးပုံမတူပါ။ နေရာ၊ လက်ခံနိုင်သူအရေအတွက်၊ ဖွင့်ချိန်၊ ဘယ်အချိန်အထိ ဆိုသည့်အနက် အရေးအကြီးဆုံးကို ရွေး၍ ရေးနိုင်သည်။ အိမ်နီးချင်းမြို့များ၏ အဆောက်အအုံများကို ပိုအသုံးပြုရလွယ်စေလိုသော အကြံပြုချက်ကိုလည်း ပေးနိုင်သည်။"
+            },
+            {
+              "h": "လူငယ်မျိုးဆက်က အရှေ့ဒေသကို ဘာကြောင့် ထွက်ခွာကြသနည်း",
+              "v": "မြို့၏ စစ်တမ်းတွင် ထိပ်ဆုံးမှာ အလုပ်၊ ကျောင်းသွားရေးနှင့် အများသုံးသယ်ယူပို့ဆောင်ရေး ဖြစ်သည်။ မူကြမ်းတွင်ပါသော ကလေးပြုစုမှု ထောက်ပံ့ရေးနှင့် သွားလာရလွယ်စေရန် ကြိုးပမ်းမှုတို့ မည်သို့ ဆက်စပ်သည်ကို စစ်ဆေးရမည့် အချက်ဖြစ်သည်။ အရှေ့ဒေသတွင် ဆက်နေသူများပင်ဖြစ်စေ၊ ထွက်ခွာသွားသူများပင်ဖြစ်စေ ဆုံးဖြတ်ချက်ချရသည့် အကြောင်းရင်းကို ရေးပါက ကိန်းဂဏန်းတစ်ခုတည်းဖြင့် မမြင်နိုင်သော အကြောင်းရင်းများ ပေါ်လွင်သည်။"
+            }
+          ]
         }
       }
     },

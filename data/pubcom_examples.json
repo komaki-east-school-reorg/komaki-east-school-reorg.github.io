@@ -1,16 +1,6 @@
 {
  "description": "パブコメの要約ページ（pubcom/<ID>.html）の「東部・学校・子どもとの関わり」で使い回す、確かめ済みの事実の一覧（2026-12-13 ユーザー指示）。now＝東部のいま（出どころは ref＝ja.json のキー か q＝市の資料の原文）、ex＝ほかの市の実例（出どころは国・県・その市の公式ページ。src＝リンク先と題名と本文の控え、q＝根拠の原文）。about は主題（どの案件で使うかを選ぶ手がかり。画面に出さない）。lang.<言語> は now が t、ex が h・t・diff（小牧との違い）、ja だけ say（意見文の理由に入る1文）。検査は check_pubcom_examples.py。自動作成のAIは、ここから id を選ぶだけで、新しい事実や例を書かない。増やし方は docs/claude/pages-other.md。",
  "pending": [
-  "pt",
-  "vi",
-  "tl",
-  "es",
-  "zh",
-  "id",
-  "ko",
-  "ne",
-  "tr",
-  "my",
   "ur",
   "th"
  ],
@@ -29,6 +19,36 @@
     },
     "en": {
      "t": "The city’s approach is that school buildings with no planned use will in principle be demolished, while gyms and sports grounds will be kept as evacuation sites and for local sports. Uses for the former sites are being studied within the city."
+    },
+    "pt": {
+     "t": "A prefeitura pretende, em princípio, demolir os prédios escolares que não tiverem uso planejado e manter os ginásios e os pátios como abrigos de emergência e para o esporte local. O uso dos terrenos das antigas escolas está sendo estudado dentro da prefeitura."
+    },
+    "es": {
+     "t": "La ciudad piensa, en principio, demoler los edificios escolares que no tengan un uso planeado y conservar los gimnasios y los patios como refugios de emergencia y para el deporte local. El uso de los terrenos de las antiguas escuelas se está estudiando dentro de la municipalidad."
+    },
+    "vi": {
+     "t": "Thành phố dự định, về nguyên tắc, sẽ phá dỡ các tòa nhà trường học không có kế hoạch sử dụng, và giữ lại nhà thể chất cùng sân trường làm nơi lánh nạn và cho thể thao địa phương. Việc dùng khu đất của các trường cũ đang được xem xét trong nội bộ thành phố."
+    },
+    "tl": {
+     "t": "Ang pananaw ng lungsod ay gibain, bilang pangkalahatang tuntunin, ang mga gusali ng paaralang walang planong gamitan, at panatilihin ang mga gymnasium at palaruan bilang evacuation center at para sa lokal na palakasan. Pinag-aaralan sa loob ng lungsod kung paano gagamitin ang mga lupa ng mga dating paaralan."
+    },
+    "id": {
+     "t": "Kota berencana, pada prinsipnya, membongkar gedung sekolah yang tidak punya rencana pemakaian, serta mempertahankan gedung olahraga dan halaman sekolah sebagai tempat pengungsian dan untuk olahraga setempat. Pemanfaatan lahan bekas sekolah sedang dikaji di dalam pemerintah kota."
+    },
+    "tr": {
+     "t": "Belediye, kullanım planı olmayan okul binalarını ilke olarak yıkmayı, spor salonlarını ve okul bahçelerini ise afet tahliye merkezi olarak ve yerel spor için korumayı düşünüyor. Eski okul arazilerinin nasıl kullanılacağı belediye içinde inceleniyor."
+    },
+    "zh": {
+     "t": "市里的想法是：没有使用计划的校舍原则上拆除，体育馆和操场则保留下来，用作避难所和地区的体育活动场所。旧址的用途，市里正在内部研究。"
+    },
+    "ko": {
+     "t": "시는 사용할 계획이 없는 교사(학교 건물)는 원칙적으로 철거하고, 체육관과 운동장은 대피소와 지역 스포츠를 위해 남기는 방침입니다. 터의 쓰임새는 시 안에서 검토가 진행되고 있습니다."
+    },
+    "ne": {
+     "t": "नगरको विचार छ कि प्रयोग गर्ने योजना नभएका विद्यालय भवनलाई सामान्यतया भत्काउने, तर व्यायामशाला र मैदानलाई आश्रयस्थल र स्थानीय खेलकुदका लागि राख्ने। पुरानो जग्गा कसरी प्रयोग गर्ने भन्ने कुरा नगरभित्र अध्ययन भइरहेको छ।"
+    },
+    "my": {
+     "t": "မြို့တော်၏ ရည်ရွယ်ချက်မှာ အသုံးပြုရန် အစီအစဉ်မရှိသော ကျောင်းအဆောက်အအုံများကို မူလအားဖြင့် ဖျက်သိမ်းပြီး အားကစားခန်းမနှင့် ကွင်းများကို ဘေးလွတ်ရာ ခိုလှုံရာနေရာနှင့် ဒေသတွင်း အားကစားအတွက် ချန်ထားရန် ဖြစ်သည်။ ကျောင်းဟောင်းမြေများကို မည်သို့အသုံးပြုမည်ကို မြို့တော်အတွင်း လေ့လာနေဆဲ ဖြစ်သည်။"
     }
    }
   },
@@ -48,6 +68,36 @@
     },
     "en": {
      "t": "The draft of the city’s Community Building Promotion Plan says a comprehensive education support center is planned in a school building no longer used after the Shinooka reorganization (p. 26 of that draft)."
+    },
+    "pt": {
+     "t": "O rascunho do Plano de Promoção do Desenvolvimento Comunitário da cidade prevê instalar um centro integrado de apoio à educação em um prédio escolar que deixará de ser usado depois da reorganização do distrito de Shinooka (p. 26 desse rascunho)."
+    },
+    "es": {
+     "t": "El borrador del Plan de Promoción del Desarrollo Comunitario de la ciudad dice que se planea instalar un centro integral de apoyo educativo en un edificio escolar que dejará de usarse tras la reorganización del distrito de Shinooka (p. 26 de ese borrador)."
+    },
+    "vi": {
+     "t": "Dự thảo Kế hoạch Thúc đẩy Xây dựng Cộng đồng của thành phố nói sẽ đặt một trung tâm hỗ trợ giáo dục tổng hợp trong tòa nhà trường học không còn dùng sau khi tái cơ cấu khu vực Shinooka (tr. 26 của dự thảo đó)."
+    },
+    "tl": {
+     "t": "Sinasabi ng draft ng Community Development Promotion Plan ng lungsod na pinaplanong maglagay ng comprehensive education support center sa gusali ng paaralang hindi na gagamitin pagkatapos ng reorganisasyon sa distrito ng Shinooka (p. 26 ng draft na iyon)."
+    },
+    "id": {
+     "t": "Rancangan Rencana Promosi Pembangunan Komunitas kota menyebutkan rencana menempatkan pusat dukungan pendidikan terpadu di gedung sekolah yang tidak lagi dipakai setelah reorganisasi distrik Shinooka (hlm. 26 rancangan itu)."
+    },
+    "tr": {
+     "t": "Belediyenin Toplum Geliştirme Teşvik Planı taslağı, Shinooka bölgesindeki yeniden yapılandırmadan sonra kullanılmayacak bir okul binasına kapsamlı bir eğitim destek merkezi kurulmasının planlandığını söylüyor (o taslağın s. 26’sı)."
+    },
+    "zh": {
+     "t": "市城镇建设推进计划的草案提出，计划在篠冈地区重组后不再使用的校舍里设置综合教育支援中心（该草案第26页）。"
+    },
+    "ko": {
+     "t": "시의 마을 만들기 추진 계획 안은 시노오카 지구의 재편 뒤 쓰이지 않게 되는 교사에 종합교육지원센터를 두는 것을 계획한다고 합니다(그 안의 26쪽)."
+    },
+    "ne": {
+     "t": "नगरको सामुदायिक विकास प्रवर्द्धन योजनाको मस्यौदामा सिनोओका क्षेत्रको पुनर्संरचनापछि प्रयोगमा नआउने विद्यालय भवनमा समग्र शिक्षा सहयोग केन्द्र राख्ने योजना गरिएको उल्लेख छ (त्यो मस्यौदाको पृष्ठ 26)।"
+    },
+    "my": {
+     "t": "မြို့၏ ရပ်ရွာဖွံ့ဖြိုးရေး မြှင့်တင်ရေးစီမံကိန်း မူကြမ်းတွင် Shinooka ဒေသ၏ ကျောင်းပြန်လည်ဖွဲ့စည်းပြီးနောက် အသုံးမပြုတော့သော ကျောင်းအဆောက်အအုံတစ်ခုတွင် ဘက်စုံ ပညာရေးပံ့ပိုးမှုစင်တာ ထားရှိရန် စီစဉ်ထားသည်ဟု ဖော်ပြထားသည် (ထိုမူကြမ်း စာမျက်နှာ 26)။"
     }
    }
   },
@@ -64,6 +114,36 @@
     },
     "en": {
      "t": "The city aims to reorganize the community councils in the eastern area into 2 by fiscal 2029. How events and activities will be carried on is to be decided through talks with residents."
+    },
+    "pt": {
+     "t": "A prefeitura tem como meta reunir em 2 os conselhos comunitários da região leste até o exercício de 2029. Como os eventos e as atividades serão continuados será decidido em conversas com os moradores."
+    },
+    "es": {
+     "t": "La ciudad tiene como meta reunir en 2 los consejos comunitarios de la zona este para el ejercicio 2029. Cómo se continuarán los eventos y las actividades se decidirá conversando con los residentes."
+    },
+    "vi": {
+     "t": "Thành phố đặt mục tiêu gộp các hội đồng cộng đồng ở khu vực phía đông thành 2 hội đồng vào năm tài khóa 2029. Việc tiếp nối các sự kiện và hoạt động như thế nào sẽ được quyết định qua trao đổi với cư dân."
+    },
+    "tl": {
+     "t": "Layunin ng lungsod na pagsamahin sa 2 ang mga community council sa silangang lugar pagsapit ng fiscal year 2029. Pag-uusapan kasama ng mga residente kung paano ipagpapatuloy ang mga kaganapan at gawain."
+    },
+    "id": {
+     "t": "Kota menargetkan menggabungkan dewan komunitas di wilayah timur menjadi 2 pada tahun fiskal 2029. Bagaimana acara dan kegiatan akan dilanjutkan akan diputuskan melalui pembicaraan dengan warga."
+    },
+    "tr": {
+     "t": "Belediye, doğudaki bölge konseylerini 2029 mali yılına kadar 2’ye indirmeyi hedefliyor. Etkinliklerin ve faaliyetlerin nasıl sürdürüleceği sakinlerle yapılacak görüşmelerle kararlaştırılacak."
+    },
+    "zh": {
+     "t": "市以2029年度为目标，打算把东部的地区协议会合并为2个。各项活动和工作如何接续，市表示将通过与居民商量来决定。"
+    },
+    "ko": {
+     "t": "시는 2029년도를 목표로 동부의 지역협의회를 2개로 합칠 방침입니다. 행사와 활동을 어떻게 이어 갈지는 주민과의 대화로 정해 간다고 합니다."
+    },
+    "ne": {
+     "t": "नगरले आर्थिक वर्ष 2029 सम्ममा पूर्वी क्षेत्रका सामुदायिक परिषद्हरूलाई 2 वटामा गाभ्ने लक्ष्य राखेको छ। कार्यक्रम र गतिविधिलाई कसरी निरन्तरता दिने भन्ने कुरा बासिन्दासँगको छलफलबाट तय गरिने भनिएको छ।"
+    },
+    "my": {
+     "t": "မြို့တော်သည် 2029 ဘဏ္ဍာနှစ်ကို ပစ်မှတ်ထား၍ အရှေ့ပိုင်းရှိ ရပ်ရွာကောင်စီများကို 2 ခုအဖြစ် ပေါင်းစည်းရန် ရည်ရွယ်သည်။ ပွဲများနှင့် လှုပ်ရှားမှုများကို မည်သို့ ဆက်လက်ထမ်းဆောင်မည်ကို ဒေသခံများနှင့် ဆွေးနွေး၍ ဆုံးဖြတ်မည်ဟု ဆိုသည်။"
     }
    }
   },
@@ -87,6 +167,36 @@
     },
     "en": {
      "t": "The draft of the city’s Community Building Promotion Plan says the eastern area has no facility for sick-child care, and that setting one up there will be studied and promoted (p. 23 of that draft)."
+    },
+    "pt": {
+     "t": "O rascunho do Plano de Promoção do Desenvolvimento Comunitário da cidade diz que a região leste não tem nenhuma instalação para o cuidado de crianças doentes e que será estudada e promovida a criação de um ponto de atendimento na região leste (p. 23 desse rascunho)."
+    },
+    "es": {
+     "t": "El borrador del Plan de Promoción del Desarrollo Comunitario de la ciudad dice que la zona este no tiene ninguna instalación para el cuidado de niños enfermos, y que se estudiará y promoverá instalar un punto de atención en la zona este (p. 23 de ese borrador)."
+    },
+    "vi": {
+     "t": "Dự thảo Kế hoạch Thúc đẩy Xây dựng Cộng đồng của thành phố nói khu vực phía đông chưa có cơ sở nào chăm sóc trẻ bệnh, và sẽ xem xét, thúc đẩy việc đặt một điểm chăm sóc ở khu vực phía đông (tr. 23 của dự thảo đó)."
+    },
+    "tl": {
+     "t": "Sinasabi ng draft ng Community Development Promotion Plan ng lungsod na walang pasilidad sa silangang lugar para sa pag-aalaga sa mga batang may sakit, at na pag-aaralan at itataguyod ang paglalagay ng isang sentro roon (p. 23 ng draft na iyon)."
+    },
+    "id": {
+     "t": "Rancangan Rencana Promosi Pembangunan Komunitas kota menyebutkan bahwa wilayah timur tidak memiliki fasilitas perawatan anak sakit, dan bahwa penempatan satu titik layanan di wilayah timur akan dikaji dan didorong (hlm. 23 rancangan itu)."
+    },
+    "tr": {
+     "t": "Belediyenin Toplum Geliştirme Teşvik Planı taslağı, doğu bölgesinde hasta çocuk bakımı yapan bir tesis bulunmadığını ve doğuda bir merkez kurulmasının inceleneceğini ve teşvik edileceğini söylüyor (o taslağın s. 23’ü)."
+    },
+    "zh": {
+     "t": "市城镇建设推进计划的草案指出，东部地区没有能提供病儿保育的设施，并提出将研究并推进在东部设置据点（该草案第23页）。"
+    },
+    "ko": {
+     "t": "시의 마을 만들기 추진 계획 안은 동부 지역에 병아 보육에 대응하는 시설이 없다고 하며, 동부에 거점을 두는 것을 검토·추진한다고 합니다(그 안의 23쪽)."
+    },
+    "ne": {
+     "t": "नगरको सामुदायिक विकास प्रवर्द्धन योजनाको मस्यौदामा पूर्वी क्षेत्रमा बिरामी बालबालिकाको हेरचाह गर्ने सुविधा छैन भनिएको छ, र पूर्वी क्षेत्रमा केन्द्र राख्ने कुरा अध्ययन र प्रवर्द्धन गरिने उल्लेख छ (त्यो मस्यौदाको पृष्ठ 23)।"
+    },
+    "my": {
+     "t": "မြို့၏ ရပ်ရွာဖွံ့ဖြိုးရေး မြှင့်တင်ရေးစီမံကိန်း မူကြမ်းတွင် အရှေ့ဒေသ၌ နာမကျန်းကလေးစောင့်ရှောက်မှုကို ဆောင်ရွက်နိုင်သော အဆောက်အအုံ မရှိကြောင်း ဖော်ပြပြီး အရှေ့ဒေသတွင် စခန်းတစ်ခု ထားရှိရန် လေ့လာကာ မြှင့်တင်မည်ဟု ဆိုထားသည် (ထိုမူကြမ်း စာမျက်နှာ 23)။"
     }
    }
   },
@@ -103,6 +213,36 @@
     },
     "en": {
      "t": "In the city’s 2018 survey of people moving in and out, the top reasons people in their 20s to 40s gave for choosing a nearby town were “easy to get to work or school” and “convenient public transportation.”"
+    },
+    "pt": {
+     "t": "Na pesquisa da prefeitura com quem se muda para dentro e para fora da cidade (2018), os principais motivos que pessoas na faixa dos 20 aos 40 e poucos anos deram para escolher a cidade vizinha para onde se mudaram foram “facilidade para ir ao trabalho ou à escola” e “transporte público conveniente”."
+    },
+    "es": {
+     "t": "En la encuesta de la ciudad a quienes se mudan hacia y desde la ciudad (2018), los principales motivos que dieron las personas de 20 a 40 y tantos años para elegir la ciudad o el pueblo cercano al que se mudaron fueron “es fácil llegar al trabajo o a la escuela” y “el transporte público es conveniente”."
+    },
+    "vi": {
+     "t": "Trong cuộc khảo sát của thành phố về người chuyển đến và chuyển đi (năm 2018), những lý do hàng đầu mà người ở độ tuổi 20 đến 40 đưa ra khi chọn thành phố hoặc thị trấn gần đó để chuyển đến là “đi làm, đi học dễ dàng” và “giao thông công cộng thuận tiện”."
+    },
+    "tl": {
+     "t": "Sa survey ng lungsod sa mga lumilipat papasok at palabas (2018), ang pangunahing dahilan ng mga taong nasa edad 20 hanggang 40 sa pagpili ng kalapit na lungsod o bayan na paglilipatan ay “madaling pumasok sa trabaho o paaralan” at “maginhawa ang pampublikong transportasyon”."
+    },
+    "id": {
+     "t": "Dalam survei kota terhadap orang yang pindah masuk dan keluar (2018), alasan teratas yang disebut orang berusia 20-an sampai 40-an saat memilih kota atau kota kecil terdekat sebagai tempat pindah adalah “mudah pergi bekerja atau sekolah” dan “angkutan umum yang nyaman”."
+    },
+    "tr": {
+     "t": "Belediyenin taşınanlara yönelik anketinde (2018), yakındaki bir şehir ya da kasabaya taşınan 20’li ile 40’lı yaşlardaki kişilerin taşınacakları yeri seçerken verdikleri başlıca nedenler “işe ya da okula gitmenin kolay olması” ve “toplu taşımanın elverişli olması” idi."
+    },
+    "zh": {
+     "t": "在市2018年的迁出入者问卷中，迁往邻近市町的20多岁至40多岁的人，选择迁入地的理由中排在前列的是“上下班、上下学方便”和“公共交通便利”。"
+    },
+    "ko": {
+     "t": "시의 전출입자 설문 조사(2018년)에서 가까운 시·정으로 옮긴 20~40대가 이주지를 고른 이유의 상위는 「통근·통학이 쉽다」와 「대중교통이 편리하다」였습니다."
+    },
+    "ne": {
+     "t": "नगरको 2018 को बसाइँ आउने–जाने सर्वेक्षणमा नजिकका नगर वा कस्बामा सरेका 20 देखि 40 को दशकका मानिसले बस्ने ठाउँ छान्नुका कारणमध्ये माथिल्ला कारण “काम वा विद्यालय जान सजिलो” र “सार्वजनिक यातायात सुविधाजनक” थिए।"
+    },
+    "my": {
+     "t": "မြို့၏ 2018 ခုနှစ် ပြောင်းဝင်ပြောင်းထွက်သူ စစ်တမ်းတွင် အနီးအနားမြို့များသို့ ပြောင်းသွားသော အသက် 20 မှ 40 ကျော်များက ပြောင်းရွှေ့ရာနေရာ ရွေးချယ်ရခြင်း အကြောင်းရင်းများအနက် ထိပ်ဆုံးမှာ “အလုပ်၊ ကျောင်းသွားရလွယ်ခြင်း” နှင့် “အများသုံးသယ်ယူပို့ဆောင်ရေး အဆင်ပြေခြင်း” ဖြစ်သည်။"
     }
    }
   },
@@ -119,6 +259,36 @@
     },
     "en": {
      "t": "The Tokadai Line (Peachliner), which linked Tokadai with Komaki Station, closed in 2006. The Peach Bus now runs in its place."
+    },
+    "pt": {
+     "t": "A Linha Tokadai (Peachliner), que ligava Tokadai à Estação Komaki, foi desativada em 2006. Hoje, no lugar dela, circula o “Peach Bus”."
+    },
+    "es": {
+     "t": "La Línea Tokadai (Peachliner), que unía Tokadai con la estación de Komaki, cerró en 2006. Hoy, en su lugar, circula el “Peach Bus”."
+    },
+    "vi": {
+     "t": "Tuyến Tokadai (Peachliner) nối Tokadai với ga Komaki đã ngừng hoạt động vào năm 2006. Hiện nay thay vào đó là “Peach Bus” chạy."
+    },
+    "tl": {
+     "t": "Ang Tokadai Line (Peachliner), na nag-ugnay sa Tokadai at Komaki Station, ay isinara noong 2006. Sa ngayon, ang “Peach Bus” ang tumatakbo bilang kapalit nito."
+    },
+    "id": {
+     "t": "Jalur Tokadai (Peachliner) yang menghubungkan Tokadai dengan Stasiun Komaki ditutup pada 2006. Kini sebagai gantinya beroperasi “Peach Bus”."
+    },
+    "tr": {
+     "t": "Tokadai ile Komaki İstasyonu’nu birbirine bağlayan Tokadai Hattı (Peachliner) 2006’da kapatıldı. Şimdi onun yerine “Peach Bus” çalışıyor."
+    },
+    "zh": {
+     "t": "连接桃花台与小牧站的桃花台线（Peachliner）已于2006年停运，现在由“Peach Bus”巴士代替运行。"
+    },
+    "ko": {
+     "t": "도카다이와 고마키역을 잇던 도카다이선(피치라이너)은 2006년에 폐선되었고, 지금은 대신 「피치버스」가 다니고 있습니다."
+    },
+    "ne": {
+     "t": "तोकादाइ र कोमाकी स्टेसनलाई जोड्ने तोकादाइ लाइन (पिचलाइनर) 2006 मा बन्द भयो, र अहिले त्यसको सट्टा “पिच बस” चलिरहेको छ।"
+    },
+    "my": {
+     "t": "Tokadai နှင့် Komaki ဘူတာကို ဆက်သွယ်ပေးခဲ့သော Tokadai လိုင်း (Peachliner) သည် 2006 တွင် ရပ်ဆိုင်းခဲ့ပြီး ယခုအခါ ၎င်းအစား “Peach Bus” ဘတ်စ်ကား ပြေးဆွဲနေသည်။"
     }
    }
   },
@@ -135,6 +305,36 @@
     },
     "en": {
      "t": "Prefectural housing in the eastern area still has many empty units; in Koga, half the units are vacant. The buildings belong to Aichi Prefecture, so the city says it will work with the prefecture to widen their use."
+    },
+    "pt": {
+     "t": "As habitações provinciais da região leste continuam com muitas unidades vazias; no distrito de Koga, metade das unidades está vazia. Os prédios pertencem à Província de Aichi, por isso a prefeitura diz que vai trabalhar com a província para ampliar o uso deles."
+    },
+    "es": {
+     "t": "Las viviendas prefecturales de la zona este siguen teniendo muchas unidades vacías; en el distrito de Koga, la mitad de las unidades está vacía. Los edificios pertenecen a la Prefectura de Aichi, por lo que la ciudad dice que trabajará con la prefectura para ampliar sus usos."
+    },
+    "vi": {
+     "t": "Nhà ở do tỉnh quản lý ở khu vực phía đông vẫn còn nhiều căn bỏ trống; ở khu Koga, một nửa số căn đang trống. Các tòa nhà thuộc tỉnh Aichi, nên thành phố cho biết sẽ phối hợp với tỉnh để mở rộng cách sử dụng."
+    },
+    "tl": {
+     "t": "Marami pa ring bakanteng yunit sa pabahay ng prepektura sa silangang lugar; sa distrito ng Koga, kalahati ng mga yunit ay bakante. Pag-aari ng Prepektura ng Aichi ang mga gusali, kaya sinasabi ng lungsod na makikipagtulungan ito sa prepektura upang palawakin ang gamit ng mga ito."
+    },
+    "id": {
+     "t": "Perumahan prefektur di wilayah timur masih banyak unit kosong; di distrik Koga, separuh unitnya kosong. Gedung-gedung itu milik Prefektur Aichi, sehingga kota menyatakan akan bekerja sama dengan prefektur untuk memperluas pemanfaatannya."
+    },
+    "tr": {
+     "t": "Doğu bölgesindeki il konutlarında boş daire sayısı yüksek olmaya devam ediyor; Koga bölgesinde dairelerin yarısı boş. Binalar Aichi Prefektörlüğü’ne ait olduğundan, belediye kullanım alanlarını genişletmek için prefektörlükle birlikte çalışacağını söylüyor."
+    },
+    "zh": {
+     "t": "东部的县营住宅一直空置住房较多，其中古雅地区有一半住房是空的。这些楼房属于爱知县，所以市表示将与县合作，扩大它们的用途。"
+    },
+    "ko": {
+     "t": "동부의 현영주택은 빈 집이 많은 상태가 이어지고 있으며, 고가 지구에서는 호수의 절반이 비어 있습니다. 건물은 아이치현의 것이므로, 시는 현과 협력해 쓰임새를 넓히겠다고 합니다."
+    },
+    "ne": {
+     "t": "पूर्वी क्षेत्रका प्रिफेक्चरी आवासमा खाली कोठा धेरै भइरहेका छन्; कोगा क्षेत्रमा आधा कोठा खाली छन्। भवनहरू आइची प्रिफेक्चरका भएकाले नगरले प्रिफेक्चरसँग मिलेर तिनको प्रयोग फराकिलो पार्ने बताएको छ।"
+    },
+    "my": {
+     "t": "အရှေ့ဒေသရှိ ခရိုင်အိမ်ရာများတွင် လူမနေသော အခန်းများ ဆက်လက်များပြားနေပြီး Koga ဒေသတွင် အခန်းအရေအတွက်၏ တစ်ဝက်သည် လွတ်နေသည်။ အဆောက်အအုံများသည် Aichi ခရိုင်၏ ပိုင်ဆိုင်မှု ဖြစ်သောကြောင့် ခရိုင်နှင့် ပူးပေါင်း၍ အသုံးပြုပုံကို ချဲ့ထွင်မည်ဟု မြို့တော်က ဆိုသည်။"
     }
    }
   },
@@ -151,6 +351,36 @@
     },
     "en": {
      "t": "Nagoya Zokei University, formerly in Okusa, moved to Nagoya in 2022. Aichi Bunkyo University, also in Okusa, has announced that it will stop admitting new students from fiscal 2027."
+    },
+    "pt": {
+     "t": "A Universidade Nagoya Zokei, que ficava em Okusa, mudou-se para a cidade de Nagoya em 2022. A Universidade Aichi Bunkyo, também em Okusa, anunciou que deixará de receber novos alunos a partir do ano letivo de 2027."
+    },
+    "es": {
+     "t": "La Universidad Nagoya Zokei, que estaba en Okusa, se mudó a la ciudad de Nagoya en 2022. La Universidad Aichi Bunkyo, también en Okusa, anunció que dejará de admitir nuevos estudiantes a partir del año académico 2027."
+    },
+    "vi": {
+     "t": "Đại học Nagoya Zokei, trước đây ở Okusa, đã chuyển sang thành phố Nagoya vào năm 2022. Đại học Aichi Bunkyo, cũng ở Okusa, đã thông báo sẽ ngừng tuyển sinh viên mới từ năm học 2027."
+    },
+    "tl": {
+     "t": "Lumipat sa Nagoya noong 2022 ang Nagoya Zokei University na dating nasa Okusa. Ang Aichi Bunkyo University, na nasa Okusa rin, ay nag-anunsyo na titigil ito sa pagtanggap ng mga bagong mag-aaral mula sa taong panuruan 2027."
+    },
+    "id": {
+     "t": "Universitas Nagoya Zokei yang dulu berada di Okusa pindah ke Kota Nagoya pada 2022. Universitas Aichi Bunkyo, yang juga di Okusa, telah mengumumkan akan berhenti menerima mahasiswa baru mulai tahun ajaran 2027."
+    },
+    "tr": {
+     "t": "Okusa’daki Nagoya Zokei Üniversitesi 2022’de Nagoya şehrine taşındı. Yine Okusa’da bulunan Aichi Bunkyo Üniversitesi, 2027 akademik yılından itibaren yeni öğrenci almayı bırakacağını duyurdu."
+    },
+    "zh": {
+     "t": "原位于大草的名古屋造形大学已于2022年迁往名古屋市。同在大草的爱知文教大学已宣布，将从2027年度起停止招收学生。"
+    },
+    "ko": {
+     "t": "오쿠사에 있던 나고야조형대학은 2022년에 나고야시로 옮겼습니다. 같은 오쿠사의 아이치분쿄대학은 2027년도부터 학생 모집을 중단한다고 발표했습니다."
+    },
+    "ne": {
+     "t": "ओकुसामा रहेको नागोया कला विश्वविद्यालय 2022 मा नागोया नगरमा सर्‍यो। ओकुसामै रहेको आइची बुन्क्यो विश्वविद्यालयले आर्थिक वर्ष 2027 देखि नयाँ विद्यार्थी भर्ना बन्द गर्ने घोषणा गरेको छ।"
+    },
+    "my": {
+     "t": "Okusa တွင်ရှိခဲ့သော Nagoya Zokei တက္ကသိုလ်သည် 2022 တွင် Nagoya မြို့သို့ ပြောင်းရွှေ့ခဲ့သည်။ Okusa တွင်ပင်ရှိသော Aichi Bunkyo တက္ကသိုလ်ကမူ 2027 ဘဏ္ဍာနှစ်မှစ၍ ကျောင်းသားအသစ် လက်ခံခြင်းကို ရပ်ဆိုင်းမည်ဟု ကြေညာထားသည်။"
     }
    }
   }
@@ -195,6 +425,56 @@
      "h": "Kasugai: a closed elementary school became a gathering place with a library and children’s center",
      "t": "The city renovated the former Fujiyamadai Higashi Elementary School in Kozoji New Town and opened “Gruppo Fujito” in April 2018. It holds a library, a children’s center, a cafe, a community support center for older people and a gym. Before it opened, 62 people came to a meeting for residents who would help run it. The zoning (the rules on land use) was also changed so the building could be used this way.",
      "diff": "It is run by a community development company commissioned by the city. In the draft Eastern Area Promotion Plan, using an organization of this kind is something to be “studied in the future.”"
+    },
+    "pt": {
+     "h": "Kasugai: uma escola primária fechada virou um espaço de convivência com biblioteca e centro infantil",
+     "t": "A cidade reformou a antiga Escola Primária Fujiyamadai Higashi, em Kozoji New Town, e abriu o “Gruppo Fujito” em abril de 2018. Lá funcionam uma biblioteca, um centro infantil, um café, um centro de apoio comunitário para idosos, um ginásio e outros espaços. Antes da abertura, 62 pessoas compareceram a uma reunião para os moradores que ajudariam na gestão. O zoneamento (as regras de uso do solo) também foi alterado para que o prédio pudesse ser usado assim.",
+     "diff": "É administrado por uma empresa de desenvolvimento comunitário contratada pela prefeitura. No rascunho do Plano de Promoção da Região Leste, o uso de uma organização desse tipo aparece como algo a ser “estudado no futuro”."
+    },
+    "es": {
+     "h": "Kasugai: una escuela primaria cerrada se convirtió en un lugar de encuentro con biblioteca y centro infantil",
+     "t": "La ciudad remodeló la antigua Primaria Fujiyamadai Higashi, en Kozoji New Town, y abrió “Gruppo Fujito” en abril de 2018. Allí funcionan una biblioteca, un centro infantil, una cafetería, un centro comunitario de apoyo a personas mayores, un gimnasio y otros espacios. Antes de la apertura, 62 personas asistieron a una reunión para los residentes que ayudarían a administrarlo. También se cambió la zonificación (las reglas sobre el uso del suelo) para que el edificio pudiera usarse así.",
+     "diff": "Lo administra una empresa de desarrollo comunitario a la que la ciudad le encargó la tarea. En el borrador del Plan de Promoción de la Zona Este, usar una organización de este tipo figura como algo que se “estudiará en el futuro”."
+    },
+    "vi": {
+     "h": "Kasugai: trường tiểu học đã đóng cửa trở thành nơi giao lưu có thư viện và nhà thiếu nhi",
+     "t": "Thành phố cải tạo trường tiểu học Fujiyamadai Higashi cũ ở Kozoji New Town và mở “Gruppo Fujito” vào tháng 4 năm 2018. Nơi này có thư viện, nhà thiếu nhi, quán cà phê, trung tâm hỗ trợ người cao tuổi của khu dân cư, nhà thể chất và các không gian khác. Trước khi mở, 62 người đã đến buổi giải thích dành cho cư dân sẽ giúp vận hành. Quy định về mục đích sử dụng đất (quy tắc dùng đất) cũng được thay đổi để có thể dùng tòa nhà theo cách này.",
+     "diff": "Đơn vị vận hành là một công ty phát triển cộng đồng do thành phố giao việc. Trong dự thảo Kế hoạch Thúc đẩy Khu vực Đông, việc dùng một tổ chức đảm nhận vai trò như vậy được ghi là “sẽ xem xét trong tương lai”."
+    },
+    "tl": {
+     "h": "Kasugai: ang saradong elementary school ay naging lugar ng pagtitipon na may aklatan at children's center",
+     "t": "Inayos ng lungsod ang dating Fujiyamadai Higashi Elementary School sa Kozoji New Town at binuksan ang “Gruppo Fujito” noong Abril 2018. May aklatan ito, children's center, cafe, community support center para sa mga nakatatanda, gym at iba pa. Bago ito binuksan, 62 katao ang dumalo sa pulong para sa mga residenteng tutulong sa pagpapatakbo nito. Binago rin ang zoning (mga tuntunin sa paggamit ng lupa) para magamit ang gusali sa ganitong paraan.",
+     "diff": "Pinapatakbo ito ng isang kompanya sa pagpapaunlad ng komunidad na pinagkatiwalaan ng lungsod. Sa draft ng Eastern Area Promotion Plan, ang paggamit ng ganitong organisasyon ay nakasaad bilang bagay na “pag-aaralan sa hinaharap.”"
+    },
+    "id": {
+     "h": "Kasugai: sekolah dasar yang ditutup menjadi tempat pertemuan dengan perpustakaan dan pusat anak",
+     "t": "Kota merenovasi bekas SD Fujiyamadai Higashi di Kozoji New Town dan membuka “Gruppo Fujito” pada April 2018. Di dalamnya ada perpustakaan, pusat anak, kafe, pusat dukungan masyarakat untuk lansia, gedung olahraga, dan lainnya. Sebelum dibuka, 62 orang hadir di pertemuan untuk warga yang akan membantu pengelolaan. Zonasi (aturan penggunaan lahan) juga diubah agar bangunan itu dapat dipakai demikian.",
+     "diff": "Pengelolanya adalah perusahaan pengembangan komunitas yang ditugasi kota. Dalam rancangan Rencana Promosi Wilayah Timur, penggunaan organisasi semacam ini tercantum sebagai sesuatu yang akan “dikaji di masa depan”."
+    },
+    "tr": {
+     "h": "Kasugai: kapanan bir ilkokul, kütüphanesi ve çocuk merkezi olan bir buluşma yerine dönüştü",
+     "t": "Belediye, Kozoji New Town’daki eski Fujiyamadai Higashi İlkokulu’nu yeniledi ve “Gruppo Fujito”yu Nisan 2018’de açtı. İçinde kütüphane, çocuk merkezi, kafe, yaşlılar için bir bölge destek merkezi, spor salonu ve başka alanlar var. Açılıştan önce, işletmeye yardım edecek sakinler için yapılan bilgilendirme toplantısına 62 kişi katıldı. Binanın bu şekilde kullanılabilmesi için imar durumu (arazi kullanım kuralları) da değiştirildi.",
+     "diff": "İşletmesini belediyenin görevlendirdiği bir toplum geliştirme şirketi yürütüyor. Doğu Bölgesi Teşvik Planı taslağında bu tür bir kuruluşun kullanılması “gelecekte incelenecek” bir konu olarak geçiyor."
+    },
+    "zh": {
+     "h": "春日井市：关闭的小学，变成了有图书馆和儿童馆的交流场所",
+     "t": "春日井市改建了高藏寺新城的原藤山台东小学，于2018年4月开设了“Gruppo Fujito”。馆内设有图书馆、儿童馆、咖啡馆、社区综合支援中心、体育馆等。开设之前，协助运营的居民说明会有62人参加。为了让校舍能够使用，还变更了用途地域（关于土地用法的规定）。",
+     "diff": "运营方是受市委托的城镇建设公司。东部振兴构想的草案对于使用这类组织，写的是“将来再研究”。"
+    },
+    "ko": {
+     "h": "가스가이시: 폐교한 초등학교를 도서관과 아동관이 있는 교류의 장으로",
+     "t": "고조지 뉴타운의 옛 후지야마다이 히가시 초등학교를 고쳐 2018년 4월에 「그루포 후지토」를 열었습니다. 도서관, 아동관, 카페, 지역 포괄 지원 센터, 체육관 등이 들어 있습니다. 열기 전에, 운영을 돕는 주민 설명회에 62명이 모였습니다. 교사를 쓸 수 있도록 용도지역(토지 이용 규칙)도 바꾸었습니다.",
+     "diff": "운영은 시가 맡긴 마을 만들기 회사가 합니다. 동부 진흥 구상 안에서는 이런 역할의 조직을 쓰는 것을 「장래에는 검토」라고 하고 있습니다."
+    },
+    "ne": {
+     "h": "कासुगाइ नगर: बन्द भएको प्राथमिक विद्यालय पुस्तकालय र बाल केन्द्र भएको भेटघाटको ठाउँ बन्यो",
+     "t": "कासुगाइ नगरले कोजोजी न्यु टाउनको पुरानो फुजियामादाइ हिगाशी प्राथमिक विद्यालय मर्मत गरेर 2018 अप्रिलमा “ग्रुप्पो फुजितो” खोल्यो। यसमा पुस्तकालय, बाल केन्द्र, क्याफे, सामुदायिक एकीकृत सहयोग केन्द्र, व्यायामशाला आदि छन्। खुल्नुअघि सञ्चालनमा सघाउने बासिन्दाका लागि गरिएको जानकारी सभामा 62 जना जम्मा भए। विद्यालय भवन प्रयोग गर्न मिल्ने बनाउन जग्गा प्रयोगका नियम (जोनिङ) पनि बदलियो।",
+     "diff": "सञ्चालन नगरले जिम्मा दिएको सामुदायिक विकास कम्पनीले गर्छ। पूर्वी क्षेत्र प्रवर्द्धन योजनाको मस्यौदामा यस्तो भूमिका भएको संस्था प्रयोग गर्ने कुरा “भविष्यमा अध्ययन गरिने” भनिएको छ।"
+    },
+    "my": {
+     "h": "Kasugai မြို့: ပိတ်သွားသော မူလတန်းကျောင်းကို စာကြည့်တိုက်နှင့် ကလေးဌာန ပါသော တွေ့ဆုံရာနေရာ ဖြစ်စေခဲ့သည်",
+     "t": "Kasugai မြို့သည် Kozoji New Town ရှိ Fujiyamadai Higashi မူလတန်းကျောင်းဟောင်းကို ပြုပြင်ပြီး 2018 ခုနှစ် ဧပြီလတွင် “Gruppo Fujito” ကို ဖွင့်လှစ်ခဲ့သည်။ ထိုနေရာတွင် စာကြည့်တိုက်၊ ကလေးဌာန၊ ကော်ဖီဆိုင်၊ ရပ်ရွာဘက်စုံ ပံ့ပိုးမှုစင်တာ၊ အားကစားခန်းမ စသည်တို့ ပါဝင်သည်။ မဖွင့်မီ လည်ပတ်ရေးကို ကူညီမည့် ဒေသခံများအတွက် ရှင်းလင်းပွဲတွင် လူ 62 ဦး တက်ရောက်ခဲ့သည်။ ကျောင်းအဆောက်အအုံကို အသုံးပြုနိုင်စေရန် မြေအသုံးချမှုဇုန် (မြေအသုံးပြုမှု စည်းမျဉ်း) ကိုလည်း ပြောင်းလဲခဲ့သည်။",
+     "diff": "လည်ပတ်မှုကို မြို့က တာဝန်ပေးထားသော ရပ်ရွာဖွံ့ဖြိုးရေး ကုမ္ပဏီက ဆောင်ရွက်သည်။ အရှေ့ဒေသ မြှင့်တင်ရေးစီမံကိန်း မူကြမ်းတွင် ဤသို့သော တာဝန်ရှိသည့် အဖွဲ့အစည်းကို အသုံးပြုရန်မှာ “အနာဂတ်တွင် လေ့လာမည်” ဟု ဖော်ပြထားသည်။"
     }
    }
   },
@@ -248,6 +528,56 @@
      "h": "Seto: after 7 schools became one, each former site went its own way",
      "t": "In spring 2020 the city combined 7 elementary and junior high schools into one. A private elementary school opened on the former Motoyama Junior High site the next April. For the former Furuseto Elementary site, an operator that will build a soccer ground was chosen in 2023. The former Fukagawa Elementary site, however, was still unused in 2026, and the city has only begun drawing up a plan for it together with residents.",
      "diff": "Seto went from 7 schools to 1, while Phase 1 in Komaki goes from 8 to 4. Conditions such as who owns the land also differ from site to site."
+    },
+    "pt": {
+     "h": "Seto: depois que 7 escolas viraram uma, cada terreno seguiu um caminho",
+     "t": "Na primavera japonesa de 2020, a cidade reuniu em uma só 7 escolas primárias e secundárias. No terreno da antiga Escola Secundária Motoyama, uma escola primária particular abriu em abril do ano seguinte. Para o terreno da antiga Escola Primária Furuseto, uma empresa que vai construir campos de futebol e outros espaços foi escolhida em 2023. Já o terreno da antiga Escola Primária Fukagawa continuava sem uso em 2026, e a cidade acabou de começar a preparar, junto com os moradores, um plano para ele.",
+     "diff": "Seto passou de 7 escolas para 1, enquanto a 1ª fase em Komaki passa de 8 escolas para 4. As condições dos terrenos, como quem é o dono da terra, também variam de escola para escola."
+    },
+    "es": {
+     "h": "Seto: tras unir 7 escuelas en una, cada terreno siguió su propio camino",
+     "t": "En la primavera japonesa de 2020, la ciudad reunió en una sola 7 escuelas primarias y secundarias. En el terreno de la antigua Secundaria Motoyama, una escuela primaria privada abrió en abril del año siguiente. Para el terreno de la antigua Primaria Furuseto, en 2023 se eligió a una empresa que construirá canchas de fútbol y otros espacios. En cambio, el terreno de la antigua Primaria Fukagawa seguía sin uso en 2026, y la ciudad apenas ha empezado a preparar con los residentes un plan para él.",
+     "diff": "Seto pasó de 7 escuelas a 1, mientras que la fase 1 en Komaki pasa de 8 escuelas a 4. Las condiciones de los terrenos, como quién es el dueño de la tierra, también varían según la escuela."
+    },
+    "vi": {
+     "h": "Seto: sau khi gộp 7 trường lại, mỗi khu đất đi theo một hướng khác nhau",
+     "t": "Vào mùa xuân năm 2020 (ở Nhật), thành phố gộp 7 trường tiểu học và trung học cơ sở thành 1 trường. Tại khu đất của trường THCS Motoyama cũ, một trường tiểu học tư thục đã mở vào tháng 4 năm sau. Với khu đất của trường tiểu học Furuseto cũ, năm 2023 đã chọn được một đơn vị sẽ xây sân bóng đá và các công trình khác. Còn khu đất của trường tiểu học Fukagawa cũ vẫn chưa được dùng vào năm 2026, và thành phố vừa bắt đầu lập kế hoạch sử dụng cùng cư dân.",
+     "diff": "Seto đi từ 7 trường xuống 1, còn giai đoạn 1 ở Komaki đi từ 8 trường xuống 4. Điều kiện của khu đất, như chủ đất là ai, cũng khác nhau theo từng trường."
+    },
+    "tl": {
+     "h": "Seto: matapos pagsamahin ang 7 paaralan, kanya-kanyang landas ang tinahak ng bawat dating lupa",
+     "t": "Noong tagsibol ng 2020 (sa Japan), pinagsama ng lungsod sa 1 ang 7 elementary at junior high school. Sa dating lupa ng Motoyama Junior High School, nagbukas ng pribadong elementary school noong Abril ng sumunod na taon. Para sa dating lupa ng Furuseto Elementary School, pinili noong 2023 ang isang operator na magtatayo ng soccer ground at iba pa. Samantala, hindi pa rin nagagamit noong 2026 ang dating lupa ng Fukagawa Elementary School, at nagsisimula pa lamang ang lungsod na gumawa ng plano para rito kasama ng mga residente.",
+     "diff": "Mula 7 paaralan tungong 1 ang Seto, samantalang mula 8 tungong 4 ang Bahagi 1 sa Komaki. Magkakaiba rin sa bawat paaralan ang kalagayan ng lupa, tulad ng kung sino ang may-ari."
+    },
+    "id": {
+     "h": "Seto: setelah 7 sekolah digabung, tiap bekas lahan berjalan ke arah yang berbeda",
+     "t": "Pada musim semi 2020 (di Jepang), kota menggabungkan 7 SD dan SMP menjadi 1 sekolah. Di bekas lahan SMP Motoyama, sebuah SD swasta dibuka pada April tahun berikutnya. Untuk bekas lahan SD Furuseto, pada 2023 dipilih pengelola yang akan membangun lapangan sepak bola dan sebagainya. Sementara itu, bekas lahan SD Fukagawa masih belum dipakai pada 2026, dan kota baru mulai menyusun rencana untuk lahan itu bersama warga.",
+     "diff": "Seto beralih dari 7 sekolah menjadi 1, sedangkan tahap 1 di Komaki dari 8 sekolah menjadi 4. Kondisi lahan, seperti siapa pemiliknya, juga berbeda untuk tiap sekolah."
+    },
+    "tr": {
+     "h": "Seto: 7 okul birleştirildikten sonra, her eski arazi ayrı bir yol izledi",
+     "t": "2020 baharında (Japonya’da) belediye 7 ilkokul ve ortaokulu 1 okulda birleştirdi. Eski Motoyama Ortaokulu’nun arazisinde ertesi yılın Nisan ayında özel bir ilkokul açıldı. Eski Furuseto İlkokulu’nun arazisi için, futbol sahası gibi alanlar yapacak bir işletmeci 2023’te seçildi. Buna karşılık eski Fukagawa İlkokulu’nun arazisi 2026’da hâlâ kullanılmıyordu ve belediye bu arazi için sakinlerle birlikte bir plan hazırlamaya yeni başladı.",
+     "diff": "Seto 7 okuldan 1’e inerken, Komaki’nin 1. aşaması 8 okuldan 4’e iniyor. Arazinin kime ait olduğu gibi koşullar da okuldan okula farklı."
+    },
+    "zh": {
+     "h": "濑户市：7所学校合并之后，各个旧址的进展各不相同",
+     "t": "2020年春天，7所中小学合并为1所。本山中学的旧址上，次年4月开设了一所私立小学。古濑户小学的旧址，要建足球场等设施的运营方在2023年确定。而深川小学的旧址到2026年仍未使用，市里刚刚开始与居民一起制定用途计划。",
+     "diff": "濑户市是7所合并为1所，小牧市的第1期则是8所变为4所。土地归谁所有等旧址的条件，每所学校也各不相同。"
+    },
+    "ko": {
+     "h": "세토시: 7개 학교를 합친 뒤, 터마다 진행 방식이 갈렸다",
+     "t": "2020년 봄에 초·중학교 7개를 1개로 합쳤습니다. 모토야마 중학교 터에는 이듬해 4월에 사립 초등학교가 문을 열었습니다. 후루세토 초등학교 터는 축구장 등을 만드는 사업자가 2023년에 정해졌습니다. 한편 후카가와 초등학교 터는 2026년에도 아직 쓰이지 않고 있으며, 주민과 함께 쓰임새 계획을 막 세우기 시작한 참입니다.",
+     "diff": "세토시는 7개 학교를 1개로, 고마키시의 제1기는 8개 학교를 4개로 합칩니다. 땅 주인 등 터의 조건도 학교마다 다릅니다."
+    },
+    "ne": {
+     "h": "सेतो नगर: 7 वटा विद्यालय गाभेपछि, पुराना जग्गाहरू आआफ्नै बाटो गए",
+     "t": "2020 को वसन्तमा 7 वटा प्राथमिक र निम्न माध्यमिक विद्यालयलाई 1 वटामा गाभियो। मोतोयामा निम्न माध्यमिक विद्यालयको पुरानो जग्गामा अर्को वर्षको अप्रिलमा निजी प्राथमिक विद्यालय खुल्यो। फुरुसेतो प्राथमिक विद्यालयको पुरानो जग्गामा फुटबल मैदान आदि बनाउने सञ्चालक 2023 मा तोकियो। तर फुकागावा प्राथमिक विद्यालयको पुरानो जग्गा 2026 मा पनि प्रयोगविहीन छ, र बासिन्दासँग मिलेर प्रयोगको योजना बनाउन भर्खरै थालिएको छ।",
+     "diff": "सेतो नगरले 7 वटा विद्यालयलाई 1 वटा बनायो, जबकि कोमाकीको पहिलो चरणमा 8 वटा विद्यालय 4 वटा हुनेछन्। जग्गा कसको हो जस्ता पुरानो जग्गाका सर्त पनि विद्यालयअनुसार फरक छन्।"
+    },
+    "my": {
+     "h": "Seto မြို့: ကျောင်း 7 ကျောင်း ပေါင်းပြီးနောက် ကျောင်းဟောင်းမြေတစ်ခုချင်း ခရီးကွဲသွားသည်",
+     "t": "2020 နွေဦးတွင် မူလတန်းနှင့် အလယ်တန်းကျောင်း 7 ကျောင်းကို 1 ကျောင်းအဖြစ် ပေါင်းစည်းခဲ့သည်။ Motoyama အလယ်တန်းကျောင်းဟောင်းမြေတွင် နောက်နှစ် ဧပြီလတွင် ပုဂ္ဂလိက မူလတန်းကျောင်းတစ်ခု ဖွင့်လှစ်ခဲ့သည်။ Furuseto မူလတန်းကျောင်းဟောင်းမြေကို ဘောလုံးကွင်း စသည် ဆောက်မည့် လုပ်ငန်းရှင်ကို 2023 တွင် ရွေးချယ်ခဲ့သည်။ သို့သော် Fukagawa မူလတန်းကျောင်းဟောင်းမြေမှာ 2026 တွင်ပင် အသုံးမပြုသေးဘဲ ဒေသခံများနှင့်အတူ အသုံးပြုပုံအစီအစဉ် စတင်ရေးဆွဲနေသည့် အဆင့်သာ ရှိသေးသည်။",
+     "diff": "Seto မြို့သည် ကျောင်း 7 ကျောင်းကို 1 ကျောင်းအဖြစ် ပေါင်းခဲ့ပြီး Komaki ၏ ပထမအဆင့်မှာ ကျောင်း 8 ကျောင်းကို 4 ကျောင်း ဖြစ်စေမည်။ မြေပိုင်ရှင် စသည့် ကျောင်းဟောင်းမြေ၏ အခြေအနေများလည်း ကျောင်းအလိုက် ကွာခြားသည်။"
     }
    }
   },
@@ -281,6 +611,56 @@
      "h": "Seto: a place to meet local people at the heart of the combined school",
      "t": "Nijinooka Gakuen, opened in April 2020, is the city’s first combined elementary and junior high school, created from 5 elementary and 2 junior high schools. An open library and multipurpose space sit at the center of the school so that local people and children meet naturally.",
      "diff": "Seto built a new school when it combined the 7. Phase 1 in Komaki will have 4 schools: 2 elementary and 2 junior high."
+    },
+    "pt": {
+     "h": "Seto: no coração da escola reunida, um lugar para encontrar a comunidade",
+     "t": "A Nijinooka Gakuen, aberta em abril de 2020, é a primeira escola integrada de primária e secundária da cidade, criada a partir de 5 escolas primárias e 2 escolas secundárias. Uma biblioteca aberta e um espaço multiuso ficam no centro da escola, para que o encontro entre moradores e crianças aconteça naturalmente.",
+     "diff": "Seto construiu uma escola nova ao reunir as 7. A 1ª fase em Komaki prevê 4 escolas: 2 primárias e 2 secundárias."
+    },
+    "es": {
+     "h": "Seto: en el centro de la escuela unificada, un lugar para encontrarse con la gente de la zona",
+     "t": "Nijinooka Gakuen, inaugurada en abril de 2020, es la primera escuela integrada de primaria y secundaria de la ciudad, creada a partir de 5 primarias y 2 secundarias. Una biblioteca abierta y un espacio multiusos están en el centro de la escuela para que el encuentro entre la gente de la zona y los niños ocurra de forma natural.",
+     "diff": "Seto construyó una escuela nueva al unir las 7. La fase 1 en Komaki tendrá 4 escuelas: 2 primarias y 2 secundarias."
+    },
+    "vi": {
+     "h": "Seto: ở giữa ngôi trường được gộp lại có nơi để gặp gỡ người dân địa phương",
+     "t": "Nijinooka Gakuen, mở vào tháng 4 năm 2020, là trường liên cấp tiểu học – THCS đầu tiên của thành phố, được lập từ 5 trường tiểu học và 2 trường THCS. Thư viện thoáng và không gian đa năng được đặt ở trung tâm trường để người dân địa phương và trẻ em tự nhiên giao lưu với nhau.",
+     "diff": "Seto đã xây một trường mới khi gộp 7 trường. Giai đoạn 1 ở Komaki sẽ có 4 trường: 2 tiểu học và 2 THCS."
+    },
+    "tl": {
+     "h": "Seto: sa gitna ng pinagsamang paaralan, isang lugar para makipagkita sa mga taga-roon",
+     "t": "Ang Nijinooka Gakuen, na nagbukas noong Abril 2020, ay ang kauna-unahang pinagsamang elementary at junior high school ng lungsod, na binuo mula sa 5 elementary at 2 junior high school. May bukas na aklatan at multipurpose space sa gitna ng paaralan upang natural na magkita ang mga taga-roon at ang mga bata.",
+     "diff": "Nagtayo ang Seto ng bagong paaralan nang pagsamahin nito ang 7. Magkakaroon ang Bahagi 1 sa Komaki ng 4 na paaralan: 2 elementary at 2 junior high."
+    },
+    "id": {
+     "h": "Seto: di jantung sekolah gabungan, ada tempat bertemu warga setempat",
+     "t": "Nijinooka Gakuen, yang dibuka pada April 2020, adalah sekolah terpadu SD–SMP pertama di kota ini, dibentuk dari 5 SD dan 2 SMP. Perpustakaan terbuka dan ruang serbaguna ditempatkan di pusat sekolah agar warga setempat dan anak-anak bertemu secara alami.",
+     "diff": "Seto membangun sekolah baru ketika menggabungkan 7 sekolah. Tahap 1 di Komaki direncanakan 4 sekolah: 2 SD dan 2 SMP."
+    },
+    "tr": {
+     "h": "Seto: birleştirilen okulun tam ortasında yöre halkıyla buluşulan bir yer kuruldu",
+     "t": "Nisan 2020’de açılan Nijinooka Gakuen, 5 ilkokul ve 2 ortaokuldan oluşturulan, şehrin ilk birleşik ilkokul-ortaokulu. Yöre halkıyla çocukların kendiliğinden buluşması için okulun ortasına açık bir kütüphane ve çok amaçlı bir alan yerleştirilmiş.",
+     "diff": "Seto, 7 okulu birleştirirken yeni bir okul yaptı. Komaki’nin 1. aşamasında 4 okul olacak: 2 ilkokul ve 2 ortaokul."
+    },
+    "zh": {
+     "h": "濑户市：在合并后学校的中心，建起了与当地居民交流的场所",
+     "t": "2020年4月开办的“虹之丘学园”由5所小学和2所中学合并而成，是全市首所中小学一贯制学校。学校中心设有开放式的图书室和多功能空间，让当地居民与孩子自然地交流。",
+     "diff": "濑户市在合并7所学校时新建了学校。小牧市的第1期计划合并为4所学校：2所小学和2所中学。"
+    },
+    "ko": {
+     "h": "세토시: 합친 학교의 한가운데에 지역 사람과 만나는 곳을 만들었다",
+     "t": "2020년 4월에 문을 연 「니지노오카 학원」은 초등학교 5개와 중학교 2개를 합친, 시에서 처음 생긴 초·중 일관 학교입니다. 탁 트인 라이브러리와 다목적 공간을 학교 한가운데에 두어, 지역 사람과 아이들의 교류가 자연스럽게 생기도록 했습니다.",
+     "diff": "세토시는 7개 학교를 합칠 때 새 학교를 지었습니다. 고마키시의 제1기는 초등학교 2개와 중학교 2개, 모두 4개 학교로 하는 계획입니다."
+    },
+    "ne": {
+     "h": "सेतो नगर: गाभिएको विद्यालयको बीचमा स्थानीय मानिससँग भेट हुने ठाउँ बनाइयो",
+     "t": "2020 अप्रिलमा खुलेको “निजिनोओका गाकुएन” 5 वटा प्राथमिक र 2 वटा निम्न माध्यमिक विद्यालय गाभेर बनेको नगरको पहिलो प्राथमिक–निम्न माध्यमिक एकीकृत विद्यालय हो। खुला पुस्तकालय र बहुउद्देश्यीय ठाउँ विद्यालयको बीचमा राखिएकाले स्थानीय मानिस र बालबालिकाबीच आपसी भेटघाट स्वाभाविक रूपमा हुन्छ।",
+     "diff": "सेतो नगरले 7 वटा विद्यालय गाभ्दा नयाँ विद्यालय बनायो। कोमाकीको पहिलो चरणमा 2 वटा प्राथमिक र 2 वटा निम्न माध्यमिक गरी 4 वटा विद्यालय बनाउने योजना छ।"
+    },
+    "my": {
+     "h": "Seto မြို့: ပေါင်းစည်းထားသော ကျောင်း၏ အလယ်တွင် ဒေသခံများနှင့် ဆုံတွေ့ရာနေရာ ဖန်တီးခဲ့သည်",
+     "t": "2020 ခုနှစ် ဧပြီလတွင် ဖွင့်လှစ်သော “Nijinooka Gakuen” သည် မူလတန်းကျောင်း 5 ကျောင်းနှင့် အလယ်တန်းကျောင်း 2 ကျောင်းကို ပေါင်းစည်းထားသော မြို့၏ ပထမဆုံး မူလတန်း–အလယ်တန်း ပေါင်းစပ်ကျောင်း ဖြစ်သည်။ ပွင့်လင်းသော စာကြည့်ခန်းနှင့် ဘက်စုံသုံးနေရာကို ကျောင်း၏ အလယ်တွင် ထားရှိထားသဖြင့် ဒေသခံများနှင့် ကလေးများ သဘာဝကျကျ ဆုံတွေ့ဆက်ဆံနိုင်သည်။",
+     "diff": "Seto မြို့သည် ကျောင်း 7 ကျောင်းကို ပေါင်းသည့်အခါ ကျောင်းအသစ် တည်ဆောက်ခဲ့သည်။ Komaki ၏ ပထမအဆင့်တွင် မူလတန်း 2 ကျောင်းနှင့် အလယ်တန်း 2 ကျောင်း၊ စုစုပေါင်း 4 ကျောင်း ဖြစ်စေရန် စီစဉ်ထားသည်။"
     }
    }
   },
@@ -322,6 +702,56 @@
      "h": "Gifu: a closed school building became a junior high school for students who had stopped attending",
      "t": "The city decided how to use an elementary school closed in March 2017 after talks with local people and a public comment period. It linked the building with support for children not attending school, an issue the city was facing, and opened Sojun Junior High School in April 2021. The whole school takes about 40 students, who can come from anywhere in the city.",
      "diff": "Sojun is a school where students take classes and graduate. What the Komaki draft mentions is a comprehensive education support center, not a new school."
+    },
+    "pt": {
+     "h": "Gifu: um prédio escolar fechado virou uma escola secundária para estudantes que passaram por um período sem frequentar a escola",
+     "t": "O uso de uma escola primária fechada em março de 2017 foi decidido depois de conversas com a comunidade local e de uma consulta pública. A cidade ligou o prédio ao apoio a crianças que não frequentam a escola, um problema que enfrentava, e abriu a Escola Secundária Sojun em abril de 2021. A escola inteira tem cerca de 40 vagas, e os estudantes podem vir de qualquer lugar da cidade.",
+     "diff": "A Sojun é uma “escola” em que os estudantes assistem às aulas e se formam. O que o rascunho de Komaki menciona é um “centro integrado de apoio à educação”, e não um plano de criar uma escola."
+    },
+    "es": {
+     "h": "Gifu: un edificio escolar cerrado se convirtió en una secundaria para estudiantes que dejaron de asistir a clases",
+     "t": "La ciudad decidió cómo usar una escuela primaria cerrada en marzo de 2017 después de conversar con la gente de la zona y de una consulta pública. Vinculó el edificio con el apoyo a los niños que no asisten a la escuela, un problema que la ciudad enfrentaba, y abrió la Secundaria Sojun en abril de 2021. La escuela completa tiene cupo para unos 40 estudiantes, que pueden venir de cualquier parte de la ciudad.",
+     "diff": "Sojun es una “escuela” en la que los estudiantes toman clases y se gradúan. Lo que menciona el borrador de Komaki es un “centro integral de apoyo educativo”, no un plan para crear una escuela."
+    },
+    "vi": {
+     "h": "Gifu: tòa nhà trường học đã đóng cửa trở thành trường THCS cho học sinh từng nghỉ học",
+     "t": "Thành phố quyết định cách dùng một trường tiểu học đã đóng cửa vào tháng 3 năm 2017 sau khi trao đổi với người dân địa phương và lấy ý kiến công chúng. Thành phố gắn tòa nhà với việc hỗ trợ trẻ không đến trường, một vấn đề thành phố đang gặp, và mở trường THCS Sojun vào tháng 4 năm 2021. Toàn trường có sức chứa khoảng 40 học sinh, và học sinh có thể đến từ bất kỳ đâu trong thành phố.",
+     "diff": "Sojun là một “trường học” nơi học sinh học và tốt nghiệp. Điều dự thảo của Komaki nêu là một “trung tâm hỗ trợ giáo dục tổng hợp”, không phải kế hoạch lập một trường học."
+    },
+    "tl": {
+     "h": "Gifu: ang saradong gusali ng paaralan ay naging junior high school para sa mga mag-aaral na tumigil sa pagpasok",
+     "t": "Napagpasyahan ng lungsod ang gamit ng isang elementary school na isinara noong Marso 2017 matapos makipag-usap sa mga taga-roon at magsagawa ng public comment. Iniugnay nito ang gusali sa suporta sa mga batang hindi pumapasok sa paaralan, isang suliraning kinakaharap ng lungsod, at binuksan ang Sojun Junior High School noong Abril 2021. Mga 40 mag-aaral ang kapasidad ng buong paaralan, at maaaring manggaling sa kahit saang bahagi ng lungsod ang mga mag-aaral.",
+     "diff": "Ang Sojun ay isang “paaralan” kung saan nag-aaral at nagtatapos ang mga mag-aaral. Ang binabanggit ng draft ng Komaki ay isang “comprehensive education support center,” hindi plano na magtayo ng paaralan."
+    },
+    "id": {
+     "h": "Gifu: gedung sekolah yang ditutup menjadi SMP bagi siswa yang pernah berhenti bersekolah",
+     "t": "Kota menentukan pemanfaatan sebuah SD yang ditutup pada Maret 2017 setelah berbicara dengan warga setempat dan melalui masa masukan publik. Kota mengaitkan gedung itu dengan dukungan bagi anak yang tidak bersekolah, masalah yang dihadapi kota, dan membuka SMP Sojun pada April 2021. Daya tampung seluruh sekolah sekitar 40 siswa, yang boleh datang dari mana saja di dalam kota.",
+     "diff": "Sojun adalah “sekolah” tempat siswa mengikuti pelajaran dan lulus. Yang disebut dalam rancangan Komaki adalah “pusat dukungan pendidikan terpadu”, bukan rencana mendirikan sekolah."
+    },
+    "tr": {
+     "h": "Gifu: kapanan bir okul binası, okula gitmeyi bırakmış öğrenciler için bir ortaokula dönüştü",
+     "t": "Belediye, Mart 2017’de kapanan bir ilkokulun nasıl kullanılacağına, yöre halkıyla konuştuktan ve kamuoyu görüşü aldıktan sonra karar verdi. Binayı, şehrin karşılaştığı bir sorun olan okula gitmeyen çocuklara destekle ilişkilendirdi ve Nisan 2021’de Sojun Ortaokulu’nu açtı. Okulun toplam kontenjanı yaklaşık 40 öğrenci ve öğrenciler şehrin her yerinden gelebiliyor.",
+     "diff": "Sojun, öğrencilerin ders alıp mezun olduğu bir “okul”. Komaki taslağında geçen ise bir “kapsamlı eğitim destek merkezi”; yeni bir okul kurma planı değil."
+    },
+    "zh": {
+     "h": "岐阜市：在关闭学校的校舍里，开办了面向有过不上学经历的学生的中学",
+     "t": "对于2017年3月关闭的一所小学，市里与当地居民商量，并经过公开征求意见后，决定了它的用途。结合市里面临的不上学支援课题，于2021年4月开办了“草润中学”。全校定员约40人，市内任何地方的学生都可以就读。",
+     "diff": "草润中学是上课并能毕业的“学校”。小牧市草案里写的是“综合教育支援中心”，并不是建新学校的计划。"
+    },
+    "ko": {
+     "h": "기후시: 폐교한 교사에 학교에 다니기 어려웠던 학생을 위한 중학교를 열었다",
+     "t": "2017년 3월에 문을 닫은 초등학교의 쓰임새를 지역과 이야기하고 퍼블릭 코멘트(의견 모집)도 거쳐 정했습니다. 시의 과제였던 등교 거부 지원과 연결해 2021년 4월에 「소준 중학교」를 열었습니다. 정원은 전교 40명 정도이며, 시 안 어디에서든 다닐 수 있습니다.",
+     "diff": "소준 중학교는 수업을 받고 졸업하는 「학교」입니다. 고마키시의 안에 있는 것은 「종합교육지원센터」이며, 학교를 만드는 계획이 아닙니다."
+    },
+    "ne": {
+     "h": "गिफु नगर: बन्द भएको विद्यालयको भवनमा विद्यालय जान नसकेका विद्यार्थीका लागि निम्न माध्यमिक विद्यालय खोलियो",
+     "t": "2017 मार्चमा बन्द भएको प्राथमिक विद्यालयको प्रयोग स्थानीय मानिससँगको छलफल र सार्वजनिक राय संकलनपछि तय गरियो। नगरको समस्या रहेको विद्यालय नजाने बालबालिकालाई सहयोगसँग जोडेर 2021 अप्रिलमा “सोजुन निम्न माध्यमिक विद्यालय” खोलियो। पूरै विद्यालयको क्षमता करिब 40 जना हो, र नगरको जुनसुकै ठाउँबाट आउन सकिन्छ।",
+     "diff": "सोजुन निम्न माध्यमिक विद्यालय कक्षा लिएर स्नातक हुने “विद्यालय” हो। कोमाकीको मस्यौदामा भएको “समग्र शिक्षा सहयोग केन्द्र” हो, विद्यालय बनाउने योजना होइन।"
+    },
+    "my": {
+     "h": "Gifu မြို့: ပိတ်သွားသော ကျောင်းအဆောက်အအုံတွင် ကျောင်းမတက်နိုင်ခဲ့သော ကျောင်းသားများအတွက် အလယ်တန်းကျောင်း ဖွင့်လှစ်ခဲ့သည်",
+     "t": "2017 ခုနှစ် မတ်လတွင် ပိတ်သွားသော မူလတန်းကျောင်း၏ အသုံးပြုပုံကို ဒေသခံများနှင့် ဆွေးနွေးပြီး အများပြည်သူ အကြံပြုချက် ကောက်ခံခြင်းကိုလည်း ဖြတ်သန်းကာ ဆုံးဖြတ်ခဲ့သည်။ မြို့၏ ပြဿနာဖြစ်သော ကျောင်းမတက်သည့် ကလေးများအတွက် ပံ့ပိုးမှုနှင့် ချိတ်ဆက်ပြီး 2021 ခုနှစ် ဧပြီလတွင် “Sojun အလယ်တန်းကျောင်း” ကို ဖွင့်လှစ်ခဲ့သည်။ ကျောင်းတစ်ခုလုံး၏ လက်ခံနိုင်သူ အရေအတွက်မှာ 40 ဦးခန့် ဖြစ်ပြီး မြို့အတွင်း မည်သည့်နေရာမှမဆို တက်နိုင်သည်။",
+     "diff": "Sojun အလယ်တန်းကျောင်းသည် အတန်းတက်ပြီး ကျောင်းပြီးမြောက်သော “ကျောင်း” ဖြစ်သည်။ Komaki ၏ မူကြမ်းတွင် ပါသည်မှာ “ဘက်စုံ ပညာရေးပံ့ပိုးမှုစင်တာ” ဖြစ်ပြီး ကျောင်းတည်ဆောက်မည့် အစီအစဉ် မဟုတ်ပါ။"
     }
    }
   },
@@ -355,6 +785,56 @@
      "h": "Kasugai: in a hilly housing estate, a residents’ nonprofit runs rides",
      "t": "In the Ishiodai district, aging and steep hills raised worries about how people would get around after giving up driving. Volunteers from neighborhood associations, seniors’ clubs and other groups set up a nonprofit, and since October 2022 it has given rides between homes and clinics, shops and bus stops. In February 2023 a self-driving vehicle serving 128 stops was added.",
      "diff": "The city provides the vehicle and garage, and a university and companies support the self-driving and booking systems. Residents are not running it alone."
+    },
+    "pt": {
+     "h": "Kasugai: num conjunto residencial cheio de ladeiras, uma organização sem fins lucrativos dos moradores faz o transporte de ida e volta",
+     "t": "No bairro de Ishiodai, o envelhecimento e as ladeiras faziam as pessoas se preocuparem com como se deslocar depois de devolver a carteira de motorista. Voluntários de associações de bairro, clubes de idosos e outros grupos criaram uma organização sem fins lucrativos e, desde outubro de 2022, fazem o transporte entre as casas e hospitais, lojas, pontos de ônibus e outros lugares. Em fevereiro de 2023, entrou também um sistema com veículo autônomo que percorre 128 pontos de parada.",
+     "diff": "O veículo e a garagem são fornecidos pela prefeitura, e o sistema de direção autônoma e de reservas conta com o apoio de uma universidade e de empresas. Os moradores não tocam o serviço sozinhos."
+    },
+    "es": {
+     "h": "Kasugai: en una zona residencial con muchas cuestas, una organización sin fines de lucro de los residentes hace viajes de ida y vuelta",
+     "t": "En el distrito de Ishiodai, el envejecimiento y las cuestas generaban preocupación por cómo se movería la gente después de dejar de manejar. Voluntarios de juntas vecinales, clubes de personas mayores y otros grupos formaron una organización sin fines de lucro y, desde octubre de 2022, llevan y traen a las personas entre sus casas y hospitales, tiendas, paradas de bus y otros lugares. En febrero de 2023 se sumó un sistema con un vehículo autónomo que recorre 128 paradas.",
+     "diff": "La ciudad aporta el vehículo y la cochera, y universidades y empresas respaldan el sistema de conducción autónoma y de reservas. No es algo que los residentes sostengan solos."
+    },
+    "vi": {
+     "h": "Kasugai: ở khu dân cư nhiều dốc, một tổ chức phi lợi nhuận của cư dân chạy xe đưa đón",
+     "t": "Ở khu Ishiodai, tuổi già và những con dốc khiến người ta lo về việc đi lại sau khi trả bằng lái. Các tình nguyện viên từ hội khu phố, câu lạc bộ người cao tuổi và các nhóm khác đã lập một tổ chức phi lợi nhuận, và từ tháng 10 năm 2022 đưa đón người dân giữa nhà với bệnh viện, cửa hàng, trạm xe buýt và những nơi khác. Từ tháng 2 năm 2023, có thêm hệ thống xe tự lái chạy qua 128 điểm dừng.",
+     "diff": "Xe và nhà để xe do thành phố chuẩn bị, còn hệ thống tự lái và đặt xe được trường đại học và doanh nghiệp hỗ trợ. Không phải chỉ riêng cư dân vận hành."
+    },
+    "tl": {
+     "h": "Kasugai: sa isang maburol na subdivision, ang nonprofit ng mga residente ay nagpapatakbo ng sundo-hatid na sasakyan",
+     "t": "Sa distrito ng Ishiodai, dahil sa pagtanda ng populasyon at mga paahon, nag-alala ang mga tao kung paano sila makakapaglakbay pagkatapos isuko ang lisensya sa pagmamaneho. Bumuo ng nonprofit na organisasyon ang mga boluntaryo mula sa mga samahan ng kapitbahayan, club ng mga nakatatanda at iba pang grupo, at mula Oktubre 2022, naghahatid-sundo ito sa pagitan ng mga bahay at ng mga klinika, tindahan, hintayan ng bus at iba pa. Noong Pebrero 2023, nadagdagan pa ng isang sistemang sasakyang self-driving na umiikot sa 128 hintuan.",
+     "diff": "Ang lungsod ang naghahanda ng sasakyan at garahe, at sinusuportahan ng isang unibersidad at mga kompanya ang self-driving at sistema ng reserbasyon. Hindi mga residente lamang ang nagpapatakbo nito."
+    },
+    "id": {
+     "h": "Kasugai: di kompleks perumahan yang berbukit, organisasi nirlaba warga menjalankan mobil antar-jemput",
+     "t": "Di distrik Ishiodai, penuaan dan jalanan menanjak membuat orang cemas tentang cara bepergian setelah mengembalikan SIM. Relawan dari paguyuban lingkungan, klub lansia, dan kelompok lain mendirikan organisasi nirlaba, dan sejak Oktober 2022 mereka mengantar-jemput orang antara rumah dengan klinik, toko, halte bus, dan tempat lain. Mulai Februari 2023, ditambahkan pula sistem mobil swakemudi yang berkeliling di 128 halte.",
+     "diff": "Mobil dan garasinya disiapkan kota, sedangkan sistem swakemudi dan pemesanan didukung universitas dan perusahaan. Tidak dijalankan oleh warga saja."
+    },
+    "tr": {
+     "h": "Kasugai: eğimli bir sitede, sakinlerin kâr amacı gütmeyen derneği götürüp getiren araçlar çalıştırıyor",
+     "t": "Ishiodai bölgesinde yaşlanma ve dik yokuşlar yüzünden, ehliyetini bıraktıktan sonra insanların nasıl ulaşım sağlayacağı kaygı konusuydu. Mahalle dernekleri, yaşlı kulüpleri ve başka grupların gönüllüleri kâr amacı gütmeyen bir kuruluş kurdu ve Ekim 2022’den beri evlerle klinikler, dükkânlar, otobüs durakları ve başka yerler arasında gidiş-dönüş taşıma yapıyor. Şubat 2023’te 128 durağı dolaşan sürücüsüz bir araç sistemi de eklendi.",
+     "diff": "Araç ve garajı belediye hazırlıyor; sürücüsüz sistemi ve rezervasyon sistemini bir üniversite ile şirketler destekliyor. Yalnızca sakinler yürütmüyor."
+    },
+    "zh": {
+     "h": "春日井市：在坡道多的住宅区，居民的NPO开车接送",
+     "t": "石尾台地区因老龄化和坡道多，人们担心放弃驾照之后怎么出行。町内会和老年人俱乐部等的志愿者成立了NPO法人，从2022年10月起，在住家与医院、商店、公交站等之间接送。2023年2月起，又增加了用自动驾驶车辆巡回128个停靠点的做法。",
+     "diff": "车辆和车库由市提供，自动驾驶和预约系统则由大学和企业支持，并不是只靠居民在运转。"
+    },
+    "ko": {
+     "h": "가스가이시: 언덕이 많은 단지에서 주민 NPO가 태워다 주는 차를 운행하고 있다",
+     "t": "고령화와 비탈길 때문에 운전면허를 반납한 뒤의 이동이 걱정되던 이시오다이 지구. 자치회와 노인 클럽 등의 뜻있는 사람들이 NPO 법인을 만들어, 2022년 10월부터 집과 병원·가게·버스 정류장 등 사이를 태워 주고 있습니다. 2023년 2월부터는 128곳의 정류장을 자율주행 차로 도는 방식도 더해졌습니다.",
+     "diff": "차와 차고는 시가 마련하고, 자율주행과 예약 시스템은 대학과 기업이 뒷받침합니다. 주민만으로 운영하는 것은 아닙니다."
+    },
+    "ne": {
+     "h": "कासुगाइ नगर: उकालो–ओरालो धेरै भएको बस्तीमा बासिन्दाको NPO ले ल्याउने–पुर्‍याउने गाडी चलाउँछ",
+     "t": "वृद्धवृद्धा बढ्दै जानु र उकालो–ओरालो बाटोका कारण सवारी चालक अनुमतिपत्र फर्काएपछि कसरी आवतजावत गर्ने भन्ने चिन्ता भएको इशिओदाइ क्षेत्रमा टोल संस्था र ज्येष्ठ नागरिक क्लब आदिका स्वयंसेवकले NPO संस्था बनाए, र 2022 अक्टोबरदेखि घर र अस्पताल, पसल, बस स्टप आदिबीच ल्याउने–पुर्‍याउने गर्छन्। 2023 फेब्रुअरीदेखि 128 वटा स्टपमा स्वचालित गाडी घुमाउने व्यवस्था पनि थपियो।",
+     "diff": "गाडी र ग्यारेज नगरले जुटाउँछ, र स्वचालित सवारी तथा आरक्षण प्रणालीलाई विश्वविद्यालय र कम्पनीले सहयोग गर्छन्। बासिन्दाले मात्र चलाएका होइनन्।"
+    },
+    "my": {
+     "h": "Kasugai မြို့: ကုန်းစောက်များသော အိမ်ရာတွင် ဒေသခံ NPO က ပို့ဆောင်ရေးကားများ ပြေးဆွဲနေသည်",
+     "t": "လူအိုများလာခြင်းနှင့် ကုန်းစောက်လမ်းများကြောင့် ယာဉ်မောင်းလိုင်စင် ပြန်အပ်ပြီးနောက် သွားလာရေးကို စိုးရိမ်နေရသော Ishiodai ဒေသတွင် ရပ်ကွက်အဖွဲ့နှင့် သက်ကြီးရွယ်အိုကလပ်တို့မှ စေတနာ့ဝန်ထမ်းများက NPO အဖွဲ့ တည်ထောင်ခဲ့ပြီး 2022 ခုနှစ် အောက်တိုဘာလမှစ၍ အိမ်နှင့် ဆေးရုံ၊ ဆိုင်၊ ဘတ်စ်ကားမှတ်တိုင် စသည်တို့အကြား ပို့ဆောင်ပေးနေသည်။ 2023 ခုနှစ် ဖေဖော်ဝါရီမှစ၍ မှတ်တိုင် 128 ခုကို ကိုယ်တိုင်မောင်းကားဖြင့် ပတ်ပေးသည့် စနစ်လည်း ထပ်တိုးလာသည်။",
+     "diff": "ကားနှင့် ကားဂိုဒေါင်ကို မြို့က ပံ့ပိုးပေးပြီး ကိုယ်တိုင်မောင်းနှင်မှုနှင့် ကြိုတင်ဘွတ်ကင်စနစ်ကို တက္ကသိုလ်နှင့် ကုမ္ပဏီများက ထောက်ပံ့သည်။ ဒေသခံများသာ လုပ်ကိုင်နေခြင်း မဟုတ်ပါ။"
     }
    }
   },
@@ -392,6 +872,56 @@
      "h": "Shinshiro: a budget whose use young people can propose",
      "t": "In the Youth Council, set up in 2015 under a city ordinance, people aged about 16 to 29 who live, study or work in the city discuss local issues and solutions. The council has the right to propose a budget, and once the city assembly approves, its ideas are carried out as city projects.",
      "diff": "It covers the whole city, not one district like the eastern area. As a model case, the draft Eastern Area Promotion Plan names a Sendai program for groups of people aged 18 to 39."
+    },
+    "pt": {
+     "h": "Shinshiro: existe um orçamento cujo uso os jovens podem propor",
+     "t": "No “Conselho da Juventude”, criado em 2015 com base em uma lei municipal, pessoas de cerca de 16 a 29 anos que moram, estudam ou trabalham na cidade discutem os problemas locais e as soluções. O conselho tem o poder de propor um orçamento e, depois da aprovação da câmara municipal, suas ideias são executadas como projetos da prefeitura.",
+     "diff": "É um sistema da cidade inteira, não de um único distrito como a região leste. O rascunho do Plano de Promoção da Região Leste cita como caso anterior um programa de Sendai voltado a grupos de pessoas de 18 a 39 anos."
+    },
+    "es": {
+     "h": "Shinshiro: hay un presupuesto cuyo uso pueden proponer los jóvenes",
+     "t": "En el “Consejo de la Juventud”, creado en 2015 con base en una ordenanza municipal, personas de unos 16 a 29 años que viven, estudian o trabajan en la ciudad conversan sobre los problemas del lugar y sus soluciones. El consejo tiene la facultad de proponer un presupuesto y, una vez que lo aprueba el concejo municipal, sus ideas se llevan a cabo como proyectos de la ciudad.",
+     "diff": "Es un sistema de toda la ciudad, no de un solo distrito como la zona este. Como caso previo, el borrador del Plan de Promoción de la Zona Este menciona un programa de Sendai dirigido a grupos de personas de 18 a 39 años."
+    },
+    "vi": {
+     "h": "Shinshiro: có ngân sách mà người trẻ có thể đề xuất cách dùng",
+     "t": "Trong “Hội đồng Thanh niên” lập năm 2015 theo một điều lệ của thành phố, những người khoảng từ 16 đến 29 tuổi sống, học hoặc làm việc trong thành phố bàn về các vấn đề của địa phương và cách giải quyết. Hội đồng có quyền đề xuất ngân sách, và sau khi hội đồng thành phố phê duyệt, các ý tưởng được thực hiện như dự án của thành phố.",
+     "diff": "Đây là cơ chế của cả thành phố, không phải của riêng một khu như khu vực phía đông. Dự thảo Kế hoạch Thúc đẩy Khu vực Đông nêu làm ví dụ đi trước một chương trình của Sendai dành cho các nhóm người từ 18 đến 39 tuổi."
+    },
+    "tl": {
+     "h": "Shinshiro: may badyet na maaaring ipanukala ng mga kabataan kung paano gagamitin",
+     "t": "Sa “Youth Council,” na itinatag noong 2015 batay sa ordinansa ng lungsod, tinatalakay ng mga taong nasa humigit-kumulang 16 hanggang 29 taong gulang na nakatira, nag-aaral o nagtatrabaho sa lungsod ang mga isyu ng lugar at ang mga solusyon. May karapatan ang konseho na magpanukala ng badyet, at kapag inaprubahan ito ng city assembly, isinasagawa ang mga ideya nito bilang proyekto ng lungsod.",
+     "diff": "Sistema ito ng buong lungsod, hindi ng iisang distrito tulad ng silangang lugar. Bilang naunang halimbawa, binabanggit ng draft ng Eastern Area Promotion Plan ang isang programa ng Sendai para sa mga grupo ng mga taong 18 hanggang 39 taong gulang."
+    },
+    "id": {
+     "h": "Shinshiro: ada anggaran yang penggunaannya boleh diusulkan anak muda",
+     "t": "Dalam “Dewan Pemuda” yang dibentuk pada 2015 berdasarkan peraturan kota, orang berusia sekitar 16 sampai 29 tahun yang tinggal, bersekolah, atau bekerja di kota membahas masalah daerah dan solusinya. Dewan ini berhak mengusulkan anggaran, dan setelah disetujui dewan kota, gagasannya dijalankan sebagai proyek kota.",
+     "diff": "Ini sistem untuk seluruh kota, bukan untuk satu distrik seperti wilayah timur. Sebagai contoh yang lebih dulu ada, rancangan Rencana Promosi Wilayah Timur menyebut program Sendai untuk kelompok orang berusia 18 sampai 39 tahun."
+    },
+    "tr": {
+     "h": "Shinshiro: gençlerin nasıl kullanılacağını önerebildiği bir bütçe var",
+     "t": "2015’te belediye yönetmeliğine dayanarak kurulan “Gençlik Meclisi”nde, şehirde yaşayan, okuyan ya da çalışan yaklaşık 16 ile 29 yaş arasındaki kişiler yöredeki sorunları ve çözümleri tartışıyor. Meclisin bütçe önerme yetkisi var ve belediye meclisi onayladıktan sonra fikirler belediye projesi olarak hayata geçiriliyor.",
+     "diff": "Bu, doğu bölgesi gibi tek bir semtin değil, şehrin tamamının uygulaması. Doğu Bölgesi Teşvik Planı taslağı, önceki bir örnek olarak Sendai’de 18 ile 39 yaş arasındaki kişilerin gruplarına yönelik bir programı gösteriyor."
+    },
+    "zh": {
+     "h": "新城市：设有可由年轻人提议用途的预算",
+     "t": "依据条例于2015年成立的“青年议会”，由住在市内或到市内上学、上班的大约16岁到29岁的人，讨论城镇的课题和解决办法。议会有权提出预算方案，经市议会批准后，作为市的项目实施。",
+     "diff": "这是覆盖全市的制度，不像东部那样只限于一个地区。东部振兴构想的草案把以18岁到39岁的团体为对象的仙台市制度列为先行案例。"
+    },
+    "ko": {
+     "h": "신시로시: 젊은이가 쓰임새를 제안할 수 있는 예산이 있다",
+     "t": "조례에 따라 2015년에 만들어진 「청년 의회」에서는 시 안에 살거나 다니는 대체로 16세부터 29세까지의 사람들이 마을의 과제와 해결책을 이야기합니다. 예산을 제안할 권한이 있으며, 시의회의 승인을 거쳐 시의 사업으로 실행됩니다.",
+     "diff": "시 전체의 제도이며, 동부처럼 한 지구만의 것이 아닙니다. 동부 진흥 구상의 안은 18세부터 39세까지의 단체가 대상인 센다이시의 제도를 선행 사례로 들고 있습니다."
+    },
+    "ne": {
+     "h": "शिन्सिरो नगर: युवाले प्रयोग प्रस्ताव गर्न सक्ने बजेट छ",
+     "t": "नगरको अध्यादेशका आधारमा 2015 मा बनेको “युवा परिषद्” मा नगरमा बस्ने वा नगरमा पढ्न/काम गर्न जाने करिब 16 देखि 29 वर्षका मानिसले सहरका समस्या र समाधानबारे छलफल गर्छन्। यसलाई बजेट प्रस्ताव गर्ने अधिकार छ, र नगर सभाको स्वीकृतिपछि नगरको परियोजनाका रूपमा लागू हुन्छ।",
+     "diff": "यो सम्पूर्ण नगरको व्यवस्था हो, पूर्वी क्षेत्रजस्तो एउटा क्षेत्रको मात्र होइन। पूर्वी क्षेत्र प्रवर्द्धन योजनाको मस्यौदाले 18 देखि 39 वर्षका समूहलाई लक्षित गर्ने सेन्दाइ नगरको व्यवस्थालाई अगुवा उदाहरणका रूपमा उल्लेख गरेको छ।"
+    },
+    "my": {
+     "h": "Shinshiro မြို့: လူငယ်များက အသုံးပြုပုံကို အဆိုပြုနိုင်သော ဘတ်ဂျက်ရှိသည်",
+     "t": "ဥပဒေဖြင့် 2015 တွင် တည်ထောင်ခဲ့သော “လူငယ်ကောင်စီ” တွင် မြို့အတွင်း နေထိုင်သူ သို့မဟုတ် မြို့အတွင်းသို့ ကျောင်း/အလုပ်သွားသူ အသက် 16 မှ 29 ခန့်တို့က မြို့၏ ပြဿနာများနှင့် ဖြေရှင်းနည်းများကို ဆွေးနွေးကြသည်။ ဘတ်ဂျက် အဆိုပြုခွင့် ရှိပြီး မြို့တော်ကောင်စီ၏ အတည်ပြုချက်ရပြီးနောက် မြို့၏ စီမံကိန်းအဖြစ် အကောင်အထည်ဖော်သည်။",
+     "diff": "၎င်းသည် မြို့တစ်ခုလုံးအတွက် စနစ်ဖြစ်ပြီး အရှေ့ဒေသကဲ့သို့ ဒေသတစ်ခုတည်းအတွက် မဟုတ်ပါ။ အရှေ့ဒေသ မြှင့်တင်ရေးစီမံကိန်း မူကြမ်းတွင် အသက် 18 မှ 39 အထိ အဖွဲ့များကို ပစ်မှတ်ထားသော Sendai မြို့၏ စနစ်ကို ရှေ့ပြေးဥပမာအဖြစ် ဖော်ပြထားသည်။"
     }
    }
   },
@@ -422,6 +952,56 @@
      "h": "Nagoya, Komaki and others: using each other’s care for sick children",
      "t": "Nagoya has agreements with nearby cities and towns, including Komaki and Kasugai, so that families can use each other’s facilities for sick and recovering children. Nagoya has 22 such facilities.",
      "diff": "How to use them and what they cost follow the rules of the city where the facility is. Registration or a doctor’s visit may be needed beforehand."
+    },
+    "pt": {
+     "h": "Nagoya, Komaki e outras: usar o cuidado de crianças doentes da cidade vizinha",
+     "t": "Nagoya firmou acordos com cidades e vilas próximas, como Komaki e Kasugai, para que as famílias possam usar as instalações umas das outras que cuidam de crianças doentes e em recuperação. Nagoya tem 22 instalações desse tipo.",
+     "diff": "O modo de uso e o custo seguem as regras da cidade onde fica a instalação. Pode ser preciso fazer cadastro ou consulta médica antes."
+    },
+    "es": {
+     "h": "Nagoya, Komaki y otras: usar el cuidado de niños enfermos de la ciudad vecina",
+     "t": "Nagoya tiene convenios con ciudades y pueblos cercanos, entre ellos Komaki y Kasugai, para que las familias puedan usar las instalaciones de cuidado de niños enfermos y en recuperación de cada una. Nagoya cuenta con 22 instalaciones de este tipo.",
+     "diff": "La forma de usarlas y el costo dependen de las reglas de la ciudad donde está la instalación. A veces hace falta inscribirse o ir al médico antes."
+    },
+    "vi": {
+     "h": "Nagoya, Komaki và các nơi khác: dùng chung cơ sở chăm sóc trẻ bệnh của thành phố bên cạnh",
+     "t": "Nagoya đã ký thỏa thuận với các thành phố, thị trấn gần đó, trong đó có Komaki và Kasugai, để các gia đình có thể dùng cơ sở chăm sóc trẻ bệnh và trẻ mới khỏi bệnh của nhau. Nagoya có 22 cơ sở như vậy.",
+     "diff": "Cách dùng và chi phí theo quy định của thành phố có cơ sở. Đôi khi phải đăng ký hoặc đi khám trước."
+    },
+    "tl": {
+     "h": "Nagoya, Komaki at iba pa: magagamit ang pangangalaga sa maysakit na bata ng kalapit na lungsod",
+     "t": "May kasunduan ang Nagoya sa mga kalapit na lungsod at bayan, kabilang ang Komaki at Kasugai, para magamit ng mga pamilya ang pasilidad ng bawat isa para sa mga batang may sakit at nagpapagaling. May 22 ganitong pasilidad ang Nagoya.",
+     "diff": "Ang paraan ng paggamit at ang bayad ay ayon sa mga tuntunin ng lungsod na kinaroroonan ng pasilidad. Maaaring kailangang magpatala o magpatingin sa doktor bago gumamit."
+    },
+    "id": {
+     "h": "Nagoya, Komaki, dan lainnya: bisa memakai layanan perawatan anak sakit di kota tetangga",
+     "t": "Nagoya memiliki perjanjian dengan kota dan kota kecil di sekitarnya, termasuk Komaki dan Kasugai, agar keluarga dapat memakai fasilitas satu sama lain untuk anak yang sakit dan sedang pulih. Nagoya memiliki 22 fasilitas seperti itu.",
+     "diff": "Cara memakai dan biayanya mengikuti aturan kota tempat fasilitas berada. Kadang perlu mendaftar atau memeriksakan diri ke dokter terlebih dahulu."
+    },
+    "tr": {
+     "h": "Nagoya, Komaki ve diğerleri: komşu şehrin hasta çocuk bakım hizmetinden yararlanılabiliyor",
+     "t": "Nagoya, Komaki ve Kasugai gibi yakındaki şehir ve kasabalarla anlaşma yaparak ailelerin birbirlerinin hasta ve iyileşmekte olan çocuk bakım tesislerinden yararlanmasını sağlıyor. Nagoya’da böyle 22 tesis var.",
+     "diff": "Kullanım şekli ve ücret, tesisin bulunduğu şehrin kurallarına bağlı. Önceden kayıt ya da doktor muayenesi gerekebilir."
+    },
+    "zh": {
+     "h": "名古屋市与小牧市等：相邻城市的病儿保育可以互相使用",
+     "t": "名古屋市与小牧市、春日井市等周边市町签订了协定，使各自照看病儿、病后儿的设施可以互相使用。名古屋市有22处这样的设施。",
+     "diff": "使用方法和费用依设施所在市的规定。有时需要事先登记或就诊。"
+    },
+    "ko": {
+     "h": "나고야시와 고마키시 등: 이웃 시의 병아 보육을 서로 쓸 수 있다",
+     "t": "나고야시는 고마키시와 가스가이시 등 가까운 시·정과 협정을 맺어, 아픈 아이와 병이 나은 직후의 아이를 맡는 시설을 서로 쓸 수 있게 하고 있습니다. 나고야시에는 22개의 시설이 있습니다.",
+     "diff": "이용 방법과 요금은 시설이 있는 시의 규칙에 따릅니다. 미리 등록하거나 진료를 받아야 할 때도 있습니다."
+    },
+    "ne": {
+     "h": "नागोया नगर र कोमाकी नगर आदि: छिमेकी नगरमा रहेको बिरामी बालबालिकाको हेरचाह एकअर्काले प्रयोग गर्न सकिन्छ",
+     "t": "नागोया नगरले कोमाकी र कासुगाइजस्ता नजिकका नगर तथा कस्बासँग सम्झौता गरेर बिरामी र निको हुँदै गरेका बालबालिकालाई राख्ने सुविधा एकअर्काले प्रयोग गर्न मिल्ने बनाएको छ। नागोया नगरमा यस्ता 22 वटा सुविधा छन्।",
+     "diff": "प्रयोग गर्ने तरिका र शुल्क सुविधा भएको नगरको नियमअनुसार हुन्छ। पहिले दर्ता गर्नुपर्ने वा जाँच गराउनुपर्ने पनि हुन सक्छ।"
+    },
+    "my": {
+     "h": "Nagoya မြို့နှင့် Komaki မြို့ စသည်: အိမ်နီးချင်းမြို့များ၏ နာမကျန်းကလေးစောင့်ရှောက်မှုကို အပြန်အလှန် အသုံးပြုနိုင်သည်",
+     "t": "Nagoya မြို့သည် Komaki မြို့၊ Kasugai မြို့ စသည့် အနီးအနားမြို့များနှင့် သဘောတူညီချက်ချုပ်ဆိုပြီး နာမကျန်းသော ကလေးများနှင့် ပြန်လည်ကျန်းမာစ ကလေးများကို ထိန်းသိမ်းပေးသော အဆောက်အအုံများကို အပြန်အလှန် အသုံးပြုနိုင်စေသည်။ Nagoya မြို့တွင် ထိုသို့သော အဆောက်အအုံ 22 ခု ရှိသည်။",
+     "diff": "အသုံးပြုပုံနှင့် ကုန်ကျစရိတ်မှာ အဆောက်အအုံရှိသော မြို့၏ စည်းမျဉ်းအတိုင်း ဖြစ်သည်။ ကြိုတင်စာရင်းသွင်းရန် သို့မဟုတ် ဆေးစစ်ရန် လိုအပ်နိုင်သည်။"
     }
    }
   },
@@ -452,6 +1032,56 @@
      "h": "Nagareyama: lighter childcare drop-offs, and more families with children",
      "t": "Nagareyama in Chiba Prefecture set up “shuttle childcare stations” to make use of existing nurseries, greatly cutting the burden of drop-off and pickup for working parents. Helped also by easy access to central Tokyo, families with children increased, and for 6 years from 2017 the city had the highest population growth rate of any city in Japan.",
      "diff": "Its growth also came from a new railway to central Tokyo and the development along it. Tokadai has had no station since the Tokadai Line closed."
+    },
+    "pt": {
+     "h": "Nagareyama: menos peso nas idas e vindas da creche, e mais famílias com crianças",
+     "t": "Nagareyama, na província de Chiba, criou “estações de transporte para creches” para aproveitar as creches já existentes, o que aliviou bastante o peso de levar e buscar as crianças para os pais que trabalham. Com a ajuda também da facilidade de acesso ao centro de Tóquio, as famílias com crianças aumentaram, e por 6 anos seguidos, a partir de 2017, a cidade teve a maior taxa de crescimento populacional entre todas as cidades do Japão.",
+     "diff": "O crescimento de Nagareyama também veio de uma nova ferrovia até o centro de Tóquio e do desenvolvimento ao longo dela. Em Tokadai, não há estação desde que a Linha Tokadai foi desativada."
+    },
+    "es": {
+     "h": "Nagareyama: menos carga en el traslado a la guardería y más familias con niños",
+     "t": "Nagareyama, en la prefectura de Chiba, creó “estaciones de traslado a guarderías” para aprovechar las guarderías que ya existían, y redujo mucho la carga de llevar y recoger a los niños para los padres que trabajan. Con la ayuda también de la facilidad para llegar al centro de Tokio, aumentaron las familias con niños, y durante 6 años seguidos desde 2017 fue la ciudad con la mayor tasa de crecimiento de población de todas las ciudades de Japón.",
+     "diff": "Su crecimiento también se debió a un nuevo tren hacia el centro de Tokio y al desarrollo a lo largo de la línea. Tokadai no tiene estación desde que cerró la Línea Tokadai."
+    },
+    "vi": {
+     "h": "Nagareyama: giảm gánh nặng đưa đón đến nhà trẻ, và số gia đình có con tăng lên",
+     "t": "Thành phố Nagareyama thuộc tỉnh Chiba lập “trạm đưa đón nhà trẻ” để tận dụng các nhà trẻ hiện có, giúp giảm nhiều gánh nặng đưa đón của các bậc cha mẹ đi làm. Nhờ thêm việc đi vào trung tâm Tokyo thuận tiện, số gia đình có con tăng lên, và trong 6 năm liên tiếp kể từ 2017, thành phố có tốc độ tăng dân số cao nhất trong các thành phố cả nước.",
+     "diff": "Sự tăng trưởng của Nagareyama còn nhờ có tuyến đường sắt mới đi vào trung tâm Tokyo và việc phát triển dọc tuyến. Tokadai không còn ga nào từ khi tuyến Tokadai ngừng hoạt động."
+    },
+    "tl": {
+     "h": "Nagareyama: gumaan ang hatid-sundo sa daycare, at dumami ang mga pamilyang may anak",
+     "t": "Ang Nagareyama sa Prepektura ng Chiba ay naglagay ng “shuttle childcare station” para magamit ang mga umiiral na nursery, at malaki ang naibawas nito sa hirap ng hatid-sundo ng mga magulang na nagtatrabaho. Dahil din sa madaling pagpunta sa sentro ng Tokyo, dumami ang mga pamilyang may anak, at sa loob ng 6 na taon mula 2017, ito ang may pinakamataas na bilis ng paglaki ng populasyon sa lahat ng lungsod sa Japan.",
+     "diff": "Nagmula rin ang paglago nito sa bagong riles papunta sa sentro ng Tokyo at sa pagpapaunlad sa tabi ng riles. Wala nang istasyon ang Tokadai mula nang isara ang Tokadai Line."
+    },
+    "id": {
+     "h": "Nagareyama: beban antar-jemput penitipan anak diringankan, dan keluarga dengan anak bertambah",
+     "t": "Nagareyama di Prefektur Chiba membuat “stasiun antar-jemput penitipan anak” agar penitipan yang sudah ada dapat dimanfaatkan, sehingga beban orang tua yang bekerja dalam mengantar dan menjemput berkurang banyak. Dibantu pula oleh akses mudah ke pusat Tokyo, keluarga dengan anak bertambah, dan selama 6 tahun berturut-turut sejak 2017, kota ini memiliki laju pertumbuhan penduduk tertinggi di antara semua kota di Jepang.",
+     "diff": "Pertumbuhannya juga berkat jalur kereta baru ke pusat Tokyo dan pembangunan di sepanjang jalur itu. Tokadai tidak punya stasiun sejak Jalur Tokadai ditutup."
+    },
+    "tr": {
+     "h": "Nagareyama: kreşe götürüp getirme yükü hafifledi, çocuklu aileler arttı",
+     "t": "Chiba Prefektörlüğü’ndeki Nagareyama, mevcut kreşleri değerlendirmek için “kreş servis istasyonları” kurdu ve çalışan ebeveynlerin götürüp getirme yükünü büyük ölçüde azalttı. Tokyo’nun merkezine ulaşımın kolay olması da katkıda bulundu; çocuklu aileler arttı ve 2017’den itibaren 6 yıl boyunca nüfus artış hızı Japonya’daki tüm şehirlerin en yükseği oldu.",
+     "diff": "Büyümesi, Tokyo’nun merkezine giden yeni bir demiryolundan ve hat boyundaki gelişmeden de kaynaklandı. Tokadai’de Tokadai Hattı kapandığından beri istasyon yok."
+    },
+    "zh": {
+     "h": "流山市：减轻托儿接送的负担，育儿家庭增加了",
+     "t": "千叶县的流山市为了利用现有的托儿所，建设了“接送保育站”，大大减轻了上班父母接送孩子的负担。加上前往市中心方便，育儿家庭增加，从2017年起连续6年，人口增长率位居全国各市第一。",
+     "diff": "流山市的增长，也得益于通往市中心的新铁路开通和沿线开发。桃花台自桃花台线停运以来就没有车站。"
+    },
+    "ko": {
+     "h": "나가레야마시: 보육 등하원의 부담을 줄이고 육아 세대가 늘었다",
+     "t": "지바현 나가레야마시는 지금 있는 어린이집을 살리기 위해 「송영 보육 스테이션」을 갖추어, 일하는 부모의 등하원 부담을 크게 줄였습니다. 도심으로 가기 쉽다는 점도 있어 육아 세대가 늘었고, 2017년부터 6년 연속으로 인구 증가율이 전국 시 가운데 1위였습니다.",
+     "diff": "나가레야마시가 늘어난 것은 도심으로 갈 수 있는 새 철도가 개통하고 노선을 따라 개발이 이루어진 덕분이기도 합니다. 도카다이에는 도카다이선이 폐선된 뒤로 역이 없습니다."
+    },
+    "ne": {
+     "h": "नागारेयामा नगर: बाल हेरचाहमा ल्याउने–पुर्‍याउने भार हल्का भयो, र बालबच्चा भएका परिवार बढे",
+     "t": "चिबा प्रिफेक्चरको नागारेयामा नगरले भइरहेका डे-केयर केन्द्रको सदुपयोग गर्न “ल्याउने–पुर्‍याउने बाल हेरचाह स्टेसन” बनाएर काम गर्ने आमाबाबुको ल्याउने–पुर्‍याउने भार धेरै घटायो। सहरको केन्द्रभागसम्म सजिलो पहुँचका कारण पनि बालबच्चा भएका परिवार बढे, र 2017 देखि लगातार 6 वर्ष जनसंख्या वृद्धि दरमा देशका नगरहरूमा पहिलो भयो।",
+     "diff": "नागारेयामाको वृद्धिमा सहरको केन्द्रभागसम्म पुग्ने नयाँ रेलमार्ग खुल्नु र त्यसको छेउछाउमा भएको विकासको पनि भूमिका थियो। तोकादाइ लाइन बन्द भएदेखि तोकादाइमा स्टेसन छैन।"
+    },
+    "my": {
+     "h": "Nagareyama မြို့: ကလေးထိန်းဌာန ပို့ယူရေး ဝန်ထုပ်ဝန်ပိုး လျော့ချပြီး ကလေးရှိသောမိသားစုများ တိုးလာသည်",
+     "t": "Chiba ခရိုင်ရှိ Nagareyama မြို့သည် ရှိပြီးသား ကလေးထိန်းဌာနများကို အသုံးချရန် “ပို့ဆောင်ကလေးထိန်း စခန်း” များ ဖန်တီးပြီး အလုပ်လုပ်သော မိဘများ၏ ပို့ယူရေး ဝန်ထုပ်ဝန်ပိုးကို အလွန်လျော့ချခဲ့သည်။ မြို့လယ်ခေါင်သို့ သွားလာရလွယ်ခြင်းလည်း ပါဝင်သဖြင့် ကလေးရှိသောမိသားစုများ တိုးလာပြီး 2017 မှစ၍ 6 နှစ်ဆက်တိုက် လူဦးရေတိုးနှုန်း နိုင်ငံတစ်ဝန်းရှိ မြို့များအနက် ပထမဆုံး ဖြစ်ခဲ့သည်။",
+     "diff": "Nagareyama ၏ တိုးတက်မှုမှာ မြို့လယ်ခေါင်သို့ သွားနိုင်သော ရထားလမ်းသစ် ဖွင့်လှစ်မှုနှင့် လမ်းတစ်လျှောက် ဖွံ့ဖြိုးတိုးတက်မှုကြောင့်လည်း ဖြစ်သည်။ Tokadai တွင် Tokadai လိုင်း ရပ်ဆိုင်းခဲ့သည်မှစ၍ ဘူတာမရှိတော့ပါ။"
     }
    }
   },
@@ -483,6 +1113,56 @@
      "h": "Kasugai: participants fixed up an apartment themselves",
      "t": "In Kozoji New Town, participants spent 2 months making one UR rental apartment more livable through DIY, and it was opened to the public as a model room. A council to promote the sale and rental of vacant houses and land was also set up.",
      "diff": "The Kozoji example is a UR rental apartment. The prefectural housing with many vacancies in the eastern area belongs to Aichi Prefecture, so doing the same would depend on the prefecture’s position."
+    },
+    "pt": {
+     "h": "Kasugai: os participantes reformaram eles mesmos um apartamento de conjunto habitacional",
+     "t": "Em Kozoji New Town, os participantes passaram 2 meses tornando mais confortável, com o método DIY (faça você mesmo), um apartamento de aluguel da UR, que foi aberto ao público como apartamento-modelo. Também foi criado um conselho para promover a circulação de casas e terrenos vazios.",
+     "diff": "O exemplo de Kozoji é um apartamento de aluguel da UR. A habitação provincial com muitas unidades vazias na região leste pertence à Província de Aichi, então fazer o mesmo exigiria conferir a posição da província."
+    },
+    "es": {
+     "h": "Kasugai: los participantes arreglaron ellos mismos un departamento de un conjunto habitacional",
+     "t": "En Kozoji New Town, los participantes dedicaron 2 meses a hacer más habitable, con el método DIY (hacerlo uno mismo), un departamento de alquiler de UR, y lo abrieron al público como departamento modelo. También se creó un consejo para impulsar la circulación de casas y terrenos vacíos.",
+     "diff": "El ejemplo de Kozoji es un departamento de alquiler de UR. La vivienda prefectural con muchas unidades vacías de la zona este pertenece a la Prefectura de Aichi, así que hacer lo mismo dependería de la postura de la prefectura."
+    },
+    "vi": {
+     "h": "Kasugai: những người tham gia tự sửa một căn hộ trong khu chung cư",
+     "t": "Ở Kozoji New Town, những người tham gia đã dành 2 tháng tự làm (DIY) để căn hộ cho thuê của UR trở nên dễ ở hơn, rồi mở cửa cho công chúng như một căn hộ mẫu. Thành phố cũng lập một hội đồng để thúc đẩy việc lưu thông nhà trống và đất trống.",
+     "diff": "Ví dụ ở Kozoji là căn hộ cho thuê của UR. Nhà ở do tỉnh quản lý có nhiều căn bỏ trống ở khu vực phía đông thuộc tỉnh Aichi, nên muốn làm điều tương tự thì cần xác nhận ý kiến của tỉnh."
+    },
+    "tl": {
+     "h": "Kasugai: inayos mismo ng mga kalahok ang isang kuwarto sa apartment complex",
+     "t": "Sa Kozoji New Town, ginugol ng mga kalahok ang 2 buwan sa pagpapaganda ng isang paupahang apartment ng UR sa pamamagitan ng DIY (gawin nang sarili), at binuksan ito sa publiko bilang model room. Bumuo rin ng konseho para isulong ang paglipat-lipat ng mga bakanteng bahay at lupa.",
+     "diff": "Paupahang apartment ng UR ang halimbawa sa Kozoji. Pag-aari ng Prepektura ng Aichi ang pabahay ng prepektura na maraming bakante sa silangang lugar, kaya kailangang tiyakin muna ang posisyon ng prepektura bago gawin ang gayon."
+    },
+    "id": {
+     "h": "Kasugai: para peserta memperbaiki sendiri sebuah kamar di kompleks apartemen",
+     "t": "Di Kozoji New Town, peserta menghabiskan 2 bulan membuat sebuah unit sewa UR lebih nyaman dihuni melalui DIY (memperbaiki sendiri), lalu membukanya untuk umum sebagai unit contoh. Dibentuk pula dewan untuk mendorong peredaran rumah dan lahan kosong.",
+     "diff": "Contoh di Kozoji adalah unit sewa UR. Perumahan prefektur yang banyak kosong di wilayah timur milik Prefektur Aichi, sehingga untuk melakukan hal yang sama perlu memastikan pandangan prefektur."
+    },
+    "tr": {
+     "h": "Kasugai: katılımcılar bir site dairesini kendi elleriyle yeniledi",
+     "t": "Kozoji New Town’da katılımcılar, UR’ye ait kiralık bir daireyi DIY (kendin yap) yöntemiyle 2 ayda daha yaşanır hâle getirdi ve örnek daire olarak halka açtı. Boş ev ve arsaların dolaşımını artırmak için bir konsey de kuruldu.",
+     "diff": "Kozoji örneği UR’nin kiralık bir dairesi. Doğu bölgesinde çok sayıda boş dairesi olan il konutları Aichi Prefektörlüğü’ne ait; bu yüzden aynı şeyi yapmak prefektörlüğün tutumunu öğrenmeyi gerektirir."
+    },
+    "zh": {
+     "h": "春日井市：参加的人自己动手改造了团地的一个房间",
+     "t": "在高藏寺新城，参加者花2个月，用DIY（自己动手改造）把UR租赁住宅的一个房间改造得更宜居，并作为样板间对外开放。市里还成立了促进空房和空地流通的协议会。",
+     "diff": "高藏寺的例子是UR租赁住宅。东部空置多的县营住宅属于爱知县，所以要做同样的事，需要先确认县里的想法。"
+    },
+    "ko": {
+     "h": "가스가이시: 단지의 방을 참가한 사람들이 직접 고쳤다",
+     "t": "고조지 뉴타운에서 UR 임대주택의 한 방을, 참가자들이 2개월에 걸쳐 DIY(직접 고치기)로 살기 좋게 만들어 모델 룸으로 공개했습니다. 빈집과 빈 땅의 유통을 늘리는 협의회도 만들었습니다.",
+     "diff": "고조지의 사례는 UR 임대주택입니다. 동부에서 빈 곳이 많은 현영주택은 아이치현의 것이므로, 같은 일을 하려면 현의 생각을 확인해야 합니다."
+    },
+    "ne": {
+     "h": "कासुगाइ नगर: बस्तीको एउटा कोठा सहभागीहरूले आफैँ मर्मत गरे",
+     "t": "कोजोजी न्यु टाउनमा UR को भाडाको आवासको एउटा कोठालाई सहभागीहरूले 2 महिना लगाएर DIY (आफैँ मर्मत गर्ने) विधिले बस्न सजिलो बनाए, र नमूना कोठाका रूपमा सार्वजनिक गरे। खाली घर र खाली जग्गाको कारोबार बढाउने परिषद् पनि बनाइएको छ।",
+     "diff": "कोजोजीको उदाहरण UR को भाडाको आवास हो। पूर्वी क्षेत्रमा धेरै खाली भएको प्रिफेक्चरी आवास आइची प्रिफेक्चरको भएकाले उस्तै काम गर्न प्रिफेक्चरको विचार बुझ्नुपर्छ।"
+    },
+    "my": {
+     "h": "Kasugai မြို့: အိမ်ရာတစ်ခု၏ အခန်းတစ်ခုကို ပါဝင်သူများက ကိုယ်တိုင်ပြင်ခဲ့သည်",
+     "t": "Kozoji New Town တွင် UR ငှားရမ်းအိမ်ရာ၏ အခန်းတစ်ခုကို ပါဝင်သူများက 2 လကြာ DIY (ကိုယ်တိုင်ပြင်ဆင်ခြင်း) ဖြင့် နေထိုင်ရလွယ်အောင် ပြုလုပ်ပြီး နမူနာအခန်းအဖြစ် ပြသခဲ့သည်။ လူမနေသောအိမ်နှင့် မြေလွတ်များ လွှဲပြောင်းရောင်းချမှုကို မြှင့်တင်မည့် ကောင်စီကိုလည်း ဖွဲ့စည်းထားသည်။",
+     "diff": "Kozoji ၏ ဥပမာမှာ UR ငှားရမ်းအိမ်ရာ ဖြစ်သည်။ အရှေ့ဒေသတွင် လူမနေသော အခန်းများ များသည့် ခရိုင်အိမ်ရာမှာ Aichi ခရိုင်၏ ပိုင်ဆိုင်မှု ဖြစ်သောကြောင့် ထိုနည်းတူ လုပ်ရန် ခရိုင်၏ အမြင်ကို အရင်အတည်ပြုရန် လိုသည်။"
     }
    }
   }
