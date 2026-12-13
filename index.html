@@ -185,9 +185,8 @@
       <span class="badge" data-i18n="hero_badge1">📍 小牧市東部（篠岡地区）</span>
       <span class="badge" data-i18n="hero_badge2">🏫 小学校5校・中学校3校 → 東西各2校</span>
       <span class="badge" data-i18n="hero_badge3">📅 令和9年度（2027年度）実施予定</span>
-      <a class="badge badge-link" href="#languages" data-i18n="langs_band">🌐 このサイトは14の言語で読めます</a>
     </div>
-    <p class="hero-site"><a class="hero-site-link" href="site.html" data-i18n="site_card_link">このサイトについて →</a><a class="hero-site-link hero-quiz-link" href="#east-quiz-h" data-i18n="idx_quiz_jump">東部たんけんクイズに挑戦する →</a><a class="hero-site-link hero-pcg-link" href="pubcom.html" data-i18n="idx_pcg_jump">パブコメジェネレータで意見を書く →</a></p>
+    <p class="hero-site"><a class="hero-site-link" href="site.html" data-i18n="hero_site_link">このサイトについて（14言語対応）→</a><a class="hero-site-link hero-quiz-link" href="#east-quiz-h" data-i18n="idx_quiz_jump">東部たんけんクイズに挑戦する →</a><a class="hero-site-link hero-pcg-link" href="pubcom.html" data-i18n="idx_pcg_jump">パブコメジェネレータで意見を書く →</a></p>
     <!-- 東部地域の0〜17歳（当サイトの推定）。2026-10-22 ユーザー指示：トップのヒーローに、誰の目にも
          明らかなよう大きく出す。数字は js/main.js の CHILD ESTIMATE が data/child_estimate.json
          （build_child_estimate.py が生成）から閲覧日の分を計算して入れる。小数第1位まで出すのは毎日必ず
@@ -213,31 +212,6 @@
         <span data-ce="official" data-i18n="child_est_official">市の公表値は{date}現在で{n}人</span>
       </span>
     </div>
-    </div>
-  </section>
-
-  <!-- 14の言語で読めることの案内（2026-12-12 ユーザー指示）。言語名はそれぞれの文字で書いた固有の表記なので訳さない。
-       言語を増やすときは、ここ・site.html#languages・404.html の一覧と、辞書の langs_* / footer_langs / spread_use1 の数を直す
-       （site_lint.py の「対応言語の数の書き方」が食い違いを知らせる）。 -->
-  <section class="lang-band" id="languages">
-    <div class="container">
-      <p class="lang-band-l"><a href="site.html#languages" data-i18n="langs_band">🌐 このサイトは14の言語で読めます</a></p>
-      <ul class="lang-band-list">
-        <li><a href="index.html?lang=ja" lang="ja" hreflang="ja" data-lang-go="ja">日本語</a></li>
-        <li><a href="index.html?lang=en" lang="en" hreflang="en" data-lang-go="en">English</a></li>
-        <li><a href="index.html?lang=pt" lang="pt-BR" hreflang="pt-BR" data-lang-go="pt">Português</a></li>
-        <li><a href="index.html?lang=vi" lang="vi" hreflang="vi" data-lang-go="vi">Tiếng Việt</a></li>
-        <li><a href="index.html?lang=tl" lang="tl" hreflang="tl" data-lang-go="tl">Filipino</a></li>
-        <li><a href="index.html?lang=es" lang="es" hreflang="es" data-lang-go="es">Español</a></li>
-        <li><a href="index.html?lang=zh" lang="zh-Hans" hreflang="zh-Hans" data-lang-go="zh">中文</a></li>
-        <li><a href="index.html?lang=id" lang="id" hreflang="id" data-lang-go="id">Bahasa Indonesia</a></li>
-        <li><a href="index.html?lang=ko" lang="ko" hreflang="ko" data-lang-go="ko">한국어</a></li>
-        <li><a href="index.html?lang=ne" lang="ne" hreflang="ne" data-lang-go="ne">नेपाली</a></li>
-        <li><a href="index.html?lang=tr" lang="tr" hreflang="tr" data-lang-go="tr">Türkçe</a></li>
-        <li><a href="index.html?lang=my" lang="my" hreflang="my" data-lang-go="my">မြန်မာ</a></li>
-        <li><a href="index.html?lang=ur" lang="ur" hreflang="ur" data-lang-go="ur">اردو</a></li>
-        <li><a href="index.html?lang=th" lang="th" hreflang="th" data-lang-go="th">ไทย</a></li>
-      </ul>
     </div>
   </section>
 
@@ -717,6 +691,28 @@
   <section class="section section-alt" id="site-card">
     <div class="container">
       <p class="site-card-p"><span data-i18n="site_card_p">紹介用の画像、アプリとしての使い方、ハッシュタグ、ご意見の送り先、翻訳の確認のお願い、更新履歴の一覧、閲覧数の集計については、別のページにまとめています。</span> <a href="site.html" class="card-link" data-i18n="site_card_link">このサイトについて →</a></p>
+      <!-- 言語の一覧（2026-12-12。12-13 ユーザー指示で、ページ冒頭の札と帯をやめてここへ移し、冒頭は「このサイトについて（14言語対応）→」だけに）。
+           言語名はそれぞれの文字で書いた固有の表記なので訳さない。言語を増やすときは、ここ・site.html#languages・404.html の一覧と、
+           辞書の langs_* / hero_site_link / footer_langs / spread_use1 の数を直す（site_lint.py の「対応言語の数の書き方」が知らせる）。 -->
+      <div class="lang-band" id="languages">
+      <p class="lang-band-l"><a href="site.html#languages" data-i18n="langs_band">🌐 このサイトは14の言語で読めます</a></p>
+      <ul class="lang-band-list">
+        <li><a href="index.html?lang=ja" lang="ja" hreflang="ja" data-lang-go="ja">日本語</a></li>
+        <li><a href="index.html?lang=en" lang="en" hreflang="en" data-lang-go="en">English</a></li>
+        <li><a href="index.html?lang=pt" lang="pt-BR" hreflang="pt-BR" data-lang-go="pt">Português</a></li>
+        <li><a href="index.html?lang=vi" lang="vi" hreflang="vi" data-lang-go="vi">Tiếng Việt</a></li>
+        <li><a href="index.html?lang=tl" lang="tl" hreflang="tl" data-lang-go="tl">Filipino</a></li>
+        <li><a href="index.html?lang=es" lang="es" hreflang="es" data-lang-go="es">Español</a></li>
+        <li><a href="index.html?lang=zh" lang="zh-Hans" hreflang="zh-Hans" data-lang-go="zh">中文</a></li>
+        <li><a href="index.html?lang=id" lang="id" hreflang="id" data-lang-go="id">Bahasa Indonesia</a></li>
+        <li><a href="index.html?lang=ko" lang="ko" hreflang="ko" data-lang-go="ko">한국어</a></li>
+        <li><a href="index.html?lang=ne" lang="ne" hreflang="ne" data-lang-go="ne">नेपाली</a></li>
+        <li><a href="index.html?lang=tr" lang="tr" hreflang="tr" data-lang-go="tr">Türkçe</a></li>
+        <li><a href="index.html?lang=my" lang="my" hreflang="my" data-lang-go="my">မြန်မာ</a></li>
+        <li><a href="index.html?lang=ur" lang="ur" hreflang="ur" data-lang-go="ur">اردو</a></li>
+        <li><a href="index.html?lang=th" lang="th" hreflang="th" data-lang-go="th">ไทย</a></li>
+      </ul>
+      </div>
     </div>
   </section>
   <!-- ===== このページを共有する =====

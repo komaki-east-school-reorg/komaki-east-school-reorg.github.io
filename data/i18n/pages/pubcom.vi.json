@@ -79,7 +79,7 @@
   "pcg_about_h": "Về công cụ này<small>About This Tool</small>",
   "pcg_about_li1": "Các đợt lấy ý kiến được tự động lấy mỗi ngày từ trang của thành phố. Có thể chọn mọi đợt đang mở, thuộc bất kỳ lĩnh vực nào.",
   "pcg_about_li2": "Bố cục theo các mục trên mẫu góp ý của thành phố (địa chỉ, họ tên, phân loại, ý kiến) và các trường hợp thành phố không xem là ý kiến (chỉ nêu đồng ý/phản đối mà không có lý do; thiếu địa chỉ, họ tên).",
-  "pcg_about_li3": "Danh sách các phần là tóm tắt ngắn của trang này về tên chương, mục trong tài liệu của thành phố. Số trang theo mục lục tài liệu.",
+  "pcg_about_li3": "Danh sách các phần và mục “Dự thảo ghi gì” do trang này đọc tài liệu của thành phố rồi viết lại, không phải nguyên văn của thành phố. Số trang là số trang trong tài liệu.",
   "pcg_about_li4": "Nội dung bạn nhập chỉ được soạn thành văn bản ngay trên thiết bị này và không được gửi đi. Chỉ khi bạn chọn “Lưu bản nháp trên thiết bị này” thì nội dung (trừ địa chỉ và họ tên) mới được giữ lại trên thiết bị. AI chỉ được dùng khi bạn chọn.",
   "pcg_about_li5": "Để mọi người viết bằng lời của chính mình, trang không có sẵn văn mẫu hoàn chỉnh.",
   "pcg_contact_h": "Nơi liên hệ<small>Who to Contact</small>",

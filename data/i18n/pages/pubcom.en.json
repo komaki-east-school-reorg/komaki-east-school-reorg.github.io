@@ -79,7 +79,7 @@
   "pcg_about_h": "About This Tool<small>このジェネレータについて</small>",
   "pcg_about_li1": "Consultations are picked up automatically every day from the city's public comment pages. Every open consultation can be chosen, whatever its field.",
   "pcg_about_li2": "The layout follows the items on the city's comment form (address, name, category, comment) and the kinds of comments the city says it does not treat as comments (a yes/no with no reasons; no address or name).",
-  "pcg_about_li3": "The list of parts is this site's short summary of the chapter and section names in the city's documents. Page numbers follow the documents' tables of contents.",
+  "pcg_about_li3": "The list of parts and “What the draft says” were rewritten by this site after reading the city’s documents. They are not the city’s own wording. Page numbers are those of the documents.",
   "pcg_about_li4": "What you type is only turned into text on this device and is not sent. It is kept on the device, without your name and address, only if you choose “Keep a draft on this device”. AI is used only if you choose it.",
   "pcg_about_li5": "There are no finished sample texts, so that people write in their own words.",
   "pcg_contact_h": "Who to Contact<small>問い合わせ先</small>",

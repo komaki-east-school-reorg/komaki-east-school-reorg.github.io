@@ -79,7 +79,7 @@
   "pcg_about_h": "Tungkol sa tool na ito<small>About This Tool</small>",
   "pcg_about_li1": "Awtomatikong kinukuha araw-araw ang mga konsultasyon mula sa mga pahina ng lungsod. Mapipili ang lahat ng bukas na konsultasyon, anuman ang larangan.",
   "pcg_about_li2": "Sinusunod ng anyo ang mga bahagi ng form ng lungsod (address, pangalan, kategorya, komento) at ang mga hindi itinuturing ng lungsod na komento (sang-ayon/tutol lang na walang dahilan; walang address o pangalan).",
-  "pcg_about_li3": "Ang listahan ng mga bahagi ay maikling buod ng site na ito ng mga pangalan ng kabanata at seksiyon sa dokumento ng lungsod. Sumusunod ang pahina sa talaan ng nilalaman.",
+  "pcg_about_li3": "Ang listahan ng mga bahagi at ang “Ang nakasulat sa draft” ay muling isinulat ng site na ito matapos basahin ang mga dokumento ng lungsod. Hindi ito ang mismong mga salita ng lungsod. Ang mga numero ng pahina ay mula sa dokumento.",
   "pcg_about_li4": "Ang tina-type mo ay ginagawa lang na teksto sa device na ito at hindi ipinapadala. Kapag pinili mo lang ang “Mag-iwan ng draft sa device na ito”, mananatili ito sa device, maliban sa address at pangalan mo. Gagamitin lang ang AI kung pipiliin mo.",
   "pcg_about_li5": "Para sarili mong mga salita ang gamitin, walang inihandang tapos na halimbawang teksto.",
   "pcg_contact_h": "Saan magtanong<small>Who to Contact</small>",

@@ -79,7 +79,7 @@
   "pcg_about_h": "Tentang alat ini<small>About This Tool</small>",
   "pcg_about_li1": "Konsultasi diambil otomatis setiap hari dari halaman konsultasi publik kota. Semua konsultasi yang sedang dibuka bisa dipilih, apa pun bidangnya.",
   "pcg_about_li2": "Bentuknya mengikuti isian formulir kota (alamat, nama, kategori, pendapat) dan hal yang tidak dianggap pendapat oleh kota (hanya setuju/tidak tanpa alasan; tanpa alamat atau nama).",
-  "pcg_about_li3": "Daftar bagian adalah ringkasan singkat situs ini atas nama bab dan butir dalam dokumen kota. Nomor halaman mengikuti daftar isi dokumen.",
+  "pcg_about_li3": "Daftar bagian dan “Isi rancangan” ditulis ulang oleh situs ini setelah membaca dokumen kota, bukan kalimat asli dari kota. Nomor halaman adalah nomor halaman dokumen.",
   "pcg_about_li4": "Yang Anda ketik hanya diubah menjadi teks di perangkat ini dan tidak dikirim. Hanya jika Anda memilih “Simpan draf di perangkat ini”, isinya disimpan di perangkat, tanpa alamat dan nama. AI hanya dipakai jika Anda memilihnya.",
   "pcg_about_li5": "Agar orang menulis dengan kata-katanya sendiri, tidak disediakan contoh teks yang sudah jadi.",
   "pcg_contact_h": "Kontak<small>Who to Contact</small>",

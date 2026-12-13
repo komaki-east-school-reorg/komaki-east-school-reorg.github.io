@@ -79,7 +79,7 @@
   "pcg_about_h": "Sobre esta herramienta<small>About This Tool</small>",
   "pcg_about_li1": "Las consultas se recogen automáticamente cada día de las páginas de consultas públicas del municipio. Se pueden elegir todas las consultas abiertas, de cualquier tema.",
   "pcg_about_li2": "El formato sigue los campos del formulario del municipio (dirección, nombre, categoría, opinión) y los casos que el municipio no toma en cuenta (solo a favor o en contra sin razones; sin dirección o nombre).",
-  "pcg_about_li3": "La lista de partes resume los nombres de capítulos y apartados de los documentos del municipio. Las páginas siguen el índice de los documentos.",
+  "pcg_about_li3": "La lista de partes y «Lo que dice el borrador» fueron reescritas por este sitio tras leer los documentos del municipio. No son el texto original del municipio. Los números de página son los de los documentos.",
   "pcg_about_li4": "Lo que escribe solo se convierte en texto en este dispositivo y no se envía. Solo si elige “Guardar un borrador en este dispositivo”, se queda en el dispositivo, sin su dirección ni su nombre. La IA se usa únicamente si usted lo elige.",
   "pcg_about_li5": "Para que cada persona escriba con sus propias palabras, no hay textos de ejemplo ya terminados.",
   "pcg_contact_h": "Contactos<small>Who to Contact</small>",

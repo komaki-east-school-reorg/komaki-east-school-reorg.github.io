@@ -250,7 +250,7 @@ def language_counts():
     d = dicts()
     n, out = len(LANGS), []
     for lang in LANGS + ["ja-kids"]:
-        for k in ("footer_langs", "langs_band", "langs_h", "langs_lead", "langs_tell", "meta_desc_index", "spread_use1"):
+        for k in ("footer_langs", "langs_band", "hero_site_link", "langs_h", "langs_lead", "langs_tell", "meta_desc_index", "spread_use1"):
             if k == "spread_use1" and lang == "ja-kids":
                 continue   # こどもむけは数を書かない
             digits = "".join(str(unicodedata.digit(c, "")) if c.isdigit() else " " for c in d[lang].get(k, ""))
