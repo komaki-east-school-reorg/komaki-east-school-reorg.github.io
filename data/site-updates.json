@@ -3,6 +3,13 @@
   "updates": [
     {
       "date": "2026-12-13",
+      "type": "content",
+      "ja": "パブコメジェネレータに、東部振興構想（案）の要点と考える問いを追加",
+      "en": "Public Comment Generator: key points and questions for the Eastern Area Promotion Plan draft",
+      "link": "pubcom.html"
+    },
+    {
+      "date": "2026-12-13",
       "type": "feature",
       "ja": "パブコメジェネレータに修正案の欄・出す前の点検・印刷を追加",
       "en": "Public Comment Generator: proposed changes, pre-submission check, printing",
