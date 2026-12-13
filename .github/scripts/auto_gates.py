@@ -243,6 +243,11 @@ KASUGAI_PAGES = ("about.html", "js/main.js")
 # 自動生成の JSON の "url" だけで、ファイルごとに決まった配下の .html に限る（PDF は不可）。範囲は official_links.py の1か所。
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from official_links import ARTICLE_SCOPES, in_scope  # noqa: E402
+try:
+    with open("data/pubcom_examples.json", encoding="utf-8") as _f:
+        EXAMPLE_URLS = {s["url"] for x in json.load(_f).get("ex", []) for s in x.get("src", [])}
+except (OSError, ValueError, KeyError):
+    EXAMPLE_URLS = set()
 # 6b で使う：サイトに書いてよい外部ホストのすべて（2026-10-26 にいまの全ファイルから洗い出した）。
 # どのページで使ってよいか・どのパスまでよいかは、下の各 PERMITTED_* と 6 が見る。
 # 新しいドメインを足すときは、CLAUDE.md・CONTRIBUTING.txt 規則1・README.md と一緒にここにも足す。
@@ -701,7 +706,7 @@ def main():
     bad_scheme = re.compile(r"(?i)(?:href|src|action|formaction|xlink:href)\s*=\s*[\"']?\s*(?:javascript|data|vbscript):")
     scan = (glob.glob("*.html") + glob.glob("events/*.html") + glob.glob("qa/*.html") + glob.glob("pubcom/*.html") + glob.glob("js/*.js") + ["sw.js", "robots.txt", "llms.txt", "llms-full.txt"]
             + glob.glob("data/i18n/*.json")
-            + ["data/events.json", "data/community_actions.json", "data/headline_i18n.json"]
+            + ["data/events.json", "data/community_actions.json", "data/headline_i18n.json", "data/pubcom_examples.json"]
             + sorted(ARTICLE_SCOPES))   # 自動取得の一覧の見出しリンク（2026-11-27、official_links.py）
     for p in scan:
         if not os.path.exists(p):
@@ -730,6 +735,11 @@ def main():
             # （data/pubcom.json と同じ範囲の .html）へリンクしてよい。PDF は不可のまま
             if p.startswith("pubcom/") and host == "www.city.komaki.aichi.jp" and \
                     in_scope(m.group(0) if m.group(0).startswith("https:") else "https:" + m.group(0), "data/pubcom.json"):
+                continue
+            # 要約ページの「ほかの市の実例」（2026-12-13 ユーザー決定）：data/pubcom_examples.json に載っている公式ページの
+            # URL だけ（国・県・市の HTML に限ることは check 34 が見る）。pubcom/ の外では張らない
+            if (p.startswith("pubcom/") or p == "data/pubcom_examples.json") and \
+                    (m.group(0) if m.group(0).startswith("https:") else "https:" + m.group(0)) in EXAMPLE_URLS:
                 continue
             if host not in PERMITTED_HOSTS:
                 host_violations.append(f"{p}: 許可リストにないホスト {host}")
@@ -1155,6 +1165,15 @@ def main():
             fail(f"パブコメジェネレータ: {line}")
     else:
         ok("パブコメジェネレータの箇所の中身は合格")
+
+    # --- 34. パブコメの「東部のいま」と「ほかの市の実例」の一覧（サイト全体を検査。2026-12-13 ユーザー指示） ---
+    # どの案件でも使い回す確かめ済みの事実。原文の実在・数字・公式ページだけ・14言語・「小牧との違い」を決定的に確かめる。
+    r = subprocess.run([sys.executable, ".github/scripts/check_pubcom_examples.py"], capture_output=True, text=True)
+    if r.returncode != 0:
+        for line in [x for x in (r.stdout + r.stderr).strip().splitlines() if not x.startswith("OK")][:20]:
+            fail(f"パブコメの実例: {line}")
+    else:
+        ok("パブコメの東部のいま・ほかの市の実例は合格")
 
     # --- 14. Atom フィード（feed.xml）が最新（サイト全体を検査） ---
     # build_feed.py がデータと更新履歴から決定的に作る。更新履歴を手で足したら作り直すこと。

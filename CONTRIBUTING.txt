@@ -204,6 +204,8 @@
     ・tokadaidancefestival … 同じく community.html・index.html のみ
     ・bamboo_installation_ookusa / shinookajidoukan / warabekan … 同じく community.html・index.html のみ
     ・2525marche.komaki … 大にこにこ祭り ニコサイの主催者（にこにこマルシェ）。同じく community.html・index.html のみ
+    ほかの市の実例（2026-12-13）：data/pubcom_examples.json の src にある国・県・市の公式ページ（HTML だけ）は、
+    要約ページ pubcom/<ID>.html にだけリンクしてよい。足すときは check_pubcom_examples.py を通す。
     auto_gates.py の PERMITTED_INSTAGRAM は「アカウント → 出してよいページ」の
     対応表で、値が None のものは全ページ可。
 

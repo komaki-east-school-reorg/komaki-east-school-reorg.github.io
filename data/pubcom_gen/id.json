@@ -63,6 +63,8 @@
   "sub_q": "Pendapat Anda ini tentang hal yang mana di bagian ini?",
   "sub_all": "Seluruh bagian ini",
   "facts_q": "Angka dan uraian dalam rancangan yang dapat dipakai sebagai alasan (pilih untuk menambahkannya ke alasan)",
+  "ex_q": "Contoh dari kota lain (jika dipilih, masuk ke alasan beserta sumbernya)",
+  "ex_diff": "Yang berbeda di Komaki: ",
   "summary_ph": "Contoh: Mohon dicantumkan batas waktu pelaksanaannya",
   "reason_eg": "misalnya apa?",
   "fix_q": "Bagaimana Anda ingin teks rancangan diubah (opsional)",

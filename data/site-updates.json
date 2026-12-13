@@ -3,6 +3,13 @@
   "updates": [
     {
       "date": "2026-12-13",
+      "type": "content",
+      "ja": "東部振興構想（案）の要約に、ほかの市の実例と意見の手がかりを追加",
+      "en": "Draft plan summary: real examples from other cities and hints for comments",
+      "link": "pubcom/53096.html#relations"
+    },
+    {
+      "date": "2026-12-13",
       "type": "feature",
       "ja": "パブコメジェネレータに、AI が足りない点を質問して下書きする機能を追加",
       "en": "Public Comment Generator: AI can ask what is missing and draft from your answers",

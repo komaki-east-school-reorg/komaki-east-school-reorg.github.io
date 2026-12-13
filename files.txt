@@ -181,6 +181,9 @@ calendar.<lang>.ics 購読できるカレンダー（14言語、自動生成・�
 .github/workflows/quiz-candidates.yml  東部たんけんクイズの候補を週1回 AI が探し Issue にする（サイトは変更しない）
 .github/scripts/quiz_candidates.py  候補を検査して Issue の本文に整える
 data/quiz/<言語>.json  東部たんけんクイズの問題（手で直す）
+data/pubcom_examples.json  パブコメの要約ページとジェネレータで使い回す、東部のいま（now）とほかの市の実例（ex）。14言語。手で直す
+data/official_pages/examples/  実例の出典の控え（根拠に使った部分だけ）
+.github/scripts/check_pubcom_examples.py  実例の一覧の検査（auto_gates check 34）
 data/pubcom_gen/<言語>.json  パブコメジェネレータの質問・選択肢（14言語、手で直す）。o は意見文に入る日本語で ja.json だけが持つ。out は意見文の見出しと文型
 data/pubcom_gen/cases/<ID>.json  案件ごとの箇所の中身（案に書いてあること・使える数字・考えるための問い）。1案件1ファイル・14言語。auto_gates.py check 33
 .github/scripts/check_pubcom_gen.py  上の中身を決定的に検査（原文・数字・資料の範囲の実在、言語のそろい、誘う言い方）

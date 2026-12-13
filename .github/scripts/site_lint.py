@@ -758,6 +758,27 @@ def pubcom_gen_topics():
     return cap(out)
 
 
+def pubcom_examples_old():
+    """パブコメの「ほかの市の実例」（data/pubcom_examples.json）で、1年以上確かめていないもの（2026-12-13）。
+    リンクが開くかは週1回の check_links.py が見る。ここでは中身が今も合っているかを人か Claude が見直すために知らせる。"""
+    limit = (datetime.date.today() - datetime.timedelta(days=365)).isoformat()
+    try:
+        ex = json.load(open("data/pubcom_examples.json", encoding="utf-8"))["ex"]
+    except Exception as e:
+        return [f"読めない: {e}"]
+    return [f"{x['id']}（{x.get('checked')} に確認）— 公式ページを開いて、今も合っているかを見直す" for x in ex if x.get("checked", "") < limit]
+
+
+def pubcom_pending():
+    """パブコメの実例・場面のカードで、訳がまだの言語（pending。画面では英語で出ている。2026-12-13）。"""
+    out = []
+    for f in ["data/pubcom_examples.json"] + sorted(glob.glob("data/pubcom_summary/*.json")):
+        p = json.load(open(f, encoding="utf-8")).get("pending")
+        if p:
+            out.append(f"{f}: {'・'.join(p)} — 訳を足して pending から消す")
+    return out
+
+
 def pubcom_summary_missing():
     """一覧（council.html#pubcom）に載る募集中の案件で、要約ページ（pubcom/<ID>.html）が無いもの（2026-12-06）。
     ふつうは pubcom-summary.yml が翌日までに作る。残っていれば、失敗の Issue（📝）か、資料の取り込みを見る。"""
@@ -801,6 +822,8 @@ CHECKS = [
     ("静的な構造化データの古さ", static_seo),
     ("パブコメジェネレータの箇所の中身・画面の文", pubcom_gen_topics),
     ("パブコメの要約ページが無い募集中の案件", pubcom_summary_missing),
+    ("1年以上確かめていないパブコメの実例", pubcom_examples_old),
+    ("パブコメの実例・場面のカードの訳がまだの言語", pubcom_pending),
 ]
 
 

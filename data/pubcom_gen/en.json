@@ -63,6 +63,8 @@
   "sub_q": "Which part of this section is your comment about?",
   "sub_all": "The whole section",
   "facts_q": "Figures and statements in the draft you can use as reasons (choose to add them)",
+  "ex_q": "Examples from other cities (choose one to add it to your reasons with its source)",
+  "ex_diff": "How Komaki differs: ",
   "summary_ph": "Example: Please say by when this will be done",
   "reason_eg": "for example?",
   "fix_q": "How you want the text of the draft changed (optional)",

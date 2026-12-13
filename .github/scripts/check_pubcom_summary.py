@@ -15,6 +15,8 @@
   ・ほかの言語の数字が ja（と出典の資料）に無い数字を持ち込んでいない（令和→西暦の換算は許す）
   ・data/term_rules.json の表記（外国語）
   ・🔎（当サイトの見方）にあおる語や「市は〜と決めた」型の断定が無い
+  ・場面のカード ties（任意。2026-12-13）：使う【事実】の番号・一覧（data/pubcom_examples.json）の id・ジェネレータの箇所が
+    実在し、どの言語にも見出し h と「意見にするなら」v がある
 
 使い方:
   python3 .github/scripts/check_pubcom_summary.py data/pubcom_summary/53096.json [...]
@@ -38,15 +40,17 @@ SRC_DIR = "data/official_pages/pubcom_cases/"
 
 # ja の文字数の上限。ほかの言語は × FOREIGN_FACTOR まで（ラテン文字・デーヴァナーガリー・ビルマ文字は長くなる）
 LIMITS = {"lead": 140, "summary": 130, "h": 36, "body": 260, "where": 50,
-          "fact": 180, "quote": 220, "view": 220}
+          "fact": 180, "quote": 220, "view": 220, "tie_h": 40, "tie_v": 230}
 FOREIGN_FACTOR = 4.5
-COUNTS = {"summary": (3, 5), "points": (5, 7), "facts": (1, 4), "view": (1, 3)}
+COUNTS = {"summary": (3, 5), "points": (5, 7), "facts": (1, 6), "view": (1, 3), "ties": (1, 4)}
 QUOTE_MIN = 8
 
 BAD_TEXT = re.compile(r"https?://|www\.|<[^>]*>|&(?:amp|lt|gt|quot|nbsp|#\d+);", re.I)
 # 🔎 に書かない語（あおり・断定・人を責める語）。増やすときは pubcom-summary.yml のプロンプトにも書く
 HYPE_JA = re.compile(r"衝撃|必見|驚愕|大問題|暴挙|許せない|最悪|ひどい|絶対に|ありえない|大失敗|愚策")
 DECIDED_JA = re.compile(r"市(?:は|が)[^。]{0,24}(?:決定した|決定しました|決めた|決めました|確定した|確定しました)")
+# 「意見にするなら」に書かない言い方（check_pubcom_gen.py の問いと同じ。賛否のどちらかへ誘わない）
+LEAD_JA = re.compile(r"べきでは|べきです|問題ではありませんか|おかしくありませんか|不十分では|足りないのでは|と思いませんか")
 NUM_RE = re.compile(r"\d+(?:[.,]\d+)*")
 
 
@@ -94,6 +98,9 @@ def walk(d):
             yield f"rel.{r}.facts[{i}].where", "where", f.get("where", "")
         for i, v in enumerate(x.get("view", [])):
             yield f"rel.{r}.view[{i}]", "view", v
+        for i, t in enumerate(x.get("ties", [])):
+            yield f"rel.{r}.ties[{i}].h", "tie_h", t.get("h", "")
+            yield f"rel.{r}.ties[{i}].v", "tie_v", t.get("v", "")
 
 
 def shape(d):
@@ -101,7 +108,45 @@ def shape(d):
     rel = d.get("rel", {})
     return (len(d.get("summary", [])), len(d.get("points", [])),
             tuple((len(rel.get(r, {}).get("facts", [])), len(rel.get(r, {}).get("view", [])))
-                  for r in RELS))
+                  for r in RELS), tuple(len(rel.get(r, {}).get("ties", [])) for r in RELS))
+
+
+def check_ties(cid, ties, ja):
+    """場面のカードの参照先。ties が無い案件は、これまでどおり【事実】と 🔎 だけで出す。"""
+    if ties is None:
+        return ["ja: ties の文があるのに、参照（ties）が無い"] if any(ja.get("rel", {}).get(r, {}).get("ties") for r in RELS) else []
+    errs = []
+    if not isinstance(ties, dict) or set(ties) != set(RELS):
+        return ["ties は east / edu / kids の3つ"]
+    with open("data/pubcom_examples.json", encoding="utf-8") as f:
+        d = json.load(f)
+    ids = {g: {x["id"] for x in d.get(g, [])} for g in ("now", "ex")}
+    gen = f"data/pubcom_gen/cases/{cid}.json"
+    topics = None
+    if os.path.isfile(gen):
+        with open(gen, encoding="utf-8") as f:
+            topics = {b["k"] for b in json.load(f)["base"]}
+    for r in RELS:
+        rel, words = ja.get("rel", {}).get(r, {}), ja.get("rel", {}).get(r, {}).get("ties", [])
+        if len(words) != len(ties[r]) or not COUNTS["ties"][0] <= len(ties[r]) <= COUNTS["ties"][1]:
+            errs.append(f"ties.{r} は {COUNTS['ties']} 枚で、文の数と同じ（参照 {len(ties[r])} / 文 {len(words)}）")
+        for i, t in enumerate(ties[r]):
+            w = f"ties.{r}[{i}]"
+            if set(t) - {"f", "now", "ex", "k"}:
+                errs.append(f"{w}: 知らないキー {sorted(set(t) - {'f', 'now', 'ex', 'k'})}")
+            if not t.get("f") or not all(isinstance(n, int) and 0 <= n < len(rel.get("facts", [])) for n in t["f"]):
+                errs.append(f"{w}: f は【事実】の番号（1つ以上）")
+            if len(t.get("f", [])) > 2 or len(t.get("now", [])) > 2 or len(t.get("ex", [])) > 2:
+                errs.append(f"{w}: 1枚に使う【事実】・東部のいま・実例は、それぞれ2つまで")
+            for g in ("now", "ex"):
+                for x in t.get(g, []):
+                    if x not in ids[g]:
+                        errs.append(f"{w}: 一覧に無い id（{g}: {x}）")
+            if not re.fullmatch(r"[a-z][a-z0-9]{0,11}", str(t.get("k"))):
+                errs.append(f"{w}: k は英小文字・数字（ジェネレータの箇所のキー）")
+            elif topics is not None and t.get("k") not in topics:
+                errs.append(f"{w}: ジェネレータに無い箇所（{t.get('k')}）")
+    return errs
 
 
 def check_file(path, rules):
@@ -120,7 +165,7 @@ def check_file(path, rules):
         errs.append(f"ファイル名と id が合わない（{base} / {cid}）")
     if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(data.get("made", ""))):
         errs.append("made は YYYY-MM-DD")
-    extra = set(data) - {"id", "made", "sources", "lang"}
+    extra = set(data) - {"id", "made", "sources", "ties", "pending", "lang"}
     if extra:
         errs.append(f"知らないキー: {sorted(extra)}")
 
@@ -157,7 +202,7 @@ def check_file(path, rules):
 
     # ja の形と件数
     lo_hi = COUNTS
-    n_sum, n_pts, rel_shape = shape(ja)
+    n_sum, n_pts, rel_shape, _ = shape(ja)
     if not lo_hi["summary"][0] <= n_sum <= lo_hi["summary"][1]:
         errs.append(f"ja: 要約は {lo_hi['summary']} 文（いま {n_sum}）")
     if not lo_hi["points"][0] <= n_pts <= lo_hi["points"][1]:
@@ -165,7 +210,7 @@ def check_file(path, rules):
     for r, (nf, nv) in zip(RELS, rel_shape):
         if not lo_hi["facts"][0] <= nf <= lo_hi["facts"][1]:
             errs.append(f"ja: rel.{r} の【事実】は {lo_hi['facts']} 件（いま {nf}）")
-        if not lo_hi["view"][0] <= nv <= lo_hi["view"][1]:
+        if not (0 if data.get("ties") else lo_hi["view"][0]) <= nv <= lo_hi["view"][1]:
             errs.append(f"ja: rel.{r} の 🔎 は {lo_hi['view']} 件（いま {nv}）")
 
     # quote（ja だけ）
@@ -180,6 +225,8 @@ def check_file(path, rules):
                 errs.append(f"ja: rel.{r}.facts[{i}].quote が資料に無い:「{q[:40]}…」")
             if BAD_TEXT.search(q or ""):
                 errs.append(f"ja: rel.{r}.facts[{i}].quote に URL・タグ")
+
+    errs += check_ties(cid, data.get("ties"), ja)
 
     ja_nums = set()
     for _, _, s in walk(ja):
@@ -196,7 +243,8 @@ def check_file(path, rules):
         extra = set(d) - {"lead", "summary", "points", "rel"}
         if extra:
             errs.append(f"{lang}: 知らないキー {sorted(extra)}")
-        if shape(d) != shape(ja):
+        late = lang in (data.get("pending") or []) and lang not in ("ja", "en")   # 場面のカードの訳がまだの言語（画面では英語）
+        if shape(d) != shape(ja) and not (late and shape(d)[:3] == shape(ja)[:3] and not any(shape(d)[3])):
             errs.append(f"{lang}: 件数の形が ja と違う（{shape(d)} / ja {shape(ja)}）")
         if set(d.get("rel", {})) != set(RELS):
             errs.append(f"{lang}: rel は east / edu / kids の3つ")
@@ -214,6 +262,9 @@ def check_file(path, rules):
                 errs.append(f"{lang}: {where} が長すぎる（{len(s)}字、上限 {int(lim)}）")
             if BAD_TEXT.search(s):
                 errs.append(f"{lang}: {where} に URL・タグ・実体参照")
+            if lang == "ja" and kind in ("tie_h", "tie_v"):
+                if HYPE_JA.search(s) or LEAD_JA.search(s) or DECIDED_JA.search(s):
+                    errs.append(f"ja: {where} にあおる語・誘う言い方・断定")
             if lang == "ja" and kind == "view":
                 if HYPE_JA.search(s):
                     errs.append(f"ja: {where} にあおる語「{HYPE_JA.search(s).group(0)}」")

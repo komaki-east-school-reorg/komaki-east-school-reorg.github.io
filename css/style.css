@@ -3164,6 +3164,7 @@ main section[id], main h2.section-title[id], #area-map { scroll-margin-top: calc
   .now-bar, .op-card, .pr-card, .faq-list, .faq-item, .xlinks { border: 1px solid CanvasText; }
   .rev-fact { border-inline-start: 6px solid CanvasText; }
   .rev-view { border-inline-start: 6px double CanvasText; }
+  .pcs-ex { border-inline-start: 6px dotted CanvasText; }
   .nz-tree > li { border-inline-start: 2px solid CanvasText; }
   .nz-end--root { border: 3px solid CanvasText; } .nz-end--stop { border: 1px solid CanvasText; } .nz-end--unk { border: 2px dashed CanvasText; }
   .nz-gap > div, .nz-test, .nz-ev-l, .nz-mk { border: 1px solid CanvasText; }
@@ -4151,6 +4152,9 @@ html:lang(ja) .sn-gist { display: none; }
 .pcg-select { width: 100%; padding: .5rem .65rem; border: 1px solid var(--border); border-radius: var(--radius-sm); font: inherit; font-size: .95rem; background: #fff; }
 .pcg-select:focus { outline: 3px solid var(--accent); outline-offset: 1px; }
 .pcg-egs .pcg-field, .pcg-fix-fields .pcg-field { border-inline-start: 3px solid var(--accent); padding-inline-start: .8rem; }
+.pcg-each { scroll-margin-top: calc(var(--header-h, 70px) + .6rem); }
+.pcg-ex-d { font-size: .88rem; line-height: 1.75; color: var(--text-muted); margin: .3rem 0 .5rem; overflow-wrap: anywhere; }
+.pcg-ex-diff { font-style: normal; border-inline-start: 2px solid var(--accent); padding-inline-start: .45rem; }
 .pcg-op-bar { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; margin-top: .3rem; }
 .pcg-state { min-height: 0; }
 .pcg-state .pcg-warn, .pcg-state .pcg-note { margin: 0; }
@@ -4282,6 +4286,19 @@ html:lang(ja) .sn-gist { display: none; }
 .pcs-rel .rev-fact { border-inline-start: 4px solid var(--neutral-color); }
 .pcs-rel .rev-view { border-inline-start: 4px solid var(--accent); }
 .pcs-rel .rev-view:last-child { margin-bottom: 0; }
+/* 場面のカード（2026-12-13）：案 → 東部のいま（どちらも実線の帯）→ 実例（点線の帯）→ 意見にするなら（黄色の帯） */
+.pcs-tie { border-top: 1px dashed var(--border); padding-top: 1rem; margin-top: .4rem; margin-bottom: 1.1rem; }
+.pcs-rel-h + .pcs-tie { border-top: 0; padding-top: 0; margin-top: 0; }
+.pcs-tie-h { font-family: var(--heading-font); font-weight: 800; font-size: 1.02rem; color: var(--primary); line-height: 1.5; margin: 0 0 .6rem; }
+.pcs-ex { border-inline-start: 4px dotted var(--primary); background: var(--primary-light); border-start-end-radius: var(--radius-sm); border-end-end-radius: var(--radius-sm); padding: .65rem .9rem; margin: 0 0 .7rem; font-size: .93rem; line-height: 1.8; }
+.pcs-ex p { margin: 0 0 .35rem; }
+.pcs-ex p:last-child { margin-bottom: 0; }
+.pcs-ex-h span { font-weight: 700; }
+.pcs-ex .pcs-where a, .pcg-ex-d a { overflow-wrap: anywhere; text-decoration: underline; text-underline-offset: .15em; }
+.pcs-src { font-size: .84rem; white-space: nowrap; }
+.pcs-tie-go { margin: .2rem 0 0; }
+.pcs-more { font-size: .93rem; }
+.pcs-more > summary { cursor: pointer; font-weight: 700; color: var(--primary); margin-bottom: .6rem; }
 .pcs-how { font-size: .93rem; overflow-wrap: anywhere; }
 .pcs-send-closed { font-size: .93rem; background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: .7rem 1rem; }
 @media (max-width: 600px) {

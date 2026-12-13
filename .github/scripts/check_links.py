@@ -42,7 +42,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import fetch_news as F   # noqa: E402  （curl 取得・polite_wait を共有する）
 
 STATE = "data/link_check.json"
-SOURCES = ("*.html", "js/*.js", "data/i18n/*.json")
+SOURCES = ("*.html", "js/*.js", "data/i18n/*.json", "data/pubcom_examples.json", "data/pubcom_summary_index.json")
 ACTIONS = "data/community_actions.json"   # 終わった催しは画面に出ないので、まだ終わっていない項目だけ見る
 URL_RE = re.compile(r"https?://[^\s\"'<>\\`]+")
 SITE_HOST = "komaki-east-school-reorg.github.io"

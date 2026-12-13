@@ -39,6 +39,8 @@
   var JA = null, EN = null, LO = null, U = {}, C = {}, cases = [];
   var CASE = {};      // 案件ごとの中身（data/pubcom_gen/cases/<ID>.json）。無い案件は null
   var SUMMARY = {};   // 要約ページのある案件（data/pubcom_summary_index.json）
+  var EXMAP = {}, EX = {};   // 箇所ごとの「ほかの市の例」（要約ページの場面カードから）と、例の一覧（data/pubcom_examples.json）
+  var wantTopic = '';   // ?t=<箇所>：要約ページの「この点で意見を書く」から来たときに選んでおく箇所
   var st = null, aiBusy = false;
   var stash = {};     // 案件を選び直しても答えが消えないように、案件ごとにとっておく
   var who = {resid: '', attrs: {}, attrOther: '', addr: '', name: ''};   // 案件が変わっても同じ人
@@ -119,7 +121,13 @@
             var own = m.n && m.n[x.k];
             return {k: x.k, o: j.n[x.k], l: own || (e.n && e.n[x.k]) || j.n[x.k], show: !!(full || own)};
           }),
-          ask: m.ask || []
+          ask: m.ask || [],
+          // ほかの市の例：画面には表示言語の説明、意見文には出典つきの1文（say、日本語）
+          ex: ((EXMAP[st.c] || {})[b.k] || []).map(function (id) {
+            var x = EX[id]; if (!x) return null;
+            var w = x.lang[lang] || x.lang.en;
+            return {k: id, o: x.lang.ja.say, l: lang === 'ja' ? x.lang.ja.say : w.t, h: w.h, t: w.t, diff: w.diff, src: x.src};
+          }).filter(Boolean)
         };
       });
     } else {
@@ -154,8 +162,9 @@
     return {c: caseId, order: [], t: {}, style: 'list', edited: null, by: '', from: '', tr: {}, qa: [], stray: []};
   }
   function op(oid) {
-    if (!st.t[oid]) st.t[oid] = {sub: '', stance: '', summary: '', reasons: {}, eg: {}, facts: {}, reasonFree: '',
+    if (!st.t[oid]) st.t[oid] = {sub: '', stance: '', summary: '', reasons: {}, eg: {}, facts: {}, exs: {}, reasonFree: '',
                                  reqs: {}, reqFree: '', where: '', fix: '', fa: '', fb: ''};
+    if (!st.t[oid].exs) st.t[oid].exs = {};   // 前の形の下書き
     return st.t[oid];
   }
   function sortOrder() {
@@ -220,6 +229,7 @@
 
       var rs = [];
       d.n.forEach(function (x) { if (t.facts[x.k]) rs.push(x[key]); });
+      (d.ex || []).forEach(function (x) { if (t.exs[x.k]) rs.push(x[key]); });
       C.reason.forEach(function (x) {
         if (!t.reasons[x.k]) return;
         var eg = f(t.eg[x.k]);
@@ -291,7 +301,7 @@
     st.order.forEach(function (oid) {
       var t = op(oid), d = topicDef(oid);
       if (st.edited != null) {
-        if (d) [d.o].concat(d.sub.map(function (x) { return x.o; }), d.n.map(function (x) { return x.o; })).forEach(function (x) { if (x) s = s.split(x).join(''); });
+        if (d) [d.o].concat(d.sub.map(function (x) { return x.o; }), d.n.map(function (x) { return x.o; }), (d.ex || []).map(function (x) { return x.o; })).forEach(function (x) { if (x) s = s.split(x).join(''); });
         return;
       }
       s += '\n' + [t.where, t.summary, t.reasonFree, t.reqFree, t.fix ? t.fa + '\n' + t.fb : ''].concat(Object.keys(t.eg).map(function (k) { return t.reasons[k] ? t.eg[k] : ''; })).map(ja).join('\n');
@@ -309,7 +319,7 @@
       if (st.edited != null) return;   // 手で直した文は、答えの欄からは判断しない
       if (d && d.k === '_other' && !t.where.trim()) add('ng', fill(u('ck_where'), n));
       if (!t.stance) add('ng', fill(u('ck_stance'), n));
-      var chosen = Object.keys(t.reasons).some(function (k) { return t.reasons[k]; }) || Object.keys(t.facts).some(function (k) { return t.facts[k]; });
+      var chosen = Object.keys(t.reasons).some(function (k) { return t.reasons[k]; }) || Object.keys(t.facts).some(function (k) { return t.facts[k]; }) || Object.keys(t.exs).some(function (k) { return t.exs[k]; });
       var eg = Object.keys(t.eg).some(function (k) { return t.reasons[k] && t.eg[k].trim(); });
       if (!chosen && !t.reasonFree.trim() && t.stance !== 'ask') add('ng', fill(u('ck_reason'), n));
       else if (!t.summary.trim() && !t.reasonFree.trim() && !t.reqFree.trim() && !eg && !(t.fix && (t.fa.trim() || t.fb.trim()))) add('warn', fill(u('ck_own'), n));
@@ -401,9 +411,17 @@
     st = stash[id] || (draftOn && openDraft(id)) || fresh(id);   // 下書きのある案件は、その続きから
     _defs = null;
     if (CASE[id] !== undefined) { fitKeys(); render(); return; }
-    soft('./data/pubcom_gen/cases/' + id + '.json').then(function (d) {
+    Promise.all([soft('./data/pubcom_gen/cases/' + id + '.json'),
+                 EXMAP[id] && !Object.keys(EX).length ? soft('./data/pubcom_examples.json') : null]).then(function (r) {
+      var d = r[0];
       CASE[id] = d && d.base && d.lang && d.lang.ja ? d : null;
-      if (st.c === id) { _defs = null; fitKeys(); render(); }
+      ((r[1] && r[1].ex) || []).forEach(function (x) { EX[x.id] = x; });
+      if (st.c !== id) return;
+      _defs = null; fitKeys();
+      var go = wantTopic; wantTopic = '';
+      if (go && kOf(go) === go && topicDef(go) && st.order.indexOf(go) < 0) { st.order.push(go); sortOrder(); }
+      render();
+      if (go && st.order.indexOf(go) >= 0 && eachBox) eachBox.scrollIntoView();
     });
   }
   // 下書きを残したあとで箇所の一覧が変わったとき：無くなった箇所に書いた意見は「その他の箇所」に移し、文を失わない
@@ -414,7 +432,7 @@
       var t = op(oid), n = 1, id = '_other';
       while (st.t[id] && st.order.indexOf(id) >= 0) id = '_other#' + (++n);
       delete st.t[oid];
-      t.where = t.where || names[oid] || ''; t.sub = ''; t.facts = {};
+      t.where = t.where || names[oid] || ''; t.sub = ''; t.facts = {}; t.exs = {};
       st.t[id] = t;
       st.order.push(id);   // 次に空いている番号を探すための目印。下で重なりを除く
       return id;
@@ -573,6 +591,22 @@
         card.appendChild(group(u('facts_q'), facts.map(function (x) {
           return choice('checkbox', 'pcg-nf-' + oid, x.l, t.facts[x.k], function (on) { t.facts[x.k] = on; update(); });
         }), 'pcg-group--list'));
+      }
+      if (d.ex && d.ex.length) {
+        var nodes = [];
+        d.ex.forEach(function (x) {
+          nodes.push(choice('checkbox', 'pcg-ex-' + oid, x.h, t.exs[x.k], function (on) { t.exs[x.k] = on; update(); }));
+          var p = el('p', 'pcg-ex-d', x.t + ' ');
+          p.appendChild(el('span', 'pcg-ex-diff', u('ex_diff') + x.diff));
+          x.src.slice(0, 2).forEach(function (s) {
+            p.appendChild(document.createTextNode(' '));
+            var a = el('a', null, s.t); a.href = s.url; a.target = '_blank'; a.rel = 'noopener'; a.setAttribute('lang', 'ja'); a.setAttribute('translate', 'no');
+            p.appendChild(a);
+          });
+          nodes.push(p);
+        });
+        var exg = group(u('ex_q'), nodes, 'pcg-group--list');
+        card.appendChild(exg);
       }
       // 理由：選ぶと「たとえば、どんなことですか」の欄が開き、定型文と自分の言葉が1つにつながる
       var egs = el('div', 'pcg-egs');
@@ -1162,11 +1196,13 @@
     Promise.all([getJSON('./data/pubcom.json'), getJSON('./data/pubcom_gen/ja.json'), soft('./data/pubcom_summary_index.json')]).then(function (r) {
       JA = r[1];
       ((r[2] && r[2].ids) || []).forEach(function (x) { SUMMARY[x] = true; });
+      EXMAP = (r[2] && r[2].ex) || {};
       cases = (r[0].gen || r[0].items || []).slice();   // gen＝絞り込みをしないすべての案件（2026-12-06）
       return loadLang();
     }).then(function () {
       var want = null;
-      try { want = new URLSearchParams(location.search).get('id'); } catch (e) {}
+      try { want = new URLSearchParams(location.search).get('id'); wantTopic = new URLSearchParams(location.search).get('t') || ''; } catch (e) {}
+      if (!want) wantTopic = '';
       var open = openCases();
       var first = open.filter(function (c) { return c.id === want; })[0] || (open.length === 1 ? open[0] : null);
       cleanDrafts();

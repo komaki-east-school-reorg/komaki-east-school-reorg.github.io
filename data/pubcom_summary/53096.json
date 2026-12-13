@@ -5,6 +5,125 @@
     "data/official_pages/pubcom_cases/53096-r8kousou_zenntai.txt",
     "data/official_pages/pubcom_cases/53096-r8kousou_gaiyou.txt"
   ],
+  "ties": {
+    "east": [
+      {
+        "f": [
+          2
+        ],
+        "now": [
+          "kenei"
+        ],
+        "ex": [
+          "kasugai-diy"
+        ],
+        "k": "v3home"
+      },
+      {
+        "f": [
+          3
+        ],
+        "now": [
+          "peach"
+        ],
+        "ex": [
+          "kasugai-ishiodai"
+        ],
+        "k": "v1move"
+      },
+      {
+        "f": [
+          4
+        ],
+        "now": [
+          "univ"
+        ],
+        "ex": [
+          "shinshiro-wakamono"
+        ],
+        "k": "v1youth"
+      }
+    ],
+    "edu": [
+      {
+        "f": [
+          2
+        ],
+        "now": [
+          "site-policy"
+        ],
+        "ex": [
+          "kasugai-gruppo",
+          "seto-atochi"
+        ],
+        "k": "v1land"
+      },
+      {
+        "f": [
+          4
+        ],
+        "now": [
+          "shien-center"
+        ],
+        "ex": [
+          "gifu-sojun"
+        ],
+        "k": "v1kids"
+      },
+      {
+        "f": [
+          1
+        ],
+        "now": [
+          "kyogikai"
+        ],
+        "ex": [
+          "seto-nijinooka"
+        ],
+        "k": "issue"
+      }
+    ],
+    "kids": [
+      {
+        "f": [
+          2
+        ],
+        "now": [
+          "byoji-none"
+        ],
+        "ex": [
+          "byoji-sogo"
+        ],
+        "k": "v1kids"
+      },
+      {
+        "f": [
+          0
+        ],
+        "now": [
+          "move-reason"
+        ],
+        "ex": [
+          "nagareyama"
+        ],
+        "k": "nowpop"
+      }
+    ]
+  },
+  "pending": [
+    "pt",
+    "vi",
+    "tl",
+    "es",
+    "zh",
+    "id",
+    "ko",
+    "ne",
+    "tr",
+    "my",
+    "ur",
+    "th"
+  ],
   "lang": {
     "ja": {
       "lead": "小牧市東部（篠岡地区）のまちづくりの10年計画「東部振興構想」（2022〜2031年度）を、期間の半分が過ぎたところで見直す案です。",
@@ -69,11 +188,32 @@
               "text": "東部地域の空家等の数は200棟で、市内でいちばん多いとされています。",
               "where": "Ⅱ 3．東部地域の現状",
               "quote": "東部地域（篠岡）の空家等数は 200 棟と小牧市内で最多となっています。"
+            },
+            {
+              "text": "人を運ぶサービスを続けていけるように、地域にとって最適な公共交通のあり方を検討するとしています。",
+              "where": "p.39",
+              "quote": "地域旅客運送サービスの持続可能な提供に向け、地域にとって最適な公共交通のあり方の検討の実施"
+            },
+            {
+              "text": "若者が参加するまちづくりのプロジェクトの数を参考の指標とし、基準の値を3件（令和4年）としています。",
+              "where": "p.53",
+              "quote": "若者が参加するプロジェクト数（まちづくりのプロジェクト数）３件（R4）"
             }
           ],
-          "view": [
-            "東部地域だけを対象にした計画なので、桃花台ニュータウンと既存集落の両方の暮らしに直接かかわる案と読めます。",
-            "将来像は変えずに取組の中身を見直す案なので、何が新しく加わり何が見直されたのかが、意見を出すときの論点になりえます。"
+          "view": [],
+          "ties": [
+            {
+              "h": "空き家や空き部屋を、住みたい人につなげられるか",
+              "v": "案の参考指標で数えるのは、住まいの相談の件数です。何戸が生かされたかは、指標に入っていません。子育て世帯の住まいにしたいのか、地域の居場所にしたいのか、使い道と場所を書くと、県と何を相談してほしいかが伝わります。"
+            },
+            {
+              "h": "車を運転しなくなっても、東部で暮らし続けられるか",
+              "v": "案は、送迎サービスや住民どうしの助け合いによる移動の支援もあげています。住民が運転や受付を担うなら、車や保険の費用を市がどう支えるかが確かめどころです。バスの便を増やすのか、地区の中の送り迎えか、行き先と時間帯まで書くと具体的になります。"
+            },
+            {
+              "h": "若者が、東部のことを自分たちで決められるか",
+              "v": "数える指標はありますが、若者が何を決められるか（予算、場所、テーマ）は書かれていません。指標で数えるのは大学生までの若者の参加なので、中学生・高校生が自分から提案できる仕組みを望むかどうかも書けます。若い人自身なら、東部でやってみたいことを1つ書くだけでも伝わります。"
+            }
           ]
         },
         "edu": {
@@ -97,11 +237,27 @@
               "text": "見直しの理由の一つとして、学校再編や公共施設のあり方の見直しにともなう跡地・未利用地の発生があげられています。",
               "where": "Ⅰ 6．中間見直しの方針",
               "quote": "学校再編や公共施設のあり方の見直しに伴う跡地・未利用地の発生など、地域を取り巻く状況が変化しています。"
+            },
+            {
+              "text": "学校以外のさまざまな学びの場や居場所を支える環境を整えるとしています。",
+              "where": "p.37",
+              "quote": "学校以外の多様な学びと居場所を支える環境の整備"
             }
           ],
-          "view": [
-            "学校の跡地をどう使うかは、この構想の取組として地域のニーズをふまえて検討されると読めます。跡地の使い方について住民の希望を伝える機会になりえます。",
-            "教育の中身そのものについての記述は本文には見当たりませんが、「学校以外の多様な学びと居場所」や地域との交流は、再編後の子どもの育ちの環境にかかわる点として読めます。"
+          "view": [],
+          "ties": [
+            {
+              "h": "閉校した学校の跡地を、何に使うか",
+              "v": "案には、どの学校の跡地を、いつまでに、だれと決めるかは書かれていません。校舎を使ってほしいなら、使い道と使う人をあげると検討の材料になります。校舎を壊して広場などにしてほしいという意見にも、同じように理由を添えられます。"
+            },
+            {
+              "h": "学校に行きにくい子の居場所を、東部につくれるか",
+              "v": "東部の同じ話が、2つの計画の案に分かれて書かれています。「学校以外の学びの場」と、空く校舎に計画されているセンターが、どうつながるのかをたずねられます。通える範囲、開いている時間、いてほしい大人を書くと、望む姿が具体的になります。"
+            },
+            {
+              "h": "学校が変わっても、地域と学校がつながっていられるか",
+              "v": "案は交流を進めるとしていますが、新しい4校で、だれがどう続けるのかは書かれていません。いまの学校で続いてきた行事や見守りのうち、残したいもの、変えてよいものの名前をあげると、引き継ぎの話につながります。"
+            }
           ]
         },
         "kids": {
@@ -127,10 +283,16 @@
               "quote": "東部地域の生産年齢人口割合"
             }
           ],
-          "view": [
-            "目標の値は基準の58.4％より低く設定されていて、割合を増やすというより、下がり方をゆるやかにする目標と読めます。",
-            "子育て世代の転出を課題として正面からあげている一方で、出生数やこどもの数そのものの目標は本文には見当たりません。子どもの数をどう見ていくかは論点になりえます。",
-            "子育て世代が住み続けたいと思う割合などの参考指標は基準値が「―」となっていて、これから測る形と読めます。"
+          "view": [],
+          "ties": [
+            {
+              "h": "子どもが熱を出した日に、東部で預けられるか",
+              "v": "案は「利用しやすくする」、まちづくり推進計画の案は「東部に拠点を置くことを検討・推進」と、書き方がちがいます。場所、定員、開く時間、いつまでに、のうち、いちばん大事なものを選んで書けます。となりの市の施設を使いやすくしてほしい、という意見も出せます。"
+            },
+            {
+              "h": "若い世代は、なぜ東部を離れるのか",
+              "v": "市の調査で上位だったのは、通勤・通学と公共交通でした。案の子育て支援と、通勤のしやすさへの取組が、どうつながっているかが確かめどころです。東部に住み続けた人も、離れた人も、その決め手を書くと、数字だけでは見えない理由が伝わります。"
+            }
           ]
         }
       }
@@ -195,11 +357,30 @@
             {
               "text": "The eastern area has 200 vacant houses and similar buildings, the most in the city.",
               "where": "Chapter II, 3. Current state"
+            },
+            {
+              "text": "On p. 39, the draft says the form of public transportation best suited to the area will be studied so that passenger services can be sustained.",
+              "where": "p.39"
+            },
+            {
+              "text": "On p. 53, the draft uses the number of community projects that young people take part in as a reference indicator, with a baseline of 3 (2022).",
+              "where": "p.53"
             }
           ],
-          "view": [
-            "Because the plan covers only the eastern area, it can be read as bearing directly on daily life in both Tokadai New Town and the older villages.",
-            "Since the draft keeps the vision and revises the actions, what has been added or changed could be a key point when submitting comments."
+          "view": [],
+          "ties": [
+            {
+              "h": "Can vacant homes be linked with people who want to live here?",
+              "v": "What the draft’s reference indicator counts is the number of housing consultations. How many homes were actually put to use is not among the indicators. Saying what you want them used for (homes for families, or a place for the community) and where makes clear what the city should discuss with the prefecture."
+            },
+            {
+              "h": "Can people keep living in the eastern area after they stop driving?",
+              "v": "The draft also mentions ride services and residents helping each other get around. If residents are to drive or take bookings, how the city will support costs such as vehicles and insurance is a point to check. More buses, or rides within the district? Writing the destinations and times of day makes a comment concrete."
+            },
+            {
+              "h": "Can young people decide things for the eastern area themselves?",
+              "v": "There is an indicator that counts projects, but the draft does not say what young people can decide (budget, place, theme). The indicator counts participation by young people up to university age, so you can also say whether you want a way for junior high and high school students to make proposals of their own. If you are young yourself, writing one thing you would like to try in the eastern area is enough."
+            }
           ]
         },
         "edu": {
@@ -219,11 +400,26 @@
             {
               "text": "One reason given for the revision is the land and sites left unused by the school reorganization and the review of public facilities.",
               "where": "Chapter I, 6. Policy for the mid-term revision"
+            },
+            {
+              "text": "On p. 37, the draft says an environment will be created to support various places to learn and belong outside school.",
+              "where": "p.37"
             }
           ],
-          "view": [
-            "How to use former school sites can be read as something to be studied under this plan with local needs in mind. It could be a chance for residents to share their wishes for those sites.",
-            "The text does not directly address the content of education, but \"diverse learning and places to belong outside school\" and ties with the community can be read as bearing on children's surroundings after the reorganization."
+          "view": [],
+          "ties": [
+            {
+              "h": "What should the sites of closed schools be used for?",
+              "v": "The draft does not say which site will be decided, by when, or with whom. If you want a building to be kept, naming a use and who would use it gives the city something to consider. If you would rather have it removed and made into open space, you can give your reasons in the same way."
+            },
+            {
+              "h": "Can there be a place in the eastern area for children who find it hard to go to school?",
+              "v": "The same issue for the eastern area appears in the drafts of 2 plans. You can ask how “places to learn outside school” will connect with the center planned in an unused school building. Writing how far children can travel, the opening hours and what kind of adults should be there makes your hopes concrete."
+            },
+            {
+              "h": "When schools change, can the community and schools stay connected?",
+              "v": "The draft says exchange will be promoted, but not who will carry it on, or how, at the 4 new schools. Naming the events and watch activities at today’s schools that you want to keep, and those that could change, leads to a discussion about handing them on."
+            }
           ]
         },
         "kids": {
@@ -245,10 +441,16 @@
               "where": "Chapter VII Indicators, 1. KPI"
             }
           ],
-          "view": [
-            "The targets are set below the 58.4% baseline, which can be read as aiming to slow the decline rather than raise the share.",
-            "While the draft names the outflow of child-rearing families as an issue, the text sets no target for births or the number of children. How to track the number of children could be a point for discussion.",
-            "Some reference indicators, such as the share of young adults who want to keep living in the area, show \"-\" as the baseline, which can be read as meaning they are yet to be measured."
+          "view": [],
+          "ties": [
+            {
+              "h": "When a child has a fever, is there somewhere in the eastern area to leave them?",
+              "v": "This draft says such care will be made “easier to use,” while the draft Community Building Promotion Plan says setting up a facility in the eastern area will be “studied and promoted.” You can choose what matters most to you: place, capacity, hours, or by when. Asking for easier use of facilities in neighboring cities is also possible."
+            },
+            {
+              "h": "Why do young people leave the eastern area?",
+              "v": "The top reasons in the city’s survey were commuting and public transportation. How the child-rearing support in the draft connects with efforts to make commuting easier is a point to check. Whether you stayed or left, writing what decided it conveys reasons that numbers alone cannot show."
+            }
           ]
         }
       }
@@ -313,12 +515,17 @@
             {
               "text": "A região leste tem 200 casas vazias e similares, o maior número da cidade.",
               "where": "Cap. II, 3. Situação atual"
+            },
+            {
+              "text": "Na p. 39 do rascunho, consta que se estudará a forma de transporte público mais adequada à região, para que os serviços de transporte de pessoas continuem.",
+              "where": "p.39"
+            },
+            {
+              "text": "Na p. 53 do rascunho, o número de projetos de desenvolvimento local com participação de jovens é um indicador de referência, com valor-base de 3 (2022).",
+              "where": "p.53"
             }
           ],
-          "view": [
-            "Como o plano trata apenas da região leste, pode-se entendê-lo como algo que afeta diretamente a vida tanto no Tokadai New Town quanto nos povoados antigos.",
-            "Como a proposta mantém a imagem de futuro e revisa as ações, o que foi acrescentado ou revisado pode ser um ponto central ao enviar opiniões."
-          ]
+          "view": []
         },
         "edu": {
           "facts": [
@@ -337,12 +544,13 @@
             {
               "text": "Um dos motivos da revisão é o surgimento de terrenos e áreas sem uso por causa da reorganização das escolas e da revisão do papel das instalações públicas.",
               "where": "Cap. I, 6. Diretriz da revisão de meio de percurso"
+            },
+            {
+              "text": "Na p. 37 do rascunho, consta que será criado um ambiente que apoie diversos lugares de aprendizado e de convivência fora da escola.",
+              "where": "p.37"
             }
           ],
-          "view": [
-            "O uso dos terrenos das antigas escolas pode ser entendido como algo a ser estudado por este plano, levando em conta as necessidades locais. Pode ser uma oportunidade para os moradores dizerem o que desejam para esses terrenos.",
-            "O texto não trata diretamente do conteúdo da educação, mas “diversas formas de aprender e espaços de convivência fora da escola” e o intercâmbio com a comunidade podem ser entendidos como pontos ligados ao ambiente de crescimento das crianças após a reorganização."
-          ]
+          "view": []
         },
         "kids": {
           "facts": [
@@ -363,11 +571,7 @@
               "where": "Cap. VII Indicadores, 1. KPI"
             }
           ],
-          "view": [
-            "Os valores da meta são definidos abaixo da referência de 58,4%, o que pode ser entendido como um objetivo de desacelerar a queda, e não de aumentar a proporção.",
-            "Embora cite a saída de famílias com filhos como um problema, o texto não traz meta para o número de nascimentos nem de crianças. Como acompanhar o número de crianças pode ser um ponto de discussão.",
-            "Alguns indicadores de referência, como a proporção de jovens adultos que querem continuar morando na região, têm “-” como valor de base, o que pode ser entendido como algo ainda a ser medido."
-          ]
+          "view": []
         }
       }
     },
@@ -431,12 +635,17 @@
             {
               "text": "Khu vực phía đông có 200 căn nhà bỏ trống và tương tự, nhiều nhất trong thành phố.",
               "where": "Chương II, 3. Hiện trạng khu vực phía đông"
+            },
+            {
+              "text": "Ở tr. 39 của dự thảo có nói sẽ xem xét hình thức giao thông công cộng phù hợp nhất với khu vực để có thể duy trì các dịch vụ chở người.",
+              "where": "p.39"
+            },
+            {
+              "text": "Ở tr. 53 của dự thảo, số dự án xây dựng địa phương có người trẻ tham gia được dùng làm chỉ số tham khảo, với giá trị gốc là 3 (năm 2022).",
+              "where": "p.53"
             }
           ],
-          "view": [
-            "Vì kế hoạch chỉ dành cho khu vực phía đông, có thể hiểu đây là dự thảo liên quan trực tiếp đến đời sống ở cả Tokadai New Town lẫn các làng cũ.",
-            "Vì dự thảo giữ nguyên hình ảnh tương lai và điều chỉnh nội dung hành động, điều gì được thêm vào và điều gì được điều chỉnh có thể là điểm chính khi gửi ý kiến."
-          ]
+          "view": []
         },
         "edu": {
           "facts": [
@@ -455,12 +664,13 @@
             {
               "text": "Một trong các lý do điều chỉnh là việc tái cơ cấu trường học và xem xét lại vai trò các cơ sở công cộng làm phát sinh đất trường cũ và đất không dùng đến.",
               "where": "Chương I, 6. Phương châm điều chỉnh giữa kỳ"
+            },
+            {
+              "text": "Ở tr. 37 của dự thảo có nói sẽ tạo môi trường hỗ trợ nhiều nơi học tập và nơi sinh hoạt ngoài trường học.",
+              "where": "p.37"
             }
           ],
-          "view": [
-            "Cách dùng đất trường cũ có thể hiểu là điều sẽ được xem xét trong kế hoạch này dựa trên nhu cầu của địa phương. Đây có thể là cơ hội để cư dân nói mong muốn của mình về các khu đất đó.",
-            "Phần nội dung không đề cập trực tiếp đến nội dung giáo dục, nhưng “các cách học đa dạng và nơi nương tựa ngoài trường học” cùng giao lưu với địa phương có thể hiểu là những điểm liên quan đến môi trường lớn lên của trẻ em sau tái cơ cấu."
-          ]
+          "view": []
         },
         "kids": {
           "facts": [
@@ -481,11 +691,7 @@
               "where": "Chương VII Chỉ số, 1. KPI"
             }
           ],
-          "view": [
-            "Giá trị mục tiêu được đặt thấp hơn mức chuẩn 58,4%, có thể hiểu là mục tiêu làm chậm mức giảm hơn là tăng tỷ lệ.",
-            "Dù nêu việc gia đình có con chuyển đi là một vấn đề, nội dung không có mục tiêu về số ca sinh hay số trẻ em. Cách theo dõi số trẻ em có thể là điểm để thảo luận.",
-            "Một số chỉ số tham khảo, như tỷ lệ người trẻ muốn tiếp tục sống ở khu vực, có giá trị chuẩn là “-”, có thể hiểu là chưa được đo."
-          ]
+          "view": []
         }
       }
     },
@@ -549,12 +755,17 @@
             {
               "text": "May 200 bakanteng bahay at kauri nito ang silangang lugar, ang pinakamarami sa lungsod.",
               "where": "Kabanata II, 3. Kasalukuyang kalagayan"
+            },
+            {
+              "text": "Sa p. 39 ng draft, sinasabing pag-aaralan ang anyo ng pampublikong transportasyon na pinakaangkop sa lugar para maipagpatuloy ang mga serbisyong naghahatid ng tao.",
+              "where": "p.39"
+            },
+            {
+              "text": "Sa p. 53 ng draft, ang bilang ng mga proyekto ng pagpapaunlad ng komunidad na nilalahukan ng mga kabataan ay ginagamit na indikasyong sanggunian, na may batayang halagang 3 (2022).",
+              "where": "p.53"
             }
           ],
-          "view": [
-            "Dahil sa silangang lugar lamang ang saklaw ng plano, mababasa ito bilang direktang may kinalaman sa pamumuhay sa Tokadai New Town at sa mga lumang nayon.",
-            "Dahil pinananatili ng draft ang pangitain at binabago ang mga aksyon, ang mga idinagdag o binago ay maaaring maging mahalagang punto sa pagsusumite ng mga opinyon."
-          ]
+          "view": []
         },
         "edu": {
           "facts": [
@@ -573,12 +784,13 @@
             {
               "text": "Isa sa mga dahilan ng rebisyon ang lupa at lugar na hindi nagagamit dahil sa reorganisasyon ng mga paaralan at pagrerepaso sa papel ng mga pampublikong pasilidad.",
               "where": "Kabanata I, 6. Patakaran sa rebisyon sa kalagitnaan"
+            },
+            {
+              "text": "Sa p. 37 ng draft, sinasabing ihahanda ang kapaligirang sumusuporta sa iba't ibang lugar ng pag-aaral at pagtitipon sa labas ng paaralan.",
+              "where": "p.37"
             }
           ],
-          "view": [
-            "Mababasa ang paggamit ng mga lupa ng dating paaralan bilang bagay na pag-aaralan sa planong ito batay sa pangangailangan ng lugar. Maaari itong maging pagkakataon para ipaabot ng mga residente ang kanilang nais para sa mga lupang iyon.",
-            "Hindi tuwirang tinatalakay ng teksto ang nilalaman ng edukasyon, ngunit ang “iba't ibang paraan ng pag-aaral at lugar na mapaglalagian sa labas ng paaralan” at ang ugnayan sa komunidad ay mababasa bilang may kinalaman sa kapaligiran ng paglaki ng mga bata pagkatapos ng reorganisasyon."
-          ]
+          "view": []
         },
         "kids": {
           "facts": [
@@ -599,11 +811,7 @@
               "where": "Kabanata VII Mga indikasyon, 1. KPI"
             }
           ],
-          "view": [
-            "Mas mababa sa batayang 58.4% ang mga target na halaga, na mababasa bilang layuning pabagalin ang pagbaba sa halip na dagdagan ang bahagdan.",
-            "Kahit pinangalanan ng draft ang paglipat ng mga pamilyang may anak bilang isyu, walang target sa teksto para sa bilang ng ipinanganak o ng mga bata. Maaaring maging punto ng talakayan kung paano susubaybayan ang bilang ng mga bata.",
-            "May ilang indikasyong sanggunian, gaya ng bahagdan ng mga gustong manatili sa lugar, na may “-” bilang batayang halaga, na mababasa bilang hindi pa nasusukat."
-          ]
+          "view": []
         }
       }
     },
@@ -667,12 +875,17 @@
             {
               "text": "La zona este tiene 200 casas vacías y similares, la cifra más alta de la ciudad.",
               "where": "Cap. II, 3. Situación actual"
+            },
+            {
+              "text": "En la p. 39 del borrador, se indica que se estudiará la forma de transporte público más adecuada para la zona, para que los servicios de transporte de personas puedan continuar.",
+              "where": "p.39"
+            },
+            {
+              "text": "En la p. 53 del borrador, la cantidad de proyectos de desarrollo local con participación de jóvenes es un indicador de referencia, con valor base de 3 (2022).",
+              "where": "p.53"
             }
           ],
-          "view": [
-            "Como el plan abarca solo la zona este, se puede leer como una propuesta que afecta directamente la vida tanto en Tokadai New Town como en los poblados antiguos.",
-            "Como la propuesta mantiene la imagen de futuro y revisa las acciones, lo que se añadió o se revisó puede ser un punto clave al enviar opiniones."
-          ]
+          "view": []
         },
         "edu": {
           "facts": [
@@ -691,12 +904,13 @@
             {
               "text": "Uno de los motivos de la revisión es la aparición de terrenos y áreas sin uso por la reorganización de las escuelas y la revisión del papel de las instalaciones públicas.",
               "where": "Cap. I, 6. Directriz de la revisión de medio término"
+            },
+            {
+              "text": "En la p. 37 del borrador, se indica que se creará un entorno que apoye diversos lugares de aprendizaje y de convivencia fuera de la escuela.",
+              "where": "p.37"
             }
           ],
-          "view": [
-            "El uso de los terrenos de las antiguas escuelas se puede leer como algo que se estudiará en este plan tomando en cuenta las necesidades locales. Puede ser una oportunidad para que los residentes expresen sus deseos sobre esos terrenos.",
-            "El texto no trata directamente el contenido de la educación, pero “diversas formas de aprender y espacios de pertenencia fuera de la escuela” y el intercambio con la comunidad se pueden leer como puntos ligados al entorno en que crecen los niños después de la reorganización."
-          ]
+          "view": []
         },
         "kids": {
           "facts": [
@@ -717,11 +931,7 @@
               "where": "Cap. VII Indicadores, 1. KPI"
             }
           ],
-          "view": [
-            "Los valores meta se fijan por debajo de la referencia de 58,4%, lo que se puede leer como una meta de frenar la caída más que de aumentar la proporción.",
-            "Aunque señala la salida de familias con hijos como un problema, el texto no fija metas para el número de nacimientos ni de niños. Cómo dar seguimiento al número de niños puede ser un punto de discusión.",
-            "Algunos indicadores de referencia, como la proporción de jóvenes que quieren seguir viviendo en la zona, tienen “-” como valor base, lo que se puede leer como algo que aún se medirá."
-          ]
+          "view": []
         }
       }
     },
@@ -785,12 +995,17 @@
             {
               "text": "东部地区的空房等共有200栋，是全市最多的。",
               "where": "Ⅱ 3．东部地区的现状"
+            },
+            {
+              "text": "草案第39页写明，为了让运送人的服务能够持续下去，将研究最适合本地区的公共交通方式。",
+              "where": "p.39"
+            },
+            {
+              "text": "草案第53页把年轻人参与的城镇建设项目数量作为参考指标，基准值为3个（2022年）。",
+              "where": "p.53"
             }
           ],
-          "view": [
-            "由于计划只针对东部地区，可以理解为直接关系到桃花台新城和原有村落两边居民的生活。",
-            "由于草案保持愿景不变而修订举措内容，新增了什么、修订了什么，可能成为提出意见时的要点。"
-          ]
+          "view": []
         },
         "edu": {
           "facts": [
@@ -809,12 +1024,13 @@
             {
               "text": "修订的理由之一，是学校重组和公共设施调整带来了旧址和闲置土地。",
               "where": "Ⅰ 6．中期修订的方针"
+            },
+            {
+              "text": "草案第37页写明，将完善支持学校以外多种学习场所和容身之处的环境。",
+              "where": "p.37"
             }
           ],
-          "view": [
-            "学校旧址如何使用，可以理解为将在本构想的举措中结合地区需求加以研究。这可能是居民表达对旧址用途期望的机会。",
-            "正文中没有直接涉及教育内容的表述，但“学校以外的多样学习方式和容身之处”以及与地区的交流，可以理解为与重组后孩子成长环境相关的要点。"
-          ]
+          "view": []
         },
         "kids": {
           "facts": [
@@ -835,11 +1051,7 @@
               "where": "Ⅶ 指标 1．KPI"
             }
           ],
-          "view": [
-            "目标值设定得低于基准的58.4%，可以理解为目标不是提高比例，而是放缓下降的速度。",
-            "虽然把育儿家庭迁出明确列为课题，但正文中没有出生数或儿童人数本身的目标。如何看待儿童人数，可能成为讨论的要点。",
-            "“希望继续居住的育儿家庭比例”等参考指标的基准值为“－”，可以理解为今后才开始测量。"
-          ]
+          "view": []
         }
       }
     },
@@ -903,12 +1115,17 @@
             {
               "text": "Wilayah timur memiliki 200 rumah kosong dan sejenisnya, terbanyak di kota.",
               "where": "Bab II, 3. Kondisi saat ini"
+            },
+            {
+              "text": "Pada hlm. 39 rancangan, disebutkan bahwa bentuk transportasi umum yang paling cocok bagi daerah akan dikaji agar layanan pengangkutan orang dapat terus berjalan.",
+              "where": "p.39"
+            },
+            {
+              "text": "Pada hlm. 53 rancangan, jumlah proyek pembangunan daerah yang diikuti anak muda dijadikan indikator acuan, dengan nilai dasar 3 (2022).",
+              "where": "p.53"
             }
           ],
-          "view": [
-            "Karena rencana ini hanya mencakup wilayah timur, rencana ini dapat dibaca sebagai berkaitan langsung dengan kehidupan di Tokadai New Town maupun di permukiman lama.",
-            "Karena rancangan ini mempertahankan gambaran masa depan dan merevisi tindakan, apa yang ditambahkan atau diubah dapat menjadi poin penting saat menyampaikan pendapat."
-          ]
+          "view": []
         },
         "edu": {
           "facts": [
@@ -927,12 +1144,13 @@
             {
               "text": "Salah satu alasan revisi adalah munculnya lahan bekas dan lahan tak terpakai akibat reorganisasi sekolah dan peninjauan peran fasilitas umum.",
               "where": "Bab I, 6. Kebijakan revisi pertengahan masa"
+            },
+            {
+              "text": "Pada hlm. 37 rancangan, disebutkan bahwa akan disiapkan lingkungan yang mendukung beragam tempat belajar dan tempat bernaung di luar sekolah.",
+              "where": "p.37"
             }
           ],
-          "view": [
-            "Pemanfaatan lahan bekas sekolah dapat dibaca sebagai hal yang akan dikaji dalam rencana ini dengan memperhatikan kebutuhan setempat. Ini bisa menjadi kesempatan bagi warga untuk menyampaikan harapan mereka.",
-            "Teks tidak membahas langsung isi pendidikan, tetapi “beragam cara belajar dan tempat bernaung di luar sekolah” serta hubungan dengan masyarakat dapat dibaca sebagai hal yang berkaitan dengan lingkungan tumbuh anak setelah reorganisasi."
-          ]
+          "view": []
         },
         "kids": {
           "facts": [
@@ -953,11 +1171,7 @@
               "where": "Bab VII Indikator, 1. KPI"
             }
           ],
-          "view": [
-            "Nilai target ditetapkan di bawah acuan 58,4%, yang dapat dibaca sebagai tujuan memperlambat penurunan, bukan menaikkan persentase.",
-            "Meski menyebut perpindahan keluarga dengan anak sebagai masalah, teks tidak memuat target jumlah kelahiran atau jumlah anak. Cara memantau jumlah anak dapat menjadi bahan diskusi.",
-            "Beberapa indikator acuan, seperti persentase yang ingin terus tinggal di wilayah ini, bernilai dasar “-”, yang dapat dibaca sebagai belum diukur."
-          ]
+          "view": []
         }
       }
     },
@@ -1021,12 +1235,17 @@
             {
               "text": "동부 지역의 빈집 등은 200채로 시내에서 가장 많다고 합니다.",
               "where": "제2장 3. 동부 지역의 현황"
+            },
+            {
+              "text": "안 39쪽에서는 사람을 나르는 서비스를 계속할 수 있도록 지역에 가장 알맞은 대중교통의 모습을 검토한다고 합니다.",
+              "where": "p.39"
+            },
+            {
+              "text": "안 53쪽에서는 젊은이가 참여하는 마을 만들기 프로젝트의 수를 참고 지표로 삼고, 기준값을 3건(2022년)으로 하고 있습니다.",
+              "where": "p.53"
             }
           ],
-          "view": [
-            "동부 지역만을 대상으로 한 계획이므로, 도카다이 뉴타운과 기존 마을 양쪽의 생활에 직접 관련된 안으로 읽힙니다.",
-            "미래상은 바꾸지 않고 실행 내용을 고치는 안이므로, 무엇이 새로 더해지고 무엇이 고쳐졌는지가 의견을 낼 때의 논점이 될 수 있습니다."
-          ]
+          "view": []
         },
         "edu": {
           "facts": [
@@ -1045,12 +1264,13 @@
             {
               "text": "고치는 이유 중 하나로, 학교 재편과 공공시설 운영 방식의 재검토에 따라 터와 미사용 토지가 생기는 것이 꼽힙니다.",
               "where": "제1장 6. 중간 점검의 방침"
+            },
+            {
+              "text": "안 37쪽에서는 학교 밖의 다양한 배움터와 쉴 곳을 지원하는 환경을 갖춘다고 합니다.",
+              "where": "p.37"
             }
           ],
-          "view": [
-            "학교 터를 어떻게 쓸지는 이 구상의 실행으로서 지역의 요구를 고려해 검토된다고 읽힙니다. 터의 활용에 대한 주민의 바람을 전할 기회가 될 수 있습니다.",
-            "교육 내용 자체에 대한 서술은 본문에서 보이지 않지만, 「학교 밖의 다양한 배움과 쉴 곳」과 지역과의 교류는 재편 뒤 아이가 자라는 환경과 관련된 점으로 읽힙니다."
-          ]
+          "view": []
         },
         "kids": {
           "facts": [
@@ -1071,11 +1291,7 @@
               "where": "제7장 지표 1. KPI"
             }
           ],
-          "view": [
-            "목표값은 기준인 58.4%보다 낮게 정해져 있어, 비율을 늘린다기보다 줄어드는 속도를 늦추는 목표로 읽힙니다.",
-            "육아 세대의 전출을 과제로 정면에서 꼽으면서도, 출생 수나 아이 수 자체의 목표는 본문에서 보이지 않습니다. 아이 수를 어떻게 볼지는 논점이 될 수 있습니다.",
-            "육아 세대가 계속 살고 싶다고 생각하는 비율 등의 참고 지표는 기준값이 「―」로 되어 있어, 앞으로 측정하는 형태로 읽힙니다."
-          ]
+          "view": []
         }
       }
     },
@@ -1139,12 +1355,17 @@
             {
               "text": "पूर्वी क्षेत्रमा खाली घर आदि २०० वटा छन्, जुन सहरमै सबैभन्दा धेरै हो।",
               "where": "अध्याय II, ३. वर्तमान अवस्था"
+            },
+            {
+              "text": "मस्यौदाको पृष्ठ 39 मा मानिस ओसार्ने सेवा चलिरहून् भनी क्षेत्रका लागि सबैभन्दा उपयुक्त सार्वजनिक यातायात कस्तो हुने भन्ने अध्ययन गरिने उल्लेख छ।",
+              "where": "p.39"
+            },
+            {
+              "text": "मस्यौदाको पृष्ठ 53 मा युवा सहभागी हुने सामुदायिक विकास परियोजनाको संख्यालाई सन्दर्भ सूचक मानिएको छ, र आधार मान 3 वटा (2022) छ।",
+              "where": "p.53"
             }
           ],
-          "view": [
-            "योजना पूर्वी क्षेत्रलाई मात्र लक्षित गरेकाले, यसलाई तोकादाइ न्यू टाउन र पुराना गाउँ दुवैको जीवनसँग प्रत्यक्ष सम्बन्धित मस्यौदाका रूपमा पढ्न सकिन्छ।",
-            "मस्यौदाले भविष्यको चित्र नबदली कामका विषयवस्तु परिमार्जन गरेकाले, के थपियो र के परिमार्जन भयो भन्ने कुरा राय दिँदा मुख्य बुँदा हुन सक्छ।"
-          ]
+          "view": []
         },
         "edu": {
           "facts": [
@@ -1163,12 +1384,13 @@
             {
               "text": "पुनरावलोकनको एउटा कारण विद्यालय पुनर्संरचना र सार्वजनिक संरचनाको भूमिका पुनर्विचारले खाली हुने जग्गा हो।",
               "where": "अध्याय I, ६. मध्यावधि पुनरावलोकनको नीति"
+            },
+            {
+              "text": "मस्यौदाको पृष्ठ 37 मा विद्यालयबाहिरका विभिन्न सिकाइका ठाउँ र बस्ने ठाउँलाई सहयोग गर्ने वातावरण मिलाइने उल्लेख छ।",
+              "where": "p.37"
             }
           ],
-          "view": [
-            "विद्यालयका पुराना जग्गा कसरी प्रयोग गर्ने भन्ने कुरा यस योजनाको काममा स्थानीय आवश्यकता हेरेर अध्ययन गरिने कुराका रूपमा पढ्न सकिन्छ। यो ती जग्गाबारे बासिन्दाले आफ्नो इच्छा राख्ने अवसर हुन सक्छ।",
-            "पाठमा शिक्षाको विषयवस्तुबारे प्रत्यक्ष वर्णन छैन, तर “विद्यालयबाहिरका विविध सिकाइ र बस्ने ठाउँ” र समुदायसँगको आदानप्रदान पुनर्संरचनापछि बालबालिकाको हुर्कने वातावरणसँग सम्बन्धित बुँदाका रूपमा पढ्न सकिन्छ।"
-          ]
+          "view": []
         },
         "kids": {
           "facts": [
@@ -1189,11 +1411,7 @@
               "where": "अध्याय VII सूचक, १. KPI"
             }
           ],
-          "view": [
-            "लक्ष्यका मानहरू आधार ५८.४% भन्दा तल राखिएका छन्, जसलाई अनुपात बढाउने भन्दा घट्ने गति सुस्त पार्ने लक्ष्यका रूपमा पढ्न सकिन्छ।",
-            "बालबच्चा भएका परिवार बाहिरिनुलाई चुनौतीका रूपमा उल्लेख गरे पनि, जन्मसंख्या वा बालबालिकाको संख्याको आफ्नै लक्ष्य पाठमा छैन। बालबालिकाको संख्यालाई कसरी हेर्ने भन्ने कुरा छलफलको बुँदा हुन सक्छ।",
-            "क्षेत्रमा बसिरहन चाहनेहरूको अनुपात जस्ता केही सन्दर्भ सूचकको आधार मान “-” छ, जसलाई अझै मापन गर्न बाँकी रहेको रूपमा पढ्न सकिन्छ।"
-          ]
+          "view": []
         }
       }
     },
@@ -1257,12 +1475,17 @@
             {
               "text": "Doğu bölgesinde 200 boş ev ve benzeri yapı vardır; bu, şehirdeki en yüksek sayıdır.",
               "where": "Bölüm II, 3. Mevcut durum"
+            },
+            {
+              "text": "Taslağın s. 39’unda, insan taşıyan hizmetlerin sürdürülebilmesi için bölgeye en uygun toplu taşıma biçiminin inceleneceği söylenir.",
+              "where": "p.39"
+            },
+            {
+              "text": "Taslağın s. 53’ünde, gençlerin katıldığı bölge geliştirme projelerinin sayısı referans gösterge olarak alınır ve temel değer 3 (2022) olarak verilir.",
+              "where": "p.53"
             }
           ],
-          "view": [
-            "Plan yalnızca doğu bölgesini kapsadığı için, hem Tokadai New Town'daki hem de eski köylerdeki yaşamı doğrudan ilgilendiren bir taslak olarak okunabilir.",
-            "Taslak gelecek tasarımını koruyup eylemleri gözden geçirdiğinden, nelerin eklendiği veya değiştirildiği görüş bildirirken önemli bir nokta olabilir."
-          ]
+          "view": []
         },
         "edu": {
           "facts": [
@@ -1281,12 +1504,13 @@
             {
               "text": "Revizyonun nedenlerinden biri, okul yeniden yapılandırması ve kamu tesislerinin rolünün gözden geçirilmesi nedeniyle kullanılmayan arazi ve alanların ortaya çıkmasıdır.",
               "where": "Bölüm I, 6. Ara dönem revizyonunun ilkesi"
+            },
+            {
+              "text": "Taslağın s. 37’sinde, okul dışındaki çeşitli öğrenme ve barınma yerlerini destekleyen bir ortam hazırlanacağı söylenir.",
+              "where": "p.37"
             }
           ],
-          "view": [
-            "Eski okul arazilerinin nasıl kullanılacağı, bu planda yerel ihtiyaçlar gözetilerek incelenecek bir konu olarak okunabilir. Sakinlerin bu araziler için isteklerini iletmesi için bir fırsat olabilir.",
-            "Metin eğitimin içeriğini doğrudan ele almıyor, ancak “okul dışındaki çeşitli öğrenme biçimleri ve ait olunacak yerler” ile toplumla bağlar, yeniden yapılandırma sonrasında çocukların büyüdüğü ortamla ilgili noktalar olarak okunabilir."
-          ]
+          "view": []
         },
         "kids": {
           "facts": [
@@ -1307,11 +1531,7 @@
               "where": "Bölüm VII Göstergeler, 1. KPI"
             }
           ],
-          "view": [
-            "Hedef değerler %58,4'lük başlangıç düzeyinin altında belirlenmiştir; bu, oranı artırmaktan çok düşüşü yavaşlatma hedefi olarak okunabilir.",
-            "Taslak, çocuklu ailelerin taşınmasını bir sorun olarak açıkça belirtse de metinde doğum sayısı ya da çocuk sayısı için bir hedef yoktur. Çocuk sayısının nasıl izleneceği bir tartışma konusu olabilir.",
-            "Bölgede yaşamaya devam etmek isteyenlerin oranı gibi bazı referans göstergelerin başlangıç değeri “-” olarak verilmiştir; bu, henüz ölçülmemiş olarak okunabilir."
-          ]
+          "view": []
         }
       }
     },
@@ -1375,12 +1595,17 @@
             {
               "text": "အရှေ့ဒေသတွင် လူမနေသောအိမ်စသည် ၂၀၀ ရှိပြီး မြို့တွင်း အများဆုံးဖြစ်သည်။",
               "where": "အခန်း II၊ ၃။ လက်ရှိအခြေအနေ"
+            },
+            {
+              "text": "မူကြမ်း စာမျက်နှာ 39 တွင် လူပို့ဆောင်ရေးဝန်ဆောင်မှုများ ဆက်လက်ရှိနေစေရန် ဒေသနှင့် အကိုက်ညီဆုံး အများသုံးသယ်ယူပို့ဆောင်ရေး ပုံစံကို လေ့လာမည်ဟု ဖော်ပြထားသည်။",
+              "where": "p.39"
+            },
+            {
+              "text": "မူကြမ်း စာမျက်နှာ 53 တွင် လူငယ်များပါဝင်သော ရပ်ရွာဖွံ့ဖြိုးရေးစီမံကိန်း အရေအတွက်ကို ကိုးကားညွှန်ကိန်းအဖြစ် သတ်မှတ်ပြီး အခြေခံတန်ဖိုးကို 3 ခု (2022) ဟု သတ်မှတ်ထားသည်။",
+              "where": "p.53"
             }
           ],
-          "view": [
-            "စီမံကိန်းသည် အရှေ့ဒေသကိုသာ ရည်ရွယ်သဖြင့် Tokadai New Town နှင့် ရွာဟောင်းများ နှစ်ဖက်စလုံး၏ နေထိုင်မှုနှင့် တိုက်ရိုက်ဆက်စပ်သော မူကြမ်းအဖြစ် ဖတ်ယူနိုင်သည်။",
-            "မူကြမ်းသည် အနာဂတ်ရူပါရုံကို မပြောင်းဘဲ လုပ်ဆောင်ချက်များကို ပြင်ဆင်သဖြင့် အသစ်ထပ်ထည့်ထားသည်များနှင့် ပြင်ဆင်ထားသည်များသည် ထင်မြင်ချက်ပေးသောအခါ အဓိကအချက် ဖြစ်နိုင်သည်။"
-          ]
+          "view": []
         },
         "edu": {
           "facts": [
@@ -1399,12 +1624,13 @@
             {
               "text": "ပြန်လည်ပြင်ဆင်ရသည့် အကြောင်းရင်းတစ်ခုမှာ ကျောင်းပြန်လည်ဖွဲ့စည်းမှုနှင့် အများသုံးအဆောက်အအုံ၏ အခန်းကဏ္ဍကို ပြန်လည်သုံးသပ်မှုကြောင့် အသုံးမပြုတော့သောမြေများ ပေါ်ပေါက်လာခြင်း ဖြစ်သည်။",
               "where": "အခန်း I၊ ၆။ အလယ်ပိုင်း ပြန်လည်ပြင်ဆင်ရေး မူဝါဒ"
+            },
+            {
+              "text": "မူကြမ်း စာမျက်နှာ 37 တွင် ကျောင်းပြင်ပရှိ သင်ယူရာနေရာအမျိုးမျိုးနှင့် ကလေးများ နေနိုင်သည့်နေရာများကို ထောက်ပံ့သော ပတ်ဝန်းကျင် ပြင်ဆင်မည်ဟု ဖော်ပြထားသည်။",
+              "where": "p.37"
             }
           ],
-          "view": [
-            "ကျောင်းဟောင်းမြေများကို မည်သို့အသုံးပြုမည်ဆိုသည်မှာ ဤစီမံကိန်းတွင် ဒေသလိုအပ်ချက်ကို ထည့်သွင်းစဉ်းစား၍ လေ့လာမည့်အရာအဖြစ် ဖတ်ယူနိုင်သည်။ ထိုမြေများအတွက် ဒေသခံများ၏ ဆန္ဒကို ပြောပြနိုင်သည့် အခွင့်အလမ်းဖြစ်နိုင်သည်။",
-            "စာသားတွင် ပညာရေးအကြောင်းအရာကို တိုက်ရိုက်မဖော်ပြထားသော်လည်း “ကျောင်းပြင်ပရှိ မတူကွဲပြားသောသင်ယူမှုပုံစံများနှင့် နေရာများ” နှင့် ရပ်ရွာနှင့် အပြန်အလှန်ဆက်ဆံမှုတို့ကို ပြန်လည်ဖွဲ့စည်းပြီးနောက် ကလေးများ ကြီးပြင်းရာပတ်ဝန်းကျင်နှင့် ဆက်စပ်သည့်အချက်များအဖြစ် ဖတ်ယူနိုင်သည်။"
-          ]
+          "view": []
         },
         "kids": {
           "facts": [
@@ -1425,11 +1651,7 @@
               "where": "အခန်း VII အညွှန်းများ၊ ၁။ KPI"
             }
           ],
-          "view": [
-            "ပစ်မှတ်တန်ဖိုးများကို အခြေခံ ၅၈.၄% ထက် နိမ့်စွာ သတ်မှတ်ထားသဖြင့် အချိုးကိုတိုးမြှင့်ခြင်းထက် ကျဆင်းနှုန်းကို နှေးကွေးစေသည့် ပစ်မှတ်အဖြစ် ဖတ်ယူနိုင်သည်။",
-            "ကလေးရှိသောမိသားစုများ ထွက်သွားခြင်းကို ပြဿနာအဖြစ် ဖော်ပြထားသော်လည်း မွေးဖွားသူအရေအတွက် သို့မဟုတ် ကလေးအရေအတွက်ကိုယ်တိုင်အတွက် ပစ်မှတ်ကို စာသားတွင် မတွေ့ရပါ။ ကလေးအရေအတွက်ကို မည်သို့ကြည့်မည်ဆိုသည်မှာ ဆွေးနွေးစရာအချက် ဖြစ်နိုင်သည်။",
-            "ဒေသတွင် ဆက်လက်နေထိုင်လိုသူအချိုးကဲ့သို့ ကိုးကားညွှန်းကိန်းအချို့၏ အခြေခံတန်ဖိုးမှာ “-” ဖြစ်ပြီး နောင်တွင်မှ တိုင်းတာမည့်ပုံစံအဖြစ် ဖတ်ယူနိုင်သည်။"
-          ]
+          "view": []
         }
       }
     },
@@ -1493,12 +1715,17 @@
             {
               "text": "مشرقی علاقے میں 200 خالی مکانات اور اس طرح کی عمارتیں ہیں، جو شہر میں سب سے زیادہ ہیں۔",
               "where": "باب II، 3. موجودہ صورتِ حال"
+            },
+            {
+              "text": "مسودے کے صفحہ 39 پر لکھا ہے کہ لوگوں کو لانے لے جانے کی سروسز جاری رہ سکیں، اس کے لیے علاقے کے لیے سب سے مناسب عوامی ٹرانسپورٹ پر غور کیا جائے گا۔",
+              "where": "p.39"
+            },
+            {
+              "text": "مسودے کے صفحہ 53 پر نوجوانوں کی شرکت والے کمیونٹی ترقی کے منصوبوں کی تعداد کو حوالہ جاتی اشاریہ بنایا گیا ہے، اور بنیادی قدر 3 (2022) ہے۔",
+              "where": "p.53"
             }
           ],
-          "view": [
-            "چونکہ منصوبہ صرف مشرقی علاقے کا احاطہ کرتا ہے، اسے ٹوکادائی نیو ٹاؤن اور پرانی بستیوں دونوں کی روزمرہ زندگی سے براہِ راست متعلق سمجھا جا سکتا ہے۔",
-            "چونکہ مسودہ وژن کو برقرار رکھتا ہے اور اقدامات پر نظرِ ثانی کرتا ہے، اس لیے جو چیز شامل یا تبدیل ہوئی ہے وہ رائے دیتے وقت اہم نکتہ ہو سکتی ہے۔"
-          ]
+          "view": []
         },
         "edu": {
           "facts": [
@@ -1517,12 +1744,13 @@
             {
               "text": "نظرِ ثانی کی ایک وجہ اسکولوں کی تنظیمِ نو اور عوامی سہولیات کے جائزے سے غیر استعمال شدہ رہ جانے والی زمین اور جگہیں بتائی گئی ہیں۔",
               "where": "باب I، 6. درمیانی نظرِ ثانی کی پالیسی"
+            },
+            {
+              "text": "مسودے کے صفحہ 37 پر لکھا ہے کہ اسکول کے باہر سیکھنے اور وقت گزارنے کی مختلف جگہوں کو سہارا دینے والا ماحول بنایا جائے گا۔",
+              "where": "p.37"
             }
           ],
-          "view": [
-            "اسکولوں کی سابقہ جگہوں کا استعمال ایسی چیز سمجھا جا سکتا ہے جس کا مطالعہ اس منصوبے کے تحت مقامی ضروریات کو مدنظر رکھ کر کیا جائے گا۔ یہ رہائشیوں کے لیے ان جگہوں کے بارے میں اپنی خواہشات بتانے کا موقع ہو سکتا ہے۔",
-            "متن تعلیم کے مواد کا براہِ راست ذکر نہیں کرتا، لیکن “متنوع تعلیم اور اسکول سے باہر اپنائیت کی جگہیں” اور علاقے سے تعلق کو تنظیمِ نو کے بعد بچوں کے ماحول سے متعلق سمجھا جا سکتا ہے۔"
-          ]
+          "view": []
         },
         "kids": {
           "facts": [
@@ -1543,11 +1771,7 @@
               "where": "باب VII اشاریے، 1. KPI"
             }
           ],
-          "view": [
-            "اہداف 58.4% کی بنیادی سطح سے کم رکھے گئے ہیں، جسے تناسب بڑھانے کے بجائے کمی کو سست کرنے کا ہدف سمجھا جا سکتا ہے۔",
-            "اگرچہ مسودہ بچوں کی پرورش کرنے والے خاندانوں کی نقل مکانی کو ایک مسئلہ قرار دیتا ہے، متن میں پیدائشوں یا بچوں کی تعداد کا کوئی ہدف نہیں ہے۔ بچوں کی تعداد کی نگرانی کیسے کی جائے، یہ بحث کا نکتہ ہو سکتا ہے۔",
-            "کچھ حوالہ جاتی اشاریوں، جیسے علاقے میں رہنے کے خواہشمند نوجوان بالغوں کا تناسب، کی بنیادی سطح “-” دکھائی گئی ہے، جسے یوں سمجھا جا سکتا ہے کہ ابھی ناپے نہیں گئے۔"
-          ]
+          "view": []
         }
       }
     },
@@ -1611,12 +1835,17 @@
             {
               "text": "พื้นที่ตะวันออกมีบ้านว่างและอาคารลักษณะเดียวกัน 200 หลัง มากที่สุดในเมือง",
               "where": "บทที่ II ข้อ 3. สถานการณ์ปัจจุบัน"
+            },
+            {
+              "text": "ร่างหน้า 39 ระบุว่าจะพิจารณารูปแบบการขนส่งสาธารณะที่เหมาะกับพื้นที่ที่สุด เพื่อให้บริการขนส่งผู้คนดำเนินต่อไปได้",
+              "where": "p.39"
+            },
+            {
+              "text": "ร่างหน้า 53 กำหนดจำนวนโครงการพัฒนาชุมชนที่คนหนุ่มสาวเข้าร่วมเป็นตัวชี้วัดอ้างอิง โดยมีค่าฐาน 3 โครงการ (ปี 2022)",
+              "where": "p.53"
             }
           ],
-          "view": [
-            "เนื่องจากแผนนี้ครอบคลุมเฉพาะพื้นที่ตะวันออก จึงอ่านได้ว่าเกี่ยวข้องโดยตรงกับชีวิตประจำวันทั้งในเมืองใหม่โทกาไดและหมู่บ้านเก่า",
-            "เนื่องจากร่างคงวิสัยทัศน์ไว้และปรับมาตรการ สิ่งที่เพิ่มหรือเปลี่ยนจึงอาจเป็นประเด็นสำคัญเมื่อส่งความเห็น"
-          ]
+          "view": []
         },
         "edu": {
           "facts": [
@@ -1635,12 +1864,13 @@
             {
               "text": "เหตุผลหนึ่งของการทบทวนที่ระบุคือที่ดินและพื้นที่ที่ว่างจากการปรับโครงสร้างโรงเรียนและการทบทวนอาคารสถานที่สาธารณะ",
               "where": "บทที่ I ข้อ 6. แนวทางการทบทวนกลางแผน"
+            },
+            {
+              "text": "ร่างหน้า 37 ระบุว่าจะจัดสภาพแวดล้อมที่สนับสนุนที่เรียนรู้และที่พักพิงนอกโรงเรียนในรูปแบบต่าง ๆ",
+              "where": "p.37"
             }
           ],
-          "view": [
-            "การใช้พื้นที่โรงเรียนเดิมอ่านได้ว่าเป็นเรื่องที่จะศึกษาภายใต้แผนนี้โดยคำนึงถึงความต้องการของท้องถิ่น อาจเป็นโอกาสให้ผู้อยู่อาศัยบอกความต้องการของตนต่อพื้นที่เหล่านั้น",
-            "ตัวบทไม่ได้กล่าวถึงเนื้อหาการศึกษาโดยตรง แต่ “การเรียนรู้ที่หลากหลายและพื้นที่ที่รู้สึกเป็นส่วนหนึ่งนอกโรงเรียน” และความผูกพันกับชุมชน อ่านได้ว่าเกี่ยวข้องกับสภาพแวดล้อมของเด็กหลังการปรับโครงสร้าง"
-          ]
+          "view": []
         },
         "kids": {
           "facts": [
@@ -1661,11 +1891,7 @@
               "where": "บทที่ VII ตัวชี้วัด ข้อ 1. KPI"
             }
           ],
-          "view": [
-            "เป้าหมายตั้งไว้ต่ำกว่าระดับฐาน 58.4% ซึ่งอ่านได้ว่ามุ่งชะลอการลดลงมากกว่าเพิ่มสัดส่วน",
-            "แม้ร่างจะระบุการย้ายออกของครอบครัวที่เลี้ยงดูเด็กเป็นปัญหา แต่ตัวบทไม่ได้กำหนดเป้าหมายเรื่องการเกิดหรือจำนวนเด็ก วิธีติดตามจำนวนเด็กอาจเป็นประเด็นที่ควรหารือ",
-            "ตัวชี้วัดอ้างอิงบางตัว เช่น สัดส่วนคนหนุ่มสาวที่อยากอยู่ในพื้นที่ต่อไป แสดงค่าฐานเป็น “-” ซึ่งอ่านได้ว่ายังไม่ได้วัด"
-          ]
+          "view": []
         }
       }
     }

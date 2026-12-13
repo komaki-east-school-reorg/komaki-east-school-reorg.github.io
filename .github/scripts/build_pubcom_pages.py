@@ -9,6 +9,7 @@ check_pubcom_summary.py と検証AIを通ったもの）。このスクリプト
     PUBCOM SUMMARY が JSON から描き直す。見出しなど決まった文は辞書キー pcs_*（13辞書）。
   ・ヘッダ・問い合わせ先・共有・フッタは pubcom.html（パブコメジェネレータ）から写す。
   ・案件の題名・期間・担当課・提出方法・案件ページの URL は data/pubcom.json（items か gen）から。
+    一覧から外れた案件は data/pubcom_summary_index.json の控え（cases）から。**募集が終わってもページは残す**。
   ・sitemap.xml の PUBCOM:BEGIN〜END を作り直す。要約が消えたらページも消す。
   ・新しいページは data/site-updates.json の先頭に1行（auto_key「pubcom-summary:<ID>」）。生成時だけ。
 
@@ -37,6 +38,8 @@ SRC_DIR = "data/official_pages/pubcom_cases"
 PUBCOM_JSON = "data/pubcom.json"
 SITE_UPDATES = "data/site-updates.json"
 INDEX_JSON = "data/pubcom_summary_index.json"   # 要約のある案件の一覧（council.html#pubcom と pubcom.html が読む）
+EXAMPLES = "data/pubcom_examples.json"   # 東部のいま・ほかの市の実例（確かめ済みの一覧。2026-12-13）
+GEN_CASES = "data/pubcom_gen/cases"      # パブコメジェネレータの箇所の中身（「この点で意見を書く」の飛び先）
 FRAME_PAGE = "pubcom.html"
 # この日以降に募集が終わる案件だけを要約する（fetch_pdf_docs.py の SUMMARY_SINCE と同じ）
 SUMMARY_SINCE = "2026-11-27"
@@ -83,7 +86,75 @@ def summaries():
     return out
 
 
-def page(cid, s, case, ja, frame):
+def examples():
+    with open(EXAMPLES, encoding="utf-8") as f:
+        d = json.load(f)
+    return {g: {x["id"]: x for x in d.get(g, [])} for g in ("now", "ex")}
+
+
+CASE_KEYS = ("id", "title", "start", "end", "dept", "url", "submit", "result")
+
+
+def kept_cases():
+    """要約を作った案件の控え（題名・期間・担当課・案件ページ・提出方法）。募集が終わり、市の一覧や data/pubcom.json から
+    外れても、要約ページをずっと残すため（2026-12-13 ユーザー指示「案件終了後も要約の各ページは残す」）。"""
+    try:
+        with open(INDEX_JSON, encoding="utf-8") as f:
+            return json.load(f).get("cases", {})
+    except (OSError, ValueError):
+        return {}
+
+
+def gen_topics(cid):
+    """ジェネレータにある箇所のキー（箇所の中身がまだ無い案件は空）。"""
+    p = os.path.join(GEN_CASES, f"{cid}.json")
+    if not os.path.exists(p):
+        return set()
+    with open(p, encoding="utf-8") as f:
+        return {b["k"] for b in json.load(f)["base"]}
+
+
+def tie_cards(cid, key, r, ties, lib, case, k):
+    """観点ごとの場面のカード（2026-12-13 ユーザー指示「具体的に、実際の例を示して意見に活かせるように」）。
+    案に書いてあること → 東部のいま → ほかの市の実例 → 意見にするなら → ジェネレータへ。
+    どの【事実】・どの一覧の項目を使うかは ties、見出しと「意見にするなら」は言語ごとの rel.<観点>.ties。"""
+    topics, out = gen_topics(cid), []
+
+    def fact(i):
+        f = r["facts"][i]
+        return (f'''            <p class="rev-fact"><strong data-i18n="pcs_plan_label">{k("pcs_plan_label")}</strong><span data-pcs="rel.{key}.facts.{i}.text">{E(f["text"])}</span> '''
+                f'''<span class="pcs-where">（<span data-i18n="pcs_where">{k("pcs_where")}</span><span data-pcs="rel.{key}.facts.{i}.where">{E(f["where"])}</span>）</span></p>''')
+    for i, (t, w) in enumerate(zip(ties, r["ties"])):
+        rows = [fact(n) for n in t["f"]]
+        for nid in t.get("now", []):
+            x = lib["now"][nid]
+            rows.append(f'''            <p class="rev-fact"><strong data-i18n="pcs_now_label">{k("pcs_now_label")}</strong><span data-pcx="now.{nid}.t">{E(x["lang"]["ja"]["t"])}</span> '''
+                        f'''<a class="pcs-src" href="{E(x["link"])}" data-i18n="pcs_now_link">{k("pcs_now_link")}</a></p>''')
+        for eid in t.get("ex", []):
+            x = lib["ex"][eid]
+            j = x["lang"]["ja"]
+            src = "、".join(f'<a href="{E(u["url"])}" target="_blank" rel="noopener" lang="ja" translate="no">{E(u["t"])}</a>' for u in x["src"])
+            rows.append(f'''            <div class="pcs-ex">
+              <p class="pcs-ex-h"><strong data-i18n="pcs_ex_label">{k("pcs_ex_label")}</strong><span data-pcx="ex.{eid}.h">{E(j["h"])}</span></p>
+              <p data-pcx="ex.{eid}.t">{E(j["t"])}</p>
+              <p class="pcs-ex-diff"><strong data-i18n="pcs_diff_label">{k("pcs_diff_label")}</strong><span data-pcx="ex.{eid}.diff">{E(j["diff"])}</span></p>
+              <p class="pcs-where"><span data-i18n="pcs_ex_src">{k("pcs_ex_src")}</span>{src}</p>
+            </div>''')
+        rows.append(f'''            <p class="rev-view"><strong data-i18n="pcs_hint_label">{k("pcs_hint_label")}</strong><span data-pcs="rel.{key}.ties.{i}.v">{E(w["v"])}</span></p>''')
+        q = f"&amp;t={t['k']}" if t.get("k") in topics else ""
+        rows.append(f'''            <p class="pcs-gen pcs-tie-go" data-until="{case["end"]}"><a class="card-link" href="pubcom.html?id={cid}{q}" data-i18n="pcs_tie_go">{k("pcs_tie_go")}</a></p>''')
+        out.append(f'''          <div class="pcs-tie">
+            <h4 class="pcs-tie-h" data-pcs="rel.{key}.ties.{i}.h">{E(w["h"])}</h4>
+''' + "\n".join(rows) + "\n          </div>")
+    rest = [n for n in range(len(r["facts"])) if not any(n in t["f"] for t in ties)]
+    if rest:
+        out.append(f'''          <details class="pcs-more">
+            <summary data-i18n="pcs_more_facts">{k("pcs_more_facts")}</summary>
+''' + "\n".join(fact(n) for n in rest) + "\n          </details>")
+    return "\n".join(out)
+
+
+def page(cid, s, case, ja, frame, lib):
     url = f"{SITE}{OUT_DIR}/{cid}.html"
     j = s["lang"]["ja"]
     st = short_title(case["title"])
@@ -105,6 +176,14 @@ def page(cid, s, case, ja, frame):
     rels = []
     for key, hkey, _, ill in RELS:
         r = j["rel"][key]
+        ties = (s.get("ties") or {}).get(key) or []
+        if ties:
+            rels.append(f'''        <div class="pcs-rel pcs-rel--ties" id="rel-{key}">
+          <img class="pcs-rel-ill" src="img/illust/{ill}" alt="" width="160" height="120" loading="lazy" decoding="async">
+          <h3 class="pcs-rel-h" data-i18n="{hkey}">{k(hkey)}</h3>
+{tie_cards(cid, key, r, ties, lib, case, k)}
+        </div>''')
+            continue
         facts = "\n".join(
             f'''          <p class="rev-fact"><strong data-i18n="pcs_fact_label">{k("pcs_fact_label")}</strong><span data-pcs="rel.{key}.facts.{i}.text">{E(f["text"])}</span> <span class="pcs-where">（<span data-i18n="pcs_where">{k("pcs_where")}</span><span data-pcs="rel.{key}.facts.{i}.where">{E(f["where"])}</span>）</span></p>'''
             for i, f in enumerate(r["facts"]))
@@ -261,13 +340,17 @@ def build():
         ja = json.load(f)
     allc, _ = cases()
     frame = frame_parts()
+    lib = examples()
+    old, kept = kept_cases(), {}
     pages, order = {}, []
     for cid, s in summaries().items():
-        case = allc.get(cid)
+        # いまの一覧にあればその情報、無ければ控え（終わった案件のページも残す）
+        case = {k: v for k, v in allc.get(cid, {}).items() if k in CASE_KEYS} or old.get(cid)
         if not case:
-            print(f"WARN: data/pubcom.json に案件 {cid} が無い（ページを作らない）", file=sys.stderr)
+            print(f"WARN: 案件 {cid} の情報が data/pubcom.json にも控えにも無い（ページはそのまま残す）", file=sys.stderr)
             continue
-        pages[f"{OUT_DIR}/{cid}.html"] = page(cid, s, case, ja, frame)
+        kept[cid] = case
+        pages[f"{OUT_DIR}/{cid}.html"] = page(cid, s, case, ja, frame, lib)
         order.append((case.get("start", ""), cid))
     order = [c for _, c in sorted(order, reverse=True)]
 
@@ -287,9 +370,26 @@ def build():
     else:
         sm = sm.replace("</urlset>", block + "</urlset>")
     index = json.dumps({"description": "パブリックコメント案件の要約ページがある案件のページID（自動生成・手編集不可。"
-                                       "build_pubcom_pages.py が data/pubcom_summary/ から作る）。",
-                        "ids": sorted(pages_ids(pages))}, ensure_ascii=False, indent=2) + "\n"
+                                       "build_pubcom_pages.py が data/pubcom_summary/ から作る）。"
+                                       "cases は案件の控えで、募集が終わって市の一覧から外れてもページを残すためのもの（2026-12-13）。",
+                        "ids": sorted(pages_ids(pages)), "ex": ex_by_topic(),
+                        "cases": {c: kept[c] for c in sorted(kept)}}, ensure_ascii=False, indent=2) + "\n"
     return pages, sm, order, index
+
+
+def ex_by_topic():
+    """案件ごとに、ジェネレータの箇所 → ほかの市の実例の id（要約の ties から）。pubcom.html が「ほかの市の例」を出すのに使う。"""
+    out = {}
+    for cid, s in summaries().items():
+        m = {}
+        for ties in (s.get("ties") or {}).values():
+            for t in ties:
+                for e in t.get("ex", []):
+                    if t.get("k") and e not in m.setdefault(t["k"], []):
+                        m[t["k"]].append(e)
+        if m:
+            out[cid] = {k: v for k, v in m.items() if v}
+    return out
 
 
 def pages_ids(pages):
@@ -303,7 +403,7 @@ def add_site_updates(order):
         data = json.load(f)
     ups = data.get("updates", [])
     seen = {u.get("auto_key") for u in ups if u.get("auto_key")}
-    allc, _ = cases()
+    allc = {**kept_cases(), **cases()[0]}
     today = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).date().isoformat()
     added = []
     for cid in order:
@@ -368,7 +468,9 @@ def main():
         put(p, t)
     put("sitemap.xml", sm)
     put(INDEX_JSON, index)
-    stale = sorted(set(glob.glob(f"{OUT_DIR}/*.html")) - set(pages))
+    # 消すのは、要約の JSON を人が消した案件のページだけ（募集が終わっただけでは消さない）
+    have = {f"{OUT_DIR}/{c}.html" for c in summaries()}
+    stale = sorted(set(glob.glob(f"{OUT_DIR}/*.html")) - set(pages) - have)
     for p in stale:
         changed.append(p + "（削除）")
         if not check:

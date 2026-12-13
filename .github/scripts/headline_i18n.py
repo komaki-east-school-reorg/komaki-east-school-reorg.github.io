@@ -84,6 +84,8 @@ def current_headlines():
         add(it.get("title"))     # council.html「パブリックコメント（意見募集）」とスケジュール（2026-12-02）
     for it in load("data/pubcom.json", {}).get("gen", []):
         add(it.get("title"))     # pubcom.html（パブコメジェネレータ）が選べるすべての案件（2026-12-06）
+    for it in load("data/pubcom_summary_index.json", {}).get("cases", {}).values():
+        add(it.get("title"))     # 終わって一覧から外れた案件の要約ページ（ページは残す。2026-12-13）
     for it in load("data/nearby_komaki.json", {}).get("items", []):
         add(it.get("title"))     # about.html「ほかの地区や、となりのまちでは？」の小牧市のほかの地区
     for it in load("data/kasugai_reorg.json", {}).get("items", [])[:5]:

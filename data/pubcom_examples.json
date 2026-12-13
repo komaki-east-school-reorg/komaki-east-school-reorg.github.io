@@ -1,0 +1,490 @@
+{
+ "description": "パブコメの要約ページ（pubcom/<ID>.html）の「東部・学校・子どもとの関わり」で使い回す、確かめ済みの事実の一覧（2026-12-13 ユーザー指示）。now＝東部のいま（出どころは ref＝ja.json のキー か q＝市の資料の原文）、ex＝ほかの市の実例（出どころは国・県・その市の公式ページ。src＝リンク先と題名と本文の控え、q＝根拠の原文）。about は主題（どの案件で使うかを選ぶ手がかり。画面に出さない）。lang.<言語> は now が t、ex が h・t・diff（小牧との違い）、ja だけ say（意見文の理由に入る1文）。検査は check_pubcom_examples.py。自動作成のAIは、ここから id を選ぶだけで、新しい事実や例を書かない。増やし方は docs/claude/pages-other.md。",
+ "pending": [
+  "pt",
+  "vi",
+  "tl",
+  "es",
+  "zh",
+  "id",
+  "ko",
+  "ne",
+  "tr",
+  "my",
+  "ur",
+  "th"
+ ],
+ "now": [
+  {
+   "id": "site-policy",
+   "about": "学校の跡地・校舎の解体・体育館とグラウンド",
+   "ref": [
+    "faq_a24",
+    "rev_h3_f"
+   ],
+   "link": "analysis.html#rev-h3",
+   "lang": {
+    "ja": {
+     "t": "市は、使う計画が無い校舎は原則として解体し、体育館とグラウンドは避難所や地域のスポーツのために残す考えです。跡地の使い道は、市の中で検討が進んでいます。"
+    },
+    "en": {
+     "t": "The city’s approach is that school buildings with no planned use will in principle be demolished, while gyms and sports grounds will be kept as evacuation sites and for local sports. Uses for the former sites are being studied within the city."
+    }
+   }
+  },
+  {
+   "id": "shien-center",
+   "about": "空く校舎・不登校の支援",
+   "q": [
+    {
+     "f": "data/official_pages/pubcom_cases/53074-watamachiplan_an.txt",
+     "t": "篠岡地区学校再編後に利用されなくなる校舎を活用した総合教育支援センター設置を計画します"
+    }
+   ],
+   "link": "pubcom/53074.html#rel-edu",
+   "lang": {
+    "ja": {
+     "t": "市のまちづくり推進計画の案は、篠岡地区の再編のあと使われなくなる校舎に、総合教育支援センターを置くことを計画するとしています（その案の p.26）。"
+    },
+    "en": {
+     "t": "The draft of the city’s Community Building Promotion Plan says a comprehensive education support center is planned in a school building no longer used after the Shinooka reorganization (p. 26 of that draft)."
+    }
+   }
+  },
+  {
+   "id": "kyogikai",
+   "about": "地域協議会・学校と地域のつながり",
+   "ref": [
+    "comm_qa1_a"
+   ],
+   "link": "community.html#qa",
+   "lang": {
+    "ja": {
+     "t": "市は、令和11年度を目標に、東部の地域協議会を2つにまとめる方針です。行事や活動をどう引き継ぐかは、住民との話し合いで決めていくとしています。"
+    },
+    "en": {
+     "t": "The city aims to reorganize the community councils in the eastern area into 2 by fiscal 2029. How events and activities will be carried on is to be decided through talks with residents."
+    }
+   }
+  },
+  {
+   "id": "byoji-none",
+   "about": "病児保育・子育て",
+   "q": [
+    {
+     "f": "data/official_pages/pubcom_cases/53074-watamachiplan_an.txt",
+     "t": "部地域には病児保育に対応した施設がなく、利用環境の地域的偏在が生じて"
+    },
+    {
+     "f": "data/official_pages/pubcom_cases/53074-watamachiplan_an.txt",
+     "t": "ける病児保育の拠点整備について、検討・推進します"
+    }
+   ],
+   "link": "pubcom/53074.html#rel-east",
+   "lang": {
+    "ja": {
+     "t": "市のまちづくり推進計画の案は、東部地域には病児保育に対応した施設が無いとし、東部に拠点を置くことを検討・推進するとしています（その案の p.23）。"
+    },
+    "en": {
+     "t": "The draft of the city’s Community Building Promotion Plan says the eastern area has no facility for sick-child care, and that setting one up there will be studied and promoted (p. 23 of that draft)."
+    }
+   }
+  },
+  {
+   "id": "move-reason",
+   "about": "若い世代の転出・通勤・交通",
+   "ref": [
+    "rev_e4_f"
+   ],
+   "link": "analysis.html#rev-e4",
+   "lang": {
+    "ja": {
+     "t": "市の転出入者アンケート（2018年）で、近くの市町へ移った20〜40歳代が移り先を選んだ理由の上位は、「通勤・通学がしやすい」と「公共交通の利便性がいい」でした。"
+    },
+    "en": {
+     "t": "In the city’s 2018 survey of people moving in and out, the top reasons people in their 20s to 40s gave for choosing a nearby town were “easy to get to work or school” and “convenient public transportation.”"
+    }
+   }
+  },
+  {
+   "id": "peach",
+   "about": "公共交通・桃花台線",
+   "ref": [
+    "comm_leg_peach_p"
+   ],
+   "link": "community.html#legacy-peach",
+   "lang": {
+    "ja": {
+     "t": "桃花台と小牧駅を結んだ桃花台線（ピーチライナー）は平成18年に廃止され、いまは代わりに「ピーチバス」が走っています。"
+    },
+    "en": {
+     "t": "The Tokadai Line (Peachliner), which linked Tokadai with Komaki Station, closed in 2006. The Peach Bus now runs in its place."
+    }
+   }
+  },
+  {
+   "id": "kenei",
+   "about": "県営住宅・空き部屋・住まい",
+   "ref": [
+    "comm_kz_c2_p"
+   ],
+   "link": "community.html#kz-housing",
+   "lang": {
+    "ja": {
+     "t": "東部の県営住宅は空き住戸の多い状態が続き、古雅地区では戸数の半分が空き室です。建物は愛知県のものなので、市は県と連携して使い道を広げるとしています。"
+    },
+    "en": {
+     "t": "Prefectural housing in the eastern area still has many empty units; in Koga, half the units are vacant. The buildings belong to Aichi Prefecture, so the city says it will work with the prefecture to widen their use."
+    }
+   }
+  },
+  {
+   "id": "univ",
+   "about": "大学・高校生・若者",
+   "ref": [
+    "rev_h2_f"
+   ],
+   "link": "analysis.html#rev-h2",
+   "lang": {
+    "ja": {
+     "t": "大草にあった名古屋造形大学は令和4年に名古屋市へ移りました。同じ大草の愛知文教大学は、令和9年度からの学生の募集をやめると公表しています。"
+    },
+    "en": {
+     "t": "Nagoya Zokei University, formerly in Okusa, moved to Nagoya in 2022. Aichi Bunkyo University, also in Okusa, has announced that it will stop admitting new students from fiscal 2027."
+    }
+   }
+  }
+ ],
+ "ex": [
+  {
+   "id": "kasugai-gruppo",
+   "about": "学校の跡地・居場所・図書館・児童館",
+   "checked": "2026-12-13",
+   "src": [
+    {
+     "url": "https://www.city.kasugai.lg.jp/shisei/machi/new_town/1008957.html",
+     "t": "春日井市「旧藤山台東小学校施設の活用」",
+     "f": "data/official_pages/examples/kasugai-gruppo-1.txt"
+    },
+    {
+     "url": "https://www.chisou.go.jp/tiiki/tiikisaisei/danchi/torikumijirei.html",
+     "t": "内閣府 地方創生「住宅団地再生 取組事例」",
+     "f": "data/official_pages/examples/danchi-jirei.txt"
+    }
+   ],
+   "dq": [
+    {
+     "f": "data/official_pages/pubcom_cases/53096-r8kousou_zenntai.txt",
+     "t": "将来的には、中間支援組織を活用することを検討します"
+    }
+   ],
+   "q": [
+    "この施設は、図書館(東部市民センターの図書室が移転)、児童館、コミュニティカフェ、地域包括支援センター、会議室、体育館などが入る複合施設です",
+    "合計62名の市民の皆さんが参加されました",
+    "平成30年4月1日(日曜日)から新たにグルッポふじとう(高蔵寺まなびと交流センター)が開所します",
+    "用途地域を変更し、廃校となった小学校の校舎に多世代交流拠点施設を整備"
+   ],
+   "lang": {
+    "ja": {
+     "h": "春日井市：廃校の小学校を、図書館と児童館のある交流の場に",
+     "t": "高蔵寺ニュータウンの旧藤山台東小学校を改修し、平成30年4月に「グルッポふじとう」を開きました。図書館、児童館、カフェ、地域包括支援センター、体育館などが入ります。開く前に、運営を手伝う住民の説明会に62人が集まりました。校舎を使えるように、用途地域（土地の使い方の決まり）も変えています。",
+     "diff": "運営は、市からまかされたまちづくり会社です。東部振興構想の案では、こうした役目の組織を使うことは「将来的には検討」とされています。",
+     "say": "春日井市では、高蔵寺ニュータウンの廃校になった小学校を改修し、図書館や児童館などの入る「グルッポふじとう」を平成30年4月に開いています（春日井市ホームページ）。"
+    },
+    "en": {
+     "h": "Kasugai: a closed elementary school became a gathering place with a library and children’s center",
+     "t": "The city renovated the former Fujiyamadai Higashi Elementary School in Kozoji New Town and opened “Gruppo Fujito” in April 2018. It holds a library, a children’s center, a cafe, a community support center for older people and a gym. Before it opened, 62 people came to a meeting for residents who would help run it. The zoning (the rules on land use) was also changed so the building could be used this way.",
+     "diff": "It is run by a community development company commissioned by the city. In the draft Eastern Area Promotion Plan, using an organization of this kind is something to be “studied in the future.”"
+    }
+   }
+  },
+  {
+   "id": "seto-atochi",
+   "about": "学校の跡地・時間がかかること",
+   "checked": "2026-12-13",
+   "src": [
+    {
+     "url": "https://www.city.seto.aichi.jp/docs/2026/03/23/00708042205/00708042205.html",
+     "t": "瀬戸市「深川小学校跡地を中心とした周辺地域活性化」",
+     "f": "data/official_pages/examples/seto-fukagawa.txt"
+    },
+    {
+     "url": "https://www.city.seto.aichi.jp/docs/2020/02/19/00026/index.html",
+     "t": "瀬戸市「本山中学校跡地活用について」",
+     "f": "data/official_pages/examples/seto-motoyama.txt"
+    },
+    {
+     "url": "https://www.city.seto.aichi.jp/docs/2023/02/27/00091/index.html",
+     "t": "瀬戸市「古瀬戸小学校跡地活用事業」",
+     "f": "data/official_pages/examples/seto-furuseto.txt"
+    },
+    {
+     "url": "https://www.city.seto.aichi.jp/docs/2022/09/30/00024/index.html",
+     "t": "瀬戸市「道泉小学校跡地の活用事業者を募集」",
+     "f": "data/official_pages/examples/seto-dosen.txt"
+    }
+   ],
+   "dref": [
+    "map_p",
+    "now_text"
+   ],
+   "q": [
+    "現在未活用の深川小学校跡地を中心とした周辺地域において",
+    "地域住民や関係者とともにコンセプトプランを共創しながら作成する",
+    "令和2年春に市内7小中学校を統合した小中一貫校「にじの丘学園」が開校しました",
+    "令和3年4月開校の瀬戸SOLAN小学校",
+    "サッカーグラウンド・クラブハウス等の整備を行い",
+    "契約締結日の翌日から令和8年12月18日まで",
+    "本山中学校敷地が愛知県陶磁器工業協同組合との協定に基づく借地である"
+   ],
+   "lang": {
+    "ja": {
+     "h": "瀬戸市：7校をまとめたあと、跡地ごとに進み方が分かれた",
+     "t": "令和2年の春に、小中学校7校を1校にまとめました。本山中学校の跡地では、翌年4月に私立の小学校が開きました。古瀬戸小学校の跡地は、サッカー場などをつくる事業者が令和5年に決まりました。一方、深川小学校の跡地は令和8年もまだ使われておらず、住民と一緒に使い道の計画をつくり始めたところです。",
+     "diff": "瀬戸市は7校を1校に、小牧市の第1期は8校を4校にします。土地の持ち主など、跡地の条件も学校ごとにちがいます。",
+     "say": "瀬戸市では、令和2年に7校を統合したあと、令和8年になっても使い道の計画をつくっている途中の跡地があります（瀬戸市ホームページ）。"
+    },
+    "en": {
+     "h": "Seto: after 7 schools became one, each former site went its own way",
+     "t": "In spring 2020 the city combined 7 elementary and junior high schools into one. A private elementary school opened on the former Motoyama Junior High site the next April. For the former Furuseto Elementary site, an operator that will build a soccer ground was chosen in 2023. The former Fukagawa Elementary site, however, was still unused in 2026, and the city has only begun drawing up a plan for it together with residents.",
+     "diff": "Seto went from 7 schools to 1, while Phase 1 in Komaki goes from 8 to 4. Conditions such as who owns the land also differ from site to site."
+    }
+   }
+  },
+  {
+   "id": "seto-nijinooka",
+   "about": "小中一貫校・学校と地域の交流・統合後の学校づくり",
+   "checked": "2026-12-13",
+   "src": [
+    {
+     "url": "https://www.mext.go.jp/co-sha/ideas/case_setonijinooka_00001.html",
+     "t": "文部科学省「瀬戸市立小中一貫校 にじの丘学園」",
+     "f": "data/official_pages/examples/seto-nijinooka.txt"
+    }
+   ],
+   "dref": [
+    "now_text",
+    "index_whatis_p2"
+   ],
+   "q": [
+    "５校の小学校と２校の中学校を統合して整備された愛知県瀬戸市として初の小中一貫校である",
+    "開放的なライブラリーや多目的スペースを学校の中心に配置し、地域と子どもたちの交流が自然と生まれる空間が実現されている"
+   ],
+   "lang": {
+    "ja": {
+     "h": "瀬戸市：統合した学校の真ん中に、地域の人と交わる場所をつくった",
+     "t": "令和2年4月に開いた「にじの丘学園」は、小学校5校と中学校2校を統合した、市で初めての小中一貫校です。開放的なライブラリーや多目的スペースを学校の中心に置き、地域の人と子どもの交流が自然に生まれるようにしています。",
+     "diff": "瀬戸市は、7校をまとめるときに新しい学校を整備しました。小牧市の第1期は、小学校2校と中学校2校の4校にする計画です。",
+     "say": "瀬戸市の小中一貫校「にじの丘学園」では、地域の人と子どもの交流が生まれるように、ライブラリーや多目的スペースを学校の中心に置いています（文部科学省ホームページ）。"
+    },
+    "en": {
+     "h": "Seto: a place to meet local people at the heart of the combined school",
+     "t": "Nijinooka Gakuen, opened in April 2020, is the city’s first combined elementary and junior high school, created from 5 elementary and 2 junior high schools. An open library and multipurpose space sit at the center of the school so that local people and children meet naturally.",
+     "diff": "Seto built a new school when it combined the 7. Phase 1 in Komaki will have 4 schools: 2 elementary and 2 junior high."
+    }
+   }
+  },
+  {
+   "id": "gifu-sojun",
+   "about": "不登校の支援・空く校舎",
+   "checked": "2026-12-13",
+   "src": [
+    {
+     "url": "https://www.city.gifu.lg.jp/kosodate/gakkou/1003906.html",
+     "t": "岐阜市「徹明小学校跡地の中期的活用に係る基本方針」",
+     "f": "data/official_pages/examples/gifu-tetsumei.txt"
+    },
+    {
+     "url": "https://www.city.gifu.lg.jp/kosodate/gakkou/1003900/1003904.html",
+     "t": "岐阜市「草潤中学校の概要」",
+     "f": "data/official_pages/examples/gifu-sojun.txt"
+    }
+   ],
+   "extra": [
+    "data/official_pages/examples/gifu-tetsumei-hoshin.txt"
+   ],
+   "q": [
+    "2021（令和3）年4月",
+    "全校生徒40名程度",
+    "この基本方針（案）に対するパブリックコメント手続を経て",
+    "旧徹明小学校は2017年3月に閉校",
+    "跡地での特例校設置について検討へ",
+    "学校安全支援課"
+   ],
+   "lang": {
+    "ja": {
+     "h": "岐阜市：廃校の校舎に、不登校を経験した生徒の中学校を開いた",
+     "t": "平成29年3月に閉校した小学校の使い道を、地元と話し合い、パブリックコメントもへて決めました。市の課題だった不登校の支援と結びつけ、令和3年4月に「草潤中学校」を開いています。定員は全校で40名ほどで、市内のどこからでも通えます。",
+     "diff": "草潤中学校は、授業を受けて卒業する「学校」です。小牧市の案にあるのは「総合教育支援センター」で、学校をつくる計画ではありません。",
+     "say": "岐阜市では、閉校した小学校の校舎を使い、不登校を経験した生徒のための草潤中学校を令和3年4月に開いています（岐阜市ホームページ）。"
+    },
+    "en": {
+     "h": "Gifu: a closed school building became a junior high school for students who had stopped attending",
+     "t": "The city decided how to use an elementary school closed in March 2017 after talks with local people and a public comment period. It linked the building with support for children not attending school, an issue the city was facing, and opened Sojun Junior High School in April 2021. The whole school takes about 40 students, who can come from anywhere in the city.",
+     "diff": "Sojun is a school where students take classes and graduate. What the Komaki draft mentions is a comprehensive education support center, not a new school."
+    }
+   }
+  },
+  {
+   "id": "kasugai-ishiodai",
+   "about": "公共交通・高齢者・坂の多い団地・住民の担い手",
+   "checked": "2026-12-13",
+   "src": [
+    {
+     "url": "https://www.city.kasugai.lg.jp/shisei/machi/new_town/1022354/1024425/index.html",
+     "t": "春日井市「自動運転に関する取組」",
+     "f": "data/official_pages/examples/kasugai-ishiodai.txt"
+    }
+   ],
+   "q": [
+    "高齢化率が高く坂も多いことから、免許返納後の日常の移動に困る方が増えることが懸念されています",
+    "町内会・地区社協・老人クラブ・民生委員などの有志の方々で、NPO法人「石尾台おでかけサービス協議会」を設立し",
+    "運行日 令和4年10月1日から",
+    "2023 年 2 月 1 日から",
+    "停留所 128 か所",
+    "春日井市：関係者間の調整、車両・車庫の提供"
+   ],
+   "lang": {
+    "ja": {
+     "h": "春日井市：坂の多い団地で、住民のNPOが送り迎えの車を走らせている",
+     "t": "高齢化と坂道で、免許を返したあとの移動が心配されていた石尾台地区。町内会や老人クラブなどの有志がNPO法人をつくり、令和4年10月から、家と病院・店・バス停などの間を送り迎えしています。令和5年2月からは、128か所の停留所を自動運転の車で回る仕組みも加わりました。",
+     "diff": "車と車庫は市が用意し、自動運転や予約の仕組みは大学や企業が支えています。住民だけで動かしているわけではありません。",
+     "say": "春日井市の石尾台地区では、住民がつくったNPO法人が、市や大学などと協力して、家と病院・店・バス停などの間を車で送り迎えしています（春日井市ホームページ）。"
+    },
+    "en": {
+     "h": "Kasugai: in a hilly housing estate, a residents’ nonprofit runs rides",
+     "t": "In the Ishiodai district, aging and steep hills raised worries about how people would get around after giving up driving. Volunteers from neighborhood associations, seniors’ clubs and other groups set up a nonprofit, and since October 2022 it has given rides between homes and clinics, shops and bus stops. In February 2023 a self-driving vehicle serving 128 stops was added.",
+     "diff": "The city provides the vehicle and garage, and a university and companies support the self-driving and booking systems. Residents are not running it alone."
+    }
+   }
+  },
+  {
+   "id": "shinshiro-wakamono",
+   "about": "若者のまちづくり参加・高校生",
+   "checked": "2026-12-13",
+   "src": [
+    {
+     "url": "https://www.city.shinshiro.lg.jp/shisei/machidukuri/wakamono-gikai/wakamogikainituite.html",
+     "t": "新城市「新城市若者議会の概要」",
+     "f": "data/official_pages/examples/shinshiro-wakamono.txt"
+    }
+   ],
+   "dq": [
+    {
+     "f": "data/official_pages/pubcom_cases/53096-r8kousou_zenntai.txt",
+     "t": "この制度は、若者（18 歳～39 歳以下の方）で構成される団体から"
+    }
+   ],
+   "q": [
+    "平成27年4月1日に設置されました",
+    "予算提案権を持ち、予算の使い道を若者自らが考え政策立案します",
+    "市議会の承認を得て、市の事業として実施されます",
+    "市内に在住、在学および在勤のおおむね16歳から29歳までの若者"
+   ],
+   "lang": {
+    "ja": {
+     "h": "新城市：若者が使い道を提案できる予算がある",
+     "t": "条例にもとづいて平成27年につくられた「若者議会」で、市内に住む、または通う、おおむね16歳から29歳の人が、まちの課題と解決策を話し合います。予算を提案する権限があり、市議会の承認をへて、市の事業として実行されます。",
+     "diff": "市全体の仕組みで、東部のような一つの地区のものではありません。東部振興構想の案は、18歳から39歳の団体が対象の仙台市の制度を先行事例にあげています。",
+     "say": "新城市では、条例でつくった「若者議会」で、おおむね16歳から29歳の人が予算の使い道を提案し、市議会の承認をへて市の事業にしています（新城市ホームページ）。"
+    },
+    "en": {
+     "h": "Shinshiro: a budget whose use young people can propose",
+     "t": "In the Youth Council, set up in 2015 under a city ordinance, people aged about 16 to 29 who live, study or work in the city discuss local issues and solutions. The council has the right to propose a budget, and once the city assembly approves, its ideas are carried out as city projects.",
+     "diff": "It covers the whole city, not one district like the eastern area. As a model case, the draft Eastern Area Promotion Plan names a Sendai program for groups of people aged 18 to 39."
+    }
+   }
+  },
+  {
+   "id": "byoji-sogo",
+   "about": "病児保育・となりの市との協力",
+   "checked": "2026-12-13",
+   "src": [
+    {
+     "url": "https://www.city.nagoya.jp/kodomo/kosodate/1009115/1009125/1009255/1034085/1009265",
+     "t": "名古屋市「病児・病後児デイケア事業」",
+     "f": "data/official_pages/examples/nagoya-byoji.txt"
+    }
+   ],
+   "q": [
+    "名古屋市は近隣自治体と病児・病後児保育施設を相互に利用できるようにするため、相互利用協定を結んでいます",
+    "大府市、春日井市、北名古屋市、小牧市",
+    "実施施設 22施設"
+   ],
+   "lang": {
+    "ja": {
+     "h": "名古屋市と小牧市など：となりの市の病児保育を、おたがいに使える",
+     "t": "名古屋市は、小牧市や春日井市など、近くの市や町と協定を結び、病児・病後児を預かる施設をおたがいに使えるようにしています。名古屋市には22の施設があります。",
+     "diff": "使い方や料金は、施設のある市の決まりによります。前もって登録や受診が要ることもあります。",
+     "say": "名古屋市は、小牧市を含む近くの市や町と協定を結び、病児・病後児を預かる施設をおたがいに使えるようにしています（名古屋市ホームページ）。"
+    },
+    "en": {
+     "h": "Nagoya, Komaki and others: using each other’s care for sick children",
+     "t": "Nagoya has agreements with nearby cities and towns, including Komaki and Kasugai, so that families can use each other’s facilities for sick and recovering children. Nagoya has 22 such facilities.",
+     "diff": "How to use them and what they cost follow the rules of the city where the facility is. Registration or a doctor’s visit may be needed beforehand."
+    }
+   }
+  },
+  {
+   "id": "nagareyama",
+   "about": "子育て世帯の転入・保育の送り迎え・通勤",
+   "checked": "2026-12-13",
+   "src": [
+    {
+     "url": "https://www.mlit.go.jp/hakusyo/mlit/r05/hakusho/r06/html/n1112c02.html",
+     "t": "国土交通省「国土交通白書 2024」",
+     "f": "data/official_pages/examples/nagareyama-hakusho.txt"
+    }
+   ],
+   "q": [
+    "既存の保育所を有効活用し、「送迎保育ステーション」の整備にも取り組んでおり、子どもの送迎に係る保護者負担の大幅な軽減を図ってきた",
+    "2017年から６年連続で、全国の市の中での人口増加率１位を記録している",
+    "つくばエクスプレスの開業による沿線の開発に伴い"
+   ],
+   "lang": {
+    "ja": {
+     "h": "流山市：保育の送り迎えの負担を軽くし、子育て世帯が増えた",
+     "t": "千葉県の流山市は、いまある保育所を生かすために「送迎保育ステーション」を整え、働く親の送り迎えの負担を大きく減らしました。都心への便のよさもあって子育て世帯が増え、平成29年から6年続けて、人口の増え方が全国の市で1位でした。",
+     "diff": "流山市が伸びたのは、都心へ通える新しい鉄道の開業と、沿線の開発があったからでもあります。桃花台には、桃花台線の廃止から駅がありません。",
+     "say": "流山市では、「送迎保育ステーション」で保育の送り迎えの負担を減らすなどの取組により、子育て世帯が増えています（国土交通白書2024）。"
+    },
+    "en": {
+     "h": "Nagareyama: lighter childcare drop-offs, and more families with children",
+     "t": "Nagareyama in Chiba Prefecture set up “shuttle childcare stations” to make use of existing nurseries, greatly cutting the burden of drop-off and pickup for working parents. Helped also by easy access to central Tokyo, families with children increased, and for 6 years from 2017 the city had the highest population growth rate of any city in Japan.",
+     "diff": "Its growth also came from a new railway to central Tokyo and the development along it. Tokadai has had no station since the Tokadai Line closed."
+    }
+   }
+  },
+  {
+   "id": "kasugai-diy",
+   "about": "空き部屋・住まい・若い世帯",
+   "checked": "2026-12-13",
+   "src": [
+    {
+     "url": "https://www.city.kasugai.lg.jp/shisei/machi/new_town/1008972.html",
+     "t": "春日井市「高蔵寺ニュータウンの空き家対策」",
+     "f": "data/official_pages/examples/kasugai-akiya.txt"
+    }
+   ],
+   "q": [
+    "一般的なUR賃貸住宅が、参加者の皆さんの協力で素敵なDIY住宅に生まれ変わりました",
+    "2か月に及ぶ長期のDIYワークショップも無事に終了",
+    "完成したDIY住宅をモデルルームとして一般公開し",
+    "高蔵寺ニュータウンの空き家及び空き地の流通促進を図り"
+   ],
+   "lang": {
+    "ja": {
+     "h": "春日井市：団地の部屋を、参加した人たちが自分で直した",
+     "t": "高蔵寺ニュータウンで、URの賃貸住宅の一室を、参加者が2か月かけてDIY（自分で直すこと）で住みやすくし、モデルルームとして公開しました。空き家や空き地の流通を進める協議会もつくっています。",
+     "diff": "高蔵寺の例はURの賃貸住宅です。東部で空きの多い県営住宅は愛知県のものなので、同じことをするには県の考えを確かめる必要があります。",
+     "say": "春日井市の高蔵寺ニュータウンでは、URの賃貸住宅の一室を参加者がDIYで直し、モデルルームとして公開しています（春日井市ホームページ）。"
+    },
+    "en": {
+     "h": "Kasugai: participants fixed up an apartment themselves",
+     "t": "In Kozoji New Town, participants spent 2 months making one UR rental apartment more livable through DIY, and it was opened to the public as a model room. A council to promote the sale and rental of vacant houses and land was also set up.",
+     "diff": "The Kozoji example is a UR rental apartment. The prefectural housing with many vacancies in the eastern area belongs to Aichi Prefecture, so doing the same would depend on the prefecture’s position."
+    }
+   }
+  }
+ ]
+}

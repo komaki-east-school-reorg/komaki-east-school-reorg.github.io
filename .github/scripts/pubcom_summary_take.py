@@ -4,7 +4,7 @@
 必ず「.git/config を戻し、フックを切り、.github/ を main から取り直した」あとに呼ぶこと（ワークフローの run に書いてある）。
   1. 作業ツリーの変更が、AI が書いてよい場所（auto_pubcom/ の case.json・summary.json と、取り込んだ資料の本文・
      前の要約の削除）だけかを確かめる。外があれば止める（exit 1、理由は /tmp/fail_reason.txt）
-  2. auto_pubcom/summary.json から id・made・sources・lang だけを写して data/pubcom_summary/<ID>.json にする
+  2. auto_pubcom/summary.json から id・made・sources・ties・lang だけを写して data/pubcom_summary/<ID>.json にする
 
 環境変数 ID に案件のページID。
 """
@@ -14,7 +14,7 @@ import re
 import subprocess
 import sys
 
-OK = re.compile(r"^(auto_pubcom/(case|summary)\.json|data/official_pages/pubcom_cases/[0-9]+-[A-Za-z0-9_-]+\.txt"
+OK = re.compile(r"^(auto_pubcom/(case|summary|need)\.json|data/official_pages/pubcom_cases/[0-9]+-[A-Za-z0-9_-]+\.txt"
                 r"|data/pubcom_summary/[0-9]+\.json)$")
 
 
@@ -39,7 +39,9 @@ def main():
         open("/tmp/fail_reason.txt", "w", encoding="utf-8").write(f"id が違う: {d.get('id')} / {cid}\n")
         sys.exit(f"id が違う: {d.get('id')} / {cid}")
     os.makedirs("data/pubcom_summary", exist_ok=True)
-    keep = {"id": cid, "made": d.get("made"), "sources": d.get("sources"), "lang": d.get("lang")}
+    keep = {"id": cid, "made": d.get("made"), "sources": d.get("sources"), "ties": d.get("ties"), "lang": d.get("lang")}
+    if keep["ties"] is None:
+        del keep["ties"]
     with open(f"data/pubcom_summary/{cid}.json", "w", encoding="utf-8") as f:
         json.dump(keep, f, ensure_ascii=False, indent=2)
         f.write("\n")

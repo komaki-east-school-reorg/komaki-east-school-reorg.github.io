@@ -1,9 +1,86 @@
 {
-  "description": "パブリックコメント案件の要約ページがある案件のページID（自動生成・手編集不可。build_pubcom_pages.py が data/pubcom_summary/ から作る）。",
+  "description": "パブリックコメント案件の要約ページがある案件のページID（自動生成・手編集不可。build_pubcom_pages.py が data/pubcom_summary/ から作る）。cases は案件の控えで、募集が終わって市の一覧から外れてもページを残すためのもの（2026-12-13）。",
   "ids": [
     "53002",
     "53074",
     "53093",
     "53096"
-  ]
+  ],
+  "ex": {
+    "53096": {
+      "v3home": [
+        "kasugai-diy"
+      ],
+      "v1move": [
+        "kasugai-ishiodai"
+      ],
+      "v1youth": [
+        "shinshiro-wakamono"
+      ],
+      "v1land": [
+        "kasugai-gruppo",
+        "seto-atochi"
+      ],
+      "v1kids": [
+        "gifu-sojun",
+        "byoji-sogo"
+      ],
+      "issue": [
+        "seto-nijinooka"
+      ],
+      "nowpop": [
+        "nagareyama"
+      ]
+    }
+  },
+  "cases": {
+    "53002": {
+      "id": "53002",
+      "title": "第5次小牧市男女共同参画基本計画ハーモニー5（案）に関するパブリックコメント",
+      "start": "2026-12-01",
+      "end": "2027-01-05",
+      "dept": "多世代交流プラザ",
+      "result": false,
+      "submit": {
+        "how": "多世代交流プラザへ持参、郵送、メールまたはファクス"
+      },
+      "url": "https://www.city.komaki.aichi.jp/admin/shisei/shisei/2/R8zyoukyou/53002.html"
+    },
+    "53074": {
+      "id": "53074",
+      "title": "小牧市まちづくり推進計画第3次基本計画（案）に係る意見募集について",
+      "start": "2026-11-27",
+      "end": "2026-12-28",
+      "dept": "秘書政策課",
+      "result": false,
+      "submit": {
+        "how": "秘書政策課へ持参、郵送、ファックス、メールまたはメールフォーム"
+      },
+      "url": "https://www.city.komaki.aichi.jp/admin/shisei/shisei/2/R8zyoukyou/53074.html"
+    },
+    "53093": {
+      "id": "53093",
+      "title": "第2次小牧市教育大綱及び第2次小牧市教育振興基本計画（案）に係る意見募集について",
+      "start": "2026-11-27",
+      "end": "2026-12-28",
+      "dept": "秘書政策課・教育総務課",
+      "result": false,
+      "submit": {
+        "how": "秘書政策課へメール、郵送または持参"
+      },
+      "url": "https://www.city.komaki.aichi.jp/admin/shisei/shisei/2/R8zyoukyou/53093.html"
+    },
+    "53096": {
+      "id": "53096",
+      "title": "東部振興構想中間見直し(案)に関するパブリックコメント",
+      "start": "2026-11-27",
+      "end": "2026-12-28",
+      "dept": "東部まちづくり推進室",
+      "result": false,
+      "submit": {
+        "how": "東部まちづくり推進室へ持参、郵送、メールまたはファクス（※12月28日(月曜日)必着）"
+      },
+      "url": "https://www.city.komaki.aichi.jp/admin/shisei/shisei/2/R8zyoukyou/53096.html"
+    }
+  }
 }

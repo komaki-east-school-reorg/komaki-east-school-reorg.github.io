@@ -5025,17 +5025,30 @@ window.KomakiGrade = (function () {
   var main = document.querySelector('main');
   Promise.all([
     fetch('./data/pubcom_summary/' + id + '.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }),
-    window.KomakiHeadline.apply(main)
+    window.KomakiHeadline.apply(main),
+    // 東部のいま・ほかの市の実例（どの案件でも使い回す一覧。使っているページだけ）
+    document.querySelector('[data-pcx]') ? fetch('./data/pubcom_examples.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }) : null
   ]).then(function (res) {
     var langs = (res[0] && res[0].lang) || {};
     var d = langs[lang] || langs.en;
     if (!d) return;
     var shown = langs[lang] ? lang : 'en';
     document.querySelectorAll('[data-pcs]').forEach(function (el) {
-      var v = get(d, el.getAttribute('data-pcs'));
+      var v = get(d, el.getAttribute('data-pcs')), late = false;
+      if ((typeof v !== 'string' || !v) && langs.en) { v = get(langs.en, el.getAttribute('data-pcs')); late = true; }   // 場面のカードの訳がまだの言語は英語で
       if (typeof v !== 'string' || !v) return;
       el.textContent = v;
-      if (shown !== lang) el.setAttribute('lang', 'en'); else el.removeAttribute('lang');
+      if (late && shown === lang) el.setAttribute('dir', 'ltr');
+      if (shown !== lang || late) el.setAttribute('lang', 'en'); else el.removeAttribute('lang');
+    });
+    var lib = res[2];
+    if (lib) document.querySelectorAll('[data-pcx]').forEach(function (el) {
+      var a = el.getAttribute('data-pcx').split('.');   // now.<id>.t ／ ex.<id>.h|t|diff
+      var x = (lib[a[0]] || []).filter(function (y) { return y.id === a[1]; })[0];
+      var own = x && x.lang[lang], v = own || (x && x.lang.en);
+      if (!v || !v[a[2]]) return;
+      el.textContent = v[a[2]];
+      if (own) el.removeAttribute('lang'); else { el.setAttribute('lang', 'en'); el.setAttribute('dir', 'ltr'); }
     });
     if (shown !== lang) {
       var fb = document.querySelector('.pcs-fallback');
@@ -6057,9 +6070,15 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
       ((res[1] && res[1].ids) || []).forEach(function (x) { if (/^\d+$/.test(x)) SUMMARY[x] = true; });
       var now = today();
       // 募集中・これからを上に、その下に終わったもの（どちらも募集の終わりが遅い順＝JSON の並び）
-      var items = (data.items || []).slice().sort(function (a, b) {
+      var items = (data.items || []).slice();
+      // 市の一覧から外れた案件も、要約ページがあればここに残す（2026-12-13 ユーザー指示「終了後も要約の各ページは残す」）
+      var kept = (res[1] && res[1].cases) || {};
+      Object.keys(kept).forEach(function (id) {
+        if (SUMMARY[id] && !items.some(function (x) { return x.id === id; })) items.push(kept[id]);
+      });
+      items.sort(function (a, b) {
         var ca = a.end < now ? 1 : 0, cb = b.end < now ? 1 : 0;
-        return ca - cb;
+        return ca - cb || (a.end < b.end ? 1 : a.end > b.end ? -1 : 0);
       });
       var html = items.length
         ? '<ul class="tobu-list">' + items.map(function (it) { return row(it, now); }).join('') + '</ul>'
