@@ -1,8 +1,66 @@
 {
-  "fetched_at": "2026-12-13T10:07:17Z",
+  "fetched_at": "2026-12-14T10:11:38Z",
   "source": "各校公式ホームページ（小牧市立学校）",
   "max_items": 3,
   "schools": [
+    {
+      "slug": "shinooka-j",
+      "level": "jhs",
+      "names": {
+        "ja": "篠岡中学校",
+        "ja_kids": "しのおか中学校",
+        "en": "Shinooka Junior High",
+        "zh": "篠冈中学"
+      },
+      "url": "https://www.komaki-aic.ed.jp/shinooka-j/",
+      "latest_date": "2026-12-14",
+      "items": [
+        {
+          "title": "2年生 学活",
+          "date": "2026-12-14",
+          "url": "https://www.komaki-aic.ed.jp/shinooka_j/weblog/136816057?tm=20261214175912"
+        },
+        {
+          "title": "ジュニア奉仕団 歳末助け合い募金",
+          "date": "2026-12-12",
+          "url": "https://www.komaki-aic.ed.jp/shinooka_j/weblog/136808920?tm=20261214080924"
+        },
+        {
+          "title": "１年生 職業調べオリエンテーション",
+          "date": "2026-12-11",
+          "url": "https://www.komaki-aic.ed.jp/shinooka_j/weblog/136807292?tm=20261211172111"
+        }
+      ]
+    },
+    {
+      "slug": "hikarigaoka-j",
+      "level": "jhs",
+      "names": {
+        "ja": "光ヶ丘中学校",
+        "ja_kids": "ひかりがおか中学校",
+        "en": "Hikarigaoka Junior High",
+        "zh": "光之丘中学"
+      },
+      "url": "https://www.komaki-aic.ed.jp/hikarigaoka-j/",
+      "latest_date": "2026-12-14",
+      "items": [
+        {
+          "title": "12/12(土)歳末助け合い募金",
+          "date": "2026-12-14",
+          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_j/weblog/136810132?tm=20261214083028"
+        },
+        {
+          "title": "夢にときめけ！明日にきらめけ！",
+          "date": "2026-12-11",
+          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_j/weblog/136801026?tm=20261211083933"
+        },
+        {
+          "title": "来年の朝、そこにあるものは？",
+          "date": "2026-12-07",
+          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_j/weblog/136775851?tm=20261207151712"
+        }
+      ]
+    },
     {
       "slug": "sue-e",
       "level": "elem",
@@ -58,64 +116,6 @@
           "title": "陶小の子たちと",
           "date": "2026-12-07",
           "url": "https://www.komaki-aic.ed.jp/toryo_j/weblog/136777157?tm=20261207173037"
-        }
-      ]
-    },
-    {
-      "slug": "shinooka-j",
-      "level": "jhs",
-      "names": {
-        "ja": "篠岡中学校",
-        "ja_kids": "しのおか中学校",
-        "en": "Shinooka Junior High",
-        "zh": "篠冈中学"
-      },
-      "url": "https://www.komaki-aic.ed.jp/shinooka-j/",
-      "latest_date": "2026-12-11",
-      "items": [
-        {
-          "title": "１年生 職業調べオリエンテーション",
-          "date": "2026-12-11",
-          "url": "https://www.komaki-aic.ed.jp/shinooka_j/weblog/136807292?tm=20261211172111"
-        },
-        {
-          "title": "１年生 朝読書の風景",
-          "date": "2026-12-11",
-          "url": "https://www.komaki-aic.ed.jp/shinooka_j/weblog/136801246?tm=20261211091625"
-        },
-        {
-          "title": "１年生 トクトクタイム",
-          "date": "2026-12-11",
-          "url": "https://www.komaki-aic.ed.jp/shinooka_j/weblog/136801219?tm=20261211091426"
-        }
-      ]
-    },
-    {
-      "slug": "hikarigaoka-j",
-      "level": "jhs",
-      "names": {
-        "ja": "光ヶ丘中学校",
-        "ja_kids": "ひかりがおか中学校",
-        "en": "Hikarigaoka Junior High",
-        "zh": "光之丘中学"
-      },
-      "url": "https://www.komaki-aic.ed.jp/hikarigaoka-j/",
-      "latest_date": "2026-12-11",
-      "items": [
-        {
-          "title": "夢にときめけ！明日にきらめけ！",
-          "date": "2026-12-11",
-          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_j/weblog/136801026?tm=20261211083933"
-        },
-        {
-          "title": "来年の朝、そこにあるものは？",
-          "date": "2026-12-07",
-          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_j/weblog/136775851?tm=20261207151712"
-        },
-        {
-          "title": "雨の日の「ありがとう」",
-          "date": "2026-11-28",
-          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_j/weblog/136730203?tm=20261128121015"
         }
       ]
     },
