@@ -4365,3 +4365,6 @@ html[lang="th"] body {
   line-height: 1.9;
 }
 html[dir="rtl"] .nz-ladder li:not(:last-child)::after { content: "←"; right: auto; left: -.55rem; transform: translate(-50%, -50%); }
+
+/* パブコメジェネレータ：空白の少ないビルマ語などの長い語が、スマートフォンの幅からはみ出さないように折り返す（2026-12-14） */
+.pcg-step, .pcg-topic, .pcg-info, .pcg-topic label { overflow-wrap: anywhere; min-width: 0; }
