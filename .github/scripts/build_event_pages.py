@@ -17,7 +17,9 @@ schedule.html の「主要イベント一覧」にある手書きの予定（.ev
     一致しない（終わった予定で events.json に無い）項目には付けない。
   ・sitemap.xml の EVENTS:BEGIN〜END の間を作り直す。
   ・予定が schedule.html から消えたら、そのページも消す（古い予定を残すと、変わった日付が
-    検索結果に残り続けるため）。消えた URL は 404.html が受ける。
+    検索結果に残り続けるため）。消えた URL は 404.html が受ける。ただし終わった地域の催し
+    （data-community）は schedule.html から消さない（2026-12-14 ユーザー指示。
+    build_community_history.py --check が止める）。
   ・自動で足される催し（桃花台を考える会・東部の地域協議会・東部の都市計画の日程。data-auto）は実行時に
     描かれるもので辞書キーを持たないため、対象外。
 
@@ -78,6 +80,7 @@ def items_of(sched):
             "end": ed.group(1) if ed else "",
             "cls": m.group("cls").strip(),
             "id": f"{st.group(1)}-{n}",
+            "community": "data-community" in attrs,   # 地域の取組（終わるとスケジュールの画面から隠れる）
             "date_ja": plain(date_ja.group(1)) if date_ja else "",
             "date_html": date_ja.group(1).strip() if date_ja else "",
             "desc_html": desc_html,
@@ -172,6 +175,14 @@ def page(it, prev, nxt, header, share, footer):
     if it.get("ev"):
         end_attr += f' data-ev="{it["ev"]}"'
     cls = (" " + it["cls"]) if it["cls"] else ""
+    # 地域の催しは終わってもページを残す（2026-12-14 ユーザー指示）。終わったあとの断りと戻り先は、
+    # 見る人の今日の日付で js/main.js の EVENT PAGE が出す（ここで日付を見ると毎日作り直しになる）
+    over = back = ""
+    if it["community"]:
+        over = (f'      <p class="event-page-over" data-over="{it["end"] or it["start"]}" hidden data-i18n="event_page_over">'
+                'この催しの日程は終わりました。下は、載せたときの案内を記録として残したものです。</p>\n')
+        back = ('      <p class="event-back-past" hidden><a class="card-link" href="community.html#past-events" '
+                'data-i18n="event_page_back_past">これまでの地域の催しを見る →</a></p>\n')
 
     def nav(x, key, label):
         if not x:
@@ -233,15 +244,15 @@ def page(it, prev, nxt, header, share, footer):
 
   <section class="section">
     <div class="container" style="max-width:760px;">
-      <div class="event-list event-single">
+{over}      <div class="event-list event-single">
         <div class="event-item{cls}" data-start="{it['start']}"{end_attr} id="ev-{it['id']}">
           <div class="event-date" data-i18n="sched_date{it['n']}">{it['date_html']}</div>
           <div class="event-desc" data-i18n-html="sched_desc{it['n']}">{it['desc_html']}</div>
         </div>
       </div>
       <p class="event-page-note" data-i18n="event_page_note">日時や内容は変わることがあります。最新の情報はスケジュールのページと小牧市の公式情報でご確認ください。</p>
-      <p><a class="card-link" href="schedule.html#ev-{it['id']}" data-i18n="event_page_back">スケジュールの一覧で見る →</a></p>
-      <div class="event-nav">
+      <p class="event-back"><a class="card-link" href="schedule.html#ev-{it['id']}" data-i18n="event_page_back">スケジュールの一覧で見る →</a></p>
+{back}      <div class="event-nav">
 {nav(prev, "prev", "前の予定")}{nav(nxt, "next", "次の予定")}      </div>
     </div>
   </section>

@@ -92,6 +92,11 @@ jobs:
       - name: Build eastern-district action list
         run: python3 .github/scripts/build_tobu_actions.py
 
+      # これまでの地域の催しの記録（community.html#past-events。2026-12-14）。上の2つの一覧と schedule.html から
+      # 書きとめる。一度載せたものは消さない。市サーバへは行かない。上の2つの【あと】に置くこと。
+      - name: Record past community events
+        run: python3 .github/scripts/build_community_history.py
+
       # 都市計画課の掲載のうち東部に関係するもの（review.html「都市計画の動き（東部地域）」）。
       # これも市サーバへは行かず、直前の fetch_news.py のスナップショットを読むだけ（2026-10-17）。
       - name: Build eastern-district city-planning list
@@ -255,7 +260,7 @@ jobs:
         id: report
         if: steps.fetch.outputs.changed == 'true' || steps.newsletters.outputs.changed == 'true'
         run: |
-          git add data/news.json data/official_pages ':!data/official_pages/kasugai' data/community_events.json data/tobu_actions.json data/toshikeikaku_east.json data/pubcom.json data/nearby_komaki.json data/site-updates.json feed.xml calendar.*.ics
+          git add data/news.json data/official_pages ':!data/official_pages/kasugai' data/community_events.json data/community_history.json data/tobu_actions.json data/toshikeikaku_east.json data/pubcom.json data/nearby_komaki.json data/site-updates.json feed.xml calendar.*.ics
           if git diff --staged --quiet -- data/official_pages; then
             echo "pages_changed=false" >> "$GITHUB_OUTPUT"
           else
@@ -563,6 +568,11 @@ jobs:
         if: steps.token.outputs.available == 'true'
         run: python3 .github/scripts/build_event_pages.py
 
+      # 地域の催しを足した・直したら、記録（data/community_history.json）も作り直す（auto_gates.py check 13c。2026-12-14）
+      - name: Rebuild community event history
+        if: steps.token.outputs.available == 'true'
+        run: python3 .github/scripts/build_community_history.py
+
       # Q&A の1問ずつのページ（qa/*.html）は辞書の日本語から作るので、起案AIが辞書を直すと古くなる
       # （auto_gates.py check 13b。2026-11-14）。ページ別辞書は qa/*.html も読むので、その前に回す。
       - name: Rebuild Q&A pages
@@ -645,7 +655,7 @@ jobs:
           # （community.html が長らくそうなっていた）。
           # events/ と sitemap.xml は build_event_pages.py の生成物（schedule.html の予定から作る）
           # qa/ は build_qa_pages.py の生成物（辞書の Q&A から作る）
-          git add data/events.json data/site-updates.json data/i18n index.html schedule.html community.html events qa sitemap.xml feed.xml data/search data/crosslinks calendar.*.ics llms.txt llms-full.txt
+          git add data/events.json data/site-updates.json data/community_history.json data/i18n index.html schedule.html community.html events qa sitemap.xml feed.xml data/search data/crosslinks calendar.*.ics llms.txt llms-full.txt
           git commit -m "auto: 公式ページ更新の自動反映 ${TODAY}"
           git diff origin/main..HEAD > auto_update/proposed.diff
           echo "--- proposed diff ---"

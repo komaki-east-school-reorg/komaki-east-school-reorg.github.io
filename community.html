@@ -849,6 +849,13 @@
       <h2 class="section-title ill-h ill-h--handshake" data-i18n-html="section_actions">地域の取組<small>Community Efforts</small></h2>
       <p style="font-size:.95rem; color:var(--text-muted); max-width:760px; margin-bottom:1.2rem;" data-i18n="actions_lead">地域で行われている催しや取組です。住民や地域の団体が始めたもの、地域協議会が回覧板などで知らせているもの、地区の児童館が発信しているものがあり、だれの取組かは見出しの横の印でわかります。市の公式発表ではないので、くわしくは各取組の発信元でご確認ください。</p>
       <div id="community-actions-container"></div>
+      <!-- 終わった催しの記録（2026-12-14 ユーザー指示：消さずに残す）。中身は data/community_history.json（生成物）。
+           折りたたみで、js/main.js の COMMUNITY ACTIONS が描いてから表示する。 -->
+      <details class="update-month-group past-events" id="past-events" hidden>
+        <summary class="update-month"><span data-i18n="actions_past_h">これまでの地域の催し</span> <span class="update-month-n"></span></summary>
+        <p class="past-ev-lead" data-i18n="actions_past_lead">終わった催しの記録です。載せたときの案内をもとにしているので、中止や変更が反映されていないことがあります。</p>
+        <ul class="past-ev-list"></ul>
+      </details>
       <p style="font-size:.8rem; color:var(--text-muted); margin-top:1rem;" data-i18n-html="actions_note">※ 日時や内容は変わることがあります。最新の情報と参加の申し込みは、各取組の発信元でご確認ください。学校再編そのものの公式情報は<a href="index.html#news">トップページの「市公式サイト お知らせ」</a>をご覧ください。</p>
 
       <!-- 東部まちづくりの動き（市公式）。住民有志の取組とは出どころが違うので、

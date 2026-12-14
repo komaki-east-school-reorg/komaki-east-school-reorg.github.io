@@ -4926,6 +4926,15 @@ window.KomakiGrade = (function () {
     });
   }
   document.addEventListener('komaki:i18n-applied', apply);
+  /* 終わった地域の催し（2026-12-14 ユーザー指示：ページは消さずに残す）。スケジュールの一覧では隠れている
+     （PAST COMMUNITY EVENTS）ので、記録だと断り、戻り先を community.html#past-events に変える。 */
+  var over = document.querySelector('.event-page-over');
+  var d = new Date();
+  var today = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+  if (over && over.getAttribute('data-over') < today) {
+    document.querySelectorAll('.event-page-over, .event-back-past').forEach(function (el) { el.hidden = false; });
+    document.querySelectorAll('.event-page-note, .event-back').forEach(function (el) { el.hidden = true; });
+  }
 })();
 
 /* ===== QA PAGE（Q&A の1問ずつのページ、qa/*.html）=====
@@ -5735,6 +5744,58 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
     .catch(function () {
       container.innerHTML = '<p class="official-news-error">' + at('error') + '</p>';
     });
+
+  /* これまでの地域の催し（community.html#past-events、2026-12-14 ユーザー指示）。終わった催しの記録を
+     新しい順に出す。data/community_history.json は .github/scripts/build_community_history.py の生成物で、
+     一度載せたものは消さない。個別ページ（events/*.html）のある催しは名前からそこへ。自動で載った
+     地域協議会の催しは市のページが消えるので、リンクを張らず日時と会場だけを残す。 */
+  var past = document.getElementById('past-events');
+  if (!past) return;
+  // 記録なので年から出す（KomakiDayLabel はトップの帯のもので、今年の年を省く）
+  function pastDay(iso) {
+    var q = iso.split('-'), d = new Date(+q[0], +q[1] - 1, +q[2]);
+    if (_al === 'ja') return +q[0] + '年' + +q[1] + '月' + +q[2] + '日（' + '日月火水木金土'.charAt(d.getDay()) + '）';
+    try {
+      return new Intl.DateTimeFormat({en: 'en-US', pt: 'pt-BR', es: 'es-419', tl: 'fil', zh: 'zh-CN', th: 'th-TH-u-ca-gregory'}[_al] || _al,
+        {year: 'numeric', month: 'short', day: 'numeric', weekday: 'short'}).format(d);
+    } catch (e) { return iso; }
+  }
+  fetch('./data/community_history.json')
+    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function (data) {
+      var items = (data.items || []).filter(function (it) { return it.date && !notPast(it); });
+      if (!items.length) return;
+      items.sort(function (a, b) { return b.start.localeCompare(a.start) || b.date.localeCompare(a.date); });
+      past.querySelector('.past-ev-list').innerHTML = items.map(function (it) {
+        var name = (it.names && (it.names[_al] || it.names.en)) || it.title;
+        var page = /^events\/[\d-]+\.html$/.test(it.page || '') ? it.page : '';
+        var hl = it.page ? '' : ' data-hl="' + esc(it.title) + '"';   // 自動で載った催しの名前は見出しの訳で
+        var when = pastDay(it.start) + (it.date !== it.start ? (_al === 'ja' ? '〜' : ' – ') + pastDay(it.date) : '');
+        var time = it.when ? window.KomakiJaWhen(it.when, _al, {timeOnly: true, iso: it.date}) : '';
+        if (time && _al === 'ja') time = time.replace(/^.*?日\s*(?:[（(][^）)]*[）)])?\s*/, '');   // 日付は左に出ている
+        return '<li class="past-ev">' +
+                 '<time class="past-ev-date" datetime="' + esc(it.start) + '">' + esc(when) + '</time>' +
+                 '<span class="past-ev-body">' +
+                   (page ? '<a class="past-ev-name" href="' + page + '">' + esc(name) + '</a>'
+                         : '<span class="past-ev-name"' + hl + '>' + esc(name) + '</span>') +
+                   ' <span class="action-badge">' + at(_at[it.badge] ? it.badge : 'citizen') + '</span>' +
+                   (it.place || time ? '<span class="past-ev-place">' + esc(time) + (time && it.place ? ' ・ ' : '') +
+                     (it.place ? '<span data-hl="' + esc(it.place) + '">' + esc(it.place) + '</span>' : '') + '</span>' : '') +
+                 '</span></li>';
+      }).join('');
+      past.querySelector('.update-month-n').textContent = items.length;
+      past.hidden = false;
+      window.KomakiHeadline.apply(past);
+      // 終わった催しのページの「これまでの地域の催しを見る」から来たとき：開いてから、上の一覧が描き終わるのを待って合わせる
+      function land() {
+        if (location.hash !== '#past-events') return;
+        past.open = true;
+        [0, 500, 1500].forEach(function (ms) { setTimeout(function () { past.scrollIntoView({block: 'start'}); }, ms); });
+      }
+      land();
+      window.addEventListener('hashchange', land);
+    })
+    .catch(function () { /* 読めなければ欄ごと出さない */ });
 })();
 
 /* ===== TOBU ACTIONS（「地域の取組」欄の中の「東部まちづくりの動き」）=====

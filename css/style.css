@@ -2922,6 +2922,17 @@ html.has-share-sticky body {
 }
 .action-body { font-size: .9rem; margin-top: .5rem; }
 .action-source { font-size: .78rem; color: var(--text-muted); margin-top: .6rem; }
+/* これまでの地域の催し（community.html#past-events、2026-12-14）。折りたたみの見た目は更新履歴（.update-month-*）と共通 */
+.past-events { margin-top: 1.2rem; scroll-margin-top: calc(var(--header-h, 80px) + 1rem); }
+.past-events > .past-ev-lead { font-size: .85rem; color: var(--text-muted); margin: 0 1rem .6rem; }
+.past-ev-list { list-style: none; margin: 0 1rem 1rem; padding: 0; }
+.past-ev { display: grid; grid-template-columns: 11.5rem 1fr; gap: .2rem 1rem; padding: .6rem 0; border-top: 1px solid var(--border); }
+.past-ev-date { font-size: .85rem; color: var(--text-muted); font-weight: 700; }
+.past-ev-name { font-weight: 700; color: var(--text); }
+a.past-ev-name { color: var(--primary); }
+.past-ev .action-badge { display: inline-block; }
+.past-ev-place { display: block; font-size: .82rem; color: var(--text-muted); margin-top: .15rem; }
+@media (max-width: 640px) { .past-ev { grid-template-columns: 1fr; } }
 
 
 /* ===== GRADE VIEW（schedule.html「お子さんの学年で見る」）===== */
@@ -3375,6 +3386,7 @@ main p, main li, main dd, main blockquote { overflow-wrap: anywhere; }
 .event-permalink:hover, .event-permalink:focus-visible { opacity: 1; }
 .event-single .event-permalink { display: none; }
 .event-page-note { font-size: .85rem; color: var(--text-muted); margin: 1rem 0 .6rem; }
+.event-page-over { background: var(--bg); border: 1px solid var(--border); border-inline-start: 5px solid var(--text-muted); border-radius: var(--radius-sm); padding: .7rem 1rem; margin: 0 0 1rem; font-size: .92rem; }
 .event-nav { display: flex; justify-content: space-between; gap: .8rem; margin-top: 1.6rem; flex-wrap: wrap; }
 .event-nav a { display: flex; flex-direction: column; gap: .15rem; padding: .6rem .9rem; border: 1px solid var(--border); border-radius: var(--radius-sm, 6px); text-decoration: none; color: var(--primary); max-width: 48%; }
 .event-nav-next { margin-inline-start: auto; text-align: end; }

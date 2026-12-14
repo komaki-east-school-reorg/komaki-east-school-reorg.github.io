@@ -1,6 +1,8 @@
 {
   "actions_lead": "Bölgedeki etkinlikler ve girişimler. Bazılarını bölge sakinleri ya da yerel gruplar başlattı, bazılarını bir bölge konseyi dolaşım duyurusuyla bildiriyor, bazıları da bölgedeki çocuk merkezlerinden geliyor; her birinin üzerindeki etiket kimin yürüttüğünü gösterir. Bunlar belediye duyurusu değildir; ayrıntıları her kaynaktan teyit edin.",
   "actions_note": "Tarih ve ayrıntılar değişebilir. Güncel bilgi ve katılım için her grubun kendi kanalına bakın. Yeniden yapılandırmaya dair resmî bilgi için ana sayfadaki <a href=\"index.html#news\">“Belediye sitesinden haberler”</a> bölümüne bakın.",
+  "actions_past_h": "Geçmiş yerel etkinlikler",
+  "actions_past_lead": "Sona eren etkinliklerin kaydıdır. Yayımladığımız andaki duyurulara dayandığı için iptal veya değişiklikler yansımamış olabilir.",
   "app_cta": "📲 Uygulama olarak kullan",
   "app_install_h": "Ana Ekrana ekleyip uygulama olarak kullanın",
   "app_ios_steps": "Ekranın altındaki (iPad’de sağ üstteki) Paylaş düğmesine (yukarı oklu kare) dokunun, ardından \"Ana Ekrana Ekle\"yi seçin.",

@@ -47,6 +47,8 @@ ALLOWED_PREFIXES = ("data/i18n/pages/",
                     # 予定ごとの固有ページと sitemap の EVENTS ブロックは build_event_pages.py が
                     # schedule.html から決定的に生成する（2026-10-11）。ワークフローが作り直す。
                     "events/", "sitemap.xml",
+                    # これまでの地域の催しの記録は build_community_history.py の生成物（2026-12-14）
+                    "data/community_history.json",
                     # Q&A の1問ずつのページは build_qa_pages.py が辞書から決定的に生成する（2026-11-14）
                     "qa/",
                     # feed.xml は build_feed.py の生成物（毎日のワークフローが作り直す）
@@ -62,6 +64,7 @@ ALLOWED_PREFIXES = ("data/i18n/pages/",
 ALLOWED_GENERATED = re.compile(r"^(data/i18n/pages/[A-Za-z0-9-]+\.[A-Za-z-]+\.json"
                                r"|events/\d{4}-\d{2}-\d{2}-\d+\.html|qa/[a-z]+(?:-[a-z]+)*\d+\.html|sitemap\.xml|feed\.xml"
                                r"|data/search/[A-Za-z-]+\.json|data/crosslinks/[a-z0-9-]+\.json|calendar\.[a-z]{2}\.ics"
+                               r"|data/community_history\.json"
                                # 生成AI向けの案内と全文は build_llms.py の生成物（2026-11-24）
                                r"|llms\.txt|llms-full\.txt)$")
 
@@ -1132,6 +1135,16 @@ def main():
             fail(f"予定ページ: {line}")
     else:
         ok("予定ごとの固有ページは最新")
+
+    # --- 13c. これまでの地域の催しの記録（サイト全体を検査。2026-12-14 ユーザー指示） ---
+    # 終わった催しのページと記録は消さずに残す。記録・個別ページ・schedule.html の項目のどれかが消えたら落とす。
+    r = subprocess.run([sys.executable, ".github/scripts/build_community_history.py", "--check"],
+                       capture_output=True, text=True)
+    if r.returncode != 0:
+        for line in (r.stdout + r.stderr).strip().splitlines()[:10]:
+            fail(f"地域の催しの記録: {line}")
+    else:
+        ok("これまでの地域の催しの記録は最新")
 
     # --- 13b. Q&A の1問ずつのページが辞書・もとのページと一致（サイト全体を検査） ---
     # qa/*.html・faq.html と bus.html の各問いのリンク・sitemap.xml の QA ブロックは

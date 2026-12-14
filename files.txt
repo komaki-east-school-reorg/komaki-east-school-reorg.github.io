@@ -66,6 +66,7 @@ data/bus_map.geojson        bus.htmlの地図が描画する全データ（手�
                             対象エリアは「学校再編だより」vol.6の図を目視トレースして通学区域の内側に切り詰めた非公式の近似（飛び地3片）、道路・地区名・施設はOpenStreetMap（ODbL、出典表示が必要）。
                             層ごとにlayer/catプロパティを持ち、js/main.jsがチェックボックスで表示を切り替える。
 data/community_actions.json 地域で行われている催し・取組（手動管理）。community.html「地域の取組」（地域協議会イベント案内の直下）と、index.html「最新の動き」の同名コーナーが実行時にfetchして描画。市の公式情報でも報道でもなく主催者自身の発信であり、計画の内容・数値の根拠には使わない。badgeで住民有志（citizen）と地域協議会（council）を書き分ける。source_urlはauto_gates.pyのPERMITTED_INSTAGRAMにあるアカウントのみ。
+data/community_history.json これまでの地域の催しの記録（自動生成・手編集不可。2026-12-14 ユーザー指示）。終わった催しを消さずに残し、community.html#past-events が新しい順に出す。
 data/i18n/ja.json           日本語（デフォルト言語）の翻訳テキストをすべて格納する言語ファイル。
 data/tobu_actions.json      東部まちづくりの取組（自動生成・手編集不可）。community.htmlとindex.htmlの「地域の取組」欄の下半分が実行時にfetchして描画。
 data/child_estimate.json 東部地域の0〜17歳の推定の係数（自動生成・手編集不可）。index.htmlの「いまの状況」の下の枠が実行時にfetchし、閲覧日の推定値を小数第1位まで計算して表示。
@@ -128,6 +129,7 @@ sitemap.xml                 全11ページのサイトマップ。各URLに14言
                             取り込むのは出典であって原稿ではない。市の文面をそのままページに貼らず、当サイトの言葉で書き直すこと。
 .github/scripts/fetch_schools.py    再編対象8校のホームページ（komaki-aic.ed.jp）を巡回し、各校の最新記事をschool_news.jsonに保存するスクリプト。
 .github/scripts/build_community_events.py 地域協議会イベント案内をスナップショットから抽出してcommunity_events.jsonを生成するスクリプト。市サーバへのアクセスなし。fetch_news.pyの【あと】に実行すること。
+.github/scripts/build_community_history.py 地域の催しをdata/community_history.jsonに書きとめるスクリプト（一度載せたものは消さない）。--checkは記録・個別ページ・schedule.htmlの項目が消えていないかを見る（auto_gates.py check 13c）。
 .github/scripts/build_tobu_actions.py 東部まちづくりの取組一覧（tobu_actions.json）をスナップショットから組み立てるスクリプト。市サーバへのアクセスなし。fetch_news.pyの【あと】に実行すること。
 .github/scripts/fetch_population.py 市の人口統計の索引を見て、新しい表が出たときだけ東部の行を取り出して data/official_pages/population/ に保存するスクリプト。
 .github/scripts/build_child_estimate.py population/ の保存データから child_estimate.json を作るスクリプト（市サーバへのアクセスなし、--check あり）。fetch_population.pyの【あと】に実行すること。

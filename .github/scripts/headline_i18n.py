@@ -74,6 +74,10 @@ def current_headlines():
         add(it.get("place"))
     for it in load("data/community_actions.json", {}).get("actions", []):
         add(it.get("title_ja"))
+    for it in load("data/community_history.json", {}).get("items", []):
+        if not it.get("page"):   # 市の案内から消えた催しも、community.html「これまでの地域の催し」に出る（2026-12-14）
+            add(it.get("title"))
+            add(it.get("place"))
     for it in load("data/toshikeikaku_east.json", {}).get("items", []):
         add(it.get("title"))     # community.html「都市計画の動き（東部地域）」
         for h in it.get("hits", []):
