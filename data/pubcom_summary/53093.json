@@ -98,14 +98,10 @@
   },
   "pending": [
     "pt",
-    "vi",
     "tl",
     "es",
-    "zh",
     "id",
-    "ko",
     "ne",
-    "tr",
     "my",
     "ur",
     "th"
@@ -653,7 +649,17 @@
               "where": "p.34"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Khi nào, và ai có thể tham gia bàn về giai đoạn 2?",
+              "v": "Dự thảo nói sẽ trao đổi lại với cư dân, nhưng không ghi số trẻ giảm đến mức nào thì thành phố mới xét giai đoạn 2, cũng không ghi khi nào bắt đầu trao đổi. Bạn có thể viết cụ thể hình thức mình mong muốn: số buổi họp, có họp vào buổi tối hoặc ngày nghỉ không, học sinh THCS và người đang nuôi con nhỏ có tham gia được không, có công khai biên bản hay không."
+            },
+            {
+              "h": "Ai sẽ trông chừng đường đến trường xa hơn, và như thế nào?",
+              "v": "Dự thảo nêu các biện pháp an toàn cho xe buýt và việc tăng cường tuyển tình nguyện viên trông chừng. Dự thảo không ghi ai sẽ trông chừng ở điểm đón xe buýt, và những trẻ phải đi quãng đường dài nhưng không thuộc đối tượng đi xe buýt sẽ được xử lý ra sao. Nếu bạn viết về con đường và thời gian con bạn đi, cùng điều bạn có thể giúp, ý kiến sẽ sát với địa phương hơn."
+            }
+          ]
         },
         "edu": {
           "facts": [
@@ -678,7 +684,21 @@
               "where": "p.21"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Dựa vào đâu để biết việc tái cơ cấu có tốt hay không?",
+              "v": "Chỉ số về tái cơ cấu là “số khu vực đã lập kế hoạch”. Các chỉ số khác cũng chỉ ghi giá trị năm tài khóa 2025 và mũi tên tăng hoặc giảm, không có con số mục tiêu. Bạn có thể nêu những điều muốn so sánh trước và sau: quan hệ bạn bè, mức độ dễ hiểu của giờ học, gánh nặng đi đến trường, v.v."
+            },
+            {
+              "h": "Chín năm tiểu học và THCS nên được nối với nhau như thế nào?",
+              "v": "Dự thảo nói sẽ xem xét đưa vào giáo dục liên thông khi xây lại các tòa nhà. Trước đó, bạn có thể hỏi sẽ đi được đến đâu ở 4 trường của giai đoạn 1. Nếu bạn tách riêng điều mình kỳ vọng và điều mình lo ngại (giáo viên qua lại giữa các trường, hoạt động chung, cách học tập, v.v.), ý kiến sẽ dễ hiểu hơn."
+            },
+            {
+              "h": "Từ nay ai sẽ hỗ trợ câu lạc bộ ở trường THCS?",
+              "v": "Dự thảo nêu việc tạo nơi tiếp nhận và bảo đảm người hướng dẫn, nhưng không ghi sẽ giữ lại môn nào, và việc đưa đón, chi phí sẽ xử lý ra sao. Ở khu vực phía đông, thời điểm tái cơ cấu trùng với thời điểm chuyển đổi câu lạc bộ. Nếu bạn viết môn muốn tiếp tục, cùng mức thời gian và chi phí gia đình có thể bỏ ra, đó sẽ là tư liệu để thành phố xem xét."
+            }
+          ]
         },
         "kids": {
           "facts": [
@@ -703,7 +723,17 @@
               "where": "p.26"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Trẻ mới bắt đầu học tiếng Nhật có thể yên tâm đến trường không?",
+              "v": "Dự thảo nói cũng sẽ xem xét đặt lớp tiếng Nhật sơ cấp và tư vấn ngôn ngữ tại “trung tâm hỗ trợ giáo dục tổng hợp”. Ở dự thảo của một kế hoạch khác, trung tâm đó được dự định đặt trong tòa nhà trường sắp bỏ trống ở khu vực Shinooka. Bạn có thể viết điều cần thiết từ phía trẻ đến học: có đến được từ mọi nơi trong thành phố không, có thể học ngay trong trường không, v.v."
+            },
+            {
+              "h": "Kế hoạch gộp trường và các biện pháp làm tăng số trẻ có được nối với nhau không?",
+              "v": "Dự thảo này quyết định số lượng và quy mô trường theo mức giảm của số trẻ. Các mục tiêu làm tăng số trẻ và số gia đình có con nằm ở một kế hoạch khác. Từ kinh nghiệm của mình, bạn có thể viết nên nối hai kế hoạch ấy như thế nào, và những điểm tốt nào của các trường ở khu vực phía đông, nếu được cho mọi người biết, sẽ khiến nhiều người đến sống hơn."
+            }
+          ]
         }
       }
     },
@@ -1037,7 +1067,17 @@
               "where": "p.34"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "第2期的商谈，什么时候、哪些人可以参加",
+              "v": "草案说会再次与居民商议，但没有写孩子的人数减到多少就考虑第2期，也没有写商议何时开始。您可以具体写下希望的形式：开几次会，是否在晚上或节假日举行，初中生和正在育儿的人能否参加，是否公开记录等。"
+            },
+            {
+              "h": "越来越远的上学路，由谁、怎样守护",
+              "v": "草案列出了校车的安全措施，以及加强招募护学志愿者。但没有写由谁在校车站点看护，对于不能乘坐校车的孩子的长途上学路又怎么办。如果写下孩子走的路、时间，以及自己能帮上什么，意见就会更贴合当地情况。"
+            }
+          ]
         },
         "edu": {
           "facts": [
@@ -1062,7 +1102,21 @@
               "where": "p.21"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "凭什么确认重组做得好不好",
+              "v": "关于重组的指标是“制定了规划的地区数”。其他指标也只标出2025年度的数值和表示增减的箭头，没有目标数字。您可以写下希望重组前后进行比较的内容：朋友关系、课堂是否好懂、上学的负担等。"
+            },
+            {
+              "h": "小学和初中的9年，该怎样衔接",
+              "v": "草案说，研究引入小初一贯教育是在重建校舍的时候。在此之前，可以询问第1期的4所学校能推进到什么程度。把期待和担心分开写（教师在学校间往来、共同的活动、学习的方式等），意见会更容易被理解。"
+            },
+            {
+              "h": "今后由谁来支持初中的社团活动",
+              "v": "草案提出了承接机制和确保指导者，但没有写保留哪些项目，接送和费用怎么办。在东部，重组和社团活动的转换时间重叠。如果写下想继续的项目，以及家里能拿出的时间和费用的大致范围，就能成为研究的材料。"
+            }
+          ]
         },
         "kids": {
           "facts": [
@@ -1087,7 +1141,17 @@
               "where": "p.26"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "刚开始学日语的孩子能安心上学吗",
+              "v": "草案说，也会研究把日语初级班和语言咨询设在“综合教育支援中心”。在另一项计划的草案里，这个中心计划设在篠冈地区空出来的校舍中。可以从上学孩子的角度，写下需要的东西：能否从市内各处到达，在学校里是否也能学习等。"
+            },
+            {
+              "h": "合并学校的计划，和增加孩子的举措是衔接的吗",
+              "v": "这份草案是按孩子人数减少来决定学校的数量和规模。增加孩子和育儿家庭的目标在另一项计划里。这两者该怎样衔接，以及介绍东部学校的哪些优点会让更多人来居住，您可以根据自己的经验来写。"
+            }
+          ]
         }
       }
     },
@@ -1293,7 +1357,17 @@
               "where": "p.34"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "제2기 논의에 언제, 누가 참여할 수 있을까",
+              "v": "안은 다시 주민과 협의한다고 하지만, 아이 수가 어느 정도가 되면 제2기를 생각하는지, 협의를 언제 시작하는지는 쓰여 있지 않습니다. 모임의 횟수, 밤이나 휴일에 여는지, 중학생이나 육아 중인 사람도 참여할 수 있는지, 기록을 공개하는지 등 바라는 형태를 구체적으로 쓸 수 있습니다."
+            },
+            {
+              "h": "멀어지는 통학길을 누가 어떻게 지켜볼까",
+              "v": "안은 버스의 안전 대책과 지킴이 자원봉사자 모집 강화를 들고 있습니다. 버스 정류장을 누가 지켜보는지, 버스 대상이 되지 않는 아이의 먼 길을 어떻게 하는지는 쓰여 있지 않습니다. 아이가 다니는 길과 시간, 내가 도울 수 있는 일을 쓰면 장소에 맞는 이야기가 됩니다."
+            }
+          ]
         },
         "edu": {
           "facts": [
@@ -1318,7 +1392,21 @@
               "where": "p.21"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "재편해서 좋았는지를 무엇으로 확인할까",
+              "v": "재편에 대한 지표는 「계획을 만든 지구의 수」입니다. 다른 지표도 2025년도의 값과 늘릴지 줄일지를 나타내는 화살표로 표시되어 있고, 몇으로 할지의 숫자는 없습니다. 친구 관계, 수업의 이해하기 쉬움, 통학 부담 등 전과 후를 비교해 주길 바라는 것을 들 수 있습니다."
+            },
+            {
+              "h": "초등학교와 중학교의 9년을 어떻게 이을까",
+              "v": "안이 초중 일관 교육 도입을 검토한다고 하는 것은 건물을 새로 지을 때입니다. 그전에 제1기의 4개 학교에서 어디까지 추진하는지를 확인할 수 있습니다. 교사의 왕래, 함께하는 행사, 학습 방식 등 기대하는 것과 걱정되는 것을 나누어 쓰면 전달되기 쉽습니다."
+            },
+            {
+              "h": "중학교 부활동을 앞으로 누가 뒷받침할까",
+              "v": "안은 수용 체계와 지도자 확보를 들고 있지만, 어떤 종목을 남기는지, 데려다주기와 비용은 어떻게 하는지는 쓰여 있지 않습니다. 동부에서는 재편과 부활동 전환 시기가 겹칩니다. 계속하고 싶은 종목과 가정에서 낼 수 있는 시간과 비용의 가늠을 쓰면 검토의 재료가 됩니다."
+            }
+          ]
         },
         "kids": {
           "facts": [
@@ -1343,7 +1431,17 @@
               "where": "p.26"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "일본어를 이제부터 배우는 아이가 안심하고 다닐 수 있을까",
+              "v": "안은 일본어 초기 교실과 어학 상담을 「종합교육지원센터」에 두는 것도 검토한다고 합니다. 그 센터는 다른 계획의 안에서는 시노오카 지구의 비게 되는 교사에 계획되어 있습니다. 시 곳곳에서 다닐 수 있는지, 학교 안에서도 배울 수 있는지 등 다니는 아이의 입장에서 필요한 것을 쓸 수 있습니다."
+            },
+            {
+              "h": "학교를 합치는 계획과 아이를 늘리는 사업은 이어져 있을까",
+              "v": "이 안은 아이 수가 줄어드는 데 맞춰 학교의 수와 넓이를 정하는 방식으로 쓰여 있습니다. 아이와 육아 세대를 늘리는 목표는 다른 계획에 있습니다. 두 가지를 어떻게 이을지, 동부 학교의 어떤 장점을 알리면 사는 사람이 늘어날 것 같은지를 자신의 경험에서 쓸 수 있습니다."
+            }
+          ]
         }
       }
     },
@@ -1421,7 +1519,17 @@
               "where": "p.34"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "2. aşama görüşmelerine ne zaman ve kimler katılabilecek?",
+              "v": "Taslak, sakinlerle yeniden görüşüleceğini söylüyor; ancak çocuk sayısı ne kadara düşünce 2. aşamanın ele alınacağı ya da görüşmelerin ne zaman başlayacağı yazılmıyor. İstediğiniz biçimi somut olarak yazabilirsiniz: kaç toplantı yapılacağı, akşam ya da tatilde yapılıp yapılmayacağı, ortaokul öğrencilerinin ve küçük çocuğu olanların katılıp katılamayacağı, kayıtların kamuya açılıp açılmayacağı."
+            },
+            {
+              "h": "Uzayan okul yolculuklarını kim, nasıl gözetecek?",
+              "v": "Taslak, servis güvenliği önlemlerini ve gözetim gönüllüsü bulma çabalarının güçlendirilmesini sayıyor. Servis duraklarını kimin gözeteceği ve servisten yararlanamayan, uzun yol gitmesi gereken çocuklar için ne yapılacağı yazılmıyor. Çocuğunuzun kullandığı yolları ve saatleri, ayrıca sizin yardımcı olabileceğiniz şeyleri yazarsanız, yorumunuz yerel duruma daha uygun olur."
+            }
+          ]
         },
         "edu": {
           "facts": [
@@ -1446,7 +1554,21 @@
               "where": "p.21"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Yeniden yapılandırmanın iyi olup olmadığını neyle anlayacağız?",
+              "v": "Yeniden yapılandırmaya ilişkin gösterge “planı yapılan bölge sayısı”. Diğer göstergeler de yalnızca 2025 mali yılı değerini ve artış ya da azalış oku ile gösteriyor; hedef rakam yok. Öncesi ile sonrası karşılaştırılmasını istediğiniz şeyleri sayabilirsiniz: arkadaşlık ilişkileri, derslerin anlaşılırlığı, okula gitmenin yükü gibi."
+            },
+            {
+              "h": "İlkokul ve ortaokulun 9 yılı nasıl birbirine bağlanmalı?",
+              "v": "Taslak, bütünleşik eğitime geçilmesinin binalar yeniden yapılırken inceleneceğini söylüyor. Ondan önce, 1. aşamanın 4 okulunda ne kadar ilerleneceğini sorabilirsiniz. Beklediklerinizi ve endişelerinizi (öğretmenlerin okullar arasında gidip gelmesi, ortak etkinlikler, öğrenme yöntemleri gibi) ayrı ayrı yazarsanız, yorumunuz daha kolay anlaşılır."
+            },
+            {
+              "h": "Ortaokul kulüplerini bundan sonra kim destekleyecek?",
+              "v": "Taslak, yerel kulüpleri ve eğitmenleri sayıyor; ancak hangi branşların kalacağı, ulaşım ve masrafların nasıl karşılanacağı yazılmıyor. Doğu bölgesinde yeniden yapılandırma ile kulüplerdeki değişim aynı döneme denk geliyor. Çocuğunuzun sürdürmek istediği branşları ve ailenizin ayırabileceği zamanı ve parayı yazarsanız, belediyeye üzerinde düşünebileceği bir malzeme verirsiniz."
+            }
+          ]
         },
         "kids": {
           "facts": [
@@ -1471,7 +1593,17 @@
               "where": "p.26"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Japonca öğrenmeye yeni başlayan çocuklar içi rahat okula gidebilir mi?",
+              "v": "Taslak, başlangıç düzeyi Japonca sınıflarının ve dil danışmanlığının “kapsamlı eğitim destek merkezi”ne yerleştirilmesinin de inceleneceğini söylüyor. Başka bir planın taslağında bu merkez, Shinooka’da boşalacak bir okul binasına planlanıyor. Şehrin her yerinden ulaşılıp ulaşılamayacağı, okulların içinde de ders yapılıp yapılamayacağı gibi, okula gidecek çocuğun gözünden gerekli olanları yazabilirsiniz."
+            },
+            {
+              "h": "Okulları birleştirme planı ile çocuk sayısını artırma çabaları birbirine bağlı mı?",
+              "v": "Bu taslak, okulların sayısını ve büyüklüğünü azalan çocuk sayısına göre belirliyor. Çocuk ve çocuklu aile sayısını artırma hedefleri başka bir planda. İkisinin nasıl bağlanması gerektiğini ve doğu bölgesindeki okulların hangi güçlü yönleri anlatılırsa daha çok insanın buraya yerleşeceğini düşündüğünüzü, kendi deneyiminizden yazabilirsiniz."
+            }
+          ]
         }
       }
     },

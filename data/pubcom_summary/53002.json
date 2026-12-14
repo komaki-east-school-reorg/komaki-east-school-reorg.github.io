@@ -85,14 +85,10 @@
   },
   "pending": [
     "pt",
-    "vi",
     "tl",
     "es",
-    "zh",
     "id",
-    "ko",
     "ne",
-    "tr",
     "my",
     "ur",
     "th"
@@ -555,7 +551,17 @@
               "where": "Chương 6: Mục tiêu cơ bản III, hướng 2"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Ai là người quyết định về nơi lánh nạn và phòng chống thiên tai?",
+              "v": "Dự thảo có mục tiêu về tỷ lệ phụ nữ tham gia diễn tập và tỷ lệ ủy viên nữ trong hội đồng phòng chống thiên tai. Tăng số người dự diễn tập khác với tăng số người ra quyết định. Nhà thể chất của các trường sắp đóng cửa dự kiến vẫn được dùng làm nơi lánh nạn. Bạn có thể viết cụ thể điều muốn được bàn ở nơi ra quyết định: thay quần áo, cho con bú, nhà vệ sinh, v.v."
+            },
+            {
+              "h": "Phụ nữ có thể vào nhóm ra quyết định ở hội tự quản và hội đồng cộng đồng không?",
+              "v": "Dự thảo không đặt mục tiêu về tỷ lệ nữ trong các trưởng khu mà sẽ xem kết quả hằng năm. Ở khu vực phía đông, việc này trùng với thời điểm sắp xếp lại các hội đồng cộng đồng. Nếu bạn viết điều gì thay đổi thì sẽ dễ nhận vai trò hơn (giờ họp, khối lượng việc của cán bộ, cách chia việc cho 2 người, v.v.), bạn sẽ truyền đạt được những lý do mà riêng con số không cho thấy."
+            }
+          ]
         },
         "edu": {
           "facts": [
@@ -576,7 +582,17 @@
               "where": "Toàn văn"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Việc học về cơ thể và giới tính nên được tiếp tục như thế nào ở các trường mới?",
+              "v": "Chỉ số của dự thảo là tỷ lệ trường tổ chức các giờ học này. Học sinh khối nào học nội dung gì, do ai dạy, thì không đọc được từ dự thảo kế hoạch này. Ở khu vực phía đông, trẻ từ các trường khác nhau sẽ cùng ngồi trong một lớp. Bạn có thể viết điều muốn trẻ học, và điều muốn nhà trường báo trước cho gia đình."
+            },
+            {
+              "h": "Để giới tính và nơi sống không thu hẹp con đường tương lai",
+              "v": "Mục tiêu là giữ tỷ lệ trường tổ chức trải nghiệm nghề nghiệp ở mức 100%. Dự thảo không ghi có thể trải nghiệm những loại việc gì, hay chọn nơi trải nghiệm như thế nào. Khi các trường đại học gần đó ngày càng ít đi, nếu bạn viết muốn trẻ ở khu vực phía đông gặp những công việc và con người nào, và bạn, là người đi làm, có thể giúp trường điều gì, ý kiến sẽ cụ thể hơn."
+            }
+          ]
         },
         "kids": {
           "facts": [
@@ -597,7 +613,17 @@
               "where": "Chương 6: Mục tiêu cơ bản I, hướng 4-②"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Có nơi gửi con sau giờ học hoặc khi con đột ngột ốm không?",
+              "v": "Có mục tiêu tăng cơ sở chăm sóc trẻ bệnh từ 2 lên 3, và điểm ở khu vực phía đông được ghi là xem xét, thúc đẩy. Mục tiêu tỷ lệ sử dụng câu lạc bộ sau giờ học là từ 24,1% lên 25,0%. Nếu bạn viết vì sao mình không dùng được (giờ làm việc không khớp, khó đăng ký, hay chi phí), bạn sẽ truyền đạt được rằng chỉ tăng số lượng thì chưa đủ."
+            },
+            {
+              "h": "Hỗ trợ nhà ở cho hộ trẻ nên đến những đâu?",
+              "v": "Mục tiêu giảm số người ở độ tuổi 20 đến 40 chuyển đi là con số của cả thành phố, không có con số theo từng khu vực. Trong khảo sát của thành phố, các lý do hàng đầu khi chọn nơi chuyển đến là đi làm, đi học và giao thông công cộng. Bạn có thể viết, từ kinh nghiệm chọn nơi ở của mình, nên ưu tiên hỗ trợ nhà ở hay việc đi lại dễ dàng hơn."
+            }
+          ]
         }
       }
     },
@@ -879,7 +905,17 @@
               "where": "第6章 基本目标Ⅲ 措施方向2"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "避难所和防灾的事，由谁来决定",
+              "v": "草案对女性参加演练的比例，以及防灾会议女性委员的比例设有目标。增加参加演练的人，和增加做决定的人是两回事。关闭学校的体育馆，今后预计仍用作避难所。可以具体写下希望在做决定的场合讨论的事：更衣、哺乳、厕所等。"
+            },
+            {
+              "h": "在自治会和地区协议会里，女性能进入决策一方吗",
+              "v": "草案没有为区长中女性的比例设目标，而是每年查看实际情况。在东部，这正好与重新组合地区协议会的时期重叠。如果写下什么变了就更容易接任（开会时间、干部的工作量、2个人分担的做法等），就能传达出仅凭数字看不到的理由。"
+            }
+          ]
         },
         "edu": {
           "facts": [
@@ -900,7 +936,17 @@
               "where": "正文整体"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "身体和性的学习，在新学校里怎样继续",
+              "v": "草案的指标是开课学校的比例。哪个年级、学什么内容、由谁来教，从这份计划草案里看不出来。在东部，原来学校不同的孩子们会聚在同一间教室。可以写下希望孩子学到的内容，以及希望事先告知家庭的事。"
+            },
+            {
+              "h": "为了不让性别和居住地限制了出路",
+              "v": "目标是让开展职业体验的学校一直保持100%。可以体验哪些种类的工作，体验地点怎么选，草案没有写。在附近大学减少的东部，希望孩子接触什么样的工作和人，作为在职的人自己能为学校帮上什么，写下来意见就会具体。"
+            }
+          ]
         },
         "kids": {
           "facts": [
@@ -921,7 +967,17 @@
               "where": "第6章 基本目标Ⅰ 措施方向4-②"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "放学后或孩子突然生病时，有地方可以托付吗",
+              "v": "有把病儿保育设施从2处增加到3处的目标，东部地区的据点写的是研究、推进。课后儿童俱乐部的利用率目标是从24.1%到25.0%。工作时间是否合得上、申请是否方便、费用，如果写下没能使用的原因，就能传达出光增加数量还不够的地方。"
+            },
+            {
+              "h": "对年轻家庭的住房支持，该送到哪里",
+              "v": "减少20多岁至40多岁人群迁出的目标是全市的数字，没有按地区分的数字。市的调查中，选择迁入地的理由排在前面的是上下班、上下学和公共交通。希望先做住房支持还是先让出行更方便，可以根据自己选择居住地时的经历来写。"
+            }
+          ]
         }
       }
     },
@@ -1095,7 +1151,17 @@
               "where": "제6장 기본목표 Ⅲ 시책 방향 2"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "대피소와 방재의 일을 누가 정하고 있을까",
+              "v": "안에는 훈련에 대한 여성의 참여율과 방재회의 여성 위원의 비율에 목표가 있습니다. 훈련에 나오는 사람을 늘리는 것과 정하는 사람을 늘리는 것은 별개의 이야기입니다. 폐교하는 학교의 체육관은 앞으로도 대피소로 쓰일 전망입니다. 옷 갈아입기, 수유, 화장실 등 정하는 자리에서 논의해 주길 바라는 것을 구체적으로 쓸 수 있습니다."
+            },
+            {
+              "h": "자치회나 지역협의회에서 여성이 정하는 쪽에 들어갈 수 있을까",
+              "v": "안은 구장 중 여성의 비율에 목표를 두지 않고 해마다 실적을 본다고 합니다. 동부에서는 지역협의회를 다시 짜는 시기와 겹칩니다. 회의 시간, 임원의 일의 양, 2명이 나누는 방식 등 무엇이 바뀌면 맡기 쉬운지를 쓰면 숫자만으로는 보이지 않는 이유가 전해집니다."
+            }
+          ]
         },
         "edu": {
           "facts": [
@@ -1116,7 +1182,17 @@
               "where": "본문 전체"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "몸과 성에 대한 배움을 새 학교에서 어떻게 이어 갈까",
+              "v": "안의 지표는 수업을 하는 학교의 비율입니다. 어느 학년에서 어떤 내용을 누가 가르치는지는 이 계획의 안에서는 읽어 낼 수 없습니다. 동부에서는 원래 학교가 다른 아이들이 같은 교실에 모입니다. 배우길 바라는 것, 가정에 미리 알려 주길 바라는 것을 쓸 수 있습니다."
+            },
+            {
+              "h": "진로를 성별이나 사는 곳 때문에 좁히지 않기 위해",
+              "v": "직업 체험은 100%의 학교에서 하는 것을 유지하는 목표입니다. 체험할 수 있는 일의 종류나 가는 곳을 고르는 방법은 쓰여 있지 않습니다. 가까운 대학이 줄어드는 동부에서 어떤 일과 사람을 만나게 하고 싶은지, 일하는 사람으로서 내가 학교에 협력할 수 있는 일이 있는지를 쓰면 구체적인 이야기가 됩니다."
+            }
+          ]
         },
         "kids": {
           "facts": [
@@ -1137,7 +1213,17 @@
               "where": "제6장 기본목표 Ⅰ 시책 방향 4-②"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "갑자기 아플 때나 방과 후에 아이를 맡길 수 있을까",
+              "v": "병아 보육 시설을 2곳에서 3곳으로 늘리는 목표가 있고, 동부 지구의 거점은 검토·추진으로 되어 있습니다. 방과후 아동클럽의 이용률 목표는 24.1%에서 25.0%입니다. 일하는 시간과 맞는지, 신청하기 쉬운지, 비용 가운데 이용하지 못한 이유를 쓰면 수를 늘리는 것만으로는 부족한 점이 전해집니다."
+            },
+            {
+              "h": "젊은 세대에 대한 주거 지원을 어디에 전할까",
+              "v": "20~40대의 전출을 줄이는 목표는 시 전체의 숫자이며 지구별 숫자는 없습니다. 시의 조사에서 옮겨 갈 곳을 고른 이유의 상위는 통근·통학과 대중교통이었습니다. 주거 지원과 다니기 쉬움 가운데 어느 쪽을 먼저 해 주길 바라는지, 사는 곳을 고를 때의 경험에서 쓸 수 있습니다."
+            }
+          ]
         }
       }
     },
@@ -1311,7 +1397,17 @@
               "where": "6. Bölüm: Temel Hedef III, yön 2"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Tahliye merkezleri ve afet hazırlığı hakkında kimler karar veriyor?",
+              "v": "Taslakta, tatbikatlara kadınların katılım oranı ve afet yönetimi konseyindeki kadın üye oranı için hedefler var. Tatbikata katılanları artırmak ile karar verenleri artırmak ayrı şeylerdir. Kapanacak okulların spor salonlarının bundan sonra da tahliye merkezi olarak kullanılması bekleniyor. Karar verilen yerde konuşulmasını istediklerinizi somut olarak yazabilirsiniz: kıyafet değiştirme, emzirme, tuvaletler gibi."
+            },
+            {
+              "h": "Kadınlar mahalle derneklerinde ve bölge konseylerinde karar verenlere katılabilir mi?",
+              "v": "Taslak, muhtarlar arasındaki kadın oranına hedef koymuyor, yıllık gerçekleşmeye bakacağını söylüyor. Doğu bölgesinde bu, bölge konseylerinin yeniden düzenlendiği döneme denk geliyor. Neyin değişirse rolü kabul etmenin kolaylaşacağını (toplantı saatleri, yöneticilerin iş yükü, işi 2 kişi arasında bölüşme gibi) yazarsanız, yalnızca rakamlarla görülemeyen nedenleri anlatmış olursunuz."
+            }
+          ]
         },
         "edu": {
           "facts": [
@@ -1332,7 +1428,17 @@
               "where": "Metnin tamamı"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Beden ve cinsellik eğitimi yeni okullarda nasıl sürmeli?",
+              "v": "Taslağın göstergesi, bu dersleri veren okulların oranı. Hangi sınıfta, hangi içeriğin, kim tarafından öğretileceği bu plan taslağından anlaşılmıyor. Doğu bölgesinde farklı okullardan gelen çocuklar aynı sınıfta toplanacak. Çocukların öğrenmesini istediklerinizi ve ailelere önceden bildirilmesini istediklerinizi yazabilirsiniz."
+            },
+            {
+              "h": "Gelecekteki yolun cinsiyet ya da yaşanılan yer yüzünden daralmaması için",
+              "v": "Hedef, meslek deneyimi uygulamasını okulların %100’ünde sürdürmek. Hangi tür işlerin denenebileceği ya da gidilecek yerlerin nasıl seçileceği yazılmıyor. Yakındaki üniversiteler azalırken, doğudaki çocukların hangi işlerle ve insanlarla tanışmasını istediğinizi ve çalışan biri olarak bir okula nasıl yardım edebileceğinizi yazarsanız, yorumunuz somut olur."
+            }
+          ]
         },
         "kids": {
           "facts": [
@@ -1353,7 +1459,17 @@
               "where": "6. Bölüm: Temel Hedef I, yön 4-②"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Okul çıkışında ya da çocuk aniden hastalandığında çocuğu bırakacak bir yer var mı?",
+              "v": "Hasta çocuk bakım tesislerini 2’den 3’e çıkarma hedefi var ve doğu bölgesindeki merkez için “inceleniyor ve teşvik ediliyor” deniyor. Okul sonrası kulüplerin kullanım oranı hedefi %24,1’den %25,0’e. Neden yararlanamadığınızı (çalışma saatleri, başvurmanın zorluğu ya da ücret) yazarsanız, yalnızca sayıyı artırmanın yetmediği noktayı anlatmış olursunuz."
+            },
+            {
+              "h": "Genç hanelere konut desteği nereye ulaşmalı?",
+              "v": "20’li ile 40’lı yaşlardakilerin dışarı taşınmasını azaltma hedefi bütün şehir için bir rakam; bölge bazında rakam yok. Belediyenin anketinde taşınılacak yer seçilirken başta gelen nedenler işe ya da okula gidiş ve toplu taşımaydı. Önce konut desteğinin mi, yoksa ulaşım kolaylığının mı gelmesini istediğinizi, kendi ev seçme deneyiminizden yazabilirsiniz."
+            }
+          ]
         }
       }
     },

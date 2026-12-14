@@ -2,14 +2,10 @@
  "description": "パブコメの要約ページ（pubcom/<ID>.html）の「東部・学校・子どもとの関わり」で使い回す、確かめ済みの事実の一覧（2026-12-13 ユーザー指示）。now＝東部のいま（出どころは ref＝ja.json のキー か q＝市の資料の原文）、ex＝ほかの市の実例（出どころは国・県・その市の公式ページ。src＝リンク先と題名と本文の控え、q＝根拠の原文）。about は主題（どの案件で使うかを選ぶ手がかり。画面に出さない）。lang.<言語> は now が t、ex が h・t・diff（小牧との違い）、ja だけ say（意見文の理由に入る1文）。検査は check_pubcom_examples.py。自動作成のAIは、ここから id を選ぶだけで、新しい事実や例を書かない。増やし方は docs/claude/pages-other.md。",
  "pending": [
   "pt",
-  "vi",
   "tl",
   "es",
-  "zh",
   "id",
-  "ko",
   "ne",
-  "tr",
   "my",
   "ur",
   "th"
@@ -456,6 +452,18 @@
     },
     "en": {
      "t": "After the public comment period, the city changed the wording on Phase 2 and combined elementary and junior high education from “introduce” to “study toward introducing.” It says the timing of Phase 2 will be written when the plan is revised."
+    },
+    "vi": {
+     "t": "Sau đợt lấy ý kiến, thành phố đã sửa cách viết về giai đoạn 2 và giáo dục liên thông tiểu học – trung học cơ sở, từ “sẽ đưa vào” thành “tiếp tục xem xét để tiến tới đưa vào”. Thành phố cho biết thời điểm của giai đoạn 2 sẽ được ghi khi kế hoạch được sửa đổi."
+    },
+    "tr": {
+     "t": "Belediye, görüş alma döneminden sonra 2. aşama ile ilkokul–ortaokul bütünleşik eğitime ilişkin ifadeyi “uygulamaya konulacak” biçiminden “uygulamaya konulması için inceleme sürdürülecek” biçimine çevirdi. 2. aşamanın zamanının plan revize edilirken yazılacağı belirtiliyor."
+    },
+    "zh": {
+     "t": "意见征集之后，市把第2期和小初一贯教育的写法，从“引入”改成了“朝着引入推进研究”。第2期的时间，市表示会在修订计划时写明。"
+    },
+    "ko": {
+     "t": "시는 의견 모집 뒤, 제2기와 초중 일관 교육의 표현을 「도입한다」에서 「도입을 향해 검토를 진행한다」로 고쳤습니다. 제2기의 시기는 계획을 고칠 때 쓴다고 합니다."
     }
    }
   },
@@ -472,6 +480,18 @@
     },
     "en": {
      "t": "After the reorganization, elementary school students in areas such as those 2 km or more from school can ride school buses paid for by the city: 1 run in the morning and up to 3 in the afternoon."
+    },
+    "vi": {
+     "t": "Sau khi tái cơ cấu, học sinh tiểu học ở những khu vực như nơi có quãng đường đến trường từ 2 km trở lên sẽ được đi xe buýt trường học do thành phố trả chi phí. Dự kiến buổi sáng có 1 chuyến, buổi về có tối đa 3 chuyến."
+    },
+    "tr": {
+     "t": "Yeniden yapılandırmadan sonra, okula uzaklığı 2 km veya daha fazla olan gibi bölgelerdeki ilkokul öğrencileri, masrafı belediyece karşılanan okul servislerine binebilecek. Sabah 1, dönüşte en fazla 3 sefer yapılması planlanıyor."
+    },
+    "zh": {
+     "t": "重组之后，上学距离在2公里以上等地区的小学生，可以乘坐由市出资的校车。计划早上1班，放学回家时最多3班。"
+    },
+    "ko": {
+     "t": "재편 뒤, 통학 거리가 2km 이상인 지구 등의 초등학생은 시가 비용을 내는 스쿨버스를 탈 수 있습니다. 아침에 1편, 귀가 때는 최대 3편이 운행될 예정입니다."
     }
    }
   },
@@ -488,6 +508,18 @@
     },
     "en": {
      "t": "In the city’s survey of parents, the top hope for the reorganization was a wider choice of club activities (55.2%)."
+    },
+    "vi": {
+     "t": "Trong khảo sát phụ huynh của thành phố, điều được kỳ vọng nhiều nhất ở việc tái cơ cấu là có thêm nhiều lựa chọn về hoạt động câu lạc bộ (55,2%)."
+    },
+    "tr": {
+     "t": "Belediyenin velilere yönelik anketinde, yeniden yapılandırmadan en çok beklenen şey kulüp etkinliklerinde seçeneklerin artması oldu (%55,2)."
+    },
+    "zh": {
+     "t": "在市里面向家长的问卷中，对重组期待最多的一项，是社团活动和俱乐部活动的选择更多（55.2%）。"
+    },
+    "ko": {
+     "t": "시의 보호자 설문 조사에서 재편에 기대하는 것 1위는 부활동과 클럽 활동의 선택지가 넓어지는 것(55.2%)이었습니다."
     }
    }
   },
@@ -504,6 +536,18 @@
     },
     "en": {
      "t": "The 4 schools created in Phase 1 are to plan lessons across the 9 years of elementary and junior high school as “Shinooka Gakuen.”"
+    },
+    "vi": {
+     "t": "4 trường được lập ở giai đoạn 1 sẽ trở thành “Shinooka Gakuen”, và thành phố cho biết sẽ lập kế hoạch giảng dạy nhìn xuyên suốt 9 năm tiểu học và THCS."
+    },
+    "tr": {
+     "t": "1. aşamada kurulacak 4 okulun, “Shinooka Gakuen” adı altında ilkokul ve ortaokulun 9 yılını kapsayan bir ders planı hazırlayacağı belirtiliyor."
+    },
+    "zh": {
+     "t": "第1期建成的4所学校，将作为“篠冈学园”，制定贯通小学和中学9年的授课计划。"
+    },
+    "ko": {
+     "t": "제1기로 생기는 4개 학교는 「시노오카 학원」으로서, 초등학교와 중학교의 9년을 내다본 수업 계획을 세운다고 합니다."
     }
    }
   },
@@ -521,6 +565,18 @@
     },
     "en": {
      "t": "Which clubs the schools will have after the reorganization, and how far local clubs will take over, has not been announced yet."
+    },
+    "vi": {
+     "t": "Sau khi tái cơ cấu, các trường sẽ có những câu lạc bộ nào, và các câu lạc bộ địa phương sẽ đảm nhận đến đâu, thì vẫn chưa được công bố."
+    },
+    "tr": {
+     "t": "Yeniden yapılandırmadan sonra okullarda hangi kulüplerin bulunacağı ve yerel kulüplerin bunu ne ölçüde üstleneceği henüz açıklanmadı."
+    },
+    "zh": {
+     "t": "重组之后学校会设置哪些社团、社区俱乐部能承接到什么程度，目前还没有公布。"
+    },
+    "ko": {
+     "t": "재편 뒤 어떤 부활동이 남을지, 지역 클럽이 어디까지 맡게 될지는 아직 공표되지 않았습니다."
     }
    }
   },
@@ -540,6 +596,18 @@
     },
     "en": {
      "t": "The draft Community Building Promotion Plan sets a target of cutting the number by which people in their 20s to 40s moving out exceed those moving in from 329 to 100 by fiscal 2034. It gives no separate figure for the eastern area."
+    },
+    "vi": {
+     "t": "Dự thảo Kế hoạch Thúc đẩy Xây dựng Cộng đồng của thành phố có mục tiêu giảm số người ở độ tuổi 20 đến 40 chuyển đi nhiều hơn chuyển đến, từ 329 người xuống 100 người vào năm tài khóa 2034. Mục tiêu này không có con số riêng cho khu vực phía đông."
+    },
+    "tr": {
+     "t": "Belediyenin Toplum Geliştirme Teşvik Planı taslağında, 20’li ile 40’lı yaşlardaki kişilerden dışarı taşınanların içeri taşınanları aştığı sayıyı 329’dan 2034 mali yılında 100’e indirme hedefi var. Bu hedefte doğu bölgesine ait ayrı bir rakam yok."
+    },
+    "zh": {
+     "t": "市城镇建设推进计划的草案中有一个目标：把20多岁至40多岁人群迁出多于迁入的人数，从329人减少到2034年度的100人。这个目标中没有单独针对东部的数字。"
+    },
+    "ko": {
+     "t": "시의 마을 만들기 추진 계획 안에는 20~40대에서 전출이 전입을 웃도는 인원을 329명에서 2034년도에 100명으로 줄이는 목표가 있습니다. 이 목표에는 동부만의 숫자가 없습니다."
     }
    }
   },
@@ -563,6 +631,18 @@
     },
     "en": {
      "t": "The draft education plan says this center would bring together support and counseling for children not attending school, and that placing beginner Japanese classes and language counseling there will also be studied (pp. 23 and 26 of that draft)."
+    },
+    "vi": {
+     "t": "Dự thảo kế hoạch giáo dục nói sẽ tập trung vào trung tâm này các nơi hỗ trợ và tư vấn cho trẻ không đến trường, và cũng sẽ xem xét đặt ở đây lớp học cho người mới học tiếng Nhật và tư vấn ngôn ngữ (tr. 23 và tr. 26 của dự thảo đó)."
+    },
+    "tr": {
+     "t": "Eğitim planı taslağı, okula gitmeyen çocuklara destek ve danışmanlık yerlerinin bu merkezde toplanacağını, ayrıca Japonca öğrenmeye yeni başlayanlar için sınıflar ve dil danışmanlığı kurulmasının da inceleneceğini söylüyor (o taslağın s. 23 ve s. 26’sı)."
+    },
+    "zh": {
+     "t": "教育计划的草案提出，要把对不上学儿童的支援和咨询场所集中到这个中心，也会研究设置初学日语的教室和语言咨询（该草案第23页、第26页）。"
+    },
+    "ko": {
+     "t": "교육 계획 안은 이 센터에 등교하지 않는 아이의 지원과 상담의 장을 모으고, 일본어를 처음 배우는 교실과 어학 상담을 두는 것도 검토한다고 합니다(그 안의 23쪽·26쪽)."
     }
    }
   },
@@ -582,6 +662,18 @@
     },
     "en": {
      "t": "Women made up 12.1% of the members of Komaki’s disaster management council in 2016, but 5.7% in 2025 (p. 10 of the draft gender equality plan)."
+    },
+    "vi": {
+     "t": "Tỷ lệ nữ trong số các ủy viên hội đồng phòng chống thiên tai của Komaki giảm từ 12,1% năm 2016 xuống 5,7% năm 2025 (tr. 10 của dự thảo kế hoạch bình đẳng giới)."
+    },
+    "tr": {
+     "t": "Komaki’nin afet yönetimi konseyi üyeleri arasında kadınların oranı, 2016’daki %12,1’den 2025’te %5,7’ye düştü (toplumsal cinsiyet eşitliği planı taslağının s. 10’u)."
+    },
+    "zh": {
+     "t": "小牧市防灾会议委员中女性所占的比例，从2016年的12.1%降到了2025年的5.7%（男女共同参与计划草案第10页）。"
+    },
+    "ko": {
+     "t": "고마키시 방재회의 위원 가운데 여성의 비율은 2016년의 12.1%에서 2025년에는 5.7%로 내려갔습니다(남녀공동참여 계획 안 10쪽)."
     }
    }
   },
@@ -605,6 +697,18 @@
     },
     "en": {
      "t": "The draft gender equality plan sets a target of raising the number of facilities for sick-child care from 2 to 3 by fiscal 2031. A facility in the eastern area is to be “studied and promoted.”"
+    },
+    "vi": {
+     "t": "Dự thảo kế hoạch bình đẳng giới đặt mục tiêu tăng cơ sở chăm sóc trẻ bệnh từ 2 lên 3 vào năm tài khóa 2031. Điểm chăm sóc ở khu vực phía đông được ghi là “xem xét, thúc đẩy”."
+    },
+    "tr": {
+     "t": "Toplumsal cinsiyet eşitliği planı taslağında, hasta çocuk bakımı yapan tesislerin sayısını 2031 mali yılına kadar 2’den 3’e çıkarma hedefi var. Doğu bölgesindeki merkez için “inceleniyor ve teşvik ediliyor” deniyor."
+    },
+    "zh": {
+     "t": "男女共同参与计划的草案提出了一个目标：到2031年度，把病儿保育设施从2处增加到3处。东部地区的据点写的是“研究并推进”。"
+    },
+    "ko": {
+     "t": "남녀공동참여 계획 안에는 병아 보육 시설을 2031년도까지 2곳에서 3곳으로 늘리는 목표가 있습니다. 동부 지구의 거점은 「검토·추진」으로 되어 있습니다."
     }
    }
   }
@@ -666,7 +770,8 @@
     "vi": {
      "h": "Kasugai: trường tiểu học đã đóng cửa trở thành nơi giao lưu có thư viện và nhà thiếu nhi",
      "t": "Thành phố cải tạo trường tiểu học Fujiyamadai Higashi cũ ở Kozoji New Town và mở “Gruppo Fujito” vào tháng 4 năm 2018. Nơi này có thư viện, nhà thiếu nhi, quán cà phê, trung tâm hỗ trợ người cao tuổi của khu dân cư, nhà thể chất và các không gian khác. Trước khi mở, 62 người đã đến buổi giải thích dành cho cư dân sẽ giúp vận hành. Quy định về mục đích sử dụng đất (quy tắc dùng đất) cũng được thay đổi để có thể dùng tòa nhà theo cách này.",
-     "diff": "Đơn vị vận hành là một công ty phát triển cộng đồng do thành phố giao việc. Trong dự thảo Kế hoạch Thúc đẩy Khu vực Đông, việc dùng một tổ chức đảm nhận vai trò như vậy được ghi là “sẽ xem xét trong tương lai”."
+     "diff": "Đơn vị vận hành là một công ty phát triển cộng đồng do thành phố giao việc. Trong dự thảo Kế hoạch Thúc đẩy Khu vực Đông, việc dùng một tổ chức đảm nhận vai trò như vậy được ghi là “sẽ xem xét trong tương lai”.",
+     "like": "Kasugai là thành phố bên cạnh, có khoảng 310.000 dân. Kozoji cũng là một khu new town, giống Tokadai."
     },
     "tl": {
      "h": "Kasugai: ang saradong elementary school ay naging lugar ng pagtitipon na may aklatan at children's center",
@@ -681,17 +786,20 @@
     "tr": {
      "h": "Kasugai: kapanan bir ilkokul, kütüphanesi ve çocuk merkezi olan bir buluşma yerine dönüştü",
      "t": "Belediye, Kozoji New Town’daki eski Fujiyamadai Higashi İlkokulu’nu yeniledi ve “Gruppo Fujito”yu Nisan 2018’de açtı. İçinde kütüphane, çocuk merkezi, kafe, yaşlılar için bir bölge destek merkezi, spor salonu ve başka alanlar var. Açılıştan önce, işletmeye yardım edecek sakinler için yapılan bilgilendirme toplantısına 62 kişi katıldı. Binanın bu şekilde kullanılabilmesi için imar durumu (arazi kullanım kuralları) da değiştirildi.",
-     "diff": "İşletmesini belediyenin görevlendirdiği bir toplum geliştirme şirketi yürütüyor. Doğu Bölgesi Teşvik Planı taslağında bu tür bir kuruluşun kullanılması “gelecekte incelenecek” bir konu olarak geçiyor."
+     "diff": "İşletmesini belediyenin görevlendirdiği bir toplum geliştirme şirketi yürütüyor. Doğu Bölgesi Teşvik Planı taslağında bu tür bir kuruluşun kullanılması “gelecekte incelenecek” bir konu olarak geçiyor.",
+     "like": "Kasugai, nüfusu yaklaşık 310.000 olan komşu bir şehir. Kozoji de Tokadai gibi bir new town."
     },
     "zh": {
      "h": "春日井市：关闭的小学，变成了有图书馆和儿童馆的交流场所",
      "t": "春日井市改建了高藏寺新城的原藤山台东小学，于2018年4月开设了“Gruppo Fujito”。馆内设有图书馆、儿童馆、咖啡馆、社区综合支援中心、体育馆等。开设之前，协助运营的居民说明会有62人参加。为了让校舍能够使用，还变更了用途地域（关于土地用法的规定）。",
-     "diff": "运营方是受市委托的城镇建设公司。东部振兴构想的草案对于使用这类组织，写的是“将来再研究”。"
+     "diff": "运营方是受市委托的城镇建设公司。东部振兴构想的草案对于使用这类组织，写的是“将来再研究”。",
+     "like": "这是相邻的一座人口约31万的城市。高藏寺和桃花台一样，也是一个新城。"
     },
     "ko": {
      "h": "가스가이시: 폐교한 초등학교를 도서관과 아동관이 있는 교류의 장으로",
      "t": "고조지 뉴타운의 옛 후지야마다이 히가시 초등학교를 고쳐 2018년 4월에 「그루포 후지토」를 열었습니다. 도서관, 아동관, 카페, 지역 포괄 지원 센터, 체육관 등이 들어 있습니다. 열기 전에, 운영을 돕는 주민 설명회에 62명이 모였습니다. 교사를 쓸 수 있도록 용도지역(토지 이용 규칙)도 바꾸었습니다.",
-     "diff": "운영은 시가 맡긴 마을 만들기 회사가 합니다. 동부 진흥 구상 안에서는 이런 역할의 조직을 쓰는 것을 「장래에는 검토」라고 하고 있습니다."
+     "diff": "운영은 시가 맡긴 마을 만들기 회사가 합니다. 동부 진흥 구상 안에서는 이런 역할의 조직을 쓰는 것을 「장래에는 검토」라고 하고 있습니다.",
+     "like": "인구 약 31만 명인 이웃 시입니다. 고조지도 도카다이와 같은 뉴타운입니다."
     },
     "ne": {
      "h": "कासुगाइ नगर: बन्द भएको प्राथमिक विद्यालय पुस्तकालय र बाल केन्द्र भएको भेटघाटको ठाउँ बन्यो",
@@ -782,7 +890,8 @@
     "vi": {
      "h": "Seto: sau khi gộp 7 trường lại, mỗi khu đất đi theo một hướng khác nhau",
      "t": "Vào mùa xuân năm 2020 (ở Nhật), thành phố gộp 7 trường tiểu học và trung học cơ sở thành 1 trường. Tại khu đất của trường THCS Motoyama cũ, một trường tiểu học tư thục đã mở vào tháng 4 năm sau. Với khu đất của trường tiểu học Furuseto cũ, năm 2023 đã chọn được một đơn vị sẽ xây sân bóng đá và các công trình khác. Còn khu đất của trường tiểu học Fukagawa cũ vẫn chưa được dùng vào năm 2026, và thành phố vừa bắt đầu lập kế hoạch sử dụng cùng cư dân.",
-     "diff": "Seto đi từ 7 trường xuống 1, còn giai đoạn 1 ở Komaki đi từ 8 trường xuống 4. Điều kiện của khu đất, như chủ đất là ai, cũng khác nhau theo từng trường."
+     "diff": "Seto đi từ 7 trường xuống 1, còn giai đoạn 1 ở Komaki đi từ 8 trường xuống 4. Điều kiện của khu đất, như chủ đất là ai, cũng khác nhau theo từng trường.",
+     "like": "Seto là thành phố khoảng 130.000 dân, cùng tỉnh Aichi. Komaki có khoảng 150.000 dân nên quy mô gần nhau."
     },
     "tl": {
      "h": "Seto: matapos pagsamahin ang 7 paaralan, kanya-kanyang landas ang tinahak ng bawat dating lupa",
@@ -797,17 +906,20 @@
     "tr": {
      "h": "Seto: 7 okul birleştirildikten sonra, her eski arazi ayrı bir yol izledi",
      "t": "2020 baharında (Japonya’da) belediye 7 ilkokul ve ortaokulu 1 okulda birleştirdi. Eski Motoyama Ortaokulu’nun arazisinde ertesi yılın Nisan ayında özel bir ilkokul açıldı. Eski Furuseto İlkokulu’nun arazisi için, futbol sahası gibi alanlar yapacak bir işletmeci 2023’te seçildi. Buna karşılık eski Fukagawa İlkokulu’nun arazisi 2026’da hâlâ kullanılmıyordu ve belediye bu arazi için sakinlerle birlikte bir plan hazırlamaya yeni başladı.",
-     "diff": "Seto 7 okuldan 1’e inerken, Komaki’nin 1. aşaması 8 okuldan 4’e iniyor. Arazinin kime ait olduğu gibi koşullar da okuldan okula farklı."
+     "diff": "Seto 7 okuldan 1’e inerken, Komaki’nin 1. aşaması 8 okuldan 4’e iniyor. Arazinin kime ait olduğu gibi koşullar da okuldan okula farklı.",
+     "like": "Aynı Aichi Prefektörlüğü’nde, nüfusu yaklaşık 130.000 olan bir şehir. Komaki’nin nüfusu yaklaşık 150.000 olduğundan büyüklükleri yakın."
     },
     "zh": {
      "h": "濑户市：7所学校合并之后，各个旧址的进展各不相同",
      "t": "2020年春天，7所中小学合并为1所。本山中学的旧址上，次年4月开设了一所私立小学。古濑户小学的旧址，要建足球场等设施的运营方在2023年确定。而深川小学的旧址到2026年仍未使用，市里刚刚开始与居民一起制定用途计划。",
-     "diff": "濑户市是7所合并为1所，小牧市的第1期则是8所变为4所。土地归谁所有等旧址的条件，每所学校也各不相同。"
+     "diff": "濑户市是7所合并为1所，小牧市的第1期则是8所变为4所。土地归谁所有等旧址的条件，每所学校也各不相同。",
+     "like": "这是同在爱知县的一座人口约13万的城市。小牧市约15万人，规模相近。"
     },
     "ko": {
      "h": "세토시: 7개 학교를 합친 뒤, 터마다 진행 방식이 갈렸다",
      "t": "2020년 봄에 초·중학교 7개를 1개로 합쳤습니다. 모토야마 중학교 터에는 이듬해 4월에 사립 초등학교가 문을 열었습니다. 후루세토 초등학교 터는 축구장 등을 만드는 사업자가 2023년에 정해졌습니다. 한편 후카가와 초등학교 터는 2026년에도 아직 쓰이지 않고 있으며, 주민과 함께 쓰임새 계획을 막 세우기 시작한 참입니다.",
-     "diff": "세토시는 7개 학교를 1개로, 고마키시의 제1기는 8개 학교를 4개로 합칩니다. 땅 주인 등 터의 조건도 학교마다 다릅니다."
+     "diff": "세토시는 7개 학교를 1개로, 고마키시의 제1기는 8개 학교를 4개로 합칩니다. 땅 주인 등 터의 조건도 학교마다 다릅니다.",
+     "like": "같은 아이치현의 인구 약 13만 명인 시입니다. 고마키시는 약 15만 명으로 비슷한 크기입니다."
     },
     "ne": {
      "h": "सेतो नगर: 7 वटा विद्यालय गाभेपछि, पुराना जग्गाहरू आआफ्नै बाटो गए",
@@ -878,7 +990,8 @@
     "vi": {
      "h": "Seto: ở giữa ngôi trường được gộp lại có nơi để gặp gỡ người dân địa phương",
      "t": "Nijinooka Gakuen, mở vào tháng 4 năm 2020, là trường liên cấp tiểu học – THCS đầu tiên của thành phố, được lập từ 5 trường tiểu học và 2 trường THCS. Thư viện thoáng và không gian đa năng được đặt ở trung tâm trường để người dân địa phương và trẻ em tự nhiên giao lưu với nhau.",
-     "diff": "Seto đã xây một trường mới khi gộp 7 trường. Giai đoạn 1 ở Komaki sẽ có 4 trường: 2 tiểu học và 2 THCS."
+     "diff": "Seto đã xây một trường mới khi gộp 7 trường. Giai đoạn 1 ở Komaki sẽ có 4 trường: 2 tiểu học và 2 THCS.",
+     "like": "Seto có khoảng 130.000 dân, quy mô gần với Komaki (khoảng 150.000). Đây không phải vùng thưa dân, mà là các trường gần trung tâm thành phố được gộp lại."
     },
     "tl": {
      "h": "Seto: sa gitna ng pinagsamang paaralan, isang lugar para makipagkita sa mga taga-roon",
@@ -893,17 +1006,20 @@
     "tr": {
      "h": "Seto: birleştirilen okulun tam ortasında yöre halkıyla buluşulan bir yer kuruldu",
      "t": "Nisan 2020’de açılan Nijinooka Gakuen, 5 ilkokul ve 2 ortaokuldan oluşturulan, şehrin ilk birleşik ilkokul-ortaokulu. Yöre halkıyla çocukların kendiliğinden buluşması için okulun ortasına açık bir kütüphane ve çok amaçlı bir alan yerleştirilmiş.",
-     "diff": "Seto, 7 okulu birleştirirken yeni bir okul yaptı. Komaki’nin 1. aşamasında 4 okul olacak: 2 ilkokul ve 2 ortaokul."
+     "diff": "Seto, 7 okulu birleştirirken yeni bir okul yaptı. Komaki’nin 1. aşamasında 4 okul olacak: 2 ilkokul ve 2 ortaokul.",
+     "like": "Nüfusu yaklaşık 130.000 olan bir şehir; Komaki (yaklaşık 150.000) ile büyüklüğü yakın. Nüfusu azalan bir bölge değil; şehir merkezine yakın okullar birleştirildi."
     },
     "zh": {
      "h": "濑户市：在合并后学校的中心，建起了与当地居民交流的场所",
      "t": "2020年4月开办的“虹之丘学园”由5所小学和2所中学合并而成，是全市首所中小学一贯制学校。学校中心设有开放式的图书室和多功能空间，让当地居民与孩子自然地交流。",
-     "diff": "濑户市在合并7所学校时新建了学校。小牧市的第1期计划合并为4所学校：2所小学和2所中学。"
+     "diff": "濑户市在合并7所学校时新建了学校。小牧市的第1期计划合并为4所学校：2所小学和2所中学。",
+     "like": "人口约13万的城市，与小牧市（约15万）规模相近。这里不是人口稀少地区，合并的是靠近市中心的学校。"
     },
     "ko": {
      "h": "세토시: 합친 학교의 한가운데에 지역 사람과 만나는 곳을 만들었다",
      "t": "2020년 4월에 문을 연 「니지노오카 학원」은 초등학교 5개와 중학교 2개를 합친, 시에서 처음 생긴 초·중 일관 학교입니다. 탁 트인 라이브러리와 다목적 공간을 학교 한가운데에 두어, 지역 사람과 아이들의 교류가 자연스럽게 생기도록 했습니다.",
-     "diff": "세토시는 7개 학교를 합칠 때 새 학교를 지었습니다. 고마키시의 제1기는 초등학교 2개와 중학교 2개, 모두 4개 학교로 하는 계획입니다."
+     "diff": "세토시는 7개 학교를 합칠 때 새 학교를 지었습니다. 고마키시의 제1기는 초등학교 2개와 중학교 2개, 모두 4개 학교로 하는 계획입니다.",
+     "like": "인구 약 13만 명인 시로, 고마키시(약 15만 명)와 비슷한 크기입니다. 과소 지역이 아니라 시 중심 가까이의 학교를 합쳤습니다."
     },
     "ne": {
      "h": "सेतो नगर: गाभिएको विद्यालयको बीचमा स्थानीय मानिससँग भेट हुने ठाउँ बनाइयो",
@@ -982,7 +1098,8 @@
     "vi": {
      "h": "Gifu: tòa nhà trường học đã đóng cửa trở thành trường THCS cho học sinh từng nghỉ học",
      "t": "Thành phố quyết định cách dùng một trường tiểu học đã đóng cửa vào tháng 3 năm 2017 sau khi trao đổi với người dân địa phương và lấy ý kiến công chúng. Thành phố gắn tòa nhà với việc hỗ trợ trẻ không đến trường, một vấn đề thành phố đang gặp, và mở trường THCS Sojun vào tháng 4 năm 2021. Toàn trường có sức chứa khoảng 40 học sinh, và học sinh có thể đến từ bất kỳ đâu trong thành phố.",
-     "diff": "Sojun là một “trường học” nơi học sinh học và tốt nghiệp. Điều dự thảo của Komaki nêu là một “trung tâm hỗ trợ giáo dục tổng hợp”, không phải kế hoạch lập một trường học."
+     "diff": "Sojun là một “trường học” nơi học sinh học và tốt nghiệp. Điều dự thảo của Komaki nêu là một “trung tâm hỗ trợ giáo dục tổng hợp”, không phải kế hoạch lập một trường học.",
+     "like": "Đây là một trường nằm ở trung tâm một thành phố khoảng 400.000 dân, không phải ví dụ ở vùng thưa dân."
     },
     "tl": {
      "h": "Gifu: ang saradong gusali ng paaralan ay naging junior high school para sa mga mag-aaral na tumigil sa pagpasok",
@@ -997,17 +1114,20 @@
     "tr": {
      "h": "Gifu: kapanan bir okul binası, okula gitmeyi bırakmış öğrenciler için bir ortaokula dönüştü",
      "t": "Belediye, Mart 2017’de kapanan bir ilkokulun nasıl kullanılacağına, yöre halkıyla konuştuktan ve kamuoyu görüşü aldıktan sonra karar verdi. Binayı, şehrin karşılaştığı bir sorun olan okula gitmeyen çocuklara destekle ilişkilendirdi ve Nisan 2021’de Sojun Ortaokulu’nu açtı. Okulun toplam kontenjanı yaklaşık 40 öğrenci ve öğrenciler şehrin her yerinden gelebiliyor.",
-     "diff": "Sojun, öğrencilerin ders alıp mezun olduğu bir “okul”. Komaki taslağında geçen ise bir “kapsamlı eğitim destek merkezi”; yeni bir okul kurma planı değil."
+     "diff": "Sojun, öğrencilerin ders alıp mezun olduğu bir “okul”. Komaki taslağında geçen ise bir “kapsamlı eğitim destek merkezi”; yeni bir okul kurma planı değil.",
+     "like": "Nüfusu yaklaşık 400.000 olan bir şehrin merkezindeki bir okul; nüfusu azalan bir bölgeye örnek değil."
     },
     "zh": {
      "h": "岐阜市：在关闭学校的校舍里，开办了面向有过不上学经历的学生的中学",
      "t": "对于2017年3月关闭的一所小学，市里与当地居民商量，并经过公开征求意见后，决定了它的用途。结合市里面临的不上学支援课题，于2021年4月开办了“草润中学”。全校定员约40人，市内任何地方的学生都可以就读。",
-     "diff": "草润中学是上课并能毕业的“学校”。小牧市草案里写的是“综合教育支援中心”，并不是建新学校的计划。"
+     "diff": "草润中学是上课并能毕业的“学校”。小牧市草案里写的是“综合教育支援中心”，并不是建新学校的计划。",
+     "like": "这所学校位于一座人口约40万的城市的中心地带，不是人口稀少地区的例子。"
     },
     "ko": {
      "h": "기후시: 폐교한 교사에 학교에 다니기 어려웠던 학생을 위한 중학교를 열었다",
      "t": "2017년 3월에 문을 닫은 초등학교의 쓰임새를 지역과 이야기하고 퍼블릭 코멘트(의견 모집)도 거쳐 정했습니다. 시의 과제였던 등교 거부 지원과 연결해 2021년 4월에 「소준 중학교」를 열었습니다. 정원은 전교 40명 정도이며, 시 안 어디에서든 다닐 수 있습니다.",
-     "diff": "소준 중학교는 수업을 받고 졸업하는 「학교」입니다. 고마키시의 안에 있는 것은 「종합교육지원센터」이며, 학교를 만드는 계획이 아닙니다."
+     "diff": "소준 중학교는 수업을 받고 졸업하는 「학교」입니다. 고마키시의 안에 있는 것은 「종합교육지원센터」이며, 학교를 만드는 계획이 아닙니다.",
+     "like": "인구 약 40만 명인 시의 중심부에 있던 학교로, 과소 지역의 사례가 아닙니다."
     },
     "ne": {
      "h": "गिफु नगर: बन्द भएको विद्यालयको भवनमा विद्यालय जान नसकेका विद्यार्थीका लागि निम्न माध्यमिक विद्यालय खोलियो",
@@ -1078,7 +1198,8 @@
     "vi": {
      "h": "Kasugai: ở khu dân cư nhiều dốc, một tổ chức phi lợi nhuận của cư dân chạy xe đưa đón",
      "t": "Ở khu Ishiodai, tuổi già và những con dốc khiến người ta lo về việc đi lại sau khi trả bằng lái. Các tình nguyện viên từ hội khu phố, câu lạc bộ người cao tuổi và các nhóm khác đã lập một tổ chức phi lợi nhuận, và từ tháng 10 năm 2022 đưa đón người dân giữa nhà với bệnh viện, cửa hàng, trạm xe buýt và những nơi khác. Từ tháng 2 năm 2023, có thêm hệ thống xe tự lái chạy qua 128 điểm dừng.",
-     "diff": "Xe và nhà để xe do thành phố chuẩn bị, còn hệ thống tự lái và đặt xe được trường đại học và doanh nghiệp hỗ trợ. Không phải chỉ riêng cư dân vận hành."
+     "diff": "Xe và nhà để xe do thành phố chuẩn bị, còn hệ thống tự lái và đặt xe được trường đại học và doanh nghiệp hỗ trợ. Không phải chỉ riêng cư dân vận hành.",
+     "like": "Kasugai là thành phố bên cạnh, có khoảng 310.000 dân. Ishiodai nằm trong một khu new town nhiều dốc, giống Tokadai."
     },
     "tl": {
      "h": "Kasugai: sa isang maburol na subdivision, ang nonprofit ng mga residente ay nagpapatakbo ng sundo-hatid na sasakyan",
@@ -1093,17 +1214,20 @@
     "tr": {
      "h": "Kasugai: eğimli bir sitede, sakinlerin kâr amacı gütmeyen derneği götürüp getiren araçlar çalıştırıyor",
      "t": "Ishiodai bölgesinde yaşlanma ve dik yokuşlar yüzünden, ehliyetini bıraktıktan sonra insanların nasıl ulaşım sağlayacağı kaygı konusuydu. Mahalle dernekleri, yaşlı kulüpleri ve başka grupların gönüllüleri kâr amacı gütmeyen bir kuruluş kurdu ve Ekim 2022’den beri evlerle klinikler, dükkânlar, otobüs durakları ve başka yerler arasında gidiş-dönüş taşıma yapıyor. Şubat 2023’te 128 durağı dolaşan sürücüsüz bir araç sistemi de eklendi.",
-     "diff": "Araç ve garajı belediye hazırlıyor; sürücüsüz sistemi ve rezervasyon sistemini bir üniversite ile şirketler destekliyor. Yalnızca sakinler yürütmüyor."
+     "diff": "Araç ve garajı belediye hazırlıyor; sürücüsüz sistemi ve rezervasyon sistemini bir üniversite ile şirketler destekliyor. Yalnızca sakinler yürütmüyor.",
+     "like": "Kasugai, nüfusu yaklaşık 310.000 olan komşu bir şehir. Ishiodai, Tokadai gibi eğimli bir new town’un içinde."
     },
     "zh": {
      "h": "春日井市：在坡道多的住宅区，居民的NPO开车接送",
      "t": "石尾台地区因老龄化和坡道多，人们担心放弃驾照之后怎么出行。町内会和老年人俱乐部等的志愿者成立了NPO法人，从2022年10月起，在住家与医院、商店、公交站等之间接送。2023年2月起，又增加了用自动驾驶车辆巡回128个停靠点的做法。",
-     "diff": "车辆和车库由市提供，自动驾驶和预约系统则由大学和企业支持，并不是只靠居民在运转。"
+     "diff": "车辆和车库由市提供，自动驾驶和预约系统则由大学和企业支持，并不是只靠居民在运转。",
+     "like": "这是相邻的一座人口约31万的城市。石尾台和桃花台一样，位于坡道很多的新城里。"
     },
     "ko": {
      "h": "가스가이시: 언덕이 많은 단지에서 주민 NPO가 태워다 주는 차를 운행하고 있다",
      "t": "고령화와 비탈길 때문에 운전면허를 반납한 뒤의 이동이 걱정되던 이시오다이 지구. 자치회와 노인 클럽 등의 뜻있는 사람들이 NPO 법인을 만들어, 2022년 10월부터 집과 병원·가게·버스 정류장 등 사이를 태워 주고 있습니다. 2023년 2월부터는 128곳의 정류장을 자율주행 차로 도는 방식도 더해졌습니다.",
-     "diff": "차와 차고는 시가 마련하고, 자율주행과 예약 시스템은 대학과 기업이 뒷받침합니다. 주민만으로 운영하는 것은 아닙니다."
+     "diff": "차와 차고는 시가 마련하고, 자율주행과 예약 시스템은 대학과 기업이 뒷받침합니다. 주민만으로 운영하는 것은 아닙니다.",
+     "like": "인구 약 31만 명인 이웃 시입니다. 이시오다이는 도카다이처럼 언덕이 많은 뉴타운 안에 있습니다."
     },
     "ne": {
      "h": "कासुगाइ नगर: उकालो–ओरालो धेरै भएको बस्तीमा बासिन्दाको NPO ले ल्याउने–पुर्‍याउने गाडी चलाउँछ",
@@ -1163,6 +1287,30 @@
      "t": "In fiscal 2020 Toyohashi started the “Wakaba Council.” Twenty people aged 15 to 25 (not junior high students) who live, study or work in the city share ideas, discuss them, shape them into projects and propose them to the city.",
      "diff": "It covers the whole city, and junior high students cannot join. As a model case, the draft Eastern Area Promotion Plan names a Sendai program for groups of people aged 18 to 39.",
      "like": "Toyohashi is a city of about 360,000 in the same prefecture."
+    },
+    "vi": {
+     "h": "Toyohashi: người trẻ từ độ tuổi học sinh THPT cùng nghĩ ra dự án và đề xuất với thành phố",
+     "t": "Năm tài khóa 2020, Toyohashi bắt đầu “Hội đồng Wakaba”. 20 người từ 15 đến 25 tuổi (không kể học sinh THCS), sống, đi học hoặc đi làm trong thành phố, cùng đưa ra ý tưởng, thảo luận, tổng hợp thành dự án rồi đề xuất với thành phố.",
+     "diff": "Đây là cơ chế của cả thành phố, và học sinh THCS không tham gia được. Dự thảo Kế hoạch Thúc đẩy Khu vực Đông nêu một chương trình của thành phố Sendai dành cho các nhóm người từ 18 đến 39 tuổi làm ví dụ đi trước.",
+     "like": "Toyohashi là thành phố khoảng 360.000 dân, cùng tỉnh Aichi."
+    },
+    "tr": {
+     "h": "Toyohashi: lise çağından itibaren gençler projeler düşünüp belediyeye öneriyor",
+     "t": "Toyohashi, 2020 mali yılında “Wakaba Meclisi”ni başlattı. Şehirde yaşayan, okuyan ya da çalışan, 15 ile 25 yaş arasındaki (ortaokul öğrencileri hariç) 20 kişi fikirlerini paylaşıyor, tartışıyor, bunları projelere dönüştürüp belediyeye öneriyor.",
+     "diff": "Bu, bütün şehri kapsayan bir düzen ve ortaokul öğrencileri katılamıyor. Doğu Bölgesi Teşvik Planı taslağı, örnek olarak Sendai’de 18 ile 39 yaş arasındaki kişilerin gruplarına yönelik bir programı gösteriyor.",
+     "like": "Aynı Aichi Prefektörlüğü’nde, nüfusu yaklaşık 360.000 olan bir şehir."
+    },
+    "zh": {
+     "h": "丰桥市：从高中生年龄起的年轻人，构思项目并向市里提案",
+     "t": "丰桥市于2020年度开始了“若叶议会”。居住在市内或在市内上学、工作的15岁至25岁的人（不含初中生）20名，一起提出想法、讨论，整理成项目后向市里提案。",
+     "diff": "这是全市范围的机制，初中生不能参加。东部振兴构想的草案把仙台市面向18岁至39岁人群所组成团体的制度，列为先行案例。",
+     "like": "这是同在爱知县的一座人口约36万的城市。"
+    },
+    "ko": {
+     "h": "도요하시시: 고등학생 나이부터의 젊은이가 사업을 생각해 시에 제안한다",
+     "t": "도요하시시는 2020년도에 「와카바 의회」를 시작했습니다. 시 안에 살거나 통학·통근하는 15세부터 25세 사람(중학생 제외) 20명이 아이디어를 내고 이야기를 나누어 사업으로 정리해 시에 제안합니다.",
+     "diff": "시 전체의 제도이며 중학생은 들어갈 수 없습니다. 동부 진흥 구상 안은 18세부터 39세까지의 단체가 대상인 센다이시의 제도를 선행 사례로 들고 있습니다.",
+     "like": "같은 아이치현의 인구 약 36만 명인 시입니다."
     }
    }
   },
@@ -1210,7 +1358,8 @@
     "vi": {
      "h": "Nagoya, Komaki và các nơi khác: dùng chung cơ sở chăm sóc trẻ bệnh của thành phố bên cạnh",
      "t": "Nagoya đã ký thỏa thuận với các thành phố, thị trấn gần đó, trong đó có Komaki và Kasugai, để các gia đình có thể dùng cơ sở chăm sóc trẻ bệnh và trẻ mới khỏi bệnh của nhau. Nagoya có 22 cơ sở như vậy.",
-     "diff": "Cách dùng và chi phí theo quy định của thành phố có cơ sở. Đôi khi phải đăng ký hoặc đi khám trước."
+     "diff": "Cách dùng và chi phí theo quy định của thành phố có cơ sở. Đôi khi phải đăng ký hoặc đi khám trước.",
+     "like": "Komaki cũng là một trong các thành phố đã ký thỏa thuận, nên đây là cơ chế liên quan trực tiếp đến các gia đình ở Komaki."
     },
     "tl": {
      "h": "Nagoya, Komaki at iba pa: magagamit ang pangangalaga sa maysakit na bata ng kalapit na lungsod",
@@ -1225,17 +1374,20 @@
     "tr": {
      "h": "Nagoya, Komaki ve diğerleri: komşu şehrin hasta çocuk bakım hizmetinden yararlanılabiliyor",
      "t": "Nagoya, Komaki ve Kasugai gibi yakındaki şehir ve kasabalarla anlaşma yaparak ailelerin birbirlerinin hasta ve iyileşmekte olan çocuk bakım tesislerinden yararlanmasını sağlıyor. Nagoya’da böyle 22 tesis var.",
-     "diff": "Kullanım şekli ve ücret, tesisin bulunduğu şehrin kurallarına bağlı. Önceden kayıt ya da doktor muayenesi gerekebilir."
+     "diff": "Kullanım şekli ve ücret, tesisin bulunduğu şehrin kurallarına bağlı. Önceden kayıt ya da doktor muayenesi gerekebilir.",
+     "like": "Komaki de anlaşmaya dahil şehirlerden biri olduğundan, bu düzen doğrudan Komaki’deki ailelerle ilgili."
     },
     "zh": {
      "h": "名古屋市与小牧市等：相邻城市的病儿保育可以互相使用",
      "t": "名古屋市与小牧市、春日井市等周边市町签订了协定，使各自照看病儿、病后儿的设施可以互相使用。名古屋市有22处这样的设施。",
-     "diff": "使用方法和费用依设施所在市的规定。有时需要事先登记或就诊。"
+     "diff": "使用方法和费用依设施所在市的规定。有时需要事先登记或就诊。",
+     "like": "小牧市也是签订协定的城市之一，所以这是与小牧家庭直接相关的机制。"
     },
     "ko": {
      "h": "나고야시와 고마키시 등: 이웃 시의 병아 보육을 서로 쓸 수 있다",
      "t": "나고야시는 고마키시와 가스가이시 등 가까운 시·정과 협정을 맺어, 아픈 아이와 병이 나은 직후의 아이를 맡는 시설을 서로 쓸 수 있게 하고 있습니다. 나고야시에는 22개의 시설이 있습니다.",
-     "diff": "이용 방법과 요금은 시설이 있는 시의 규칙에 따릅니다. 미리 등록하거나 진료를 받아야 할 때도 있습니다."
+     "diff": "이용 방법과 요금은 시설이 있는 시의 규칙에 따릅니다. 미리 등록하거나 진료를 받아야 할 때도 있습니다.",
+     "like": "고마키시도 협정을 맺고 있는 시 가운데 하나이므로, 고마키 가정에 그대로 관련되는 제도입니다."
     },
     "ne": {
      "h": "नागोया नगर र कोमाकी नगर आदि: छिमेकी नगरमा रहेको बिरामी बालबालिकाको हेरचाह एकअर्काले प्रयोग गर्न सकिन्छ",
@@ -1303,7 +1455,8 @@
     "vi": {
      "h": "Nagareyama: giảm gánh nặng đưa đón đến nhà trẻ, và số gia đình có con tăng lên",
      "t": "Thành phố Nagareyama thuộc tỉnh Chiba lập “trạm đưa đón nhà trẻ” để tận dụng các nhà trẻ hiện có, giúp giảm nhiều gánh nặng đưa đón của các bậc cha mẹ đi làm. Nhờ thêm việc đi vào trung tâm Tokyo thuận tiện, số gia đình có con tăng lên, và trong 6 năm liên tiếp kể từ 2017, thành phố có tốc độ tăng dân số cao nhất trong các thành phố cả nước.",
-     "diff": "Sự tăng trưởng của Nagareyama còn nhờ có tuyến đường sắt mới đi vào trung tâm Tokyo và việc phát triển dọc tuyến. Tokadai không còn ga nào từ khi tuyến Tokadai ngừng hoạt động."
+     "diff": "Sự tăng trưởng của Nagareyama còn nhờ có tuyến đường sắt mới đi vào trung tâm Tokyo và việc phát triển dọc tuyến. Tokadai không còn ga nào từ khi tuyến Tokadai ngừng hoạt động.",
+     "like": "Đây là thành phố khoảng 210.000 dân, có nhiều người đi làm ở một đô thị lớn. Giống Komaki, thành phố nằm gần một khu đô thị lớn."
     },
     "tl": {
      "h": "Nagareyama: gumaan ang hatid-sundo sa daycare, at dumami ang mga pamilyang may anak",
@@ -1318,17 +1471,20 @@
     "tr": {
      "h": "Nagareyama: kreşe götürüp getirme yükü hafifledi, çocuklu aileler arttı",
      "t": "Chiba Prefektörlüğü’ndeki Nagareyama, mevcut kreşleri değerlendirmek için “kreş servis istasyonları” kurdu ve çalışan ebeveynlerin götürüp getirme yükünü büyük ölçüde azalttı. Tokyo’nun merkezine ulaşımın kolay olması da katkıda bulundu; çocuklu aileler arttı ve 2017’den itibaren 6 yıl boyunca nüfus artış hızı Japonya’daki tüm şehirlerin en yükseği oldu.",
-     "diff": "Büyümesi, Tokyo’nun merkezine giden yeni bir demiryolundan ve hat boyundaki gelişmeden de kaynaklandı. Tokadai’de Tokadai Hattı kapandığından beri istasyon yok."
+     "diff": "Büyümesi, Tokyo’nun merkezine giden yeni bir demiryolundan ve hat boyundaki gelişmeden de kaynaklandı. Tokadai’de Tokadai Hattı kapandığından beri istasyon yok.",
+     "like": "Nüfusu yaklaşık 210.000 olan, birçok kişinin büyük bir şehre gidip geldiği bir şehir. Komaki gibi büyük bir kentsel alanın yakınında."
     },
     "zh": {
      "h": "流山市：减轻托儿接送的负担，育儿家庭增加了",
      "t": "千叶县的流山市为了利用现有的托儿所，建设了“接送保育站”，大大减轻了上班父母接送孩子的负担。加上前往市中心方便，育儿家庭增加，从2017年起连续6年，人口增长率位居全国各市第一。",
-     "diff": "流山市的增长，也得益于通往市中心的新铁路开通和沿线开发。桃花台自桃花台线停运以来就没有车站。"
+     "diff": "流山市的增长，也得益于通往市中心的新铁路开通和沿线开发。桃花台自桃花台线停运以来就没有车站。",
+     "like": "这是一座人口约21万、很多人去大城市上班的城市。和小牧市一样，靠近一个大都市。"
     },
     "ko": {
      "h": "나가레야마시: 보육 등하원의 부담을 줄이고 육아 세대가 늘었다",
      "t": "지바현 나가레야마시는 지금 있는 어린이집을 살리기 위해 「송영 보육 스테이션」을 갖추어, 일하는 부모의 등하원 부담을 크게 줄였습니다. 도심으로 가기 쉽다는 점도 있어 육아 세대가 늘었고, 2017년부터 6년 연속으로 인구 증가율이 전국 시 가운데 1위였습니다.",
-     "diff": "나가레야마시가 늘어난 것은 도심으로 갈 수 있는 새 철도가 개통하고 노선을 따라 개발이 이루어진 덕분이기도 합니다. 도카다이에는 도카다이선이 폐선된 뒤로 역이 없습니다."
+     "diff": "나가레야마시가 늘어난 것은 도심으로 갈 수 있는 새 철도가 개통하고 노선을 따라 개발이 이루어진 덕분이기도 합니다. 도카다이에는 도카다이선이 폐선된 뒤로 역이 없습니다.",
+     "like": "인구 약 21만 명으로, 큰 도시로 통근하는 사람이 많은 시입니다. 고마키시와 마찬가지로 도시 가까이에 있습니다."
     },
     "ne": {
      "h": "नागारेयामा नगर: बाल हेरचाहमा ल्याउने–पुर्‍याउने भार हल्का भयो, र बालबच्चा भएका परिवार बढे",
@@ -1397,7 +1553,8 @@
     "vi": {
      "h": "Kasugai: những người tham gia tự sửa một căn hộ trong khu chung cư",
      "t": "Ở Kozoji New Town, những người tham gia đã dành 2 tháng tự làm (DIY) để căn hộ cho thuê của UR trở nên dễ ở hơn, rồi mở cửa cho công chúng như một căn hộ mẫu. Thành phố cũng lập một hội đồng để thúc đẩy việc lưu thông nhà trống và đất trống.",
-     "diff": "Ví dụ ở Kozoji là căn hộ cho thuê của UR. Nhà ở do tỉnh quản lý có nhiều căn bỏ trống ở khu vực phía đông thuộc tỉnh Aichi, nên muốn làm điều tương tự thì cần xác nhận ý kiến của tỉnh."
+     "diff": "Ví dụ ở Kozoji là căn hộ cho thuê của UR. Nhà ở do tỉnh quản lý có nhiều căn bỏ trống ở khu vực phía đông thuộc tỉnh Aichi, nên muốn làm điều tương tự thì cần xác nhận ý kiến của tỉnh.",
+     "like": "Câu chuyện diễn ra ở một khu new town lớn giống Tokadai, thuộc thành phố bên cạnh có khoảng 310.000 dân."
     },
     "tl": {
      "h": "Kasugai: inayos mismo ng mga kalahok ang isang kuwarto sa apartment complex",
@@ -1412,17 +1569,20 @@
     "tr": {
      "h": "Kasugai: katılımcılar bir site dairesini kendi elleriyle yeniledi",
      "t": "Kozoji New Town’da katılımcılar, UR’ye ait kiralık bir daireyi DIY (kendin yap) yöntemiyle 2 ayda daha yaşanır hâle getirdi ve örnek daire olarak halka açtı. Boş ev ve arsaların dolaşımını artırmak için bir konsey de kuruldu.",
-     "diff": "Kozoji örneği UR’nin kiralık bir dairesi. Doğu bölgesinde çok sayıda boş dairesi olan il konutları Aichi Prefektörlüğü’ne ait; bu yüzden aynı şeyi yapmak prefektörlüğün tutumunu öğrenmeyi gerektirir."
+     "diff": "Kozoji örneği UR’nin kiralık bir dairesi. Doğu bölgesinde çok sayıda boş dairesi olan il konutları Aichi Prefektörlüğü’ne ait; bu yüzden aynı şeyi yapmak prefektörlüğün tutumunu öğrenmeyi gerektirir.",
+     "like": "Bu, nüfusu yaklaşık 310.000 olan komşu şehirdeki, Tokadai’ye benzeyen büyük bir new town’da yaşandı."
     },
     "zh": {
      "h": "春日井市：参加的人自己动手改造了团地的一个房间",
      "t": "在高藏寺新城，参加者花2个月，用DIY（自己动手改造）把UR租赁住宅的一个房间改造得更宜居，并作为样板间对外开放。市里还成立了促进空房和空地流通的协议会。",
-     "diff": "高藏寺的例子是UR租赁住宅。东部空置多的县营住宅属于爱知县，所以要做同样的事，需要先确认县里的想法。"
+     "diff": "高藏寺的例子是UR租赁住宅。东部空置多的县营住宅属于爱知县，所以要做同样的事，需要先确认县里的想法。",
+     "like": "这件事发生在相邻的、人口约31万的城市里一个和桃花台相似的大型新城。"
     },
     "ko": {
      "h": "가스가이시: 단지의 방을 참가한 사람들이 직접 고쳤다",
      "t": "고조지 뉴타운에서 UR 임대주택의 한 방을, 참가자들이 2개월에 걸쳐 DIY(직접 고치기)로 살기 좋게 만들어 모델 룸으로 공개했습니다. 빈집과 빈 땅의 유통을 늘리는 협의회도 만들었습니다.",
-     "diff": "고조지의 사례는 UR 임대주택입니다. 동부에서 빈 곳이 많은 현영주택은 아이치현의 것이므로, 같은 일을 하려면 현의 생각을 확인해야 합니다."
+     "diff": "고조지의 사례는 UR 임대주택입니다. 동부에서 빈 곳이 많은 현영주택은 아이치현의 것이므로, 같은 일을 하려면 현의 생각을 확인해야 합니다.",
+     "like": "인구 약 31만 명인 이웃 시에 있는, 도카다이와 비슷한 큰 뉴타운에서 있었던 일입니다."
     },
     "ne": {
      "h": "कासुगाइ नगर: बस्तीको एउटा कोठा सहभागीहरूले आफैँ मर्मत गरे",
@@ -1480,6 +1640,30 @@
      "t": "In the Sakashita Junior High district, a forum was scheduled once a month from June to December 2026. It discusses the location of the school, combined elementary and junior high education and school buses, as well as whether a merger is needed at all, and its materials and minutes are posted on the city’s website.",
      "diff": "Sakashita’s talks come before any merger plan is made. Shinooka already has its Phase 1 plan, so what can still be discussed is mainly Phase 2.",
      "like": "Kasugai, a neighboring city of about 310,000, is now discussing school mergers to match the number of children, just as Komaki is."
+    },
+    "vi": {
+     "h": "Kasugai: buổi trao đổi hằng tháng, bàn cả việc có cần sáp nhập hay không",
+     "t": "Ở khu vực trường THCS Sakashita, từ tháng 6 đến tháng 12 năm 2026, một buổi trao đổi dự kiến được tổ chức mỗi tháng một lần. Buổi trao đổi bàn về vị trí của trường, giáo dục liên thông tiểu học – THCS, xe buýt đưa đón học sinh, kể cả việc có cần sáp nhập hay không; tài liệu và biên bản họp được đăng trên trang web của thành phố.",
+     "diff": "Sakashita đang ở giai đoạn trao đổi trước khi lập kế hoạch sáp nhập. Ở khu vực Shinooka đã có kế hoạch giai đoạn 1, nên những gì còn có thể bàn từ nay chủ yếu là giai đoạn 2.",
+     "like": "Đây là thành phố bên cạnh có khoảng 310.000 dân, hiện cũng đang bàn việc sáp nhập trường cho phù hợp với số trẻ em, giống Komaki."
+    },
+    "tr": {
+     "h": "Kasugai: birleştirmenin gerekip gerekmediği dahil, her ay konuşulan bir toplantı",
+     "t": "Sakashita Ortaokulu bölgesinde, Haziran’dan Aralık 2026’ya kadar ayda bir toplantı yapılması planlandı. Toplantıda, birleştirmenin gerekip gerekmediği de dahil, okulun yeri, birleşik ilkokul–ortaokul eğitimi ve okul servisleri gibi konular konuşuluyor; belgeler ve tutanaklar belediyenin web sitesinde yayımlanıyor.",
+     "diff": "Sakashita’daki görüşmeler, herhangi bir birleştirme planı yapılmadan önceki görüşmeler. Shinooka’da 1. aşama planı zaten var; bu yüzden bundan sonra konuşulabilecek şey ağırlıklı olarak 2. aşama.",
+     "like": "Nüfusu yaklaşık 310.000 olan komşu bir şehir; şu anda Komaki gibi çocuk sayısına göre okul birleştirmelerini konuşuyor."
+    },
+    "zh": {
+     "h": "春日井市：包括有没有必要合并在内，每月商谈的会议",
+     "t": "在坂下中学学区，2026年6月至12月，计划每月举办1次恳谈会。会上讨论包括有没有必要合并在内的学校位置、小初一贯制、校车等问题，资料和会议记录公布在市的网站上。",
+     "diff": "坂下中学学区的商谈，是在制定合并计划之前的商谈。篠冈地区已经有第1期的计划，所以今后还能商谈的主要是第2期的事。",
+     "like": "这是相邻的一座人口约31万的城市，现在和小牧市一样，正根据孩子的人数商谈学校合并。"
+    },
+    "ko": {
+     "h": "가스가이시: 통합이 필요한지도 포함해, 매달 이야기하는 모임",
+     "t": "사카시타 중학교구에서는 2026년 6월부터 12월까지 월 1회 예정으로 간담회를 열고 있습니다. 통합이 필요한지도 포함해 학교의 위치, 초중 일관, 통학 버스 등을 이야기하고, 자료와 회의록을 시 홈페이지에 공개하고 있습니다.",
+     "diff": "사카시타 중학교구는 통합 계획을 만들기 전의 논의입니다. 시노오카 지구에는 제1기 계획이 이미 있으므로, 앞으로 이야기할 수 있는 것은 주로 제2기에 관한 일입니다.",
+     "like": "인구 약 31만 명인 이웃 시로, 지금 고마키시와 마찬가지로 아이 수에 맞춘 학교 통합을 논의하고 있습니다."
     }
    }
   },
@@ -1526,6 +1710,30 @@
      "t": "In June 2026 the city compiled a report looking back on its elementary school mergers. In a survey of children half a year after the mergers, 81.6% said they had made new friends. No clear difference was seen in academic or physical ability. The report also includes concerns about safety on the way to school.",
      "diff": "Osaka’s report covers elementary schools only. Phase 1 in Komaki also combines junior high schools.",
      "like": "This is a large city, not a depopulated area. The reason is the same as in Komaki: fewer children and smaller schools."
+    },
+    "vi": {
+     "h": "Osaka: kiểm tra tác động và vấn đề của việc sáp nhập bằng số liệu rồi công bố",
+     "t": "Tháng 6 năm 2026, thành phố tổng hợp báo cáo nhìn lại việc sáp nhập trường tiểu học. Trong khảo sát trẻ em nửa năm sau khi sáp nhập, 81,6% trả lời “có bạn mới”. Về học lực và thể lực không thấy khác biệt rõ rệt. Báo cáo cũng nêu cả những ý kiến lo ngại về an toàn trên đường đến trường.",
+     "diff": "Osaka chỉ điều tra việc sáp nhập trường tiểu học. Giai đoạn 1 của Komaki còn gộp cả trường THCS.",
+     "like": "Đây là ví dụ ở một đô thị lớn, không phải vùng thưa dân. Lý do giống Komaki: số trẻ giảm nên trường trở nên nhỏ."
+    },
+    "tr": {
+     "h": "Osaka: birleştirmenin etkileri ve sorunları rakamlarla doğrulanıp yayımlandı",
+     "t": "Belediye, Haziran 2026’da ilkokul birleştirmelerine geri dönüp bakan bir rapor hazırladı. Birleştirmeden yarım yıl sonra çocuklarla yapılan ankette %81,6’sı “yeni arkadaşlar edindim” dedi. Akademik başarıda ve fiziksel gelişimde belirgin bir fark görülmedi. Raporda okul yolunun güvenliğine ilişkin kaygılar da yer alıyor.",
+     "diff": "Osaka’nın incelediği yalnızca ilkokul birleştirmeleri. Komaki’nin 1. aşaması ortaokulları da birleştiriyor.",
+     "like": "Bu, nüfusu azalan bir bölge değil, büyük bir şehir örneği. Nedeni Komaki’dekiyle aynı: çocuklar azaldı ve okullar küçüldü."
+    },
+    "zh": {
+     "h": "大阪市：用数字确认合并的效果和问题并公布",
+     "t": "2026年6月，市汇总了回顾小学合并的报告。合并半年后对孩子做的问卷中，“交到了新朋友”占81.6%。学习成绩和体力方面没有看到明显的差别。关于上学路的安全，报告里也写进了担心的意见。",
+     "diff": "大阪市调查的是小学合并。小牧市的第1期还会合并中学。",
+     "like": "这是大城市的例子，不是人口稀少地区。孩子减少、学校变小的原因，和小牧市相同。"
+    },
+    "ko": {
+     "h": "오사카시: 통합의 효과와 과제를 숫자로 확인해 공표했다",
+     "t": "초등학교 통합을 돌아보는 보고서를 2026년 6월에 정리했습니다. 통합 반년 뒤의 어린이 설문에서는 「새 친구가 생겼다」가 81.6%였습니다. 학력과 체력에는 뚜렷한 차이가 보이지 않았습니다. 통학로의 안전에 대해서는 걱정하는 의견도 싣고 있습니다.",
+     "diff": "오사카시가 조사한 것은 초등학교 통합입니다. 고마키시의 제1기는 중학교도 합칩니다.",
+     "like": "과소 지역이 아니라 큰 도시의 사례입니다. 아이가 줄어 학교가 작아졌다는 이유는 고마키시와 같습니다."
     }
    }
   },
@@ -1561,6 +1769,30 @@
      "t": "Kakegawa in Shizuoka Prefecture says junior high school clubs will end in summer 2026 and “Kakegawa Community Clubs” will begin. About 40 clubs replacing them are run by the city’s sports association and cultural foundation, and there are more than 60 others set up by residents’ groups and others. The city also surveyed elementary and junior high students beforehand.",
      "diff": "Kakegawa set the end date first. The Komaki draft says it will prepare community clubs and instructors, but gives no date for ending school clubs.",
      "like": "Kakegawa has about 110,000 people, close in size to Komaki (about 150,000)."
+    },
+    "vi": {
+     "h": "Kakegawa: định ngày kết thúc câu lạc bộ ở trường, chuyển sang câu lạc bộ địa phương",
+     "t": "Thành phố Kakegawa, tỉnh Shizuoka, cho biết sẽ kết thúc hoạt động câu lạc bộ ở trường THCS vào mùa hè năm 2026 và bắt đầu “Câu lạc bộ cộng đồng Kakegawa”. Khoảng 40 câu lạc bộ tiếp nhận do hiệp hội thể thao và quỹ văn hóa của thành phố điều hành, ngoài ra còn hơn 60 câu lạc bộ do các nhóm cư dân và các bên khác lập ra. Trước đó, thành phố cũng đã khảo sát học sinh tiểu học và THCS.",
+     "diff": "Kakegawa định ngày kết thúc trước. Dự thảo của Komaki nói sẽ chuẩn bị nơi tiếp nhận và bảo đảm người hướng dẫn, nhưng không ghi thời điểm kết thúc câu lạc bộ ở trường.",
+     "like": "Kakegawa có khoảng 110.000 dân. Komaki có khoảng 150.000 dân nên quy mô gần nhau."
+    },
+    "tr": {
+     "h": "Kakegawa: okul kulüplerinin bitiş zamanını belirleyip yerel kulüplere geçti",
+     "t": "Shizuoka Prefektörlüğü’ndeki Kakegawa, ortaokul kulüp etkinliklerinin 2026 yazında biteceğini ve “Kakegawa Toplum Kulüpleri”nin başlayacağını söylüyor. Bunların yerini alacak yaklaşık 40 kulüp, şehrin spor birliği ve kültür vakfı tarafından yürütülüyor; ayrıca sakinlerin grupları ve diğerleri tarafından kurulan 60’tan fazla kulüp var. Şehir bundan önce ilkokul ve ortaokul öğrencilerine anket de uyguladı.",
+     "diff": "Kakegawa önce bitiş zamanını belirledi. Komaki taslağı yerel kulüplerin ve eğitmenlerin hazırlanacağını söylüyor ama okul kulüplerinin ne zaman biteceğini yazmıyor.",
+     "like": "Kakegawa’nın nüfusu yaklaşık 110.000; Komaki’ye (yaklaşık 150.000) yakın büyüklükte."
+    },
+    "zh": {
+     "h": "挂川市：定下结束社团活动的时间，转为社区俱乐部",
+     "t": "静冈县的挂川市表示，将在2026年夏天结束初中的社团活动，开始“挂川社区俱乐部”。承接社团的约40个俱乐部由市体育协会和文化财团运营，另有居民团体等创办的60多个俱乐部。事前还对小学生和初中生做了问卷。",
+     "diff": "挂川市先定下了结束的时间。小牧市的草案说要推进建立承接机制和确保指导者，没有写结束社团活动的时间。",
+     "like": "这是一座人口约11万的城市。小牧市约15万人，规模相近。"
+    },
+    "ko": {
+     "h": "가케가와시: 부활동을 마치는 시기를 정해 지역 클럽으로 바꾼다",
+     "t": "시즈오카현의 가케가와시는 2026년 여름에 중학교 부활동을 마치고 「가케가와 지역 클럽」을 시작한다고 합니다. 부활동을 이어받는 약 40개 클럽은 시의 스포츠 협회와 문화재단이 운영하고, 주민 단체 등이 만든 60개 넘는 클럽도 있습니다. 앞서 초등학생과 중학생에게 설문도 했습니다.",
+     "diff": "가케가와시는 마치는 시기를 먼저 정했습니다. 고마키시의 안은 수용 체계 만들기와 지도자 확보를 추진한다고 하며, 부활동을 마치는 시기는 쓰여 있지 않습니다.",
+     "like": "인구 약 11만 명인 시입니다. 고마키시는 약 15만 명으로 비슷한 크기입니다."
     }
    }
   },
@@ -1600,6 +1832,30 @@
      "t": "In fiscal 2018 Toyohashi set up a class called “Mirai” in a junior high school that is easy to reach, to support students who had just come to Japan. Bilingual counselors were always present at schools with many foreign students, and more than 100 parents and children came to a meeting about going on to high school.",
      "diff": "This is from a report for fiscal 2018. The Komaki draft says placing beginner Japanese classes and language counseling in the comprehensive education support center will be studied.",
      "like": "Toyohashi is a city of about 360,000 in the same prefecture. Like Komaki, it supports children learning Japanese in its city schools."
+    },
+    "vi": {
+     "h": "Toyohashi: lập nơi để học sinh THCS mới đến Nhật học tiếng Nhật trước",
+     "t": "Năm tài khóa 2018, Toyohashi lập lớp “Mirai” trong một trường THCS có giao thông thuận tiện để hỗ trợ học sinh mới đến Nhật. Các tư vấn viên biết ngoại ngữ luôn có mặt ở những trường có nhiều học sinh nước ngoài, và hơn 100 phụ huynh cùng con đã đến buổi gặp bàn về việc học lên.",
+     "diff": "Đây là nội dung báo cáo năm tài khóa 2018. Dự thảo của Komaki nói sẽ xem xét đặt lớp tiếng Nhật sơ cấp và tư vấn ngôn ngữ ở “trung tâm hỗ trợ giáo dục tổng hợp”.",
+     "like": "Toyohashi là thành phố khoảng 360.000 dân, cùng tỉnh Aichi. Giống Komaki, thành phố hỗ trợ trẻ đang học tiếng Nhật ngay trong các trường của thành phố."
+    },
+    "tr": {
+     "h": "Toyohashi: Japonya’ya yeni gelen ortaokul öğrencileri için önce Japonca öğrenecekleri bir yer kuruldu",
+     "t": "Toyohashi, 2018 mali yılında ulaşımı kolay bir ortaokulun içine “Mirai” adlı bir sınıf açarak Japonya’ya yeni gelmiş öğrencileri destekledi. Yabancı dil bilen danışmanlar, yabancı öğrencilerin çok olduğu okullarda her zaman bulundu; liseye geçişi konuşan toplantıya 100’den fazla ebeveyn ve çocuk katıldı.",
+     "diff": "Bu, 2018 mali yılına ait bir raporun içeriği. Komaki taslağı, başlangıç düzeyi Japonca sınıflarını ve dil danışmanlığını “kapsamlı eğitim destek merkezi”ne yerleştirmenin inceleneceğini söylüyor.",
+     "like": "Toyohashi, aynı Aichi Prefektörlüğü’nde nüfusu yaklaşık 360.000 olan bir şehir. Japonca öğrenen çocukları kendi okullarında desteklemesi, Komaki ile aynı."
+    },
+    "zh": {
+     "h": "丰桥市：为刚来日本的初中生建起先学日语的地方",
+     "t": "丰桥市在2018年度，于一所交通方便的中学里开设了名为“未来”的教室，支持刚来日本不久的学生。会外语的咨询员常驻在外国学生多的学校，关于升学的座谈会有100多对家长和孩子参加。",
+     "diff": "这是2018年度报告的内容。小牧市的草案说，将研究把日语初级班和语言咨询设在“综合教育支援中心”。",
+     "like": "这是同在爱知县的一座人口约36万的城市。用市立学校支持学习日语的孩子，这一点和小牧市相同。"
+    },
+    "ko": {
+     "h": "도요하시시: 막 일본에 온 중학생이 먼저 일본어를 배우는 곳을 만들었다",
+     "t": "도요하시시는 2018년도에 교통이 편리한 중학교 안에 「미라이」라는 교실을 두어, 일본에 온 지 얼마 안 된 학생을 지원했습니다. 외국어를 할 수 있는 상담원이 외국인이 많은 학교에 늘 있도록 했고, 진학을 생각하는 모임에는 100명이 넘는 부모와 자녀가 참가했습니다.",
+     "diff": "2018년도 보고서의 내용입니다. 고마키시의 안은 일본어 초기 교실과 어학 상담을 「종합교육지원센터」에 두는 것을 검토한다고 합니다.",
+     "like": "같은 아이치현의 인구 약 36만 명인 시입니다. 일본어를 배우는 아이를 시의 학교에서 지원하고 있다는 점은 고마키시와 같습니다."
     }
    }
   },
@@ -1638,6 +1894,30 @@
      "t": "In fiscal 2026 Kitakyushu pays up to 500,000 yen to young households and families with children who move in from outside the city and buy a home: 150,000 yen per household member. Only homes inside the “central areas” set by the city qualify.",
      "diff": "The areas Kitakyushu chose are near the city center. This is not an example of limiting support to a housing estate or district that is losing people.",
      "like": "This is a city of about 910,000, not a scheme for moving to a depopulated area. The aim, attracting families with children, is the same as in the Komaki draft."
+    },
+    "vi": {
+     "h": "Kitakyushu: chỉ hỗ trợ các hộ trẻ mua nhà trong khu vực đã định",
+     "t": "Năm tài khóa 2026, Kitakyushu hỗ trợ tối đa 500.000 yên cho các hộ trẻ và hộ có con từ bên ngoài thành phố chuyển đến mua nhà: 150.000 yên cho mỗi thành viên trong hộ. Chỉ nhà nằm trong “khu vực trung tâm phố” do thành phố định mới đủ điều kiện.",
+     "diff": "Khu vực Kitakyushu chọn là khu gần trung tâm thành phố. Đây không phải ví dụ giới hạn hỗ trợ ở một khu nhà ở hay khu vực đang mất dân.",
+     "like": "Đây là ví dụ ở một thành phố khoảng 910.000 dân, không phải hỗ trợ chuyển đến vùng thưa dân. Mục đích thu hút các gia đình có con thì giống dự thảo của Komaki."
+    },
+    "tr": {
+     "h": "Kitakyushu: ev alan genç hanelere desteği belirlenen bölgelerle sınırladı",
+     "t": "Kitakyushu, 2026 mali yılında şehir dışından taşınıp ev satın alan genç hanelere ve çocuklu ailelere en fazla 500.000 yen destek veriyor: hanedeki kişi başına 150.000 yen. Yalnızca şehrin belirlediği “şehir içi bölgeler”deki konutlar destekten yararlanabiliyor.",
+     "diff": "Kitakyushu’nun sınırladığı bölgeler şehir merkezine yakın. Nüfus kaybeden bir site ya da mahalleyle sınırlama örneği değil.",
+     "like": "Bu, nüfusu yaklaşık 910.000 olan bir şehir örneği; nüfusu azalan bir bölgeye taşınma desteği değil. Çocuklu aileleri çekme amacı, Komaki taslağıyla aynı."
+    },
+    "zh": {
+     "h": "北九州市：把购房补贴给年轻家庭的范围限定在划定的区域",
+     "t": "北九州市在2026年度，对从市外迁入并购房的年轻家庭和育儿家庭，最高补助50万日元，每位家庭成员15万日元。只有位于市划定的“市街区域”的住宅才符合条件。",
+     "diff": "北九州市限定的是靠近市中心的区域，不是把补助限定在人口减少的住宅区或地区的例子。",
+     "like": "这是人口约91万的城市的例子，不是迁往人口稀少地区的补贴。希望育儿家庭迁入这个目的，和小牧市的草案相同。"
+    },
+    "ko": {
+     "h": "기타큐슈시: 집을 사는 젊은 세대에 대한 보조를 정한 구역으로 좁힌다",
+     "t": "기타큐슈시는 2026년도에 시 밖에서 옮겨 와 집을 사는 젊은 세대와 육아 세대에게 최대 50만 엔을 보조하고 있습니다. 세대 인원 1명당 15만 엔입니다. 대상이 되는 것은 시가 정한 「시가지 구역」에 있는 주택뿐입니다.",
+     "diff": "기타큐슈시가 좁힌 곳은 도시 중심에 가까운 구역입니다. 인구가 줄고 있는 단지나 지구로 좁힌 사례는 아닙니다.",
+     "like": "인구 약 91만 명인 도시의 사례로, 과소 지역으로의 이주 보조가 아닙니다. 육아 세대가 옮겨 오기를 바란다는 목적은 고마키시의 안과 같습니다."
     }
    }
   },
@@ -1682,6 +1962,30 @@
      "t": "In 2012 Kochi added 10 seats to its disaster management council. There had been no women on it, and 3 joined. Women who had taken the city’s disaster courses and the city also shared ideas, which were used in its manual for delivering supplies.",
      "diff": "Kochi changed the rules (an ordinance) to add seats. The Komaki draft says women’s participation will be expanded but does not mention the number of seats.",
      "like": "Kochi is a city of about 310,000. Komaki has a disaster management council under the same law."
+    },
+    "vi": {
+     "h": "Kochi: tăng ghế trong hội đồng quyết định về phòng chống thiên tai, và có phụ nữ tham gia",
+     "t": "Năm 2012, Kochi tăng thêm 10 ghế ủy viên cho hội đồng phòng chống thiên tai. Trước đó chưa có ủy viên nữ, và đã có 3 người tham gia. Những phụ nữ từng học khóa phòng chống thiên tai và thành phố cùng đưa ra ý kiến, và các ý kiến này được dùng cả trong sổ tay quy trình chuyển vật tư đến nơi lánh nạn và các nơi khác.",
+     "diff": "Kochi đã thay đổi quy định của hội đồng (điều lệ) để tăng số ghế. Dự thảo của Komaki nói sẽ mở rộng sự tham gia của phụ nữ nhưng không đề cập đến số ghế.",
+     "like": "Kochi là thành phố khoảng 310.000 dân. Komaki cũng có hội đồng phòng chống thiên tai được lập theo cùng một đạo luật."
+    },
+    "tr": {
+     "h": "Kochi: afet konseyindeki koltukları artırdı ve kadınlar katıldı",
+     "t": "Kochi, 2012’de afet yönetimi konseyinin üye kontenjanını 10 artırdı. O zamana kadar konseyde hiç kadın yoktu; 3 kadın katıldı. Şehrin afet kurslarını almış kadınlar ve belediye fikir paylaştı; bunlar, tahliye merkezlerine vb. malzeme ulaştırma el kitabında da kullanıldı.",
+     "diff": "Kochi, konseyin kurallarını (yönetmeliğini) değiştirerek koltuk sayısını artırdı. Komaki taslağı kadınların katılımının genişletileceğini söylüyor ama koltuk sayısından söz etmiyor.",
+     "like": "Kochi, nüfusu yaklaşık 310.000 olan bir şehir. Komaki’de de aynı kanuna dayanan bir afet yönetimi konseyi var."
+    },
+    "zh": {
+     "h": "高知市：增加防灾会议的席位，女性加入了",
+     "t": "高知市在2012年把防灾会议的委员定员增加了10名。此前委员中没有女性，增加后有3名女性加入。上过市防灾讲座的女性和市里互相提出意见，并用在了向避难所等地运送物资的步骤手册中。",
+     "diff": "高知市修改了会议的规定（条例），直接增加了席位。小牧市的草案提出要扩大女性的参与，但没有提到席位的数量。",
+     "like": "这是一座人口约31万的城市。小牧市也依据同一部法律设有防灾会议。"
+    },
+    "ko": {
+     "h": "고치시: 방재를 정하는 회의의 자리를 늘려 여성이 참여했다",
+     "t": "고치시는 2012년 방재회의 위원 정원을 10명 늘렸습니다. 그때까지 여성 위원은 없었지만 3명이 참여했습니다. 방재 강좌에서 배운 여성들과 시가 의견을 나누고, 피난소 등에 물자를 전달하는 절차서에도 반영했습니다.",
+     "diff": "고치시는 회의의 규정(조례)을 바꾸어 자리 자체를 늘렸습니다. 고마키시의 안은 여성의 참여를 넓힌다고 하지만 자리의 수에는 언급하지 않습니다.",
+     "like": "인구 약 31만 명인 시입니다. 방재회의는 고마키시에도 같은 법률에 따라 두어져 있습니다."
     }
    }
   },
@@ -1723,6 +2027,30 @@
      "t": "In 2 neighborhood associations in the new town of Oginosato, 10 and 8 of the 14 officers are women. Presidents often change every year, and the previous year’s officers help as volunteers. On the other hand, some people are said to quit the association when their turn as group leader comes.",
      "diff": "These are interviews in a report from March 2017, not current figures. Even with many women officers, the heads of the district federations were said to be mostly men.",
      "like": "Oginosato is a new town in a city of about 340,000, not a depopulated area. It is a district with 2 elementary schools, as the eastern area will be after the reorganization."
+    },
+    "vi": {
+     "h": "Oginosato ở Otsu: một khu new town có hơn một nửa cán bộ là phụ nữ",
+     "t": "Ở 2 hội tự quản trong khu new town Oginosato, phụ nữ chiếm 10 và 8 trong số 14 cán bộ. Hội trưởng thường đổi hằng năm, và các cán bộ năm trước giúp sức với tư cách tình nguyện viên. Mặt khác, nghe nói cũng có người rời hội tự quản khi đến lượt làm tổ trưởng.",
+     "diff": "Đây là các cuộc phỏng vấn trong báo cáo tháng 3 năm 2017, không phải số liệu hiện nay. Báo cáo cho biết dù có nhiều nữ cán bộ, chủ tịch các liên hiệp theo khu vực trường học chủ yếu vẫn là nam.",
+     "like": "Đây là khu new town trong một thành phố khoảng 340.000 dân, không phải vùng thưa dân. Đây là khu vực có 2 trường tiểu học, giống khu vực phía đông sau khi tái cơ cấu."
+    },
+    "tr": {
+     "h": "Otsu’daki Oginosato: yöneticilerin yarısından fazlasının kadın olduğu bir new town",
+     "t": "Oginosato new town’undaki 2 mahalle derneğinde 14 yöneticiden 10’u ve 8’i kadın. Başkan çoğunlukla her yıl değişiyor ve bir önceki yılın yöneticileri gönüllü olarak yardım ediyor. Öte yandan, grup sorumlusu olma sırası gelince dernekten ayrılanlar da olduğu söyleniyor.",
+     "diff": "Bunlar, Mart 2017 tarihli bir rapordaki görüşmeler; güncel rakamlar değil. Çok sayıda kadın yönetici olsa da okul bölgelerindeki birlik başkanlarının çoğunlukla erkek olduğu belirtiliyor.",
+     "like": "Nüfusu yaklaşık 340.000 olan bir şehirdeki new town; nüfusu azalan bir bölge değil. Yeniden yapılandırmadan sonra doğu bölgesinin olacağı gibi, 2 ilkokullu bir bölge."
+    },
+    "zh": {
+     "h": "大津市的仰木之里：新城里，一半以上的干部是女性",
+     "t": "新城仰木之里的2个自治会，14名干部中女性分别有10人和8人。会长大多每年更换，前一年的干部也会作为志愿者来帮忙。另一方面，据说也有人在轮到当组长时退出自治会。",
+     "diff": "这是2017年3月报告中记载的访谈，不是现在的数字。报告说，即使干部中女性很多，学区联合会的会长也主要是男性。",
+     "like": "这是人口约34万的城市里的新城，不是人口稀少地区。它是有2所小学的地区，这一点和重组后的东部相同。"
+    },
+    "ko": {
+     "h": "오쓰시의 오기노사토: 뉴타운에서 임원의 절반 이상이 여성",
+     "t": "뉴타운 오기노사토에 있는 2개 자치회에서는 임원 14명 가운데 여성이 10명과 8명입니다. 회장은 해마다 바뀌는 경우가 많고, 전년도 임원이 자원봉사자로서 돕는 방법도 쓰고 있습니다. 한편으로, 반장 차례가 돌아오는 것을 계기로 자치회를 그만두는 사람도 있다고 합니다.",
+     "diff": "2017년 3월 보고서에 실린 청취 조사이며 지금의 숫자가 아닙니다. 임원에 여성이 많아도 학구의 연합회장은 남성이 중심이었다고 합니다.",
+     "like": "인구 약 34만 명인 시에 있는 뉴타운으로, 과소 지역이 아닙니다. 초등학교 2개교의 지구라는 점은 재편 뒤의 동부와 같습니다."
     }
    }
   },
@@ -1761,6 +2089,30 @@
      "t": "In Rakusai New Town, an elementary school PTA set up a committee in fiscal 2016 and talks began. The PTAs of 3 schools and the local areas agreed and asked for a merger in July 2019, and a combined elementary and junior high school opened in April 2025. The council’s newsletter went to every home in both areas.",
      "diff": "In Rakusai the request to merge came from the PTAs and residents. In Komaki the city drew up the plan and has held briefings on it.",
      "like": "This is a new town where elementary and junior high schools were combined because there were fewer children, just as in Tokadai."
+    },
+    "vi": {
+     "h": "Rakusai ở Kyoto: PTA và địa phương cùng bàn, bản tin được phát đến mọi nhà",
+     "t": "Ở Rakusai New Town, năm tài khóa 2016, PTA của một trường tiểu học lập ủy ban và bắt đầu thảo luận. PTA của 3 trường cùng địa phương đã đồng thuận, và tháng 7 năm 2019 gửi kiến nghị sáp nhập; một trường liên cấp tiểu học – THCS mở vào tháng 4 năm 2025. Bản tin của hội đồng được phát đến từng nhà ở cả hai khu vực.",
+     "diff": "Ở Rakusai, kiến nghị sáp nhập xuất phát từ phía PTA và địa phương. Ở Komaki, thành phố lập kế hoạch và tiến hành bằng các buổi giải thích.",
+     "like": "Đây là khu new town trong một thành phố lớn, nơi các trường tiểu học và THCS được gộp lại vì số trẻ giảm, giống Tokadai."
+    },
+    "tr": {
+     "h": "Kyoto’daki Rakusai: PTA’lar ve yöre halkı konuştu, bülten her eve dağıtıldı",
+     "t": "Rakusai New Town’da bir ilkokulun PTA’sı 2016 mali yılında bir komite kurup görüşmelere başladı. 3 okulun PTA’ları ve yöre halkı uzlaşarak Temmuz 2019’da birleştirme talebi sundu; Nisan 2025’te birleşik bir ilkokul–ortaokul açıldı. Konseyin bülteni iki bölgedeki her eve dağıtıldı.",
+     "diff": "Rakusai’de birleştirme talebi PTA’lardan ve yöre halkından geldi. Komaki’de planı belediye hazırladı ve bilgilendirme toplantıları gibi yollarla ilerletti.",
+     "like": "Büyük bir şehrin içindeki bir new town; çocuklar azaldığı için ilkokul ve ortaokulların birleştirilmesi Tokadai ile aynı."
+    },
+    "zh": {
+     "h": "京都市的洛西：PTA与地区居民商谈，会刊发到每个家庭",
+     "t": "在洛西新城，一所小学的PTA于2016年度成立委员会，开始商谈。3所学校的PTA与当地地区达成一致，于2019年7月提出了合并请愿书，2025年4月开办了中小学一贯制学校。协议会的会刊发到了两个地区的每个家庭。",
+     "diff": "在洛西，合并的请求是由PTA和居民一方提出的。在小牧市，是市制定计划，并通过说明会等推进的。",
+     "like": "这是大城市中的新城，因孩子减少而合并中小学，这一点和桃花台相同。"
+    },
+    "ko": {
+     "h": "교토시의 라쿠사이: PTA와 지역이 이야기하고 소식지를 모든 가정에 돌렸다",
+     "t": "라쿠사이 뉴타운에서는 2016년도에 초등학교 PTA가 위원회를 만들어 논의를 시작했습니다. 3개 학교의 PTA와 지역이 합의해 2019년 7월에 통합 요망서를 냈고, 2025년 4월에 초중 일관 학교가 문을 열었습니다. 협의회 소식지는 두 지역의 각 가정에 배포되었습니다.",
+     "diff": "라쿠사이에서는 통합 요망이 PTA와 지역 쪽에서 나왔습니다. 고마키시에서는 시가 계획을 만들고 설명회 등을 열면서 진행해 왔습니다.",
+     "like": "큰 시 안에 있는 뉴타운으로, 아이가 줄어 초·중학교를 합친 점이 도카다이와 같습니다."
     }
    }
   },
@@ -1803,6 +2155,30 @@
      "t": "Sakai pays half the cost (up to 500,000 yen) of repairs such as kitchens and baths for owners who rent out a detached house in Senboku New Town to young households or families with children. Conditions include using a set scheme and renting for at least 3 years. The fiscal 2026 budget is 2,500,000 yen, first come, first served.",
      "diff": "This scheme is only for the new town. In Komaki’s draft city plan, housing support for young families covers the whole city, and it does not say whether the eastern area gets anything extra.",
      "like": "This is not a depopulated area. Like Tokadai, it is a new town with detached houses, and the aim is to pass empty ones on to young families."
+    },
+    "vi": {
+     "h": "Sakai: hỗ trợ chi phí sửa chữa khi nhà trống ở new town được cho các hộ trẻ thuê",
+     "t": "Sakai hỗ trợ một nửa chi phí (tối đa 500.000 yên) sửa bếp, phòng tắm và các hạng mục khác cho người cho các hộ trẻ hoặc hộ có con thuê nhà riêng ở Senboku New Town. Điều kiện gồm dùng một chế độ đã định và cho thuê từ 3 năm trở lên. Ngân sách năm tài khóa 2026 là 2.500.000 yên, ai nộp trước được trước.",
+     "diff": "Đây là chế độ chỉ dành cho khu new town. Trong dự thảo kế hoạch xây dựng cộng đồng của Komaki, hỗ trợ nhà ở cho hộ trẻ áp dụng cho cả thành phố, và không ghi khu vực phía đông có được thêm gì hay không.",
+     "like": "Đây không phải vùng thưa dân. Giống Tokadai, đây là khu new town có nhà riêng, và mục đích là nối nhà trống với các hộ trẻ."
+    },
+    "tr": {
+     "h": "Sakai: new town’daki boş evler genç ailelere kiraya verilirse onarım masrafına destek",
+     "t": "Sakai, Senboku New Town’daki müstakil evleri genç hanelere veya çocuklu ailelere kiraya verenlere, mutfak ve banyo gibi yerlerin onarım masrafının yarısını (en fazla 500.000 yen) destekliyor. Belirlenen bir düzenin kullanılması ve en az 3 yıl kiralanması gibi koşullar var. 2026 mali yılı bütçesi 2.500.000 yen ve ilk gelene öncelik veriliyor.",
+     "diff": "Bu düzen yalnızca new town için. Komaki’nin Toplum Geliştirme Teşvik Planı taslağında genç hanelerin konutlarına destek bütün şehri kapsıyor ve doğu bölgesine ek bir şey verilip verilmediği yazmıyor.",
+     "like": "Nüfusu azalan bir bölge değil. Tokadai gibi müstakil evleri olan bir new town’da, boş evleri genç ailelere ulaştırmayı amaçlayan bir girişim."
+    },
+    "zh": {
+     "h": "堺市：把新城的空房租给年轻家庭，就补助修缮费用",
+     "t": "堺市对把泉北新城的独栋住宅出租给年轻家庭或育儿家庭的房主，补助厨房、浴室等的修缮费用的一半（最高50万日元）。条件包括使用规定的制度、出租3年以上等。2026年度的预算为250万日元，先到先得。",
+     "diff": "这是只面向新城的制度。小牧市城镇建设推进计划草案中的年轻家庭住房支持是面向全市的，没有写东部是否另有加码。",
+     "like": "这里不是人口稀少地区。和桃花台一样，是有独栋住宅的新城，目的是把空房与年轻家庭连接起来。"
+    },
+    "ko": {
+     "h": "사카이시: 뉴타운의 빈집을 젊은 세대에게 빌려주면 고치는 비용을 보조",
+     "t": "사카이시는 센보쿠 뉴타운의 단독주택을 젊은 세대나 육아 세대에게 빌려주는 사람에게 부엌과 욕실 등을 고치는 비용의 절반(50만 엔까지)을 보조하고 있습니다. 정해진 제도를 이용해 3년 이상 빌려주는 것 등이 조건입니다. 2026년도 예산은 250만 엔이며 선착순입니다.",
+     "diff": "뉴타운 안만을 대상으로 한 제도입니다. 고마키시 마을 만들기 추진 계획 안에 있는 젊은 세대 주택 지원은 시 전체의 것이며, 동부에 추가가 있는지는 쓰여 있지 않습니다.",
+     "like": "과소 지역이 아니라, 도카다이처럼 단독주택이 있는 뉴타운의 빈집을 젊은 세대에게 잇는 사업입니다."
     }
    }
   },
@@ -1850,6 +2226,30 @@
      "t": "In Tama New Town the number of children fell sharply, and elementary, junior high and high schools closed one after another. The former Kita-Kaidori Elementary School was renovated and, since April 2022, has been a museum of local history and a place for residents’ activities and exchange.",
      "diff": "Here the building was kept and used. Komaki has said that buildings with no planned use will in principle be demolished, while gyms and grounds stay.",
      "like": "Tama has about 150,000 people, almost the same as Komaki. As in Tokadai, schools in its new town have closed."
+    },
+    "vi": {
+     "h": "Tama: trường tiểu học ở new town được cải tạo thành nơi lưu giữ tư liệu và hoạt động",
+     "t": "Ở Tama New Town, số trẻ em giảm mạnh và các trường tiểu học, THCS, THPT lần lượt đóng cửa. Một trong số đó, trường tiểu học Kita-Kaidori cũ, được cải tạo và từ tháng 4 năm 2022 được dùng làm nhà lưu trữ tư liệu kể về lịch sử khu phố cũng như nơi cư dân hoạt động và giao lưu.",
+     "diff": "Đây là ví dụ giữ lại tòa nhà để sử dụng. Komaki cho biết về nguyên tắc sẽ phá dỡ các tòa nhà không có kế hoạch sử dụng, còn nhà thể chất và sân trường sẽ được giữ lại.",
+     "like": "Tama có khoảng 150.000 dân, gần bằng Komaki. Giống Tokadai, các trường trong khu new town của Tama đã đóng cửa."
+    },
+    "tr": {
+     "h": "Tama: new town’daki bir ilkokul, müze ve etkinlik alanı olarak yenilendi",
+     "t": "Tama New Town’da çocuk sayısı büyük ölçüde azaldı ve ilkokullar, ortaokullar ve liseler art arda kapandı. Bunlardan biri olan eski Kita-Kaidori İlkokulu’nun binası yenilendi ve Nisan 2022’den beri yerel tarihi anlatan bir müze ve sakinlerin etkinlik ve buluşma alanı olarak kullanılıyor.",
+     "diff": "Burada bina korunup kullanıldı. Komaki, kullanım planı olmayan binaların ilke olarak yıkılacağını, spor salonlarının ve okul bahçelerinin ise kalacağını söyledi.",
+     "like": "Tama’nın nüfusu yaklaşık 150.000, yani Komaki ile hemen hemen aynı. Tokadai’de olduğu gibi new town’daki okulları kapandı."
+    },
+    "zh": {
+     "h": "多摩市：新城里的小学，改建成资料馆和活动场所",
+     "t": "在多摩新城，孩子大幅减少，中小学和高中接连关闭。其中的原北贝取小学，校舍经过改建，从2022年4月起用作介绍当地历史的资料馆，以及居民活动和交流的场所。",
+     "diff": "这是保留并使用校舍的例子。小牧市表示，没有使用计划的校舍原则上拆除，体育馆和操场则保留。",
+     "like": "这是一座人口约15万、与小牧市规模几乎相同的城市。和桃花台一样，它的新城里也有学校关闭。"
+    },
+    "ko": {
+     "h": "다마시: 뉴타운의 초등학교를 자료관과 활동의 장으로 고쳤다",
+     "t": "다마 뉴타운에서는 아이가 크게 줄어 초·중학교와 고등학교의 폐교가 이어졌습니다. 그중 하나인 옛 기타카이도리 초등학교는 교사를 개수해 2022년 4월부터 마을의 역사를 전하는 자료관과 시민 활동·교류의 장으로 쓰이고 있습니다.",
+     "diff": "교사를 남겨 쓰는 사례입니다. 고마키시는 쓸 계획이 없는 교사는 원칙적으로 철거하고, 체육관과 운동장은 남기겠다는 생각을 밝히고 있습니다.",
+     "like": "인구 약 15만 명으로, 고마키시와 거의 같은 크기의 시입니다. 도카다이처럼 뉴타운에서 학교가 폐교했습니다."
     }
    }
   }

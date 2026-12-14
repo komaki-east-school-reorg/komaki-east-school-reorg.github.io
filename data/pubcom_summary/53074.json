@@ -103,14 +103,10 @@
   },
   "pending": [
     "pt",
-    "vi",
     "tl",
     "es",
-    "zh",
     "id",
-    "ko",
     "ne",
-    "tr",
     "my",
     "ur",
     "th"
@@ -598,7 +594,17 @@
               "where": "Chương 2: 5 Giáo dục mầm non và giữ trẻ, Vấn đề chính và chính sách 1"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Điểm chăm sóc trẻ bệnh ở khu vực phía đông sẽ đặt ở đâu và khi nào?",
+              "v": "Trong dự thảo này, việc đó được ghi là “xem xét, thúc đẩy”, không có địa điểm, thời gian hay con số chỉ tiêu. Mục tiêu tăng cơ sở nằm ở dự thảo kế hoạch bình đẳng giới. Bạn có thể viết 2 kế hoạch có nên ghi giống nhau không, và ở khu vực phía đông thì đặt ở đâu, mở từ mấy giờ đến mấy giờ thì bạn dùng được, cùng với hoàn cảnh đi làm và việc gửi con đi nhà trẻ của bạn."
+            },
+            {
+              "h": "Làm thế nào để có thêm người trẻ muốn tiếp tục sống ở khu vực phía đông?",
+              "v": "Tỷ lệ người ở độ tuổi 20 và 30 “muốn tiếp tục sống ở đây hoặc muốn đến sống” sẽ là một chỉ số, nhưng con số được ghi là sẽ định vào năm tài khóa 2027. Dự thảo nêu việc cung cấp thông tin và hỗ trợ hoạt động. Nếu bạn chọn viết một điều (việc làm, giao thông, nhà ở hay nơi vui chơi) mà thay đổi thì bạn sẽ muốn ở lại, ý kiến của bạn sẽ gắn với nội dung của mục tiêu."
+            }
+          ]
         },
         "edu": {
           "facts": [
@@ -619,7 +625,21 @@
               "where": "Chương 2: 3 Hợp tác, Vấn đề chính"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Trung tâm hỗ trợ đặt trong tòa nhà trường bỏ trống sẽ là nơi như thế nào?",
+              "v": "Dự thảo không ghi sẽ dùng tòa nhà của trường nào, hay khi nào mở. Vì đây sẽ là cơ sở của cả thành phố, bạn có thể hỏi người ở ngoài khu vực phía đông sẽ đến bằng cách nào, và người địa phương có dùng được sau giờ học hay vào ngày nghỉ không. Trẻ sẽ dùng và người sống gần đó, mỗi bên có thể viết riêng điều mình mong muốn và điều mình lo ngại."
+            },
+            {
+              "h": "Cách dùng khu đất trường cũ sẽ được quyết định theo những bước nào?",
+              "v": "Dự thảo nói sẽ xem xét “dựa trên nhu cầu của địa phương”, nhưng không ghi sẽ lắng nghe nhu cầu ấy bằng cách nào, hay quyết định trước khi nào. Đây là kế hoạch chung của cả thành phố nên phù hợp để góp ý về quy trình. Bạn có thể nêu các bước mình muốn: buổi thảo luận, khảo sát, thời hạn, công bố các phương án giữa chừng."
+            },
+            {
+              "h": "Sau khi các trường được gộp, nên sắp xếp lại các hội đồng cộng đồng như thế nào?",
+              "v": "Dự thảo nói cần hỗ trợ việc sắp xếp lại, nhưng không ghi nội dung hỗ trợ. Là tiền, là người hay là nơi để họp, nhu cầu khác nhau tùy khu vực. Nếu bạn nêu các sự kiện muốn tiếp tục ở hội đồng hiện nay và những công việc đang thấy nặng nề, bạn sẽ thấy được điều nên giữ lại và điều nên giảm khi sắp xếp lại."
+            }
+          ]
         },
         "kids": {
           "facts": [
@@ -640,7 +660,17 @@
               "where": "Chương 2: 18 Nhà ở và định cư, Chính sách 3"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Hỗ trợ nhà ở có đến được khu vực phía đông không?",
+              "v": "Hỗ trợ nhà ở cho hộ trẻ là của cả thành phố, và dự thảo không ghi khu vực phía đông có được thêm gì hay không. Ngoài người mua nhà, có đưa cả người thuê nhà, hoặc người sửa phòng trống để ở vào đối tượng hay không cũng là điểm cần nghĩ. Bạn có thể viết nên giới hạn theo khu vực hay áp dụng giống nhau cho cả thành phố thì tốt hơn, kèm lý do."
+            },
+            {
+              "h": "Khi trẻ em ngày càng ít, nên đặt mục tiêu gì?",
+              "v": "Dự thảo ghi rằng số người từ 0 đến 14 tuổi liên tục giảm, nhưng trong danh sách chỉ số không thấy mục tiêu về số trẻ em hay tỷ suất sinh. Dự thảo xem xét bằng những con số khác như trẻ chờ vào nhà trẻ và mức độ hài lòng. Bạn có thể viết nên đưa số trẻ em vào mục tiêu hay xem theo mức độ dễ sống thì tốt hơn, kèm trải nghiệm nuôi con của chính bạn."
+            }
+          ]
         }
       }
     },
@@ -934,7 +964,17 @@
               "where": "第2章 5 幼儿教育与保育 主要课题·政策①"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "东部的病儿保育据点，会设在哪里、什么时候建成",
+              "v": "这份草案写的是“研究并推进”，没有地点、时间，也没有指标数字。增加设施的目标在男女共同参与计划的草案里。两项计划的写法是否应该统一，在东部的哪里、从几点到几点开放您才用得上，可以结合工作和孩子入托的情况来写。"
+            },
+            {
+              "h": "怎样让更多年轻人想继续住在东部",
+              "v": "“想继续住下去、想来住”的20多岁、30多岁人群的比例将成为指标，但数字据说要在2027年度确定。草案列出的是信息发布和对活动的支持。在工作、交通、住房、玩的地方中，选一项“变了就想继续住”的写下来，就能与目标的内容联系起来。"
+            }
+          ]
         },
         "edu": {
           "facts": [
@@ -955,7 +995,21 @@
               "where": "第2章 3 协作 主要课题"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "设在空出校舍里的支援中心，会是什么样的地方",
+              "v": "草案没有写用哪所学校的校舍，也没有写什么时候开放。因为这是全市的设施，可以询问东部以外的人怎样前往，放学后和节假日当地居民能否使用。使用的孩子、住在附近的人，可以各自从自己的立场，分开写希望的和担心的。"
+            },
+            {
+              "h": "旧址的用途，按什么步骤决定",
+              "v": "草案说“结合地区需求来研究”，但没有写怎样听取需求，也没有写什么时候之前决定。这项计划是全市的规定，适合对步骤提意见。可以列出希望的步骤：商谈会、问卷、期限、中途公开方案等。"
+            },
+            {
+              "h": "学校合并之后，地区协议会怎样重新组合",
+              "v": "草案说需要对重新组合提供支持，但没有写支持的内容。是钱、是人，还是聚会的场所，各地区需要的不同。如果列出现在的协议会中想继续的活动，以及觉得负担重的工作，重新组合时该留什么、减什么就会清楚起来。"
+            }
+          ]
         },
         "kids": {
           "facts": [
@@ -976,7 +1030,17 @@
               "where": "第2章 18 住宅与定居 政策③"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "住房支持，会惠及东部吗",
+              "v": "对年轻家庭住房的支持是面向全市的，没有写东部是否另有加码。不仅是买房的人，是否也把租房的人、把空房间修缮后居住的人纳入对象，也是需要考虑的地方。限定地区好，还是全市一样好，可以连同理由一起写。"
+            },
+            {
+              "h": "孩子在减少，目标该定什么",
+              "v": "草案写了0至14岁的人数在持续减少，但指标一览里看不到孩子人数或出生率的目标。是用等待入托的孩子数、满意度等其他数字来衡量。该把孩子人数放进目标，还是看生活是否宜居，您认为哪个更好，可以结合育儿的切身感受来写。"
+            }
+          ]
         }
       }
     },
@@ -1158,7 +1222,17 @@
               "where": "제2장 5 유아 교육과 보육 주요 과제·시책①"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "병아 보육 거점은 동부의 어디에, 언제 생길까",
+              "v": "이 안에서는 「검토·추진」으로 되어 있고, 장소도 시기도 지표 숫자도 없습니다. 시설을 늘리는 목표는 남녀공동참여 계획의 안 쪽에 있습니다. 두 계획의 표현을 맞출지, 동부라면 어디에, 몇 시부터 몇 시까지 열려 있으면 쓸 수 있는지를 일이나 어린이집 사정과 함께 쓸 수 있습니다."
+            },
+            {
+              "h": "동부에 「계속 살고 싶은」 젊은 사람을 어떻게 늘릴까",
+              "v": "「계속 살고 싶다·살고 싶다」고 생각하는 20~30대의 비율이 지표가 되지만, 숫자는 2027년도에 정해진다고 합니다. 안이 들고 있는 것은 정보 발신과 활동 지원입니다. 일, 교통, 주거, 놀 곳 가운데 무엇이 바뀌면 계속 살고 싶은지 하나를 골라 쓰면 목표의 내용으로 이어집니다."
+            }
+          ]
         },
         "edu": {
           "facts": [
@@ -1179,7 +1253,21 @@
               "where": "제2장 3 협동 주요 과제"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "비게 되는 교사에 생기는 지원 센터는 어떤 곳이 될까",
+              "v": "어느 학교의 교사를 쓰는지, 언제 문을 여는지는 쓰여 있지 않습니다. 시 전체의 시설이 되므로, 동부 밖에서 어떻게 다니는지, 학교가 끝난 뒤나 쉬는 날에 지역 사람도 쓸 수 있는지를 확인할 수 있습니다. 이용할 아이, 가까이 사는 사람 각자의 입장에서 바라는 것과 걱정되는 것을 나누어 쓸 수 있습니다."
+            },
+            {
+              "h": "옛 터의 쓰임새를 어떤 절차로 정할까",
+              "v": "안은 「지역의 요구를 고려해 검토한다」고 하지만, 요구를 어떻게 듣는지, 언제까지 정하는지는 쓰여 있지 않습니다. 이 계획은 시 전체의 규정이므로 절차에 대한 의견에 어울립니다. 논의 모임, 설문, 기한, 도중 안의 공개 등 바라는 절차를 들 수 있습니다."
+            },
+            {
+              "h": "학교가 합쳐진 뒤 지역협의회를 어떻게 다시 짤까",
+              "v": "안은 다시 짜는 것에 대한 지원이 필요하다고 하지만, 지원의 내용은 쓰여 있지 않습니다. 돈인지, 사람인지, 모일 장소인지, 필요한 것은 지역마다 다릅니다. 지금의 협의회에서 계속하고 싶은 행사와 부담으로 느끼는 일을 들면, 다시 짤 때 남길 것과 줄일 것이 보입니다."
+            }
+          ]
         },
         "kids": {
           "facts": [
@@ -1200,7 +1288,17 @@
               "where": "제2장 18 주택과 정주 시책③"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "주거 지원은 동부에도 미칠까",
+              "v": "젊은 세대의 주택에 대한 지원은 시 전체의 것이며, 동부에 추가가 있는지는 쓰여 있지 않습니다. 집을 사는 사람뿐 아니라 빌리는 사람이나 빈 방을 고쳐 사는 사람도 대상으로 할지도 생각할 점입니다. 지구를 좁히는 것이 좋은지, 시 전체가 같은 것이 좋은지를 이유와 함께 쓸 수 있습니다."
+            },
+            {
+              "h": "아이가 줄어드는 가운데 무엇을 목표로 할까",
+              "v": "0~14세 인구가 계속 줄고 있다는 것은 쓰여 있지만, 지표 목록에 아이 수나 출생률의 목표는 보이지 않습니다. 대기 아동이나 만족도 등 다른 숫자로 보는 형태입니다. 아이 수를 목표에 넣을지, 살기 좋음으로 볼지, 어느 쪽이 좋다고 생각하는지를 육아의 실감과 함께 쓸 수 있습니다."
+            }
+          ]
         }
       }
     },
@@ -1382,7 +1480,17 @@
               "where": "Bölüm 2 5 Okul öncesi eğitim ve bakım Ana sorunlar·Politika ①"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Doğuda hasta çocuk bakım merkezi nerede ve ne zaman kurulacak?",
+              "v": "Bu taslakta “inceleniyor ve teşvik ediliyor” deniyor; yer de, zaman da, gösterge rakamı da yok. Tesis sayısını artırma hedefi ise toplumsal cinsiyet eşitliği planı taslağında. İki planın ifadelerinin örtüşüp örtüşmeyeceğini, doğuda nerede ve saat kaçtan kaça açık olursa sizin yararlanabileceğinizi, işinizle ve çocuğunuzun kreşi ile birlikte yazabilirsiniz."
+            },
+            {
+              "h": "Doğuda yaşamaya devam etmek isteyen genç sayısı nasıl artırılır?",
+              "v": "“Yaşamaya devam etmek ya da yaşamak istiyorum” diyen 20’li ve 30’lu yaşlardakilerin oranı bir gösterge olacak, ancak rakamın 2027 mali yılında belirleneceği söyleniyor. Taslak, bilgi paylaşımını ve faaliyetlere desteği sayıyor. İş, ulaşım, konut ya da vakit geçirecek yerlerden hangisi değişse kalmak isteyeceğinizi tek bir şey seçerek yazarsanız, yorumunuz hedefin içeriğiyle bağlanır."
+            }
+          ]
         },
         "edu": {
           "facts": [
@@ -1403,7 +1511,21 @@
               "where": "Bölüm 2 3 İş birliği Ana sorunlar"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Boşalan okul binasındaki destek merkezi nasıl bir yer olacak?",
+              "v": "Hangi okulun binasının kullanılacağı ve ne zaman açılacağı yazılmıyor. Bütün şehre hizmet verecek bir tesis olacağı için, doğu bölgesi dışından nasıl ulaşılacağını ve okul çıkışında ya da tatil günlerinde yöre halkının da kullanıp kullanamayacağını sorabilirsiniz. Kullanacak çocuklar ve yakında yaşayanlar, kendi durumlarından beklediklerini ve endişelerini ayrı ayrı yazabilir."
+            },
+            {
+              "h": "Eski okul arazilerinin kullanımı hangi adımlarla belirlenecek?",
+              "v": "Taslak, “yerel ihtiyaçlar gözetilerek incelenecek” diyor; ancak ihtiyaçların nasıl dinleneceği ve kararın ne zamana kadar verileceği yazılmıyor. Bu, bütün şehri bağlayan bir plan olduğundan, süreçle ilgili görüşler için uygun. İstediğiniz adımları sayabilirsiniz: görüşme toplantıları, anketler, bir son tarih, süreç boyunca taslakların yayımlanması."
+            },
+            {
+              "h": "Okullar birleştikten sonra bölge konseyleri nasıl yeniden düzenlenmeli?",
+              "v": "Taslak, yeniden düzenlemeyi destekleyecek bir yardıma ihtiyaç olduğunu söylüyor; ancak bu desteğin ne olduğu yazılmıyor. Para mı, insan mı, toplanacak bir yer mi; ihtiyaçlar bölgeden bölgeye değişir. Mevcut konseyde sürdürmek istediğiniz etkinlikleri ve yük gibi gelen işleri yazarsanız, yeniden düzenlenirken nelerin kalacağı ve nelerin azalacağı görünür olur."
+            }
+          ]
         },
         "kids": {
           "facts": [
@@ -1424,7 +1546,17 @@
               "where": "Bölüm 2 18 Konut ve yerleşim Politika ③"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Konut desteği doğuya da ulaşacak mı?",
+              "v": "Genç hanelerin konutlarına destek bütün şehri kapsıyor ve taslakta doğu bölgesine ek bir şey verilip verilmediği yazmıyor. Yalnızca ev alanları değil, kiracıları ya da boş bir daireyi onarıp orada yaşayanları da kapsayıp kapsamayacağı da düşünülecek bir nokta. Desteğin belirli bölgelerle sınırlanmasının mı, yoksa bütün şehirde aynı olmasının mı daha iyi olduğunu nedeniyle birlikte yazabilirsiniz."
+            },
+            {
+              "h": "Çocuklar azalırken hedef ne olmalı?",
+              "v": "Taslakta 0–14 yaş nüfusunun azalmaya devam ettiği yazıyor, ancak göstergeler listesinde çocuk sayısına ya da doğum oranına ilişkin bir hedef görünmüyor. Kreş bekleyen çocuklar ve memnuniyet gibi başka rakamlara bakılıyor. Çocuk sayısının hedeflere dahil edilmesinin mi, yoksa yaşam kolaylığıyla ölçmenin mi daha iyi olduğunu, kendi çocuk yetiştirme deneyiminizle birlikte yazabilirsiniz."
+            }
+          ]
         }
       }
     },
