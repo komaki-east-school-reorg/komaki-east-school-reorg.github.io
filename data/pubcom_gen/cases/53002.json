@@ -517,10 +517,6 @@
   }
  ],
  "pending": [
-  "pt",
-  "tl",
-  "es",
-  "id",
   "ne",
   "my",
   "ur",
@@ -995,6 +991,140 @@
     ]
    }
   },
+  "pt": {
+   "c1": {
+    "l": "Capítulos 1 a 3: finalidade do plano, situação social em torno da igualdade de gênero, situação atual de Komaki",
+    "d": "Explica por que o plano é feito, sua relação com outros planos e leis, e o período de 5 anos, do ano fiscal de 2027 ao de 2031. Em seguida, mostra com dados as tendências do país e da província e, em Komaki, a população, os nascimentos, as mudanças de entrada e saída, as formas de trabalho e a proporção de mulheres em conselhos e órgãos semelhantes.",
+    "n": {
+     "n1": "Na p. 7 do rascunho, consta que os nascimentos na cidade tendem a cair: 798 em 2023, 0,6 vez os 1.330 de 2014.",
+     "n2": "Na p. 9 do rascunho, consta que, entre as mulheres que trabalham, a proporção das que têm vínculo regular é menor em Komaki do que no país e na província de Aichi."
+    },
+    "ask": [
+     "Em que momentos, em casa, no trabalho ou na comunidade, você sente que os papéis são diferentes conforme o gênero?",
+     "Como você costuma se sentir em relação a trabalhar e a criar filhos em Komaki?"
+    ]
+   },
+   "c45": {
+    "l": "Capítulos 4 e 5: balanço do 4º plano, desafios de Komaki, ideia básica e estrutura das medidas",
+    "d": "Faz um balanço dos resultados do 4º plano, do ano fiscal de 2022 ao de 2026, e resume os desafios da cidade em 3 pontos: um ambiente em que as mulheres participem e atuem com facilidade, o fim da ideia de definir papéis pelo gênero junto com a formação da próxima geração, e uma comunidade em que todos vivam com tranquilidade. Mostra também a ideia básica baseada nisso e um diagrama de todas as medidas.",
+    "n": {
+     "n1": "Na p. 13 do rascunho, consta que a proporção de mulheres em conselhos e órgãos semelhantes foi de 25,6% no ano fiscal de 2025, abaixo da meta de 27,0% do 4º plano.",
+     "n2": "Na p. 16 do rascunho, consta que, em uma pesquisa que perguntou o que a cidade deve priorizar daqui para a frente, o item mais citado, com 53,9%, foi avançar mais na educação para a igualdade entre homens e mulheres nas escolas."
+    },
+    "ask": [
+     "Em que horários e com que conteúdo é fácil para você participar de atividades da comunidade?",
+     "Nos últimos anos, você sentiu mudanças no modo de pensar sobre os papéis de homens e mulheres?"
+    ]
+   },
+   "g1c": {
+    "l": "Capítulo 6, Meta básica I, direções 1 a 3: mais mulheres nos espaços de decisão, equilíbrio entre trabalho e vida, igualdade de gênero no trabalho",
+    "d": "A cidade vai aumentar o número de mulheres em conselhos e promover o equilíbrio entre trabalho e vida pessoal. Também apoiará a licença-paternidade, a conciliação do trabalho com a criação dos filhos e o cuidado de idosos, e a volta ao trabalho de mulheres que deixaram o emprego por causa do parto ou de outros motivos.",
+    "n": {
+     "n1": "Na p. 26 do rascunho, a meta é elevar a proporção de funcionários homens da prefeitura que tiram licença para criar filhos de 81,8% no ano fiscal de 2025 para 85,0% no de 2031.",
+     "n2": "Na p. 26 do rascunho, consta que, para que as pessoas conciliem trabalho com criação dos filhos e cuidado de familiares, os sistemas de creche e de cuidado serão amplamente divulgados e os serviços, ampliados."
+    },
+    "ask": [
+     "Ao conciliar trabalho com criação dos filhos ou cuidado de familiares, o que ajudou e o que foi difícil?",
+     "No seu local de trabalho, é fácil tirar licença para criar os filhos ou cuidar de familiares?"
+    ]
+   },
+   "g1d": {
+    "l": "Capítulo 6, Meta básica I, direção 4: uma comunidade escolhida também por mulheres e jovens (moradia, creche, cuidado de crianças doentes, associações de bairro)",
+    "d": "A cidade vai custear parte da construção ou compra de moradia para jovens que se casam ou criam filhos. Vai ampliar vagas em creches, clubes extracurriculares e cuidado de crianças doentes, com a meta de reduzir a saída líquida de pessoas de 20 a 40 anos (média de 3 anos) de 329 para 200.",
+    "n": {
+     "n1": "Na p. 36 do rascunho, consta que, com base na distribuição das instalações da cidade inteira e nas necessidades locais, será estudado e promovido um ponto de cuidado de crianças doentes na região leste.",
+     "n2": "Na p. 27 do rascunho, a meta é reduzir de 329 para 200 o número de pessoas na faixa dos 20 aos 40 e poucos anos que saem da cidade além das que chegam (média de 3 anos)."
+    },
+    "ask": [
+     "Quando seu filho teve febre de repente, o que você fez em relação ao trabalho e a onde deixá-lo?",
+     "O que foi decisivo quando você escolheu a cidade onde morar?"
+    ]
+   },
+   "g21": {
+    "l": "Capítulo 6, Meta básica II, direção 1: promover a compreensão da igualdade de gênero (divulgação, oportunidades de aprendizado)",
+    "d": "Diz que a compreensão da igualdade de gênero será ampliada por meio do informativo e do site da cidade, reunindo e divulgando também o que acontece no país, na província e no exterior. Diz ainda que haverá oportunidades de aprendizado para todas as gerações e ações de conscientização para acabar com a ideia de definir papéis pelo gênero e com os preconceitos inconscientes que permanecem em casa, na escola e na comunidade.",
+    "n": {
+     "n1": "Na p. 28 do rascunho, a meta é elevar a proporção de homens que discordam de definir papéis pelo gênero de 77,7% no ano fiscal de 2025 para 81,0% no de 2031.",
+     "n2": "Na p. 28 do rascunho, a meta é elevar o número de homens que participam dos cursos das salas de apoio à criação dos filhos de 285 no ano fiscal de 2025 para 290 no de 2031."
+    },
+    "ask": [
+     "Na sua casa, como vocês decidem a divisão das tarefas domésticas e dos cuidados com os filhos?",
+     "Alguma vez lhe disseram algo do tipo “porque é homem” ou “porque é mulher” que ficou na sua memória?"
+    ]
+   },
+   "g22": {
+    "l": "Capítulo 6, Meta básica II, direção 2: igualdade de gênero para as crianças (futuro, educação sexual, orientação profissional)",
+    "d": "Diz que, para que as crianças pensem no modo de viver e no futuro sem se prender ao gênero, serão ampliadas as oportunidades de aprender e de vivenciar, por meio do “Programa Sonhos e Desafios das Crianças” e de outros. Diz também que será reforçada a orientação sobre sexualidade adequada ao crescimento e que haverá orientação profissional para desenvolver a capacidade de ser independente.",
+    "n": {
+     "n1": "Na p. 29 do rascunho, a meta é elevar a proporção de crianças que têm sonhos e objetivos para o futuro de 80,4% no ano fiscal de 2025 para 85,0% no de 2031.",
+     "n2": "Na p. 29 do rascunho, a meta é elevar a proporção de escolas que dão o “currículo de vida e sexualidade (2 horas)” de 92,0% no ano fiscal de 2025 para 100% no de 2031."
+    },
+    "ask": [
+     "Que conversas você tem com seu filho sobre sonhos e futuro?",
+     "Onde e com quem você acha que as crianças deveriam aprender sobre o corpo e a sexualidade?"
+    ]
+   },
+   "g31": {
+    "l": "Capítulo 6, Meta básica III, direção 1: apoio a pessoas com dificuldades diversas (idosos, pessoas com deficiência, famílias de pai ou mãe solo, estrangeiros)",
+    "d": "Diz que serão ampliados a orientação e o apoio ao trabalho para que idosos e pessoas com deficiência vivam de forma independente na comunidade. Para famílias de pai ou mãe solo, cita orientação, acordo sobre a pensão alimentícia e apoio ao trabalho. Também diz que haverá informação sobre unidades de saúde que atendem em feriados e que será criado um ambiente em que estrangeiros e suas famílias vivam com tranquilidade.",
+    "n": {
+     "n1": "Na p. 31 do rascunho, a meta é elevar a proporção de pais e mães solo que têm acordo sobre a pensão alimentícia de 21,4% no ano fiscal de 2025 para 30,0% no de 2031.",
+     "n2": "Na p. 31 do rascunho, a meta é elevar a proporção de moradores que sentem ser necessário conviver com estrangeiros de 78,9% no ano fiscal de 2025 para 81,8% no de 2031."
+    },
+    "ask": [
+     "Quando tem problemas com a criação dos filhos, o cuidado de familiares ou dinheiro, a quem você recorre primeiro?",
+     "Quando passou mal de repente num feriado, como você descobriu aonde ir?"
+    ]
+   },
+   "g32": {
+    "l": "Capítulo 6, Meta básica III, direção 2: igualdade de gênero na prevenção de desastres (treinamentos, gestão de abrigos)",
+    "d": "Diz que a participação das mulheres será ampliada nos espaços em que se decide sobre prevenção de desastres e no local de atendimento a desastres. Quanto à gestão dos abrigos, diz que continuará divulgando, por meio de treinamentos e outras ações, a adoção da perspectiva da igualdade de gênero.",
+    "n": {
+     "n1": "Na p. 31 do rascunho, a meta é elevar a participação das mulheres nos treinamentos de prevenção de desastres dos bairros de 36,5% no ano fiscal de 2025 para 50,0% no de 2031.",
+     "n2": "Na p. 19 do rascunho, consta que a maioria dos membros ligados à prevenção de desastres é de homens e que se considera haver um clima em que é difícil para as mulheres participarem, por isso é preciso rever o modo de fazer as coisas."
+    },
+    "ask": [
+     "Por que você participou, ou não, do treinamento de prevenção de desastres do seu bairro?",
+     "Se tivesse de passar alguns dias em um abrigo, que lugares ou objetos lhe dariam tranquilidade?"
+    ]
+   },
+   "g3b": {
+    "l": "Capítulo 6, Meta básica III, direção 3: promoção do respeito aos direitos humanos e fim de todas as formas de violência (violência doméstica, assédio, diversidade sexual)",
+    "d": "Diz que serão feitas educação e conscientização para aprofundar a compreensão de vários problemas de direitos humanos e que haverá um local onde as mulheres possam pedir orientação com tranquilidade. Serão divulgadas informações para prevenir assédio, violência sexual, violência doméstica e perseguição, além de promover a compreensão da diversidade sexual e divulgar o sistema de declaração de parceria e de família.",
+    "n": {
+     "n1": "Na p. 19 do rascunho, consta que, em uma pesquisa sobre os canais de orientação em casos de violência doméstica e sexual, mesmo o canal mais conhecido era conhecido por apenas 28,9% das pessoas, e a “Consulta para Mulheres de Komaki”, por 28,3%.",
+     "n2": "Na p. 32 do rascunho, o número de explicações e treinamentos para creches, escolas e outros locais é de 40 no ano fiscal de 2025, e a meta para o ano fiscal de 2031 também é 40."
+    },
+    "ask": [
+     "Você já viu ou ouviu falar em algum lugar de canais de orientação sobre violência doméstica ou assédio?",
+     "Ao pedir ajuda para um problema, qual é mais fácil para você: telefone, pessoalmente ou redes sociais?"
+    ]
+   },
+   "g3c": {
+    "l": "Capítulo 6, Meta básica III, direção 4: apoio à saúde ao longo da vida (exames, gravidez e parto)",
+    "d": "Diz que será criado um ambiente em que é fácil cuidar da saúde, por meio de um sistema que acumula pontos com exercícios e exames e de atividades esportivas. Também será incentivado o exame de câncer de mama. Diz que será ampliada a consciência sobre o direito de decidir por si mesma sobre gravidez e parto e que haverá um sistema para consultar profissionais da gravidez até a criação dos filhos.",
+    "n": {
+     "n1": "Na p. 33 do rascunho, consta que haverá um sistema para consultar profissionais a qualquer momento, com apoio contínuo da gravidez ao parto e à criação dos filhos.",
+     "n2": "Na p. 33 do rascunho, a meta é elevar a taxa de realização do exame de câncer de mama de 3,7% no ano fiscal de 2025 para 4,3% no de 2031."
+    },
+    "ask": [
+     "Durante a gravidez ou a criação dos filhos, houve alguma pessoa ou lugar que foi bom ter procurado?",
+     "Ao fazer um exame de saúde, como foram o agendamento, o horário e o local?"
+    ]
+   },
+   "c7": {
+    "l": "Capítulo 7: execução do plano (estrutura, colaboração entre cidade, moradores e empresas, lista de indicadores)",
+    "d": "Para cada ação, o plano lista o número do ano fiscal de 2025 e a meta do ano fiscal de 2031. Indicadores em que subir ou cair não é um resultado em si, como o número de consultas, não têm meta.",
+    "n": {
+     "n1": "Na p. 35 do rascunho, consta que os resultados de cada ano fiscal serão verificados, serão definidas metas por ano fiscal e o andamento será controlado.",
+     "n2": "Na p. 35 do rascunho, consta que, no último ano do plano, será verificado até que ponto as metas foram alcançadas e o resultado será usado no plano seguinte."
+    },
+    "ask": [
+     "De que forma seria mais fácil para você acompanhar o andamento do plano?",
+     "Olhando a lista de indicadores, quais números você sente que têm mais a ver com a sua vida?"
+    ]
+   }
+  },
   "vi": {
    "c1": {
     "l": "Chương 1 đến Chương 3 Mục đích của kế hoạch, bối cảnh xã hội xung quanh bình đẳng giới, hiện trạng Komaki",
@@ -1129,6 +1259,274 @@
     ]
    }
   },
+  "tl": {
+   "c1": {
+    "l": "Kabanata 1 hanggang 3: layunin ng plano, kalagayang panlipunan ukol sa pagkakapantay ng kasarian, kasalukuyang kalagayan ng Komaki",
+    "d": "Ipinaliliwanag kung bakit ginagawa ang plano, ang kaugnayan nito sa ibang plano at batas, at ang panahon nitong 5 taon, mula fiscal year 2027 hanggang 2031. Pagkatapos, ipinapakita sa datos ang mga galaw sa bansa at prepektura, at sa Komaki ang populasyon, bilang ng ipinanganak, paglipat papasok at palabas, paraan ng pagtatrabaho, at bahagi ng mga babae sa mga konseho at katulad nito.",
+    "n": {
+     "n1": "Sa p. 7 ng draft, nakasaad na pababa ang bilang ng ipinapanganak sa lungsod: 798 noong 2023, 0.6 beses ng 1,330 noong 2014.",
+     "n2": "Sa p. 9 ng draft, nakasaad na sa mga babaeng nagtatrabaho, mas mababa sa Komaki kaysa sa buong bansa at sa Aichi Prefecture ang bahagi ng mga regular na empleyado."
+    },
+    "ask": [
+     "Kailan mo nararamdamang magkaiba ang mga papel ayon sa kasarian, sa bahay, sa trabaho o sa komunidad?",
+     "Ano ang karaniwan mong nararamdaman tungkol sa pagtatrabaho at pagpapalaki ng anak sa Komaki?"
+    ]
+   },
+   "c45": {
+    "l": "Kabanata 4 at 5: pagbabalik-tanaw sa ika-4 na plano, mga hamon ng Komaki, pangunahing ideya at balangkas ng mga hakbang",
+    "d": "Binabalikan ang mga resulta ng ika-4 na plano, mula fiscal year 2022 hanggang 2026, at binubuod sa 3 punto ang mga hamon ng lungsod: kapaligirang madaling salihan at pagkilusan ng mga babae, pag-alis sa pag-iisip na itinatakda ang papel ayon sa kasarian kasabay ng pagpapalaki sa susunod na henerasyon, at komunidad na payapang matitirhan ng lahat. Ipinapakita rin ang pangunahing ideyang batay rito at isang diagram ng lahat ng hakbang.",
+    "n": {
+     "n1": "Sa p. 13 ng draft, nakasaad na 25.6% ang bahagi ng mga babae sa mga konseho at katulad nito noong fiscal year 2025, na mas mababa sa target na 27.0% ng ika-4 na plano.",
+     "n2": "Sa p. 16 ng draft, nakasaad na sa survey kung ano ang dapat pagtuunan ng lungsod mula ngayon, ang pinakamaraming sagot, 53.9%, ay ang pagpapalawak pa ng edukasyon sa pagkakapantay ng lalaki at babae sa mga paaralan."
+    },
+    "ask": [
+     "Anong oras at anong uri ng gawain sa komunidad ang madali mong salihan?",
+     "Sa nakaraang ilang taon, may napansin ka bang pagbabago sa pananaw tungkol sa papel ng mga lalaki at babae?"
+    ]
+   },
+   "g1c": {
+    "l": "Kabanata 6, Pangunahing Layunin I, direksyon 1 hanggang 3: paglahok ng mga babae sa mga lugar ng pagpapasya, balanse ng trabaho at buhay, pagkakapantay ng kasarian sa trabaho",
+    "d": "Dadagdagan ng lungsod ang mga babaeng miyembro ng mga konseho at isusulong ang balanse ng trabaho at buhay. Susuportahan din nito ang parental leave ng mga lalaki, ang pagbabalanse ng trabaho sa pagpapalaki ng anak o pag-aalaga ng kamag-anak, at ang muling pagtatrabaho ng mga babaeng huminto dahil sa panganganak o iba pang dahilan.",
+    "n": {
+     "n1": "Sa p. 26 ng draft, ang target ay itaas ang bahagi ng mga lalaking empleyado ng city hall na kumukuha ng childcare leave mula 81.8% noong fiscal year 2025 tungong 85.0% sa fiscal year 2031.",
+     "n2": "Sa p. 26 ng draft, nakasaad na upang mapagsabay ang trabaho at pagpapalaki ng anak o pag-aalaga ng kamag-anak, ipapaalam nang malawakan ang mga sistema ng childcare at pag-aalaga at pagbubutihin ang mga serbisyo."
+    },
+    "ask": [
+     "Kapag pinagsasabay ang trabaho at pagpapalaki ng anak o pag-aalaga ng kamag-anak, ano ang nakatulong at ano ang mahirap?",
+     "Sa pinagtatrabahuhan mo, madali ba ang pagkuha ng leave para sa pagpapalaki ng anak o pag-aalaga ng kamag-anak?"
+    ]
+   },
+   "g1d": {
+    "l": "Kabanata 6, Pangunahing Layunin I, direksyon 4: komunidad na pinipili rin ng kababaihan at kabataan (tirahan, daycare, pag-aalaga ng batang may sakit, samahan ng kapitbahayan)",
+    "d": "Babayaran ng lungsod ang bahagi ng gastos sa pagtatayo o pagbili ng bahay ng mga batang pamilyang ikinakasal o nagpapalaki ng anak. Dadagdagan nito ang puwesto sa daycare, after-school children's club, at pag-aalaga ng maysakit na bata, na may target na bawasan ang net na paglipat palabas ng mga edad 20–40 (3-taong average) mula 329 tungong 200.",
+    "n": {
+     "n1": "Sa p. 36 ng draft, nakasaad na batay sa kabuuang paglalagay ng mga pasilidad sa lungsod at sa pangangailangan ng lugar, pag-aaralan at itataguyod ang paglalagay ng sentro para sa pag-aalaga sa mga batang may sakit sa silangang lugar.",
+     "n2": "Sa p. 27 ng draft, ang target ay bawasan mula 329 tungong 200 ang bilang ng mga taong nasa edad 20 hanggang 40 na mas marami ang lumilipat palabas kaysa papasok (3-taong average)."
+    },
+    "ask": [
+     "Nang biglang nilagnat ang anak mo, ano ang ginawa mo tungkol sa trabaho at sa mapag-iiwanan?",
+     "Ano ang nagpasya sa pagpili mo ng lungsod na titirhan?"
+    ]
+   },
+   "g21": {
+    "l": "Kabanata 6, Pangunahing Layunin II, direksyon 1: pagpapalaganap ng pag-unawa sa pagkakapantay ng kasarian (pagpapaalam, mga pagkakataong matuto)",
+    "d": "Sinasabing palalawakin ang pag-unawa sa pagkakapantay ng kasarian sa pamamagitan ng newsletter at website ng lungsod, at titipunin at ipapaalam din ang mga galaw sa bansa, prepektura at ibang bansa. Magkakaroon ng mga pagkakataong matuto para sa bawat henerasyon, at isusulong ang pagpapalaganap para alisin ang pag-iisip na itinatakda ang papel ayon sa kasarian at ang mga di-sinasadyang akala na nananatili sa tahanan, paaralan at komunidad.",
+    "n": {
+     "n1": "Sa p. 28 ng draft, ang target ay itaas ang bahagi ng mga lalaking tutol sa pagtatakda ng papel ayon sa kasarian mula 77.7% noong fiscal year 2025 tungong 81.0% sa fiscal year 2031.",
+     "n2": "Sa p. 28 ng draft, ang target ay itaas ang bilang ng mga lalaking sumasali sa mga kurso ng mga child-rearing support room mula 285 noong fiscal year 2025 tungong 290 sa fiscal year 2031."
+    },
+    "ask": [
+     "Sa bahay ninyo, paano ninyo pinagpapasyahan ang hatian sa gawaing-bahay at pag-aalaga ng anak?",
+     "May narinig ka na bang “dahil lalaki ka” o “dahil babae ka” na nanatili sa isip mo?"
+    ]
+   },
+   "g22": {
+    "l": "Kabanata 6, Pangunahing Layunin II, direksyon 2: pagkakapantay ng kasarian para sa mga bata (landas sa hinaharap, sex education, career education)",
+    "d": "Sinasabing upang makapag-isip ang mga bata ng kanilang pamumuhay at landas nang hindi nalilimitahan ng kasarian, dadagdagan ang mga pagkakataong matuto at sumubok sa pamamagitan ng “Children's Dream and Challenge Program” at iba pa. Pagbubutihin din ang gabay tungkol sa sekswalidad na angkop sa paglaki, at isusulong ang career education na nagpapalakas ng kakayahang tumayo sa sariling paa.",
+    "n": {
+     "n1": "Sa p. 29 ng draft, ang target ay itaas ang bahagi ng mga batang may pangarap at layunin sa hinaharap mula 80.4% noong fiscal year 2025 tungong 85.0% sa fiscal year 2031.",
+     "n2": "Sa p. 29 ng draft, ang target ay itaas ang bahagi ng mga paaralang nagsasagawa ng “kurikulum sa buhay at sekswalidad (2 oras)” mula 92.0% noong fiscal year 2025 tungong 100% sa fiscal year 2031."
+    },
+    "ask": [
+     "Ano ang pinag-uusapan ninyo ng anak mo tungkol sa pangarap at landas sa hinaharap?",
+     "Saan at kanino sa palagay mo dapat matutunan ng mga bata ang tungkol sa katawan at sekswalidad?"
+    ]
+   },
+   "g31": {
+    "l": "Kabanata 6, Pangunahing Layunin III, direksyon 1: suporta sa mga taong may iba't ibang hirap (nakatatanda, taong may kapansanan, pamilyang may iisang magulang, dayuhan)",
+    "d": "Sinasabing pagbubutihin ang konsultasyon at suporta sa trabaho upang makapamuhay nang malaya sa komunidad ang mga nakatatanda at taong may kapansanan. Para sa mga pamilyang may iisang magulang, binabanggit ang konsultasyon, kasunduan sa child support, at suporta sa trabaho. Isusulong din ang impormasyon tungkol sa mga klinikang bukas kapag holiday at ang paglikha ng kapaligirang payapang matitirhan ng mga dayuhan at ng kanilang pamilya.",
+    "n": {
+     "n1": "Sa p. 31 ng draft, ang target ay itaas ang bahagi ng mga single parent na may kasunduan sa child support mula 21.4% noong fiscal year 2025 tungong 30.0% sa fiscal year 2031.",
+     "n2": "Sa p. 31 ng draft, ang target ay itaas ang bahagi ng mga residenteng nakadaramang kailangan ang pakikisama sa mga dayuhan mula 78.9% noong fiscal year 2025 tungong 81.8% sa fiscal year 2031."
+    },
+    "ask": [
+     "Kapag may problema ka sa pagpapalaki ng anak, pag-aalaga ng kamag-anak o pera, sino ang unang sinasangguni mo?",
+     "Nang bigla kang nakaramdam ng sakit sa araw ng holiday, paano mo nalaman kung saan pupunta?"
+    ]
+   },
+   "g32": {
+    "l": "Kabanata 6, Pangunahing Layunin III, direksyon 2: pagkakapantay ng kasarian sa paghahanda sa sakuna (disaster drill, pagpapatakbo ng evacuation center)",
+    "d": "Sinasabing palalawakin ang paglahok ng mga babae sa mga lugar kung saan ipinapasya ang tungkol sa paghahanda sa sakuna at sa mismong lugar ng pagtugon sa sakuna. Tungkol sa pagpapatakbo ng mga evacuation center, patuloy na ipapaalam sa pamamagitan ng mga drill at iba pa ang pagsasama ng pananaw ng pagkakapantay ng kasarian.",
+    "n": {
+     "n1": "Sa p. 31 ng draft, ang target ay itaas ang paglahok ng mga babae sa mga disaster drill ng distrito mula 36.5% noong fiscal year 2025 tungong 50.0% sa fiscal year 2031.",
+     "n2": "Sa p. 19 ng draft, nakasaad na karamihan sa mga miyembrong may kinalaman sa paghahanda sa sakuna ay lalaki at inaakalang may kapaligirang mahirap salihan ng mga babae, kaya kailangang repasuhin ang paraan ng pagpapatakbo."
+    },
+    "ask": [
+     "Ano ang dahilan kung bakit ka sumali, o hindi sumali, sa disaster drill ng distrito ninyo?",
+     "Kung kailangan mong manatili nang ilang araw sa evacuation center, anong mga lugar o gamit ang magpapanatag sa iyo?"
+    ]
+   },
+   "g3b": {
+    "l": "Kabanata 6, Pangunahing Layunin III, direksyon 3: pagsusulong ng paggalang sa karapatang pantao at pag-aalis ng lahat ng anyo ng karahasan (domestic violence, harassment, pagkakaiba-iba ng kasarian)",
+    "d": "Sinasabing isusulong ang edukasyon at pagpapalaganap para palalimin ang pag-unawa sa iba't ibang isyu ng karapatang pantao, at maglalagay ng tanggapang mapagsasangguniang payapa ng mga babae. Ipapaalam ang impormasyon para maiwasan ang harassment, sexual violence, domestic violence at stalking, at isusulong din ang pag-unawa sa pagkakaiba-iba ng kasarian at ang pagpapakilala sa sistema ng deklarasyon ng partnership at ng pamilya.",
+    "n": {
+     "n1": "Sa p. 19 ng draft, nakasaad na sa survey tungkol sa mga tanggapan ng konsultasyon para sa domestic violence at sexual violence, kahit ang pinakakilalang tanggapan ay alam lamang ng 28.9%, at ang “Komaki Women's Consultation” ay alam ng 28.3%.",
+     "n2": "Sa p. 32 ng draft, ang bilang ng mga paliwanag at training para sa mga nursery, paaralan at iba pa ay 40 noong fiscal year 2025, at 40 din ang target para sa fiscal year 2031."
+    },
+    "ask": [
+     "Nakakita o nakarinig ka na ba saanman ng mga tanggapan ng konsultasyon para sa domestic violence o harassment?",
+     "Kapag nagsasangguni ka tungkol sa problema, alin ang mas madali para sa iyo: telepono, harapan, o social media?"
+    ]
+   },
+   "g3c": {
+    "l": "Kabanata 6, Pangunahing Layunin III, direksyon 4: suporta sa kalusugan sa buong buhay (health checkup, pagbubuntis at panganganak)",
+    "d": "Sinasabing lilikha ng kapaligirang madaling magpalusog, sa pamamagitan ng sistemang nag-iipon ng puntos sa ehersisyo at checkup at sa pamamagitan ng palakasan. Hihikayatin din ang pagpapa-screening sa breast cancer. Palalawakin ang kamalayan sa karapatang magpasya para sa sarili tungkol sa pagbubuntis at panganganak, at maglalagay ng sistemang makapagsasangguni sa mga propesyonal mula pagbubuntis hanggang pagpapalaki ng anak.",
+    "n": {
+     "n1": "Sa p. 33 ng draft, nakasaad na maglalagay ng sistemang makapagsasangguni sa mga propesyonal anumang oras, na may tuloy-tuloy na suporta mula pagbubuntis hanggang panganganak at pagpapalaki ng anak.",
+     "n2": "Sa p. 33 ng draft, ang target ay itaas ang rate ng breast cancer screening mula 3.7% noong fiscal year 2025 tungong 4.3% sa fiscal year 2031."
+    },
+    "ask": [
+     "Noong buntis ka o nagpapalaki ng anak, may tao o lugar ba na mabuting napagsanggunian mo?",
+     "Nang magpa-checkup o screening ka, kumusta ang pagpapa-reserve, oras at lugar?"
+    ]
+   },
+   "c7": {
+    "l": "Kabanata 7: pagsasagawa ng plano (balangkas, pagtutulungan ng lungsod, mga residente at negosyo, listahan ng mga indicator)",
+    "d": "Para sa bawat hakbang, inililista ng plano ang numero para sa fiscal 2025 at ang target para sa fiscal 2031. Walang target ang mga indicator na ang pagtaas o pagbaba mismo ay hindi resulta, gaya ng bilang ng konsultasyon.",
+    "n": {
+     "n1": "Sa p. 35 ng draft, nakasaad na susuriin ang resulta sa bawat fiscal year, magtatakda ng target kada taon, at pamamahalaan ang takbo ng plano.",
+     "n2": "Sa p. 35 ng draft, nakasaad na sa huling taon ng plano, susuriin kung hanggang saan naabot ang mga target at gagamitin ang resulta sa susunod na plano."
+    },
+    "ask": [
+     "Sa anong paraan magiging pinakamadali para sa iyo na masubaybayan ang takbo ng plano?",
+     "Sa listahan ng mga indicator, aling mga bilang ang pakiramdam mong pinakamalapit sa buhay mo?"
+    ]
+   }
+  },
+  "es": {
+   "c1": {
+    "l": "Capítulos 1 a 3: propósito del plan, situación social en torno a la igualdad de género, situación actual de Komaki",
+    "d": "Explica por qué se hace el plan, su relación con otros planes y leyes, y el período de 5 años, del año fiscal 2027 al 2031. Luego muestra con datos las tendencias del país y de la prefectura y, en Komaki, la población, los nacimientos, las llegadas y salidas, las formas de trabajo y la proporción de mujeres en consejos y órganos similares.",
+    "n": {
+     "n1": "En la p. 7 del borrador se indica que los nacimientos en la ciudad tienden a bajar: 798 en 2023, 0,6 veces los 1.330 de 2014.",
+     "n2": "En la p. 9 del borrador se indica que, entre las mujeres que trabajan, la proporción de las que tienen empleo regular es menor en Komaki que en el país y en la prefectura de Aichi."
+    },
+    "ask": [
+     "¿En qué momentos, en casa, en el trabajo o en la comunidad, siente que los papeles son distintos según el género?",
+     "¿Cómo se siente normalmente respecto a trabajar y a criar hijos en Komaki?"
+    ]
+   },
+   "c45": {
+    "l": "Capítulos 4 y 5: balance del 4.º plan, desafíos de Komaki, idea básica y estructura de las medidas",
+    "d": "Hace un balance de los resultados del 4.º plan, del año fiscal 2022 al 2026, y resume los desafíos de la ciudad en 3 puntos: un entorno en que las mujeres participen y actúen con facilidad, el fin de la idea de fijar papeles según el género junto con la formación de la próxima generación, y una comunidad en que todos vivan con tranquilidad. También muestra la idea básica basada en esto y un diagrama de todas las medidas.",
+    "n": {
+     "n1": "En la p. 13 del borrador se indica que la proporción de mujeres en consejos y órganos similares fue de 25,6% en el año fiscal 2025, por debajo de la meta de 27,0% del 4.º plan.",
+     "n2": "En la p. 16 del borrador se indica que, en una encuesta que preguntó en qué debe esforzarse la ciudad de ahora en adelante, lo más mencionado, con 53,9%, fue avanzar más en la educación para la igualdad entre hombres y mujeres en las escuelas."
+    },
+    "ask": [
+     "¿En qué horarios y con qué contenido le resulta fácil participar en actividades de la comunidad?",
+     "En los últimos años, ¿ha sentido que cambió la forma de pensar sobre los papeles de hombres y mujeres?"
+    ]
+   },
+   "g1c": {
+    "l": "Capítulo 6, Meta básica I, direcciones 1 a 3: más mujeres en los espacios de decisión, equilibrio entre trabajo y vida, igualdad de género en el trabajo",
+    "d": "La ciudad aumentará el número de mujeres en los consejos y promoverá el equilibrio entre trabajo y vida personal. También apoyará la licencia de paternidad, la conciliación del trabajo con la crianza y el cuidado de familiares, y el regreso al trabajo de mujeres que lo dejaron por el parto u otros motivos.",
+    "n": {
+     "n1": "En la p. 26 del borrador, la meta es subir la proporción de empleados hombres de la municipalidad que toman licencia para criar hijos de 81,8% en el año fiscal 2025 a 85,0% en el 2031.",
+     "n2": "En la p. 26 del borrador se indica que, para que las personas concilien el trabajo con la crianza y el cuidado de familiares, se difundirán ampliamente los sistemas de guardería y de cuidado y se ampliarán los servicios."
+    },
+    "ask": [
+     "Al conciliar el trabajo con la crianza o el cuidado de familiares, ¿qué le ayudó y qué le resultó difícil?",
+     "En su lugar de trabajo, ¿es fácil tomar licencia para criar hijos o cuidar a familiares?"
+    ]
+   },
+   "g1d": {
+    "l": "Capítulo 6, Meta básica I, dirección 4: una comunidad elegida también por mujeres y jóvenes (vivienda, guardería, cuidado de niños enfermos, juntas vecinales)",
+    "d": "La ciudad cubrirá parte del costo de construir o comprar una vivienda para jóvenes que se casan o crían hijos. Ampliará los cupos en guarderías, clubes extraescolares y cuidado de niños enfermos, con la meta de reducir la salida neta de personas de 20 a 40 años (promedio de 3 años) de 329 a 200.",
+    "n": {
+     "n1": "En la p. 36 del borrador se indica que, según la distribución de las instalaciones de toda la ciudad y las necesidades de la zona, se estudiará y promoverá un punto de cuidado de niños enfermos en la zona este.",
+     "n2": "En la p. 27 del borrador, la meta es reducir de 329 a 200 el número de personas de 20 a 40 y tantos años que se van de la ciudad por encima de las que llegan (promedio de 3 años)."
+    },
+    "ask": [
+     "Cuando su hijo tuvo fiebre de repente, ¿qué hizo con el trabajo y con dónde dejarlo?",
+     "¿Qué fue lo decisivo cuando eligió la ciudad donde vivir?"
+    ]
+   },
+   "g21": {
+    "l": "Capítulo 6, Meta básica II, dirección 1: promover la comprensión de la igualdad de género (difusión, oportunidades de aprender)",
+    "d": "Dice que la comprensión de la igualdad de género se ampliará con el boletín y el sitio web de la ciudad, y que también se reunirá y difundirá lo que ocurre en el país, la prefectura y el exterior. Además, habrá oportunidades de aprender para todas las generaciones y acciones de concientización para acabar con la idea de fijar papeles según el género y con los prejuicios inconscientes que quedan en el hogar, la escuela y la comunidad.",
+    "n": {
+     "n1": "En la p. 28 del borrador, la meta es subir la proporción de hombres que no están de acuerdo con fijar papeles según el género de 77,7% en el año fiscal 2025 a 81,0% en el 2031.",
+     "n2": "En la p. 28 del borrador, la meta es subir el número de hombres que participan en los cursos de las salas de apoyo a la crianza de 285 en el año fiscal 2025 a 290 en el 2031."
+    },
+    "ask": [
+     "En su casa, ¿cómo deciden el reparto de las tareas del hogar y del cuidado de los hijos?",
+     "¿Alguna vez le dijeron algo como “porque eres hombre” o “porque eres mujer” que se le haya quedado grabado?"
+    ]
+   },
+   "g22": {
+    "l": "Capítulo 6, Meta básica II, dirección 2: igualdad de género para los niños (futuro, educación sexual, orientación profesional)",
+    "d": "Dice que, para que los niños piensen en su forma de vivir y en su futuro sin limitarse por el género, se ampliarán las oportunidades de aprender y de experimentar mediante el “Programa de Sueños y Desafíos de los Niños” y otros. También dice que se reforzará la orientación sobre sexualidad adecuada al crecimiento y que habrá orientación profesional para desarrollar la capacidad de valerse por sí mismos.",
+    "n": {
+     "n1": "En la p. 29 del borrador, la meta es subir la proporción de niños que tienen sueños y metas para el futuro de 80,4% en el año fiscal 2025 a 85,0% en el 2031.",
+     "n2": "En la p. 29 del borrador, la meta es subir la proporción de escuelas que dan el “currículo de vida y sexualidad (2 horas)” de 92,0% en el año fiscal 2025 a 100% en el 2031."
+    },
+    "ask": [
+     "¿Qué conversa con su hijo sobre sus sueños y su futuro?",
+     "¿Dónde y con quién cree que los niños deberían aprender sobre el cuerpo y la sexualidad?"
+    ]
+   },
+   "g31": {
+    "l": "Capítulo 6, Meta básica III, dirección 1: apoyo a personas con diversas dificultades (personas mayores, personas con discapacidad, familias monoparentales, extranjeros)",
+    "d": "Dice que se ampliarán la orientación y el apoyo laboral para que las personas mayores y las personas con discapacidad vivan de forma independiente en la comunidad. Para las familias monoparentales, menciona orientación, acuerdo sobre la pensión alimenticia y apoyo laboral. También dice que habrá información sobre centros de salud que atienden en días festivos y que se creará un ambiente en que los extranjeros y sus familias vivan con tranquilidad.",
+    "n": {
+     "n1": "En la p. 31 del borrador, la meta es subir la proporción de padres y madres solos que tienen un acuerdo sobre la pensión alimenticia de 21,4% en el año fiscal 2025 a 30,0% en el 2031.",
+     "n2": "En la p. 31 del borrador, la meta es subir la proporción de residentes que sienten que es necesario convivir con los extranjeros de 78,9% en el año fiscal 2025 a 81,8% en el 2031."
+    },
+    "ask": [
+     "Cuando tiene problemas con la crianza, el cuidado de familiares o el dinero, ¿a quién consulta primero?",
+     "Cuando se sintió mal de repente en un día festivo, ¿cómo averiguó adónde ir?"
+    ]
+   },
+   "g32": {
+    "l": "Capítulo 6, Meta básica III, dirección 2: igualdad de género en la prevención de desastres (simulacros, gestión de refugios)",
+    "d": "Dice que se ampliará la participación de las mujeres en los espacios donde se decide sobre prevención de desastres y en el lugar donde se atiende un desastre. Sobre la gestión de los refugios, dice que se seguirá difundiendo, mediante simulacros y otras acciones, la incorporación de la perspectiva de igualdad de género.",
+    "n": {
+     "n1": "En la p. 31 del borrador, la meta es subir la participación de las mujeres en los simulacros de desastre de los distritos de 36,5% en el año fiscal 2025 a 50,0% en el 2031.",
+     "n2": "En la p. 19 del borrador se indica que la mayoría de los miembros relacionados con la prevención de desastres son hombres y que se considera que hay un ambiente en que a las mujeres les cuesta participar, por lo que es necesario revisar la forma de hacer las cosas."
+    },
+    "ask": [
+     "¿Por qué participó, o no, en el simulacro de desastre de su distrito?",
+     "Si tuviera que pasar varios días en un refugio, ¿qué lugares u objetos le darían tranquilidad?"
+    ]
+   },
+   "g3b": {
+    "l": "Capítulo 6, Meta básica III, dirección 3: promoción del respeto a los derechos humanos y fin de toda forma de violencia (violencia doméstica, acoso, diversidad sexual)",
+    "d": "Dice que se harán educación y concientización para profundizar la comprensión de distintos problemas de derechos humanos y que habrá una ventanilla donde las mujeres puedan consultar con tranquilidad. Se difundirá información para prevenir el acoso, la violencia sexual, la violencia doméstica y el hostigamiento, y también se promoverá la comprensión de la diversidad sexual y se dará a conocer el sistema de declaración de pareja y de familia.",
+    "n": {
+     "n1": "En la p. 19 del borrador se indica que, en una encuesta sobre las ventanillas de consulta por violencia doméstica y sexual, incluso la más conocida era conocida solo por 28,9% de las personas, y la “Consulta para Mujeres de Komaki”, por 28,3%.",
+     "n2": "En la p. 32 del borrador, el número de explicaciones y capacitaciones para guarderías, escuelas y otros lugares es de 40 en el año fiscal 2025, y la meta para el 2031 también es 40."
+    },
+    "ask": [
+     "¿Ha visto u oído en algún lugar sobre ventanillas de consulta por violencia doméstica o acoso?",
+     "Al consultar un problema, ¿cuál le resulta más fácil: por teléfono, en persona o por redes sociales?"
+    ]
+   },
+   "g3c": {
+    "l": "Capítulo 6, Meta básica III, dirección 4: apoyo a la salud a lo largo de la vida (chequeos, embarazo y parto)",
+    "d": "Dice que se creará un ambiente en que es fácil cuidar la salud, mediante un sistema que acumula puntos con el ejercicio y los chequeos y mediante el deporte. También se invitará a hacerse el examen de cáncer de mama. Dice que se ampliará la conciencia sobre el derecho a decidir por sí misma sobre el embarazo y el parto, y que habrá un sistema para consultar a profesionales desde el embarazo hasta la crianza.",
+    "n": {
+     "n1": "En la p. 33 del borrador se indica que habrá un sistema para consultar a profesionales en cualquier momento, con apoyo continuo desde el embarazo hasta el parto y la crianza.",
+     "n2": "En la p. 33 del borrador, la meta es subir la tasa de examen de cáncer de mama de 3,7% en el año fiscal 2025 a 4,3% en el 2031."
+    },
+    "ask": [
+     "Durante el embarazo o la crianza, ¿hubo alguna persona o lugar al que fue bueno haber consultado?",
+     "Cuando fue a un chequeo o examen, ¿cómo fueron la reserva, el horario y el lugar?"
+    ]
+   },
+   "c7": {
+    "l": "Capítulo 7: ejecución del plan (estructura, colaboración entre ciudad, residentes y empresas, lista de indicadores)",
+    "d": "Para cada acción, el plan enumera la cifra del año fiscal 2025 y la meta del año fiscal 2031. Los indicadores en que subir o bajar no es un resultado en sí, como el número de consultas, no tienen meta.",
+    "n": {
+     "n1": "En la p. 35 del borrador se indica que se verificarán los resultados de cada año fiscal, se fijarán metas por año fiscal y se controlará el avance.",
+     "n2": "En la p. 35 del borrador se indica que, en el último año del plan, se verificará hasta qué punto se alcanzaron las metas y el resultado se usará en el plan siguiente."
+    },
+    "ask": [
+     "¿De qué forma le resultaría más fácil seguir el avance del plan?",
+     "Al mirar la lista de indicadores, ¿qué cifras siente más relacionadas con su vida?"
+    ]
+   }
+  },
   "zh": {
    "c1": {
     "l": "第1章～第3章 计划的宗旨、围绕男女共同参与的社会状况、小牧市的现状",
@@ -1260,6 +1658,140 @@
     "ask": [
      "用什么方式告知计划的进展，您觉得比较容易看懂？",
      "看指标一览时，您觉得哪些数字与自己的生活关系比较密切？"
+    ]
+   }
+  },
+  "id": {
+   "c1": {
+    "l": "Bab 1 sampai 3: tujuan rencana, keadaan sosial seputar kesetaraan gender, keadaan Komaki saat ini",
+    "d": "Menjelaskan alasan rencana dibuat, hubungannya dengan rencana dan undang-undang lain, serta jangka waktu 5 tahun, dari tahun fiskal 2027 sampai 2031. Selanjutnya, rancangan menunjukkan dengan data perkembangan di tingkat nasional dan prefektur, serta di Komaki: penduduk, jumlah kelahiran, perpindahan masuk dan keluar, cara bekerja, dan proporsi perempuan di dewan dan badan sejenis.",
+    "n": {
+     "n1": "Pada hlm. 7 rancangan disebutkan bahwa jumlah kelahiran di kota cenderung menurun: 798 pada 2023, 0,6 kali dari 1.330 pada 2014.",
+     "n2": "Pada hlm. 9 rancangan disebutkan bahwa di antara perempuan yang bekerja, proporsi pegawai tetap di Komaki lebih rendah daripada secara nasional dan di Prefektur Aichi."
+    },
+    "ask": [
+     "Kapan Anda merasa peran berbeda menurut jenis kelamin, di rumah, di tempat kerja, atau di lingkungan?",
+     "Bagaimana perasaan Anda sehari-hari tentang bekerja dan membesarkan anak di Komaki?"
+    ]
+   },
+   "c45": {
+    "l": "Bab 4 dan 5: tinjauan rencana ke-4, masalah Komaki, gagasan dasar dan struktur langkah",
+    "d": "Meninjau hasil rencana ke-4, tahun fiskal 2022 sampai 2026, dan merangkum masalah kota dalam 3 hal: lingkungan yang membuat perempuan mudah ikut serta dan berperan, penghapusan anggapan bahwa peran ditentukan oleh jenis kelamin sekaligus pembinaan generasi berikutnya, dan masyarakat tempat semua orang dapat hidup dengan tenang. Rancangan juga menunjukkan gagasan dasar berdasarkan hal itu dan bagan seluruh langkah.",
+    "n": {
+     "n1": "Pada hlm. 13 rancangan disebutkan bahwa proporsi perempuan di dewan dan badan sejenis adalah 25,6% pada tahun fiskal 2025, di bawah target rencana ke-4 sebesar 27,0%.",
+     "n2": "Pada hlm. 16 rancangan disebutkan bahwa dalam survei tentang hal yang perlu diutamakan kota ke depan, jawaban terbanyak, 53,9%, adalah memajukan lagi pendidikan kesetaraan laki-laki dan perempuan di sekolah."
+    },
+    "ask": [
+     "Pada jam dan dengan isi seperti apa Anda mudah ikut kegiatan lingkungan?",
+     "Dalam beberapa tahun terakhir, apakah Anda merasa cara berpikir tentang peran laki-laki dan perempuan berubah?"
+    ]
+   },
+   "g1c": {
+    "l": "Bab 6, Tujuan Dasar I, arah 1 sampai 3: keterlibatan perempuan di tempat pengambilan keputusan, keseimbangan kerja dan kehidupan, kesetaraan gender di tempat kerja",
+    "d": "Kota akan menambah anggota perempuan di dewan-dewan dan mendorong keseimbangan kerja dan kehidupan. Kota juga mendukung cuti pengasuhan bagi laki-laki, keseimbangan antara pekerjaan dan pengasuhan atau perawatan keluarga, serta kembalinya perempuan yang berhenti bekerja karena melahirkan atau alasan lain.",
+    "n": {
+     "n1": "Pada hlm. 26 rancangan, target menaikkan proporsi pegawai laki-laki balai kota yang mengambil cuti pengasuhan anak dari 81,8% pada tahun fiskal 2025 menjadi 85,0% pada tahun fiskal 2031.",
+     "n2": "Pada hlm. 26 rancangan disebutkan bahwa agar pekerjaan dapat dipadukan dengan pengasuhan anak atau perawatan keluarga, sistem penitipan dan perawatan akan disosialisasikan secara luas dan layanannya ditingkatkan."
+    },
+    "ask": [
+     "Saat memadukan pekerjaan dengan pengasuhan anak atau perawatan keluarga, apa yang membantu dan apa yang sulit?",
+     "Di tempat kerja Anda, apakah mudah mengambil cuti untuk pengasuhan anak atau perawatan keluarga?"
+    ]
+   },
+   "g1d": {
+    "l": "Bab 6, Tujuan Dasar I, arah 4: daerah yang juga dipilih perempuan dan anak muda (hunian, penitipan anak, perawatan anak sakit, paguyuban lingkungan)",
+    "d": "Kota akan menanggung sebagian biaya membangun atau membeli rumah bagi generasi muda yang menikah atau sedang membesarkan anak. Kota akan menambah tempat di tempat penitipan anak, klub anak sepulang sekolah, dan perawatan anak sakit, dengan target menurunkan selisih pindah keluar penduduk usia 20–40 tahun (rata-rata 3 tahun) dari 329 menjadi 200.",
+    "n": {
+     "n1": "Pada hlm. 36 rancangan disebutkan bahwa, dengan mempertimbangkan penempatan fasilitas di seluruh kota dan kebutuhan setempat, penempatan titik perawatan anak sakit di wilayah timur akan dikaji dan didorong.",
+     "n2": "Pada hlm. 27 rancangan, target menurunkan dari 329 menjadi 200 jumlah orang berusia 20-an sampai 40-an yang pindah keluar melebihi yang pindah masuk (rata-rata 3 tahun)."
+    },
+    "ask": [
+     "Saat anak Anda tiba-tiba demam, apa yang Anda lakukan soal pekerjaan dan tempat menitipkannya?",
+     "Apa yang menentukan pilihan Anda atas kota tempat tinggal?"
+    ]
+   },
+   "g21": {
+    "l": "Bab 6, Tujuan Dasar II, arah 1: mendorong pemahaman kesetaraan gender (sosialisasi, kesempatan belajar)",
+    "d": "Disebutkan bahwa pemahaman kesetaraan gender akan diperluas melalui buletin dan situs web kota, dan perkembangan di tingkat nasional, prefektur, dan luar negeri juga dikumpulkan dan diinformasikan. Akan ada kesempatan belajar bagi semua generasi, dan penyadaran untuk menghapus anggapan bahwa peran ditentukan oleh jenis kelamin serta prasangka tanpa sadar yang tersisa di rumah, sekolah, dan lingkungan.",
+    "n": {
+     "n1": "Pada hlm. 28 rancangan, target menaikkan proporsi laki-laki yang menentang penentuan peran berdasarkan jenis kelamin dari 77,7% pada tahun fiskal 2025 menjadi 81,0% pada tahun fiskal 2031.",
+     "n2": "Pada hlm. 28 rancangan, target menaikkan jumlah laki-laki yang mengikuti kursus ruang dukungan pengasuhan anak dari 285 pada tahun fiskal 2025 menjadi 290 pada tahun fiskal 2031."
+    },
+    "ask": [
+     "Di rumah Anda, bagaimana pembagian pekerjaan rumah dan pengasuhan anak ditentukan?",
+     "Apakah pernah ada ucapan seperti “karena kamu laki-laki” atau “karena kamu perempuan” yang masih Anda ingat?"
+    ]
+   },
+   "g22": {
+    "l": "Bab 6, Tujuan Dasar II, arah 2: kesetaraan gender bagi anak (masa depan, pendidikan seks, pendidikan karier)",
+    "d": "Disebutkan bahwa agar anak dapat memikirkan cara hidup dan masa depannya tanpa dibatasi jenis kelamin, kesempatan belajar dan mencoba akan ditambah melalui “Program Mimpi dan Tantangan Anak” dan lainnya. Bimbingan tentang seksualitas yang sesuai dengan pertumbuhan juga akan ditingkatkan, dan pendidikan karier untuk membangun kemampuan mandiri akan dilanjutkan.",
+    "n": {
+     "n1": "Pada hlm. 29 rancangan, target menaikkan proporsi anak yang memiliki mimpi dan tujuan masa depan dari 80,4% pada tahun fiskal 2025 menjadi 85,0% pada tahun fiskal 2031.",
+     "n2": "Pada hlm. 29 rancangan, target menaikkan proporsi sekolah yang menyelenggarakan “kurikulum kehidupan dan seksualitas (2 jam)” dari 92,0% pada tahun fiskal 2025 menjadi 100% pada tahun fiskal 2031."
+    },
+    "ask": [
+     "Apa yang Anda bicarakan dengan anak Anda tentang mimpi dan masa depannya?",
+     "Di mana dan dari siapa menurut Anda anak sebaiknya belajar tentang tubuh dan seksualitas?"
+    ]
+   },
+   "g31": {
+    "l": "Bab 6, Tujuan Dasar III, arah 1: dukungan bagi orang yang menghadapi berbagai kesulitan (lansia, penyandang disabilitas, keluarga orang tua tunggal, warga asing)",
+    "d": "Disebutkan bahwa konsultasi dan dukungan kerja akan ditingkatkan agar lansia dan penyandang disabilitas dapat hidup mandiri di lingkungan. Bagi keluarga orang tua tunggal, disebut konsultasi, kesepakatan tunjangan anak, dan dukungan kerja. Informasi tentang fasilitas kesehatan yang buka pada hari libur juga akan diberikan, dan lingkungan tempat warga asing beserta keluarganya dapat hidup dengan tenang akan diupayakan.",
+    "n": {
+     "n1": "Pada hlm. 31 rancangan, target menaikkan proporsi orang tua tunggal yang memiliki kesepakatan tunjangan anak dari 21,4% pada tahun fiskal 2025 menjadi 30,0% pada tahun fiskal 2031.",
+     "n2": "Pada hlm. 31 rancangan, target menaikkan proporsi warga yang merasa perlu hidup berdampingan dengan warga asing dari 78,9% pada tahun fiskal 2025 menjadi 81,8% pada tahun fiskal 2031."
+    },
+    "ask": [
+     "Saat kesulitan soal pengasuhan anak, perawatan keluarga, atau uang, kepada siapa Anda berkonsultasi lebih dulu?",
+     "Saat tiba-tiba merasa tidak enak badan pada hari libur, bagaimana Anda mencari tempat yang dituju?"
+    ]
+   },
+   "g32": {
+    "l": "Bab 6, Tujuan Dasar III, arah 2: kesetaraan gender dalam penanggulangan bencana (latihan bencana, pengelolaan tempat pengungsian)",
+    "d": "Disebutkan bahwa keikutsertaan perempuan akan diperluas di tempat pengambilan keputusan tentang penanggulangan bencana dan di lapangan saat bencana ditangani. Tentang pengelolaan tempat pengungsian, penerapan sudut pandang kesetaraan gender akan terus disosialisasikan melalui latihan dan cara lain.",
+    "n": {
+     "n1": "Pada hlm. 31 rancangan, target menaikkan keikutsertaan perempuan dalam latihan bencana distrik dari 36,5% pada tahun fiskal 2025 menjadi 50,0% pada tahun fiskal 2031.",
+     "n2": "Pada hlm. 19 rancangan disebutkan bahwa sebagian besar anggota yang terlibat dalam penanggulangan bencana adalah laki-laki dan dianggap ada suasana yang menyulitkan perempuan ikut serta, sehingga cara pelaksanaannya perlu ditinjau."
+    },
+    "ask": [
+     "Apa alasan Anda ikut, atau tidak ikut, latihan bencana di distrik Anda?",
+     "Jika harus tinggal beberapa hari di tempat pengungsian, tempat atau barang seperti apa yang membuat Anda tenang?"
+    ]
+   },
+   "g3b": {
+    "l": "Bab 6, Tujuan Dasar III, arah 3: mendorong penghormatan hak asasi manusia dan penghapusan segala kekerasan (kekerasan dalam rumah tangga, pelecehan, keragaman seksual)",
+    "d": "Disebutkan bahwa pendidikan dan penyadaran akan dilanjutkan untuk memperdalam pemahaman berbagai masalah hak asasi manusia, dan akan ada tempat konsultasi yang dapat didatangi perempuan dengan tenang. Informasi untuk mencegah pelecehan, kekerasan seksual, kekerasan dalam rumah tangga, dan penguntitan akan diberikan, serta pemahaman tentang keragaman seksual dan sistem pernyataan kemitraan dan keluarga akan disosialisasikan.",
+    "n": {
+     "n1": "Pada hlm. 19 rancangan disebutkan bahwa dalam survei tentang tempat konsultasi kekerasan dalam rumah tangga dan kekerasan seksual, bahkan tempat yang paling dikenal hanya diketahui 28,9% orang, dan “Konsultasi Perempuan Komaki” diketahui 28,3%.",
+     "n2": "Pada hlm. 32 rancangan, jumlah penjelasan dan pelatihan untuk tempat penitipan anak, sekolah, dan lainnya adalah 40 pada tahun fiskal 2025, dan target tahun fiskal 2031 juga 40."
+    },
+    "ask": [
+     "Pernahkah Anda melihat atau mendengar tempat konsultasi kekerasan dalam rumah tangga atau pelecehan di suatu tempat?",
+     "Saat ingin berkonsultasi tentang masalah, cara mana yang paling mudah bagi Anda: telepon, tatap muka, atau media sosial?"
+    ]
+   },
+   "g3c": {
+    "l": "Bab 6, Tujuan Dasar III, arah 4: dukungan kesehatan sepanjang hidup (pemeriksaan kesehatan, kehamilan dan persalinan)",
+    "d": "Disebutkan bahwa lingkungan yang memudahkan menjaga kesehatan akan disiapkan, melalui sistem yang mengumpulkan poin dari olahraga dan pemeriksaan kesehatan serta melalui olahraga. Pemeriksaan kanker payudara juga akan dianjurkan. Kesadaran akan hak menentukan sendiri soal kehamilan dan persalinan akan diperluas, dan akan ada sistem untuk berkonsultasi dengan tenaga profesional dari masa kehamilan sampai masa pengasuhan anak.",
+    "n": {
+     "n1": "Pada hlm. 33 rancangan disebutkan bahwa akan ada sistem untuk berkonsultasi dengan tenaga profesional kapan saja, dengan dukungan berkelanjutan dari kehamilan, persalinan, hingga pengasuhan anak.",
+     "n2": "Pada hlm. 33 rancangan, target menaikkan tingkat pemeriksaan kanker payudara dari 3,7% pada tahun fiskal 2025 menjadi 4,3% pada tahun fiskal 2031."
+    },
+    "ask": [
+     "Selama hamil atau membesarkan anak, adakah orang atau tempat yang Anda syukuri pernah dimintai konsultasi?",
+     "Saat menjalani pemeriksaan kesehatan, bagaimana pendaftaran, waktu, dan tempatnya?"
+    ]
+   },
+   "c7": {
+    "l": "Bab 7: pelaksanaan rencana (struktur pelaksanaan, kerja sama kota, warga, dan pelaku usaha, daftar indikator)",
+    "d": "Untuk setiap langkah, rencana mencantumkan angka tahun anggaran 2025 dan target tahun anggaran 2031. Indikator yang naik atau turunnya sendiri bukan hasil, seperti jumlah konsultasi, tidak diberi target.",
+    "n": {
+     "n1": "Pada hlm. 35 rancangan disebutkan bahwa hasil setiap tahun fiskal akan diperiksa, target per tahun fiskal akan ditetapkan, dan kemajuannya dikelola.",
+     "n2": "Pada hlm. 35 rancangan disebutkan bahwa pada tahun terakhir rencana, akan diperiksa sejauh mana target tercapai dan hasilnya dimanfaatkan untuk rencana berikutnya."
+    },
+    "ask": [
+     "Dengan cara apa kemajuan rencana paling mudah Anda ikuti?",
+     "Setelah melihat daftar indikator, angka mana yang Anda rasa paling terkait dengan kehidupan Anda?"
     ]
    }
   },
