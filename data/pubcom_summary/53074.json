@@ -102,10 +102,6 @@
     ]
   },
   "pending": [
-    "pt",
-    "tl",
-    "es",
-    "id",
     "ne",
     "my",
     "ur",
@@ -482,7 +478,17 @@
               "where": "Cap. 2: 5 Educação infantil e creches, Principais problemas e medida 1"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Onde e quando será criado o ponto de cuidado de crianças doentes na região leste?",
+              "v": "Neste rascunho consta “estudar e promover”, sem local, data nem número de indicador. A meta de aumentar as instalações está no rascunho do plano de igualdade de gênero. Você pode escrever se os dois planos devem usar a mesma redação e em que lugar da região leste e de que horas a que horas ele precisaria estar aberto para você usar, junto com a sua situação de trabalho e de ida à creche."
+            },
+            {
+              "h": "Como aumentar o número de jovens que querem continuar morando na região leste?",
+              "v": "O indicador é a proporção de pessoas na faixa dos 20 aos 30 e poucos anos que querem continuar morando ou querem morar aqui, mas o número será definido no ano fiscal de 2027. O que o rascunho cita são a divulgação de informações e o apoio a atividades. Escolher e escrever 1 coisa entre trabalho, transporte, moradia e lugares para se divertir que, se mudasse, faria você querer continuar morando aqui ajuda a dar conteúdo à meta."
+            }
+          ]
         },
         "edu": {
           "facts": [
@@ -503,7 +509,21 @@
               "where": "Cap. 2: 3 Colaboração, Principais problemas"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Que tipo de lugar será o centro de apoio em um prédio escolar que ficará vazio?",
+              "v": "O rascunho não diz o prédio de qual escola será usado nem quando abrirá. Como será uma instalação para a cidade toda, você pode perguntar como as pessoas de fora da região leste chegariam lá e se os moradores da região também poderiam usá-lo depois da aula e em dias de folga. As crianças que o usariam e as pessoas que moram por perto podem escrever, cada uma do seu ponto de vista, o que esperam e o que as preocupa."
+            },
+            {
+              "h": "Por quais etapas será decidido o uso dos terrenos das escolas desativadas?",
+              "v": "O rascunho diz que o uso será estudado “com base nas necessidades locais”, mas não diz como essas necessidades serão ouvidas nem até quando será decidido. Este plano é uma regra para a cidade toda, por isso é adequado para comentários sobre o procedimento. Você pode citar as etapas que deseja: reuniões de conversa, pesquisas, um prazo, a divulgação de propostas intermediárias e assim por diante."
+            },
+            {
+              "h": "Depois que as escolas forem reunidas, como reestruturar os conselhos comunitários?",
+              "v": "O rascunho diz que é preciso apoio para a reestruturação, mas não diz em que consiste esse apoio. Se é dinheiro, pessoas ou um lugar para se reunir, o que é necessário varia de região para região. Citar os eventos que você quer continuar nos conselhos atuais e as tarefas que parecem um peso ajuda a ver o que manter e o que reduzir na reestruturação."
+            }
+          ]
         },
         "kids": {
           "facts": [
@@ -524,7 +544,17 @@
               "where": "Cap. 2: 18 Moradia e fixação, Medida 3"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "O apoio à moradia chega também à região leste?",
+              "v": "O apoio à moradia das famílias jovens vale para a cidade inteira, e o rascunho não diz se a região leste recebe algo a mais. Outro ponto a pensar é se ele também deve abranger quem aluga ou quem reforma um quarto vazio para morar, e não só quem compra uma casa. Você pode escrever se é melhor limitar a certas áreas ou tratar a cidade inteira da mesma forma, junto com os motivos."
+            },
+            {
+              "h": "Com cada vez menos crianças, qual deve ser a meta?",
+              "v": "O rascunho diz que o número de pessoas de 0 a 14 anos continua caindo, mas na lista de indicadores não se vê uma meta para o número de crianças nem para a taxa de natalidade. O acompanhamento é feito por outros números, como crianças em fila de espera por vaga e a satisfação. Você pode escrever se acha melhor incluir o número de crianças como meta ou avaliar pela facilidade de viver, junto com o que sente ao criar filhos."
+            }
+          ]
         }
       }
     },
@@ -740,7 +770,17 @@
               "where": "Kab. 2: 5 Edukasyon at pag-aalaga sa maliliit na bata, Pangunahing suliranin at patakaran 1"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Saan sa silangang lugar at kailan magkakaroon ng sentro para sa pag-aalaga sa mga batang may sakit?",
+              "v": "Sa draft na ito, nakasaad itong “pag-aaralan at itataguyod,” at walang lugar, panahon o bilang ng indicator. Ang target na dagdagan ang mga pasilidad ay nasa draft ng gender equality plan. Maaari mong isulat kung dapat bang magkapareho ang pagkakasulat ng dalawang plano, at kung saan sa silangang lugar at mula anong oras hanggang anong oras dapat bukas para magamit mo ito, kasama ng iyong sitwasyon sa trabaho at pagpasok ng anak sa nursery."
+            },
+            {
+              "h": "Paano madadagdagan ang mga kabataang gustong manatiling nakatira sa silangang lugar?",
+              "v": "Ang indicator ay ang bahagi ng mga taong nasa edad 20 hanggang 30 na gustong manatiling nakatira o gustong tumira rito, ngunit sinasabing sa fiscal year 2027 pa tatakda ang bilang. Ang binabanggit ng draft ay ang pagpapalaganap ng impormasyon at suporta sa mga aktibidad. Kung pipili at isusulat mo ang 1 bagay na kapag nagbago ay gugustuhin mong manatili, mula sa trabaho, transportasyon, tirahan at lugar na paglilibangan, makakatulong ito sa magiging laman ng target."
+            }
+          ]
         },
         "edu": {
           "facts": [
@@ -761,7 +801,21 @@
               "where": "Kab. 2: 3 Pakikipagtulungan, Pangunahing suliranin"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Anong uri ng lugar ang magiging support center sa gusaling mababakante?",
+              "v": "Hindi nakasulat kung aling gusali ng paaralan ang gagamitin o kung kailan ito magbubukas. Dahil pasilidad ito para sa buong lungsod, maaari mong itanong kung paano ito mapupuntahan ng mga mula sa labas ng silangang lugar, at kung magagamit din ito ng mga taga-roon pagkatapos ng klase at sa araw na walang pasok. Ang mga batang gagamit nito at ang mga nakatira sa malapit ay maaaring magsulat, mula sa kani-kanilang pananaw, ng inaasahan at ikinababahala nila."
+            },
+            {
+              "h": "Sa anong mga hakbang pagpapasyahan ang gamit ng mga lupa ng mga dating paaralan?",
+              "v": "Sinasabi ng draft na pag-aaralan ito “batay sa pangangailangan ng lugar,” ngunit hindi nito sinasabi kung paano maririnig ang mga pangangailangan o kung hanggang kailan magpapasya. Dahil tuntunin ito para sa buong lungsod, angkop itong pagkomentuhan tungkol sa proseso. Maaari mong banggitin ang gusto mong mga hakbang: mga pulong-usapan, survey, deadline, paglalathala ng mga draft habang nasa kalagitnaan, at iba pa."
+            },
+            {
+              "h": "Pagkatapos pagsamahin ang mga paaralan, paano muling isasaayos ang mga community council?",
+              "v": "Sinasabi ng draft na kailangan ng suporta sa muling pagsasaayos, ngunit hindi nito sinasabi kung ano ang laman ng suporta. Pera man, tao o lugar na mapagtitipunan, magkakaiba ang kailangan sa bawat lugar. Kapag binanggit mo ang mga kaganapang gusto mong ipagpatuloy sa kasalukuyang konseho at ang mga gawaing nararamdaman mong pabigat, makikita kung ano ang dapat panatilihin at bawasan sa muling pagsasaayos."
+            }
+          ]
         },
         "kids": {
           "facts": [
@@ -782,7 +836,17 @@
               "where": "Kab. 2: 18 Tirahan at paninirahan, Patakaran 3"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Aabot ba sa silangang lugar ang suporta sa tirahan?",
+              "v": "Para sa buong lungsod ang suporta sa tirahan ng mga batang pamilya, at hindi nakasulat kung may dagdag para sa silangang lugar. Isa pang dapat pag-isipan kung saklaw din ba hindi lamang ang bumibili ng bahay kundi pati ang umuupa o nag-aayos ng bakanteng kuwarto para tirhan. Maaari mong isulat kung mas mabuting limitahan sa ilang lugar o gawing pareho sa buong lungsod, kasama ang mga dahilan."
+            },
+            {
+              "h": "Habang kumokonti ang mga bata, ano ang dapat na target?",
+              "v": "Nakasulat na patuloy na bumababa ang bilang ng mga edad 0 hanggang 14, ngunit sa listahan ng mga indicator ay walang makitang target para sa bilang ng mga bata o birth rate. Tinitingnan ito gamit ang ibang bilang, tulad ng mga batang naghihintay ng puwesto sa childcare at antas ng kasiyahan. Maaari mong isulat kung alin ang sa palagay mo ay mas mabuti (isama ang bilang ng mga bata bilang target, o sukatin sa pamamagitan ng pagiging madaling manirahan), kasama ng nararamdaman mo sa pagpapalaki ng anak."
+            }
+          ]
         }
       }
     },
@@ -852,7 +916,17 @@
               "where": "Cap. 2: 5 Educación infantil y cuidado, Principales problemas y medida 1"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "¿Dónde y cuándo se creará el punto de cuidado de niños enfermos en la zona este?",
+              "v": "En este borrador figura “estudiar y promover”, sin lugar, fecha ni cifra de indicador. La meta de aumentar las instalaciones está en el borrador del plan de igualdad de género. Usted puede escribir si los dos planes deben usar la misma redacción, y dónde en la zona este y de qué hora a qué hora tendría que estar abierto para poder usarlo, junto con su situación de trabajo y de ida a la guardería."
+            },
+            {
+              "h": "¿Cómo aumentar los jóvenes que quieren seguir viviendo en la zona este?",
+              "v": "El indicador es la proporción de personas de 20 a 30 y tantos años que quieren seguir viviendo o quieren vivir aquí, pero la cifra se definirá en el año fiscal 2027. Lo que menciona el borrador es difundir información y apoyar actividades. Si usted escoge 1 cosa entre trabajo, transporte, vivienda y lugares para divertirse que, de cambiar, le haría querer seguir viviendo aquí, y la escribe, eso ayuda a darle contenido a la meta."
+            }
+          ]
         },
         "edu": {
           "facts": [
@@ -873,7 +947,21 @@
               "where": "Cap. 2: 3 Colaboración, Principales problemas"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "¿Qué clase de lugar será el centro de apoyo en un edificio escolar que quedará sin uso?",
+              "v": "El borrador no dice qué edificio escolar se usará ni cuándo abrirá. Como será una instalación para toda la ciudad, usted puede preguntar cómo llegarían las personas de fuera de la zona este y si la gente de la zona también podría usarlo después de clases y en días de descanso. Los niños que lo usarían y las personas que viven cerca pueden escribir, cada uno desde su punto de vista, lo que esperan y lo que les preocupa, por separado."
+            },
+            {
+              "h": "¿Con qué pasos se decidirá el uso de los terrenos de las escuelas cerradas?",
+              "v": "El borrador dice que se estudiará “teniendo en cuenta las necesidades de la zona”, pero no dice cómo se escucharán esas necesidades ni para cuándo se decidirá. Este plan es una norma para toda la ciudad, por lo que sirve para opinar sobre el procedimiento. Usted puede mencionar los pasos que desea: reuniones de diálogo, encuestas, un plazo, la publicación de propuestas intermedias, etcétera."
+            },
+            {
+              "h": "Después de unir las escuelas, ¿cómo se reestructurarán los consejos comunitarios?",
+              "v": "El borrador dice que hace falta apoyo para la reestructuración, pero no dice en qué consiste ese apoyo. Si se trata de dinero, de personas o de un lugar para reunirse, lo que se necesita varía según la zona. Si usted menciona los eventos que quiere seguir haciendo en el consejo actual y las tareas que siente como una carga, se verá qué conservar y qué reducir al reestructurarlos."
+            }
+          ]
         },
         "kids": {
           "facts": [
@@ -894,7 +982,17 @@
               "where": "Cap. 2: 18 Vivienda y residencia, Medida 3"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "¿Llegará el apoyo a la vivienda también a la zona este?",
+              "v": "El apoyo a la vivienda de las familias jóvenes es para toda la ciudad, y el borrador no dice si la zona este recibe algo adicional. Otro punto por pensar es si debería abarcar también a quienes alquilan o a quienes arreglan una habitación vacía para vivir, y no solo a quienes compran una casa. Usted puede escribir si es mejor limitarlo a ciertas zonas o tratar igual a toda la ciudad, junto con las razones."
+            },
+            {
+              "h": "Con cada vez menos niños, ¿cuál debería ser la meta?",
+              "v": "El borrador dice que el número de personas de 0 a 14 años sigue bajando, pero en la lista de indicadores no se ve una meta para el número de niños ni para la tasa de natalidad. Se mide con otros números, como los niños en lista de espera para guardería y la satisfacción. Usted puede escribir si cree mejor incluir el número de niños como meta o evaluar por la facilidad de vivir, junto con lo que siente al criar hijos."
+            }
+          ]
         }
       }
     },
@@ -1110,7 +1208,17 @@
               "where": "Bab 2: 5 Pendidikan dan penitipan anak usia dini, Masalah utama dan kebijakan 1"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Di mana dan kapan titik perawatan anak sakit akan dibuat di wilayah timur?",
+              "v": "Dalam rancangan ini tertulis “dikaji dan didorong”, tanpa tempat, waktu, maupun angka indikator. Target menambah fasilitas ada di rancangan rencana kesetaraan gender. Anda dapat menulis apakah rumusan kedua rencana perlu disamakan, serta di mana di wilayah timur dan dari jam berapa sampai jam berapa harus buka agar dapat Anda gunakan, bersama keadaan pekerjaan dan penitipan anak Anda."
+            },
+            {
+              "h": "Bagaimana menambah anak muda yang ingin terus tinggal di wilayah timur?",
+              "v": "Indikatornya adalah proporsi orang berusia 20-an sampai 30-an yang ingin terus tinggal atau ingin tinggal di sini, tetapi angkanya disebut baru ditetapkan pada tahun fiskal 2027. Yang disebut rancangan adalah penyebaran informasi dan dukungan bagi kegiatan. Jika Anda memilih dan menulis 1 hal di antara pekerjaan, transportasi, hunian, dan tempat bermain yang jika berubah akan membuat Anda ingin terus tinggal, itu terhubung dengan isi target."
+            }
+          ]
         },
         "edu": {
           "facts": [
@@ -1131,7 +1239,21 @@
               "where": "Bab 2: 3 Kolaborasi, Masalah utama"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Akan menjadi tempat seperti apa pusat dukungan di gedung sekolah yang kosong?",
+              "v": "Tidak disebutkan gedung sekolah mana yang dipakai dan kapan dibuka. Karena menjadi fasilitas untuk seluruh kota, Anda dapat menanyakan bagaimana orang dari luar wilayah timur menjangkaunya, dan apakah warga setempat juga dapat memakainya setelah jam sekolah dan pada hari libur. Anak yang akan memakainya dan orang yang tinggal di dekatnya dapat menulis, dari sudut pandang masing-masing, hal yang diharapkan dan hal yang dikhawatirkan secara terpisah."
+            },
+            {
+              "h": "Dengan langkah apa pemanfaatan lahan bekas sekolah akan ditentukan?",
+              "v": "Rancangan menyebut akan dikaji “berdasarkan kebutuhan setempat”, tetapi tidak menyebut bagaimana kebutuhan itu didengar dan kapan diputuskan. Karena rencana ini adalah ketentuan untuk seluruh kota, rencana ini cocok untuk masukan tentang prosedur. Anda dapat menyebut langkah yang diinginkan: pertemuan diskusi, survei, batas waktu, publikasi rancangan di tengah proses, dan sebagainya."
+            },
+            {
+              "h": "Setelah sekolah digabung, bagaimana dewan komunitas disusun ulang?",
+              "v": "Rancangan menyebut perlunya dukungan untuk penyusunan ulang, tetapi tidak menyebut isi dukungannya. Apakah uang, tenaga orang, atau tempat berkumpul, kebutuhan berbeda di tiap wilayah. Jika Anda menyebut acara yang ingin dilanjutkan di dewan sekarang dan tugas yang terasa berat, akan terlihat apa yang dipertahankan dan apa yang dikurangi saat disusun ulang."
+            }
+          ]
         },
         "kids": {
           "facts": [
@@ -1152,7 +1274,17 @@
               "where": "Bab 2: 18 Perumahan dan menetap, Kebijakan 3"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Apakah dukungan hunian juga sampai ke wilayah timur?",
+              "v": "Dukungan hunian bagi keluarga muda berlaku untuk seluruh kota, dan tidak disebutkan apakah wilayah timur mendapat tambahan. Hal lain yang perlu dipikirkan adalah apakah sasarannya mencakup bukan hanya yang membeli rumah, tetapi juga yang menyewa atau memperbaiki kamar kosong untuk ditinggali. Anda dapat menulis apakah lebih baik dibatasi pada kawasan tertentu atau disamakan di seluruh kota, beserta alasannya."
+            },
+            {
+              "h": "Di tengah berkurangnya anak, apa yang sebaiknya menjadi target?",
+              "v": "Disebutkan bahwa jumlah penduduk usia 0 sampai 14 tahun terus berkurang, tetapi dalam daftar indikator tidak terlihat target jumlah anak atau angka kelahiran. Yang dilihat adalah angka lain, seperti anak yang menunggu tempat penitipan dan tingkat kepuasan. Anda dapat menulis mana yang menurut Anda lebih baik: memasukkan jumlah anak sebagai target, atau menilai dari kenyamanan hidup, beserta perasaan Anda dalam membesarkan anak."
+            }
+          ]
         }
       }
     },

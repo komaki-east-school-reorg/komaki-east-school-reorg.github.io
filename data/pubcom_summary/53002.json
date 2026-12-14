@@ -84,10 +84,6 @@
     ]
   },
   "pending": [
-    "pt",
-    "tl",
-    "es",
-    "id",
     "ne",
     "my",
     "ur",
@@ -443,7 +439,17 @@
               "where": "Capítulo 6: Meta básica III, direção 2"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Quem decide sobre os abrigos e a prevenção de desastres?",
+              "v": "O rascunho tem metas para a participação das mulheres nos treinamentos e para a proporção de mulheres entre os membros do conselho de prevenção de desastres. Ter mais pessoas nos treinamentos e ter mais pessoas decidindo são coisas diferentes. Os ginásios das escolas que vão fechar devem continuar sendo usados como abrigos. Você pode escrever com detalhes o que gostaria que fosse discutido onde se decide: troca de roupa, amamentação, banheiros e assim por diante."
+            },
+            {
+              "h": "Nas associações de bairro e nos conselhos comunitários, as mulheres podem entrar entre quem decide?",
+              "v": "O rascunho não fixa uma meta para a proporção de mulheres entre os presidentes de bairro e diz que vai acompanhar o resultado de cada ano. Na região leste, isso coincide com a época em que os conselhos comunitários serão reestruturados. Escrever o que, se mudasse, tornaria o cargo mais fácil de aceitar (o horário das reuniões, a quantidade de trabalho dos dirigentes, dividir a função entre 2 pessoas) mostra motivos que os números sozinhos não mostram."
+            }
+          ]
         },
         "edu": {
           "facts": [
@@ -464,7 +470,17 @@
               "where": "Texto inteiro"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Como continuar o aprendizado sobre o corpo e a sexualidade nas novas escolas?",
+              "v": "O indicador do rascunho é a proporção de escolas que dão as aulas. Em que ano escolar, com que conteúdo e quem vai ensinar não dá para saber por este rascunho. Na região leste, crianças que vinham de escolas diferentes vão estar na mesma sala de aula. Você pode escrever o que gostaria que as crianças aprendessem e o que as famílias deveriam saber com antecedência."
+            },
+            {
+              "h": "Para que o gênero e o lugar onde se mora não limitem o futuro",
+              "v": "A meta é manter a experiência profissional em 100% das escolas. O rascunho não diz que tipos de trabalho podem ser experimentados nem como os locais são escolhidos. Na região leste, onde há cada vez menos universidades por perto, escrever que trabalhos e que pessoas você quer que as crianças conheçam, e se você poderia colaborar com a escola como alguém que trabalha, torna a conversa concreta."
+            }
+          ]
         },
         "kids": {
           "facts": [
@@ -485,7 +501,17 @@
               "where": "Capítulo 6: Meta básica I, direção 4-②"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Dá para deixar a criança em algum lugar quando ela adoece de repente ou depois da aula?",
+              "v": "Há a meta de aumentar de 2 para 3 as instalações de cuidado de crianças doentes, e um ponto na região leste aparece como “estudar e promover”. A meta de uso dos clubes de atividades depois da aula vai de 24,1% para 25,0%. Escrever por que você não conseguiu usar (o horário de trabalho, a facilidade de inscrição ou o custo) mostra o que só aumentar os números não resolve."
+            },
+            {
+              "h": "Onde o apoio à moradia das famílias jovens deve chegar?",
+              "v": "A meta de reduzir a saída de pessoas na faixa dos 20 aos 40 e poucos anos é um número para a cidade toda, sem números por distrito. Na pesquisa da prefeitura, os principais motivos para escolher o destino da mudança foram o deslocamento para o trabalho ou a escola e o transporte público. Você pode escrever, a partir da sua experiência ao escolher onde morar, se prefere que venha primeiro o apoio à moradia ou a facilidade de deslocamento."
+            }
+          ]
         }
       }
     },
@@ -689,7 +715,17 @@
               "where": "Kabanata 6: Pangunahing Layunin III, direksyon 2"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Sino ang nagpapasya tungkol sa mga evacuation center at paghahanda sa sakuna?",
+              "v": "May mga target ang draft para sa paglahok ng mga babae sa mga drill at sa bahagi ng mga babae sa mga miyembro ng disaster management council. Magkaiba ang pagdami ng mga lumalahok sa drill at ang pagdami ng mga nagpapasya. Inaasahang patuloy na gagamitin bilang evacuation center ang mga gym ng mga paaralang magsasara. Maaari mong isulat nang tiyak ang gusto mong pag-usapan sa lugar ng pagpapasya: pagpapalit ng damit, pagpapasuso, mga banyo, at iba pa."
+            },
+            {
+              "h": "Makakasama ba ang mga babae sa mga nagpapasya sa mga samahan ng kapitbahayan at community council?",
+              "v": "Hindi naglalagay ang draft ng target sa bahagi ng mga babae sa mga pinuno ng ward, at titingnan lamang ang resulta kada taon. Sa silangang lugar, kasabay ito ng panahon ng muling pagsasaayos ng mga community council. Kapag isinulat mo kung ano ang magpapadali sa pagtanggap ng tungkulin kapag nagbago (oras ng pulong, dami ng trabaho ng mga opisyal, paghahati nito sa 2 tao), maipapaabot ang mga dahilang hindi makikita sa mga numero lamang."
+            }
+          ]
         },
         "edu": {
           "facts": [
@@ -710,7 +746,17 @@
               "where": "Buong teksto"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Paano ipagpapatuloy ang pag-aaral tungkol sa katawan at sekswalidad sa mga bagong paaralan?",
+              "v": "Ang indicator ng draft ay ang bahagi ng mga paaralang nagsasagawa ng mga aralin. Kung anong baitang, anong nilalaman, at sino ang magtuturo ay hindi mababasa mula sa draft na ito. Sa silangang lugar, magkakasama sa iisang silid-aralan ang mga batang magkakaiba ang pinanggalingang paaralan. Maaari mong isulat kung ano ang gusto mong matutunan ng mga bata at kung ano ang dapat ipaalam nang maaga sa mga pamilya."
+            },
+            {
+              "h": "Upang hindi paliitin ng kasarian o ng tinitirhan ang landas sa hinaharap",
+              "v": "Ang target ay panatilihin ang karanasan sa trabaho sa 100% ng mga paaralan. Hindi nakasulat kung anong mga uri ng trabaho ang maaaring maranasan o kung paano pinipili ang mga lugar. Sa silangang lugar kung saan kumokonti ang mga unibersidad sa malapit, kapag isinulat mo kung anong mga trabaho at tao ang gusto mong makilala ng mga bata, at kung may maitutulong ka sa paaralan bilang taong nagtatrabaho, magiging tiyak ang usapan."
+            }
+          ]
         },
         "kids": {
           "facts": [
@@ -731,7 +777,17 @@
               "where": "Kabanata 6: Pangunahing Layunin I, direksyon 4-②"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "May mapag-iiwanan ba sa bata kapag bigla itong nagkasakit o pagkatapos ng klase?",
+              "v": "May target na dagdagan mula 2 tungong 3 ang mga pasilidad para sa pag-aalaga sa mga batang may sakit, at ang isang sentro sa silangang lugar ay nakasaad bilang “pag-aaralan at itataguyod.” Ang target sa paggamit ng mga after-school club ay mula 24.1% tungong 25.0%. Kapag isinulat mo kung bakit hindi mo nagamit (dahil sa oras ng trabaho, hirap ng pag-aaplay, o gastos), maipapaabot nito na kulang ang pagdaragdag lamang ng bilang."
+            },
+            {
+              "h": "Saan dapat makarating ang suporta sa tirahan para sa mga batang pamilya?",
+              "v": "Ang target na bawasan ang paglipat palabas ng mga taong nasa edad 20 hanggang 40 ay bilang para sa buong lungsod, at walang bilang sa bawat distrito. Sa survey ng lungsod, ang mga pangunahing dahilan sa pagpili ng paglilipatan ay ang pagpasok sa trabaho o paaralan at ang pampublikong transportasyon. Maaari mong isulat, mula sa sarili mong karanasan sa pagpili ng tirahan, kung alin ang dapat unahin: suporta sa tirahan o mas madaling pagbiyahe."
+            }
+          ]
         }
       }
     },
@@ -797,7 +853,17 @@
               "where": "Capítulo 6: Meta básica III, dirección 2"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "¿Quién decide sobre los refugios y la prevención de desastres?",
+              "v": "El borrador tiene metas para la participación de las mujeres en los simulacros y para la proporción de mujeres entre los miembros del consejo de prevención de desastres. Que más personas asistan a los simulacros y que más personas decidan son cosas distintas. Se prevé que los gimnasios de las escuelas que cerrarán sigan usándose como refugios. Usted puede escribir con detalle lo que quiere que se hable donde se decide: cambiarse de ropa, amamantar, los baños, etcétera."
+            },
+            {
+              "h": "En las juntas vecinales y los consejos comunitarios, ¿pueden las mujeres entrar entre quienes deciden?",
+              "v": "El borrador no fija una meta para la proporción de mujeres entre los presidentes de barrio y dice que mirará el resultado de cada año. En la zona este, esto coincide con la época en que se reestructurarán los consejos comunitarios. Si usted escribe qué cambiaría para que sea más fácil aceptar el cargo (el horario de las reuniones, la cantidad de trabajo de los directivos, repartirlo entre 2 personas), se transmiten razones que las cifras solas no muestran."
+            }
+          ]
         },
         "edu": {
           "facts": [
@@ -818,7 +884,17 @@
               "where": "Texto completo"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "¿Cómo seguir con el aprendizaje sobre el cuerpo y la sexualidad en las nuevas escuelas?",
+              "v": "El indicador del borrador es la proporción de escuelas que dan las clases. En qué grado, con qué contenido y quién enseñará no se puede saber a partir de este borrador. En la zona este, niños que venían de escuelas distintas estarán en el mismo salón. Usted puede escribir lo que quiere que los niños aprendan y lo que las familias deberían saber con anticipación."
+            },
+            {
+              "h": "Para que el género y el lugar donde se vive no limiten el futuro",
+              "v": "La meta es mantener la experiencia laboral en el 100% de las escuelas. El borrador no dice qué tipos de trabajo se pueden probar ni cómo se eligen los lugares. En la zona este, donde cada vez hay menos universidades cerca, si usted escribe qué trabajos y qué personas quiere que conozcan los niños, y si podría colaborar con la escuela como alguien que trabaja, la conversación se vuelve concreta."
+            }
+          ]
         },
         "kids": {
           "facts": [
@@ -839,7 +915,17 @@
               "where": "Capítulo 6: Meta básica I, dirección 4-②"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "¿Hay dónde dejar al niño cuando se enferma de repente o después de clases?",
+              "v": "Hay una meta de aumentar de 2 a 3 las instalaciones de cuidado de niños enfermos, y un punto en la zona este figura como “estudiar y promover”. La meta de uso de los clubes de actividades después de clases va de 24,1% a 25,0%. Si usted escribe por qué no pudo usarlos (el horario de trabajo, lo fácil que es inscribirse o el costo), se ve lo que no basta con solo aumentar los números."
+            },
+            {
+              "h": "¿A qué lugares debería llegar el apoyo a la vivienda de las familias jóvenes?",
+              "v": "La meta de reducir la salida de personas de 20 a 40 y tantos años es una cifra de toda la ciudad, sin cifras por distrito. En la encuesta de la ciudad, los principales motivos para elegir adónde mudarse fueron el traslado al trabajo o a la escuela y el transporte público. Usted puede escribir, desde su experiencia al elegir dónde vivir, si prefiere que vaya primero el apoyo a la vivienda o la facilidad para trasladarse."
+            }
+          ]
         }
       }
     },
@@ -1043,7 +1129,17 @@
               "where": "Bab 6: Tujuan Dasar III, arah 2"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Siapa yang memutuskan soal tempat pengungsian dan penanggulangan bencana?",
+              "v": "Rancangan memiliki target untuk keikutsertaan perempuan dalam latihan dan untuk proporsi perempuan di antara anggota dewan penanggulangan bencana. Menambah orang yang ikut latihan dan menambah orang yang memutuskan adalah hal yang berbeda. Gedung olahraga sekolah yang ditutup diperkirakan akan tetap dipakai sebagai tempat pengungsian. Anda dapat menulis secara konkret hal yang ingin dibicarakan di tempat pengambilan keputusan: berganti pakaian, menyusui, toilet, dan sebagainya."
+            },
+            {
+              "h": "Bisakah perempuan masuk ke pihak pengambil keputusan di paguyuban lingkungan dan dewan komunitas?",
+              "v": "Rancangan tidak menetapkan target untuk proporsi perempuan di antara ketua wilayah, dan akan melihat hasil tiap tahun. Di wilayah timur, ini bertepatan dengan waktu dewan komunitas disusun ulang. Jika Anda menulis apa yang perlu berubah agar peran itu lebih mudah diterima (jam rapat, banyaknya pekerjaan pengurus, dibagi oleh 2 orang), alasan yang tidak terlihat dari angka saja akan tersampaikan."
+            }
+          ]
         },
         "edu": {
           "facts": [
@@ -1064,7 +1160,17 @@
               "where": "Seluruh teks"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Bagaimana pembelajaran tentang tubuh dan seksualitas dilanjutkan di sekolah baru?",
+              "v": "Indikator rancangan adalah proporsi sekolah yang melaksanakan pelajaran. Pada kelas berapa, dengan isi apa, dan siapa yang mengajar tidak dapat dibaca dari rancangan ini. Di wilayah timur, anak-anak dari sekolah asal yang berbeda akan berkumpul di kelas yang sama. Anda dapat menulis hal yang ingin dipelajari anak dan hal yang perlu diberitahukan lebih dulu kepada keluarga."
+            },
+            {
+              "h": "Agar jalur masa depan tidak dipersempit oleh jenis kelamin atau tempat tinggal",
+              "v": "Targetnya adalah mempertahankan pengalaman kerja di 100% sekolah. Tidak disebutkan jenis pekerjaan yang dapat dicoba atau cara memilih tempatnya. Di wilayah timur yang universitas di dekatnya semakin berkurang, jika Anda menulis pekerjaan dan orang seperti apa yang ingin Anda pertemukan dengan anak-anak, dan apakah Anda dapat membantu sekolah sebagai orang yang bekerja, pembicaraan menjadi konkret."
+            }
+          ]
         },
         "kids": {
           "facts": [
@@ -1085,7 +1191,17 @@
               "where": "Bab 6: Tujuan Dasar I, arah 4-②"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Adakah tempat menitipkan anak saat mendadak sakit atau setelah jam sekolah?",
+              "v": "Ada target menambah fasilitas perawatan anak sakit dari 2 menjadi 3, dan satu titik layanan di wilayah timur tercantum sebagai “dikaji dan didorong”. Target pemakaian klub sepulang sekolah adalah dari 24,1% menjadi 25,0%. Jika Anda menulis alasan tidak dapat memakainya, apakah karena jam kerja, kemudahan mendaftar, atau biaya, akan tersampaikan bahwa hanya menambah angka belum cukup."
+            },
+            {
+              "h": "Ke mana dukungan hunian bagi keluarga muda seharusnya sampai?",
+              "v": "Target mengurangi perpindahan keluar orang berusia 20-an sampai 40-an adalah angka untuk seluruh kota, tanpa angka per distrik. Dalam survei kota, alasan teratas memilih tempat tujuan pindah adalah bekerja atau bersekolah dan angkutan umum. Anda dapat menulis, dari pengalaman saat memilih tempat tinggal, mana yang sebaiknya didahulukan: dukungan hunian atau kemudahan bepergian."
+            }
+          ]
         }
       }
     },

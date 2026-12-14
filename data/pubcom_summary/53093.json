@@ -97,10 +97,6 @@
     ]
   },
   "pending": [
-    "pt",
-    "tl",
-    "es",
-    "id",
     "ne",
     "my",
     "ur",
@@ -521,7 +517,17 @@
               "where": "p.34"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Quando e quem poderá participar das conversas sobre a 2ª fase?",
+              "v": "O rascunho diz que voltará a conversar com os moradores, mas não diz com que número de crianças a 2ª fase passaria a ser considerada, nem quando as conversas começariam. Você pode descrever com detalhes a forma que deseja: quantas reuniões, se serão à noite ou em dias de folga, se alunos da escola secundária e pessoas que estão criando filhos também poderão participar, se os registros serão divulgados e assim por diante."
+            },
+            {
+              "h": "Quem vai cuidar do trajeto mais longo até a escola, e como?",
+              "v": "O rascunho cita medidas de segurança nos ônibus e o reforço do recrutamento de voluntários que acompanham as crianças. Não diz quem vai acompanhar os pontos de embarque do ônibus, nem o que será feito pelo longo caminho das crianças que não têm direito ao ônibus. Escrever sobre os caminhos e os horários que seu filho usa e sobre o que você pode ajudar deixa o comentário de acordo com o lugar."
+            }
+          ]
         },
         "edu": {
           "facts": [
@@ -546,7 +552,21 @@
               "where": "p.21"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Como saber se a reorganização foi boa?",
+              "v": "O indicador da reorganização é “o número de distritos que elaboraram um plano”. Os demais indicadores também aparecem só com o valor do ano fiscal de 2025 e uma seta de aumentar ou diminuir, sem um número a atingir. Você pode citar o que gostaria que fosse comparado antes e depois: as amizades, o quanto as aulas são compreensíveis, o peso do trajeto até a escola e assim por diante."
+            },
+            {
+              "h": "Como conectar os 9 anos da escola primária e da escola secundária?",
+              "v": "O rascunho diz que vai estudar a adoção do ensino integrado entre a escola primária e a secundária quando os prédios forem reconstruídos. Antes disso, dá para perguntar até onde se avançará nas 4 escolas da 1ª fase. Escrever separadamente o que você espera e o que o preocupa (a circulação de professores, eventos em conjunto, o modo de conduzir os estudos) ajuda a se fazer entender."
+            },
+            {
+              "h": "Quem vai apoiar, de agora em diante, os clubes da escola secundária?",
+              "v": "O rascunho cita a criação de lugares que recebam as atividades e a garantia de instrutores, mas não diz quais modalidades serão mantidas nem como ficam o transporte de ida e volta e os custos. Na região leste, a reorganização e a mudança dos clubes acontecem na mesma época. Escrever as modalidades que quer continuar e uma ideia do tempo e do dinheiro que a família pode dedicar dá à cidade material para a análise."
+            }
+          ]
         },
         "kids": {
           "facts": [
@@ -571,7 +591,17 @@
               "where": "p.26"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "As crianças que vão começar a aprender japonês podem frequentar a escola com tranquilidade?",
+              "v": "O rascunho diz que também será estudado instalar aulas iniciais de japonês e consultas sobre o idioma no “centro integrado de apoio à educação”. Em outro rascunho de plano, esse centro está previsto em um prédio escolar do distrito de Shinooka que ficará sem uso. Você pode escrever o que é necessário do ponto de vista da criança que vai frequentá-lo: se dá para chegar de vários pontos da cidade, se também dá para aprender dentro das escolas e assim por diante."
+            },
+            {
+              "h": "O plano de reunir as escolas e as ações para ter mais crianças estão ligados?",
+              "v": "Este rascunho define o número e o tamanho das escolas de acordo com a queda no número de crianças. As metas para aumentar as crianças e as famílias com filhos estão em outro plano. Você pode escrever, a partir da sua experiência, como ligar os dois e que qualidades das escolas da região leste você acha que fariam mais gente vir morar aqui."
+            }
+          ]
         }
       }
     },
@@ -811,7 +841,17 @@
               "where": "p.34"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Kailan at sino ang makakasali sa usapan tungkol sa Bahagi 2?",
+              "v": "Sinasabi ng draft na muling makikipag-usap sa mga residente, ngunit hindi nito sinasabi kung gaano na kakaunti ang mga bata bago isaalang-alang ang Bahagi 2, o kung kailan magsisimula ang usapan. Maaari mong isulat nang tiyak ang hugis na gusto mo: ilang beses magpupulong, kung gaganapin ba ito sa gabi o sa araw na walang pasok, kung makakasali ba ang mga estudyante ng junior high at mga taong nagpapalaki ng anak, at kung ilalathala ba ang mga tala."
+            },
+            {
+              "h": "Sino at paano ang magbabantay sa mas mahabang pagpasok sa paaralan?",
+              "v": "Binabanggit ng draft ang mga hakbang sa kaligtasan ng bus at ang pagpapalakas ng pagrerekrut ng mga boluntaryong nagbabantay. Hindi nito sinasabi kung sino ang magbabantay sa mga sakayan ng bus, o kung ano ang gagawin sa mahabang daan ng mga batang hindi saklaw ng bus. Kapag isinulat mo ang mga daan at oras na dinadaanan ng anak mo at kung ano ang maitutulong mo, mas tutugma sa lugar ang komento."
+            }
+          ]
         },
         "edu": {
           "facts": [
@@ -836,7 +876,21 @@
               "where": "p.21"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Paano malalaman kung nakabuti ba ang reorganisasyon?",
+              "v": "Ang indicator para sa reorganisasyon ay “ang bilang ng mga distritong nakagawa ng plano.” Ang iba pang indicator ay ipinapakita rin lamang sa halaga ng fiscal year 2025 at isang arrow ng pagtaas o pagbaba, at walang bilang na target. Maaari mong banggitin ang gusto mong paghambingin bago at pagkatapos: pagkakaibigan, kung gaano kalinaw ang mga aralin, bigat ng pagpasok sa paaralan, at iba pa."
+            },
+            {
+              "h": "Paano pag-uugnayin ang 9 na taon ng elementarya at junior high?",
+              "v": "Sinasabi ng draft na pag-aaralan ang pagpapatupad ng pinagsamang edukasyon ng elementarya at junior high kapag itinayong muli ang mga gusali. Bago nito, maaari mong itanong kung hanggang saan ang aabutin sa 4 na paaralan ng Bahagi 1. Mas madaling maunawaan ang komento kung paghihiwalayin mong isulat ang inaasahan at ikinababahala mo: paglipat-lipat ng mga guro, magkasamang kaganapan, paraan ng pag-aaral, at iba pa."
+            },
+            {
+              "h": "Sino ang susuporta sa mga club ng junior high school mula ngayon?",
+              "v": "Binabanggit ng draft ang paghahanda ng mga sasalo at ang pagtiyak ng mga tagapagturo, ngunit hindi nito sinasabi kung aling mga aktibidad ang mananatili o paano aasikasuhin ang hatid-sundo at gastos. Sa silangang lugar, sabay ang reorganisasyon at ang pagbabago ng mga club. Kapag isinulat mo ang aktibidad na gusto mong ipagpatuloy at ang tantiya ng oras at gastos na kaya ng pamilya mo, magiging materyal ito para sa pag-aaral."
+            }
+          ]
         },
         "kids": {
           "facts": [
@@ -861,7 +915,17 @@
               "where": "p.26"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Makakapasok ba nang panatag ang mga batang magsisimula pa lang mag-aral ng Japanese?",
+              "v": "Sinasabi ng draft na pag-aaralan din ang paglalagay ng mga klase para sa unang pag-aaral ng Japanese at konsultasyon sa wika sa “comprehensive education support center.” Sa draft ng isa pang plano, pinaplano ang sentrong iyon sa gusali ng paaralan sa distrito ng Shinooka na mababakante. Maaari mong isulat ang kailangan mula sa pananaw ng batang papasok: kung mapupuntahan ba ito mula sa iba't ibang bahagi ng lungsod, kung makakapag-aral din ba sa loob ng mga paaralan, at iba pa."
+            },
+            {
+              "h": "Magkaugnay ba ang plano sa pagsasama ng mga paaralan at ang mga hakbang para dumami ang mga bata?",
+              "v": "Ang draft na ito ay nagtatakda ng bilang at laki ng mga paaralan ayon sa pagkonti ng mga bata. Nasa ibang plano ang mga target para dumami ang mga bata at pamilyang may anak. Maaari mong isulat, mula sa sarili mong karanasan, kung paano pag-uugnayin ang dalawa, at kung anong mga kalakasan ng mga paaralan sa silangang lugar ang sa palagay mo ay magpapadami ng titira rito."
+            }
+          ]
         }
       }
     },
@@ -939,7 +1003,17 @@
               "where": "p.34"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "¿Cuándo y quiénes podrán participar en las conversaciones sobre la fase 2?",
+              "v": "El borrador dice que se volverá a conversar con los residentes, pero no dice con qué número de niños se consideraría la fase 2 ni cuándo empezarían las conversaciones. Usted puede describir con detalle la forma que desea: cuántas reuniones, si se harán de noche o en días de descanso, si podrán participar también estudiantes de secundaria y personas que están criando hijos, si se publicarán los registros, etcétera."
+            },
+            {
+              "h": "¿Quién y cómo vigilará los trayectos más largos hacia la escuela?",
+              "v": "El borrador menciona medidas de seguridad en los buses y el refuerzo del reclutamiento de voluntarios que acompañan a los niños. No dice quién vigilará las paradas del bus ni qué se hará con el largo camino de los niños que no entran en el servicio de bus. Si usted escribe sobre los caminos y los horarios que usa su hijo y sobre lo que usted puede ayudar, el comentario se ajusta al lugar."
+            }
+          ]
         },
         "edu": {
           "facts": [
@@ -964,7 +1038,21 @@
               "where": "p.21"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "¿Con qué se comprobará si valió la pena reorganizar?",
+              "v": "El indicador de la reorganización es “el número de distritos que elaboraron un plan”. Los demás indicadores también se muestran solo con el valor del año fiscal 2025 y una flecha de aumentar o disminuir, sin una cifra por alcanzar. Usted puede mencionar lo que quiere que se compare antes y después: las amistades, qué tan comprensibles son las clases, la carga del trayecto a la escuela, etcétera."
+            },
+            {
+              "h": "¿Cómo conectar los 9 años de primaria y secundaria?",
+              "v": "El borrador dice que se estudiará introducir la educación integrada de primaria y secundaria cuando se reconstruyan los edificios. Antes de eso, se puede preguntar hasta dónde se avanzará en las 4 escuelas de la fase 1. Si usted escribe por separado lo que espera y lo que le preocupa (el ir y venir de los profesores, los eventos en conjunto, la forma de avanzar en los estudios), su comentario se entiende mejor."
+            },
+            {
+              "h": "¿Quién apoyará de ahora en adelante los clubes de la secundaria?",
+              "v": "El borrador menciona crear lugares que reciban las actividades y asegurar instructores, pero no dice qué disciplinas se mantendrán ni cómo se resolverán el traslado y los costos. En la zona este, la reorganización y el cambio de los clubes coinciden en el tiempo. Si usted escribe las disciplinas que quiere continuar y una idea del tiempo y el dinero que su familia puede dedicar, le da a la ciudad material para considerar."
+            }
+          ]
         },
         "kids": {
           "facts": [
@@ -989,7 +1077,17 @@
               "where": "p.26"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "¿Pueden asistir con tranquilidad a la escuela los niños que apenas van a empezar a aprender japonés?",
+              "v": "El borrador dice que también se estudiará instalar clases iniciales de japonés y consultas sobre el idioma en el “centro integral de apoyo educativo”. En el borrador de otro plan, ese centro está previsto en un edificio escolar del distrito de Shinooka que quedará sin uso. Usted puede escribir lo que se necesita desde el punto de vista del niño que asistirá: si se puede llegar desde distintos puntos de la ciudad, si también se puede aprender dentro de las escuelas, etcétera."
+            },
+            {
+              "h": "¿Están conectados el plan de unir escuelas y las acciones para tener más niños?",
+              "v": "Este borrador fija el número y el tamaño de las escuelas según la disminución de niños. Las metas para aumentar los niños y las familias con hijos están en otro plan. Usted puede escribir, desde su experiencia, cómo conectar los dos y qué cualidades de las escuelas de la zona este cree que harían que más gente venga a vivir aquí."
+            }
+          ]
         }
       }
     },
@@ -1229,7 +1327,17 @@
               "where": "p.34"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Kapan dan siapa yang dapat ikut dalam pembicaraan tahap 2?",
+              "v": "Rancangan menyebut akan kembali berdiskusi dengan warga, tetapi tidak menyebut berapa jumlah anak yang membuat tahap 2 mulai dipertimbangkan, atau kapan pembicaraan dimulai. Anda dapat menulis secara konkret bentuk yang diinginkan: berapa kali pertemuan, apakah diadakan malam hari atau hari libur, apakah siswa SMP dan orang yang sedang membesarkan anak dapat ikut, apakah catatannya dipublikasikan, dan sebagainya."
+            },
+            {
+              "h": "Siapa dan bagaimana mengawasi perjalanan ke sekolah yang menjadi lebih jauh?",
+              "v": "Rancangan menyebut langkah keselamatan bus dan penguatan perekrutan relawan pengawas. Tidak disebutkan siapa yang mengawasi tempat naik bus, atau bagaimana nasib jalan jauh anak-anak yang tidak termasuk sasaran bus. Jika Anda menulis jalan dan jam yang dilalui anak Anda serta hal yang dapat Anda bantu, pembicaraan menjadi sesuai dengan tempatnya."
+            }
+          ]
         },
         "edu": {
           "facts": [
@@ -1254,7 +1362,21 @@
               "where": "p.21"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Dengan apa akan diperiksa apakah reorganisasi itu baik?",
+              "v": "Indikator reorganisasi adalah “jumlah distrik yang telah menyusun rencana”. Indikator lain pun hanya ditunjukkan dengan nilai tahun fiskal 2025 dan tanda panah naik atau turun, tanpa angka target. Anda dapat menyebut hal yang ingin dibandingkan sebelum dan sesudah: pertemanan, mudahnya pelajaran dipahami, beban perjalanan ke sekolah, dan sebagainya."
+            },
+            {
+              "h": "Bagaimana menghubungkan 9 tahun SD dan SMP?",
+              "v": "Rancangan menyebut akan mengkaji penerapan pendidikan terpadu SD–SMP saat gedung dibangun ulang. Sebelum itu, Anda dapat menanyakan sejauh mana langkahnya di 4 sekolah tahap 1. Jika Anda menulis terpisah hal yang diharapkan dan hal yang dikhawatirkan (guru yang berpindah-pindah, acara bersama, cara belajar), komentar lebih mudah dipahami."
+            },
+            {
+              "h": "Siapa yang akan mendukung klub SMP mulai sekarang?",
+              "v": "Rancangan menyebut penyediaan wadah penampung dan pemastian pelatih, tetapi tidak menyebut cabang kegiatan mana yang dipertahankan atau bagaimana antar-jemput dan biayanya. Di wilayah timur, waktu reorganisasi dan peralihan klub bertepatan. Jika Anda menulis cabang yang ingin diteruskan serta perkiraan waktu dan biaya yang sanggup dikeluarkan keluarga, itu menjadi bahan pertimbangan."
+            }
+          ]
         },
         "kids": {
           "facts": [
@@ -1279,7 +1401,17 @@
               "where": "p.26"
             }
           ],
-          "view": []
+          "view": [],
+          "ties": [
+            {
+              "h": "Bisakah anak yang baru akan belajar bahasa Jepang bersekolah dengan tenang?",
+              "v": "Rancangan menyebut bahwa penempatan kelas awal bahasa Jepang dan konsultasi bahasa di “pusat dukungan pendidikan terpadu” juga akan dikaji. Dalam rancangan rencana lain, pusat itu direncanakan di gedung sekolah di distrik Shinooka yang akan kosong. Anda dapat menulis hal yang diperlukan dari sisi anak yang akan datang: apakah bisa dijangkau dari berbagai penjuru kota, apakah bisa belajar juga di dalam sekolah, dan sebagainya."
+            },
+            {
+              "h": "Apakah rencana menggabungkan sekolah dan upaya menambah anak saling terhubung?",
+              "v": "Rancangan ini menentukan jumlah dan luas sekolah menyesuaikan penurunan jumlah anak. Target menambah anak dan keluarga dengan anak ada di rencana lain. Anda dapat menulis, dari pengalaman sendiri, bagaimana menghubungkan keduanya, dan keunggulan sekolah di wilayah timur yang menurut Anda akan membuat lebih banyak orang tinggal di sini."
+            }
+          ]
         }
       }
     },

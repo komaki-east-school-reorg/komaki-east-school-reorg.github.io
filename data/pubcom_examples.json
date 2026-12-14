@@ -1,10 +1,6 @@
 {
  "description": "パブコメの要約ページ（pubcom/<ID>.html）の「東部・学校・子どもとの関わり」で使い回す、確かめ済みの事実の一覧（2026-12-13 ユーザー指示）。now＝東部のいま（出どころは ref＝ja.json のキー か q＝市の資料の原文）、ex＝ほかの市の実例（出どころは国・県・その市の公式ページ。src＝リンク先と題名と本文の控え、q＝根拠の原文）。about は主題（どの案件で使うかを選ぶ手がかり。画面に出さない）。lang.<言語> は now が t、ex が h・t・diff（小牧との違い）、ja だけ say（意見文の理由に入る1文）。検査は check_pubcom_examples.py。自動作成のAIは、ここから id を選ぶだけで、新しい事実や例を書かない。増やし方は docs/claude/pages-other.md。",
  "pending": [
-  "pt",
-  "tl",
-  "es",
-  "id",
   "ne",
   "my",
   "ur",
@@ -464,6 +460,18 @@
     },
     "ko": {
      "t": "시는 의견 모집 뒤, 제2기와 초중 일관 교육의 표현을 「도입한다」에서 「도입을 향해 검토를 진행한다」로 고쳤습니다. 제2기의 시기는 계획을 고칠 때 쓴다고 합니다."
+    },
+    "pt": {
+     "t": "Depois da consulta pública, a prefeitura mudou a redação sobre a 2ª fase e o ensino integrado entre a escola primária e a secundária, de “introduzir” para “avançar nos estudos para a introdução”. A prefeitura diz que o momento da 2ª fase será escrito quando o plano for revisado."
+    },
+    "es": {
+     "t": "Después de la consulta pública, la ciudad cambió la redacción sobre la fase 2 y la educación integrada de primaria y secundaria, de “introducir” a “avanzar en el estudio para introducir”. La ciudad dice que el momento de la fase 2 se escribirá cuando se revise el plan."
+    },
+    "tl": {
+     "t": "Matapos ang public comment, binago ng lungsod ang pagkakasulat tungkol sa Bahagi 2 at sa pinagsamang edukasyon ng elementarya at junior high, mula sa “ipatupad” tungo sa “ituloy ang pag-aaral para sa pagpapatupad.” Sinasabi ng lungsod na isusulat ang panahon ng Bahagi 2 kapag binago ang plano."
+    },
+    "id": {
+     "t": "Setelah masa masukan publik, kota mengubah redaksi tentang tahap 2 dan pendidikan terpadu SD–SMP dari “diterapkan” menjadi “melanjutkan kajian menuju penerapan”. Kota menyatakan bahwa waktu pelaksanaan tahap 2 akan ditulis saat rencana direvisi."
     }
    }
   },
@@ -492,6 +500,18 @@
     },
     "ko": {
      "t": "재편 뒤, 통학 거리가 2km 이상인 지구 등의 초등학생은 시가 비용을 내는 스쿨버스를 탈 수 있습니다. 아침에 1편, 귀가 때는 최대 3편이 운행될 예정입니다."
+    },
+    "pt": {
+     "t": "Depois da reorganização, os alunos da escola primária de áreas como aquelas em que a distância até a escola é de 2 km ou mais poderão usar o ônibus escolar, com custo pago pela cidade. A previsão é de 1 viagem de manhã e, na volta, até 3."
+    },
+    "es": {
+     "t": "Después de la reorganización, los alumnos de primaria de zonas como aquellas en que la distancia a la escuela es de 2 km o más podrán usar el bus escolar, cuyo costo paga la ciudad. Está previsto 1 viaje por la mañana y, de regreso a casa, hasta 3."
+    },
+    "tl": {
+     "t": "Pagkatapos ng reorganisasyon, ang mga mag-aaral sa elementarya sa mga lugar na 2 km o higit pa ang layo sa paaralan, bukod sa iba pa, ay makakasakay sa school bus na ang gastos ay babayaran ng lungsod. Nakaplano ang 1 biyahe sa umaga at hanggang 3 sa pag-uwi."
+    },
+    "id": {
+     "t": "Setelah reorganisasi, siswa SD di wilayah dengan jarak ke sekolah 2 km atau lebih, dan wilayah sejenisnya, dapat naik bus sekolah yang biayanya ditanggung kota. Direncanakan 1 perjalanan pada pagi hari dan hingga 3 perjalanan saat pulang."
     }
    }
   },
@@ -520,6 +540,18 @@
     },
     "ko": {
      "t": "시의 보호자 설문 조사에서 재편에 기대하는 것 1위는 부활동과 클럽 활동의 선택지가 넓어지는 것(55.2%)이었습니다."
+    },
+    "pt": {
+     "t": "Na pesquisa da prefeitura com os pais e responsáveis, a principal expectativa em relação à reorganização foi ter mais opções de clubes e atividades de clube (55,2%)."
+    },
+    "es": {
+     "t": "En la encuesta de la ciudad a los padres, lo que más esperaban de la reorganización era contar con más opciones de clubes y actividades de club (55,2%)."
+    },
+    "tl": {
+     "t": "Sa survey ng lungsod sa mga magulang, ang pinakamalaking inaasahan sa reorganisasyon ay ang pagdami ng mapagpipiliang club at aktibidad ng club (55.2%)."
+    },
+    "id": {
+     "t": "Dalam survei kota terhadap orang tua, harapan terbesar terhadap reorganisasi adalah bertambahnya pilihan klub dan kegiatan klub (55,2%)."
     }
    }
   },
@@ -548,6 +580,18 @@
     },
     "ko": {
      "t": "제1기로 생기는 4개 학교는 「시노오카 학원」으로서, 초등학교와 중학교의 9년을 내다본 수업 계획을 세운다고 합니다."
+    },
+    "pt": {
+     "t": "O plano diz que as 4 escolas criadas na 1ª fase serão a “Shinooka Gakuen” e vão elaborar um plano de aulas que cobre os 9 anos da escola primária e da escola secundária."
+    },
+    "es": {
+     "t": "El plan dice que las 4 escuelas que se crearán en la fase 1 serán la “Shinooka Gakuen” y elaborarán un plan de clases que abarque los 9 años de primaria y secundaria."
+    },
+    "tl": {
+     "t": "Nakasaad na ang 4 na paaralang mabubuo sa Bahagi 1 ay magiging “Shinooka Gakuen” at gagawa ng plano ng mga aralin na sumasaklaw sa 9 na taon ng elementarya at junior high."
+    },
+    "id": {
+     "t": "Disebutkan bahwa 4 sekolah yang dibentuk pada tahap 1 akan menjadi “Shinooka Gakuen” dan menyusun rencana pembelajaran yang mencakup 9 tahun SD dan SMP."
     }
    }
   },
@@ -577,6 +621,18 @@
     },
     "ko": {
      "t": "재편 뒤 어떤 부활동이 남을지, 지역 클럽이 어디까지 맡게 될지는 아직 공표되지 않았습니다."
+    },
+    "pt": {
+     "t": "Ainda não foi divulgado quais clubes escolares existirão depois da reorganização, nem até que ponto os clubes da região poderão assumir essas atividades."
+    },
+    "es": {
+     "t": "Todavía no se ha dado a conocer qué clubes escolares habrá después de la reorganización ni hasta qué punto los clubes de la zona podrán asumir esas actividades."
+    },
+    "tl": {
+     "t": "Hindi pa inihahayag kung aling mga club sa paaralan ang mananatili pagkatapos ng reorganisasyon, at kung hanggang saan ang aakuin ng mga lokal na club."
+    },
+    "id": {
+     "t": "Belum diumumkan klub sekolah apa saja yang akan ada setelah reorganisasi, dan sejauh mana klub-klub setempat dapat menampung kegiatan itu."
     }
    }
   },
@@ -608,6 +664,18 @@
     },
     "ko": {
      "t": "시의 마을 만들기 추진 계획 안에는 20~40대에서 전출이 전입을 웃도는 인원을 329명에서 2034년도에 100명으로 줄이는 목표가 있습니다. 이 목표에는 동부만의 숫자가 없습니다."
+    },
+    "pt": {
+     "t": "O rascunho do Plano de Promoção do Desenvolvimento Comunitário da cidade tem a meta de reduzir de 329 para 100, até o ano fiscal de 2034, o número de pessoas na faixa dos 20 aos 40 e poucos anos que saem da cidade além das que chegam. Essa meta não tem um número só para a região leste."
+    },
+    "es": {
+     "t": "El borrador del Plan de Promoción del Desarrollo Comunitario de la ciudad tiene la meta de reducir de 329 a 100, para el año fiscal 2034, el número de personas de 20 a 40 y tantos años que se van de la ciudad por encima de las que llegan. Esa meta no incluye una cifra solo para la zona este."
+    },
+    "tl": {
+     "t": "Ang draft ng Community Development Promotion Plan ng lungsod ay may target na bawasan mula 329 tungong 100, pagsapit ng fiscal year 2034, ang bilang ng mga taong nasa edad 20 hanggang 40 na mas marami ang lumilipat palabas kaysa papasok. Walang hiwalay na bilang para sa silangang lugar lamang ang target na ito."
+    },
+    "id": {
+     "t": "Rancangan Rencana Promosi Pembangunan Komunitas kota memuat target menurunkan jumlah orang berusia 20-an sampai 40-an yang pindah keluar melebihi yang pindah masuk, dari 329 orang menjadi 100 orang pada tahun fiskal 2034. Target ini tidak memiliki angka khusus untuk wilayah timur saja."
     }
    }
   },
@@ -643,6 +711,18 @@
     },
     "ko": {
      "t": "교육 계획 안은 이 센터에 등교하지 않는 아이의 지원과 상담의 장을 모으고, 일본어를 처음 배우는 교실과 어학 상담을 두는 것도 검토한다고 합니다(그 안의 23쪽·26쪽)."
+    },
+    "pt": {
+     "t": "O rascunho do plano de educação diz que este centro vai reunir o apoio e os espaços de consulta para crianças que não frequentam a escola, e que também será estudado instalar nele aulas para quem está começando a aprender japonês e consultas sobre o idioma (p. 23 e p. 26 desse rascunho)."
+    },
+    "es": {
+     "t": "El borrador del plan de educación dice que este centro reunirá el apoyo y los espacios de consulta para los niños que no asisten a la escuela, y que también se estudiará instalar allí clases para quienes empiezan a aprender japonés y consultas sobre el idioma (p. 23 y p. 26 de ese borrador)."
+    },
+    "tl": {
+     "t": "Sinasabi ng draft ng plano sa edukasyon na titipunin sa sentrong ito ang suporta at mga lugar ng konsultasyon para sa mga batang hindi pumapasok sa paaralan, at pag-aaralan din ang paglalagay rito ng mga klase para sa mga nagsisimulang mag-aral ng Japanese at konsultasyon sa wika (p. 23 at p. 26 ng draft na iyon)."
+    },
+    "id": {
+     "t": "Rancangan rencana pendidikan menyebutkan bahwa pusat ini akan mengumpulkan dukungan dan tempat konsultasi bagi anak yang tidak bersekolah, dan penempatan kelas bagi yang baru mulai belajar bahasa Jepang serta konsultasi bahasa di sana juga akan dikaji (hlm. 23 dan hlm. 26 rancangan itu)."
     }
    }
   },
@@ -674,6 +754,18 @@
     },
     "ko": {
      "t": "고마키시 방재회의 위원 가운데 여성의 비율은 2016년의 12.1%에서 2025년에는 5.7%로 내려갔습니다(남녀공동참여 계획 안 10쪽)."
+    },
+    "pt": {
+     "t": "A proporção de mulheres entre os membros do conselho de prevenção de desastres de Komaki caiu de 12,1% em 2016 para 5,7% em 2025 (p. 10 do rascunho do plano de igualdade de gênero)."
+    },
+    "es": {
+     "t": "La proporción de mujeres entre los miembros del consejo de prevención de desastres de Komaki bajó de 12,1% en 2016 a 5,7% en 2025 (p. 10 del borrador del plan de igualdad de género)."
+    },
+    "tl": {
+     "t": "Bumaba ang bahagi ng mga babae sa mga miyembro ng disaster management council ng Komaki, mula 12.1% noong 2016 tungong 5.7% noong 2025 (p. 10 ng draft ng gender equality plan)."
+    },
+    "id": {
+     "t": "Proporsi perempuan di antara anggota dewan penanggulangan bencana Komaki turun dari 12,1% pada 2016 menjadi 5,7% pada 2025 (hlm. 10 rancangan rencana kesetaraan gender)."
     }
    }
   },
@@ -709,6 +801,18 @@
     },
     "ko": {
      "t": "남녀공동참여 계획 안에는 병아 보육 시설을 2031년도까지 2곳에서 3곳으로 늘리는 목표가 있습니다. 동부 지구의 거점은 「검토·추진」으로 되어 있습니다."
+    },
+    "pt": {
+     "t": "O rascunho do plano de igualdade de gênero tem a meta de aumentar de 2 para 3 as instalações de cuidado de crianças doentes até o ano fiscal de 2031. Um ponto na região leste aparece como “estudar e promover”."
+    },
+    "es": {
+     "t": "El borrador del plan de igualdad de género tiene la meta de aumentar de 2 a 3 las instalaciones de cuidado de niños enfermos para el año fiscal 2031. Un punto en la zona este figura como “estudiar y promover”."
+    },
+    "tl": {
+     "t": "Ang draft ng gender equality plan ay may target na dagdagan mula 2 tungong 3 ang mga pasilidad para sa pag-aalaga sa mga batang may sakit pagsapit ng fiscal year 2031. Ang isang sentro sa silangang lugar ay nakasaad bilang “pag-aaralan at itataguyod.”"
+    },
+    "id": {
+     "t": "Rancangan rencana kesetaraan gender memuat target menambah fasilitas perawatan anak sakit dari 2 menjadi 3 hingga tahun fiskal 2031. Satu titik layanan di wilayah timur tercantum sebagai “dikaji dan didorong”."
     }
    }
   }
@@ -760,12 +864,14 @@
     "pt": {
      "h": "Kasugai: uma escola primária fechada virou um espaço de convivência com biblioteca e centro infantil",
      "t": "A cidade reformou a antiga Escola Primária Fujiyamadai Higashi, em Kozoji New Town, e abriu o “Gruppo Fujito” em abril de 2018. Lá funcionam uma biblioteca, um centro infantil, um café, um centro de apoio comunitário para idosos, um ginásio e outros espaços. Antes da abertura, 62 pessoas compareceram a uma reunião para os moradores que ajudariam na gestão. O zoneamento (as regras de uso do solo) também foi alterado para que o prédio pudesse ser usado assim.",
-     "diff": "É administrado por uma empresa de desenvolvimento comunitário contratada pela prefeitura. No rascunho do Plano de Promoção da Região Leste, o uso de uma organização desse tipo aparece como algo a ser “estudado no futuro”."
+     "diff": "É administrado por uma empresa de desenvolvimento comunitário contratada pela prefeitura. No rascunho do Plano de Promoção da Região Leste, o uso de uma organização desse tipo aparece como algo a ser “estudado no futuro”.",
+     "like": "Kasugai é a cidade vizinha, com cerca de 310.000 habitantes. Kozoji também é uma new town, como Tokadai."
     },
     "es": {
      "h": "Kasugai: una escuela primaria cerrada se convirtió en un lugar de encuentro con biblioteca y centro infantil",
      "t": "La ciudad remodeló la antigua Primaria Fujiyamadai Higashi, en Kozoji New Town, y abrió “Gruppo Fujito” en abril de 2018. Allí funcionan una biblioteca, un centro infantil, una cafetería, un centro comunitario de apoyo a personas mayores, un gimnasio y otros espacios. Antes de la apertura, 62 personas asistieron a una reunión para los residentes que ayudarían a administrarlo. También se cambió la zonificación (las reglas sobre el uso del suelo) para que el edificio pudiera usarse así.",
-     "diff": "Lo administra una empresa de desarrollo comunitario a la que la ciudad le encargó la tarea. En el borrador del Plan de Promoción de la Zona Este, usar una organización de este tipo figura como algo que se “estudiará en el futuro”."
+     "diff": "Lo administra una empresa de desarrollo comunitario a la que la ciudad le encargó la tarea. En el borrador del Plan de Promoción de la Zona Este, usar una organización de este tipo figura como algo que se “estudiará en el futuro”.",
+     "like": "Kasugai es la ciudad vecina, con unos 310.000 habitantes. Kozoji también es una new town, como Tokadai."
     },
     "vi": {
      "h": "Kasugai: trường tiểu học đã đóng cửa trở thành nơi giao lưu có thư viện và nhà thiếu nhi",
@@ -776,12 +882,14 @@
     "tl": {
      "h": "Kasugai: ang saradong elementary school ay naging lugar ng pagtitipon na may aklatan at children's center",
      "t": "Inayos ng lungsod ang dating Fujiyamadai Higashi Elementary School sa Kozoji New Town at binuksan ang “Gruppo Fujito” noong Abril 2018. May aklatan ito, children's center, cafe, community support center para sa mga nakatatanda, gym at iba pa. Bago ito binuksan, 62 katao ang dumalo sa pulong para sa mga residenteng tutulong sa pagpapatakbo nito. Binago rin ang zoning (mga tuntunin sa paggamit ng lupa) para magamit ang gusali sa ganitong paraan.",
-     "diff": "Pinapatakbo ito ng isang kompanya sa pagpapaunlad ng komunidad na pinagkatiwalaan ng lungsod. Sa draft ng Eastern Area Promotion Plan, ang paggamit ng ganitong organisasyon ay nakasaad bilang bagay na “pag-aaralan sa hinaharap.”"
+     "diff": "Pinapatakbo ito ng isang kompanya sa pagpapaunlad ng komunidad na pinagkatiwalaan ng lungsod. Sa draft ng Eastern Area Promotion Plan, ang paggamit ng ganitong organisasyon ay nakasaad bilang bagay na “pag-aaralan sa hinaharap.”",
+     "like": "Ang Kasugai ay kalapit na lungsod na may humigit-kumulang 310,000 katao. Ang Kozoji, tulad ng Tokadai, ay isang new town."
     },
     "id": {
      "h": "Kasugai: sekolah dasar yang ditutup menjadi tempat pertemuan dengan perpustakaan dan pusat anak",
      "t": "Kota merenovasi bekas SD Fujiyamadai Higashi di Kozoji New Town dan membuka “Gruppo Fujito” pada April 2018. Di dalamnya ada perpustakaan, pusat anak, kafe, pusat dukungan masyarakat untuk lansia, gedung olahraga, dan lainnya. Sebelum dibuka, 62 orang hadir di pertemuan untuk warga yang akan membantu pengelolaan. Zonasi (aturan penggunaan lahan) juga diubah agar bangunan itu dapat dipakai demikian.",
-     "diff": "Pengelolanya adalah perusahaan pengembangan komunitas yang ditugasi kota. Dalam rancangan Rencana Promosi Wilayah Timur, penggunaan organisasi semacam ini tercantum sebagai sesuatu yang akan “dikaji di masa depan”."
+     "diff": "Pengelolanya adalah perusahaan pengembangan komunitas yang ditugasi kota. Dalam rancangan Rencana Promosi Wilayah Timur, penggunaan organisasi semacam ini tercantum sebagai sesuatu yang akan “dikaji di masa depan”.",
+     "like": "Kasugai adalah kota tetangga dengan penduduk sekitar 310.000 orang. Kozoji, seperti Tokadai, adalah sebuah new town."
     },
     "tr": {
      "h": "Kasugai: kapanan bir ilkokul, kütüphanesi ve çocuk merkezi olan bir buluşma yerine dönüştü",
@@ -880,12 +988,14 @@
     "pt": {
      "h": "Seto: depois que 7 escolas viraram uma, cada terreno seguiu um caminho",
      "t": "Na primavera japonesa de 2020, a cidade reuniu em uma só 7 escolas primárias e secundárias. No terreno da antiga Escola Secundária Motoyama, uma escola primária particular abriu em abril do ano seguinte. Para o terreno da antiga Escola Primária Furuseto, uma empresa que vai construir campos de futebol e outros espaços foi escolhida em 2023. Já o terreno da antiga Escola Primária Fukagawa continuava sem uso em 2026, e a cidade acabou de começar a preparar, junto com os moradores, um plano para ele.",
-     "diff": "Seto passou de 7 escolas para 1, enquanto a 1ª fase em Komaki passa de 8 escolas para 4. As condições dos terrenos, como quem é o dono da terra, também variam de escola para escola."
+     "diff": "Seto passou de 7 escolas para 1, enquanto a 1ª fase em Komaki passa de 8 escolas para 4. As condições dos terrenos, como quem é o dono da terra, também variam de escola para escola.",
+     "like": "Seto fica na mesma província de Aichi e tem cerca de 130.000 habitantes. Komaki tem cerca de 150.000, um tamanho próximo."
     },
     "es": {
      "h": "Seto: tras unir 7 escuelas en una, cada terreno siguió su propio camino",
      "t": "En la primavera japonesa de 2020, la ciudad reunió en una sola 7 escuelas primarias y secundarias. En el terreno de la antigua Secundaria Motoyama, una escuela primaria privada abrió en abril del año siguiente. Para el terreno de la antigua Primaria Furuseto, en 2023 se eligió a una empresa que construirá canchas de fútbol y otros espacios. En cambio, el terreno de la antigua Primaria Fukagawa seguía sin uso en 2026, y la ciudad apenas ha empezado a preparar con los residentes un plan para él.",
-     "diff": "Seto pasó de 7 escuelas a 1, mientras que la fase 1 en Komaki pasa de 8 escuelas a 4. Las condiciones de los terrenos, como quién es el dueño de la tierra, también varían según la escuela."
+     "diff": "Seto pasó de 7 escuelas a 1, mientras que la fase 1 en Komaki pasa de 8 escuelas a 4. Las condiciones de los terrenos, como quién es el dueño de la tierra, también varían según la escuela.",
+     "like": "Seto está en la misma prefectura de Aichi y tiene unos 130.000 habitantes. Komaki tiene unos 150.000, un tamaño parecido."
     },
     "vi": {
      "h": "Seto: sau khi gộp 7 trường lại, mỗi khu đất đi theo một hướng khác nhau",
@@ -896,12 +1006,14 @@
     "tl": {
      "h": "Seto: matapos pagsamahin ang 7 paaralan, kanya-kanyang landas ang tinahak ng bawat dating lupa",
      "t": "Noong tagsibol ng 2020 (sa Japan), pinagsama ng lungsod sa 1 ang 7 elementary at junior high school. Sa dating lupa ng Motoyama Junior High School, nagbukas ng pribadong elementary school noong Abril ng sumunod na taon. Para sa dating lupa ng Furuseto Elementary School, pinili noong 2023 ang isang operator na magtatayo ng soccer ground at iba pa. Samantala, hindi pa rin nagagamit noong 2026 ang dating lupa ng Fukagawa Elementary School, at nagsisimula pa lamang ang lungsod na gumawa ng plano para rito kasama ng mga residente.",
-     "diff": "Mula 7 paaralan tungong 1 ang Seto, samantalang mula 8 tungong 4 ang Bahagi 1 sa Komaki. Magkakaiba rin sa bawat paaralan ang kalagayan ng lupa, tulad ng kung sino ang may-ari."
+     "diff": "Mula 7 paaralan tungong 1 ang Seto, samantalang mula 8 tungong 4 ang Bahagi 1 sa Komaki. Magkakaiba rin sa bawat paaralan ang kalagayan ng lupa, tulad ng kung sino ang may-ari.",
+     "like": "Ang Seto ay nasa parehong Prepektura ng Aichi at may humigit-kumulang 130,000 katao. Mga 150,000 ang Komaki, kaya malapit ang laki."
     },
     "id": {
      "h": "Seto: setelah 7 sekolah digabung, tiap bekas lahan berjalan ke arah yang berbeda",
      "t": "Pada musim semi 2020 (di Jepang), kota menggabungkan 7 SD dan SMP menjadi 1 sekolah. Di bekas lahan SMP Motoyama, sebuah SD swasta dibuka pada April tahun berikutnya. Untuk bekas lahan SD Furuseto, pada 2023 dipilih pengelola yang akan membangun lapangan sepak bola dan sebagainya. Sementara itu, bekas lahan SD Fukagawa masih belum dipakai pada 2026, dan kota baru mulai menyusun rencana untuk lahan itu bersama warga.",
-     "diff": "Seto beralih dari 7 sekolah menjadi 1, sedangkan tahap 1 di Komaki dari 8 sekolah menjadi 4. Kondisi lahan, seperti siapa pemiliknya, juga berbeda untuk tiap sekolah."
+     "diff": "Seto beralih dari 7 sekolah menjadi 1, sedangkan tahap 1 di Komaki dari 8 sekolah menjadi 4. Kondisi lahan, seperti siapa pemiliknya, juga berbeda untuk tiap sekolah.",
+     "like": "Seto berada di Prefektur Aichi yang sama dan berpenduduk sekitar 130.000 orang. Komaki sekitar 150.000, ukuran yang berdekatan."
     },
     "tr": {
      "h": "Seto: 7 okul birleştirildikten sonra, her eski arazi ayrı bir yol izledi",
@@ -980,12 +1092,14 @@
     "pt": {
      "h": "Seto: no coração da escola reunida, um lugar para encontrar a comunidade",
      "t": "A Nijinooka Gakuen, aberta em abril de 2020, é a primeira escola integrada de primária e secundária da cidade, criada a partir de 5 escolas primárias e 2 escolas secundárias. Uma biblioteca aberta e um espaço multiuso ficam no centro da escola, para que o encontro entre moradores e crianças aconteça naturalmente.",
-     "diff": "Seto construiu uma escola nova ao reunir as 7. A 1ª fase em Komaki prevê 4 escolas: 2 primárias e 2 secundárias."
+     "diff": "Seto construiu uma escola nova ao reunir as 7. A 1ª fase em Komaki prevê 4 escolas: 2 primárias e 2 secundárias.",
+     "like": "Seto tem cerca de 130.000 habitantes, um tamanho próximo ao de Komaki (cerca de 150.000). Não é uma região com forte despovoamento: foram reunidas escolas perto do centro da cidade."
     },
     "es": {
      "h": "Seto: en el centro de la escuela unificada, un lugar para encontrarse con la gente de la zona",
      "t": "Nijinooka Gakuen, inaugurada en abril de 2020, es la primera escuela integrada de primaria y secundaria de la ciudad, creada a partir de 5 primarias y 2 secundarias. Una biblioteca abierta y un espacio multiusos están en el centro de la escuela para que el encuentro entre la gente de la zona y los niños ocurra de forma natural.",
-     "diff": "Seto construyó una escuela nueva al unir las 7. La fase 1 en Komaki tendrá 4 escuelas: 2 primarias y 2 secundarias."
+     "diff": "Seto construyó una escuela nueva al unir las 7. La fase 1 en Komaki tendrá 4 escuelas: 2 primarias y 2 secundarias.",
+     "like": "Seto tiene unos 130.000 habitantes, un tamaño parecido al de Komaki (unos 150.000). No es una zona de fuerte despoblación: se unieron escuelas cercanas al centro de la ciudad."
     },
     "vi": {
      "h": "Seto: ở giữa ngôi trường được gộp lại có nơi để gặp gỡ người dân địa phương",
@@ -996,12 +1110,14 @@
     "tl": {
      "h": "Seto: sa gitna ng pinagsamang paaralan, isang lugar para makipagkita sa mga taga-roon",
      "t": "Ang Nijinooka Gakuen, na nagbukas noong Abril 2020, ay ang kauna-unahang pinagsamang elementary at junior high school ng lungsod, na binuo mula sa 5 elementary at 2 junior high school. May bukas na aklatan at multipurpose space sa gitna ng paaralan upang natural na magkita ang mga taga-roon at ang mga bata.",
-     "diff": "Nagtayo ang Seto ng bagong paaralan nang pagsamahin nito ang 7. Magkakaroon ang Bahagi 1 sa Komaki ng 4 na paaralan: 2 elementary at 2 junior high."
+     "diff": "Nagtayo ang Seto ng bagong paaralan nang pagsamahin nito ang 7. Magkakaroon ang Bahagi 1 sa Komaki ng 4 na paaralan: 2 elementary at 2 junior high.",
+     "like": "Mga 130,000 katao ang Seto, na malapit sa laki ng Komaki (mga 150,000). Hindi ito lugar na nawawalan ng populasyon: pinagsama ang mga paaralang malapit sa sentro ng lungsod."
     },
     "id": {
      "h": "Seto: di jantung sekolah gabungan, ada tempat bertemu warga setempat",
      "t": "Nijinooka Gakuen, yang dibuka pada April 2020, adalah sekolah terpadu SD–SMP pertama di kota ini, dibentuk dari 5 SD dan 2 SMP. Perpustakaan terbuka dan ruang serbaguna ditempatkan di pusat sekolah agar warga setempat dan anak-anak bertemu secara alami.",
-     "diff": "Seto membangun sekolah baru ketika menggabungkan 7 sekolah. Tahap 1 di Komaki direncanakan 4 sekolah: 2 SD dan 2 SMP."
+     "diff": "Seto membangun sekolah baru ketika menggabungkan 7 sekolah. Tahap 1 di Komaki direncanakan 4 sekolah: 2 SD dan 2 SMP.",
+     "like": "Seto berpenduduk sekitar 130.000 orang, ukurannya dekat dengan Komaki (sekitar 150.000). Ini bukan daerah yang penduduknya menyusut drastis; yang digabung adalah sekolah-sekolah di dekat pusat kota."
     },
     "tr": {
      "h": "Seto: birleştirilen okulun tam ortasında yöre halkıyla buluşulan bir yer kuruldu",
@@ -1088,12 +1204,14 @@
     "pt": {
      "h": "Gifu: um prédio escolar fechado virou uma escola secundária para estudantes que passaram por um período sem frequentar a escola",
      "t": "O uso de uma escola primária fechada em março de 2017 foi decidido depois de conversas com a comunidade local e de uma consulta pública. A cidade ligou o prédio ao apoio a crianças que não frequentam a escola, um problema que enfrentava, e abriu a Escola Secundária Sojun em abril de 2021. A escola inteira tem cerca de 40 vagas, e os estudantes podem vir de qualquer lugar da cidade.",
-     "diff": "A Sojun é uma “escola” em que os estudantes assistem às aulas e se formam. O que o rascunho de Komaki menciona é um “centro integrado de apoio à educação”, e não um plano de criar uma escola."
+     "diff": "A Sojun é uma “escola” em que os estudantes assistem às aulas e se formam. O que o rascunho de Komaki menciona é um “centro integrado de apoio à educação”, e não um plano de criar uma escola.",
+     "like": "A escola ficava no centro de uma cidade de cerca de 400.000 habitantes e não é um exemplo de região com forte despovoamento."
     },
     "es": {
      "h": "Gifu: un edificio escolar cerrado se convirtió en una secundaria para estudiantes que dejaron de asistir a clases",
      "t": "La ciudad decidió cómo usar una escuela primaria cerrada en marzo de 2017 después de conversar con la gente de la zona y de una consulta pública. Vinculó el edificio con el apoyo a los niños que no asisten a la escuela, un problema que la ciudad enfrentaba, y abrió la Secundaria Sojun en abril de 2021. La escuela completa tiene cupo para unos 40 estudiantes, que pueden venir de cualquier parte de la ciudad.",
-     "diff": "Sojun es una “escuela” en la que los estudiantes toman clases y se gradúan. Lo que menciona el borrador de Komaki es un “centro integral de apoyo educativo”, no un plan para crear una escuela."
+     "diff": "Sojun es una “escuela” en la que los estudiantes toman clases y se gradúan. Lo que menciona el borrador de Komaki es un “centro integral de apoyo educativo”, no un plan para crear una escuela.",
+     "like": "La escuela estaba en el centro de una ciudad de unos 400.000 habitantes; no es un ejemplo de zona con fuerte despoblación."
     },
     "vi": {
      "h": "Gifu: tòa nhà trường học đã đóng cửa trở thành trường THCS cho học sinh từng nghỉ học",
@@ -1104,12 +1222,14 @@
     "tl": {
      "h": "Gifu: ang saradong gusali ng paaralan ay naging junior high school para sa mga mag-aaral na tumigil sa pagpasok",
      "t": "Napagpasyahan ng lungsod ang gamit ng isang elementary school na isinara noong Marso 2017 matapos makipag-usap sa mga taga-roon at magsagawa ng public comment. Iniugnay nito ang gusali sa suporta sa mga batang hindi pumapasok sa paaralan, isang suliraning kinakaharap ng lungsod, at binuksan ang Sojun Junior High School noong Abril 2021. Mga 40 mag-aaral ang kapasidad ng buong paaralan, at maaaring manggaling sa kahit saang bahagi ng lungsod ang mga mag-aaral.",
-     "diff": "Ang Sojun ay isang “paaralan” kung saan nag-aaral at nagtatapos ang mga mag-aaral. Ang binabanggit ng draft ng Komaki ay isang “comprehensive education support center,” hindi plano na magtayo ng paaralan."
+     "diff": "Ang Sojun ay isang “paaralan” kung saan nag-aaral at nagtatapos ang mga mag-aaral. Ang binabanggit ng draft ng Komaki ay isang “comprehensive education support center,” hindi plano na magtayo ng paaralan.",
+     "like": "Ang paaralan ay nasa sentro ng lungsod na may mga 400,000 katao, at hindi ito halimbawa ng lugar na nawawalan ng populasyon."
     },
     "id": {
      "h": "Gifu: gedung sekolah yang ditutup menjadi SMP bagi siswa yang pernah berhenti bersekolah",
      "t": "Kota menentukan pemanfaatan sebuah SD yang ditutup pada Maret 2017 setelah berbicara dengan warga setempat dan melalui masa masukan publik. Kota mengaitkan gedung itu dengan dukungan bagi anak yang tidak bersekolah, masalah yang dihadapi kota, dan membuka SMP Sojun pada April 2021. Daya tampung seluruh sekolah sekitar 40 siswa, yang boleh datang dari mana saja di dalam kota.",
-     "diff": "Sojun adalah “sekolah” tempat siswa mengikuti pelajaran dan lulus. Yang disebut dalam rancangan Komaki adalah “pusat dukungan pendidikan terpadu”, bukan rencana mendirikan sekolah."
+     "diff": "Sojun adalah “sekolah” tempat siswa mengikuti pelajaran dan lulus. Yang disebut dalam rancangan Komaki adalah “pusat dukungan pendidikan terpadu”, bukan rencana mendirikan sekolah.",
+     "like": "Sekolah itu berada di pusat kota berpenduduk sekitar 400.000 orang, dan bukan contoh daerah yang penduduknya menyusut drastis."
     },
     "tr": {
      "h": "Gifu: kapanan bir okul binası, okula gitmeyi bırakmış öğrenciler için bir ortaokula dönüştü",
@@ -1188,12 +1308,14 @@
     "pt": {
      "h": "Kasugai: num conjunto residencial cheio de ladeiras, uma organização sem fins lucrativos dos moradores faz o transporte de ida e volta",
      "t": "No bairro de Ishiodai, o envelhecimento e as ladeiras faziam as pessoas se preocuparem com como se deslocar depois de devolver a carteira de motorista. Voluntários de associações de bairro, clubes de idosos e outros grupos criaram uma organização sem fins lucrativos e, desde outubro de 2022, fazem o transporte entre as casas e hospitais, lojas, pontos de ônibus e outros lugares. Em fevereiro de 2023, entrou também um sistema com veículo autônomo que percorre 128 pontos de parada.",
-     "diff": "O veículo e a garagem são fornecidos pela prefeitura, e o sistema de direção autônoma e de reservas conta com o apoio de uma universidade e de empresas. Os moradores não tocam o serviço sozinhos."
+     "diff": "O veículo e a garagem são fornecidos pela prefeitura, e o sistema de direção autônoma e de reservas conta com o apoio de uma universidade e de empresas. Os moradores não tocam o serviço sozinhos.",
+     "like": "Kasugai é a cidade vizinha, com cerca de 310.000 habitantes. Ishiodai fica em uma new town com muitas ladeiras, como Tokadai."
     },
     "es": {
      "h": "Kasugai: en una zona residencial con muchas cuestas, una organización sin fines de lucro de los residentes hace viajes de ida y vuelta",
      "t": "En el distrito de Ishiodai, el envejecimiento y las cuestas generaban preocupación por cómo se movería la gente después de dejar de manejar. Voluntarios de juntas vecinales, clubes de personas mayores y otros grupos formaron una organización sin fines de lucro y, desde octubre de 2022, llevan y traen a las personas entre sus casas y hospitales, tiendas, paradas de bus y otros lugares. En febrero de 2023 se sumó un sistema con un vehículo autónomo que recorre 128 paradas.",
-     "diff": "La ciudad aporta el vehículo y la cochera, y universidades y empresas respaldan el sistema de conducción autónoma y de reservas. No es algo que los residentes sostengan solos."
+     "diff": "La ciudad aporta el vehículo y la cochera, y universidades y empresas respaldan el sistema de conducción autónoma y de reservas. No es algo que los residentes sostengan solos.",
+     "like": "Kasugai es la ciudad vecina, con unos 310.000 habitantes. Ishiodai está en una new town con muchas cuestas, como Tokadai."
     },
     "vi": {
      "h": "Kasugai: ở khu dân cư nhiều dốc, một tổ chức phi lợi nhuận của cư dân chạy xe đưa đón",
@@ -1204,12 +1326,14 @@
     "tl": {
      "h": "Kasugai: sa isang maburol na subdivision, ang nonprofit ng mga residente ay nagpapatakbo ng sundo-hatid na sasakyan",
      "t": "Sa distrito ng Ishiodai, dahil sa pagtanda ng populasyon at mga paahon, nag-alala ang mga tao kung paano sila makakapaglakbay pagkatapos isuko ang lisensya sa pagmamaneho. Bumuo ng nonprofit na organisasyon ang mga boluntaryo mula sa mga samahan ng kapitbahayan, club ng mga nakatatanda at iba pang grupo, at mula Oktubre 2022, naghahatid-sundo ito sa pagitan ng mga bahay at ng mga klinika, tindahan, hintayan ng bus at iba pa. Noong Pebrero 2023, nadagdagan pa ng isang sistemang sasakyang self-driving na umiikot sa 128 hintuan.",
-     "diff": "Ang lungsod ang naghahanda ng sasakyan at garahe, at sinusuportahan ng isang unibersidad at mga kompanya ang self-driving at sistema ng reserbasyon. Hindi mga residente lamang ang nagpapatakbo nito."
+     "diff": "Ang lungsod ang naghahanda ng sasakyan at garahe, at sinusuportahan ng isang unibersidad at mga kompanya ang self-driving at sistema ng reserbasyon. Hindi mga residente lamang ang nagpapatakbo nito.",
+     "like": "Ang Kasugai ay kalapit na lungsod na may humigit-kumulang 310,000 katao. Ang Ishiodai ay nasa isang new town na maraming paahon, tulad ng Tokadai."
     },
     "id": {
      "h": "Kasugai: di kompleks perumahan yang berbukit, organisasi nirlaba warga menjalankan mobil antar-jemput",
      "t": "Di distrik Ishiodai, penuaan dan jalanan menanjak membuat orang cemas tentang cara bepergian setelah mengembalikan SIM. Relawan dari paguyuban lingkungan, klub lansia, dan kelompok lain mendirikan organisasi nirlaba, dan sejak Oktober 2022 mereka mengantar-jemput orang antara rumah dengan klinik, toko, halte bus, dan tempat lain. Mulai Februari 2023, ditambahkan pula sistem mobil swakemudi yang berkeliling di 128 halte.",
-     "diff": "Mobil dan garasinya disiapkan kota, sedangkan sistem swakemudi dan pemesanan didukung universitas dan perusahaan. Tidak dijalankan oleh warga saja."
+     "diff": "Mobil dan garasinya disiapkan kota, sedangkan sistem swakemudi dan pemesanan didukung universitas dan perusahaan. Tidak dijalankan oleh warga saja.",
+     "like": "Kasugai adalah kota tetangga dengan penduduk sekitar 310.000 orang. Ishiodai berada di new town yang banyak tanjakan, seperti Tokadai."
     },
     "tr": {
      "h": "Kasugai: eğimli bir sitede, sakinlerin kâr amacı gütmeyen derneği götürüp getiren araçlar çalıştırıyor",
@@ -1311,6 +1435,30 @@
      "t": "도요하시시는 2020년도에 「와카바 의회」를 시작했습니다. 시 안에 살거나 통학·통근하는 15세부터 25세 사람(중학생 제외) 20명이 아이디어를 내고 이야기를 나누어 사업으로 정리해 시에 제안합니다.",
      "diff": "시 전체의 제도이며 중학생은 들어갈 수 없습니다. 동부 진흥 구상 안은 18세부터 39세까지의 단체가 대상인 센다이시의 제도를 선행 사례로 들고 있습니다.",
      "like": "같은 아이치현의 인구 약 36만 명인 시입니다."
+    },
+    "pt": {
+     "h": "Toyohashi: jovens a partir da idade do ensino médio pensam em projetos e os propõem à cidade",
+     "t": "No ano fiscal de 2020, Toyohashi criou o “Conselho Wakaba”. 20 pessoas de 15 a 25 anos que moram, estudam ou trabalham na cidade (exceto alunos da escola secundária) trocam ideias, conversam, organizam os projetos e os propõem à cidade.",
+     "diff": "É um sistema para a cidade toda, e alunos da escola secundária não podem participar. O rascunho do Plano de Promoção da Região Leste cita como caso anterior um sistema de Sendai para grupos de pessoas de 18 a 39 anos.",
+     "like": "Fica na mesma província de Aichi e tem cerca de 360.000 habitantes."
+    },
+    "es": {
+     "h": "Toyohashi: jóvenes desde la edad de bachillerato piensan proyectos y se los proponen a la ciudad",
+     "t": "En el año fiscal 2020, Toyohashi inició el “Consejo Wakaba”. 20 personas de 15 a 25 años que viven, estudian o trabajan en la ciudad (sin contar a los estudiantes de secundaria) intercambian ideas, conversan, las convierten en proyectos y se los proponen a la ciudad.",
+     "diff": "Es un sistema para toda la ciudad, y los estudiantes de secundaria no pueden participar. El borrador del Plan de Promoción de la Zona Este menciona como caso previo un sistema de Sendai para grupos de personas de 18 a 39 años.",
+     "like": "Está en la misma prefectura de Aichi y tiene unos 360.000 habitantes."
+    },
+    "tl": {
+     "h": "Toyohashi: ang mga kabataan mula sa edad ng high school ay nag-iisip ng mga proyekto at ipinapanukala ito sa lungsod",
+     "t": "Noong fiscal year 2020, sinimulan ng Toyohashi ang “Wakaba Council.” 20 katao na may edad 15 hanggang 25 na nakatira, nag-aaral o nagtatrabaho sa lungsod (hindi kasama ang mga estudyante ng junior high) ay nagbabahagi ng mga ideya, nag-uusap, ginagawa itong mga proyekto at ipinapanukala ang mga ito sa lungsod.",
+     "diff": "Sistema ito para sa buong lungsod, at hindi puwedeng sumali ang mga estudyante ng junior high. Binabanggit ng draft ng Eastern Area Promotion Plan bilang naunang halimbawa ang isang sistema ng Sendai para sa mga grupo ng mga taong may edad 18 hanggang 39.",
+     "like": "Lungsod ito sa parehong Prepektura ng Aichi na may humigit-kumulang 360,000 katao."
+    },
+    "id": {
+     "h": "Toyohashi: anak muda sejak usia SMA memikirkan proyek dan mengusulkannya kepada kota",
+     "t": "Pada tahun fiskal 2020, Toyohashi memulai “Dewan Wakaba”. 20 orang berusia 15 sampai 25 tahun yang tinggal, bersekolah, atau bekerja di kota (tidak termasuk siswa SMP) bertukar gagasan, berdiskusi, menyusunnya menjadi proyek, lalu mengusulkannya kepada kota.",
+     "diff": "Ini sistem untuk seluruh kota, dan siswa SMP tidak bisa ikut. Rancangan Rencana Promosi Wilayah Timur menyebut sistem Sendai untuk kelompok berusia 18 sampai 39 tahun sebagai contoh terdahulu.",
+     "like": "Kota di Prefektur Aichi yang sama, dengan penduduk sekitar 360.000 orang."
     }
    }
   },
@@ -1348,12 +1496,14 @@
     "pt": {
      "h": "Nagoya, Komaki e outras: usar o cuidado de crianças doentes da cidade vizinha",
      "t": "Nagoya firmou acordos com cidades e vilas próximas, como Komaki e Kasugai, para que as famílias possam usar as instalações umas das outras que cuidam de crianças doentes e em recuperação. Nagoya tem 22 instalações desse tipo.",
-     "diff": "O modo de uso e o custo seguem as regras da cidade onde fica a instalação. Pode ser preciso fazer cadastro ou consulta médica antes."
+     "diff": "O modo de uso e o custo seguem as regras da cidade onde fica a instalação. Pode ser preciso fazer cadastro ou consulta médica antes.",
+     "like": "Komaki é uma das cidades que firmaram o acordo, então é um sistema que diz respeito diretamente às famílias de Komaki."
     },
     "es": {
      "h": "Nagoya, Komaki y otras: usar el cuidado de niños enfermos de la ciudad vecina",
      "t": "Nagoya tiene convenios con ciudades y pueblos cercanos, entre ellos Komaki y Kasugai, para que las familias puedan usar las instalaciones de cuidado de niños enfermos y en recuperación de cada una. Nagoya cuenta con 22 instalaciones de este tipo.",
-     "diff": "La forma de usarlas y el costo dependen de las reglas de la ciudad donde está la instalación. A veces hace falta inscribirse o ir al médico antes."
+     "diff": "La forma de usarlas y el costo dependen de las reglas de la ciudad donde está la instalación. A veces hace falta inscribirse o ir al médico antes.",
+     "like": "Komaki es una de las ciudades que firmaron el convenio, así que es un sistema que concierne directamente a las familias de Komaki."
     },
     "vi": {
      "h": "Nagoya, Komaki và các nơi khác: dùng chung cơ sở chăm sóc trẻ bệnh của thành phố bên cạnh",
@@ -1364,12 +1514,14 @@
     "tl": {
      "h": "Nagoya, Komaki at iba pa: magagamit ang pangangalaga sa maysakit na bata ng kalapit na lungsod",
      "t": "May kasunduan ang Nagoya sa mga kalapit na lungsod at bayan, kabilang ang Komaki at Kasugai, para magamit ng mga pamilya ang pasilidad ng bawat isa para sa mga batang may sakit at nagpapagaling. May 22 ganitong pasilidad ang Nagoya.",
-     "diff": "Ang paraan ng paggamit at ang bayad ay ayon sa mga tuntunin ng lungsod na kinaroroonan ng pasilidad. Maaaring kailangang magpatala o magpatingin sa doktor bago gumamit."
+     "diff": "Ang paraan ng paggamit at ang bayad ay ayon sa mga tuntunin ng lungsod na kinaroroonan ng pasilidad. Maaaring kailangang magpatala o magpatingin sa doktor bago gumamit.",
+     "like": "Isa ang Komaki sa mga lungsod na may kasunduan, kaya direktang may kinalaman ang sistemang ito sa mga pamilya sa Komaki."
     },
     "id": {
      "h": "Nagoya, Komaki, dan lainnya: bisa memakai layanan perawatan anak sakit di kota tetangga",
      "t": "Nagoya memiliki perjanjian dengan kota dan kota kecil di sekitarnya, termasuk Komaki dan Kasugai, agar keluarga dapat memakai fasilitas satu sama lain untuk anak yang sakit dan sedang pulih. Nagoya memiliki 22 fasilitas seperti itu.",
-     "diff": "Cara memakai dan biayanya mengikuti aturan kota tempat fasilitas berada. Kadang perlu mendaftar atau memeriksakan diri ke dokter terlebih dahulu."
+     "diff": "Cara memakai dan biayanya mengikuti aturan kota tempat fasilitas berada. Kadang perlu mendaftar atau memeriksakan diri ke dokter terlebih dahulu.",
+     "like": "Komaki termasuk salah satu kota yang menandatangani perjanjian itu, sehingga sistem ini langsung menyangkut keluarga di Komaki."
     },
     "tr": {
      "h": "Nagoya, Komaki ve diğerleri: komşu şehrin hasta çocuk bakım hizmetinden yararlanılabiliyor",
@@ -1445,12 +1597,14 @@
     "pt": {
      "h": "Nagareyama: menos peso nas idas e vindas da creche, e mais famílias com crianças",
      "t": "Nagareyama, na província de Chiba, criou “estações de transporte para creches” para aproveitar as creches já existentes, o que aliviou bastante o peso de levar e buscar as crianças para os pais que trabalham. Com a ajuda também da facilidade de acesso ao centro de Tóquio, as famílias com crianças aumentaram, e por 6 anos seguidos, a partir de 2017, a cidade teve a maior taxa de crescimento populacional entre todas as cidades do Japão.",
-     "diff": "O crescimento de Nagareyama também veio de uma nova ferrovia até o centro de Tóquio e do desenvolvimento ao longo dela. Em Tokadai, não há estação desde que a Linha Tokadai foi desativada."
+     "diff": "O crescimento de Nagareyama também veio de uma nova ferrovia até o centro de Tóquio e do desenvolvimento ao longo dela. Em Tokadai, não há estação desde que a Linha Tokadai foi desativada.",
+     "like": "Nagareyama tem cerca de 210.000 habitantes e muita gente que se desloca para uma grande cidade. Como Komaki, fica perto de uma grande cidade."
     },
     "es": {
      "h": "Nagareyama: menos carga en el traslado a la guardería y más familias con niños",
      "t": "Nagareyama, en la prefectura de Chiba, creó “estaciones de traslado a guarderías” para aprovechar las guarderías que ya existían, y redujo mucho la carga de llevar y recoger a los niños para los padres que trabajan. Con la ayuda también de la facilidad para llegar al centro de Tokio, aumentaron las familias con niños, y durante 6 años seguidos desde 2017 fue la ciudad con la mayor tasa de crecimiento de población de todas las ciudades de Japón.",
-     "diff": "Su crecimiento también se debió a un nuevo tren hacia el centro de Tokio y al desarrollo a lo largo de la línea. Tokadai no tiene estación desde que cerró la Línea Tokadai."
+     "diff": "Su crecimiento también se debió a un nuevo tren hacia el centro de Tokio y al desarrollo a lo largo de la línea. Tokadai no tiene estación desde que cerró la Línea Tokadai.",
+     "like": "Nagareyama tiene unos 210.000 habitantes y mucha gente que viaja a diario a una gran ciudad. Como Komaki, está cerca de una gran ciudad."
     },
     "vi": {
      "h": "Nagareyama: giảm gánh nặng đưa đón đến nhà trẻ, và số gia đình có con tăng lên",
@@ -1461,12 +1615,14 @@
     "tl": {
      "h": "Nagareyama: gumaan ang hatid-sundo sa daycare, at dumami ang mga pamilyang may anak",
      "t": "Ang Nagareyama sa Prepektura ng Chiba ay naglagay ng “shuttle childcare station” para magamit ang mga umiiral na nursery, at malaki ang naibawas nito sa hirap ng hatid-sundo ng mga magulang na nagtatrabaho. Dahil din sa madaling pagpunta sa sentro ng Tokyo, dumami ang mga pamilyang may anak, at sa loob ng 6 na taon mula 2017, ito ang may pinakamataas na bilis ng paglaki ng populasyon sa lahat ng lungsod sa Japan.",
-     "diff": "Nagmula rin ang paglago nito sa bagong riles papunta sa sentro ng Tokyo at sa pagpapaunlad sa tabi ng riles. Wala nang istasyon ang Tokadai mula nang isara ang Tokadai Line."
+     "diff": "Nagmula rin ang paglago nito sa bagong riles papunta sa sentro ng Tokyo at sa pagpapaunlad sa tabi ng riles. Wala nang istasyon ang Tokadai mula nang isara ang Tokadai Line.",
+     "like": "Ang Nagareyama ay may humigit-kumulang 210,000 katao at maraming nagbibiyahe papunta sa isang malaking lungsod. Tulad ng Komaki, malapit ito sa isang malaking lungsod."
     },
     "id": {
      "h": "Nagareyama: beban antar-jemput penitipan anak diringankan, dan keluarga dengan anak bertambah",
      "t": "Nagareyama di Prefektur Chiba membuat “stasiun antar-jemput penitipan anak” agar penitipan yang sudah ada dapat dimanfaatkan, sehingga beban orang tua yang bekerja dalam mengantar dan menjemput berkurang banyak. Dibantu pula oleh akses mudah ke pusat Tokyo, keluarga dengan anak bertambah, dan selama 6 tahun berturut-turut sejak 2017, kota ini memiliki laju pertumbuhan penduduk tertinggi di antara semua kota di Jepang.",
-     "diff": "Pertumbuhannya juga berkat jalur kereta baru ke pusat Tokyo dan pembangunan di sepanjang jalur itu. Tokadai tidak punya stasiun sejak Jalur Tokadai ditutup."
+     "diff": "Pertumbuhannya juga berkat jalur kereta baru ke pusat Tokyo dan pembangunan di sepanjang jalur itu. Tokadai tidak punya stasiun sejak Jalur Tokadai ditutup.",
+     "like": "Nagareyama berpenduduk sekitar 210.000 orang dan banyak warganya yang pergi-pulang ke kota besar. Seperti Komaki, letaknya dekat dengan kota besar."
     },
     "tr": {
      "h": "Nagareyama: kreşe götürüp getirme yükü hafifledi, çocuklu aileler arttı",
@@ -1543,12 +1699,14 @@
     "pt": {
      "h": "Kasugai: os participantes reformaram eles mesmos um apartamento de conjunto habitacional",
      "t": "Em Kozoji New Town, os participantes passaram 2 meses tornando mais confortável, com o método DIY (faça você mesmo), um apartamento de aluguel da UR, que foi aberto ao público como apartamento-modelo. Também foi criado um conselho para promover a circulação de casas e terrenos vazios.",
-     "diff": "O exemplo de Kozoji é um apartamento de aluguel da UR. A habitação provincial com muitas unidades vazias na região leste pertence à Província de Aichi, então fazer o mesmo exigiria conferir a posição da província."
+     "diff": "O exemplo de Kozoji é um apartamento de aluguel da UR. A habitação provincial com muitas unidades vazias na região leste pertence à Província de Aichi, então fazer o mesmo exigiria conferir a posição da província.",
+     "like": "Aconteceu em uma grande new town, parecida com Tokadai, na cidade vizinha de cerca de 310.000 habitantes."
     },
     "es": {
      "h": "Kasugai: los participantes arreglaron ellos mismos un departamento de un conjunto habitacional",
      "t": "En Kozoji New Town, los participantes dedicaron 2 meses a hacer más habitable, con el método DIY (hacerlo uno mismo), un departamento de alquiler de UR, y lo abrieron al público como departamento modelo. También se creó un consejo para impulsar la circulación de casas y terrenos vacíos.",
-     "diff": "El ejemplo de Kozoji es un departamento de alquiler de UR. La vivienda prefectural con muchas unidades vacías de la zona este pertenece a la Prefectura de Aichi, así que hacer lo mismo dependería de la postura de la prefectura."
+     "diff": "El ejemplo de Kozoji es un departamento de alquiler de UR. La vivienda prefectural con muchas unidades vacías de la zona este pertenece a la Prefectura de Aichi, así que hacer lo mismo dependería de la postura de la prefectura.",
+     "like": "Ocurrió en una gran new town, parecida a Tokadai, de la ciudad vecina de unos 310.000 habitantes."
     },
     "vi": {
      "h": "Kasugai: những người tham gia tự sửa một căn hộ trong khu chung cư",
@@ -1559,12 +1717,14 @@
     "tl": {
      "h": "Kasugai: inayos mismo ng mga kalahok ang isang kuwarto sa apartment complex",
      "t": "Sa Kozoji New Town, ginugol ng mga kalahok ang 2 buwan sa pagpapaganda ng isang paupahang apartment ng UR sa pamamagitan ng DIY (gawin nang sarili), at binuksan ito sa publiko bilang model room. Bumuo rin ng konseho para isulong ang paglipat-lipat ng mga bakanteng bahay at lupa.",
-     "diff": "Paupahang apartment ng UR ang halimbawa sa Kozoji. Pag-aari ng Prepektura ng Aichi ang pabahay ng prepektura na maraming bakante sa silangang lugar, kaya kailangang tiyakin muna ang posisyon ng prepektura bago gawin ang gayon."
+     "diff": "Paupahang apartment ng UR ang halimbawa sa Kozoji. Pag-aari ng Prepektura ng Aichi ang pabahay ng prepektura na maraming bakante sa silangang lugar, kaya kailangang tiyakin muna ang posisyon ng prepektura bago gawin ang gayon.",
+     "like": "Nangyari ito sa isang malaking new town na katulad ng Tokadai, sa kalapit na lungsod na may humigit-kumulang 310,000 katao."
     },
     "id": {
      "h": "Kasugai: para peserta memperbaiki sendiri sebuah kamar di kompleks apartemen",
      "t": "Di Kozoji New Town, peserta menghabiskan 2 bulan membuat sebuah unit sewa UR lebih nyaman dihuni melalui DIY (memperbaiki sendiri), lalu membukanya untuk umum sebagai unit contoh. Dibentuk pula dewan untuk mendorong peredaran rumah dan lahan kosong.",
-     "diff": "Contoh di Kozoji adalah unit sewa UR. Perumahan prefektur yang banyak kosong di wilayah timur milik Prefektur Aichi, sehingga untuk melakukan hal yang sama perlu memastikan pandangan prefektur."
+     "diff": "Contoh di Kozoji adalah unit sewa UR. Perumahan prefektur yang banyak kosong di wilayah timur milik Prefektur Aichi, sehingga untuk melakukan hal yang sama perlu memastikan pandangan prefektur.",
+     "like": "Ini terjadi di new town besar yang mirip Tokadai, di kota tetangga berpenduduk sekitar 310.000 orang."
     },
     "tr": {
      "h": "Kasugai: katılımcılar bir site dairesini kendi elleriyle yeniledi",
@@ -1664,6 +1824,30 @@
      "t": "사카시타 중학교구에서는 2026년 6월부터 12월까지 월 1회 예정으로 간담회를 열고 있습니다. 통합이 필요한지도 포함해 학교의 위치, 초중 일관, 통학 버스 등을 이야기하고, 자료와 회의록을 시 홈페이지에 공개하고 있습니다.",
      "diff": "사카시타 중학교구는 통합 계획을 만들기 전의 논의입니다. 시노오카 지구에는 제1기 계획이 이미 있으므로, 앞으로 이야기할 수 있는 것은 주로 제2기에 관한 일입니다.",
      "like": "인구 약 31만 명인 이웃 시로, 지금 고마키시와 마찬가지로 아이 수에 맞춘 학교 통합을 논의하고 있습니다."
+    },
+    "pt": {
+     "h": "Kasugai: uma reunião mensal que discute até se a fusão é necessária",
+     "t": "No distrito da Escola Secundária Sakashita, está prevista uma reunião de conversa uma vez por mês, de junho a dezembro de 2026. Discutem-se a localização das escolas, o ensino integrado entre a escola primária e a secundária, o ônibus escolar e outros temas, inclusive se a fusão é necessária, e os materiais e as atas são publicados no site da prefeitura.",
+     "diff": "No distrito de Sakashita, as conversas acontecem antes de se elaborar um plano de fusão. Em Shinooka, o plano da 1ª fase já existe, então o que ainda pode ser discutido é principalmente a 2ª fase.",
+     "like": "É a cidade vizinha, com cerca de 310.000 habitantes, e agora discute, como Komaki, a fusão de escolas de acordo com o número de crianças."
+    },
+    "es": {
+     "h": "Kasugai: una reunión mensual que discute incluso si hace falta la fusión",
+     "t": "En el distrito de la secundaria Sakashita está prevista una reunión de diálogo una vez al mes, de junio a diciembre de 2026. Se conversa sobre la ubicación de la escuela, la educación integrada de primaria y secundaria, el bus escolar y otros temas, incluso si es necesaria la fusión, y los materiales y las actas se publican en el sitio web de la ciudad.",
+     "diff": "En el distrito de Sakashita se conversa antes de elaborar un plan de fusión. En Shinooka ya existe el plan de la fase 1, así que lo que todavía se puede conversar es sobre todo la fase 2.",
+     "like": "Es la ciudad vecina, con unos 310.000 habitantes, y hoy, igual que Komaki, discute fusionar escuelas según el número de niños."
+    },
+    "tl": {
+     "h": "Kasugai: buwanang pulong na nag-uusap pati kung kailangan ba ang pagsasama",
+     "t": "Sa distrito ng Sakashita Junior High, may pulong-usapan na nakaplanong isagawa isang beses kada buwan mula Hunyo hanggang Disyembre 2026. Pinag-uusapan ang lokasyon ng paaralan, pinagsamang edukasyon ng elementarya at junior high, school bus at iba pa, pati na kung kailangan ba ang pagsasama, at inilalathala ang mga materyales at minuto sa website ng lungsod.",
+     "diff": "Ang usapan sa Sakashita ay bago pa gumawa ng plano ng pagsasama. Dahil may plano na ang Shinooka para sa Bahagi 1, pangunahing ang Bahagi 2 ang puwede pang pag-usapan.",
+     "like": "Kalapit na lungsod ito na may humigit-kumulang 310,000 katao, at ngayon, tulad ng Komaki, pinag-uusapan nito ang pagsasama ng mga paaralan ayon sa bilang ng mga bata."
+    },
+    "id": {
+     "h": "Kasugai: pertemuan bulanan yang membahas, bahkan apakah penggabungan perlu atau tidak",
+     "t": "Di distrik SMP Sakashita, pertemuan dialog direncanakan sekali sebulan, dari Juni sampai Desember 2026. Dibicarakan lokasi sekolah, pendidikan terpadu SD–SMP, bus sekolah, dan lainnya, termasuk apakah penggabungan perlu dilakukan; materi dan notulennya dipublikasikan di situs web kota.",
+     "diff": "Pembicaraan di Sakashita berlangsung sebelum rencana penggabungan disusun. Di Shinooka rencana tahap 1 sudah ada, jadi yang masih bisa dibicarakan terutama tahap 2.",
+     "like": "Kota tetangga berpenduduk sekitar 310.000 orang, dan kini, seperti Komaki, sedang membicarakan penggabungan sekolah sesuai jumlah anak."
     }
    }
   },
@@ -1734,6 +1918,30 @@
      "t": "초등학교 통합을 돌아보는 보고서를 2026년 6월에 정리했습니다. 통합 반년 뒤의 어린이 설문에서는 「새 친구가 생겼다」가 81.6%였습니다. 학력과 체력에는 뚜렷한 차이가 보이지 않았습니다. 통학로의 안전에 대해서는 걱정하는 의견도 싣고 있습니다.",
      "diff": "오사카시가 조사한 것은 초등학교 통합입니다. 고마키시의 제1기는 중학교도 합칩니다.",
      "like": "과소 지역이 아니라 큰 도시의 사례입니다. 아이가 줄어 학교가 작아졌다는 이유는 고마키시와 같습니다."
+    },
+    "pt": {
+     "h": "Osaka: verificou com números os efeitos e os desafios das fusões e os divulgou",
+     "t": "Em junho de 2026, a cidade reuniu em um relatório um balanço das fusões de escolas primárias. Na pesquisa feita com as crianças meio ano depois da fusão, 81,6% responderam “fiz novos amigos”. Não se viu diferença clara no desempenho escolar nem na capacidade física. O relatório também inclui opiniões de preocupação com a segurança no trajeto até a escola.",
+     "diff": "O que Osaka analisou foi a fusão de escolas primárias. A 1ª fase de Komaki também reúne escolas secundárias.",
+     "like": "Não é uma região com forte despovoamento, e sim o exemplo de uma grande cidade. O motivo é o mesmo de Komaki: menos crianças e escolas menores."
+    },
+    "es": {
+     "h": "Osaka: comprobó con cifras los efectos y los problemas de las fusiones y los publicó",
+     "t": "En junio de 2026 la ciudad elaboró un informe que revisa las fusiones de escuelas primarias. En la encuesta a los niños medio año después de la fusión, el 81,6% respondió “hice nuevos amigos”. No se vio una diferencia clara en el rendimiento escolar ni en la condición física. El informe también incluye opiniones de preocupación por la seguridad en el camino a la escuela.",
+     "diff": "Lo que Osaka examinó fue la fusión de escuelas primarias. La fase 1 de Komaki también reúne escuelas secundarias.",
+     "like": "No es una zona de fuerte despoblación, sino el ejemplo de una gran ciudad. El motivo es el mismo que en Komaki: hay menos niños y las escuelas se vuelven más pequeñas."
+    },
+    "tl": {
+     "h": "Osaka: sinuri sa pamamagitan ng mga numero ang epekto at hamon ng pagsasama at inilathala ito",
+     "t": "Noong Hunyo 2026, binuo ng lungsod ang ulat na nagbabalik-tanaw sa pagsasama ng mga elementary school. Sa survey sa mga bata anim na buwan matapos ang pagsasama, 81.6% ang nagsabing “nagkaroon ako ng mga bagong kaibigan.” Walang malinaw na pagkakaiba sa kakayahang pang-akademiko at pisikal. Kasama rin sa ulat ang mga opinyong nag-aalala sa kaligtasan sa daan papunta sa paaralan.",
+     "diff": "Ang sinuri ng Osaka ay ang pagsasama ng mga elementary school. Kasama rin sa Bahagi 1 ng Komaki ang pagsasama ng mga junior high school.",
+     "like": "Hindi ito lugar na nawawalan ng populasyon kundi halimbawa ng malaking lungsod. Pareho ang dahilan sa Komaki: kumonti ang mga bata at lumiit ang mga paaralan."
+    },
+    "id": {
+     "h": "Osaka: memeriksa dampak dan masalah penggabungan dengan angka, lalu mengumumkannya",
+     "t": "Pada Juni 2026, kota menyusun laporan yang meninjau kembali penggabungan SD. Dalam survei terhadap anak enam bulan setelah penggabungan, 81,6% menjawab “punya teman baru”. Tidak terlihat perbedaan yang jelas pada kemampuan akademik dan kebugaran jasmani. Laporan juga memuat pendapat yang mengkhawatirkan keselamatan jalan ke sekolah.",
+     "diff": "Yang diteliti Osaka adalah penggabungan SD. Tahap 1 di Komaki juga menggabungkan SMP.",
+     "like": "Ini contoh kota besar, bukan daerah yang penduduknya menyusut drastis. Alasannya sama dengan Komaki: anak berkurang dan sekolah menjadi kecil."
     }
    }
   },
@@ -1793,6 +2001,30 @@
      "t": "시즈오카현의 가케가와시는 2026년 여름에 중학교 부활동을 마치고 「가케가와 지역 클럽」을 시작한다고 합니다. 부활동을 이어받는 약 40개 클럽은 시의 스포츠 협회와 문화재단이 운영하고, 주민 단체 등이 만든 60개 넘는 클럽도 있습니다. 앞서 초등학생과 중학생에게 설문도 했습니다.",
      "diff": "가케가와시는 마치는 시기를 먼저 정했습니다. 고마키시의 안은 수용 체계 만들기와 지도자 확보를 추진한다고 하며, 부활동을 마치는 시기는 쓰여 있지 않습니다.",
      "like": "인구 약 11만 명인 시입니다. 고마키시는 약 15만 명으로 비슷한 크기입니다."
+    },
+    "pt": {
+     "h": "Kakegawa: definiu quando os clubes escolares terminam e passou para clubes comunitários",
+     "t": "Kakegawa, na província de Shizuoka, diz que encerrará os clubes das escolas secundárias no verão japonês de 2026 e começará os “Clubes Comunitários de Kakegawa”. Cerca de 40 clubes que vão receber as atividades são administrados pela associação esportiva e pela fundação cultural da cidade, e há também mais de 60 clubes criados por grupos de moradores e outros. Antes disso, a cidade também fez uma pesquisa com alunos da escola primária e da escola secundária.",
+     "diff": "Kakegawa definiu primeiro a data do fim. O rascunho de Komaki diz que vai avançar na criação de lugares que recebam as atividades e na garantia de instrutores, mas não escreve quando os clubes escolares terminam.",
+     "like": "Tem cerca de 110.000 habitantes. Komaki tem cerca de 150.000, um tamanho próximo."
+    },
+    "es": {
+     "h": "Kakegawa: fijó cuándo terminan los clubes escolares y pasó a clubes comunitarios",
+     "t": "Kakegawa, en la prefectura de Shizuoka, dice que terminará los clubes de las escuelas secundarias en el verano japonés de 2026 y empezará los “Clubes Comunitarios de Kakegawa”. Unos 40 clubes que recibirán esas actividades los administran la asociación deportiva y la fundación cultural de la ciudad, y también hay más de 60 clubes creados por grupos de residentes y otros. Antes, la ciudad también hizo una encuesta a estudiantes de primaria y de secundaria.",
+     "diff": "Kakegawa fijó primero la fecha en que terminan. El borrador de Komaki dice que avanzará en crear lugares que reciban las actividades y en asegurar instructores, pero no escribe cuándo terminarán los clubes escolares.",
+     "like": "Tiene unos 110.000 habitantes. Komaki tiene unos 150.000, un tamaño parecido."
+    },
+    "tl": {
+     "h": "Kakegawa: itinakda kung kailan matatapos ang mga club sa paaralan at lumipat sa mga community club",
+     "t": "Sinasabi ng Kakegawa sa Prepektura ng Shizuoka na tatapusin nito ang mga club sa junior high school sa tag-init ng 2026 (sa Japan) at sisimulan ang “Kakegawa Community Clubs.” Humigit-kumulang 40 club na sasalo sa mga ito ang pinapatakbo ng sports association at cultural foundation ng lungsod, at may mahigit 60 pang club na binuo ng mga grupo ng mga residente at iba pa. Nagsagawa rin ang lungsod ng survey sa mga mag-aaral ng elementarya at junior high bago nito.",
+     "diff": "Inuna ng Kakegawa na itakda ang petsa ng pagtatapos. Sinasabi ng draft ng Komaki na isusulong nito ang paghahanda ng mga sasalo at ang pagtiyak ng mga tagapagturo, ngunit hindi nito isinusulat kung kailan magtatapos ang mga club sa paaralan.",
+     "like": "May humigit-kumulang 110,000 katao ang lungsod. Mga 150,000 ang Komaki, kaya malapit ang laki."
+    },
+    "id": {
+     "h": "Kakegawa: menetapkan kapan klub sekolah berakhir dan beralih ke klub komunitas",
+     "t": "Kakegawa di Prefektur Shizuoka menyatakan akan mengakhiri klub SMP pada musim panas 2026 (di Jepang) dan memulai “Klub Komunitas Kakegawa”. Sekitar 40 klub yang akan menampung kegiatan itu dikelola oleh asosiasi olahraga dan yayasan kebudayaan kota, dan ada pula lebih dari 60 klub yang dibuat oleh kelompok warga dan lainnya. Sebelumnya, kota juga melakukan survei kepada siswa SD dan SMP.",
+     "diff": "Kakegawa menetapkan waktu berakhirnya lebih dulu. Rancangan Komaki menyebut akan memajukan penyediaan wadah penampung dan pemastian pelatih, tetapi tidak menulis kapan klub sekolah berakhir.",
+     "like": "Kota berpenduduk sekitar 110.000 orang. Komaki sekitar 150.000, ukuran yang berdekatan."
     }
    }
   },
@@ -1856,6 +2088,30 @@
      "t": "도요하시시는 2018년도에 교통이 편리한 중학교 안에 「미라이」라는 교실을 두어, 일본에 온 지 얼마 안 된 학생을 지원했습니다. 외국어를 할 수 있는 상담원이 외국인이 많은 학교에 늘 있도록 했고, 진학을 생각하는 모임에는 100명이 넘는 부모와 자녀가 참가했습니다.",
      "diff": "2018년도 보고서의 내용입니다. 고마키시의 안은 일본어 초기 교실과 어학 상담을 「종합교육지원센터」에 두는 것을 검토한다고 합니다.",
      "like": "같은 아이치현의 인구 약 36만 명인 시입니다. 일본어를 배우는 아이를 시의 학교에서 지원하고 있다는 점은 고마키시와 같습니다."
+    },
+    "pt": {
+     "h": "Toyohashi: criou um lugar para os alunos da escola secundária recém-chegados ao Japão aprenderem japonês primeiro",
+     "t": "No ano fiscal de 2018, Toyohashi instalou uma sala chamada “Mirai” em uma escola secundária de fácil acesso, para apoiar alunos que tinham acabado de chegar ao Japão. Conselheiros que falam outros idiomas passaram a estar sempre presentes nas escolas com muitos estrangeiros, e mais de 100 pais e filhos participaram de uma reunião para pensar na continuação dos estudos.",
+     "diff": "É o conteúdo de um relatório do ano fiscal de 2018. O rascunho de Komaki diz que será estudado instalar aulas iniciais de japonês e consultas sobre o idioma no “centro integrado de apoio à educação”.",
+     "like": "Fica na mesma província de Aichi e tem cerca de 360.000 habitantes. Como Komaki, apoia nas escolas da cidade as crianças que estão aprendendo japonês."
+    },
+    "es": {
+     "h": "Toyohashi: creó un lugar donde los estudiantes de secundaria recién llegados a Japón aprenden primero japonés",
+     "t": "En el año fiscal 2018, Toyohashi puso un aula llamada “Mirai” dentro de una escuela secundaria de fácil acceso para apoyar a los estudiantes recién llegados a Japón. Se aseguró que en las escuelas con muchos extranjeros hubiera siempre consejeros que hablan otros idiomas, y más de 100 padres e hijos participaron en una reunión para pensar en cómo continuar los estudios.",
+     "diff": "Es el contenido de un informe del año fiscal 2018. El borrador de Komaki dice que se estudiará instalar clases iniciales de japonés y consultas sobre el idioma en el “centro integral de apoyo educativo”.",
+     "like": "Está en la misma prefectura de Aichi y tiene unos 360.000 habitantes. Igual que Komaki, apoya en las escuelas de la ciudad a los niños que aprenden japonés."
+    },
+    "tl": {
+     "h": "Toyohashi: gumawa ng lugar kung saan unang natututo ng Japanese ang mga estudyante ng junior high na kararating lang sa Japan",
+     "t": "Noong fiscal year 2018, naglagay ang Toyohashi ng klase na tinatawag na “Mirai” sa isang junior high school na madaling puntahan upang suportahan ang mga estudyanteng kararating lang sa Japan. Tiniyak na laging may mga tagapayong marunong ng ibang wika sa mga paaralang maraming dayuhan, at mahigit 100 magulang at anak ang dumalo sa isang pulong tungkol sa pagpapatuloy ng pag-aaral.",
+     "diff": "Nilalaman ito ng ulat ng fiscal year 2018. Sinasabi ng draft ng Komaki na pag-aaralan ang paglalagay ng mga klase para sa unang pag-aaral ng Japanese at konsultasyon sa wika sa “comprehensive education support center.”",
+     "like": "Lungsod ito sa parehong Prepektura ng Aichi na may humigit-kumulang 360,000 katao. Tulad ng Komaki, sinusuportahan nito sa mga paaralan ng lungsod ang mga batang nag-aaral ng Japanese."
+    },
+    "id": {
+     "h": "Toyohashi: membuat tempat bagi siswa SMP yang baru tiba di Jepang untuk belajar bahasa Jepang lebih dulu",
+     "t": "Pada tahun fiskal 2018, Toyohashi menempatkan kelas bernama “Mirai” di sebuah SMP yang mudah dijangkau untuk mendukung siswa yang baru datang ke Jepang. Konselor yang bisa berbahasa asing dipastikan selalu ada di sekolah yang banyak siswa asingnya, dan lebih dari 100 orang tua dan anak mengikuti pertemuan untuk memikirkan kelanjutan sekolah.",
+     "diff": "Ini isi laporan tahun fiskal 2018. Rancangan Komaki menyebut akan dikaji penempatan kelas awal bahasa Jepang dan konsultasi bahasa di “pusat dukungan pendidikan terpadu”.",
+     "like": "Kota di Prefektur Aichi yang sama, berpenduduk sekitar 360.000 orang. Seperti Komaki, kota ini mendukung anak yang belajar bahasa Jepang di sekolah-sekolah kota."
     }
    }
   },
@@ -1918,6 +2174,30 @@
      "t": "기타큐슈시는 2026년도에 시 밖에서 옮겨 와 집을 사는 젊은 세대와 육아 세대에게 최대 50만 엔을 보조하고 있습니다. 세대 인원 1명당 15만 엔입니다. 대상이 되는 것은 시가 정한 「시가지 구역」에 있는 주택뿐입니다.",
      "diff": "기타큐슈시가 좁힌 곳은 도시 중심에 가까운 구역입니다. 인구가 줄고 있는 단지나 지구로 좁힌 사례는 아닙니다.",
      "like": "인구 약 91만 명인 도시의 사례로, 과소 지역으로의 이주 보조가 아닙니다. 육아 세대가 옮겨 오기를 바란다는 목적은 고마키시의 안과 같습니다."
+    },
+    "pt": {
+     "h": "Kitakyushu: o apoio a jovens famílias que compram casa foi limitado a áreas definidas",
+     "t": "No ano fiscal de 2026, Kitakyushu dá até 500.000 ienes de auxílio a famílias jovens e famílias com filhos que se mudam de fora da cidade e compram uma casa: 150.000 ienes por pessoa da família. Só valem as casas nas “áreas centrais” definidas pela cidade.",
+     "diff": "As áreas que Kitakyushu escolheu ficam perto do centro da cidade. Não é um exemplo de apoio limitado a conjuntos habitacionais ou bairros que estão perdendo população.",
+     "like": "É o exemplo de uma cidade de cerca de 910.000 habitantes, e não um auxílio para se mudar para uma região com forte despovoamento. O objetivo de atrair famílias com filhos é o mesmo do rascunho de Komaki."
+    },
+    "es": {
+     "h": "Kitakyushu: el apoyo a las familias jóvenes que compran casa se limitó a zonas definidas",
+     "t": "En el año fiscal 2026, Kitakyushu da hasta 500.000 yenes de ayuda a las familias jóvenes y a las familias con hijos que se mudan desde fuera de la ciudad y compran una casa: 150.000 yenes por cada persona de la familia. Solo cuentan las viviendas ubicadas en las “zonas céntricas” que fijó la ciudad.",
+     "diff": "Las zonas que eligió Kitakyushu están cerca del centro de la ciudad. No es un ejemplo de apoyo limitado a conjuntos habitacionales o barrios que pierden población.",
+     "like": "Es el ejemplo de una ciudad de unos 910.000 habitantes, no una ayuda para mudarse a una zona de fuerte despoblación. El objetivo de atraer a familias con hijos es el mismo que en el borrador de Komaki."
+    },
+    "tl": {
+     "h": "Kitakyushu: nilimitahan sa mga itinakdang lugar ang suporta sa mga batang pamilyang bumibili ng bahay",
+     "t": "Sa fiscal year 2026, nagbibigay ang Kitakyushu ng hanggang 500,000 yen na suporta sa mga batang pamilya at pamilyang may anak na lumilipat mula sa labas ng lungsod at bumibili ng bahay: 150,000 yen bawat miyembro ng pamilya. Ang mga bahay lamang na nasa mga “sentrong lugar” na itinakda ng lungsod ang kuwalipikado.",
+     "diff": "Ang mga lugar na pinili ng Kitakyushu ay malapit sa sentro ng lungsod. Hindi ito halimbawa ng paglilimita ng suporta sa mga pabahay o distritong nawawalan ng populasyon.",
+     "like": "Halimbawa ito ng lungsod na may humigit-kumulang 910,000 katao, at hindi suporta sa paglipat sa lugar na nawawalan ng populasyon. Pareho sa draft ng Komaki ang layuning makaakit ng mga pamilyang may anak."
+    },
+    "id": {
+     "h": "Kitakyushu: bantuan bagi keluarga muda yang membeli rumah dibatasi pada kawasan yang ditetapkan",
+     "t": "Pada tahun fiskal 2026, Kitakyushu memberikan bantuan hingga 500.000 yen kepada keluarga muda dan keluarga dengan anak yang pindah dari luar kota dan membeli rumah: 150.000 yen per anggota keluarga. Yang memenuhi syarat hanya rumah di “kawasan pusat kota” yang ditetapkan kota.",
+     "diff": "Kawasan yang dipilih Kitakyushu dekat dengan pusat kota. Ini bukan contoh pembatasan bantuan pada kompleks perumahan atau wilayah yang penduduknya menyusut.",
+     "like": "Ini contoh kota berpenduduk sekitar 910.000 orang, dan bukan bantuan untuk pindah ke daerah yang penduduknya menyusut drastis. Tujuannya menarik keluarga dengan anak sama dengan rancangan Komaki."
     }
    }
   },
@@ -1986,6 +2266,30 @@
      "t": "고치시는 2012년 방재회의 위원 정원을 10명 늘렸습니다. 그때까지 여성 위원은 없었지만 3명이 참여했습니다. 방재 강좌에서 배운 여성들과 시가 의견을 나누고, 피난소 등에 물자를 전달하는 절차서에도 반영했습니다.",
      "diff": "고치시는 회의의 규정(조례)을 바꾸어 자리 자체를 늘렸습니다. 고마키시의 안은 여성의 참여를 넓힌다고 하지만 자리의 수에는 언급하지 않습니다.",
      "like": "인구 약 31만 명인 시입니다. 방재회의는 고마키시에도 같은 법률에 따라 두어져 있습니다."
+    },
+    "pt": {
+     "h": "Kochi: aumentou as vagas do conselho que decide sobre prevenção de desastres, e mulheres passaram a participar",
+     "t": "Em 2012, Kochi aumentou em 10 o número de vagas de membros do conselho de prevenção de desastres. Até então não havia mulheres entre os membros, mas 3 passaram a participar. As mulheres que estudaram nos cursos de prevenção de desastres e a prefeitura trocaram ideias, e isso também foi aproveitado no manual de procedimentos para levar suprimentos a abrigos e outros locais.",
+     "diff": "Kochi mudou as regras do conselho (uma portaria municipal) e aumentou o número de vagas em si. O rascunho de Komaki diz que vai ampliar a participação das mulheres, mas não menciona o número de vagas.",
+     "like": "Tem cerca de 310.000 habitantes. O conselho de prevenção de desastres também existe em Komaki, com base na mesma lei."
+    },
+    "es": {
+     "h": "Kochi: aumentó los lugares del consejo que decide sobre prevención de desastres, y se sumaron mujeres",
+     "t": "En 2012, Kochi aumentó en 10 el número de lugares de miembros de su consejo de prevención de desastres. Hasta entonces no había mujeres entre los miembros, pero se sumaron 3. Las mujeres que aprendieron en los cursos de prevención de desastres y la ciudad intercambiaron ideas, y eso se aprovechó también en el manual de procedimientos para llevar suministros a refugios y otros lugares.",
+     "diff": "Kochi cambió las reglas del consejo (una ordenanza) y aumentó los lugares mismos. El borrador de Komaki dice que ampliará la participación de las mujeres, pero no menciona el número de lugares.",
+     "like": "Tiene unos 310.000 habitantes. En Komaki también hay un consejo de prevención de desastres, con base en la misma ley."
+    },
+    "tl": {
+     "h": "Kochi: dinagdagan ang mga puwesto sa konsehong nagpapasya sa pag-iwas sa sakuna, at sumali ang mga babae",
+     "t": "Noong 2012, dinagdagan ng Kochi ng 10 ang bilang ng mga miyembro ng disaster management council nito. Wala pang babae sa mga miyembro noon, ngunit 3 ang sumali. Nagpalitan ng ideya ang mga babaeng natuto sa mga kurso sa pag-iwas sa sakuna at ang lungsod, at ginamit din ito sa manwal ng mga hakbang sa paghahatid ng mga suplay sa mga evacuation center at iba pa.",
+     "diff": "Binago ng Kochi ang mga tuntunin ng konseho (isang ordinansa) at dinagdagan mismo ang mga puwesto. Sinasabi ng draft ng Komaki na palalawakin ang paglahok ng mga babae, ngunit hindi nito binabanggit ang bilang ng mga puwesto.",
+     "like": "May humigit-kumulang 310,000 katao ang lungsod. May disaster management council din ang Komaki, batay sa parehong batas."
+    },
+    "id": {
+     "h": "Kochi: menambah kursi dewan yang memutuskan penanggulangan bencana, dan perempuan bergabung",
+     "t": "Pada 2012, Kochi menambah 10 kursi anggota dewan penanggulangan bencana. Sebelumnya tidak ada perempuan di antara anggotanya, tetapi 3 perempuan bergabung. Para perempuan yang belajar di kursus penanggulangan bencana dan kota bertukar pendapat, dan hasilnya juga dimanfaatkan dalam buku panduan prosedur pengiriman bantuan ke tempat pengungsian dan lainnya.",
+     "diff": "Kochi mengubah aturan dewan (peraturan daerah) dan menambah kursinya. Rancangan Komaki menyebut akan memperluas keterlibatan perempuan, tetapi tidak menyinggung jumlah kursi.",
+     "like": "Kota berpenduduk sekitar 310.000 orang. Dewan penanggulangan bencana juga ada di Komaki berdasarkan undang-undang yang sama."
     }
    }
   },
@@ -2051,6 +2355,30 @@
      "t": "뉴타운 오기노사토에 있는 2개 자치회에서는 임원 14명 가운데 여성이 10명과 8명입니다. 회장은 해마다 바뀌는 경우가 많고, 전년도 임원이 자원봉사자로서 돕는 방법도 쓰고 있습니다. 한편으로, 반장 차례가 돌아오는 것을 계기로 자치회를 그만두는 사람도 있다고 합니다.",
      "diff": "2017년 3월 보고서에 실린 청취 조사이며 지금의 숫자가 아닙니다. 임원에 여성이 많아도 학구의 연합회장은 남성이 중심이었다고 합니다.",
      "like": "인구 약 34만 명인 시에 있는 뉴타운으로, 과소 지역이 아닙니다. 초등학교 2개교의 지구라는 점은 재편 뒤의 동부와 같습니다."
+    },
+    "pt": {
+     "h": "Oginosato, em Otsu: numa new town, mais da metade dos dirigentes são mulheres",
+     "t": "Em 2 associações de bairro da new town de Oginosato, de 14 dirigentes, 10 e 8 são mulheres. O presidente costuma mudar todo ano, e há também o cuidado de os dirigentes do ano anterior ajudarem como voluntários. Por outro lado, diz-se que algumas pessoas deixam a associação quando chega a sua vez de ser líder de grupo.",
+     "diff": "São entrevistas de um relatório de março de 2017, e não os números de hoje. Mesmo com muitas mulheres entre os dirigentes, o relatório diz que os presidentes das federações dos distritos escolares eram em sua maioria homens.",
+     "like": "É uma new town numa cidade de cerca de 340.000 habitantes, e não uma região com forte despovoamento. O fato de ser um distrito com 2 escolas primárias é igual ao da região leste depois da reorganização."
+    },
+    "es": {
+     "h": "Oginosato, en Otsu: en una new town, más de la mitad de los directivos son mujeres",
+     "t": "En 2 juntas vecinales de la new town de Oginosato, de 14 directivos, 10 y 8 son mujeres. El presidente suele cambiar cada año, y también se procura que los directivos del año anterior ayuden como voluntarios. Por otro lado, se dice que algunas personas dejan la junta cuando les llega el turno de ser jefe de grupo.",
+     "diff": "Son entrevistas de un informe de marzo de 2017, no las cifras de hoy. Aunque hay muchas mujeres entre los directivos, el informe dice que los presidentes de las federaciones de los distritos escolares eran en su mayoría hombres.",
+     "like": "Es una new town en una ciudad de unos 340.000 habitantes, no una zona de fuerte despoblación. Ser un distrito con 2 escuelas primarias es igual que la zona este después de la reorganización."
+    },
+    "tl": {
+     "h": "Oginosato sa Otsu: sa isang new town, higit sa kalahati ng mga opisyal ay babae",
+     "t": "Sa 2 samahan ng kapitbahayan sa new town ng Oginosato, sa 14 na opisyal, 10 at 8 ang babae. Madalas na nagpapalit taon-taon ang pangulo, at may paraan ding tumutulong bilang boluntaryo ang mga opisyal ng nakaraang taon. Sa kabilang banda, sinasabing may mga umaalis sa samahan kapag dumating na ang kanilang turn bilang lider ng grupo.",
+     "diff": "Mga panayam ito sa ulat noong Marso 2017, at hindi ang kasalukuyang bilang. Kahit maraming babae sa mga opisyal, sinasabi ng ulat na kadalasang lalaki ang mga pinuno ng mga pederasyon ng school district.",
+     "like": "Isa itong new town sa lungsod na may humigit-kumulang 340,000 katao, at hindi lugar na nawawalan ng populasyon. Pareho sa silangang lugar pagkatapos ng reorganisasyon ang pagiging distrito ng 2 elementary school."
+    },
+    "id": {
+     "h": "Oginosato di Otsu: di sebuah new town, lebih dari separuh pengurusnya perempuan",
+     "t": "Di 2 paguyuban lingkungan di new town Oginosato, dari 14 pengurus, 10 dan 8 orang adalah perempuan. Ketuanya sering berganti setiap tahun, dan ada pula upaya agar pengurus tahun sebelumnya membantu sebagai relawan. Di sisi lain, dikatakan ada orang yang keluar dari paguyuban ketika gilirannya menjadi ketua kelompok tiba.",
+     "diff": "Ini hasil wawancara dalam laporan Maret 2017, bukan angka saat ini. Meskipun banyak perempuan di antara pengurus, laporan itu menyebut ketua gabungan tingkat wilayah sekolah kebanyakan laki-laki.",
+     "like": "Ini new town di kota berpenduduk sekitar 340.000 orang, dan bukan daerah yang penduduknya menyusut drastis. Sebagai distrik dengan 2 SD, kondisinya sama dengan wilayah timur setelah reorganisasi."
     }
    }
   },
@@ -2113,6 +2441,30 @@
      "t": "라쿠사이 뉴타운에서는 2016년도에 초등학교 PTA가 위원회를 만들어 논의를 시작했습니다. 3개 학교의 PTA와 지역이 합의해 2019년 7월에 통합 요망서를 냈고, 2025년 4월에 초중 일관 학교가 문을 열었습니다. 협의회 소식지는 두 지역의 각 가정에 배포되었습니다.",
      "diff": "라쿠사이에서는 통합 요망이 PTA와 지역 쪽에서 나왔습니다. 고마키시에서는 시가 계획을 만들고 설명회 등을 열면서 진행해 왔습니다.",
      "like": "큰 시 안에 있는 뉴타운으로, 아이가 줄어 초·중학교를 합친 점이 도카다이와 같습니다."
+    },
+    "pt": {
+     "h": "Rakusai, em Quioto: as APMs e a comunidade conversaram e o boletim foi entregue a todas as casas",
+     "t": "Em Rakusai New Town, no ano fiscal de 2016, a APM de uma escola primária formou uma comissão e as conversas começaram. As APMs de 3 escolas e as comunidades locais chegaram a um acordo, apresentaram em julho de 2019 um pedido de fusão, e em abril de 2025 abriu uma escola integrada de ensino primário e secundário. O boletim do conselho foi distribuído a todas as casas das duas comunidades.",
+     "diff": "Em Rakusai, o pedido de fusão partiu das APMs e da comunidade. Em Komaki, a cidade elaborou o plano e conduziu o processo com reuniões explicativas e outras iniciativas.",
+     "like": "É uma new town dentro de uma grande cidade e, como em Tokadai, escolas primárias e secundárias foram reunidas porque havia menos crianças."
+    },
+    "es": {
+     "h": "Rakusai, en Kioto: las PTA y la comunidad conversaron y el boletín llegó a todas las casas",
+     "t": "En Rakusai New Town, en el año fiscal 2016, la PTA de una escuela primaria formó un comité y comenzaron las conversaciones. Las PTA de 3 escuelas y las comunidades locales llegaron a un acuerdo, presentaron en julio de 2019 una solicitud de fusión y en abril de 2025 se abrió una escuela integrada de primaria y secundaria. El boletín del consejo se repartió a todas las casas de las dos zonas.",
+     "diff": "En Rakusai, la solicitud de fusión salió de las PTA y de la comunidad. En Komaki, la ciudad elaboró el plan y lo fue avanzando con sesiones informativas y otras reuniones.",
+     "like": "Es una new town dentro de una gran ciudad y, igual que en Tokadai, se unieron escuelas primarias y secundarias porque había menos niños."
+    },
+    "tl": {
+     "h": "Rakusai sa Kyoto: nag-usap ang mga PTA at ang komunidad, at naipamahagi ang newsletter sa bawat tahanan",
+     "t": "Sa Rakusai New Town, noong fiscal year 2016, bumuo ng komite ang PTA ng isang elementary school at nagsimula ang mga usapan. Nagkasundo ang mga PTA ng 3 paaralan at ang mga lokal na komunidad, naghain ng kahilingang pagsamahin ang mga paaralan noong Hulyo 2019, at noong Abril 2025 ay nagbukas ang pinagsamang elementary at junior high school. Ang newsletter ng konseho ay ipinamahagi sa bawat tahanan sa dalawang lugar.",
+     "diff": "Sa Rakusai, mula sa mga PTA at komunidad nanggaling ang kahilingang pagsamahin ang mga paaralan. Sa Komaki, ang lungsod ang gumawa ng plano at nagpatuloy nito sa pamamagitan ng mga briefing at iba pa.",
+     "like": "Isa itong new town sa loob ng malaking lungsod, at tulad sa Tokadai, pinagsama ang mga elementary at junior high school dahil kumonti ang mga bata."
+    },
+    "id": {
+     "h": "Rakusai di Kyoto: PTA dan warga berdiskusi, dan buletin dibagikan ke semua rumah",
+     "t": "Di Rakusai New Town, pada tahun fiskal 2016, PTA sebuah SD membentuk komite dan pembicaraan dimulai. PTA dari 3 sekolah dan wilayah setempat bersepakat, mengajukan permohonan penggabungan pada Juli 2019, dan pada April 2025 dibuka sekolah terpadu SD–SMP. Buletin dewan dibagikan ke setiap rumah di kedua wilayah.",
+     "diff": "Di Rakusai, permohonan penggabungan datang dari PTA dan warga. Di Komaki, kota yang menyusun rencana dan menjalankannya dengan mengadakan sesi penjelasan dan lainnya.",
+     "like": "Ini new town di dalam kota besar, dan seperti Tokadai, SD dan SMP digabung karena anak berkurang."
     }
    }
   },
@@ -2179,6 +2531,30 @@
      "t": "사카이시는 센보쿠 뉴타운의 단독주택을 젊은 세대나 육아 세대에게 빌려주는 사람에게 부엌과 욕실 등을 고치는 비용의 절반(50만 엔까지)을 보조하고 있습니다. 정해진 제도를 이용해 3년 이상 빌려주는 것 등이 조건입니다. 2026년도 예산은 250만 엔이며 선착순입니다.",
      "diff": "뉴타운 안만을 대상으로 한 제도입니다. 고마키시 마을 만들기 추진 계획 안에 있는 젊은 세대 주택 지원은 시 전체의 것이며, 동부에 추가가 있는지는 쓰여 있지 않습니다.",
      "like": "과소 지역이 아니라, 도카다이처럼 단독주택이 있는 뉴타운의 빈집을 젊은 세대에게 잇는 사업입니다."
+    },
+    "pt": {
+     "h": "Sakai: se casas vazias da new town forem alugadas a famílias jovens, a cidade ajuda a pagar os reparos",
+     "t": "Sakai paga metade do custo (até 500.000 ienes) de reparos em cozinhas, banheiros e outros espaços a quem aluga uma casa independente da Senboku New Town a famílias jovens ou famílias com filhos. As condições incluem usar um sistema determinado e alugar por pelo menos 3 anos. O orçamento do ano fiscal de 2026 é de 2.500.000 ienes, por ordem de chegada.",
+     "diff": "É um sistema só para dentro da new town. O apoio à moradia de famílias jovens no rascunho do Plano de Promoção do Desenvolvimento Comunitário de Komaki vale para a cidade inteira, e não diz se a região leste recebe algo a mais.",
+     "like": "Não é uma região com forte despovoamento: é uma iniciativa que liga a famílias jovens as casas vazias de uma new town com casas independentes, como Tokadai."
+    },
+    "es": {
+     "h": "Sakai: si se alquilan casas vacías de la new town a familias jóvenes, la ciudad ayuda a pagar las reparaciones",
+     "t": "Sakai paga la mitad del costo (hasta 500.000 yenes) de arreglar cocinas, baños y otros espacios a quienes alquilan una casa independiente de la new town de Senboku a familias jóvenes o familias con hijos. Entre las condiciones están usar un sistema determinado y alquilar durante 3 años o más. El presupuesto del año fiscal 2026 es de 2.500.000 yenes, por orden de llegada.",
+     "diff": "Es un sistema solo para la new town. El apoyo a la vivienda de las familias jóvenes del borrador del Plan de Promoción del Desarrollo Comunitario de Komaki abarca toda la ciudad y no dice si la zona este recibe algo adicional.",
+     "like": "No es una zona de fuerte despoblación: es una iniciativa que conecta con familias jóvenes las casas vacías de una new town con casas independientes, como Tokadai."
+    },
+    "tl": {
+     "h": "Sakai: tulong sa pagpapaayos kapag inupahan sa mga batang pamilya ang mga bakanteng bahay sa new town",
+     "t": "Nagbibigay ang Sakai ng tulong na kalahati ng gastos (hanggang 500,000 yen) sa pag-aayos ng kusina, banyo at iba pa para sa mga nagpapaupa ng hiwalay na bahay sa Senboku New Town sa mga batang pamilya o pamilyang may anak. Kasama sa mga kondisyon ang paggamit ng itinakdang sistema at pagpapaupa nang 3 taon o higit pa. Ang badyet para sa fiscal year 2026 ay 2,500,000 yen, at ayon sa pagkakasunod-sunod ng aplikasyon.",
+     "diff": "Sistema ito para lamang sa loob ng new town. Ang suporta sa tirahan ng mga batang pamilya sa draft ng Community Development Promotion Plan ng Komaki ay para sa buong lungsod, at hindi nito sinasabi kung may dagdag para sa silangang lugar.",
+     "like": "Hindi ito lugar na nawawalan ng populasyon; ito ay inisyatibang nag-uugnay sa mga batang pamilya ng mga bakanteng bahay sa new town na may mga hiwalay na bahay, tulad ng Tokadai."
+    },
+    "id": {
+     "h": "Sakai: jika rumah kosong di new town disewakan kepada keluarga muda, biaya perbaikannya dibantu",
+     "t": "Sakai membantu separuh biaya (hingga 500.000 yen) untuk memperbaiki dapur, kamar mandi, dan lainnya bagi pemilik rumah tapak di Senboku New Town yang menyewakannya kepada keluarga muda atau keluarga dengan anak. Syaratnya antara lain memakai skema yang ditetapkan dan menyewakan minimal 3 tahun. Anggaran tahun fiskal 2026 sebesar 2.500.000 yen, dengan sistem siapa cepat dia dapat.",
+     "diff": "Ini skema khusus di dalam new town. Dukungan hunian bagi keluarga muda dalam rancangan Rencana Promosi Pembangunan Komunitas Komaki berlaku untuk seluruh kota, dan tidak disebutkan apakah wilayah timur mendapat tambahan.",
+     "like": "Ini bukan daerah yang penduduknya menyusut drastis; ini upaya menyambungkan rumah kosong di new town yang berisi rumah tapak kepada keluarga muda, seperti Tokadai."
     }
    }
   },
@@ -2250,6 +2626,30 @@
      "t": "다마 뉴타운에서는 아이가 크게 줄어 초·중학교와 고등학교의 폐교가 이어졌습니다. 그중 하나인 옛 기타카이도리 초등학교는 교사를 개수해 2022년 4월부터 마을의 역사를 전하는 자료관과 시민 활동·교류의 장으로 쓰이고 있습니다.",
      "diff": "교사를 남겨 쓰는 사례입니다. 고마키시는 쓸 계획이 없는 교사는 원칙적으로 철거하고, 체육관과 운동장은 남기겠다는 생각을 밝히고 있습니다.",
      "like": "인구 약 15만 명으로, 고마키시와 거의 같은 크기의 시입니다. 도카다이처럼 뉴타운에서 학교가 폐교했습니다."
+    },
+    "pt": {
+     "h": "Tama: uma escola primária de uma new town foi reformada e virou museu e espaço de atividades",
+     "t": "Na Tama New Town, o número de crianças caiu muito, e escolas primárias, secundárias e de ensino médio foram fechando uma após a outra. Uma delas, a antiga Escola Primária Kita-Kaidori, teve o prédio reformado e, desde abril de 2022, é usada como museu que conta a história da cidade e como espaço de atividades e convivência dos moradores.",
+     "diff": "É um exemplo em que o prédio foi mantido e usado. Komaki indicou que pretende, em princípio, demolir os prédios escolares sem uso planejado e manter os ginásios e os pátios.",
+     "like": "É uma cidade de cerca de 150.000 habitantes, quase do mesmo tamanho que Komaki. Como em Tokadai, escolas foram fechadas numa new town."
+    },
+    "es": {
+     "h": "Tama: una escuela primaria de una new town se transformó en museo y lugar de actividades",
+     "t": "En la Tama New Town, el número de niños bajó mucho y siguieron cerrándose escuelas primarias, secundarias y de bachillerato. Una de ellas, la antigua Primaria Kita-Kaidori, tuvo su edificio remodelado y, desde abril de 2022, se usa como museo que cuenta la historia del lugar y como espacio de actividades y encuentro de los residentes.",
+     "diff": "Es un ejemplo en que se conservó y se usó el edificio. Komaki ha indicado que, en principio, demolerá los edificios escolares sin uso planeado y conservará los gimnasios y los patios.",
+     "like": "Es una ciudad de unos 150.000 habitantes, casi del mismo tamaño que Komaki. Igual que en Tokadai, se cerraron escuelas en una new town."
+    },
+    "tl": {
+     "h": "Tama: ang isang elementary school sa new town ay ginawang museo at lugar ng mga aktibidad",
+     "t": "Sa Tama New Town, malaki ang ibinaba ng bilang ng mga bata, at sunud-sunod na nagsara ang mga elementary, junior high at high school. Isa rito ang dating Kita-Kaidori Elementary School; inayos ang gusali at mula Abril 2022, ginagamit ito bilang museo na nagpapakilala sa kasaysayan ng lugar at bilang lugar ng mga aktibidad at palitan ng mga residente.",
+     "diff": "Halimbawa ito na pinanatili at ginamit ang gusali. Ipinahiwatig ng Komaki na, bilang pangkalahatang tuntunin, gigibain nito ang mga gusali ng paaralang walang planong gamitan at papanatilihin ang mga gym at palaruan.",
+     "like": "Lungsod ito na may humigit-kumulang 150,000 katao, halos kapareho ng laki ng Komaki. Tulad sa Tokadai, may mga paaralang nagsara sa new town."
+    },
+    "id": {
+     "h": "Tama: sebuah SD di new town direnovasi menjadi museum dan tempat kegiatan",
+     "t": "Di Tama New Town, jumlah anak menurun tajam, dan SD, SMP, serta SMA terus ditutup. Salah satunya, bekas SD Kita-Kaidori, gedungnya direnovasi dan sejak April 2022 dipakai sebagai museum yang menceritakan sejarah kota serta sebagai tempat kegiatan dan pertemuan warga.",
+     "diff": "Ini contoh gedung yang dipertahankan dan dipakai. Komaki telah menyatakan bahwa gedung sekolah tanpa rencana pemakaian pada prinsipnya akan dibongkar, sedangkan gedung olahraga dan halaman tetap dipertahankan.",
+     "like": "Kota berpenduduk sekitar 150.000 orang, hampir sama besar dengan Komaki. Seperti Tokadai, sekolah-sekolah di new town-nya ditutup."
     }
    }
   }
