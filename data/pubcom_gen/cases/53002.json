@@ -518,14 +518,10 @@
  ],
  "pending": [
   "pt",
-  "vi",
   "tl",
   "es",
-  "zh",
   "id",
-  "ko",
   "ne",
-  "tr",
   "my",
   "ur",
   "th"
@@ -996,6 +992,542 @@
      "What way of sharing the plan's progress would be easiest for you to follow?",
      "Looking at the list of indicators, which figures feel closest to your own life?",
      "Have you ever worked on something together with the city, through your workplace or a community group?"
+    ]
+   }
+  },
+  "vi": {
+   "c1": {
+    "l": "Chương 1 đến Chương 3 Mục đích của kế hoạch, bối cảnh xã hội xung quanh bình đẳng giới, hiện trạng Komaki",
+    "d": "Phần này giải thích lý do lập kế hoạch, mối quan hệ với các kế hoạch và luật khác, và thời hạn 5 năm từ năm tài khóa 2027 đến năm tài khóa 2031. Tiếp đó, dự thảo dùng số liệu để cho thấy diễn biến của quốc gia và tỉnh, cùng dân số, số trẻ sinh ra, số người chuyển đến và chuyển đi, cách làm việc và tỷ lệ phụ nữ trong các hội đồng của Komaki.",
+    "n": {
+     "n1": "Ở tr. 7 của dự thảo cho thấy số trẻ sinh ra trong thành phố đang giảm, năm 2023 là 798 em, bằng 0,6 lần con số 1.330 em của năm 2014.",
+     "n2": "Ở tr. 9 của dự thảo cho thấy trong số phụ nữ đi làm, tỷ lệ nhân viên chính thức ở Komaki thấp hơn mức của cả nước và tỉnh Aichi."
+    },
+    "ask": [
+     "Trong gia đình, nơi làm việc hay cộng đồng, khi nào bạn cảm thấy vai trò khác nhau theo giới tính?",
+     "Bạn thường cảm thấy thế nào về việc đi làm và nuôi con ở Komaki?"
+    ]
+   },
+   "c45": {
+    "l": "Chương 4 và Chương 5 Nhìn lại kế hoạch lần 4, vấn đề của Komaki, triết lý cơ bản và hệ thống biện pháp",
+    "d": "Dự thảo nhìn lại thành quả của kế hoạch lần 4 từ năm tài khóa 2022 đến năm tài khóa 2026, và tóm tắt vấn đề của thành phố thành 3 điểm: môi trường để phụ nữ dễ tham gia và phát huy năng lực, xóa bỏ ý thức phân chia vai trò theo giới tính và nuôi dưỡng thế hệ sau, và một địa phương nơi ai cũng sống yên tâm. Dự thảo cũng cho thấy triết lý cơ bản dựa trên đó và sơ đồ tổng thể của các biện pháp.",
+    "n": {
+     "n1": "Ở tr. 13 của dự thảo cho thấy tỷ lệ phụ nữ trong các ủy viên hội đồng là 25,6% vào năm tài khóa 2025, chưa đạt mục tiêu 27,0% của kế hoạch lần 4.",
+     "n2": "Ở tr. 16 của dự thảo cho thấy trong khảo sát hỏi thành phố nên chú trọng điều gì từ nay, việc đẩy mạnh giáo dục bình đẳng nam nữ ở trường chiếm 53,9%, nhiều nhất."
+    },
+    "ask": [
+     "Thời gian và nội dung như thế nào thì bạn dễ tham gia hoạt động của địa phương?",
+     "Vài năm gần đây, bạn có cảm thấy cách nghĩ về vai trò của nam và nữ đã thay đổi không?"
+    ]
+   },
+   "g1c": {
+    "l": "Chương 6 Mục tiêu cơ bản I Hướng biện pháp 1 đến 3 Phụ nữ tham gia nơi ra quyết định, cân bằng công việc và cuộc sống, bình đẳng nam nữ nơi làm việc",
+    "d": "Thành phố sẽ tăng số ủy viên nữ trong các hội đồng và thúc đẩy cân bằng giữa công việc và cuộc sống. Thành phố cũng hỗ trợ nam giới nghỉ chăm con, cân bằng giữa nuôi con hoặc chăm sóc người thân với công việc, và việc đi làm lại của phụ nữ đã nghỉ việc vì sinh con hoặc lý do khác.",
+    "n": {
+     "n1": "Ở tr. 26 của dự thảo nêu mục tiêu nâng tỷ lệ nam nhân viên tòa thị chính nghỉ chăm con từ 81,8% của năm tài khóa 2025 lên 85,0% vào năm tài khóa 2031.",
+     "n2": "Ở tr. 26 của dự thảo có nêu để cân bằng công việc với việc nuôi con và chăm sóc người thân, thành phố sẽ phổ biến rộng rãi các chế độ chăm sóc trẻ và điều dưỡng, đồng thời mở rộng dịch vụ."
+    },
+    "ask": [
+     "Khi vừa đi làm vừa nuôi con hoặc chăm sóc người thân, điều gì đã giúp bạn và điều gì làm bạn khó khăn?",
+     "Ở nơi làm việc của bạn, có dễ xin nghỉ để nuôi con hoặc chăm sóc người thân không?"
+    ]
+   },
+   "g1d": {
+    "l": "Chương 6 Mục tiêu cơ bản I Hướng biện pháp 4 Xây dựng địa phương được cả phụ nữ và người trẻ chọn (nhà ở, chăm sóc trẻ, chăm sóc trẻ bệnh, hội tự quản)",
+    "d": "Thành phố sẽ hỗ trợ một phần chi phí xây hoặc mua nhà cho thế hệ trẻ đang kết hôn hoặc nuôi con. Thành phố sẽ tăng chỗ ở nhà trẻ, câu lạc bộ sau giờ học và chăm sóc trẻ ốm, với mục tiêu giảm số người 20–40 tuổi chuyển đi vượt số chuyển đến (trung bình 3 năm) từ 329 xuống 200.",
+    "n": {
+     "n1": "Ở tr. 36 của dự thảo có nêu dựa trên cách bố trí cơ sở của cả thành phố và nhu cầu địa phương, thành phố sẽ xem xét và thúc đẩy việc đặt một điểm chăm sóc trẻ bệnh ở khu vực phía đông.",
+     "n2": "Ở tr. 27 của dự thảo nêu mục tiêu giảm số người ở độ tuổi 20 đến 40 chuyển đi nhiều hơn chuyển đến (trung bình 3 năm) từ 329 người xuống 200 người."
+    },
+    "ask": [
+     "Khi con bất ngờ sốt, bạn đã xoay xở công việc và nơi gửi con như thế nào?",
+     "Khi chọn nơi sống, điều gì đã quyết định lựa chọn của bạn?"
+    ]
+   },
+   "g21": {
+    "l": "Chương 6 Mục tiêu cơ bản II Hướng biện pháp 1 Thúc đẩy sự hiểu biết về bình đẳng giới (truyền thông và nâng cao nhận thức, cơ hội học tập)",
+    "d": "Dự thảo nói sẽ mở rộng hiểu biết về bình đẳng giới qua bản tin và trang web, đồng thời thu thập và thông báo diễn biến của quốc gia, tỉnh và nước ngoài. Thành phố cũng sẽ tạo cơ hội học tập cho mọi lứa tuổi và nâng cao nhận thức để xóa bỏ ý thức phân chia vai trò theo giới tính và những định kiến vô thức còn trong gia đình, trường học và cộng đồng.",
+    "n": {
+     "n1": "Ở tr. 28 của dự thảo nêu mục tiêu nâng tỷ lệ nam giới phản đối việc phân chia vai trò theo giới tính từ 77,7% của năm tài khóa 2025 lên 81,0% vào năm tài khóa 2031.",
+     "n2": "Ở tr. 28 của dự thảo nêu mục tiêu tăng số nam giới tham gia khóa học của Phòng Hỗ trợ Nuôi con từ 285 người của năm tài khóa 2025 lên 290 người vào năm tài khóa 2031."
+    },
+    "ask": [
+     "Trong gia đình bạn, việc nhà và việc nuôi con được chia như thế nào?",
+     "Có câu nào như “vì là con trai”, “vì là con gái” mà bạn còn nhớ mãi không?"
+    ]
+   },
+   "g22": {
+    "l": "Chương 6 Mục tiêu cơ bản II Hướng biện pháp 2 Bình đẳng giới đối với trẻ em (hướng đi tương lai, giáo dục giới tính, giáo dục hướng nghiệp)",
+    "d": "Để trẻ nghĩ về cách sống và hướng đi tương lai mà không bị gò bó bởi giới tính, dự thảo nói sẽ tăng cơ hội học tập và trải nghiệm qua “Dự án thúc đẩy ước mơ và thử thách của trẻ em” và các hoạt động khác. Thành phố cũng sẽ làm phong phú việc giảng dạy về giới tính phù hợp với sự trưởng thành và thúc đẩy giáo dục hướng nghiệp nuôi dưỡng năng lực tự lập.",
+    "n": {
+     "n1": "Ở tr. 29 của dự thảo nêu mục tiêu nâng tỷ lệ trẻ có ước mơ hoặc mục tiêu cho tương lai từ 80,4% của năm tài khóa 2025 lên 85,0% vào năm tài khóa 2031.",
+     "n2": "Ở tr. 29 của dự thảo nêu mục tiêu nâng tỷ lệ trường tổ chức “chương trình về sự sống và giới tính (2 tiết)” từ 92,0% của năm tài khóa 2025 lên 100% vào năm tài khóa 2031."
+    },
+    "ask": [
+     "Bạn nói chuyện với con về ước mơ và hướng đi tương lai như thế nào?",
+     "Theo bạn, trẻ nên học về cơ thể và giới tính ở đâu và từ ai thì tốt?"
+    ]
+   },
+   "g31": {
+    "l": "Chương 6 Mục tiêu cơ bản III Hướng biện pháp 1 Hỗ trợ những người gặp nhiều khó khăn (người cao tuổi và người khuyết tật, gia đình đơn thân, người nước ngoài)",
+    "d": "Để người cao tuổi và người khuyết tật sống tự lập trong cộng đồng, dự thảo nói sẽ mở rộng hỗ trợ tư vấn và việc làm. Với gia đình đơn thân, dự thảo nêu tư vấn, thỏa thuận về tiền cấp dưỡng nuôi con và hỗ trợ việc làm. Thành phố cũng sẽ giới thiệu cơ sở y tế khám vào ngày nghỉ và tạo môi trường để người nước ngoài và gia đình sống yên tâm.",
+    "n": {
+     "n1": "Ở tr. 31 của dự thảo nêu mục tiêu nâng tỷ lệ cha mẹ đơn thân có thỏa thuận về tiền cấp dưỡng nuôi con từ 21,4% của năm tài khóa 2025 lên 30,0% vào năm tài khóa 2031.",
+     "n2": "Ở tr. 31 của dự thảo nêu mục tiêu nâng tỷ lệ cư dân cho rằng cần chung sống với người nước ngoài từ 78,9% của năm tài khóa 2025 lên 81,8% vào năm tài khóa 2031."
+    },
+    "ask": [
+     "Khi gặp khó khăn về nuôi con, chăm sóc người thân hay tiền bạc, bạn nhờ ai tư vấn đầu tiên?",
+     "Khi bất ngờ thấy không khỏe vào ngày nghỉ, bạn đã tìm nơi khám bằng cách nào?"
+    ]
+   },
+   "g32": {
+    "l": "Chương 6 Mục tiêu cơ bản III Hướng biện pháp 2 Bình đẳng giới trong phòng chống thiên tai (diễn tập, vận hành nơi lánh nạn)",
+    "d": "Dự thảo nói sẽ mở rộng sự tham gia của phụ nữ vào những nơi quyết định về phòng chống thiên tai và vào hiện trường ứng phó thiên tai. Việc đưa quan điểm bình đẳng giới vào vận hành nơi lánh nạn cũng sẽ được tiếp tục thông báo qua diễn tập và các hoạt động khác.",
+    "n": {
+     "n1": "Ở tr. 31 của dự thảo nêu mục tiêu nâng tỷ lệ phụ nữ tham gia diễn tập phòng chống thiên tai của khu phố từ 36,5% của năm tài khóa 2025 lên 50,0% vào năm tài khóa 2031.",
+     "n2": "Ở tr. 19 của dự thảo có nêu nhiều ủy viên liên quan đến phòng chống thiên tai là nam giới và có thể có bầu không khí khiến phụ nữ khó tham gia, nên cần xem lại cách làm."
+    },
+    "ask": [
+     "Bạn đã tham gia hoặc không tham gia diễn tập phòng chống thiên tai của khu phố vì lý do gì?",
+     "Nếu phải ở nơi lánh nạn vài ngày, có nơi chốn hay đồ vật nào sẽ khiến bạn yên tâm?"
+    ]
+   },
+   "g3b": {
+    "l": "Chương 6 Mục tiêu cơ bản III Hướng biện pháp 3 Thúc đẩy tôn trọng nhân quyền và xóa bỏ mọi bạo lực (bạo lực gia đình, quấy rối, đa dạng giới tính)",
+    "d": "Dự thảo nói sẽ thúc đẩy giáo dục và truyền thông để hiểu sâu hơn các vấn đề nhân quyền, và đặt đầu mối để phụ nữ có thể yên tâm trao đổi nỗi lo. Thành phố cũng sẽ thông báo thông tin để phòng ngừa quấy rối, bạo lực tình dục, bạo lực gia đình và theo dõi quấy rối, đồng thời thúc đẩy hiểu biết về đa dạng giới tính và phổ biến chế độ tuyên thệ đối tác, gia đình.",
+    "n": {
+     "n1": "Ở tr. 19 của dự thảo cho thấy trong khảo sát hỏi về đầu mối tư vấn bạo lực gia đình và bạo lực tình dục, đầu mối được biết nhiều nhất cũng chỉ có 28,9% người biết, còn “Tư vấn phụ nữ Komaki” là 28,3%.",
+     "n2": "Ở tr. 32 của dự thảo cho thấy số buổi giải thích và tập huấn cho nhà trẻ và trường học là 40 buổi cả ở năm tài khóa 2025 lẫn mục tiêu năm tài khóa 2031."
+    },
+    "ask": [
+     "Bạn đã từng thấy hoặc nghe về đầu mối tư vấn bạo lực gia đình hay quấy rối ở đâu chưa?",
+     "Khi trao đổi nỗi lo, bạn thấy cách nào dễ dùng: điện thoại, gặp trực tiếp hay mạng xã hội?"
+    ]
+   },
+   "g3c": {
+    "l": "Chương 6 Mục tiêu cơ bản III Hướng biện pháp 4 Hỗ trợ chăm sóc sức khỏe suốt đời (khám sức khỏe, mang thai và sinh con)",
+    "d": "Dự thảo nói sẽ tạo môi trường để chăm sóc sức khỏe dễ dàng, qua cơ chế tích điểm nhờ vận động và khám sức khỏe, và qua thể thao. Thành phố cũng kêu gọi đi khám tầm soát ung thư vú. Thành phố sẽ mở rộng ý thức coi trọng quyền tự quyết định việc mang thai và sinh con, và lập hệ thống để có thể tư vấn với chuyên gia từ khi mang thai đến thời kỳ nuôi con.",
+    "n": {
+     "n1": "Ở tr. 33 của dự thảo có nêu sẽ lập hệ thống để có thể tư vấn với chuyên gia bất cứ lúc nào, và hỗ trợ liên tục từ khi mang thai, sinh con đến thời kỳ nuôi con.",
+     "n2": "Ở tr. 33 của dự thảo nêu mục tiêu nâng tỷ lệ khám tầm soát ung thư vú từ 3,7% của năm tài khóa 2025 lên 4,3% vào năm tài khóa 2031."
+    },
+    "ask": [
+     "Khi mang thai hay nuôi con, có người hoặc nơi nào mà bạn thấy tư vấn rất đáng không?",
+     "Khi đi khám sức khỏe hay tầm soát, việc đặt lịch, giờ giấc và địa điểm thế nào?"
+    ]
+   },
+   "c7": {
+    "l": "Chương 7 Thúc đẩy kế hoạch (cơ cấu thực hiện, hợp tác giữa thành phố, cư dân và doanh nghiệp, danh sách chỉ tiêu)",
+    "d": "Với mỗi biện pháp, kế hoạch liệt kê con số của năm tài khóa 2025 và mục tiêu của năm tài khóa 2031. Những chỉ tiêu mà tăng hay giảm tự nó không phải là kết quả, như số lượt tư vấn, thì không đặt mục tiêu.",
+    "n": {
+     "n1": "Ở tr. 35 của dự thảo có nêu sẽ kiểm tra kết quả hằng năm tài khóa, đặt cả mục tiêu theo từng năm và quản lý tiến độ.",
+     "n2": "Ở tr. 35 của dự thảo có nêu vào năm cuối của kế hoạch, thành phố sẽ kiểm tra đã đạt mục tiêu đến đâu và dùng kết quả đó cho kế hoạch tiếp theo."
+    },
+    "ask": [
+     "Thông báo tiến độ của kế hoạch theo cách nào thì bạn thấy dễ xem?",
+     "Nhìn danh sách chỉ tiêu, bạn thấy con số nào liên quan nhiều đến cuộc sống của mình?"
+    ]
+   }
+  },
+  "zh": {
+   "c1": {
+    "l": "第1章～第3章 计划的宗旨、围绕男女共同参与的社会状况、小牧市的现状",
+    "d": "说明了制定计划的理由、与其他计划和法律的关系，以及2027年度至2031年度共5年的计划期。接着用数据展示国家和县的动向，以及小牧市的人口、出生人数、迁入与迁出、工作方式、审议会等中女性所占的比例。",
+    "n": {
+     "n1": "草案第7页显示，市的出生人数呈减少趋势，2023年为798人，是2014年1,330人的0.6倍。",
+     "n2": "草案第9页显示，在就业的女性中，正式职工所占的比例，小牧市低于全国和爱知县。"
+    },
+    "ask": [
+     "在家庭、职场或地区里，您什么时候会觉得因性别不同而角色不同？",
+     "对于在小牧市工作和养育孩子，您平时有什么感受？"
+    ]
+   },
+   "c45": {
+    "l": "第4章・第5章 第4期计划的回顾、小牧市的课题、基本理念与措施体系",
+    "d": "回顾了2022年度至2026年度的第4期计划的成果，并把市的课题归纳为3点：便于女性参与和发挥作用的环境，消除按性别分配角色的观念并培养下一代，让所有人都能安心生活的地区。草案还给出了以此为基础的基本理念，以及措施整体的结构图。",
+    "n": {
+     "n1": "草案第13页显示，审议会等委员中女性所占的比例在2025年度为25.6%，没有达到第4期计划27.0%的目标。",
+     "n2": "草案第16页显示，在询问市今后应着力做什么的问卷中，“在学校进一步推进男女平等教育”占53.9%，为最多。"
+    },
+    "ask": [
+     "什么样的时间和内容，会让您更容易参加地区的活动？",
+     "这几年里，您有没有觉得人们对男女角色的看法发生了变化？"
+    ]
+   },
+   "g1c": {
+    "l": "第6章 基本目标Ⅰ 措施方向1～3 女性参与决策场合、工作与生活的平衡、职场的男女平等",
+    "d": "市将增加审议会等的女性委员，推进工作与生活的平衡（工作生活平衡）。同时支持男性休育儿假、兼顾育儿或护理与工作，以及因生育等原因离职的女性重返职场。",
+    "n": {
+     "n1": "草案第26页提出目标，把市政府男性职员休育儿假的比例，从2025年度的81.8%提高到2031年度的85.0%。",
+     "n2": "草案第26页写到，为了让人能兼顾工作与育儿、护理，将广泛宣传托育和护理的制度，并充实服务。"
+    },
+    "ask": [
+     "兼顾工作与育儿、护理时，什么对您有帮助，什么让您为难？",
+     "在您的职场，育儿或护理的假期容易请吗？"
+    ]
+   },
+   "g1d": {
+    "l": "第6章 基本目标Ⅰ 措施方向4 让女性和年轻人也愿意选择的地区建设（住宅、托育、病儿保育、自治会）",
+    "d": "对结婚或正在育儿的年轻一代，市将补助部分新建或购买住房的费用。同时充实托儿所名额、课后儿童俱乐部和病儿保育，目标是把20～40多岁人群的迁出超出数（3年平均）从329人降到200人。",
+    "n": {
+     "n1": "草案第36页写到，将结合全市设施的布局和地区的需求，研究并推进在东部地区设置病儿保育据点。",
+     "n2": "草案第27页提出目标，把20多岁至40多岁人群迁出多于迁入的人数（3年平均），从329人减少到200人。"
+    },
+    "ask": [
+     "孩子突然发烧时，工作和托付的地方您是怎么安排的？",
+     "选择居住的城市时，起决定作用的是什么？"
+    ]
+   },
+   "g21": {
+    "l": "第6章 基本目标Ⅱ 措施方向1 促进对男女共同参与的理解（宣传・启发、学习机会）",
+    "d": "草案写到，将通过宣传刊物和网站等扩大对男女共同参与的理解，并收集、发布国家、县和海外的动向。还将为各个年龄层提供学习机会，开展启发活动，消除家庭、学校和地区中仍存在的按性别分配角色的观念和无意识的成见。",
+    "n": {
+     "n1": "草案第28页提出目标，把反对按性别分配角色的男性比例，从2025年度的77.7%提高到2031年度的81.0%。",
+     "n2": "草案第28页提出目标，把参加育儿支援室讲座的男性人数，从2025年度的285人增加到2031年度的290人。"
+    },
+    "ask": [
+     "在您家里，家务和育儿是怎样分工的？",
+     "有没有被说“因为是男孩”“因为是女孩”而一直记在心里的话？"
+    ]
+   },
+   "g22": {
+    "l": "第6章 基本目标Ⅱ 措施方向2 对孩子而言的男女共同参与（出路、性教育、职业教育）",
+    "d": "为了让孩子不受性别束缚地思考生活方式和出路，草案提出通过“儿童梦想・挑战推进项目”等增加学习和体验的机会。还将充实适合成长阶段的性教育，并推进培养自立所需能力的职业教育。",
+    "n": {
+     "n1": "草案第29页提出目标，把有将来的梦想或目标的孩子的比例，从2025年度的80.4%提高到2031年度的85.0%。",
+     "n2": "草案第29页提出目标，把开展“生与性课程（2课时）”的学校比例，从2025年度的92.0%提高到2031年度的100%。"
+    },
+    "ask": [
+     "您和孩子会聊哪些关于将来的梦想和出路的话题？",
+     "关于身体和性的知识，您认为孩子在哪里、向谁学习比较好？"
+    ]
+   },
+   "g31": {
+    "l": "第6章 基本目标Ⅲ 措施方向1 对面临各种困难的人的支持（老年人・残障人士、单亲家庭、外国人）",
+    "d": "为了让老年人和残障人士能在地区自立生活，草案提出充实咨询和就业支持。对单亲家庭，列出咨询、抚养费的约定和就业支持。还将推进节假日可就诊的医疗机构的介绍，以及营造让外国人及其家人安心生活的环境。",
+    "n": {
+     "n1": "草案第31页提出目标，把已就抚养费作出约定的单亲家庭比例，从2025年度的21.4%提高到2031年度的30.0%。",
+     "n2": "草案第31页提出目标，把认为需要与外国人共生的居民比例，从2025年度的78.9%提高到2031年度的81.8%。"
+    },
+    "ask": [
+     "在育儿、护理或金钱方面遇到困难时，您最先找谁商量？",
+     "节假日身体突然不舒服时，您是怎么查到去哪里就诊的？"
+    ]
+   },
+   "g32": {
+    "l": "第6章 基本目标Ⅲ 措施方向2 防灾中的男女共同参与举措（防灾演练、避难所运营）",
+    "d": "草案写到，将扩大女性对防灾决策场合和灾害应对现场的参与。关于避难所的运营，也将通过演练等持续宣传，引入男女共同参与的视角。",
+    "n": {
+     "n1": "草案第31页提出目标，把女性参加地区防灾演练的比例，从2025年度的36.5%提高到2031年度的50.0%。",
+     "n2": "草案第19页写到，参与防灾的委员多为男性，认为存在女性难以参与的氛围，因此需要重新审视做法。"
+    },
+    "ask": [
+     "您参加或没有参加地区防灾演练，是出于什么理由？",
+     "如果要在避难所待上几天，有什么样的场所和物品会让您安心？"
+    ]
+   },
+   "g3b": {
+    "l": "第6章 基本目标Ⅲ 措施方向3 推进尊重人权与根除一切暴力（家庭暴力、骚扰、多元性别）",
+    "d": "草案提出推进加深对各种人权问题理解的教育和宣传，并设置让女性能安心倾诉烦恼的咨询窗口。还将宣传预防骚扰、性暴力、家庭暴力和跟踪行为的信息，并推进对多元性别的理解，以及伴侣关系・家庭关系宣誓制度的宣传。",
+    "n": {
+     "n1": "草案第19页显示，在询问家庭暴力和性暴力咨询窗口的问卷中，知道的人最多的窗口也只有28.9%，“小牧市女性咨询”为28.3%。",
+     "n2": "草案第32页显示，面向托儿所和学校等的说明和培训次数，2025年度和2031年度的目标都是40次。"
+    },
+    "ask": [
+     "您有没有在哪里见过或听说过家庭暴力或骚扰的咨询窗口？",
+     "倾诉烦恼时，电话、面谈、社交软件，哪种方式用起来方便？"
+    ]
+   },
+   "g3c": {
+    "l": "第6章 基本目标Ⅲ 措施方向4 面向终身的健康促进支持（体检、怀孕・生育）",
+    "d": "草案提出营造让人轻松促进健康的环境，包括通过运动和体检积累积分的机制以及体育活动。还将呼吁接受乳腺癌筛查。同时扩大尊重本人决定是否怀孕、生育的权利的意识，并建立从怀孕期到育儿期都能向专业人员咨询的体制。",
+    "n": {
+     "n1": "草案第33页写到，将建立随时可向专业人员咨询的体制，从怀孕、生育到育儿时期持续提供支持。",
+     "n2": "草案第33页提出目标，把乳腺癌筛查的受检率，从2025年度的3.7%提高到2031年度的4.3%。"
+    },
+    "ask": [
+     "在怀孕期或育儿期，有没有让您觉得“商量了真好”的人或地方？",
+     "接受体检或筛查时，预约、时间和地点方便吗？"
+    ]
+   },
+   "c7": {
+    "l": "第7章 计划的推进（推进体制、市・市民・企业的协作、指标一览）",
+    "d": "计划按措施列出2025年度的数字和2031年度的目标。像咨询件数这样、增减本身不算成果的指标，没有设目标。",
+    "n": {
+     "n1": "草案第35页写到，将每年度确认实绩，并设定各年度的目标，管理进展情况。",
+     "n2": "草案第35页写到，在计划的最后一个年度，将确认目标达成到什么程度，并把结果用于下一期计划。"
+    },
+    "ask": [
+     "用什么方式告知计划的进展，您觉得比较容易看懂？",
+     "看指标一览时，您觉得哪些数字与自己的生活关系比较密切？"
+    ]
+   }
+  },
+  "ko": {
+   "c1": {
+    "l": "제1장~제3장 계획의 취지, 남녀공동참여를 둘러싼 사회 상황, 고마키시의 현황",
+    "d": "계획을 만드는 이유, 다른 계획이나 법률과의 관계, 2027년도부터 2031년도까지 5년이라는 기간을 설명하고 있습니다. 이어서 국가와 현의 움직임, 그리고 고마키시의 인구·출생 수·전입과 전출·일하는 방식·심의회 등에서의 여성 비율을 데이터로 보여 줍니다.",
+    "n": {
+     "n1": "초안 7쪽에서는 시의 출생 수가 줄어드는 경향이며, 2023년은 798명으로 2014년 1,330명의 0.6배라고 나타내고 있습니다.",
+     "n2": "초안 9쪽에서는 일하는 여성 가운데 정규직 직원·종업원의 비율이 고마키시는 전국이나 아이치현보다 낮다고 나타내고 있습니다."
+    },
+    "ask": [
+     "가정, 직장, 지역에서 성별에 따라 역할이 다르다고 느끼는 것은 어떤 때입니까?",
+     "고마키시에서 일하는 것과 아이를 키우는 것에 대해 평소 어떻게 느끼십니까?"
+    ]
+   },
+   "c45": {
+    "l": "제4장·제5장 제4차 계획의 돌아보기, 고마키시의 과제, 기본 이념과 시책 체계",
+    "d": "2022년도부터 2026년도까지의 제4차 계획의 성과를 돌아보고, 시의 과제를 3가지로 정리하고 있습니다. 여성이 참여하고 활약하기 쉬운 환경, 성별로 역할을 정하는 의식의 해소와 다음 세대의 육성, 누구나 안심하고 살 수 있는 지역입니다. 이를 바탕으로 한 기본 이념과 시책 전체의 도식도 보여 줍니다.",
+    "n": {
+     "n1": "초안 13쪽에서는 심의회 등의 위원 가운데 여성의 비율은 2025년도에 25.6%이며, 제4차 계획의 목표 27.0%에 미치지 못했다고 나타내고 있습니다.",
+     "n2": "초안 16쪽에서는 시가 앞으로 힘써야 할 일을 물은 설문에서, 학교에서 남녀평등 교육을 더 추진하는 것이 53.9%로 가장 많았다고 나타내고 있습니다."
+    },
+    "ask": [
+     "지역 활동에 참여하기 쉬운 것은 어떤 시간이나 내용일 때입니까?",
+     "최근 몇 년 사이에 남녀의 역할에 대한 생각이 바뀌었다고 느끼는 일이 있습니까?"
+    ]
+   },
+   "g1c": {
+    "l": "제6장 기본 목표Ⅰ 시책의 방향 1~3 정책·방침을 정하는 자리에의 여성 참여, 일과 생활의 조화, 일터의 남녀평등",
+    "d": "심의회 등의 여성 위원을 늘리고, 일과 생활의 조화(워라밸)를 추진합니다. 남성의 육아휴직 사용, 육아·돌봄과 일의 양립, 출산 등으로 일을 그만둔 여성의 재취업도 지원합니다.",
+    "n": {
+     "n1": "초안 26쪽에서는 시청 남성 직원이 육아 휴직을 쓰는 비율을 2025년도의 81.8%에서 2031년도에 85.0%로 하는 목표를 나타내고 있습니다.",
+     "n2": "초안 26쪽에서는 일과 육아·돌봄을 양립할 수 있도록 보육과 돌봄 제도를 널리 알리고 서비스를 충실히 한다고 합니다."
+    },
+    "ask": [
+     "일과 육아·돌봄을 양립할 때 도움이 된 점과 곤란했던 점은 무엇입니까?",
+     "직장에서 육아나 돌봄 휴가를 쓰기 쉽습니까?"
+    ]
+   },
+   "g1d": {
+    "l": "제6장 기본 목표Ⅰ 시책의 방향 4 여성과 젊은이도 선택하는 지역 만들기(주택, 보육, 병아 보육, 자치회)",
+    "d": "결혼했거나 육아 중인 젊은 세대의 주택 신축·취득 비용 일부를 지원합니다. 어린이집 수용 정원, 방과후 아동클럽, 아픈 아이 돌봄을 늘려 20~40대의 전출 초과(3년 평균)를 329명에서 200명으로 줄이는 것이 목표입니다.",
+    "n": {
+     "n1": "초안 36쪽에서는 시 전체의 시설 배치와 지역의 요구를 고려해, 동부 지구에 병아 보육 거점을 만드는 것을 검토하고 추진한다고 합니다.",
+     "n2": "초안 27쪽에서는 20~40대에서 전출이 전입을 웃도는 수(3년 평균)를 329명에서 200명으로 줄이는 목표를 나타내고 있습니다."
+    },
+    "ask": [
+     "자녀가 갑자기 열이 났을 때 일과 맡길 곳은 어떻게 하셨습니까?",
+     "살 마을을 고를 때 결정적이었던 것은 무엇입니까?"
+    ]
+   },
+   "g21": {
+    "l": "제6장 기본 목표Ⅱ 시책의 방향 1 남녀공동참여에 대한 이해 촉진(홍보·계발, 배움의 기회)",
+    "d": "소식지와 홈페이지 등으로 남녀공동참여에 대한 이해를 넓히고, 국가와 현, 해외의 움직임도 모아 알린다고 합니다. 모든 세대에 배울 기회를 마련하고, 가정·학교·지역에 남아 있는 성별로 역할을 정하는 의식과 무의식적인 선입견을 없애는 계발을 추진한다고 합니다.",
+    "n": {
+     "n1": "초안 28쪽에서는 성별로 역할을 정하는 것에 반대하는 남성의 비율을 2025년도의 77.7%에서 2031년도에 81.0%로 하는 목표를 나타내고 있습니다.",
+     "n2": "초안 28쪽에서는 육아지원실 강좌에 참가하는 남성의 인원을 2025년도의 285명에서 2031년도에 290명으로 하는 목표를 나타내고 있습니다."
+    },
+    "ask": [
+     "가정에서는 집안일과 육아의 분담을 어떻게 정하고 있습니까?",
+     "「남자니까」「여자니까」라는 말을 듣고 마음에 남은 일이 있습니까?"
+    ]
+   },
+   "g22": {
+    "l": "제6장 기본 목표Ⅱ 시책의 방향 2 아이에게 있어서의 남녀공동참여(진로, 성교육, 진로교육)",
+    "d": "아이가 성별에 얽매이지 않고 삶의 방식과 진로를 생각할 수 있도록, 「어린이 꿈·도전 추진 사업」 등으로 배움과 체험의 기회를 늘린다고 합니다. 성장에 맞춘 성에 관한 지도를 충실히 하고, 자립에 필요한 힘을 기르는 진로교육도 추진한다고 합니다.",
+    "n": {
+     "n1": "초안 29쪽에서는 장래의 꿈이나 목표를 가지고 있는 아이의 비율을 2025년도의 80.4%에서 2031년도에 85.0%로 하는 목표를 나타내고 있습니다.",
+     "n2": "초안 29쪽에서는 「생과 성 커리큘럼(2시간)」을 하는 학교의 비율을 2025년도의 92.0%에서 2031년도에 100%로 하는 목표를 나타내고 있습니다."
+    },
+    "ask": [
+     "자녀와 장래의 꿈이나 진로에 대해 어떤 이야기를 하십니까?",
+     "몸과 성에 대한 것을 아이가 어디에서 누구에게 배우면 좋다고 생각하십니까?"
+    ]
+   },
+   "g31": {
+    "l": "제6장 기본 목표Ⅲ 시책의 방향 1 여러 어려움을 안은 사람들에 대한 지원(고령자·장애인, 한부모 가정, 외국인)",
+    "d": "고령자와 장애인이 지역에서 자립해 살 수 있도록 상담과 취업 지원을 충실히 한다고 합니다. 한부모 가정에는 상담, 양육비 약정, 취업 지원을 들고 있습니다. 휴일에 진료받을 수 있는 의료기관 안내와, 외국인과 그 가족이 안심하고 살 수 있는 환경 만들기도 추진한다고 합니다.",
+    "n": {
+     "n1": "초안 31쪽에서는 양육비 약정을 하고 있는 한부모의 비율을 2025년도의 21.4%에서 2031년도에 30.0%로 하는 목표를 나타내고 있습니다.",
+     "n2": "초안 31쪽에서는 외국인과의 공생이 필요하다고 느끼는 주민의 비율을 2025년도의 78.9%에서 2031년도에 81.8%로 하는 목표를 나타내고 있습니다."
+    },
+    "ask": [
+     "육아, 돌봄, 돈 문제로 곤란할 때 가장 먼저 누구에게 상담하십니까?",
+     "휴일에 갑자기 몸이 안 좋아졌을 때 갈 곳을 어떻게 알아보셨습니까?"
+    ]
+   },
+   "g32": {
+    "l": "제6장 기본 목표Ⅲ 시책의 방향 2 방재에서의 남녀공동참여 노력(방재 훈련, 대피소 운영)",
+    "d": "방재에 대해 정하는 자리와 재해에 대응하는 현장에 여성의 참여를 넓힌다고 합니다. 대피소 운영에도 남녀공동참여의 관점을 도입하는 것을 훈련 등을 통해 계속 알려 간다고 합니다.",
+    "n": {
+     "n1": "초안 31쪽에서는 지구 방재훈련에 대한 여성의 참여율을 2025년도의 36.5%에서 2031년도에 50.0%로 하는 목표를 나타내고 있습니다.",
+     "n2": "초안 19쪽에서는 방재에 관련된 위원이 대부분 남성이어서 여성이 참여하기 어려운 분위기가 있다고 보이므로, 방식의 재검토가 필요하다고 합니다."
+    },
+    "ask": [
+     "지구 방재훈련에 참가했거나 참가하지 않은 것은 어떤 이유에서입니까?",
+     "대피소에서 며칠 지낸다면 어떤 장소나 물건이 있으면 안심이 되겠습니까?"
+    ]
+   },
+   "g3b": {
+    "l": "제6장 기본 목표Ⅲ 시책의 방향 3 인권 존중의 추진과 모든 폭력의 근절(DV, 괴롭힘, 다양한 성)",
+    "d": "여러 인권 문제에 대한 이해를 깊게 하는 교육과 계발을 추진하고, 여성이 고민을 안심하고 상담할 수 있는 창구를 둔다고 합니다. 괴롭힘, 성폭력, DV, 스토킹 행위 등을 막기 위한 정보를 알리고, 다양한 성에 대한 이해와 파트너십·패밀리십 선서 제도의 홍보도 추진한다고 합니다.",
+    "n": {
+     "n1": "초안 19쪽에서는 DV와 성폭력 상담 창구를 물은 설문에서, 아는 사람은 가장 많은 창구도 28.9%, 「고마키시 여성 상담」은 28.3%였다고 나타내고 있습니다.",
+     "n2": "초안 32쪽에서는 어린이집과 학교 등에 대한 설명과 연수의 횟수를 2025년도도 2031년도의 목표도 40회로 나타내고 있습니다."
+    },
+    "ask": [
+     "DV나 괴롭힘 상담 창구를 어디선가 보거나 들은 적이 있습니까?",
+     "고민을 상담할 때 전화, 대면, SNS 등 어느 방법이 쓰기 편합니까?"
+    ]
+   },
+   "g3c": {
+    "l": "제6장 기본 목표Ⅲ 시책의 방향 4 평생에 걸친 건강 만들기 지원(건강검진, 임신·출산)",
+    "d": "운동이나 검진으로 포인트가 쌓이는 구조와 스포츠를 통해 부담 없이 건강 만들기를 할 수 있는 환경을 갖춘다고 합니다. 유방암 검진 수검도 권합니다. 임신과 출산을 스스로 정할 권리를 소중히 하는 의식을 넓히고, 임신 중부터 육아 시기까지 전문직에게 상담할 수 있는 체제를 갖춘다고 합니다.",
+    "n": {
+     "n1": "초안 33쪽에서는 전문직에게 언제든 상담할 수 있는 체제를 갖추고, 임신 중부터 출산, 육아 시기까지 이어서 지원한다고 합니다.",
+     "n2": "초안 33쪽에서는 유방암 검진의 수검률을 2025년도의 3.7%에서 2031년도에 4.3%로 하는 목표를 나타내고 있습니다."
+    },
+    "ask": [
+     "임신 중이나 육아 시기에 상담하길 잘했다고 생각한 사람이나 장소가 있습니까?",
+     "건강검진이나 검진을 받을 때 예약, 시간, 장소는 어땠습니까?"
+    ]
+   },
+   "c7": {
+    "l": "제7장 계획의 추진(추진 체제, 시·시민·사업자의 협동, 지표 목록)",
+    "d": "과제마다 2025년도의 수치와 2031년도의 목표를 일람표로 정리했습니다. 상담 건수처럼 늘고 줄 자체를 성과로 보지 않는 지표에는 목표를 두지 않았습니다.",
+    "n": {
+     "n1": "초안 35쪽에서는 매년도 실적을 확인하고 연도별 목표도 정해 진행 상황을 관리해 간다고 합니다.",
+     "n2": "초안 35쪽에서는 계획의 마지막 연도에 목표를 어디까지 달성했는지 확인하고 그 결과를 다음 계획에 살린다고 합니다."
+    },
+    "ask": [
+     "계획의 진행 상황을 어떤 방법으로 알려 주면 보기 쉽겠습니까?",
+     "지표 목록을 보고 자신의 생활과 관련이 깊다고 느끼는 숫자는 무엇입니까?"
+    ]
+   }
+  },
+  "tr": {
+   "c1": {
+    "l": "Bölüm 1–3 Planın amacı, toplumsal cinsiyet eşitliğini çevreleyen toplumsal durum, Komaki’nin mevcut durumu",
+    "d": "Planın neden yapıldığı, diğer plan ve yasalarla ilişkisi ve 2027 mali yılından 2031 mali yılına kadar 5 yıllık süresi açıklanıyor. Ardından ülkenin ve prefektörlüğün gelişmeleri ile Komaki’nin nüfusu, doğum sayısı, taşınanlar ve taşınıp gidenler, çalışma biçimleri ve kurullardaki kadın oranı verilerle gösteriliyor.",
+    "n": {
+     "n1": "Taslağın s. 7’sinde, şehirdeki doğum sayısının azalma eğiliminde olduğu, 2023’te 798 olduğu ve bunun 2014’teki 1.330’un 0,6 katı olduğu gösteriliyor.",
+     "n2": "Taslağın s. 9’unda, çalışan kadınlar arasında kadrolu çalışanların oranının Komaki’de ülke geneline ve Aichi Prefektörlüğü’ne göre daha düşük olduğu gösteriliyor."
+    },
+    "ask": [
+     "Evde, işte ya da mahallede, cinsiyete göre rollerin farklı olduğunu hangi durumlarda hissediyorsunuz?",
+     "Komaki’de çalışmak ve çocuk yetiştirmek hakkında genellikle ne hissediyorsunuz?"
+    ]
+   },
+   "c45": {
+    "l": "Bölüm 4–5 Dördüncü planın değerlendirmesi, Komaki’nin sorunları, temel ilke ve önlemler sistemi",
+    "d": "Taslak, 2022 mali yılından 2026 mali yılına kadar süren dördüncü planın sonuçlarına bakıyor ve şehrin sorunlarını üçe topluyor: kadınların katılması ve öne çıkması kolay bir ortam, rolleri cinsiyete göre belirleme anlayışının ortadan kalkması ve sonraki kuşağın yetiştirilmesi, herkesin güvenle yaşayabildiği bir bölge. Buna dayanan temel ilke ve önlemlerin genel şeması da gösteriliyor.",
+    "n": {
+     "n1": "Taslağın s. 13’ünde, kurul üyeleri arasında kadınların oranının 2025 mali yılında %25,6 olduğu ve dördüncü planın %27,0’lik hedefine ulaşmadığı gösteriliyor.",
+     "n2": "Taslağın s. 16’sında, şehrin bundan sonra neye ağırlık vermesi gerektiğini soran ankette, okullarda toplumsal cinsiyet eşitliği eğitiminin daha da ilerletilmesinin %53,9 ile en çok seçilen yanıt olduğu gösteriliyor."
+    },
+    "ask": [
+     "Mahalledeki etkinliklere hangi zaman ve içerikte katılmak sizin için daha kolay?",
+     "Son birkaç yılda kadın ve erkek rolleri hakkındaki düşüncelerin değiştiğini hissettiğiniz oldu mu?"
+    ]
+   },
+   "g1c": {
+    "l": "Bölüm 6 Temel hedef I Önlem yönü 1–3 Karar alınan yerlere kadınların katılımı, iş ve yaşamın dengesi, işyerinde kadın-erkek eşitliği",
+    "d": "Şehir, kurullarda kadın üye sayısını artıracak ve iş-yaşam dengesini destekleyecek. Erkeklerin çocuk bakım izni almasını, çocuk veya yaşlı bakımı ile işi dengelemeyi ve doğum gibi nedenlerle işi bırakan kadınların işe dönmesini de destekleyecek.",
+    "n": {
+     "n1": "Taslağın s. 26’sında, belediyedeki erkek çalışanların doğum sonrası izin kullanma oranını 2025 mali yılındaki %81,8’den 2031 mali yılında %85,0’e çıkarma hedefi yer alıyor.",
+     "n2": "Taslağın s. 26’sında, iş ile çocuk bakımı ve yaşlı bakımının bir arada yürütülebilmesi için bakım ve hemşirelik uygulamalarının geniş biçimde duyurulacağı ve hizmetlerin artırılacağı belirtiliyor."
+    },
+    "ask": [
+     "İş ile çocuk ya da yaşlı bakımını bir arada yürütürken size ne yardımcı oldu, ne zorluk çıkardı?",
+     "İşyerinizde çocuk ya da yaşlı bakımı için izin almak kolay mı?"
+    ]
+   },
+   "g1d": {
+    "l": "Bölüm 6 Temel hedef I Önlem yönü 4 Kadınların ve gençlerin de seçtiği bir yerleşim (konut, çocuk bakımı, hasta çocuk bakımı, mahalle dernekleri)",
+    "d": "Şehir, evlenen veya çocuk yetiştiren genç hanelerin ev yapma veya satın alma masrafının bir kısmını karşılayacak. Kreş kontenjanlarını, okul sonrası çocuk kulüplerini ve hasta çocuk bakımını artıracak; 20–40 yaş arası net dışarı göçü (3 yıllık ortalama) 329’dan 200’e düşürmeyi hedefliyor.",
+    "n": {
+     "n1": "Taslağın s. 36’sında, şehir genelindeki tesislerin dağılımı ve bölgenin ihtiyaçları göz önünde tutularak doğu bölgesinde hasta çocuk bakımı için bir merkez kurulmasının inceleneceği ve teşvik edileceği belirtiliyor.",
+     "n2": "Taslağın s. 27’sinde, 20’li ile 40’lı yaşlardaki kişilerden dışarı taşınanların içeri taşınanları aştığı sayıyı (3 yıllık ortalama) 329’dan 200’e indirme hedefi yer alıyor."
+    },
+    "ask": [
+     "Çocuğunuz birden ateşlendiğinde işinizi ve çocuğu bırakacak yeri nasıl ayarladınız?",
+     "Yaşayacağınız şehri seçerken belirleyici olan nedir?"
+    ]
+   },
+   "g21": {
+    "l": "Bölüm 6 Temel hedef II Önlem yönü 1 Toplumsal cinsiyet eşitliğinin anlaşılmasının teşviki (duyuru ve bilinçlendirme, öğrenme fırsatları)",
+    "d": "Taslak, belediye bültenleri ve web sitesi gibi araçlarla toplumsal cinsiyet eşitliğine ilişkin anlayışın yaygınlaştırılacağını, ülkenin, prefektörlüğün ve yurt dışının gelişmelerinin de toplanıp duyurulacağını söylüyor. Her yaş grubuna öğrenme fırsatları sunulacak; ev, okul ve mahallede hâlâ süren, rolleri cinsiyete göre belirleme anlayışını ve bilinçsiz kalıp düşünceleri ortadan kaldırmak için bilinçlendirme çalışmaları yapılacak.",
+    "n": {
+     "n1": "Taslağın s. 28’inde, rolleri cinsiyete göre belirlemeye karşı çıkan erkeklerin oranını 2025 mali yılındaki %77,7’den 2031 mali yılında %81,0’e çıkarma hedefi yer alıyor.",
+     "n2": "Taslağın s. 28’inde, çocuk yetiştirme destek biriminin kurslarına katılan erkek sayısını 2025 mali yılındaki 285’ten 2031 mali yılında 290’a çıkarma hedefi yer alıyor."
+    },
+    "ask": [
+     "Evinizde ev işleri ve çocuk bakımının paylaşımına nasıl karar veriyorsunuz?",
+     "“Erkek olduğun için”, “kız olduğun için” denilen ve aklınızda kalan bir söz var mı?"
+    ]
+   },
+   "g22": {
+    "l": "Bölüm 6 Temel hedef II Önlem yönü 2 Çocuklar için toplumsal cinsiyet eşitliği (gelecek yolu, cinsel eğitim, kariyer eğitimi)",
+    "d": "Taslak, çocukların cinsiyete takılmadan yaşam biçimlerini ve gelecek yollarını düşünebilmesi için “Çocuk Hayal ve Meydan Okuma Destek Projesi” gibi çalışmalarla öğrenme ve deneyim fırsatlarının artırılacağını söylüyor. Gelişime uygun cinsel eğitim güçlendirilecek, bağımsızlık için gereken gücü kazandıran kariyer eğitimi de ilerletilecek.",
+    "n": {
+     "n1": "Taslağın s. 29’unda, gelecekle ilgili hayali ya da hedefi olan çocukların oranını 2025 mali yılındaki %80,4’ten 2031 mali yılında %85,0’e çıkarma hedefi yer alıyor.",
+     "n2": "Taslağın s. 29’unda, “yaşam ve cinsellik müfredatı (2 ders saati)” uygulayan okulların oranını 2025 mali yılındaki %92,0’den 2031 mali yılında %100’e çıkarma hedefi yer alıyor."
+    },
+    "ask": [
+     "Çocuğunuzla gelecek hayalleri ve yol seçimi hakkında nasıl sohbet ediyorsunuz?",
+     "Çocukların beden ve cinsellik konusunu nerede ve kimden öğrenmesinin iyi olacağını düşünüyorsunuz?"
+    ]
+   },
+   "g31": {
+    "l": "Bölüm 6 Temel hedef III Önlem yönü 1 Çeşitli güçlükler yaşayan insanlara destek (yaşlılar ve engelliler, tek ebeveynli aileler, yabancılar)",
+    "d": "Taslak, yaşlıların ve engellilerin bölgede bağımsız yaşayabilmesi için danışma ve istihdam desteğinin artırılacağını söylüyor. Tek ebeveynli ailelere danışma, nafaka anlaşması ve istihdam desteği sayılıyor. Tatil günlerinde muayene olunabilecek sağlık kuruluşlarının duyurulması ve yabancıların ve ailelerinin güvenle yaşayabileceği bir ortamın oluşturulması da ilerletilecek.",
+    "n": {
+     "n1": "Taslağın s. 31’inde, nafaka anlaşması yapmış tek ebeveynlerin oranını 2025 mali yılındaki %21,4’ten 2031 mali yılında %30,0’a çıkarma hedefi yer alıyor.",
+     "n2": "Taslağın s. 31’inde, yabancılarla birlikte yaşamanın gerekli olduğunu düşünen sakinlerin oranını 2025 mali yılındaki %78,9’dan 2031 mali yılında %81,8’e çıkarma hedefi yer alıyor."
+    },
+    "ask": [
+     "Çocuk yetiştirme, bakım ya da para konusunda zorlandığınızda ilk kime danışıyorsunuz?",
+     "Tatil günü birden rahatsızlandığınızda gidilecek yeri nasıl öğrendiniz?"
+    ]
+   },
+   "g32": {
+    "l": "Bölüm 6 Temel hedef III Önlem yönü 2 Afet hazırlığında toplumsal cinsiyet eşitliği çalışmaları (afet tatbikatları, tahliye merkezi yönetimi)",
+    "d": "Taslak, afet hazırlığına ilişkin kararların alındığı yerlerde ve afete müdahale sahalarında kadınların katılımının genişletileceğini söylüyor. Tahliye merkezlerinin yönetiminde de toplumsal cinsiyet eşitliği bakış açısının benimsenmesi, tatbikatlar gibi yollarla duyurulmaya devam edilecek.",
+    "n": {
+     "n1": "Taslağın s. 31’inde, mahalle afet tatbikatlarına kadınların katılım oranını 2025 mali yılındaki %36,5’ten 2031 mali yılında %50,0’ye çıkarma hedefi yer alıyor.",
+     "n2": "Taslağın s. 19’unda, afetle ilgili kurulların üyelerinin çoğunun erkek olduğu ve kadınların katılmasını zorlaştıran bir hava olabileceği düşünüldüğünden, yöntemlerin gözden geçirilmesi gerektiği belirtiliyor."
+    },
+    "ask": [
+     "Mahalle afet tatbikatına katılmanızın ya da katılmamanızın nedeni neydi?",
+     "Tahliye merkezinde birkaç gün kalmanız gerekse, nasıl yerler ya da eşyalar sizi rahatlatır?"
+    ]
+   },
+   "g3b": {
+    "l": "Bölüm 6 Temel hedef III Önlem yönü 3 İnsan haklarına saygının teşviki ve her türlü şiddetin ortadan kaldırılması (aile içi şiddet, taciz, çeşitli cinsel kimlikler)",
+    "d": "Taslak, çeşitli insan hakları sorunlarının anlaşılmasını derinleştiren eğitim ve bilinçlendirme yapılacağını, kadınların dertlerini güvenle danışabileceği bir başvuru noktası kurulacağını söylüyor. Taciz, cinsel şiddet, aile içi şiddet ve ısrarlı takip gibi eylemleri önlemeye yönelik bilgiler duyurulacak; çeşitli cinsel kimliklerin anlaşılması ve partnerlik-aile beyan sisteminin tanıtımı da ilerletilecek.",
+    "n": {
+     "n1": "Taslağın s. 19’unda, aile içi şiddet ve cinsel şiddet başvuru noktalarını soran ankette en çok bilinen başvuru noktasını bile bilenlerin %28,9, “Komaki Kadın Danışma”yı bilenlerin ise %28,3 olduğu gösteriliyor.",
+     "n2": "Taslağın s. 32’sinde, kreşlere ve okullara yönelik açıklama ve eğitim sayısının 2025 mali yılında da 2031 mali yılı hedefinde de 40 olduğu gösteriliyor."
+    },
+    "ask": [
+     "Aile içi şiddet ya da taciz başvuru noktalarını bir yerde görüp duydunuz mu?",
+     "Bir derdinizi danışırken telefon, yüz yüze ya da sosyal medya gibi yöntemlerden hangisi sizin için kullanışlı?"
+    ]
+   },
+   "g3c": {
+    "l": "Bölüm 6 Temel hedef III Önlem yönü 4 Yaşam boyu sağlığı destekleme (sağlık taraması, hamilelik ve doğum)",
+    "d": "Taslak, egzersiz ve sağlık taramalarıyla puan biriktirilen bir düzen ve spor yoluyla sağlığa kolayca özen gösterilebilen bir ortam hazırlanacağını söylüyor. Meme kanseri taramasına katılım da teşvik edilecek. Hamilelik ve doğuma kişinin kendisinin karar verme hakkına saygı gösterilmesi anlayışı yaygınlaştırılacak; hamilelikten çocuk yetiştirme dönemine kadar uzmanlara danışılabilen bir düzen kurulacak.",
+    "n": {
+     "n1": "Taslağın s. 33’ünde, uzmanlara her zaman danışılabilen bir düzen kurulacağı ve hamilelikten doğuma, çocuk yetiştirme dönemine kadar kesintisiz destek verileceği belirtiliyor.",
+     "n2": "Taslağın s. 33’ünde, meme kanseri taramasına katılım oranını 2025 mali yılındaki %3,7’den 2031 mali yılında %4,3’e çıkarma hedefi yer alıyor."
+    },
+    "ask": [
+     "Hamilelikte ya da çocuk yetiştirme döneminde danışmaktan memnun kaldığınız bir kişi ya da yer oldu mu?",
+     "Sağlık taraması ya da muayene olurken randevu, saat ve yer nasıldı?"
+    ]
+   },
+   "c7": {
+    "l": "Bölüm 7 Planın yürütülmesi (yürütme düzeni, şehir, sakinler ve işletmelerin iş birliği, gösterge listesi)",
+    "d": "Plan, her önlem için 2025 mali yılına ait sayıyı ve 2031 mali yılı hedefini listeler. Danışma sayısı gibi artışı veya azalışı tek başına sonuç sayılmayan göstergelere hedef konmamıştır.",
+    "n": {
+     "n1": "Taslağın s. 35’inde, her mali yılın sonuçlarının kontrol edileceği, yıllık hedeflerin de belirlenip ilerlemenin yönetileceği belirtiliyor.",
+     "n2": "Taslağın s. 35’inde, planın son yılında hedeflerin ne ölçüde gerçekleştiğinin kontrol edileceği ve sonucun bir sonraki plana yansıtılacağı belirtiliyor."
+    },
+    "ask": [
+     "Planın ilerlemesinin hangi yöntemle duyurulması size daha anlaşılır gelir?",
+     "Gösterge listesine bakınca hangi rakamların yaşamınızla daha yakından ilgili olduğunu düşünüyorsunuz?"
     ]
    }
   }
