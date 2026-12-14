@@ -770,9 +770,9 @@ def pubcom_examples_old():
 
 
 def pubcom_pending():
-    """パブコメの実例・場面のカードで、訳がまだの言語（pending。画面では英語で出ている。2026-12-13）。"""
+    """パブコメの実例・場面のカード・ジェネレータの箇所の中身で、訳がまだの言語（pending。画面では英語で出ている。2026-12-13）。"""
     out = []
-    for f in ["data/pubcom_examples.json"] + sorted(glob.glob("data/pubcom_summary/*.json")):
+    for f in ["data/pubcom_examples.json"] + sorted(glob.glob("data/pubcom_summary/*.json") + glob.glob("data/pubcom_gen/cases/*.json")):
         p = json.load(open(f, encoding="utf-8")).get("pending")
         if p:
             out.append(f"{f}: {'・'.join(p)} — 訳を足して pending から消す")
@@ -823,7 +823,7 @@ CHECKS = [
     ("パブコメジェネレータの箇所の中身・画面の文", pubcom_gen_topics),
     ("パブコメの要約ページが無い募集中の案件", pubcom_summary_missing),
     ("1年以上確かめていないパブコメの実例", pubcom_examples_old),
-    ("パブコメの実例・場面のカードの訳がまだの言語", pubcom_pending),
+    ("パブコメの実例・場面のカード・箇所の中身の訳がまだの言語", pubcom_pending),
 ]
 
 

@@ -2925,7 +2925,12 @@ html.has-share-sticky body {
 /* これまでの地域の催し（community.html#past-events、2026-12-14）。折りたたみの見た目は更新履歴（.update-month-*）と共通 */
 .past-events { margin-top: 1.2rem; scroll-margin-top: calc(var(--header-h, 80px) + 1rem); }
 .past-events > .past-ev-lead { font-size: .85rem; color: var(--text-muted); margin: 0 1rem .6rem; }
-.past-ev-list { list-style: none; margin: 0 1rem 1rem; padding: 0; }
+/* 枠の高さは固定で、中身だけがスクロールする（2026-12-14 ユーザー指示）。下の端をぼかして続きがあることを示す */
+.past-ev-scroll { max-height: 22rem; overflow-y: auto; overscroll-behavior: contain; margin: 0 1rem 1rem; padding-inline-end: .6rem; scrollbar-width: thin; -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 1.4rem), transparent); mask-image: linear-gradient(to bottom, #000 calc(100% - 1.4rem), transparent); }
+.past-ev-scroll:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.past-ev-list { list-style: none; margin: 0; padding: 0 0 1.4rem; }
+@media print { .past-ev-scroll { max-height: none; overflow: visible; -webkit-mask-image: none; mask-image: none; } }
+@media (forced-colors: active) { .past-ev-scroll { border: 1px solid CanvasText; -webkit-mask-image: none; mask-image: none; } }
 .past-ev { display: grid; grid-template-columns: 11.5rem 1fr; gap: .2rem 1rem; padding: .6rem 0; border-top: 1px solid var(--border); }
 .past-ev-date { font-size: .85rem; color: var(--text-muted); font-weight: 700; }
 .past-ev-name { font-weight: 700; color: var(--text); }

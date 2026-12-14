@@ -1,0 +1,2135 @@
+{
+ "id": "53074",
+ "made": "2026-12-13",
+ "sources": [
+  "data/official_pages/pubcom_cases/53074-watamachiplan_an.txt"
+ ],
+ "base": [
+  {
+   "k": "w0",
+   "p": "p.3〜14・p.68〜86",
+   "src": {
+    "f": "53074-watamachiplan_an.txt",
+    "from": "第1章 計画の考え方",
+    "to": "第2章 分野別計画編"
+   },
+   "dq": "計画期間は、令和 9（2027 ）年度から令和 16（2034 ）年度までの 8 年間とし、市長任期にあわせて",
+   "sub": [
+    {
+     "k": "a",
+     "p": "p.3"
+    },
+    {
+     "k": "b",
+     "p": "p.4"
+    },
+    {
+     "k": "c",
+     "p": "p.5〜10"
+    },
+    {
+     "k": "d",
+     "p": "p.11"
+    },
+    {
+     "k": "e",
+     "p": "p.11"
+    },
+    {
+     "k": "f",
+     "p": "p.13"
+    },
+    {
+     "k": "g",
+     "p": "p.71〜79"
+    }
+   ],
+   "n": [
+    {
+     "k": "n1",
+     "quote": "平成 27 年には 153,728 人に達しました。しかし、平成 27 年を境に減少傾向へ転じ、令和 8 年には 147,598 人となっています。"
+    },
+    {
+     "k": "n2",
+     "quote": "他の地区がおおむね人口規模を維持しているのに対し、篠岡地区では人口減少・少子高齢化が進行しています。"
+    },
+    {
+     "k": "n3",
+     "quote": "10～20 歳代については、幸福度などが低い一方で、「小牧市は住みやすいまちだと思う」と回答した割合や、市の施策に対する満足度は全体平均を上回っています。"
+    }
+   ]
+  },
+  {
+   "k": "w1",
+   "p": "p.15〜20",
+   "src": {
+    "f": "53074-watamachiplan_an.txt",
+    "from": "（政策の柱）1.小牧市の経営",
+    "to": "（政策の柱）2.こどもたちの今と未来"
+   },
+   "dq": "社会保障関連経費※や人件費の増加などの影響により義務的経費※が増加しており、財政構造の弾力性を表す指標である経常収支比率が上昇し、財政の硬直化が進んでいます。",
+   "sub": [
+    {
+     "k": "a",
+     "p": "p.15"
+    },
+    {
+     "k": "b",
+     "p": "p.16"
+    },
+    {
+     "k": "c",
+     "p": "p.16"
+    },
+    {
+     "k": "d",
+     "p": "p.17"
+    },
+    {
+     "k": "e",
+     "p": "p.18"
+    },
+    {
+     "k": "f",
+     "p": "p.18"
+    },
+    {
+     "k": "g",
+     "p": "p.19〜20"
+    },
+    {
+     "k": "h",
+     "p": "p.20"
+    },
+    {
+     "k": "i",
+     "p": "p.20"
+    }
+   ],
+   "n": [
+    {
+     "k": "n1",
+     "quote": "社会保障関連経費※や人件費の増加などの影響により義務的経費※が増加しており、財政構造の弾力性を表す指標である経常収支比率が上昇し、財政の硬直化が進んでいます。"
+    },
+    {
+     "k": "n2",
+     "quote": "今後の人口動向の予測や施設の利用状況などを踏まえ、他用途への転用や統廃合も含めた公共施設の配置や総量の適正化に取り組みます。"
+    },
+    {
+     "k": "n3",
+     "quote": "令和 7（2025 ）年度末時点において 14 小学校区で地域協議会が設立され、様々な活動が実施されています。引き続き、地域協議会の活動に対する支援を継続するとともに、学校再編に伴う地域協議会の再編についても支援していく必要があります。"
+    }
+   ]
+  },
+  {
+   "k": "w2",
+   "p": "p.21〜24",
+   "src": {
+    "f": "53074-watamachiplan_an.txt",
+    "from": "（政策の柱）2.こどもたちの今と未来",
+    "to": "（政策の柱）3.教育と文化"
+   },
+   "dq": "専門性の高い民間事業者へ運営を委託することにより、児童クラブの質の向上と安定的な人材確保を図り、安定した児童クラブの運営体制を構築します。",
+   "sub": [
+    {
+     "k": "a",
+     "p": "p.22"
+    },
+    {
+     "k": "b",
+     "p": "p.22"
+    },
+    {
+     "k": "c",
+     "p": "p.22"
+    },
+    {
+     "k": "d",
+     "p": "p.22"
+    },
+    {
+     "k": "e",
+     "p": "p.22"
+    },
+    {
+     "k": "f",
+     "p": "p.23"
+    },
+    {
+     "k": "g",
+     "p": "p.24"
+    },
+    {
+     "k": "h",
+     "p": "p.24"
+    }
+   ],
+   "n": [
+    {
+     "k": "n1",
+     "quote": "小学校児童数が減少傾向にある一方、共働き世帯の増加を背景に児童クラブの利用ニーズは引き続き高く推移することが想定されるため、安定した人員確保が課題となっています。全国的には、児童クラブの運営を民間事業者に委託することで、運営の安定化と充実したサービスの提供といった成果を挙げているため、今後は、民間事業者へ委託することにより、安定した運営体制を整えます。"
+    },
+    {
+     "k": "n2",
+     "quote": "東部地域には病児保育に対応した施設がなく、利用環境の地域的偏在が生じていることから、利用機会の公平性の確保及び潜在的なニーズへの対応が課題"
+    },
+    {
+     "k": "n3",
+     "quote": "年度途中待機児童数（最大時点） 221 人 160 人 100 人"
+    }
+   ]
+  },
+  {
+   "k": "w3edu",
+   "p": "p.25〜26",
+   "src": {
+    "f": "53074-watamachiplan_an.txt",
+    "from": "（政策の柱）3.教育と文化",
+    "to": "7 小牧山と歴史・文化財"
+   },
+   "dq": "早急に学校再編に取り組む必要があるとされた巾下地区、篠岡地区、北里地区において計画的に教育環境の整備を進める必要があります。",
+   "sub": [
+    {
+     "k": "f",
+     "p": "p.25"
+    },
+    {
+     "k": "a",
+     "p": "p.26"
+    },
+    {
+     "k": "b",
+     "p": "p.26"
+    },
+    {
+     "k": "c",
+     "p": "p.26"
+    },
+    {
+     "k": "d",
+     "p": "p.26"
+    },
+    {
+     "k": "e",
+     "p": "p.26"
+    }
+   ],
+   "n": [
+    {
+     "k": "n1",
+     "quote": "篠岡地区学校再編後に利用されなくなる校舎を活用した総合教育支援センター設置を計画します。"
+    },
+    {
+     "k": "n2",
+     "quote": "毎年登下校中の交通事故が発生しているため、関係機関と連携し、通学路の危険箇所の把握と安全対策を進める必要があります。また、遠距離通学児童生徒や通学時の熱中症対策など児童生徒が安全・安心に通学できる環境を確保する必要があります。"
+    },
+    {
+     "k": "n3",
+     "quote": "学校が楽しいと思うこどもの割合 92.3% 93.0% 93.5% 不登校児童生徒数 735 人 730 人 725 人"
+    }
+   ]
+  },
+  {
+   "k": "w3cul",
+   "p": "p.27〜31",
+   "src": {
+    "f": "53074-watamachiplan_an.txt",
+    "from": "7 小牧山と歴史・文化財",
+    "to": "（政策の柱）4.稼ぐ力とにぎわい"
+   },
+   "dq": "保育園や小中学校などへ希望する本を配送する「施設配本サービス」を継続的に実施します。",
+   "sub": [
+    {
+     "k": "a",
+     "p": "p.27"
+    },
+    {
+     "k": "b",
+     "p": "p.28"
+    },
+    {
+     "k": "c",
+     "p": "p.29"
+    },
+    {
+     "k": "d",
+     "p": "p.30"
+    },
+    {
+     "k": "e",
+     "p": "p.30"
+    },
+    {
+     "k": "f",
+     "p": "p.31"
+    },
+    {
+     "k": "g",
+     "p": "p.31"
+    }
+   ],
+   "n": [
+    {
+     "k": "n1",
+     "quote": "貸出利用者及び貸出点数は、令和 3（2021）年 3 月の中央図書館の開館の効果により大幅に増加しましたが、近年は、高い水準は維持しているものの、少しずつ減少している"
+    },
+    {
+     "k": "n2",
+     "quote": "60歳代以上では約 71%と高いものの、20～40 歳代の女性では約 42%と低く、年代や性別による差がみられます。"
+    },
+    {
+     "k": "n3",
+     "quote": "「小牧の歴史や伝統文化に興味・関心を持っている市民の割合」は上昇傾向にあり、取組は一定の成果を上げています。一方で、なお約 3 割の市民は関心が低く"
+    }
+   ]
+  },
+  {
+   "k": "w4",
+   "p": "p.32〜36",
+   "src": {
+    "f": "53074-watamachiplan_an.txt",
+    "from": "（政策の柱）4.稼ぐ力とにぎわい",
+    "to": "（政策の柱）5.都市整備と交通"
+   },
+   "dq": "企業立地の受け皿となる産業用地の確保に向けた施策の展開を推進します。",
+   "sub": [
+    {
+     "k": "a",
+     "p": "p.32"
+    },
+    {
+     "k": "b",
+     "p": "p.32"
+    },
+    {
+     "k": "c",
+     "p": "p.34"
+    },
+    {
+     "k": "d",
+     "p": "p.34"
+    },
+    {
+     "k": "e",
+     "p": "p.34"
+    },
+    {
+     "k": "f",
+     "p": "p.35"
+    },
+    {
+     "k": "g",
+     "p": "p.36"
+    },
+    {
+     "k": "h",
+     "p": "p.36"
+    }
+   ],
+   "n": [
+    {
+     "k": "n1",
+     "quote": "近年、企業立地の受け皿となる産業用地の不足が懸念されており、産業候補地区などにおいて産業用地確保に向けた施策の検討を進める必要があります。"
+    },
+    {
+     "k": "n2",
+     "quote": "平成 27（2015）年から令和 2（2020 ）年までの 5 年間で約 34% 減少しています。"
+    },
+    {
+     "k": "n3",
+     "quote": "ブランドロゴマークを知っている市民の割合は令和 7（2025 ）年度に 87.6% 、愛着や誇りを感じる市民の割合も 84.7 % と高い状態です。"
+    }
+   ]
+  },
+  {
+   "k": "w5town",
+   "p": "p.37〜38",
+   "src": {
+    "f": "53074-watamachiplan_an.txt",
+    "from": "（政策の柱）5.都市整備と交通",
+    "to": "14 公共交通"
+   },
+   "dq": "東部地域では、各年代で転出超過の傾向がみられます。とりわけ 20 歳代や30 歳代前半の若年世代で顕著となっており",
+   "sub": [
+    {
+     "k": "a",
+     "p": "p.38"
+    },
+    {
+     "k": "b",
+     "p": "p.38"
+    },
+    {
+     "k": "c",
+     "p": "p.38"
+    },
+    {
+     "k": "d",
+     "p": "p.38"
+    },
+    {
+     "k": "e",
+     "p": "p.38"
+    }
+   ],
+   "n": [
+    {
+     "k": "n1",
+     "quote": "東部地域では、各年代で転出超過の傾向がみられます。とりわけ 20 歳代や30 歳代前半の若年世代で顕著となっており"
+    },
+    {
+     "k": "n2",
+     "quote": "篠岡地区における学校再編に伴う学校跡地について、地域ニーズを踏まえた利活用の検討を進めます。"
+    },
+    {
+     "k": "n3",
+     "quote": "小牧駅周辺の歩行者数・自転車通行量はこれらの施設の開館前と比べ大幅な増加はみられません。"
+    }
+   ]
+  },
+  {
+   "k": "w5bus",
+   "p": "p.39〜41",
+   "src": {
+    "f": "53074-watamachiplan_an.txt",
+    "from": "14 公共交通",
+    "to": "（政策の柱）6.くらしと住まい"
+   },
+   "dq": "おおむね 5 年サイクルでこまき巡回バス「こまくる」の再編を実施します。",
+   "sub": [
+    {
+     "k": "a",
+     "p": "p.39"
+    },
+    {
+     "k": "b",
+     "p": "p.39"
+    },
+    {
+     "k": "c",
+     "p": "p.39"
+    },
+    {
+     "k": "d",
+     "p": "p.41"
+    },
+    {
+     "k": "e",
+     "p": "p.41"
+    },
+    {
+     "k": "f",
+     "p": "p.41"
+    },
+    {
+     "k": "g",
+     "p": "p.41"
+    }
+   ],
+   "n": [
+    {
+     "k": "n1",
+     "quote": "おおむね 5 年サイクルでこまき巡回バス「こまくる」の再編を実施します。"
+    },
+    {
+     "k": "n2",
+     "quote": "週 1 回以上こまき巡回バスを利用している市民の割合 42.9% （R5～R7 平均） 44.2% 45.2% 5.5% 5.7% 5.8%"
+    },
+    {
+     "k": "n3",
+     "quote": "ビッグデータ※を活用して選定した渋滞対策整備優先箇所 20 か所を対象に、右折帯設置や交差点改良などのハード対策を推進する"
+    }
+   ]
+  },
+  {
+   "k": "w6",
+   "p": "p.42〜47",
+   "src": {
+    "f": "53074-watamachiplan_an.txt",
+    "from": "（政策の柱）6.くらしと住まい",
+    "to": "（政策の柱）7.健康と福祉"
+   },
+   "dq": "空家等の所有者及び利活用希望者に対する相談窓口として住まいのコンシェルジュを強化します。",
+   "sub": [
+    {
+     "k": "a",
+     "p": "p.43"
+    },
+    {
+     "k": "b",
+     "p": "p.43"
+    },
+    {
+     "k": "c",
+     "p": "p.43"
+    },
+    {
+     "k": "d",
+     "p": "p.44〜45"
+    },
+    {
+     "k": "e",
+     "p": "p.45"
+    },
+    {
+     "k": "f",
+     "p": "p.45"
+    },
+    {
+     "k": "g",
+     "p": "p.47"
+    },
+    {
+     "k": "h",
+     "p": "p.47"
+    },
+    {
+     "k": "i",
+     "p": "p.47"
+    }
+   ],
+   "n": [
+    {
+     "k": "n1",
+     "quote": "20～40 歳代の平均転出超過数（3 か年平均） 329 人 200 人 100 人"
+    },
+    {
+     "k": "n2",
+     "quote": "令和 6（2024 ）年度の空家等調査によると、市内の空家等は 899 棟であり、そのうち 691 棟が売却・賃貸など、中古住宅としての活用が期待できる空家等です。"
+    },
+    {
+     "k": "n3",
+     "quote": "法定耐用年数を超えた管路延長の割合は令和 7（2025 ）年度時点で 35.8%と増加傾向にあり、浄水場や配水池、配水管などの水道施設の老朽化が進んでいます。また、南海トラフ地震などの自然災害が危惧される中、耐震化された管路の割合は 26.9% にとどまっている状況です。"
+    }
+   ]
+  },
+  {
+   "k": "w7",
+   "p": "p.48〜57",
+   "src": {
+    "f": "53074-watamachiplan_an.txt",
+    "from": "（政策の柱）7.健康と福祉",
+    "to": "（政策の柱）8. 安全と安心"
+   },
+   "dq": "複数の困りごとを抱える方を、世代や相談内容にかかわらず受け止め、関係機関が連携・協働して支援します。",
+   "sub": [
+    {
+     "k": "a",
+     "p": "p.49"
+    },
+    {
+     "k": "b",
+     "p": "p.49"
+    },
+    {
+     "k": "c",
+     "p": "p.50"
+    },
+    {
+     "k": "d",
+     "p": "p.51"
+    },
+    {
+     "k": "e",
+     "p": "p.52"
+    },
+    {
+     "k": "f",
+     "p": "p.53"
+    },
+    {
+     "k": "g",
+     "p": "p.54〜55"
+    },
+    {
+     "k": "h",
+     "p": "p.56"
+    },
+    {
+     "k": "i",
+     "p": "p.57"
+    }
+   ],
+   "n": [
+    {
+     "k": "n1",
+     "quote": "介護人材不足と生産年齢人口の減少を踏まえ、人材の確保・育成・定着に向けたキャリア形成支援が必要です。"
+    },
+    {
+     "k": "n2",
+     "quote": "市民病院の救急車受入台数 7,458 台 7,500 台 7,500 台"
+    },
+    {
+     "k": "n3",
+     "quote": "相談員によるサービス等利用計画などのプラン作成割合 49.2% 80.0% 95.0%"
+    }
+   ]
+  },
+  {
+   "k": "w8",
+   "p": "p.58〜62",
+   "src": {
+    "f": "53074-watamachiplan_an.txt",
+    "from": "（政策の柱）8. 安全と安心",
+    "to": "（政策の柱）9. 環境と共生"
+   },
+   "dq": "市設置の防犯カメラを適切に管理・運用するとともに、地域や市民、事業者などによる防犯カメラの設置を支援し、住宅地を中心に市内全域の防犯カメラ設置を促進します。",
+   "sub": [
+    {
+     "k": "a",
+     "p": "p.58"
+    },
+    {
+     "k": "b",
+     "p": "p.58"
+    },
+    {
+     "k": "c",
+     "p": "p.60"
+    },
+    {
+     "k": "d",
+     "p": "p.60"
+    },
+    {
+     "k": "e",
+     "p": "p.60"
+    },
+    {
+     "k": "f",
+     "p": "p.61"
+    },
+    {
+     "k": "g",
+     "p": "p.62"
+    }
+   ],
+   "n": [
+    {
+     "k": "n1",
+     "quote": "水や食料品などの災害用備蓄品を備蓄している市民の割合 63.4% 70.0% 75.0%"
+    },
+    {
+     "k": "n2",
+     "quote": "人身事故件数は令和 3（202 1）年から増加傾向にあり、抑制に向けた取組の推進が必要です。令和 7（2025 ）年中は、車対車の事故が 317 件（約 51% ）で最も多く、自転車対車の事故も 196 件（約 32%）と多く発生しています。"
+    },
+    {
+     "k": "n3",
+     "quote": "刑法犯認知件数は令和 3（202 1）年から増加傾向にあり、中でも本市では自転車盗の増加が顕著であるため、その対策が課題"
+    }
+   ]
+  },
+  {
+   "k": "w9",
+   "p": "p.63〜67",
+   "src": {
+    "f": "53074-watamachiplan_an.txt",
+    "from": "（政策の柱）9. 環境と共生",
+    "to": "資料編"
+   },
+   "dq": "不法投棄の多い地区には、廃棄物適正処理指導員による巡回を強化し、啓発看板や監視カメラなどを設置することで、不法投棄防止対策を講じます。",
+   "sub": [
+    {
+     "k": "a",
+     "p": "p.64"
+    },
+    {
+     "k": "b",
+     "p": "p.64"
+    },
+    {
+     "k": "c",
+     "p": "p.64"
+    },
+    {
+     "k": "d",
+     "p": "p.65〜66"
+    },
+    {
+     "k": "e",
+     "p": "p.66"
+    },
+    {
+     "k": "f",
+     "p": "p.66"
+    },
+    {
+     "k": "g",
+     "p": "p.67"
+    },
+    {
+     "k": "h",
+     "p": "p.67"
+    }
+   ],
+   "n": [
+    {
+     "k": "n1",
+     "quote": "外国人市民との共生が必要と感じる市民の割合 78.9% 81.2% 83.6%"
+    },
+    {
+     "k": "n2",
+     "quote": "1 人 1 日当たりのごみの排出量（家庭系ごみ） 401g 385g 380g"
+    },
+    {
+     "k": "n3",
+     "quote": "本市の審議会などの委員の女性比率は、25.6%（令和 7（2025 ）年度）にとどまり、様々な場面で女性の参画が十分に確保されていません。"
+    }
+   ]
+  }
+ ],
+ "pending": [
+  "zh",
+  "ko",
+  "ne",
+  "my",
+  "ur",
+  "th"
+ ],
+ "lang": {
+  "ja": {
+   "w0": {
+    "l": "第1章 計画の考え方（市の現状、まちのコンセプト、進行管理）・資料編",
+    "d": "計画の期間は令和9（2027）年度から令和16（2034）年度までの8年間です。市の人口や財政の状況をまとめたうえで、8年後の理想像を「ずっと『わたしのまち』こまき」と表し、すべての施策に共通する4つの視点をあげています。指標の進み具合を確かめ、目標とのずれの原因を分析して見直すとしています。",
+    "sub": {
+     "a": "1 計画の位置づけと目的",
+     "b": "2 社会経済環境の変化と課題",
+     "c": "3 小牧市の現状（人口、産業、財政、市民のウェルビーイング）",
+     "d": "4 計画の体系（1）まちのコンセプトと都市ヴィジョン",
+     "e": "4 計画の体系（2）計画推進における共通視点",
+     "f": "5 計画の推進と進行管理",
+     "g": "資料編 4 指標一覧"
+    },
+    "n": {
+     "n1": "案の p.5 では、市の人口は平成27年の153,728人のあと減る傾向に変わり、令和8年には147,598人になったとしています。",
+     "n2": "案の p.6 では、ほかの地区がおおむね人口を保つ中、篠岡地区では人口の減少と少子高齢化が進んでいるとしています。",
+     "n3": "案の p.10 では、10〜20歳代は幸福度などが低い一方、「住みやすいまち」と答えた割合は全体の平均を上回るとしています。"
+    },
+    "ask": [
+     "この10年で、お住まいの地区の人や店、子どもの数は、どのように変わったと感じますか。",
+     "8年後の小牧を「わたしのまち」と思えるために、あなたにとって欠かせないものは何ですか。",
+     "目標に近づいているかどうかは、どんな数字や出来事で確かめられると思いますか。"
+    ]
+   },
+   "w1": {
+    "l": "政策の柱1 小牧市の経営（財政運営・行政サービス・協働）",
+    "d": "財政では、社会保障に関わる費用や人件費が増えて財政の硬直化が進んでいるとし、使用料や補助金の定期的な見直し、転用や統廃合も含めた公共施設の適正化をあげています。手続きのオンライン化、広報こまきなど紙媒体の段階的なデジタル化、地域協議会や区（自治会）の活動への支援も書かれています。",
+    "sub": {
+     "a": "1 財政運営 施策①・② 受益者負担の適正化と歳入確保、歳出の削減",
+     "b": "1 財政運営 施策③ 健全で計画的な財政運営",
+     "c": "1 財政運営 施策④ 計画的な公共ファシリティマネジメント（公共施設の配置と総量）",
+     "d": "2 行政サービス 施策① AXやDXの推進",
+     "e": "2 行政サービス 施策② 市政情報の発信と市民との双方向コミュニケーション",
+     "f": "2 行政サービス 施策③ 人材マネジメントと働きやすい職場環境",
+     "g": "3 協働 施策①・② ボランティア活動と市民活動",
+     "h": "3 協働 施策③ 地域コミュニティの活動",
+     "i": "3 協働 施策④ 多様な主体との連携・共創"
+    },
+    "n": {
+     "n1": "案の p.15 では、社会保障に関わる費用や人件費などが増えて経常収支比率が上がり、財政の硬直化が進んでいるとしています。",
+     "n2": "案の p.16 では、人口の予測や利用状況を踏まえ、転用や統廃合も含めて公共施設の配置や総量の適正化に取り組むとしています。",
+     "n3": "案の p.19 では、令和7年度末で14の小学校区に地域協議会があり、学校再編に伴う協議会の再編も支援する必要があるとしています。"
+    },
+    "ask": [
+     "限られた市の予算の中で、優先してほしいことと、減らしてもよいと思うことは何ですか。",
+     "市の施設のうち、よく使うところと、ほとんど使わないところはどこですか。",
+     "市の手続きやお知らせ、区（自治会）の活動がデジタルになって、便利なこと・困ることは何ですか。"
+    ]
+   },
+   "w2": {
+    "l": "政策の柱2 こどもたちの今と未来（こども・若者・子育て支援、幼児教育と保育）",
+    "d": "放課後に過ごせる場づくり、中高生が児童館を使いやすくすること、子ども医療費の助成などをあげ、児童クラブの運営は専門性の高い民間事業者に委託するとしています。保育では、0〜2歳児の保育料の無償化を続け、低年齢児の受け入れを増やすほか、東部地域の病児保育の拠点整備を検討・推進するとしています。",
+    "sub": {
+     "a": "4 こども・若者・子育て支援 施策① こども・若者の権利と成長の支援",
+     "b": "4 こども・若者・子育て支援 施策② 地域全体で子育て・子育ちを支える環境（放課後、児童館など）",
+     "c": "4 こども・若者・子育て支援 施策③ 切れ目のない家庭支援（相談、子ども医療費、児童クラブ）",
+     "d": "4 こども・若者・子育て支援 施策④ 心身の健やかな成長と夢や未来への挑戦の支援（駒来塾など）",
+     "e": "4 こども・若者・子育て支援 施策⑤ 配慮を必要とするこども・若者と家庭への支援",
+     "f": "5 幼児教育と保育 施策① 保育需要と多様化するニーズへの対応",
+     "g": "5 幼児教育と保育 施策② 保育士の確保、育成",
+     "h": "5 幼児教育と保育 施策③ 幼児教育・保育施設の整備"
+    },
+    "n": {
+     "n1": "案の p.21 では、共働き世帯の増加で児童クラブの利用は多いまま続くと見込み、運営を民間事業者に委託するとしています。",
+     "n2": "案の p.23 では、東部地域には病児保育に対応した施設がないとし、東部地域での拠点の整備を検討・推進するとしています。",
+     "n3": "案の p.23 では、年度の途中の待機児童（最も多い時点）を、令和7年度の221人から令和16年度に100人へ減らす目標を示しています。"
+    },
+    "ask": [
+     "お子さんが放課後や夏休みを過ごす場所は、いまどこですか。そこを選んだ理由は何ですか。",
+     "お子さんが熱を出したとき、預け先や仕事はどうしていますか。",
+     "子育ての費用や相談の支援で、助かったことや使いにくかったことは何ですか。"
+    ]
+   },
+   "w3edu": {
+    "l": "政策の柱3 教育と文化「6 学校教育と教育環境」（学校再編、不登校、給食、通学路など）",
+    "d": "巾下・篠岡・北里の3地区で計画的に教育環境を整える必要があるとし、児童生徒の減少と学校の老朽化が著しい地域では地区別の学校再編計画を作るとしています。不登校や特別な支援、日本語の指導が必要な子どもへの支援、部活動の地域展開、給食費の無償化の継続、通学路の安全対策などもあげています。",
+    "sub": {
+     "f": "主な課題（学校の適正規模・適正配置、不登校、通学の安全など）",
+     "a": "施策① 児童生徒の学びや学校生活（地区別の学校再編計画を含む）",
+     "b": "施策② 児童生徒や家庭への支援体制（不登校、給食費、部活動など）",
+     "c": "施策③ ICT教育環境の整備とICTを活用した学び",
+     "d": "施策④ 安全・安心な学校給食",
+     "e": "施策⑤ 安全で充実した教育環境（学校施設、通学路）"
+    },
+    "n": {
+     "n1": "案の p.26 では、篠岡地区の学校再編後に使われなくなる校舎を活用した、総合教育支援センターの設置を計画するとしています。",
+     "n2": "案の p.25 では、毎年登下校中の交通事故が起きているとし、遠距離通学や通学時の熱中症への対策なども必要だとしています。",
+     "n3": "案の p.26 では、不登校の児童生徒の数を、令和7年度の735人から令和16年度に725人にする目標を示しています。"
+    },
+    "ask": [
+     "子どもの数が減る中で、学校の大きさや場所について大切にしたいことは何ですか。",
+     "お子さんの学校までの道や通い方で、安心なこと、気になることは何ですか。",
+     "学校に行きにくい子どもの居場所は、どんなところにあると通いやすいですか。"
+    ]
+   },
+   "w3cul": {
+    "l": "政策の柱3 教育と文化「7 小牧山と歴史・文化財」「8 文化と芸術」「9 スポーツ」",
+    "d": "小牧山の史跡整備と展示の充実、市内の文化財や古文書の調査・保護を進めるとしています。生涯学習では講座や発表の機会を、図書館では蔵書の充実、郷土資料のデジタル化、保育園や学校への本の配送をあげています。スポーツでは、働き世代や子育て世代が気軽に参加できる機会づくりや施設の維持管理を進めるとしています。",
+    "sub": {
+     "a": "7 小牧山と歴史・文化財 施策① 史跡小牧山の保存・活用",
+     "b": "7 小牧山と歴史・文化財 施策② 小牧固有の歴史・文化遺産の保存・活用",
+     "c": "8 文化と芸術 施策① 生涯学習環境の充実",
+     "d": "8 文化と芸術 施策② 文化芸術に親しみ、参加できる機会",
+     "e": "8 文化と芸術 施策③ 図書館サービス",
+     "f": "9 スポーツ 施策① 誰もがスポーツに親しめる機会",
+     "g": "9 スポーツ 施策② スポーツ活動を支える環境づくり"
+    },
+    "n": {
+     "n1": "案の p.29 では、図書館の貸出は令和3年の中央図書館の開館で大きく増え、近年は高い水準ながら少しずつ減っているとしています。",
+     "n2": "案の p.31 では、週1回以上適度な運動をする人の割合は60歳代以上で約71%、20〜40歳代の女性で約42%としています。",
+     "n3": "案の p.27 では、小牧の歴史や伝統文化に関心を持つ人の割合は上がる傾向にある一方、約3割の住民は関心が低いとしています。"
+    },
+    "ask": [
+     "図書館や地区の図書室をどのくらい使いますか。使う理由、使わない理由は何ですか。",
+     "ふだん運動をするきっかけや、続けにくい理由は何ですか。",
+     "子どもや友だちに伝えたい小牧の歴史や文化、場所はありますか。"
+    ]
+   },
+   "w4": {
+    "l": "政策の柱4 稼ぐ力とにぎわい（地域資源の魅力発信、商工業と企業立地、農業）",
+    "d": "まちの魅力を市内外に発信し、名古屋コーチンなどの特産品を使った商品づくりや、四季を通じたにぎわいづくりを進めるとしています。企業には、デジタル化への補助、産業用地の確保、起業や人材確保への支援をあげています。農業では、担い手の育成、農地の貸付の調整、市民菜園の貸出しなどをあげています。",
+    "sub": {
+     "a": "10 地域資源の魅力発信と磨き上げ 施策① シティプロモーション",
+     "b": "10 地域資源の魅力発信と磨き上げ 施策②・③ 地域資源の魅力、まちのにぎわい",
+     "c": "11 商工業と企業立地 施策① 企業の経営支援",
+     "d": "11 商工業と企業立地 施策② 産業集積の強化（企業立地、産業用地）",
+     "e": "11 商工業と企業立地 施策③・④ 起業・創業、人材の確保と求職活動",
+     "f": "12 農業 施策①・② 担い手の育成・確保、農地の管理",
+     "g": "12 農業 施策③ 農業にふれあえる機会",
+     "h": "12 農業 施策④ 農業生産基盤の整備"
+    },
+    "n": {
+     "n1": "案の p.33 では、企業を受け入れる産業用地の不足が心配されるとし、用地の確保に向けた検討を進める必要があるとしています。",
+     "n2": "案の p.35 では、農家の数が平成27年から令和2年までの5年間で約34%減ったとしています。",
+     "n3": "案の p.32 では、市のブランドロゴマークを知っている住民は87.6%、愛着や誇りを感じる住民は84.7%としています。"
+    },
+    "ask": [
+     "市外の友だちに小牧を紹介するなら、どこや何をすすめますか。",
+     "市内や家の近くに、働きたいと思う仕事や会社はありますか。それはどんな仕事ですか。",
+     "近所の田んぼや畑は、この先どのように使われるとよいと思いますか。"
+    ]
+   },
+   "w5town": {
+    "l": "政策の柱5 都市整備と交通「13 市街地整備」（中心市街地、東部地域、学校跡地など）",
+    "d": "小牧駅前広場などの再整備、土地区画整理事業、景観の保全を進めるとしています。東部地域は各年代で転出が転入を上回る傾向にあるとして、若い世代に「住み続けたい」と思われるよう、まちづくり活動の情報発信と支援を行うとしています。篠岡地区の学校跡地は、地域のニーズを踏まえて使い道を検討するとしています。",
+    "sub": {
+     "a": "施策① 歩いて楽しめる活気ある中心市街地",
+     "b": "施策② 土地区画整理事業",
+     "c": "施策③ 人や情報がつながる東部地域（まちづくり活動の支援）",
+     "d": "篠岡地区の学校再編に伴う学校跡地の利活用",
+     "e": "施策④ 優良な景観と美しいまち"
+    },
+    "n": {
+     "n1": "案の p.37 では、東部地域は各年代で転出が転入を上回る傾向で、特に20歳代と30歳代前半で目立つとしています。",
+     "n2": "案の p.38 では、篠岡地区の学校再編に伴う学校の跡地について、地域のニーズを踏まえて使い道の検討を進めるとしています。",
+     "n3": "案の p.37 では、中央図書館などの開館後も、小牧駅周辺の歩行者数や自転車の通行量に大きな増加はみられないとしています。"
+    },
+    "ask": [
+     "あなたや家族、知り合いが、東部地域に住み始めた、または離れたきっかけは何でしたか。",
+     "閉校した学校の建物や校庭は、ふだんの暮らしの中でどう使われるとよいと思いますか。",
+     "小牧駅のまわりには、どのくらい出かけますか。出かける理由、出かけない理由は何ですか。"
+    ]
+   },
+   "w5bus": {
+    "l": "政策の柱5 都市整備と交通「14 公共交通」「15 道路と河川」",
+    "d": "こまき巡回バス「こまくる」の再編をおおむね5年ごとに行い、バスを待つ環境を改善するほか、広域の連携も視野に、地域に合った公共交通のあり方を検討するとしています。道路では渋滞対策、狭い道の拡幅、自転車の通る場所の整備、橋の計画的な修繕を、河川では浸水を防ぐための整備をあげています。",
+    "sub": {
+     "a": "14 公共交通 施策① 市内移動や広域的な移動を支える公共交通手段",
+     "b": "14 公共交通 施策② 安定的・持続的な交通サービス",
+     "c": "14 公共交通 施策③ 公共交通の利用促進",
+     "d": "15 道路と河川 施策① 円滑に移動できる道路",
+     "e": "15 道路と河川 施策② 歩行者や自転車が安全に通行できる道路環境",
+     "f": "15 道路と河川 施策③ 重要橋りょうと横断歩道橋",
+     "g": "15 道路と河川 施策④・⑤ 浸水区域の解消、雨水流出の抑制"
+    },
+    "n": {
+     "n1": "案の p.39 では、こまき巡回バス「こまくる」の再編を、おおむね5年ごとに行うとしています。",
+     "n2": "案の p.39 では、「こまくる」を週1回以上使う住民の割合を、令和7年度の5.5%から令和16年度に5.8%にする目標を示しています。",
+     "n3": "案の p.41 では、渋滞対策を優先する20か所で、右折帯の設置や交差点の改良などを進めるとしています。"
+    },
+    "ask": [
+     "買い物や通院、通勤・通学に、バスや電車をどのくらい使いますか。使わない場合の理由は何ですか。",
+     "「こまくる」の時刻や乗り場、行き先で、便利なことや不便なことは何ですか。",
+     "いつも通る道や川のまわりで、よくなったと感じる場所、気になる場所はどこですか。"
+    ]
+   },
+   "w6": {
+    "l": "政策の柱6 くらしと住まい（水道と下水道、公園と緑地、住宅と定住）",
+    "d": "住宅では、耐震化への補助、空き家の相談窓口や空き家・空き地バンクの運営、結婚や子育て中の若い世代が住宅を取得する費用の一部の支援をあげています。水道と下水道では適正な料金の設定や施設の更新・耐震化を、公園では利用者が少ない公園を過ごしたくなる場所にすることや街路樹の更新をあげています。",
+    "sub": {
+     "a": "16 水道と下水道 施策① 健全かつ安定的な経営（料金の設定など）",
+     "b": "16 水道と下水道 施策②・④ 安全な水の供給、施設の維持と更新",
+     "c": "16 水道と下水道 施策③ 公共下水道の普及・接続",
+     "d": "17 公園と緑地 施策① 緑化意識の向上と緑化活動",
+     "e": "17 公園と緑地 施策② 公園・緑地などの整備・維持管理",
+     "f": "17 公園と緑地 施策③・④ 公園樹・街路樹、市民四季の森",
+     "g": "18 住宅と定住 施策① 安全・安心な住宅（耐震化）",
+     "h": "18 住宅と定住 施策② 空家等の発生抑制と利活用",
+     "i": "18 住宅と定住 施策③ 若年世代の定住"
+    },
+    "n": {
+     "n1": "案の p.46 では、20〜40歳代で転出が転入を上回る人数（3年平均）を、329人から令和16年度に100人へ減らす目標を示しています。",
+     "n2": "案の p.46 では、令和6年度の調査で市内の空き家は899棟、うち691棟は中古住宅としての活用が期待できるとしています。",
+     "n3": "案の p.42 では、水道の管路のうち法定の耐用年数を超えたものは35.8%、耐震化されたものは26.9%としています。"
+    },
+    "ask": [
+     "いまの家やまちを選んだ決め手は何でしたか。この先も住み続けたいと思いますか。",
+     "近所に空き家はありますか。どのように使われるとよいと思いますか。",
+     "よく行く公園はどこですか。行かなくなった公園があれば、その理由は何ですか。"
+    ]
+   },
+   "w7": {
+    "l": "政策の柱7 健康と福祉（健康づくり、くらしの支援、高齢者と介護、障がい者（児）、地域医療）",
+    "d": "がん検診などを受けやすくする取組、生活に困っている人の自立の支援、複数の困りごとを世代や内容にかかわらず受け止める体制をあげています。介護では人材の確保や認知症の人と家族への支援を、障がいのある人には相談や発達、就労の支援を、医療では市民病院の健全な経営と救急の受け入れの維持をあげています。",
+    "sub": {
+     "a": "19 健康づくり 施策①・② 健康づくりの習慣化、企業の支援",
+     "b": "19 健康づくり 施策③ 健診・検診の知識と受診の支援",
+     "c": "20 くらしの支援 施策①・② 生活に困窮する方の自立、権利擁護",
+     "d": "20 くらしの支援 施策③〜⑤ 医療保険、地域の支え合い、重層的支援体制",
+     "e": "21 高齢者と介護 施策① 介護保険制度の運営",
+     "f": "21 高齢者と介護 施策②〜⑤ 認知症、介護予防、暮らしの環境、在宅医療",
+     "g": "22 障がい者（児） 施策①〜④ 相談、発達支援、生活の支援、社会参加",
+     "h": "23 地域医療 施策① 在宅医療・介護の支援体制",
+     "i": "23 地域医療 施策②〜④ 医療機関の連携、市民病院、休日急病診療所"
+    },
+    "n": {
+     "n1": "案の p.52 では、介護の人材不足と働く世代の減少を踏まえ、人材の確保・育成・定着に向けた支援が必要だとしています。",
+     "n2": "案の p.56 では、市民病院の救急車の受入台数を、令和7年度の7,458台から令和16年度に7,500台にする目標を示しています。",
+     "n3": "案の p.54 では、障害福祉サービスなどの利用計画を相談員が作る割合を、49.2%から令和16年度に95.0%へ増やす目標を示しています。"
+    },
+    "ask": [
+     "家族の介護や通院で、頼りになったことと、困ったことは何ですか。",
+     "夜や休日に具合が悪くなったとき、どこで診てもらいましたか。",
+     "健診やがん検診を受けるきっかけ、または受けない理由は何ですか。"
+    ]
+   },
+   "w8": {
+    "l": "政策の柱8 安全と安心（災害対策、交通安全と防犯、消防と救急）",
+    "d": "災害への備えの呼びかけや地域の訓練への支援、避難所の環境整備をあげています。交通安全教室や自転車のヘルメット着用の促進、住宅地を中心とした防犯カメラの設置の促進、特殊詐欺への注意の呼びかけも進めるとしています。消防では、住宅用火災警報器の設置・交換の促進や、消防団員の処遇改善をあげています。",
+    "sub": {
+     "a": "24 災害対策 施策①・② 防災意識、地域住民の助け合い",
+     "b": "24 災害対策 施策③ 災害時に迅速に対応できる体制",
+     "c": "25 交通安全と防犯 施策① 交通安全意識と交通安全マナー",
+     "d": "25 交通安全と防犯 施策② まちの防犯力（防犯カメラ、特殊詐欺など）",
+     "e": "25 交通安全と防犯 施策③ 消費者トラブルへの注意喚起と相談",
+     "f": "26 消防と救急 施策①・② 火災予防、救命率の向上",
+     "g": "26 消防と救急 施策③ 持続可能な消防団の体制"
+    },
+    "n": {
+     "n1": "案の p.58 では、災害用の水や食料などを備えている住民の割合を、63.4%から令和16年度に75.0%へ増やす目標を示しています。",
+     "n2": "案の p.59 では、令和7年の人身事故は車どうしが317件、自転車と車が196件で、件数は令和3年から増える傾向だとしています。",
+     "n3": "案の p.59 では、刑法犯の認知件数は令和3年から増える傾向で、特に自転車の盗難の増加が目立つとしています。"
+    },
+    "ask": [
+     "家に水や食料の備えはありますか。避難する場所や道を家族で話していますか。",
+     "通学や買い物の道で、車や自転車にひやりとした場所はありますか。",
+     "近所に防犯カメラがあることについて、安心に思うこと、気になることは何ですか。"
+    ]
+   },
+   "w9": {
+    "l": "政策の柱9 環境と共生（多文化共生と男女共同参画、ごみ減量とエネルギー、自然と生活環境）",
+    "d": "外国人住民に向けた多言語の情報や相談、日本語を学ぶ機会、日本人住民との交流を充実させ、審議会などへの女性の登用を進めるとしています。ごみの分別の徹底や生ごみの発生を減らす取組、太陽光発電などの導入の促進、特定外来生物の駆除、不法投棄の防止、飼い主のいない猫の手術への支援もあげています。",
+    "sub": {
+     "a": "27 多文化共生と男女共同参画 施策①・② 外国人市民への情報、日本語と文化の学び",
+     "b": "27 多文化共生と男女共同参画 施策③ 日本人市民と外国人市民の交流と協働",
+     "c": "27 多文化共生と男女共同参画 施策④・⑤ 女性の活躍、意識改革や教育",
+     "d": "28 ごみ減量とエネルギー 施策① 5Rの取組とごみ減量化",
+     "e": "28 ごみ減量とエネルギー 施策② 脱炭素型まちづくり",
+     "f": "28 ごみ減量とエネルギー 施策③ 環境意識",
+     "g": "29 自然と生活環境 施策① 自然環境と生物多様性の保全",
+     "h": "29 自然と生活環境 施策② 良好な生活環境の保全・形成"
+    },
+    "n": {
+     "n1": "案の p.64 では、外国人住民との共生が必要と感じる人の割合を、78.9%から令和16年度に83.6%へ増やす目標を示しています。",
+     "n2": "案の p.65 では、家庭ごみの1人1日当たりの量を、令和7年度の401gから令和16年度に380gへ減らす目標を示しています。",
+     "n3": "案の p.63 では、市の審議会などの委員のうち女性は令和7年度で25.6%にとどまるとしています。"
+    },
+    "ask": [
+     "近所や学校、職場で、国籍のちがう人と話したり活動したりすることはありますか。",
+     "ごみの分別で、手間に感じることや、うまくいっている工夫は何ですか。",
+     "近くの川や緑、道ばたのごみ、猫のことで、この数年で変わったと感じることはありますか。"
+    ]
+   }
+  },
+  "en": {
+   "w0": {
+    "l": "Chapter 1: Thinking behind the plan (current state of the city, town concept, tracking progress) and the reference section",
+    "d": "The plan covers eight years, FY2027 through FY2034. After setting out the state of the city's population and finances, the draft describes the ideal for 8 years from now as \"Komaki, always 'my town'\" and names 4 viewpoints shared by every measure. It says progress on the indicators will be checked, and gaps from the targets and their causes will be analyzed and used for review.",
+    "sub": {
+     "a": "1 Position and purpose of the plan",
+     "b": "2 Social and economic changes and issues",
+     "c": "3 Current state of Komaki (population, industry, finances, residents' well-being)",
+     "d": "4 Plan structure (1) Town concept and city visions",
+     "e": "4 Plan structure (2) Viewpoints shared by all measures",
+     "f": "5 Carrying out the plan and tracking progress",
+     "g": "Reference section 4 List of indicators"
+    },
+    "n": {
+     "n1": "On p. 5, the draft says the city's population turned to a decline after reaching 153,728 in 2015, and was 147,598 in 2026.",
+     "n2": "On p. 6, the draft says that while other districts are mostly keeping their population, the Shinooka district is losing people, with fewer children and more older residents.",
+     "n3": "On p. 10, the draft says people in their teens and 20s report lower happiness, while the share who call Komaki a good place to live is above the overall average."
+    },
+    "ask": [
+     "Over the past 10 years, how have the people, shops and number of children in your area changed?",
+     "What would you need to feel that Komaki is \"my town\" 8 years from now?",
+     "What figures or events would show you whether the city is getting closer to its goals?"
+    ]
+   },
+   "w1": {
+    "l": "Policy pillar 1: Running Komaki City (finances, public services, collaboration)",
+    "d": "On finances, the draft says rising social security and personnel costs are leaving less room in the budget, and lists regular reviews of user fees and subsidies and right-sizing public facilities, including converting, merging or closing them. It also covers online procedures, gradually making paper media such as the Komaki city newsletter digital, and support for community councils and neighborhood associations.",
+    "sub": {
+     "a": "1 Finances, Measures 1 and 2: fair user charges, securing revenue, cutting spending",
+     "b": "1 Finances, Measure 3: sound and planned finances",
+     "c": "1 Finances, Measure 4: planned management of public facilities (location and total amount)",
+     "d": "2 Public services, Measure 1: promoting AX and DX (AI and digital transformation)",
+     "e": "2 Public services, Measure 2: city information and two-way communication with residents",
+     "f": "2 Public services, Measure 3: staff management and a good workplace",
+     "g": "3 Collaboration, Measures 1 and 2: volunteering and civic activities",
+     "h": "3 Collaboration, Measure 3: local community activities",
+     "i": "3 Collaboration, Measure 4: working together with various partners"
+    },
+    "n": {
+     "n1": "On p. 15, the draft says that rising social security and personnel costs are pushing up the ordinary balance ratio (the share of regular income that goes to fixed costs) and leaving less room in the city's budget.",
+     "n2": "On p. 16, the draft says the city will adjust the location and total amount of public facilities, including converting, merging or closing them, based on population forecasts and use.",
+     "n3": "On p. 19, the draft says 14 elementary school zones had community councils at the end of FY2025, and that the city also needs to support reorganizing the councils along with the school reorganization."
+    },
+    "ask": [
+     "With a limited city budget, what would you put first, and what could be cut back?",
+     "Which city facilities do you use often, and which do you hardly ever use?",
+     "As city procedures, notices and neighborhood association activities go digital, what is convenient and what is difficult for you?"
+    ]
+   },
+   "w2": {
+    "l": "Policy pillar 2: Children now and in the future (support for children, youth and parents; early childhood education and childcare)",
+    "d": "The draft lists places to spend time after school, making children's centers easier for junior high and high school students to use, and help with children's medical costs, and says running the after-school clubs will be contracted out to specialized private operators. On childcare, it says the city will keep childcare free for ages 0–2, take in more very young children, and consider and advance a base for sick-child care in the eastern area.",
+    "sub": {
+     "a": "4 Children, youth and parents, Measure 1: rights of children and youth and support for their growth",
+     "b": "4 Children, youth and parents, Measure 2: community support for raising children and growing up (after school, children's centers, etc.)",
+     "c": "4 Children, youth and parents, Measure 3: continuous support for families (consultations, children's medical costs, after-school clubs)",
+     "d": "4 Children, youth and parents, Measure 4: healthy growth and taking on dreams for the future (free study classes, etc.)",
+     "e": "4 Children, youth and parents, Measure 5: support for children, youth and families who need extra care",
+     "f": "5 Early childhood education and childcare, Measure 1: meeting demand and varied needs",
+     "g": "5 Early childhood education and childcare, Measure 2: securing and training childcare staff",
+     "h": "5 Early childhood education and childcare, Measure 3: improving facilities"
+    },
+    "n": {
+     "n1": "On p. 21, the draft expects demand for after-school clubs to stay high as more households have both parents working, and says the city will contract out running the clubs to private operators.",
+     "n2": "On p. 23, the draft says the eastern area has no facility offering childcare for sick children, and that the city will consider and advance setting one up there.",
+     "n3": "On p. 23, the draft sets a target of cutting the number of children waiting for childcare during the year (at its peak) from 221 in FY2025 to 100 in FY2034."
+    },
+    "ask": [
+     "Where do your children spend their time after school and during summer vacation, and why did you choose that place?",
+     "When your child has a fever, how do you manage care and work?",
+     "With help on childrearing costs or consultations, what was useful and what was hard to use?"
+    ]
+   },
+   "w3edu": {
+    "l": "Policy pillar 3: Education and culture, \"6 School education and educational environment\" (school reorganization, children not attending school, lunches, school routes, etc.)",
+    "d": "The draft says the learning environment must be improved in a planned way in three districts, Habashita, Shinooka and Kitazato, and that school reorganization plans by district will be drawn up where student numbers are falling and school buildings are aging markedly. It also lists support for children who do not attend school, need special support or need Japanese instruction, moving club activities into the community, continuing free school lunches, and safety on school routes.",
+    "sub": {
+     "f": "Main issues (school size and location, children not attending school, safe commuting, etc.)",
+     "a": "Measure 1: learning and school life (including school reorganization plans by district)",
+     "b": "Measure 2: support for students and families (children not attending school, lunch fees, club activities, etc.)",
+     "c": "Measure 3: ICT environment and learning with ICT",
+     "d": "Measure 4: safe school lunches",
+     "e": "Measure 5: a safe and rich educational environment (school buildings, school routes)"
+    },
+    "n": {
+     "n1": "On p. 26, the draft says the city plans a comprehensive education support center in school buildings no longer used after the Shinooka district school reorganization.",
+     "n2": "On p. 25, the draft says traffic accidents happen every year on the way to and from school, and that measures for long-distance commuting and heatstroke are also needed.",
+     "n3": "On p. 26, the draft sets a target of 725 children not attending school in FY2034, compared with 735 in FY2025."
+    },
+    "ask": [
+     "As the number of children falls, what matters most to you about the size and location of schools?",
+     "What reassures you, and what concerns you, about the route and the way your children get to school?",
+     "For children who find it hard to go to school, where would a place to spend time be easy to get to?"
+    ]
+   },
+   "w3cul": {
+    "l": "Policy pillar 3: Education and culture, \"7 Mt. Komaki, history and cultural properties,\" \"8 Culture and the arts\" and \"9 Sports\"",
+    "d": "The draft says the city will improve the Mt. Komaki historic site and its exhibits, and survey and protect cultural properties and old documents in the city. For lifelong learning it lists courses and chances to present what people have learned; for libraries, a fuller collection, digitizing local materials and delivering books to nursery schools and schools. For sports, it says it will create easy chances for working-age people and parents to take part, and maintain facilities.",
+    "sub": {
+     "a": "7 Mt. Komaki, history and cultural properties, Measure 1: preserving and using the Mt. Komaki historic site",
+     "b": "7 Mt. Komaki, history and cultural properties, Measure 2: preserving and using Komaki's own heritage",
+     "c": "8 Culture and the arts, Measure 1: lifelong learning",
+     "d": "8 Culture and the arts, Measure 2: chances to enjoy and take part in the arts",
+     "e": "8 Culture and the arts, Measure 3: library services",
+     "f": "9 Sports, Measure 1: chances for everyone to enjoy sports",
+     "g": "9 Sports, Measure 2: an environment that supports sports"
+    },
+    "n": {
+     "n1": "On p. 29, the draft says library lending rose sharply when the Central Library opened in 2021, and is still high but has been falling little by little in recent years.",
+     "n2": "On p. 31, the draft says about 71% of people aged 60 or over, but about 42% of women in their 20s to 40s, get moderate exercise at least once a week.",
+     "n3": "On p. 27, the draft says interest in Komaki's history and traditions is rising, while about three in ten residents still have little interest."
+    },
+    "ask": [
+     "How often do you use the library or a local reading room, and why or why not?",
+     "What gets you to exercise, and what makes it hard to keep up?",
+     "Is there any Komaki history, culture or place you would like to tell children or friends about?"
+    ]
+   },
+   "w4": {
+    "l": "Policy pillar 4: Earning power and liveliness (promoting local resources, commerce, industry and business location, farming)",
+    "d": "The draft says the city will promote its appeal inside and outside Komaki, develop products using local specialties such as Nagoya Cochin chicken, and keep the town lively through all four seasons. For businesses, it lists subsidies for going digital, securing industrial land, and support for start-ups and hiring. For farming, it lists training new farmers, arranging leases of farmland and renting out community garden plots.",
+    "sub": {
+     "a": "10 Promoting local resources, Measure 1: city promotion",
+     "b": "10 Promoting local resources, Measures 2 and 3: appeal of local resources, a lively town",
+     "c": "11 Commerce, industry and business location, Measure 1: support for running businesses",
+     "d": "11 Commerce, industry and business location, Measure 2: stronger industrial clusters (business location, industrial land)",
+     "e": "11 Commerce, industry and business location, Measures 3 and 4: starting businesses, hiring and job hunting",
+     "f": "12 Farming, Measures 1 and 2: training and securing farmers, managing farmland",
+     "g": "12 Farming, Measure 3: chances to experience farming",
+     "h": "12 Farming, Measure 4: farming infrastructure"
+    },
+    "n": {
+     "n1": "On p. 33, the draft says there are concerns about a shortage of industrial land for companies, and that the city needs to look into ways to secure it.",
+     "n2": "On p. 35, the draft says the number of farm households fell by about 34% in the 5 years from 2015 to 2020.",
+     "n3": "On p. 32, the draft says 87.6% of residents know the city's brand logo and 84.7% feel attachment or pride."
+    },
+    "ask": [
+     "If you were introducing Komaki to a friend from another city, what or where would you recommend?",
+     "Are there jobs or companies in the city or near your home where you would like to work? What kind?",
+     "How would you like to see the rice paddies and fields near you used in the future?"
+    ]
+   },
+   "w5town": {
+    "l": "Policy pillar 5: Urban development and transportation, \"13 Town areas\" (town center, eastern area, former school sites, etc.)",
+    "d": "The draft says the city will redevelop the plaza in front of Komaki Station and other areas, carry out land readjustment projects and preserve good scenery. Saying that more people tend to move out of the eastern area than in at every age, it says it will publicize and support community-building activities there so that young people want to keep living there. It says uses for former school sites in the Shinooka district will be considered based on local needs.",
+    "sub": {
+     "a": "Measure 1: a lively town center that is pleasant to walk in",
+     "b": "Measure 2: land readjustment projects",
+     "c": "Measure 3: an eastern area where people and information connect (support for community-building activities)",
+     "d": "Use of former school sites after the Shinooka district school reorganization",
+     "e": "Measure 4: good scenery and a beautiful town"
+    },
+    "n": {
+     "n1": "On p. 37, the draft says more people tend to move out of the eastern area than in at every age, especially in their 20s and early 30s.",
+     "n2": "On p. 38, the draft says the city will consider uses for former school sites left by the Shinooka district school reorganization, based on local needs.",
+     "n3": "On p. 37, the draft says the number of pedestrians and bicycles around Komaki Station has not risen much since the Central Library and other facilities opened."
+    },
+    "ask": [
+     "What led you, your family or people you know to move to the eastern area, or to leave it?",
+     "How would you like closed school buildings and grounds to be used in everyday life?",
+     "How often do you go to the area around Komaki Station, and why or why not?"
+    ]
+   },
+   "w5bus": {
+    "l": "Policy pillar 5: Urban development and transportation, \"14 Public transportation\" and \"15 Roads and rivers\"",
+    "d": "The draft says the city's community bus, Komakuru, will be reorganized about every 5 years and waiting areas improved, and that the city will consider the best form of public transportation for the area, with wider regional cooperation in view. For roads, it lists easing traffic jams, widening narrow roads, space for bicycles and planned bridge repairs; for rivers, work to prevent flooding.",
+    "sub": {
+     "a": "14 Public transportation, Measure 1: public transportation within and beyond the city",
+     "b": "14 Public transportation, Measure 2: stable, lasting transportation services",
+     "c": "14 Public transportation, Measure 3: encouraging people to use public transportation",
+     "d": "15 Roads and rivers, Measure 1: roads that keep traffic moving",
+     "e": "15 Roads and rivers, Measure 2: roads that are safe for walking and cycling",
+     "f": "15 Roads and rivers, Measure 3: key bridges and pedestrian bridges",
+     "g": "15 Roads and rivers, Measures 4 and 5: ending flood-prone areas, limiting rainwater runoff"
+    },
+    "n": {
+     "n1": "On p. 39, the draft says the city's community bus, Komakuru, will be reorganized about every 5 years.",
+     "n2": "On p. 39, the draft sets a target of raising the share of residents who ride Komakuru at least once a week from 5.5% in FY2025 to 5.8% in FY2034.",
+     "n3": "On p. 41, the draft says right-turn lanes, improved intersections and other work will go ahead at 20 priority spots to ease traffic jams."
+    },
+    "ask": [
+     "How often do you use buses or trains for shopping, medical visits, work or school? If you do not, why?",
+     "What is convenient or inconvenient about Komakuru's times, stops and destinations?",
+     "On the roads you always use and around rivers, which places have improved, and which concern you?"
+    ]
+   },
+   "w6": {
+    "l": "Policy pillar 6: Living and housing (water and sewerage, parks and green spaces, housing and settlement)",
+    "d": "For housing, the draft lists subsidies for making homes earthquake-resistant, a consultation desk for vacant homes and a bank of vacant homes and lots, and covering part of the cost of getting a home for young people who are marrying or raising children. For water and sewerage, it lists setting appropriate charges and renewing and strengthening facilities; for parks, making little-used parks places people want to stay in, and renewing street trees.",
+    "sub": {
+     "a": "16 Water and sewerage, Measure 1: sound, stable operation (setting charges, etc.)",
+     "b": "16 Water and sewerage, Measures 2 and 4: safe water supply, maintaining and renewing facilities",
+     "c": "16 Water and sewerage, Measure 3: extending and connecting to public sewers",
+     "d": "17 Parks and green spaces, Measure 1: interest in greenery and greening activities",
+     "e": "17 Parks and green spaces, Measure 2: creating and maintaining parks and green spaces",
+     "f": "17 Parks and green spaces, Measures 3 and 4: park and street trees, Shimin Shiki-no-Mori",
+     "g": "18 Housing and settlement, Measure 1: safe homes (earthquake resistance)",
+     "h": "18 Housing and settlement, Measure 2: preventing and making use of vacant homes",
+     "i": "18 Housing and settlement, Measure 3: encouraging young people to settle"
+    },
+    "n": {
+     "n1": "On p. 46, the draft sets a target of cutting the number by which people in their 20s to 40s moving out exceed those moving in (3-year average) from 329 to 100 by FY2034.",
+     "n2": "On p. 46, the draft says a FY2024 survey found 899 vacant homes in the city, of which 691 could be used as second-hand homes.",
+     "n3": "On p. 42, the draft says 35.8% of water pipes are past their legal service life and 26.9% are earthquake-resistant."
+    },
+    "ask": [
+     "What made you choose your current home and town? Do you want to keep living there?",
+     "Are there vacant homes near you? How would you like to see them used?",
+     "Which parks do you often go to? If there is one you stopped going to, what was the reason?"
+    ]
+   },
+   "w7": {
+    "l": "Policy pillar 7: Health and welfare (health, livelihood support, older people and care, people with disabilities, community medicine)",
+    "d": "The draft lists making cancer screening and other checks easier to get, helping people in need become independent, and a system that takes in people with several problems regardless of age or issue. For care, it lists securing care workers and supporting people with dementia and their families; for people with disabilities, consultation and help with development and work; for medicine, sound management of the city hospital and continuing to accept emergency patients.",
+    "sub": {
+     "a": "19 Health, Measures 1 and 2: building healthy habits, support for companies",
+     "b": "19 Health, Measure 3: knowledge of health checks and help getting them",
+     "c": "20 Livelihood support, Measures 1 and 2: independence for people in need, protecting rights",
+     "d": "20 Livelihood support, Measures 3 to 5: medical insurance, mutual support, multi-layered support",
+     "e": "21 Older people and care, Measure 1: running the long-term care insurance system",
+     "f": "21 Older people and care, Measures 2 to 5: dementia, preventing the need for care, living environment, home medical care",
+     "g": "22 People with disabilities, Measures 1 to 4: consultation, developmental support, daily life, social participation",
+     "h": "23 Community medicine, Measure 1: support for home medical care and nursing care",
+     "i": "23 Community medicine, Measures 2 to 4: links between medical institutions, the city hospital, the holiday emergency clinic"
+    },
+    "n": {
+     "n1": "On p. 52, the draft says support is needed to hire, train and keep care workers, given the shortage of care workers and the falling working-age population.",
+     "n2": "On p. 56, the draft sets a target of 7,500 ambulances received at the city hospital in FY2034, compared with 7,458 in FY2025.",
+     "n3": "On p. 54, the draft sets a target of raising the share of plans for disability welfare and other services drawn up by consultation staff from 49.2% to 95.0% by FY2034."
+    },
+    "ask": [
+     "When caring for a family member or going to the doctor, what helped and what was difficult?",
+     "When you became ill at night or on a holiday, where did you get treated?",
+     "What leads you to get health checks or cancer screening, or what keeps you from doing so?"
+    ]
+   },
+   "w8": {
+    "l": "Policy pillar 8: Safety and security (disaster preparedness, traffic safety and crime prevention, fire and emergency services)",
+    "d": "The draft lists encouraging people to prepare for disasters, support for local drills and better conditions in evacuation shelters. It also says it will promote traffic safety classes and helmets for cyclists, encourage security cameras mainly in residential areas, and warn people about phone and other scams. For fire services, it lists encouraging home fire alarms to be installed and replaced, and better treatment for volunteer fire corps members.",
+    "sub": {
+     "a": "24 Disaster preparedness, Measures 1 and 2: awareness of disasters, neighbors helping each other",
+     "b": "24 Disaster preparedness, Measure 3: a system for quick response",
+     "c": "25 Traffic safety and crime prevention, Measure 1: traffic safety awareness and manners",
+     "d": "25 Traffic safety and crime prevention, Measure 2: preventing crime in the community (security cameras, phone and other scams, etc.)",
+     "e": "25 Traffic safety and crime prevention, Measure 3: consumer trouble warnings and advice",
+     "f": "26 Fire and emergency services, Measures 1 and 2: fire prevention, saving more lives",
+     "g": "26 Fire and emergency services, Measure 3: a lasting volunteer fire corps"
+    },
+    "n": {
+     "n1": "On p. 58, the draft sets a target of raising the share of residents who keep water, food and other supplies for disasters from 63.4% to 75.0% by FY2034.",
+     "n2": "On p. 59, the draft says injury accidents in 2025 included 317 between cars and 196 between bicycles and cars, and that the number has tended to rise since 2021.",
+     "n3": "On p. 59, the draft says recorded crimes have tended to rise since 2021, with a marked increase in bicycle theft."
+    },
+    "ask": [
+     "Do you keep water and food at home? Has your family talked about where and how to evacuate?",
+     "On the way to school or shopping, are there places where a car or bicycle gave you a scare?",
+     "What reassures you, and what concerns you, about having security cameras in your neighborhood?"
+    ]
+   },
+   "w9": {
+    "l": "Policy pillar 9: Environment and coexistence (multicultural coexistence and gender equality, waste reduction and energy, nature and living environment)",
+    "d": "The draft says the city will expand information and advice in many languages for foreign residents, chances to learn Japanese and exchange with Japanese residents, and appoint more women to advisory councils and similar bodies. It also lists thorough waste sorting and less kitchen waste, encouraging solar power and other equipment, removing invasive species, preventing illegal dumping, and support for spaying and neutering cats without owners.",
+    "sub": {
+     "a": "27 Multicultural coexistence and gender equality, Measures 1 and 2: information for foreign residents, learning Japanese and local culture",
+     "b": "27 Multicultural coexistence and gender equality, Measure 3: exchange and cooperation between Japanese and foreign residents",
+     "c": "27 Multicultural coexistence and gender equality, Measures 4 and 5: women's participation, changing attitudes and education",
+     "d": "28 Waste reduction and energy, Measure 1: the 5Rs and reducing waste",
+     "e": "28 Waste reduction and energy, Measure 2: a low-carbon town",
+     "f": "28 Waste reduction and energy, Measure 3: environmental awareness",
+     "g": "29 Nature and living environment, Measure 1: protecting nature and biodiversity",
+     "h": "29 Nature and living environment, Measure 2: keeping a good living environment"
+    },
+    "n": {
+     "n1": "On p. 64, the draft sets a target of raising the share of people who feel coexistence with foreign residents is needed from 78.9% to 83.6% by FY2034.",
+     "n2": "On p. 65, the draft sets a target of cutting household waste per person per day from 401 g in FY2025 to 380 g in FY2034.",
+     "n3": "On p. 63, the draft says women made up only 25.6% of members of the city's advisory councils and similar bodies in FY2025."
+    },
+    "ask": [
+     "In your neighborhood, school or workplace, do you talk or do activities with people of other nationalities?",
+     "With sorting waste, what feels like a burden, and what tricks work well for you?",
+     "Have you noticed changes in recent years in nearby rivers and greenery, roadside litter or cats?"
+    ]
+   }
+  },
+  "pt": {
+   "w0": {
+    "l": "Capítulo 1 Ideia do plano (situação atual da cidade, conceito da cidade, acompanhamento) e anexos",
+    "d": "O plano abrange 8 anos, do ano fiscal de 2027 ao de 2034. Depois de resumir a situação da população e das finanças da cidade, o rascunho expressa a imagem ideal para daqui a 8 anos como “Komaki, sempre ‘a minha cidade’” e apresenta 4 pontos de vista comuns a todas as medidas. Diz que o andamento dos indicadores será verificado e que as causas de eventuais diferenças em relação às metas serão analisadas para rever o plano.",
+    "n": {
+     "n1": "Na p. 5 do rascunho, consta que a população da cidade passou a diminuir depois de 153.728 pessoas em 2015 e chegou a 147.598 em 2026.",
+     "n2": "Na p. 6 do rascunho, consta que, enquanto os outros distritos em geral mantêm a população, o distrito de Shinooka tem perda de habitantes, com menos crianças e mais idosos."
+    },
+    "ask": [
+     "Nos últimos 10 anos, o que mudou, na sua opinião, nas pessoas, nas lojas e no número de crianças do lugar onde você mora?",
+     "Para sentir que Komaki é “a minha cidade” daqui a 8 anos, o que é indispensável para você?"
+    ]
+   },
+   "w1": {
+    "l": "Pilar 1 da política: gestão da cidade de Komaki (finanças, serviços públicos, colaboração)",
+    "d": "Nas finanças, o rascunho diz que o aumento dos gastos com seguridade social e pessoal está deixando o orçamento menos flexível, e cita a revisão periódica de taxas de uso e subsídios e a adequação das instalações públicas, inclusive com mudança de uso ou fusão e fechamento. Também trata de procedimentos on-line, da digitalização gradual de materiais impressos como o informativo Koho Komaki e do apoio às atividades dos conselhos regionais e das associações de bairro.",
+    "n": {
+     "n1": "Na p. 15 do rascunho, consta que o aumento dos gastos com seguridade social e pessoal eleva a taxa de despesas fixas e deixa o orçamento da cidade menos flexível.",
+     "n2": "Na p. 16 do rascunho, consta que a cidade vai adequar a localização e o total das instalações públicas, inclusive com mudança de uso ou fusão e fechamento, com base nas projeções de população e no uso."
+    },
+    "ask": [
+     "Com um orçamento municipal limitado, o que você gostaria que fosse prioridade e o que acha que poderia ser reduzido?",
+     "Entre as instalações da cidade, quais você usa muito e quais quase nunca usa?"
+    ]
+   },
+   "w2": {
+    "l": "Pilar 2 da política: as crianças hoje e no futuro (apoio a crianças, jovens e famílias; educação infantil e creches)",
+    "d": "O rascunho cita espaços para passar o tempo depois da escola, a facilitação do uso dos centros infantis por estudantes do ensino fundamental II e médio e o auxílio com despesas médicas das crianças, e diz que a gestão dos clubes infantis será entregue a empresas privadas com grande especialização. Nas creches, diz que a gratuidade para crianças de 0 a 2 anos continua, que as vagas para bebês e crianças pequenas aumentam e que a criação de uma base de cuidado para crianças doentes na região leste será estudada e promovida.",
+    "n": {
+     "n1": "Na p. 21 do rascunho, consta a expectativa de que o uso dos clubes infantis continue alto com o aumento das famílias em que os dois trabalham, e que a gestão será entregue a empresas privadas.",
+     "n2": "Na p. 23 do rascunho, consta que a região leste não tem instalação para cuidar de crianças doentes e que a criação de uma base ali será estudada e promovida."
+    },
+    "ask": [
+     "Onde o seu filho passa o tempo depois da escola e nas férias de verão? Por que você escolheu esse lugar?",
+     "Quando o seu filho tem febre, como você faz com os cuidados e com o trabalho?"
+    ]
+   },
+   "w3edu": {
+    "l": "Pilar 3 da política: educação e cultura, “6 Educação escolar e ambiente educacional” (reorganização escolar, faltas à escola, merenda, trajeto escolar etc.)",
+    "d": "O rascunho diz que é preciso melhorar o ambiente educacional de forma planejada nos 3 distritos de Habashita, Shinooka e Kitazato, e que serão feitos planos de reorganização escolar por distrito onde há queda no número de alunos e envelhecimento acentuado das escolas. Cita também apoio a crianças que faltam à escola, que precisam de apoio especial ou de aulas de japonês, a transferência das atividades de clubes escolares para a comunidade, a continuidade da merenda gratuita e medidas de segurança no trajeto escolar.",
+    "n": {
+     "n1": "Na p. 26 do rascunho, consta o plano de criar um centro de apoio à educação integrado, aproveitando prédios escolares que deixarão de ser usados após a reorganização escolar do distrito de Shinooka.",
+     "n2": "Na p. 25 do rascunho, consta que todo ano há acidentes de trânsito no trajeto de ida e volta da escola, e que também são necessárias medidas contra longas distâncias e insolação no caminho."
+    },
+    "ask": [
+     "Com o número de crianças diminuindo, o que é importante para você sobre o tamanho e a localização das escolas?",
+     "No caminho e no modo como o seu filho vai à escola, o que lhe dá segurança e o que lhe preocupa?"
+    ]
+   },
+   "w3cul": {
+    "l": "Pilar 3 da política: educação e cultura, “7 Monte Komaki, história e bens culturais”, “8 Cultura e arte” e “9 Esportes”",
+    "d": "O rascunho diz que serão feitas a melhoria do sítio histórico do Monte Komaki e de suas exposições, e a pesquisa e a proteção de bens culturais e documentos antigos da cidade. Cita cursos e oportunidades de apresentação na educação ao longo da vida e, nas bibliotecas, mais acervo, digitalização de materiais locais e entrega de livros a creches e escolas. Nos esportes, diz que criará oportunidades para adultos em idade de trabalho e famílias com filhos participarem com facilidade e que manterá as instalações.",
+    "n": {
+     "n1": "Na p. 29 do rascunho, consta que os empréstimos das bibliotecas aumentaram muito com a inauguração da Biblioteca Central em 2021 e, embora ainda altos, vêm caindo aos poucos nos últimos anos.",
+     "n2": "Na p. 31 do rascunho, consta que a proporção de pessoas que fazem exercício moderado pelo menos uma vez por semana é de cerca de 71% entre quem tem 60 anos ou mais e de cerca de 42% entre as mulheres de 20 a 40 anos."
+    },
+    "ask": [
+     "Com que frequência você usa a biblioteca ou a sala de leitura do seu bairro? Por que usa ou por que não usa?",
+     "O que leva você a se exercitar e o que dificulta continuar?"
+    ]
+   },
+   "w4": {
+    "l": "Pilar 4 da política: capacidade de gerar renda e movimento (divulgação dos recursos locais, comércio, indústria e instalação de empresas, agricultura)",
+    "d": "O rascunho diz que a cidade vai divulgar seus atrativos dentro e fora do município, criar produtos com especialidades locais como o frango Nagoya Cochin e promover a animação da cidade nas quatro estações. Para as empresas, cita subsídio à digitalização, garantia de terrenos industriais e apoio a novos negócios e à contratação de pessoal. Na agricultura, cita a formação de novos agricultores, a mediação do arrendamento de terras agrícolas e o aluguel de hortas comunitárias.",
+    "n": {
+     "n1": "Na p. 33 do rascunho, consta a preocupação com a falta de terrenos industriais para receber empresas e a necessidade de estudar como garantir esses terrenos.",
+     "n2": "Na p. 35 do rascunho, consta que o número de agricultores caiu cerca de 34% nos 5 anos de 2015 a 2020."
+    },
+    "ask": [
+     "Se você fosse apresentar Komaki a um amigo de fora da cidade, o que ou onde recomendaria?",
+     "Há na cidade ou perto da sua casa algum trabalho ou empresa em que você gostaria de trabalhar? Que tipo de trabalho?"
+    ]
+   },
+   "w5town": {
+    "l": "Pilar 5 da política: desenvolvimento urbano e transporte, “13 Desenvolvimento urbano” (centro da cidade, região leste, terrenos de escolas desativadas etc.)",
+    "d": "O rascunho diz que serão feitas a reforma da praça em frente à Estação Komaki, projetos de reorganização fundiária e a preservação da paisagem. Afirmando que, na região leste, em todas as faixas etárias saem mais pessoas do que entram, diz que divulgará e apoiará atividades de desenvolvimento local para que os jovens queiram continuar morando ali. Diz também que o uso dos terrenos de escolas desativadas no distrito de Shinooka será estudado com base nas necessidades locais.",
+    "n": {
+     "n1": "Na p. 37 do rascunho, consta que na região leste saem mais pessoas do que entram em todas as faixas etárias, principalmente na faixa dos 20 anos e no início da faixa dos 30.",
+     "n2": "Na p. 38 do rascunho, consta que o uso dos terrenos deixados pela reorganização escolar do distrito de Shinooka será estudado com base nas necessidades locais."
+    },
+    "ask": [
+     "O que levou você, sua família ou conhecidos a morar na região leste ou a sair dela?",
+     "Como você gostaria que os prédios e os pátios das escolas fechadas fossem usados no dia a dia?"
+    ]
+   },
+   "w5bus": {
+    "l": "Pilar 5 da política: desenvolvimento urbano e transporte, “14 Transporte público” e “15 Estradas e rios”",
+    "d": "O rascunho diz que o ônibus circular da cidade, o Komakuru, será reorganizado mais ou menos a cada 5 anos e que os locais de espera serão melhorados, e que a cidade estudará o transporte público adequado à região, também com vistas à cooperação regional. Nas estradas, cita medidas contra congestionamentos, alargamento de ruas estreitas, espaços para bicicletas e reparos planejados de pontes; nos rios, obras para evitar alagamentos.",
+    "n": {
+     "n1": "Na p. 39 do rascunho, consta que o ônibus circular da cidade, o Komakuru, será reorganizado mais ou menos a cada 5 anos.",
+     "n2": "Na p. 39 do rascunho, consta a meta de aumentar a proporção de moradores que usam o Komakuru pelo menos uma vez por semana de 5,5% no ano fiscal de 2025 para 5,8% no ano fiscal de 2034."
+    },
+    "ask": [
+     "Com que frequência você usa ônibus ou trem para fazer compras, ir ao médico, trabalhar ou estudar? Se não usa, por quê?",
+     "Nos horários, pontos e destinos do Komakuru, o que é conveniente e o que é inconveniente?"
+    ]
+   },
+   "w6": {
+    "l": "Pilar 6 da política: vida e moradia (água e esgoto, parques e áreas verdes, moradia e fixação de moradores)",
+    "d": "Na moradia, o rascunho cita subsídio para reforço antissísmico, balcão de consulta sobre casas vazias, banco de casas e terrenos vazios e ajuda com parte do custo de aquisição de moradia para jovens casados ou com filhos. Na água e no esgoto, cita tarifas adequadas e renovação e reforço antissísmico das instalações; nos parques, tornar agradáveis os parques pouco usados e renovar as árvores das ruas.",
+    "n": {
+     "n1": "Na p. 46 do rascunho, consta a meta de reduzir de 329 para 100 pessoas, no ano fiscal de 2034, o número de pessoas de 20 a 40 anos que saem a mais do que entram (média de 3 anos).",
+     "n2": "Na p. 46 do rascunho, consta que a pesquisa do ano fiscal de 2024 encontrou 899 casas vazias na cidade, das quais 691 poderiam ser aproveitadas como casas usadas."
+    },
+    "ask": [
+     "O que decidiu você a escolher a casa e o bairro onde mora? Você quer continuar morando ali?",
+     "Há casas vazias perto de você? Como você gostaria que fossem usadas?"
+    ]
+   },
+   "w7": {
+    "l": "Pilar 7 da política: saúde e bem-estar social (promoção da saúde, apoio à vida, idosos e cuidados, pessoas com deficiência, saúde da região)",
+    "d": "O rascunho cita ações para facilitar exames como os de câncer, apoio à autonomia de pessoas em dificuldade e um sistema que acolhe vários problemas ao mesmo tempo, sem distinção de idade ou assunto. Nos cuidados, cita a garantia de profissionais e o apoio a pessoas com demência e suas famílias; para pessoas com deficiência, consulta e apoio ao desenvolvimento e ao trabalho; na saúde, a gestão sólida do hospital municipal e a manutenção do atendimento de emergência.",
+    "n": {
+     "n1": "Na p. 52 do rascunho, consta que, diante da falta de profissionais de cuidado e da queda da população em idade de trabalhar, é preciso apoiar a contratação, a formação e a permanência desses profissionais.",
+     "n2": "Na p. 56 do rascunho, consta a meta de chegar a 7.500 ambulâncias recebidas pelo hospital municipal no ano fiscal de 2034, ante 7.458 no ano fiscal de 2025."
+    },
+    "ask": [
+     "Ao cuidar de um familiar ou ir ao médico, o que ajudou e o que foi difícil?",
+     "Quando você passou mal à noite ou num feriado, onde foi atendido?"
+    ]
+   },
+   "w8": {
+    "l": "Pilar 8 da política: segurança e tranquilidade (prevenção de desastres, segurança no trânsito e prevenção de crimes, bombeiros e emergências)",
+    "d": "O rascunho cita o incentivo à preparação para desastres, o apoio a treinamentos locais e a melhoria do ambiente nos abrigos. Diz também que promoverá aulas de segurança no trânsito e o uso de capacete por ciclistas, a instalação de câmeras de segurança principalmente em áreas residenciais e alertas contra golpes por telefone e outros. Nos bombeiros, cita o incentivo à instalação e troca de alarmes de incêndio residenciais e a melhoria das condições dos bombeiros voluntários.",
+    "n": {
+     "n1": "Na p. 58 do rascunho, consta a meta de aumentar de 63,4% para 75,0%, no ano fiscal de 2034, a proporção de moradores que têm água, comida e outros itens para desastres.",
+     "n2": "Na p. 59 do rascunho, consta que, em 2025, os acidentes com vítimas foram 317 entre carros e 196 entre bicicletas e carros, e que o número vem tendendo a subir desde 2021."
+    },
+    "ask": [
+     "Você tem água e comida guardadas em casa? Sua família já conversou sobre o local e o caminho para se abrigar?",
+     "No caminho da escola ou das compras, há algum lugar onde você levou um susto com carro ou bicicleta?"
+    ]
+   },
+   "w9": {
+    "l": "Pilar 9 da política: meio ambiente e convivência (convivência multicultural e igualdade de gênero, redução do lixo e energia, natureza e ambiente de vida)",
+    "d": "O rascunho diz que a cidade ampliará informações e atendimento em vários idiomas para moradores estrangeiros, oportunidades de aprender japonês e o intercâmbio com moradores japoneses, e que aumentará a presença de mulheres em conselhos consultivos e órgãos semelhantes. Cita também a separação rigorosa do lixo e a redução do lixo orgânico, o incentivo à energia solar e outros equipamentos, o combate a espécies exóticas invasoras, a prevenção do descarte ilegal e o apoio à castração de gatos sem dono.",
+    "n": {
+     "n1": "Na p. 64 do rascunho, consta a meta de aumentar de 78,9% para 83,6%, no ano fiscal de 2034, a proporção de pessoas que sentem necessária a convivência com moradores estrangeiros.",
+     "n2": "Na p. 65 do rascunho, consta a meta de reduzir a quantidade de lixo doméstico por pessoa por dia de 401 g no ano fiscal de 2025 para 380 g no ano fiscal de 2034."
+    },
+    "ask": [
+     "Na vizinhança, na escola ou no trabalho, você conversa ou faz atividades com pessoas de outras nacionalidades?",
+     "Na separação do lixo, o que dá trabalho e que truques funcionam bem para você?"
+    ]
+   }
+  },
+  "vi": {
+   "w0": {
+    "l": "Chương 1 Cách nghĩ của kế hoạch (hiện trạng thành phố, khái niệm thành phố, theo dõi tiến độ) và phần tài liệu",
+    "d": "Kế hoạch kéo dài 8 năm, từ năm tài chính 2027 đến năm tài chính 2034. Sau khi tóm tắt tình hình dân số và tài chính của thành phố, dự thảo diễn đạt hình ảnh lý tưởng sau 8 năm là “Komaki, mãi là ‘thành phố của tôi’” và nêu 4 quan điểm chung cho mọi chính sách. Dự thảo cho biết sẽ kiểm tra tiến độ của các chỉ tiêu, phân tích nguyên nhân của chênh lệch so với mục tiêu rồi xem xét lại.",
+    "n": {
+     "n1": "Ở tr. 5 của dự thảo có nêu dân số thành phố bắt đầu giảm sau khi đạt 153.728 người vào năm 2015 và còn 147.598 người vào năm 2026.",
+     "n2": "Ở tr. 6 của dự thảo có nêu trong khi các khu vực khác nhìn chung giữ được dân số, khu vực Shinooka đang giảm dân số, ít trẻ em và già hóa."
+    },
+    "ask": [
+     "Trong 10 năm qua, bạn thấy người dân, cửa hàng và số trẻ em ở khu vực bạn sống đã thay đổi như thế nào?",
+     "Để cảm thấy Komaki là “thành phố của tôi” sau 8 năm nữa, điều gì là không thể thiếu đối với bạn?"
+    ]
+   },
+   "w1": {
+    "l": "Trụ cột chính sách 1 Quản trị thành phố Komaki (tài chính, dịch vụ hành chính, hợp tác)",
+    "d": "Về tài chính, dự thảo cho rằng chi phí liên quan đến an sinh xã hội và nhân sự tăng khiến ngân sách kém linh hoạt, và nêu việc xem xét định kỳ phí sử dụng và trợ cấp, cũng như điều chỉnh các cơ sở công cộng cho phù hợp, kể cả chuyển đổi mục đích hoặc sáp nhập, đóng cửa. Dự thảo cũng nói về thủ tục trực tuyến, số hóa dần các ấn phẩm giấy như bản tin Koho Komaki, và hỗ trợ hoạt động của hội đồng khu vực và khu phố (hội tự quản).",
+    "n": {
+     "n1": "Ở tr. 15 của dự thảo có nêu chi phí liên quan đến an sinh xã hội và nhân sự tăng làm tỷ lệ chi cố định tăng, khiến ngân sách của thành phố kém linh hoạt.",
+     "n2": "Ở tr. 16 của dự thảo có nêu thành phố sẽ điều chỉnh vị trí và tổng quy mô các cơ sở công cộng, kể cả chuyển đổi mục đích hoặc sáp nhập, đóng cửa, dựa trên dự báo dân số và tình hình sử dụng."
+    },
+    "ask": [
+     "Với ngân sách hạn hẹp của thành phố, bạn muốn ưu tiên điều gì và nghĩ có thể giảm điều gì?",
+     "Trong các cơ sở của thành phố, nơi nào bạn hay dùng và nơi nào hầu như không dùng?"
+    ]
+   },
+   "w2": {
+    "l": "Trụ cột chính sách 2 Trẻ em hôm nay và mai sau (hỗ trợ trẻ em, thanh thiếu niên, nuôi dạy con; giáo dục mầm non và giữ trẻ)",
+    "d": "Dự thảo nêu việc tạo nơi cho trẻ ở sau giờ học, giúp học sinh trung học cơ sở và trung học phổ thông dễ dùng nhà thiếu nhi, hỗ trợ chi phí y tế cho trẻ, và cho biết việc vận hành câu lạc bộ thiếu nhi sẽ giao cho doanh nghiệp tư nhân có chuyên môn cao. Về giữ trẻ, dự thảo nói sẽ tiếp tục miễn phí cho trẻ 0–2 tuổi, tăng số chỗ nhận trẻ nhỏ, và nghiên cứu, thúc đẩy xây dựng một cơ sở chăm sóc trẻ ốm ở khu vực phía đông.",
+    "n": {
+     "n1": "Ở tr. 21 của dự thảo có nêu dự kiến nhu cầu dùng câu lạc bộ thiếu nhi vẫn cao vì số gia đình cả hai vợ chồng đi làm tăng, và việc vận hành sẽ giao cho doanh nghiệp tư nhân.",
+     "n2": "Ở tr. 23 của dự thảo có nêu khu vực phía đông chưa có cơ sở chăm sóc trẻ ốm và thành phố sẽ nghiên cứu, thúc đẩy xây dựng một cơ sở ở đó."
+    },
+    "ask": [
+     "Con bạn hiện ở đâu sau giờ học và trong kỳ nghỉ hè? Vì sao bạn chọn nơi đó?",
+     "Khi con bị sốt, bạn sắp xếp việc gửi con và công việc như thế nào?"
+    ]
+   },
+   "w3edu": {
+    "l": "Trụ cột chính sách 3 Giáo dục và văn hóa “6 Giáo dục nhà trường và môi trường giáo dục” (tái cơ cấu trường học, trẻ không đến trường, bữa ăn học đường, đường đến trường, v.v.)",
+    "d": "Dự thảo cho rằng cần cải thiện môi trường giáo dục một cách có kế hoạch ở 3 khu vực Habashita, Shinooka và Kitazato, và sẽ lập kế hoạch tái cơ cấu trường học theo từng khu vực nơi số học sinh giảm và trường xuống cấp rõ rệt. Dự thảo cũng nêu hỗ trợ trẻ không đến trường, trẻ cần hỗ trợ đặc biệt hoặc cần học tiếng Nhật, chuyển hoạt động câu lạc bộ trường học ra cộng đồng, tiếp tục miễn phí tiền ăn học đường và các biện pháp an toàn trên đường đến trường.",
+    "n": {
+     "n1": "Ở tr. 26 của dự thảo có nêu kế hoạch lập một trung tâm hỗ trợ giáo dục tổng hợp tận dụng các tòa nhà trường học không còn dùng sau khi tái cơ cấu trường học khu vực Shinooka.",
+     "n2": "Ở tr. 25 của dự thảo có nêu năm nào cũng xảy ra tai nạn giao thông trên đường đi và về từ trường, và cần có biện pháp cho việc đi học xa và say nắng khi đi học."
+    },
+    "ask": [
+     "Khi số trẻ em giảm, điều gì quan trọng với bạn về quy mô và vị trí của trường học?",
+     "Về đường đi và cách con bạn đến trường, điều gì khiến bạn yên tâm và điều gì khiến bạn lo?"
+    ]
+   },
+   "w3cul": {
+    "l": "Trụ cột chính sách 3 Giáo dục và văn hóa “7 Núi Komaki, lịch sử và di sản văn hóa”, “8 Văn hóa và nghệ thuật”, “9 Thể thao”",
+    "d": "Dự thảo nói sẽ tu bổ di tích núi Komaki và làm phong phú phần trưng bày, đồng thời khảo sát và bảo vệ di sản văn hóa và cổ văn thư trong thành phố. Về học tập suốt đời, dự thảo nêu các khóa học và cơ hội trình bày; về thư viện, nêu việc làm đầy đủ thêm kho sách, số hóa tư liệu địa phương và chuyển sách đến nhà trẻ, trường học. Về thể thao, dự thảo nói sẽ tạo cơ hội để người trong độ tuổi lao động và gia đình có con nhỏ dễ tham gia, và duy trì các cơ sở.",
+    "n": {
+     "n1": "Ở tr. 29 của dự thảo có nêu lượt mượn sách của thư viện tăng mạnh khi Thư viện Trung tâm khai trương năm 2021 và những năm gần đây vẫn ở mức cao nhưng giảm dần.",
+     "n2": "Ở tr. 31 của dự thảo có nêu tỷ lệ người vận động vừa phải ít nhất 1 lần mỗi tuần là khoảng 71% ở người từ 60 tuổi trở lên và khoảng 42% ở phụ nữ từ 20 đến 40 tuổi."
+    },
+    "ask": [
+     "Bạn dùng thư viện hoặc phòng đọc của khu phố thường xuyên đến mức nào? Vì sao bạn dùng hoặc không dùng?",
+     "Điều gì khiến bạn vận động và điều gì khiến bạn khó duy trì?"
+    ]
+   },
+   "w4": {
+    "l": "Trụ cột chính sách 4 Sức làm ra thu nhập và sự sôi động (quảng bá nguồn lực địa phương, thương mại và công nghiệp và thu hút doanh nghiệp, nông nghiệp)",
+    "d": "Dự thảo nói sẽ quảng bá sức hấp dẫn của thành phố trong và ngoài thành phố, làm sản phẩm từ đặc sản như gà Nagoya Cochin và tạo sự sôi động quanh năm. Với doanh nghiệp, dự thảo nêu trợ cấp số hóa, bảo đảm đất công nghiệp, hỗ trợ khởi nghiệp và tuyển dụng nhân sự. Về nông nghiệp, dự thảo nêu đào tạo người kế nghiệp, điều phối việc cho thuê đất nông nghiệp và cho thuê vườn rau cộng đồng.",
+    "n": {
+     "n1": "Ở tr. 33 của dự thảo có nêu lo ngại thiếu đất công nghiệp để đón doanh nghiệp và cần nghiên cứu cách bảo đảm đất.",
+     "n2": "Ở tr. 35 của dự thảo có nêu số hộ nông dân giảm khoảng 34% trong 5 năm từ 2015 đến 2020."
+    },
+    "ask": [
+     "Nếu giới thiệu Komaki với một người bạn ở thành phố khác, bạn sẽ gợi ý đi đâu hoặc làm gì?",
+     "Trong thành phố hoặc gần nhà, có công việc hay công ty nào bạn muốn làm không? Đó là công việc gì?"
+    ]
+   },
+   "w5town": {
+    "l": "Trụ cột chính sách 5 Phát triển đô thị và giao thông “13 Phát triển khu đô thị” (khu trung tâm, khu vực phía đông, đất trường cũ, v.v.)",
+    "d": "Dự thảo nói sẽ cải tạo quảng trường trước ga Komaki, thực hiện các dự án chỉnh lý đất và bảo tồn cảnh quan. Cho rằng ở khu vực phía đông, ở mọi lứa tuổi người chuyển đi nhiều hơn người chuyển đến, dự thảo nói sẽ quảng bá và hỗ trợ các hoạt động xây dựng khu phố để người trẻ muốn tiếp tục sống ở đó. Đất của các trường cũ ở khu vực Shinooka sẽ được nghiên cứu cách dùng dựa trên nhu cầu của địa phương.",
+    "n": {
+     "n1": "Ở tr. 37 của dự thảo có nêu ở khu vực phía đông, ở mọi lứa tuổi người chuyển đi nhiều hơn người chuyển đến, nổi bật ở độ tuổi 20 và đầu độ tuổi 30.",
+     "n2": "Ở tr. 38 của dự thảo có nêu cách dùng đất trường cũ sau khi tái cơ cấu trường học khu vực Shinooka sẽ được nghiên cứu dựa trên nhu cầu của địa phương."
+    },
+    "ask": [
+     "Điều gì khiến bạn, gia đình hoặc người quen bắt đầu sống ở khu vực phía đông, hoặc rời khỏi đó?",
+     "Bạn muốn tòa nhà và sân của các trường đã đóng cửa được dùng như thế nào trong đời sống hằng ngày?"
+    ]
+   },
+   "w5bus": {
+    "l": "Trụ cột chính sách 5 Phát triển đô thị và giao thông “14 Giao thông công cộng” và “15 Đường bộ và sông ngòi”",
+    "d": "Dự thảo nói xe buýt tuần hoàn của thành phố, Komakuru, sẽ được sắp xếp lại khoảng 5 năm một lần và cải thiện nơi chờ xe, đồng thời thành phố sẽ nghiên cứu giao thông công cộng phù hợp với khu vực, có tính đến hợp tác liên vùng. Về đường bộ, dự thảo nêu chống ùn tắc, mở rộng đường hẹp, tạo chỗ cho xe đạp và sửa chữa cầu có kế hoạch; về sông ngòi, nêu công trình chống ngập.",
+    "n": {
+     "n1": "Ở tr. 39 của dự thảo có nêu xe buýt tuần hoàn của thành phố, Komakuru, sẽ được sắp xếp lại khoảng 5 năm một lần.",
+     "n2": "Ở tr. 39 của dự thảo có nêu mục tiêu nâng tỷ lệ cư dân đi Komakuru ít nhất 1 lần mỗi tuần từ 5,5% năm tài chính 2025 lên 5,8% năm tài chính 2034."
+    },
+    "ask": [
+     "Bạn dùng xe buýt hoặc tàu điện để mua sắm, đi khám bệnh, đi làm, đi học thường xuyên đến mức nào? Nếu không dùng thì vì sao?",
+     "Về giờ chạy, điểm đón và điểm đến của Komakuru, điều gì thuận tiện và điều gì bất tiện?"
+    ]
+   },
+   "w6": {
+    "l": "Trụ cột chính sách 6 Đời sống và nhà ở (cấp thoát nước, công viên và không gian xanh, nhà ở và định cư)",
+    "d": "Về nhà ở, dự thảo nêu trợ cấp gia cố chống động đất, quầy tư vấn về nhà bỏ trống, ngân hàng nhà và đất trống, và hỗ trợ một phần chi phí mua nhà cho người trẻ đang kết hôn hoặc nuôi con. Về cấp thoát nước, nêu việc đặt mức phí hợp lý và cập nhật, gia cố chống động đất cho cơ sở; về công viên, nêu việc biến những công viên ít người dùng thành nơi muốn ở lại và thay mới cây ven đường.",
+    "n": {
+     "n1": "Ở tr. 46 của dự thảo có nêu mục tiêu giảm số người chuyển đi nhiều hơn chuyển đến ở độ tuổi 20 đến 40 (trung bình 3 năm) từ 329 xuống 100 người vào năm tài chính 2034.",
+     "n2": "Ở tr. 46 của dự thảo có nêu khảo sát năm tài chính 2024 tìm thấy 899 căn nhà bỏ trống trong thành phố, trong đó 691 căn có thể kỳ vọng được tận dụng làm nhà cũ."
+    },
+    "ask": [
+     "Điều gì khiến bạn chọn ngôi nhà và khu phố hiện nay? Bạn có muốn tiếp tục sống ở đó không?",
+     "Gần nhà bạn có nhà bỏ trống không? Bạn muốn chúng được dùng như thế nào?"
+    ]
+   },
+   "w7": {
+    "l": "Trụ cột chính sách 7 Sức khỏe và phúc lợi (nâng cao sức khỏe, hỗ trợ đời sống, người cao tuổi và chăm sóc, người khuyết tật, y tế địa phương)",
+    "d": "Dự thảo nêu việc giúp dễ đi khám sàng lọc ung thư và các loại khác, hỗ trợ người gặp khó khăn tự lập, và một cơ chế tiếp nhận nhiều khó khăn cùng lúc, không phân biệt tuổi hay nội dung. Về chăm sóc, nêu việc bảo đảm nhân lực và hỗ trợ người bị sa sút trí tuệ cùng gia đình; với người khuyết tật, nêu tư vấn, hỗ trợ phát triển và việc làm; về y tế, nêu việc quản lý lành mạnh bệnh viện thành phố và duy trì tiếp nhận cấp cứu.",
+    "n": {
+     "n1": "Ở tr. 52 của dự thảo có nêu trước tình trạng thiếu nhân lực chăm sóc và dân số trong độ tuổi lao động giảm, cần hỗ trợ việc tuyển, đào tạo và giữ chân nhân lực.",
+     "n2": "Ở tr. 56 của dự thảo có nêu mục tiêu đưa số xe cấp cứu bệnh viện thành phố tiếp nhận lên 7.500 xe vào năm tài chính 2034, so với 7.458 xe năm tài chính 2025."
+    },
+    "ask": [
+     "Khi chăm sóc người nhà hoặc đi khám bệnh, điều gì giúp ích và điều gì khó khăn?",
+     "Khi bạn bị ốm vào ban đêm hoặc ngày nghỉ, bạn đã đi khám ở đâu?"
+    ]
+   },
+   "w8": {
+    "l": "Trụ cột chính sách 8 An toàn và an tâm (phòng chống thiên tai, an toàn giao thông và phòng chống tội phạm, phòng cháy chữa cháy và cấp cứu)",
+    "d": "Dự thảo nêu việc kêu gọi chuẩn bị cho thiên tai, hỗ trợ các buổi diễn tập ở địa phương và cải thiện môi trường nơi lánh nạn. Dự thảo cũng nói sẽ thúc đẩy lớp học an toàn giao thông và việc đội mũ bảo hiểm khi đi xe đạp, thúc đẩy lắp camera an ninh chủ yếu ở khu dân cư và kêu gọi cảnh giác với lừa đảo qua điện thoại và các kiểu khác. Về phòng cháy chữa cháy, nêu thúc đẩy lắp và thay thiết bị báo cháy trong nhà và cải thiện chế độ cho đội viên đội chữa cháy tình nguyện.",
+    "n": {
+     "n1": "Ở tr. 58 của dự thảo có nêu mục tiêu nâng tỷ lệ cư dân có dự trữ nước, thực phẩm và đồ dùng khác cho thiên tai từ 63,4% lên 75,0% vào năm tài chính 2034.",
+     "n2": "Ở tr. 59 của dự thảo có nêu năm 2025 các vụ tai nạn có người bị thương gồm 317 vụ giữa ô tô với nhau và 196 vụ giữa xe đạp và ô tô, và số vụ có xu hướng tăng từ năm 2021."
+    },
+    "ask": [
+     "Nhà bạn có dự trữ nước và thực phẩm không? Gia đình bạn đã bàn về nơi và đường đi lánh nạn chưa?",
+     "Trên đường đi học hoặc đi mua sắm, có chỗ nào bạn từng giật mình vì ô tô hoặc xe đạp không?"
+    ]
+   },
+   "w9": {
+    "l": "Trụ cột chính sách 9 Môi trường và chung sống (chung sống đa văn hóa và bình đẳng giới, giảm rác và năng lượng, thiên nhiên và môi trường sống)",
+    "d": "Dự thảo nói sẽ làm phong phú thông tin và tư vấn bằng nhiều ngôn ngữ cho cư dân nước ngoài, cơ hội học tiếng Nhật và giao lưu với cư dân Nhật Bản, đồng thời tăng sự tham gia của phụ nữ vào các hội đồng tư vấn và tương tự. Dự thảo cũng nêu việc phân loại rác triệt để và giảm rác thực phẩm, thúc đẩy lắp điện mặt trời và thiết bị khác, diệt trừ loài ngoại lai đặc biệt nguy hại, ngăn đổ rác trái phép và hỗ trợ triệt sản mèo không có chủ.",
+    "n": {
+     "n1": "Ở tr. 64 của dự thảo có nêu mục tiêu nâng tỷ lệ người cảm thấy cần chung sống với cư dân nước ngoài từ 78,9% lên 83,6% vào năm tài chính 2034.",
+     "n2": "Ở tr. 65 của dự thảo có nêu mục tiêu giảm lượng rác sinh hoạt mỗi người mỗi ngày từ 401 g năm tài chính 2025 xuống 380 g năm tài chính 2034."
+    },
+    "ask": [
+     "Ở khu phố, trường học hay nơi làm việc, bạn có nói chuyện hoặc cùng hoạt động với người khác quốc tịch không?",
+     "Khi phân loại rác, điều gì khiến bạn thấy phiền và cách nào giúp bạn làm tốt?"
+    ]
+   }
+  },
+  "tl": {
+   "w0": {
+    "l": "Kabanata 1 Pananaw ng plano (kalagayan ng lungsod, konsepto ng bayan, pagsubaybay sa progreso) at mga kalakip na materyales",
+    "d": "Sumasaklaw ang plano ng 8 taon, mula taon ng pananalapi 2027 hanggang taon ng pananalapi 2034. Matapos ibuod ang kalagayan ng populasyon at pananalapi ng lungsod, inilalarawan ng draft ang mithiing larawan sa loob ng 8 taon bilang “Komaki, laging ‘aking bayan’” at inilalatag ang 4 na pananaw na pareho para sa lahat ng patakaran. Sinasabi nitong susuriin ang progreso ng mga indikasyon, at susuriin ang mga dahilan ng agwat sa mga target para muling repasuhin ang plano.",
+    "n": {
+     "n1": "Sa p. 5 ng draft, nakasaad na nagsimulang bumaba ang populasyon ng lungsod matapos umabot sa 153,728 noong 2015, at naging 147,598 noong 2026.",
+     "n2": "Sa p. 6 ng draft, nakasaad na habang halos napananatili ng ibang mga distrito ang kanilang populasyon, bumababa ang populasyon sa distrito ng Shinooka, at dumarami ang matatanda habang kakaunti ang mga bata."
+    },
+    "ask": [
+     "Sa nakalipas na 10 taon, paano sa tingin ninyo nagbago ang mga tao, tindahan at bilang ng mga bata sa inyong lugar?",
+     "Para maramdaman ninyong ang Komaki ay “aking bayan” sa loob ng 8 taon, ano ang hindi puwedeng mawala para sa inyo?"
+    ]
+   },
+   "w1": {
+    "l": "Haligi 1 ng patakaran: Pamamahala ng Lungsod ng Komaki (pananalapi, serbisyong pampubliko, pagtutulungan)",
+    "d": "Sa pananalapi, sinasabi ng draft na dumarami ang gastos sa social security at sahod kaya lumiliit ang kakayahang umigpaw ng badyet, at nakalista ang regular na pagsusuri sa mga bayarin at subsidyo at ang paghahanay ng mga pasilidad na pampubliko, kasama ang pagpapalit ng gamit o pagsasama at pagsasara. Tinatalakay rin ang mga proseso online, ang unti-unting pag-digitalize ng mga papel na materyales tulad ng Koho Komaki, at suporta sa mga gawain ng mga konseho ng distrito at mga asosasyon ng kapitbahayan.",
+    "n": {
+     "n1": "Sa p. 15 ng draft, nakasaad na dahil sa pagtaas ng gastos sa social security at sahod, tumataas ang bahagi ng nakapirming gastos at lumiliit ang kakayahang umigpaw ng badyet ng lungsod.",
+     "n2": "Sa p. 16 ng draft, nakasaad na aayusin ng lungsod ang lokasyon at kabuuang dami ng mga pasilidad na pampubliko, kasama ang pagpapalit ng gamit o pagsasama at pagsasara, batay sa mga projection ng populasyon at sa paggamit."
+    },
+    "ask": [
+     "Sa limitadong badyet ng lungsod, ano ang nais ninyong unahin at ano ang sa tingin ninyo ay puwedeng bawasan?",
+     "Sa mga pasilidad ng lungsod, alin ang madalas ninyong gamitin at alin ang halos hindi ninyo ginagamit?"
+    ]
+   },
+   "w2": {
+    "l": "Haligi 2 ng patakaran: Mga bata ngayon at sa hinaharap (suporta sa mga bata, kabataan at pagpapalaki ng anak; edukasyong pang-maagang edad at daycare)",
+    "d": "Inilista ng draft ang mga lugar na mapaglalagian pagkatapos ng klase, ang pagpapadali sa paggamit ng mga sentro ng mga bata para sa mga estudyante ng junior high at senior high, at tulong sa gastusing medikal ng mga bata, at sinasabing ipagkakatiwala ang pagpapatakbo ng mga children's club sa mga pribadong operator na may mataas na kadalubhasaan. Sa daycare, sinasabing ipagpapatuloy ang libreng daycare para sa edad 0–2, dadagdagan ang tatanggapin na maliliit na bata, at pag-aaralan at isusulong ang isang base para sa pag-aalaga ng may-sakit na bata sa silangang bahagi.",
+    "n": {
+     "n1": "Sa p. 21 ng draft, inaasahang mananatiling mataas ang paggamit ng mga children's club dahil sa dumaraming sambahayang kapwa nagtatrabaho ang mga magulang, at sinasabing ipagkakatiwala sa mga pribadong operator ang pagpapatakbo.",
+     "n2": "Sa p. 23 ng draft, nakasaad na walang pasilidad sa silangang bahagi na tumatanggap ng may-sakit na bata, at pag-aaralan at isusulong ang pagtatayo ng isang base roon."
+    },
+    "ask": [
+     "Saan ginugugol ng anak ninyo ang oras pagkatapos ng klase at tuwing bakasyon sa tag-init? Bakit ninyo pinili ang lugar na iyon?",
+     "Kapag may lagnat ang anak ninyo, paano ninyo inaayos ang pag-aalaga at ang trabaho?"
+    ]
+   },
+   "w3edu": {
+    "l": "Haligi 3 ng patakaran: Edukasyon at kultura, “6 Edukasyon sa paaralan at kapaligirang pang-edukasyon” (muling pagsasaayos ng mga paaralan, hindi pagpasok sa paaralan, pananghalian, daan papunta sa paaralan, atbp.)",
+    "d": "Sinasabi ng draft na kailangang ayusin nang may plano ang kapaligirang pang-edukasyon sa 3 distrito ng Habashita, Shinooka at Kitazato, at gagawa ng mga plano ng muling pagsasaayos ng paaralan kada distrito kung saan bumababa ang bilang ng mga estudyante at kapansin-pansin ang pagtanda ng mga gusali. Inilista rin ang suporta sa mga batang hindi pumapasok sa paaralan, nangangailangan ng espesyal na suporta o ng pagtuturo ng Japanese, ang paglipat ng mga club activity sa komunidad, ang pagpapatuloy ng libreng pananghalian, at mga hakbang para sa kaligtasan sa daan papunta sa paaralan.",
+    "n": {
+     "n1": "Sa p. 26 ng draft, nakasaad na plano ang magtayo ng isang komprehensibong sentro ng suporta sa edukasyon sa mga gusali ng paaralang hindi na gagamitin pagkatapos ng muling pagsasaayos ng mga paaralan sa distrito ng Shinooka.",
+     "n2": "Sa p. 25 ng draft, nakasaad na taon-taon ay may mga aksidente sa trapiko habang papasok at pauwi mula sa paaralan, at kailangan din ng mga hakbang laban sa malayong pagpasok at heatstroke."
+    },
+    "ask": [
+     "Habang bumababa ang bilang ng mga bata, ano ang mahalaga sa inyo tungkol sa laki at lokasyon ng mga paaralan?",
+     "Sa daan at paraan ng pagpasok ng anak ninyo sa paaralan, ano ang nagpapagaan ng loob ninyo at ano ang nag-aalala sa inyo?"
+    ]
+   },
+   "w3cul": {
+    "l": "Haligi 3 ng patakaran: Edukasyon at kultura, “7 Bundok Komaki, kasaysayan at mga ari-ariang pangkultura”, “8 Kultura at sining”, “9 Palakasan”",
+    "d": "Sinasabi ng draft na pagbubutihin ang makasaysayang lugar ng Bundok Komaki at ang mga eksibit nito, at susuriin at poprotektahan ang mga ari-ariang pangkultura at lumang dokumento sa lungsod. Sa panghabambuhay na pag-aaral, inilista ang mga kurso at pagkakataong magpakita ng natutuhan; sa mga aklatan, ang pagpapayaman ng koleksyon, pag-digitalize ng mga lokal na materyales at pagpapadala ng mga aklat sa mga nursery at paaralan. Sa palakasan, sinasabing gagawa ng mga pagkakataong madaling salihan ng mga nasa edad ng pagtatrabaho at mga pamilyang may anak, at pananatilihin ang mga pasilidad.",
+    "n": {
+     "n1": "Sa p. 29 ng draft, nakasaad na malaki ang itinaas ng mga paghiram sa aklatan nang magbukas ang Central Library noong 2021, at bagaman mataas pa rin ay unti-unting bumababa nitong mga nakaraang taon.",
+     "n2": "Sa p. 31 ng draft, nakasaad na ang bahagi ng mga taong nag-eehersisyo nang katamtaman kahit minsan sa isang linggo ay mga 71% sa mga 60 taong gulang pataas, at mga 42% sa mga babaeng 20 hanggang 40 taong gulang."
+    },
+    "ask": [
+     "Gaano kayo kadalas gumamit ng aklatan o ng reading room sa inyong lugar? Bakit ninyo ito ginagamit o hindi ginagamit?",
+     "Ano ang nag-uudyok sa inyong mag-ehersisyo, at ano ang nagpapahirap na ipagpatuloy ito?"
+    ]
+   },
+   "w4": {
+    "l": "Haligi 4 ng patakaran: Kakayahang kumita at sigla (pagpapakilala sa mga lokal na yaman, komersiyo at industriya at pagtatayo ng mga kumpanya, pagsasaka)",
+    "d": "Sinasabi ng draft na ipakikilala ang ganda ng lungsod sa loob at labas ng Komaki, gagawa ng mga produktong gumagamit ng mga espesyalidad tulad ng Nagoya Cochin na manok, at pasisiglahin ang bayan sa buong apat na panahon. Para sa mga negosyo, inilista ang subsidyo sa digitalization, pagtiyak ng lupang pang-industriya, at suporta sa pagsisimula ng negosyo at pagkuha ng tauhan. Sa pagsasaka, inilista ang pagsasanay ng mga magsasaka sa hinaharap, pag-aayos ng pagpapaupa ng lupang sakahan, at pagpapaupa ng mga community garden.",
+    "n": {
+     "n1": "Sa p. 33 ng draft, nakasaad ang pag-aalala sa kakulangan ng lupang pang-industriya para sa mga kumpanya at ang pangangailangang pag-aralan kung paano ito matitiyak.",
+     "n2": "Sa p. 35 ng draft, nakasaad na bumaba nang mga 34% ang bilang ng mga sambahayang magsasaka sa loob ng 5 taon mula 2015 hanggang 2020."
+    },
+    "ask": [
+     "Kung ipakikilala ninyo ang Komaki sa kaibigan mula sa ibang lungsod, ano o saan ang irerekomenda ninyo?",
+     "May trabaho o kumpanya ba sa lungsod o malapit sa bahay ninyo na gusto ninyong pasukan? Anong uri ng trabaho ito?"
+    ]
+   },
+   "w5town": {
+    "l": "Haligi 5 ng patakaran: Pagpapaunlad ng lungsod at transportasyon, “13 Pagpapaunlad ng mga lugar sa bayan” (sentro ng bayan, silangang bahagi, lupa ng mga dating paaralan, atbp.)",
+    "d": "Sinasabi ng draft na muling aayusin ang plaza sa harap ng Komaki Station at iba pa, magsasagawa ng mga proyekto sa pag-aayos ng lupa, at pangangalagaan ang tanawin. Sa pagsasabing sa lahat ng edad sa silangang bahagi ay mas marami ang lumilipat palabas kaysa papasok, sinasabing ipakikilala at susuportahan ang mga gawain sa pagpapaunlad ng komunidad para gustuhin ng mga kabataang manatili roon. Pag-aaralan ang paggamit sa lupa ng mga dating paaralan sa distrito ng Shinooka batay sa pangangailangan ng lugar.",
+    "n": {
+     "n1": "Sa p. 37 ng draft, nakasaad na sa lahat ng edad sa silangang bahagi ay mas marami ang lumilipat palabas kaysa papasok, lalo na sa edad 20 at unang bahagi ng edad 30.",
+     "n2": "Sa p. 38 ng draft, nakasaad na pag-aaralan ang paggamit sa lupang maiiwan ng muling pagsasaayos ng mga paaralan sa distrito ng Shinooka batay sa pangangailangan ng lugar."
+    },
+    "ask": [
+     "Ano ang nagtulak sa inyo, sa pamilya ninyo o sa mga kakilala ninyo na tumira sa silangang bahagi, o umalis dito?",
+     "Paano ninyo gustong magamit sa pang-araw-araw na buhay ang mga gusali at palaruan ng mga paaralang nagsara?"
+    ]
+   },
+   "w5bus": {
+    "l": "Haligi 5 ng patakaran: Pagpapaunlad ng lungsod at transportasyon, “14 Pampublikong transportasyon” at “15 Mga kalsada at ilog”",
+    "d": "Sinasabi ng draft na ang community bus ng lungsod na Komakuru ay muling aayusin nang halos kada 5 taon at pagbubutihin ang mga lugar na hintayan, at pag-aaralan ng lungsod ang pampublikong transportasyong angkop sa lugar, kasama ang pakikipagtulungan sa mas malawak na rehiyon. Sa mga kalsada, inilista ang pagpapaluwag ng trapiko, pagpapalapad ng makikitid na daan, lugar para sa mga bisikleta at planadong pagkukumpuni ng mga tulay; sa mga ilog, mga gawaing pumipigil sa baha.",
+    "n": {
+     "n1": "Sa p. 39 ng draft, nakasaad na ang community bus ng lungsod na Komakuru ay muling aayusin nang halos kada 5 taon.",
+     "n2": "Sa p. 39 ng draft, may target na itaas ang bahagi ng mga residenteng sumasakay sa Komakuru kahit minsan sa isang linggo mula 5.5% noong taon ng pananalapi 2025 tungong 5.8% sa taon ng pananalapi 2034."
+    },
+    "ask": [
+     "Gaano kayo kadalas sumakay ng bus o tren para mamili, magpatingin sa doktor, magtrabaho o mag-aral? Kung hindi, bakit?",
+     "Sa oras, hintayan at destinasyon ng Komakuru, ano ang maginhawa at ano ang hindi?"
+    ]
+   },
+   "w6": {
+    "l": "Haligi 6 ng patakaran: Pamumuhay at tirahan (tubig at imburnal, mga parke at luntiang lugar, pabahay at paninirahan)",
+    "d": "Sa pabahay, inilista ng draft ang subsidyo sa pagpapatibay laban sa lindol, tanggapan ng konsultasyon para sa mga bakanteng bahay, bangko ng mga bakanteng bahay at lote, at tulong sa bahagi ng gastos sa pagkuha ng bahay ng mga kabataang nag-aasawa o nagpapalaki ng anak. Sa tubig at imburnal, inilista ang pagtatakda ng angkop na singil at pagpapalit at pagpapatibay laban sa lindol ng mga pasilidad; sa mga parke, ang paggawa sa mga kaunti ang gumagamit na lugar na gustong tambayan at ang pagpapalit ng mga puno sa tabing-kalsada.",
+    "n": {
+     "n1": "Sa p. 46 ng draft, may target na bawasan mula 329 tungong 100 sa taon ng pananalapi 2034 ang bilang kung saan mas marami ang lumilipat palabas kaysa papasok sa edad 20 hanggang 40 (average ng 3 taon).",
+     "n2": "Sa p. 46 ng draft, nakasaad na ang survey sa taon ng pananalapi 2024 ay nakakita ng 899 na bakanteng bahay sa lungsod, at 691 sa mga ito ang inaasahang magagamit bilang gamit na bahay."
+    },
+    "ask": [
+     "Ano ang nagpasya sa inyong piliin ang kasalukuyan ninyong bahay at bayan? Gusto pa ba ninyong manatili roon?",
+     "May mga bakanteng bahay ba malapit sa inyo? Paano ninyo gustong magamit ang mga ito?"
+    ]
+   },
+   "w7": {
+    "l": "Haligi 7 ng patakaran: Kalusugan at kapakanan (pagpapalusog, suporta sa pamumuhay, matatanda at pag-aalaga, mga taong may kapansanan, lokal na medisina)",
+    "d": "Inilista ng draft ang pagpapadali sa mga pagsusuri tulad ng cancer screening, suporta sa pagsasarili ng mga nahihirapan, at isang sistemang tumatanggap ng maraming problema nang sabay anuman ang edad o uri. Sa pag-aalaga, inilista ang pagtiyak ng mga manggagawa at suporta sa mga taong may dementia at kanilang pamilya; para sa mga may kapansanan, konsultasyon at suporta sa pag-unlad at trabaho; sa medisina, ang maayos na pamamahala sa ospital ng lungsod at pagpapanatili ng pagtanggap sa mga emergency.",
+    "n": {
+     "n1": "Sa p. 52 ng draft, nakasaad na dahil sa kakulangan ng mga manggagawa sa pag-aalaga at pagbaba ng populasyon sa edad ng pagtatrabaho, kailangan ang suporta sa pagkuha, pagsasanay at pagpapanatili ng mga manggagawa.",
+     "n2": "Sa p. 56 ng draft, may target na umabot sa 7,500 ang ambulansyang tinanggap ng ospital ng lungsod sa taon ng pananalapi 2034, mula sa 7,458 noong taon ng pananalapi 2025."
+    },
+    "ask": [
+     "Sa pag-aalaga ng kapamilya o pagpapatingin sa doktor, ano ang nakatulong at ano ang mahirap?",
+     "Nang magkasakit kayo sa gabi o sa araw ng pahinga, saan kayo nagpagamot?"
+    ]
+   },
+   "w8": {
+    "l": "Haligi 8 ng patakaran: Kaligtasan at katiwasayan (paghahanda sa sakuna, kaligtasan sa trapiko at pag-iwas sa krimen, bumbero at emergency)",
+    "d": "Inilista ng draft ang panawagang maghanda para sa sakuna, suporta sa mga lokal na drill at pagpapabuti ng kapaligiran sa mga evacuation center. Sinasabi rin nitong isusulong ang mga klase sa kaligtasan sa trapiko at ang paggamit ng helmet ng mga nagbibisikleta, ang paglalagay ng mga security camera lalo na sa mga residential na lugar, at ang pagbibigay-babala laban sa mga scam sa telepono at iba pa. Sa bumbero, inilista ang pagsusulong ng paglalagay at pagpapalit ng fire alarm sa bahay at pagpapabuti ng trato sa mga boluntaryong bumbero.",
+    "n": {
+     "n1": "Sa p. 58 ng draft, may target na itaas mula 63.4% tungong 75.0% sa taon ng pananalapi 2034 ang bahagi ng mga residenteng may nakahandang tubig, pagkain at iba pa para sa sakuna.",
+     "n2": "Sa p. 59 ng draft, nakasaad na noong 2025, ang mga aksidenteng may nasaktan ay 317 sa pagitan ng mga kotse at 196 sa pagitan ng bisikleta at kotse, at tumataas ang bilang mula 2021."
+    },
+    "ask": [
+     "May nakahanda ba kayong tubig at pagkain sa bahay? Napag-usapan na ba ng pamilya ninyo kung saan at paano lilikas?",
+     "Sa daan papuntang paaralan o pamimili, may lugar ba kung saan kayo kinabahan dahil sa kotse o bisikleta?"
+    ]
+   },
+   "w9": {
+    "l": "Haligi 9 ng patakaran: Kapaligiran at pagsasama (multikultural na pagsasama at pagkakapantay ng kasarian, pagbabawas ng basura at enerhiya, kalikasan at kapaligiran ng pamumuhay)",
+    "d": "Sinasabi ng draft na dadagdagan ang impormasyon at payo sa maraming wika para sa mga dayuhang residente, ang mga pagkakataong matuto ng Japanese at makipagpalitan sa mga residenteng Hapon, at dadagdagan ang mga babae sa mga konseho at katulad na lupon. Inilista rin ang masinop na paghihiwalay ng basura at pagbabawas ng basura sa pagkain, pagsusulong ng solar power at iba pang kagamitan, pagtanggal ng mga mapanganib na dayuhang species, pag-iwas sa ilegal na pagtatapon, at suporta sa pagpapakapon ng mga pusang walang may-ari.",
+    "n": {
+     "n1": "Sa p. 64 ng draft, may target na itaas mula 78.9% tungong 83.6% sa taon ng pananalapi 2034 ang bahagi ng mga taong nakadaramang kailangan ang pagsasama sa mga dayuhang residente.",
+     "n2": "Sa p. 65 ng draft, may target na bawasan ang dami ng basura ng sambahayan bawat tao bawat araw mula 401 g noong taon ng pananalapi 2025 tungong 380 g sa taon ng pananalapi 2034."
+    },
+    "ask": [
+     "Sa inyong kapitbahayan, paaralan o trabaho, nakikipag-usap o nakikilahok ba kayo sa mga gawain kasama ang mga taong may ibang nasyonalidad?",
+     "Sa paghihiwalay ng basura, ano ang nakakabigat at anong paraan ang epektibo sa inyo?"
+    ]
+   }
+  },
+  "es": {
+   "w0": {
+    "l": "Cap. 1 Ideas del plan (situación actual de la ciudad, concepto de ciudad, seguimiento) y anexos",
+    "d": "El plan abarca 8 años, del año fiscal 2027 al 2034. Tras resumir la situación de la población y las finanzas de la ciudad, el borrador expresa la imagen ideal para dentro de 8 años como “Komaki, siempre ‘mi ciudad’” y presenta 4 puntos de vista comunes a todas las medidas. Dice que se comprobará el avance de los indicadores y que se analizarán las causas de las diferencias con las metas para revisar el plan.",
+    "n": {
+     "n1": "En la p. 5 del borrador se indica que la población de la ciudad pasó a disminuir tras llegar a 153.728 personas en 2015, y que en 2026 fue de 147.598.",
+     "n2": "En la p. 6 del borrador se indica que, mientras los demás distritos en general mantienen su población, en el distrito de Shinooka avanzan la pérdida de habitantes, la baja de niños y el envejecimiento."
+    },
+    "ask": [
+     "En los últimos 10 años, ¿cómo cree que han cambiado las personas, los comercios y la cantidad de niños de su zona?",
+     "Para sentir que Komaki es “mi ciudad” dentro de 8 años, ¿qué es indispensable para usted?"
+    ]
+   },
+   "w1": {
+    "l": "Pilar 1 de la política: gestión de la ciudad de Komaki (finanzas, servicios públicos, colaboración)",
+    "d": "En las finanzas, el borrador dice que el aumento de los gastos de seguridad social y de personal deja el presupuesto con menos margen, y menciona la revisión periódica de tarifas y subsidios y la adecuación de las instalaciones públicas, incluso con cambio de uso o fusión y cierre. También trata los trámites en línea, la digitalización gradual de medios impresos como el boletín Koho Komaki y el apoyo a las actividades de los consejos de zona y las juntas vecinales.",
+    "n": {
+     "n1": "En la p. 15 del borrador se indica que el aumento de los gastos de seguridad social y de personal eleva la proporción de gastos fijos y deja el presupuesto de la ciudad con menos margen.",
+     "n2": "En la p. 16 del borrador se indica que la ciudad adecuará la ubicación y el total de las instalaciones públicas, incluso con cambio de uso o fusión y cierre, según las proyecciones de población y el uso."
+    },
+    "ask": [
+     "Con un presupuesto municipal limitado, ¿qué le gustaría que fuera prioridad y qué cree que podría reducirse?",
+     "De las instalaciones de la ciudad, ¿cuáles usa mucho y cuáles casi no usa?"
+    ]
+   },
+   "w2": {
+    "l": "Pilar 2 de la política: los niños hoy y en el futuro (apoyo a niños, jóvenes y crianza; educación inicial y guarderías)",
+    "d": "El borrador menciona espacios para pasar el tiempo después de la escuela, facilitar el uso de los centros infantiles a estudiantes de secundaria y bachillerato y la ayuda para los gastos médicos de los niños, y dice que la gestión de los clubes infantiles se encargará a empresas privadas muy especializadas. En guarderías, dice que se mantendrá la gratuidad para niños de 0 a 2 años, que aumentarán los cupos para los más pequeños y que se estudiará e impulsará una base de cuidado de niños enfermos en la zona este.",
+    "n": {
+     "n1": "En la p. 21 del borrador se prevé que el uso de los clubes infantiles siga siendo alto por el aumento de hogares con ambos padres que trabajan, y se indica que su gestión se encargará a empresas privadas.",
+     "n2": "En la p. 23 del borrador se indica que la zona este no tiene instalaciones para cuidar a niños enfermos y que se estudiará e impulsará crear una base allí."
+    },
+    "ask": [
+     "¿Dónde pasa su hijo el tiempo después de la escuela y en las vacaciones de verano? ¿Por qué eligió ese lugar?",
+     "Cuando su hijo tiene fiebre, ¿cómo se organiza con su cuidado y con el trabajo?"
+    ]
+   },
+   "w3edu": {
+    "l": "Pilar 3 de la política: educación y cultura, “6 Educación escolar y entorno educativo” (reorganización escolar, ausentismo, almuerzo escolar, camino a la escuela, etc.)",
+    "d": "El borrador dice que hay que mejorar el entorno educativo de forma planificada en los 3 distritos de Habashita, Shinooka y Kitazato, y que se harán planes de reorganización escolar por distrito donde baja el número de alumnos y el envejecimiento de las escuelas es marcado. También menciona apoyo a niños que no van a la escuela, que necesitan apoyo especial o clases de japonés, el traspaso de los clubes escolares a la comunidad, la continuidad del almuerzo escolar gratuito y medidas de seguridad en el camino a la escuela.",
+    "n": {
+     "n1": "En la p. 26 del borrador se indica que se planea crear un centro integral de apoyo educativo aprovechando edificios escolares que dejarán de usarse tras la reorganización escolar del distrito de Shinooka.",
+     "n2": "En la p. 25 del borrador se indica que cada año hay accidentes de tránsito al ir y volver de la escuela, y que también hacen falta medidas contra las largas distancias y la insolación en el trayecto."
+    },
+    "ask": [
+     "Con menos niños, ¿qué es importante para usted sobre el tamaño y la ubicación de las escuelas?",
+     "Del camino y la forma en que su hijo va a la escuela, ¿qué le da tranquilidad y qué le preocupa?"
+    ]
+   },
+   "w3cul": {
+    "l": "Pilar 3 de la política: educación y cultura, “7 Monte Komaki, historia y bienes culturales”, “8 Cultura y arte” y “9 Deporte”",
+    "d": "El borrador dice que se mejorará el sitio histórico del Monte Komaki y sus exposiciones, y que se investigarán y protegerán los bienes culturales y documentos antiguos de la ciudad. Menciona cursos y oportunidades de presentación en el aprendizaje a lo largo de la vida y, en las bibliotecas, más acervo, digitalización de materiales locales y envío de libros a guarderías y escuelas. En deporte, dice que creará oportunidades para que adultos en edad de trabajar y familias con hijos participen con facilidad y que mantendrá las instalaciones.",
+    "n": {
+     "n1": "En la p. 29 del borrador se indica que los préstamos de las bibliotecas aumentaron mucho con la apertura de la Biblioteca Central en 2021 y que, aunque siguen altos, han bajado poco a poco en los últimos años.",
+     "n2": "En la p. 31 del borrador se indica que la proporción de personas que hacen ejercicio moderado al menos una vez por semana es de cerca de 71% entre quienes tienen 60 años o más y de cerca de 42% entre las mujeres de 20 a 40 años."
+    },
+    "ask": [
+     "¿Con qué frecuencia usa la biblioteca o la sala de lectura de su barrio? ¿Por qué la usa o por qué no?",
+     "¿Qué lo motiva a hacer ejercicio y qué le dificulta mantenerlo?"
+    ]
+   },
+   "w4": {
+    "l": "Pilar 4 de la política: capacidad de generar ingresos y animación (difusión de los recursos locales, comercio e industria, instalación de empresas, agricultura)",
+    "d": "El borrador dice que la ciudad difundirá sus atractivos dentro y fuera de Komaki, creará productos con especialidades locales como el pollo Nagoya Cochin y promoverá la animación de la ciudad en las cuatro estaciones. Para las empresas, menciona subsidios para la digitalización, asegurar terrenos industriales y apoyo a nuevos negocios y a la contratación de personal. En la agricultura, menciona la formación de nuevos agricultores, la mediación en el arriendo de tierras agrícolas y el alquiler de huertos comunitarios.",
+    "n": {
+     "n1": "En la p. 33 del borrador se indica la preocupación por la falta de terrenos industriales para recibir empresas y la necesidad de estudiar cómo asegurarlos.",
+     "n2": "En la p. 35 del borrador se indica que el número de agricultores bajó cerca de 34% en los 5 años de 2015 a 2020."
+    },
+    "ask": [
+     "Si presentara Komaki a un amigo de otra ciudad, ¿qué o dónde le recomendaría?",
+     "¿Hay en la ciudad o cerca de su casa algún trabajo o empresa donde le gustaría trabajar? ¿Qué tipo de trabajo?"
+    ]
+   },
+   "w5town": {
+    "l": "Pilar 5 de la política: desarrollo urbano y transporte, “13 Desarrollo urbano” (centro de la ciudad, zona este, terrenos de escuelas cerradas, etc.)",
+    "d": "El borrador dice que se renovará la plaza frente a la estación de Komaki, se harán proyectos de reajuste de terrenos y se conservará el paisaje. Señalando que en la zona este, en todas las edades, salen más personas de las que llegan, dice que difundirá y apoyará actividades comunitarias para que los jóvenes quieran seguir viviendo allí. También dice que el uso de los terrenos de escuelas cerradas en el distrito de Shinooka se estudiará según las necesidades locales.",
+    "n": {
+     "n1": "En la p. 37 del borrador se indica que en la zona este salen más personas de las que llegan en todas las edades, sobre todo en los 20 años y a comienzos de los 30.",
+     "n2": "En la p. 38 del borrador se indica que el uso de los terrenos que dejará la reorganización escolar del distrito de Shinooka se estudiará según las necesidades locales."
+    },
+    "ask": [
+     "¿Qué lo llevó a usted, a su familia o a sus conocidos a vivir en la zona este, o a irse de ella?",
+     "¿Cómo le gustaría que se usaran en la vida diaria los edificios y patios de las escuelas cerradas?"
+    ]
+   },
+   "w5bus": {
+    "l": "Pilar 5 de la política: desarrollo urbano y transporte, “14 Transporte público” y “15 Caminos y ríos”",
+    "d": "El borrador dice que el bus circular de la ciudad, el Komakuru, se reorganizará más o menos cada 5 años y que se mejorarán los lugares de espera, y que la ciudad estudiará el transporte público adecuado a la zona, pensando también en la cooperación regional. En los caminos, menciona medidas contra los atascos, el ensanche de calles angostas, espacios para bicicletas y la reparación planificada de puentes; en los ríos, obras para evitar inundaciones.",
+    "n": {
+     "n1": "En la p. 39 del borrador se indica que el bus circular de la ciudad, el Komakuru, se reorganizará más o menos cada 5 años.",
+     "n2": "En la p. 39 del borrador se fija la meta de subir la proporción de residentes que usan el Komakuru al menos una vez por semana de 5,5% en el año fiscal 2025 a 5,8% en el año fiscal 2034."
+    },
+    "ask": [
+     "¿Con qué frecuencia usa bus o tren para hacer compras, ir al médico, trabajar o estudiar? Si no los usa, ¿por qué?",
+     "En los horarios, paradas y destinos del Komakuru, ¿qué le resulta cómodo y qué incómodo?"
+    ]
+   },
+   "w6": {
+    "l": "Pilar 6 de la política: vida y vivienda (agua y alcantarillado, parques y áreas verdes, vivienda y asentamiento)",
+    "d": "En vivienda, el borrador menciona subsidios para el refuerzo antisísmico, una ventanilla de consulta sobre casas vacías, un banco de casas y terrenos vacíos y ayuda con parte del costo de adquirir vivienda para jóvenes que se casan o crían hijos. En agua y alcantarillado, menciona tarifas adecuadas y la renovación y el refuerzo antisísmico de las instalaciones; en parques, hacer más agradables los parques poco usados y renovar los árboles de las calles.",
+    "n": {
+     "n1": "En la p. 46 del borrador se fija la meta de reducir de 329 a 100 personas, en el año fiscal 2034, la cantidad en que quienes se van superan a quienes llegan entre los 20 y 40 años (promedio de 3 años).",
+     "n2": "En la p. 46 del borrador se indica que la encuesta del año fiscal 2024 halló 899 casas vacías en la ciudad, de las cuales 691 podrían aprovecharse como casas usadas."
+    },
+    "ask": [
+     "¿Qué lo decidió a elegir su casa y su barrio actuales? ¿Quiere seguir viviendo allí?",
+     "¿Hay casas vacías cerca de usted? ¿Cómo le gustaría que se usaran?"
+    ]
+   },
+   "w7": {
+    "l": "Pilar 7 de la política: salud y bienestar (promoción de la salud, apoyo a la vida diaria, personas mayores y cuidados, personas con discapacidad, salud de la zona)",
+    "d": "El borrador menciona acciones para facilitar chequeos como los de cáncer, apoyo a la autonomía de personas en dificultades y un sistema que atiende varios problemas a la vez, sin importar la edad ni el tema. En cuidados, menciona asegurar personal y apoyar a personas con demencia y a sus familias; para personas con discapacidad, consulta y apoyo al desarrollo y al trabajo; en salud, la gestión sana del hospital municipal y mantener la atención de emergencias.",
+    "n": {
+     "n1": "En la p. 52 del borrador se indica que, ante la falta de personal de cuidados y la baja de la población en edad de trabajar, hace falta apoyar su contratación, formación y permanencia.",
+     "n2": "En la p. 56 del borrador se fija la meta de llegar a 7.500 ambulancias recibidas por el hospital municipal en el año fiscal 2034, frente a 7.458 en el año fiscal 2025."
+    },
+    "ask": [
+     "Al cuidar a un familiar o ir al médico, ¿qué le ayudó y qué le resultó difícil?",
+     "Cuando se sintió mal de noche o en un día feriado, ¿dónde lo atendieron?"
+    ]
+   },
+   "w8": {
+    "l": "Pilar 8 de la política: seguridad y tranquilidad (prevención de desastres, seguridad vial y prevención del delito, bomberos y emergencias)",
+    "d": "El borrador menciona fomentar la preparación ante desastres, apoyar los simulacros locales y mejorar el entorno de los refugios. También dice que promoverá clases de seguridad vial y el uso de casco entre ciclistas, la instalación de cámaras de seguridad sobre todo en zonas residenciales y avisos contra estafas telefónicas y otras. En bomberos, menciona fomentar la instalación y el cambio de alarmas de incendio en las viviendas y mejorar las condiciones de los bomberos voluntarios.",
+    "n": {
+     "n1": "En la p. 58 del borrador se fija la meta de subir de 63,4% a 75,0%, en el año fiscal 2034, la proporción de residentes que tienen agua, comida y otros artículos para desastres.",
+     "n2": "En la p. 59 del borrador se indica que en 2025 los accidentes con lesionados fueron 317 entre autos y 196 entre bicicletas y autos, y que la cantidad tiende a subir desde 2021."
+    },
+    "ask": [
+     "¿Tiene agua y comida guardadas en casa? ¿Ha hablado con su familia sobre dónde y por qué camino evacuar?",
+     "En el camino a la escuela o a las compras, ¿hay algún lugar donde se asustó por un auto o una bicicleta?"
+    ]
+   },
+   "w9": {
+    "l": "Pilar 9 de la política: medio ambiente y convivencia (convivencia multicultural e igualdad de género, reducción de basura y energía, naturaleza y entorno de vida)",
+    "d": "El borrador dice que la ciudad ampliará la información y la atención en varios idiomas para residentes extranjeros, las oportunidades de aprender japonés y el intercambio con residentes japoneses, y que aumentará la presencia de mujeres en consejos consultivos y órganos similares. También menciona la separación estricta de la basura y la reducción de residuos de comida, el fomento de la energía solar y otros equipos, el control de especies exóticas invasoras, la prevención del vertido ilegal y el apoyo a la esterilización de gatos sin dueño.",
+    "n": {
+     "n1": "En la p. 64 del borrador se fija la meta de subir de 78,9% a 83,6%, en el año fiscal 2034, la proporción de personas que sienten necesaria la convivencia con residentes extranjeros.",
+     "n2": "En la p. 65 del borrador se fija la meta de bajar la cantidad de basura doméstica por persona por día de 401 g en el año fiscal 2025 a 380 g en el año fiscal 2034."
+    },
+    "ask": [
+     "En su barrio, escuela o trabajo, ¿conversa o realiza actividades con personas de otras nacionalidades?",
+     "En la separación de basura, ¿qué le resulta pesado y qué trucos le funcionan bien?"
+    ]
+   }
+  },
+  "id": {
+   "w0": {
+    "l": "Bab 1 Gagasan rencana (kondisi kota, konsep kota, pemantauan kemajuan) dan lampiran",
+    "d": "Rencana ini berlaku selama 8 tahun, dari tahun fiskal 2027 sampai tahun fiskal 2034. Setelah merangkum kondisi penduduk dan keuangan kota, rancangan menyatakan gambaran ideal 8 tahun lagi sebagai “Komaki, selamanya ‘kota saya’” dan menyebut 4 sudut pandang yang dipakai bersama oleh semua kebijakan. Disebutkan bahwa kemajuan indikator akan diperiksa, dan penyebab selisih dari target akan dianalisis lalu dipakai untuk meninjau ulang.",
+    "n": {
+     "n1": "Pada hlm. 5 rancangan disebutkan bahwa penduduk kota mulai berkurang setelah mencapai 153.728 jiwa pada 2015, dan menjadi 147.598 jiwa pada 2026.",
+     "n2": "Pada hlm. 6 rancangan disebutkan bahwa ketika distrik lain pada umumnya mempertahankan jumlah penduduk, di distrik Shinooka penduduk berkurang, anak makin sedikit, dan penduduk makin menua."
+    },
+    "ask": [
+     "Dalam 10 tahun terakhir, bagaimana menurut Anda orang, toko, dan jumlah anak di sekitar tempat tinggal Anda berubah?",
+     "Agar 8 tahun lagi Anda merasa Komaki adalah “kota saya”, apa yang tidak boleh hilang bagi Anda?"
+    ]
+   },
+   "w1": {
+    "l": "Pilar kebijakan 1 Pengelolaan Kota Komaki (keuangan, layanan publik, kerja sama)",
+    "d": "Soal keuangan, rancangan menyebut biaya jaminan sosial dan pegawai yang naik membuat anggaran makin kaku, serta mencantumkan peninjauan berkala tarif dan subsidi dan penataan fasilitas umum, termasuk alih fungsi atau penggabungan dan penutupan. Rancangan juga memuat pengurusan secara daring, digitalisasi bertahap media cetak seperti buletin Koho Komaki, dan dukungan bagi kegiatan dewan wilayah dan rukun warga.",
+    "n": {
+     "n1": "Pada hlm. 15 rancangan disebutkan bahwa kenaikan biaya jaminan sosial dan pegawai menaikkan rasio belanja tetap dan membuat anggaran kota makin kaku.",
+     "n2": "Pada hlm. 16 rancangan disebutkan bahwa kota akan menata letak dan jumlah total fasilitas umum, termasuk alih fungsi atau penggabungan dan penutupan, berdasarkan proyeksi penduduk dan tingkat pemakaian."
+    },
+    "ask": [
+     "Dengan anggaran kota yang terbatas, apa yang ingin Anda dahulukan dan apa yang menurut Anda boleh dikurangi?",
+     "Dari fasilitas kota, mana yang sering Anda pakai dan mana yang hampir tidak pernah?"
+    ]
+   },
+   "w2": {
+    "l": "Pilar kebijakan 2 Anak-anak hari ini dan masa depan (dukungan anak, remaja, dan pengasuhan; pendidikan anak usia dini dan penitipan)",
+    "d": "Rancangan menyebut penyediaan tempat bagi anak setelah pulang sekolah, kemudahan pelajar SMP dan SMA memakai rumah anak, dan bantuan biaya kesehatan anak, serta menyatakan pengelolaan klub anak akan diserahkan kepada pihak swasta yang sangat ahli. Untuk penitipan, disebutkan penitipan gratis untuk anak usia 0–2 tahun dilanjutkan, daya tampung anak kecil ditambah, dan pusat perawatan anak sakit di wilayah timur akan dikaji dan didorong.",
+    "n": {
+     "n1": "Pada hlm. 21 rancangan disebutkan bahwa pemakaian klub anak diperkirakan tetap tinggi karena rumah tangga dengan kedua orang tua bekerja bertambah, dan pengelolaannya akan diserahkan kepada pihak swasta.",
+     "n2": "Pada hlm. 23 rancangan disebutkan bahwa wilayah timur tidak punya fasilitas perawatan anak sakit dan pembangunan pusatnya di sana akan dikaji dan didorong."
+    },
+    "ask": [
+     "Di mana anak Anda menghabiskan waktu setelah sekolah dan saat liburan musim panas? Mengapa Anda memilih tempat itu?",
+     "Saat anak Anda demam, bagaimana Anda mengatur perawatan dan pekerjaan?"
+    ]
+   },
+   "w3edu": {
+    "l": "Pilar kebijakan 3 Pendidikan dan budaya, “6 Pendidikan sekolah dan lingkungan pendidikan” (reorganisasi sekolah, anak tidak bersekolah, makan siang sekolah, jalan ke sekolah, dll.)",
+    "d": "Rancangan menyatakan lingkungan pendidikan di 3 distrik, yaitu Habashita, Shinooka, dan Kitazato, perlu ditata secara terencana, dan rencana reorganisasi sekolah per distrik akan dibuat di tempat jumlah murid menurun dan gedung sekolah menua. Rancangan juga menyebut dukungan bagi anak yang tidak bersekolah, memerlukan dukungan khusus atau bimbingan bahasa Jepang, pengalihan kegiatan klub sekolah ke masyarakat, kelanjutan makan siang sekolah gratis, dan langkah keselamatan di jalan ke sekolah.",
+    "n": {
+     "n1": "Pada hlm. 26 rancangan disebutkan rencana membangun pusat dukungan pendidikan terpadu dengan memanfaatkan gedung sekolah yang tidak dipakai lagi setelah reorganisasi sekolah di distrik Shinooka.",
+     "n2": "Pada hlm. 25 rancangan disebutkan bahwa setiap tahun terjadi kecelakaan lalu lintas saat pergi dan pulang sekolah, dan langkah untuk sekolah yang jauh serta sengatan panas di jalan juga diperlukan."
+    },
+    "ask": [
+     "Ketika jumlah anak berkurang, apa yang penting bagi Anda tentang ukuran dan lokasi sekolah?",
+     "Dari jalan dan cara anak Anda ke sekolah, apa yang menenangkan dan apa yang mengkhawatirkan?"
+    ]
+   },
+   "w3cul": {
+    "l": "Pilar kebijakan 3 Pendidikan dan budaya, “7 Gunung Komaki, sejarah, dan cagar budaya”, “8 Budaya dan seni”, “9 Olahraga”",
+    "d": "Rancangan menyatakan situs bersejarah Gunung Komaki dan pamerannya akan diperbaiki, serta cagar budaya dan dokumen kuno di kota akan diteliti dan dilindungi. Untuk pembelajaran sepanjang hayat, disebut kursus dan kesempatan tampil; untuk perpustakaan, penambahan koleksi, digitalisasi bahan lokal, dan pengiriman buku ke tempat penitipan dan sekolah. Untuk olahraga, rancangan menyatakan akan dibuat kesempatan yang mudah diikuti oleh usia kerja dan keluarga dengan anak, serta fasilitas dipelihara.",
+    "n": {
+     "n1": "Pada hlm. 29 rancangan disebutkan bahwa peminjaman perpustakaan naik tajam setelah Perpustakaan Pusat dibuka pada 2021, dan meski masih tinggi, beberapa tahun terakhir sedikit demi sedikit menurun.",
+     "n2": "Pada hlm. 31 rancangan disebutkan bahwa persentase orang yang berolahraga ringan minimal seminggu sekali sekitar 71% pada usia 60 tahun ke atas dan sekitar 42% pada perempuan usia 20 sampai 40 tahun."
+    },
+    "ask": [
+     "Seberapa sering Anda memakai perpustakaan atau ruang baca di lingkungan Anda? Apa alasan Anda memakainya atau tidak?",
+     "Apa yang membuat Anda berolahraga, dan apa yang membuat sulit melanjutkannya?"
+    ]
+   },
+   "w4": {
+    "l": "Pilar kebijakan 4 Kemampuan mencari nafkah dan keramaian (promosi sumber daya lokal, perdagangan dan industri serta penempatan perusahaan, pertanian)",
+    "d": "Rancangan menyatakan kota akan mempromosikan daya tarik kota ke dalam dan luar Komaki, membuat produk dari kekhasan lokal seperti ayam Nagoya Cochin, dan menghidupkan kota sepanjang empat musim. Untuk perusahaan, disebut subsidi digitalisasi, penyediaan lahan industri, serta dukungan memulai usaha dan merekrut tenaga kerja. Untuk pertanian, disebut pelatihan penerus, pengaturan penyewaan lahan pertanian, dan penyewaan kebun komunitas.",
+    "n": {
+     "n1": "Pada hlm. 33 rancangan disebutkan kekhawatiran akan kekurangan lahan industri untuk menerima perusahaan dan perlunya mengkaji cara menyediakannya.",
+     "n2": "Pada hlm. 35 rancangan disebutkan bahwa jumlah rumah tangga petani turun sekitar 34% dalam 5 tahun dari 2015 sampai 2020."
+    },
+    "ask": [
+     "Jika Anda memperkenalkan Komaki kepada teman dari kota lain, apa atau di mana yang akan Anda sarankan?",
+     "Adakah pekerjaan atau perusahaan di kota atau dekat rumah Anda yang ingin Anda masuki? Pekerjaan seperti apa?"
+    ]
+   },
+   "w5town": {
+    "l": "Pilar kebijakan 5 Pembangunan kota dan transportasi, “13 Penataan kawasan kota” (pusat kota, wilayah timur, lahan bekas sekolah, dll.)",
+    "d": "Rancangan menyatakan kota akan menata ulang alun-alun depan Stasiun Komaki dan lainnya, menjalankan proyek penataan lahan, dan menjaga pemandangan. Dengan menyebut bahwa di wilayah timur pada semua usia lebih banyak orang pindah keluar daripada masuk, rancangan menyatakan akan menyebarkan informasi dan mendukung kegiatan membangun lingkungan agar anak muda ingin tetap tinggal. Pemanfaatan lahan bekas sekolah di distrik Shinooka akan dikaji berdasarkan kebutuhan setempat.",
+    "n": {
+     "n1": "Pada hlm. 37 rancangan disebutkan bahwa di wilayah timur pada semua usia lebih banyak orang pindah keluar daripada masuk, terutama pada usia 20-an dan awal 30-an.",
+     "n2": "Pada hlm. 38 rancangan disebutkan bahwa pemanfaatan lahan yang ditinggalkan reorganisasi sekolah di distrik Shinooka akan dikaji berdasarkan kebutuhan setempat."
+    },
+    "ask": [
+     "Apa yang membuat Anda, keluarga, atau kenalan Anda mulai tinggal di wilayah timur, atau meninggalkannya?",
+     "Bagaimana Anda ingin gedung dan halaman sekolah yang ditutup dipakai dalam kehidupan sehari-hari?"
+    ]
+   },
+   "w5bus": {
+    "l": "Pilar kebijakan 5 Pembangunan kota dan transportasi, “14 Transportasi umum” dan “15 Jalan dan sungai”",
+    "d": "Rancangan menyatakan bus keliling kota, Komakuru, akan ditata ulang kira-kira setiap 5 tahun dan tempat menunggunya diperbaiki, serta kota akan mengkaji transportasi umum yang sesuai dengan wilayah, termasuk kerja sama antarwilayah. Untuk jalan, disebut penanganan kemacetan, pelebaran jalan sempit, tempat bagi sepeda, dan perbaikan jembatan secara terencana; untuk sungai, pekerjaan pencegahan banjir.",
+    "n": {
+     "n1": "Pada hlm. 39 rancangan disebutkan bahwa bus keliling kota, Komakuru, akan ditata ulang kira-kira setiap 5 tahun.",
+     "n2": "Pada hlm. 39 rancangan terdapat target menaikkan persentase warga yang memakai Komakuru minimal seminggu sekali dari 5,5% pada tahun fiskal 2025 menjadi 5,8% pada tahun fiskal 2034."
+    },
+    "ask": [
+     "Seberapa sering Anda memakai bus atau kereta untuk belanja, berobat, bekerja, atau sekolah? Jika tidak memakainya, apa alasannya?",
+     "Dari jadwal, tempat naik, dan tujuan Komakuru, apa yang nyaman dan apa yang tidak nyaman?"
+    ]
+   },
+   "w6": {
+    "l": "Pilar kebijakan 6 Kehidupan dan tempat tinggal (air dan air limbah, taman dan ruang hijau, perumahan dan menetap)",
+    "d": "Untuk perumahan, rancangan menyebut subsidi penguatan tahan gempa, loket konsultasi rumah kosong, bank rumah dan lahan kosong, serta bantuan sebagian biaya memperoleh rumah bagi anak muda yang menikah atau mengasuh anak. Untuk air dan air limbah, disebut penetapan tarif yang wajar serta pembaruan dan penguatan tahan gempa fasilitas; untuk taman, menjadikan taman yang sedikit dipakai sebagai tempat yang menyenangkan dan memperbarui pohon pinggir jalan.",
+    "n": {
+     "n1": "Pada hlm. 46 rancangan terdapat target mengurangi selisih orang pindah keluar atas pindah masuk pada usia 20 sampai 40 tahun (rata-rata 3 tahun) dari 329 menjadi 100 orang pada tahun fiskal 2034.",
+     "n2": "Pada hlm. 46 rancangan disebutkan bahwa survei tahun fiskal 2024 menemukan 899 rumah kosong di kota, 691 di antaranya diharapkan dapat dimanfaatkan sebagai rumah bekas."
+    },
+    "ask": [
+     "Apa yang membuat Anda memilih rumah dan kota tempat tinggal Anda sekarang? Apakah Anda ingin terus tinggal di sana?",
+     "Adakah rumah kosong di dekat Anda? Bagaimana Anda ingin rumah itu dimanfaatkan?"
+    ]
+   },
+   "w7": {
+    "l": "Pilar kebijakan 7 Kesehatan dan kesejahteraan (peningkatan kesehatan, dukungan kehidupan, lansia dan perawatan, penyandang disabilitas, kesehatan wilayah)",
+    "d": "Rancangan menyebut upaya mempermudah pemeriksaan seperti skrining kanker, dukungan kemandirian bagi orang yang kesulitan, dan sistem yang menerima banyak masalah sekaligus tanpa memandang usia atau jenisnya. Untuk perawatan, disebut penyediaan tenaga dan dukungan bagi penderita demensia dan keluarganya; bagi penyandang disabilitas, konsultasi serta dukungan perkembangan dan pekerjaan; untuk kesehatan, pengelolaan rumah sakit kota yang sehat dan menjaga penerimaan gawat darurat.",
+    "n": {
+     "n1": "Pada hlm. 52 rancangan disebutkan bahwa mengingat kekurangan tenaga perawat dan menurunnya penduduk usia kerja, diperlukan dukungan untuk merekrut, melatih, dan mempertahankan tenaga.",
+     "n2": "Pada hlm. 56 rancangan terdapat target jumlah ambulans yang diterima rumah sakit kota menjadi 7.500 pada tahun fiskal 2034, dari 7.458 pada tahun fiskal 2025."
+    },
+    "ask": [
+     "Saat merawat anggota keluarga atau berobat, apa yang membantu dan apa yang sulit?",
+     "Saat Anda sakit pada malam atau hari libur, ke mana Anda berobat?"
+    ]
+   },
+   "w8": {
+    "l": "Pilar kebijakan 8 Keselamatan dan rasa aman (penanggulangan bencana, keselamatan lalu lintas dan pencegahan kejahatan, pemadam kebakaran dan gawat darurat)",
+    "d": "Rancangan menyebut imbauan bersiap menghadapi bencana, dukungan bagi latihan di lingkungan, dan perbaikan lingkungan tempat pengungsian. Rancangan juga menyatakan akan mendorong kelas keselamatan lalu lintas dan pemakaian helm bagi pesepeda, pemasangan kamera keamanan terutama di kawasan permukiman, serta imbauan waspada penipuan lewat telepon dan sejenisnya. Untuk pemadam kebakaran, disebut dorongan memasang dan mengganti alarm kebakaran rumah dan perbaikan perlakuan bagi anggota pemadam sukarela.",
+    "n": {
+     "n1": "Pada hlm. 58 rancangan terdapat target menaikkan persentase warga yang menyiapkan air, makanan, dan perlengkapan bencana dari 63,4% menjadi 75,0% pada tahun fiskal 2034.",
+     "n2": "Pada hlm. 59 rancangan disebutkan bahwa pada 2025 kecelakaan dengan korban sebanyak 317 antarmobil dan 196 antara sepeda dan mobil, dan jumlahnya cenderung naik sejak 2021."
+    },
+    "ask": [
+     "Apakah Anda menyimpan air dan makanan di rumah? Sudahkah keluarga Anda membahas tempat dan jalur mengungsi?",
+     "Di jalan ke sekolah atau belanja, adakah tempat yang membuat Anda kaget karena mobil atau sepeda?"
+    ]
+   },
+   "w9": {
+    "l": "Pilar kebijakan 9 Lingkungan dan hidup berdampingan (hidup berdampingan multikultural dan kesetaraan gender, pengurangan sampah dan energi, alam dan lingkungan hidup)",
+    "d": "Rancangan menyatakan kota akan memperkaya informasi dan konsultasi dalam banyak bahasa bagi warga asing, kesempatan belajar bahasa Jepang dan bergaul dengan warga Jepang, serta menambah perempuan di dewan pertimbangan dan sejenisnya. Disebut pula pemilahan sampah yang tertib dan pengurangan sampah makanan, dorongan penggunaan tenaga surya dan lainnya, pemberantasan spesies asing invasif, pencegahan pembuangan liar, dan dukungan sterilisasi kucing tanpa pemilik.",
+    "n": {
+     "n1": "Pada hlm. 64 rancangan terdapat target menaikkan persentase orang yang merasa perlu hidup berdampingan dengan warga asing dari 78,9% menjadi 83,6% pada tahun fiskal 2034.",
+     "n2": "Pada hlm. 65 rancangan terdapat target menurunkan jumlah sampah rumah tangga per orang per hari dari 401 g pada tahun fiskal 2025 menjadi 380 g pada tahun fiskal 2034."
+    },
+    "ask": [
+     "Di lingkungan, sekolah, atau tempat kerja Anda, apakah Anda berbincang atau berkegiatan dengan orang berbeda kewarganegaraan?",
+     "Dalam memilah sampah, apa yang terasa merepotkan dan cara apa yang berhasil bagi Anda?"
+    ]
+   }
+  },
+  "tr": {
+   "w0": {
+    "l": "Bölüm 1 Planın temel düşüncesi (kentin mevcut durumu, kent konsepti, ilerlemenin izlenmesi) ve ekler",
+    "d": "Plan, 2027 mali yılından 2034 mali yılına kadar 8 yılı kapsıyor. Kentin nüfus ve mali durumunu özetledikten sonra taslak, 8 yıl sonraki ideal görünümü “Komaki, her zaman ‘benim şehrim’” diye ifade ediyor ve tüm politikalarda ortak olan 4 bakış açısını sıralıyor. Göstergelerdeki ilerlemenin denetleneceğini, hedeflerden sapmanın nedenlerinin çözümlenip plana yeniden bakılacağını söylüyor.",
+    "n": {
+     "n1": "Taslağın s. 5’inde, kent nüfusunun 2015’te 153.728 kişiye ulaştıktan sonra azalmaya başladığı ve 2026’da 147.598 olduğu belirtiliyor.",
+     "n2": "Taslağın s. 6’sında, diğer bölgeler nüfusunu büyük ölçüde korurken Shinooka bölgesinde nüfusun azaldığı, çocukların azalıp yaşlı oranının arttığı belirtiliyor."
+    },
+    "ask": [
+     "Son 10 yılda yaşadığınız çevredeki insanların, dükkânların ve çocuk sayısının nasıl değiştiğini düşünüyorsunuz?",
+     "8 yıl sonra Komaki’yi “benim şehrim” gibi hissetmeniz için sizin için vazgeçilmez olan nedir?"
+    ]
+   },
+   "w1": {
+    "l": "Politika sütunu 1 Komaki Kentinin Yönetimi (maliye, kamu hizmetleri, iş birliği)",
+    "d": "Maliyede taslak, sosyal güvenlik ve personel giderlerinin artmasının bütçeyi esnekliğinden yoksun bıraktığını söylüyor; kullanım ücretleri ve yardımların düzenli gözden geçirilmesini ve kamu tesislerinin, kullanım amacı değiştirme ya da birleştirme ve kapatma dahil, uygun hâle getirilmesini sıralıyor. İşlemlerin çevrimiçi yapılması, Koho Komaki gibi basılı yayınların aşamalı olarak dijitalleştirilmesi ve bölge konseyleri ile mahalle derneklerinin faaliyetlerine destek de yer alıyor.",
+    "n": {
+     "n1": "Taslağın s. 15’inde, sosyal güvenlik ve personel giderlerinin artmasının sabit gider oranını yükselttiği ve kent bütçesini esnekliğinden yoksun bıraktığı belirtiliyor.",
+     "n2": "Taslağın s. 16’sında, kentin nüfus tahminlerine ve kullanım durumuna dayanarak kamu tesislerinin yerini ve toplam miktarını, kullanım amacı değiştirme ya da birleştirme ve kapatma dahil, uygun hâle getireceği belirtiliyor."
+    },
+    "ask": [
+     "Kentin sınırlı bütçesinde neye öncelik verilmesini, nelerin azaltılabileceğini düşünüyorsunuz?",
+     "Kentin tesislerinden hangilerini sık, hangilerini neredeyse hiç kullanıyorsunuz?"
+    ]
+   },
+   "w2": {
+    "l": "Politika sütunu 2 Çocukların bugünü ve geleceği (çocuk, genç ve ebeveyn desteği; okul öncesi eğitim ve bakım)",
+    "d": "Taslak, okuldan sonra vakit geçirilecek yerler, ortaokul ve lise öğrencilerinin çocuk merkezlerinden yararlanmasının kolaylaştırılması ve çocukların tıbbi giderlerine yardım gibi konuları sıralıyor; çocuk kulüplerinin işletmesinin uzmanlığı yüksek özel işletmecilere bırakılacağını söylüyor. Bakım konusunda 0–2 yaş için ücretsiz bakımın sürdürüleceğini, küçük çocuk kontenjanının artırılacağını ve doğu bölgesinde hasta çocuk bakımı için bir merkezin incelenip ilerletileceğini söylüyor.",
+    "n": {
+     "n1": "Taslağın s. 21’inde, anne babanın ikisinin de çalıştığı hanelerin artmasıyla çocuk kulüplerine talebin yüksek kalmasının beklendiği ve işletmenin özel işletmecilere bırakılacağı belirtiliyor.",
+     "n2": "Taslağın s. 23’ünde, doğu bölgesinde hasta çocuk bakımı yapan bir tesis olmadığı ve orada bir merkez kurulmasının incelenip ilerletileceği belirtiliyor."
+    },
+    "ask": [
+     "Çocuğunuz okuldan sonra ve yaz tatilinde nerede vakit geçiriyor? Bu yeri neden seçtiniz?",
+     "Çocuğunuz ateşlendiğinde bakımını ve işinizi nasıl ayarlıyorsunuz?"
+    ]
+   },
+   "w3edu": {
+    "l": "Politika sütunu 3 Eğitim ve kültür, “6 Okul eğitimi ve eğitim ortamı” (okulların yeniden yapılandırılması, okula gitmeyen çocuklar, okul yemeği, okul yolu vb.)",
+    "d": "Taslak, Habashita, Shinooka ve Kitazato olmak üzere 3 bölgede eğitim ortamının planlı biçimde iyileştirilmesi gerektiğini; öğrenci sayısının azaldığı ve okul binalarının belirgin biçimde eskidiği yerlerde bölge bazında okul yeniden yapılandırma planları hazırlanacağını söylüyor. Okula gitmeyen, özel destek ya da Japonca eğitimi gereken çocuklara destek, okul kulübü etkinliklerinin topluma aktarılması, ücretsiz okul yemeğinin sürdürülmesi ve okul yolunda güvenlik önlemleri de sıralanıyor.",
+    "n": {
+     "n1": "Taslağın s. 26’sında, Shinooka bölgesindeki okul yeniden yapılandırması sonrası kullanılmayacak okul binalarından yararlanarak kapsamlı bir eğitim destek merkezi kurulması planlandığı belirtiliyor.",
+     "n2": "Taslağın s. 25’inde, her yıl okula gidiş geliş sırasında trafik kazaları yaşandığı; uzak mesafeden okula gitme ve yolda sıcak çarpmasına karşı da önlem gerektiği belirtiliyor."
+    },
+    "ask": [
+     "Çocuk sayısı azalırken okulların büyüklüğü ve yeri konusunda sizin için önemli olan nedir?",
+     "Çocuğunuzun okula giden yolu ve gidiş şeklinde sizi rahatlatan ve endişelendiren şeyler nelerdir?"
+    ]
+   },
+   "w3cul": {
+    "l": "Politika sütunu 3 Eğitim ve kültür, “7 Komaki Dağı, tarih ve kültürel miras”, “8 Kültür ve sanat”, “9 Spor”",
+    "d": "Taslak, Komaki Dağı’ndaki tarihî alanın düzenlenmesini ve sergilerin zenginleştirilmesini, kentteki kültürel varlıkların ve eski belgelerin araştırılıp korunmasını söylüyor. Yaşam boyu öğrenmede kurslar ve sunum fırsatlarını; kütüphanelerde koleksiyonun zenginleştirilmesini, yerel belgelerin dijitalleştirilmesini ve kreşlere ile okullara kitap gönderilmesini sıralıyor. Sporda, çalışma çağındakilerin ve çocuklu ailelerin kolayca katılabileceği fırsatlar yaratılacağını ve tesislerin bakımının yapılacağını söylüyor.",
+    "n": {
+     "n1": "Taslağın s. 29’unda, kütüphane ödünç alma sayısının 2021’de Merkez Kütüphane’nin açılmasıyla çok arttığı, son yıllarda yüksek düzeyini koruyup yavaş yavaş azaldığı belirtiliyor.",
+     "n2": "Taslağın s. 31’inde, haftada en az bir kez ölçülü egzersiz yapanların oranının 60 yaş ve üzerinde yaklaşık 71%, 20–40 yaş arası kadınlarda yaklaşık 42% olduğu belirtiliyor."
+    },
+    "ask": [
+     "Kütüphaneyi ya da mahallenizin okuma odasını ne sıklıkla kullanıyorsunuz? Kullanma ya da kullanmama nedeniniz nedir?",
+     "Sizi egzersize iten ve sürdürmeyi zorlaştıran şeyler nelerdir?"
+    ]
+   },
+   "w4": {
+    "l": "Politika sütunu 4 Kazanç gücü ve canlılık (yerel kaynakların tanıtımı, ticaret ve sanayi ile işletme yerleşimi, tarım)",
+    "d": "Taslak, kentin cazibesinin kent içinde ve dışında tanıtılacağını, Nagoya Cochin tavuğu gibi yerel ürünlerle ürünler geliştirileceğini ve dört mevsim boyunca kentin canlandırılacağını söylüyor. İşletmeler için dijitalleşme desteği, sanayi arazisinin sağlanması, girişimcilik ve personel temini desteğini sıralıyor. Tarımda yeni çiftçilerin yetiştirilmesi, tarım arazisi kiralamasının düzenlenmesi ve topluluk bahçelerinin kiralanması yer alıyor.",
+    "n": {
+     "n1": "Taslağın s. 33’ünde, işletmeleri karşılayacak sanayi arazisinin yetersiz kalmasından endişe edildiği ve arazi sağlamanın yollarının incelenmesi gerektiği belirtiliyor.",
+     "n2": "Taslağın s. 35’inde, çiftçi hane sayısının 2015’ten 2020’ye 5 yılda yaklaşık 34% azaldığı belirtiliyor."
+    },
+    "ask": [
+     "Başka bir kentten bir arkadaşınıza Komaki’yi tanıtsanız nereyi ya da neyi önerirsiniz?",
+     "Kentte ya da evinizin yakınında çalışmak isteyeceğiniz bir iş ya da şirket var mı? Nasıl bir iş?"
+    ]
+   },
+   "w5town": {
+    "l": "Politika sütunu 5 Kentsel gelişim ve ulaşım, “13 Kent alanlarının düzenlenmesi” (kent merkezi, doğu bölgesi, eski okul arazileri vb.)",
+    "d": "Taslak, Komaki İstasyonu önü meydanının yeniden düzenlenmesini, arazi düzenleme projelerini ve manzaranın korunmasını söylüyor. Doğu bölgesinde her yaş grubunda taşınıp gidenlerin gelenlerden fazla olduğunu belirterek, gençlerin “burada yaşamaya devam etmek istemesi” için mahalle geliştirme çalışmalarının tanıtılıp desteklenmesini öngörüyor. Shinooka bölgesindeki eski okul arazilerinin kullanımı, yerel ihtiyaçlara göre incelenecek.",
+    "n": {
+     "n1": "Taslağın s. 37’sinde, doğu bölgesinde her yaş grubunda taşınıp gidenlerin gelenlerden fazla olduğu, özellikle 20’li yaşlarda ve 30’lu yaşların başında dikkat çektiği belirtiliyor.",
+     "n2": "Taslağın s. 38’inde, Shinooka bölgesindeki okul yeniden yapılandırmasıyla boşalacak arazilerin kullanımının yerel ihtiyaçlara göre incelenmeye devam edileceği belirtiliyor."
+    },
+    "ask": [
+     "Siz, ailenizden ya da tanıdıklarınızdan biri doğu bölgesine yerleşmeye ya da oradan ayrılmaya nasıl karar verdi?",
+     "Kapanan okulların binaları ve bahçelerinin gündelik yaşamda nasıl kullanılmasını isterdiniz?"
+    ]
+   },
+   "w5bus": {
+    "l": "Politika sütunu 5 Kentsel gelişim ve ulaşım, “14 Toplu taşıma” ve “15 Yollar ve nehirler”",
+    "d": "Taslak, kentin dolaşım otobüsü Komakuru’nun yaklaşık 5 yılda bir yeniden düzenleneceğini ve bekleme yerlerinin iyileştirileceğini, kentin bölgeler arası iş birliğini de gözeterek bölgeye uygun toplu taşımayı inceleyeceğini söylüyor. Yollarda trafik sıkışıklığına önlem, dar yolların genişletilmesi, bisiklet alanları ve köprülerin planlı onarımı; nehirlerde taşkını önleyici çalışmalar sıralanıyor.",
+    "n": {
+     "n1": "Taslağın s. 39’unda, kentin dolaşım otobüsü Komakuru’nun yaklaşık 5 yılda bir yeniden düzenleneceği belirtiliyor.",
+     "n2": "Taslağın s. 39’unda, Komakuru’yu haftada en az bir kez kullanan sakinlerin oranını 2025 mali yılındaki 5,5%’ten 2034 mali yılında 5,8%’e çıkarma hedefi yer alıyor."
+    },
+    "ask": [
+     "Alışveriş, hastane, iş ya da okul için otobüs veya treni ne sıklıkla kullanıyorsunuz? Kullanmıyorsanız nedeni nedir?",
+     "Komakuru’nun saatleri, duraklarında ve gittiği yerlerde elverişli ve elverişsiz bulduğunuz şeyler nelerdir?"
+    ]
+   },
+   "w6": {
+    "l": "Politika sütunu 6 Yaşam ve konut (su ve kanalizasyon, parklar ve yeşil alanlar, konut ve yerleşim)",
+    "d": "Konutta taslak, depreme dayanıklılık desteği, boş ev danışma birimi, boş ev ve arsa bankası ve evlenen ya da çocuk yetiştiren genç kuşağın ev edinme masrafının bir kısmına destek sıralıyor. Su ve kanalizasyonda uygun ücret belirlenmesi, tesislerin yenilenmesi ve depreme dayanıklı hâle getirilmesi; parklarda az kullanılan parkların vakit geçirilesi yerlere dönüştürülmesi ve yol ağaçlarının yenilenmesi yer alıyor.",
+    "n": {
+     "n1": "Taslağın s. 46’sında, 20–40 yaş arasında taşınıp gidenlerin gelenleri aşan sayısını (3 yıllık ortalama) 329’dan 2034 mali yılında 100’e düşürme hedefi yer alıyor.",
+     "n2": "Taslağın s. 46’sında, 2024 mali yılındaki araştırmada kentte 899 boş ev bulunduğu, bunların 691’inin ikinci el konut olarak kullanılabileceğinin umulduğu belirtiliyor."
+    },
+    "ask": [
+     "Şimdiki evinizi ve semtinizi seçmenizde belirleyici olan nedir? Orada yaşamaya devam etmek istiyor musunuz?",
+     "Yakınınızda boş ev var mı? Nasıl kullanılmasını isterdiniz?"
+    ]
+   },
+   "w7": {
+    "l": "Politika sütunu 7 Sağlık ve refah (sağlığın geliştirilmesi, yaşam desteği, yaşlılar ve bakım, engelliler, bölgesel sağlık hizmetleri)",
+    "d": "Taslak, kanser taraması gibi muayenelerin kolaylaştırılması, zor durumdaki kişilerin bağımsızlığına destek ve yaştan ya da konudan bağımsız birden çok sorunu birlikte karşılayan bir sistem sıralıyor. Bakımda personel sağlanması ve bunama hastalarına ile ailelerine destek; engellilere danışma, gelişim ve çalışma desteği; sağlıkta kent hastanesinin sağlıklı yönetimi ve acil hasta kabulünün sürdürülmesi yer alıyor.",
+    "n": {
+     "n1": "Taslağın s. 52’sinde, bakım personeli yetersizliği ve çalışma çağındaki nüfusun azalması göz önüne alınarak personelin bulunması, yetiştirilmesi ve elde tutulmasına destek gerektiği belirtiliyor.",
+     "n2": "Taslağın s. 56’sında, kent hastanesinin kabul ettiği ambulans sayısını 2025 mali yılındaki 7.458’den 2034 mali yılında 7.500’e çıkarma hedefi yer alıyor."
+    },
+    "ask": [
+     "Bir aile üyesine bakarken ya da doktora giderken size ne yardımcı oldu, ne zor geldi?",
+     "Geceleyin ya da tatil gününde rahatsızlandığınızda nerede muayene oldunuz?"
+    ]
+   },
+   "w8": {
+    "l": "Politika sütunu 8 Güvenlik ve huzur (afet önlemleri, trafik güvenliği ve suç önleme, itfaiye ve acil durum)",
+    "d": "Taslak, afetlere hazırlık çağrısı, bölgesel tatbikatlara destek ve sığınma yerlerinin iyileştirilmesini sıralıyor. Trafik güvenliği eğitimleri ve bisikletlilerin kask takmasının teşvik edileceğini, özellikle konut alanlarına güvenlik kamerası takılmasının teşvik edileceğini ve telefon dolandırıcılığı gibi suçlara karşı uyarı yapılacağını da söylüyor. İtfaiyede konutlara yangın alarmı takılması ve değiştirilmesinin teşviki ile gönüllü itfaiyecilerin koşullarının iyileştirilmesi yer alıyor.",
+    "n": {
+     "n1": "Taslağın s. 58’inde, afet için su ve yiyecek gibi malzemeleri hazır bulunduran sakinlerin oranını 63,4%’ten 2034 mali yılında 75,0%’a çıkarma hedefi yer alıyor.",
+     "n2": "Taslağın s. 59’unda, 2025’te yaralanmalı kazaların otomobiller arasında 317, bisiklet ile otomobil arasında 196 olduğu ve sayının 2021’den beri artma eğiliminde olduğu belirtiliyor."
+    },
+    "ask": [
+     "Evde su ve yiyecek stokunuz var mı? Ailenizle nereye ve hangi yoldan tahliye olacağınızı konuştunuz mu?",
+     "Okula giderken ya da alışverişte otomobil veya bisiklet yüzünden ürktüğünüz bir yer oldu mu?"
+    ]
+   },
+   "w9": {
+    "l": "Politika sütunu 9 Çevre ve birlikte yaşam (çok kültürlü birlikte yaşam ve cinsiyet eşitliği, atık azaltma ve enerji, doğa ve yaşam çevresi)",
+    "d": "Taslak, yabancı sakinler için çok dilli bilgi ve danışma, Japonca öğrenme fırsatları ve Japon sakinlerle buluşma ve kaynaşma imkânlarının artırılacağını, danışma kurullarında kadınların sayısının artırılacağını söylüyor. Atıkların titizlikle ayrıştırılması ve yemek atıklarının azaltılması, güneş enerjisi gibi donanımların teşviki, istilacı yabancı türlerin temizlenmesi, kaçak atığın önlenmesi ve sahipsiz kedilerin kısırlaştırılmasına destek de sıralanıyor.",
+    "n": {
+     "n1": "Taslağın s. 64’ünde, yabancı sakinlerle birlikte yaşamayı gerekli bulanların oranını 78,9%’dan 2034 mali yılında 83,6%’ya çıkarma hedefi yer alıyor.",
+     "n2": "Taslağın s. 65’inde, kişi başına günlük evsel atık miktarını 2025 mali yılındaki 401 g’dan 2034 mali yılında 380 g’a düşürme hedefi yer alıyor."
+    },
+    "ask": [
+     "Mahallenizde, okulda ya da işyerinde farklı uyruklardan insanlarla konuşuyor ya da birlikte etkinlik yapıyor musunuz?",
+     "Atık ayrıştırmada size zor gelen şey nedir, işe yarayan yöntemler nelerdir?"
+    ]
+   }
+  }
+ }
+}

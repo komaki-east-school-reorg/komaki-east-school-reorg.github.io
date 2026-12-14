@@ -17,6 +17,8 @@
   ・sub（市の資料の小見出し）は ja・en だけ。ほかの言語の画面では英語と日本語を並べて出す。
     n と ask は、ja・en 以外では先頭の2件だけでよい（訳す量を抑えるため。無いものは画面に出さない）
 
+  ・pending（任意）は訳がまだの言語。日本語と英語ができたら先に公開し、訳したら消す（2026-12-13 ユーザー指示）
+
 検査すること：言語がそろっているか、件数と並び、長さ、原文（dq・quote）と src の範囲が資料に実在するか、
   ja の数字が資料にあるか、ほかの言語の数字が ja と同じか、URL・タグ、あおる語・当サイトの見解、外国語の表記。
 
@@ -77,7 +79,7 @@ def check_file(path, rules, want=LANGS):
         errs.append(f"ファイル名と id が合わない（{cid}）")
     if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(data.get("made", ""))):
         errs.append("made は YYYY-MM-DD")
-    extra = set(data) - {"id", "made", "sources", "base", "lang"}
+    extra = set(data) - {"id", "made", "sources", "base", "pending", "lang"}
     if extra:
         errs.append(f"知らないキー: {sorted(extra)}")
 
@@ -157,7 +159,10 @@ def check_file(path, rules, want=LANGS):
                 errs.append(f"{w}: n {x.get('k')} は k と quote だけ")
             quote_ok(x.get("quote"), f"{w} n.{x.get('k')}")
 
-    missing = [l for l in want if l not in lang]
+    late = data.get("pending") or []   # 訳がまだの言語（画面では英語で出る。site_lint が知らせる）
+    if set(late) - set(LANGS[2:]) or set(late) & set(lang):
+        errs.append(f"pending に書けるのは、まだ訳の無い ja・en 以外の言語だけ: {late}")
+    missing = [l for l in want if l not in lang and l not in late]
     if missing:
         errs.append(f"言語が足りない: {missing}")
     unknown = sorted(set(lang) - set(LANGS))
