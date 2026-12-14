@@ -508,20 +508,6 @@ DESCRIPTION:Các mốc thời gian này do một trang do người dân l
 URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=vi
 END:VEVENT
 BEGIN:VEVENT
-UID:council-1acreqi-2026-12-13@komaki-east-school-reorg.github.io
-DTSTAMP:20261213T000000Z
-DTSTART:20261213T010000Z
-DTEND:20261213T024500Z
-SUMMARY:Hội đồng cộng đồng khu vực Trường Tiểu học Sue
- : Sự kiện thả diều (hội đồng cộng đồng)
-DESCRIPTION:Các mốc thời gian này do một trang do người dân l
- ập tổng hợp. Hãy kiểm tra thông báo chính thức trong giấ
- y tờ thành phố gửi.\n12月13日 10時00分～11時45分
-LOCATION:Trường Tiểu học Sue
-URL:https://www.city.komaki.aichi.jp/admin/soshiki/kenkouikigai/sasaeai/3
- /3_2/chiikikyougikaievent/53004.html
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-15-komaki-saihen@komaki-east-school-reorg.github.io
 DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20261201

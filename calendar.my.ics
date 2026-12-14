@@ -731,26 +731,6 @@ DESCRIPTION:ဤရက်စွဲများကို ဒေသခံမ
 URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=my
 END:VEVENT
 BEGIN:VEVENT
-UID:council-1acreqi-2026-12-13@komaki-east-school-reorg.github.io
-DTSTAMP:20261213T000000Z
-DTSTART:20261213T010000Z
-DTEND:20261213T024500Z
-SUMMARY:Sue မူလတန်းကျောင်း နယ်မြေ
-  ရပ်ရွာအဖွဲ့ကောင်စီ: စွန်လ
- ွှတ်ပွဲ (ဒေသဆိုင်ရာ ကောင်စ
- ီ)
-DESCRIPTION:ဤရက်စွဲများကို ဒေသခံမ
- ျား လုပ်ဆောင်သော ဝဘ်ဆိုက်
- မှ စုစည်းထားခြင်း ဖြစ်သည်
- ။ တရားဝင် အကြောင်းကြားချက
- ်ကို မြို့တော်မှ ပေးပို့သ
- ော စာရွက်စာတမ်းများဖြင့် 
- စစ်ဆေးပါ။\n12月13日 10時00分～11時45分
-LOCATION:Sue မူလတန်းကျောင်း
-URL:https://www.city.komaki.aichi.jp/admin/soshiki/kenkouikigai/sasaeai/3
- /3_2/chiikikyougikaievent/53004.html
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-15-komaki-saihen@komaki-east-school-reorg.github.io
 DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20261201

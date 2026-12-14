@@ -457,20 +457,6 @@ DESCRIPTION:These dates were compiled by a resident-run site. Check the d
 URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=en
 END:VEVENT
 BEGIN:VEVENT
-UID:council-1acreqi-2026-12-13@komaki-east-school-reorg.github.io
-DTSTAMP:20261213T000000Z
-DTSTART:20261213T010000Z
-DTEND:20261213T024500Z
-SUMMARY:Sue Elementary School District Community Council: Kite Flying Eve
- nt (community council)
-DESCRIPTION:These dates were compiled by a resident-run site. Check the d
- ocuments sent by the city for the official notice.\n12月13日 10時00
- 分～11時45分
-LOCATION:Sue Elementary School
-URL:https://www.city.komaki.aichi.jp/admin/soshiki/kenkouikigai/sasaeai/3
- /3_2/chiikikyougikaievent/53004.html
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-15-komaki-saihen@komaki-east-school-reorg.github.io
 DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20261201
