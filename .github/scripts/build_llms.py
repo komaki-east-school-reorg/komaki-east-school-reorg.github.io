@@ -92,7 +92,7 @@ def tools(ja, full=False):
     何ができるかと中身（要約のある案件・クイズのテーマと問いの例）をここに書く。
     日付で変わるもの（いま募集中かどうか）は入れない — --check（check 30）が日によって落ちないように。"""
     out = ["## ツール", "",
-           "このサイトには、JavaScript で動く2つのツールがあります。どちらも無料で、登録はいりません。ジェネレータに入力した内容は、読者が AI を使うと選んだときを除いて端末の外に送らず、クイズの記録も端末の中だけに残ります。", ""]
+           "このサイトの、JavaScript で動く道具です。どれも無料で、登録はいりません。ジェネレータに入力した内容は、読者が AI を使うと選んだときを除いて端末の外に送らず、クイズの記録も端末の中だけに残ります。", ""]
     out.append(f"- [{title(ja, 'pubcom')}]({url('pubcom')}): {clean(ja.get('meta_desc_pubcom'))}")
     out.append("  - 選択肢は書き方の例で、当サイトは意見の中身を決めません。できた文は、市の案件ページにある方法で本人が提出します。")
     cases = tool_static.summary_cases()
@@ -104,6 +104,12 @@ def tools(ja, full=False):
     items, total = tool_static.quiz_items()
     out.append(f"- [{title(ja, 'quiz')}]({url('quiz')}): {clean(ja.get('meta_desc_quiz'))}")
     out.append(f"  - {len(items)}のテーマ・全{total}問：" + "、".join(clean(it["name"]) for it in items))
+    # 2026-12-15：map・schedule にも広げた（ユーザー指示）。ページの中の道具を1行ずつ。文は辞書から。
+    sm = lambda k: clean(re.sub(r"<small>.*?</small>|<[^>]+>", "", ja.get(k, "")))
+    out.append(f"- [{sm('map_tl_h')}]({url('map', 'town-lookup')}): {sm('map_tl_lead')}"
+               f"（{title(ja, 'map')}）")
+    out.append(f"- [{sm('schedule_cal_h2')}・{sm('grade_h')}・{sm('grade_ics')}]({url('schedule')}): "
+               f"{clean(ja.get('meta_desc_schedule'))} {sm('cal_sub_p')}")
     if full:
         out.append("  - 各テーマの問いの例（答えはクイズで確かめる。リンクは答えを確かめられるサイト内のページ）：")
         for it in items:

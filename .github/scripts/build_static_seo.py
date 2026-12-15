@@ -11,7 +11,8 @@ i18n.js は同じ id（webpage-jsonld / breadcrumb-jsonld / faq-jsonld）の要�
   WebPage        ：全ページ（404・voices を除く）。<title>・meta description・canonical から。
                    publisher は書かない（公式に見せないため。index.html の WebSite と同じ方針）。
   BreadcrumbList ：.breadcrumb のあるページ。静的な日本語の文字から。
-  WebApplication／Quiz：pubcom.html／quiz.html だけ（tool_jsonld、id は app-jsonld。2026-12-15）。
+  WebApplication／Quiz／ItemList：pubcom.html／quiz.html／map.html（再編後の4校）・schedule.html（予定ページ）だけ
+                 （tool_jsonld、id は app-jsonld。2026-12-15）。予定ページ（events/）を作り直したら回す。
   FAQPage        ：faq.html だけ。data/i18n/ja.json の faq_q<N> / faq_a<N> の連番から（最初の欠番で止まる）。
 
 書く場所は各ページの <!-- SEO:BEGIN … --> 〜 <!-- SEO:END --> の間だけ（無ければ </head> の直前に作る）。
@@ -121,12 +122,66 @@ def faq_items(ja):
     return out
 
 
+def map_jsonld(ja, canonical, origin, site_name):
+    """map.html：再編後の4校（2026-12-15 ユーザー指示で map・schedule にも広げた）。
+    名前・統合元・使う校舎は、map.html に出ている辞書の文（school_tokadai_* / map_card_*_src / map_tl_*）だけ。
+    住所・開校日など、ページに無いことは足さない。"""
+    rows = [("east_elem", "map_tl_ef"), ("west_elem", "map_tl_wf"), ("east_jhs", "map_tl_ejf"), ("west_jhs", "map_tl_wjf")]
+    items = []
+    for i, (k, bld) in enumerate(rows, 1):
+        name = strip_tags(ja.get(f"school_tokadai_{k}", ""))
+        if not name:
+            continue
+        desc = "。".join(x for x in (strip_tags(ja.get(f"map_card_{k}_src", "")), strip_tags(ja.get(bld, "")) + "を使う" if ja.get(bld) else "") if x) + "。"
+        items.append({"@type": "ListItem", "position": i, "item": {
+            "@type": "School", "name": name, "description": desc,
+            "containedInPlace": {"@type": "City", "name": "小牧市", "containedInPlace": {"@type": "State", "name": "愛知県"}}}})
+    return {"@context": "https://schema.org", "@type": "ItemList",
+            "name": strip_tags(ja.get("map_after_h2", "")) or "再編後の4校",
+            "url": canonical + "#after", "numberOfItems": len(items), "itemListElement": items,
+            "isPartOf": {"@type": "WebSite", "name": site_name, "url": origin}}
+
+
+def schedule_jsonld(ja, canonical, origin, site_name):
+    """schedule.html：予定ごとの固有ページ（events/*.html）の一覧。sitemap.xml の EVENTS ブロックと各ページの
+    <title> から。今日の日付は使わない（check 31 が日によって落ちないように）。予定ページを作り直したら回す。"""
+    try:
+        with open("sitemap.xml", encoding="utf-8") as f:
+            sm = f.read()
+    except OSError:
+        return None
+    m = re.search(r"<!-- EVENTS:BEGIN.*?<!-- EVENTS:END", sm, re.S)
+    locs = sorted(set(re.findall(r"<loc>([^<]+/events/[^<]+\.html)</loc>", m.group(0) if m else "")))
+    items = []
+    for loc in locs:
+        path = loc[len(origin):]
+        try:
+            with open(path, encoding="utf-8") as f:
+                t = re.search(r"<title>(.*?)</title>", f.read(), re.S)
+        except OSError:
+            continue
+        if not t:
+            continue
+        name = re.sub(r"\s*–\s*小牧市東部（篠岡地区）学校再編ナビ.*$", "", html.unescape(t.group(1)).strip())
+        items.append({"@type": "ListItem", "position": len(items) + 1, "url": loc, "name": name})
+    if not items:
+        return None
+    return {"@context": "https://schema.org", "@type": "ItemList",
+            "name": strip_tags(ja.get("schedule_events_h2", "")) or "主要イベント一覧",
+            "url": canonical, "numberOfItems": len(items), "itemListElement": items,
+            "isPartOf": {"@type": "WebSite", "name": site_name, "url": origin}}
+
+
 def tool_jsonld(page, src, ja, canonical, origin, site_name, image):
     """ツールのページに、種類を伝える型（2026-12-15 ユーザー指示「パブコメジェネレータや東部たんけんクイズ
     単独でも検索エンジンや生成AIからのアクセスに掛かりやすく」）。
     pubcom.html＝WebApplication、quiz.html＝Quiz。id は app-jsonld（i18n.js は触らない）。
     publisher と評価（aggregateRating）は書かない — 公式に見せない・作り話の評価を書かない。
     文は辞書（ja / en）と <head> から取り、ここに文を書き足さない（辞書とずれないように）。"""
+    if page == "map.html":
+        return map_jsonld(ja, canonical, origin, site_name)
+    if page == "schedule.html":
+        return schedule_jsonld(ja, canonical, origin, site_name)
     if page not in ("pubcom.html", "quiz.html"):
         return None
     try:

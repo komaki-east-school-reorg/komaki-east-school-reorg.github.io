@@ -12,7 +12,7 @@
 
 ## ツール
 
-このサイトには、JavaScript で動く2つのツールがあります。どちらも無料で、登録はいりません。ジェネレータに入力した内容は、読者が AI を使うと選んだときを除いて端末の外に送らず、クイズの記録も端末の中だけに残ります。
+このサイトの、JavaScript で動く道具です。どれも無料で、登録はいりません。ジェネレータに入力した内容は、読者が AI を使うと選んだときを除いて端末の外に送らず、クイズの記録も端末の中だけに残ります。
 
 - [パブコメジェネレータ｜小牧市のパブリックコメント意見文づくり](https://komaki-east-school-reorg.github.io/pubcom.html): 小牧市のパブリックコメント（パブコメ・意見募集）に出す意見文を、質問に答えるだけで作れる無料のツール。書き方が分からなくても、該当箇所・要旨・修正案・理由の順に整います。入力は端末の外に出ません。
   - 選択肢は書き方の例で、当サイトは意見の中身を決めません。できた文は、市の案件ページにある方法で本人が提出します。
@@ -23,6 +23,8 @@
     - [小牧市まちづくり推進計画第3次基本計画（案）に係る意見募集について](https://komaki-east-school-reorg.github.io/pubcom/53074.html)（2026年11月27日〜2026年12月28日）
 - [東部たんけんクイズ｜桃花台・篠岡のご当地クイズ](https://komaki-east-school-reorg.github.io/quiz.html): 小牧市東部（桃花台・篠岡地区）の歴史や地名、祭り、お店のご当地クイズ。確かめた事実から毎回ちがう問題を作り、答えに合わせて次の問題が変わります。親子でどうぞ。
   - 21のテーマ・全201問：歴史、桃花台のまち、祭りと伝統、特産物、自然と公園、お店1（喫茶・カフェ）、お店2（パン・お菓子）、地名と読み方、戦国と昔の村、川・道・産業と目じるし、お店3（ごはん処）、お店4（農園・直売）、地域クラブと活動、会社とものづくり、催しと地域の取組、郡誌1（昔の村）、郡誌2（寺社と伝説）、郡誌3（山の産物）、飛行船1（桃花台の歩み）、飛行船2（古墳と自然）、医療と健康
+- [町名から学校を調べる](https://komaki-east-school-reorg.github.io/map.html#town-lookup): 大城小学校区は、再編で東と西に分かれます。町名を選ぶと、令和9年度からの小学校と中学校がわかります。（学校の場所（地図）｜桃花台東・西小中学校と町名から学校を調べる）
+- [月別カレンダー・お子さんの学年で見る・予定をカレンダーに追加（.ics）](https://komaki-east-school-reorg.github.io/schedule.html): 小牧市東部（桃花台・篠岡地区）の学校再編の予定を、説明会・意見交換会から2027年4月の開校、入学・進級の準備までまとめています。月別カレンダーと、お子さんの学年で見る予定もあります。 一度登録すれば、このページの予定の追加や変更が、お使いのカレンダーに自動で届きます。
 
 ## ページ
 
@@ -38,7 +40,7 @@
   - [意思決定のプロセス](https://komaki-east-school-reorg.github.io/about.html#process)
   - [ことばメモ](https://komaki-east-school-reorg.github.io/about.html#glossary)
   - [ほかの地区や、となりのまちでは？](https://komaki-east-school-reorg.github.io/about.html#nearby)
-- [スケジュール](https://komaki-east-school-reorg.github.io/schedule.html): 学校再編の説明会・意見交換会・実施予定など、計画全体のスケジュールをまとめています。
+- [スケジュール｜小牧市東部の学校再編はいつから（2027年4月開校まで）](https://komaki-east-school-reorg.github.io/schedule.html): 小牧市東部（桃花台・篠岡地区）の学校再編の予定を、説明会・意見交換会から2027年4月の開校、入学・進級の準備までまとめています。月別カレンダーと、お子さんの学年で見る予定もあります。
   - [入学・進級までの流れ](https://komaki-east-school-reorg.github.io/schedule.html#prep)
 - [よくある質問と賛否の声](https://komaki-east-school-reorg.github.io/faq.html): 市の公式情報にもとづくQ&A32問に加え、賛成・反対・中立の声とパブリックコメント142件の論点を掲載しています。
   - [よくある質問](https://komaki-east-school-reorg.github.io/faq.html#qa)
@@ -72,7 +74,7 @@
   - [東部まちづくりプラットフォーム](https://komaki-east-school-reorg.github.io/community.html#platform)
   - [東部振興構想の見直しと桃花台の土地利用](https://komaki-east-school-reorg.github.io/community.html#tobu-kousou)
   - [都市計画の動き（東部地域）](https://komaki-east-school-reorg.github.io/community.html#toshikeikaku)
-- [学校の場所（地図）](https://komaki-east-school-reorg.github.io/map.html): 篠岡地区の再編前の8校と再編後の4校の場所を、Googleマップで確かめられます。東西それぞれの統合先も載せています。大城小学校区は町名から学校を調べられます。
+- [学校の場所（地図）｜桃花台東・西小中学校と町名から学校を調べる](https://komaki-east-school-reorg.github.io/map.html): 小牧市東部・桃花台（篠岡地区）の、再編前の8校と2027年4月からの4校（桃花台東・西の小学校と中学校）の場所を、Googleマップで確かめられます。大城小学校区は町名から新しい学校を調べられます。
   - [エリア概要マップ](https://komaki-east-school-reorg.github.io/map.html#overview)
   - [再編前の学校の場所](https://komaki-east-school-reorg.github.io/map.html#before)
   - [再編後の4校の位置](https://komaki-east-school-reorg.github.io/map.html#after)
