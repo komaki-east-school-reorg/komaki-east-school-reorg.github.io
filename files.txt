@@ -104,6 +104,8 @@ favicon.svg                 ブラウザタブに表示されるサイトアイ�
 img/og-image.png            SNSシェア時に表示されるOGP用サムネイル画像。
 img/og-pubcom.png           パブコメジェネレータ専用の共有カード画像（1200×630、2026-12-15）。pubcom.html の og:image。
 img/og-quiz.png             東部たんけんクイズ専用の共有カード画像（1200×630、2026-12-15）。quiz.html の og:image。
+img/og-map.png              学校の場所専用の共有カード画像（1200×630、2026-12-16）。map.html の og:image。
+img/og-schedule.png         スケジュール専用の共有カード画像（1200×630、2026-12-16）。schedule.html の og:image。
 img/icon-192.png / icon-512.png / icon-maskable-512.png / icon-180.png  ウェブアプリのアイコン（favicon.svg の桃の花を描き直したもの。180 は iPhone のホーム画面用）。
 
 ■ ページ別辞書（自動生成）
