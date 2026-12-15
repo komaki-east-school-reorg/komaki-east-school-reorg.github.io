@@ -433,10 +433,12 @@
   function applyPageMeta(dict, lang) {
     var loc = document.querySelector('meta[property="og:locale"]');
     if (loc && OG_LOCALE[lang]) loc.setAttribute('content', OG_LOCALE[lang]);
-    if (dict.og_image_alt) {
+    // 専用のカード画像を持つページ（pubcom・quiz、2026-12-15）は og_image_alt_<ページID> を使う
+    var ogAlt = dict['og_image_alt_' + PAGE_ID] || dict.og_image_alt;
+    if (ogAlt) {
       ['meta[property="og:image:alt"]', 'meta[name="twitter:image:alt"]'].forEach(function (sel) {
         var el = document.querySelector(sel);
-        if (el) el.setAttribute('content', dict.og_image_alt);
+        if (el) el.setAttribute('content', ogAlt);
       });
     }
     var existing = document.getElementById('webpage-jsonld');

@@ -4299,7 +4299,9 @@ window.KomakiGrade = (function () {
     var card = document.createElement('div');
     card.className = 'share-preview-card';
     var img = document.createElement('img');
-    img.src = 'img/og-image.png?v=20261011';
+    // 専用のカード画像を持つページ（pubcom・quiz、2026-12-15）もあるので、そのページの og:image を読む
+    var ogImg = document.querySelector('meta[property="og:image"]');
+    img.src = (ogImg && ogImg.getAttribute('content') || '').replace(/^https?:\/\/[^\/]+\//, '') || 'img/og-image.png?v=20261011';
     img.width = 1200; img.height = 630;
     img.alt = '';
     img.loading = 'lazy';
