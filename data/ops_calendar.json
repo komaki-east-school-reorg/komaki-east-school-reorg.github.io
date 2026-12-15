@@ -12,8 +12,8 @@
       "id": "reach-tools-review",
       "due": "2027-01-18",
       "notice_days": 7,
-      "title": "ツール2ページ（パブコメジェネレータ・クイズ）の検索・AI対策の効き目を見て、ほかのページに広げるか決める",
-      "how": "2026-12-15 に題名・説明文・構造化データ（WebApplication／Quiz）・JS なしで読む本文（build_tool_static.py）・llms.txt の「ツール」の節・専用のカード画像を入れた。① Search Console で pubcom.html・quiz.html が登録され、「パブコメ」「クイズ」「桃花台」を含む語で表示が出ているか（数字はユーザーから受け取る。目標の数字は決めない） ② 週報（📈）の参照元に検索・AI（chatgpt.com・perplexity.ai など）が出ているか ③ 主な AI に「小牧市 パブコメ 書き方」などを尋ねて引用されるか。効いていれば docs/claude/seo.md「ツールのページを単独で見つけてもらう」の候補（題名＝about・schedule・map・clubs／JS なしの本文＝map・schedule・index・community／構造化データ＝schedule・map・history・shinooka／カード画像＝faq・schedule・map・review）から順番を決めてユーザーに計画を出す。"
+      "title": "ツール2ページ（パブコメジェネレータ・クイズ）と map・schedule の検索・AI対策の効き目を見て、ほかのページに広げるか決める",
+      "how": "2026-12-15 に題名・説明文・構造化データ（WebApplication／Quiz）・JS なしで読む本文（build_tool_static.py）・llms.txt の「ツール」の節・専用のカード画像を入れた。（同日 map.html・schedule.html にも題名・説明文・構造化データ・llms・専用画像を広げた）① Search Console で pubcom.html・quiz.html・map.html・schedule.html が登録され、「パブコメ」「クイズ」「桃花台」「桃花台東小学校」「学校再編 いつ」などを含む語で表示が出ているか（数字はユーザーから受け取る。目標の数字は決めない） ② 週報（📈）の参照元に検索・AI（chatgpt.com・perplexity.ai など）が出ているか ③ 主な AI に「小牧市 パブコメ 書き方」などを尋ねて引用されるか。効いていれば docs/claude/seo.md「ツールのページを単独で見つけてもらう」の候補（題名＝about・schedule・map・clubs／JS なしの本文＝map・schedule・index・community／構造化データ＝schedule・map・history・shinooka／カード画像＝faq・schedule・map・review）から順番を決めてユーザーに計画を出す。"
     },
     {
       "id": "reach-enrollment-guide",

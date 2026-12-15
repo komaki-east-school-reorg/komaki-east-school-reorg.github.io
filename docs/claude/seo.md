@@ -42,7 +42,10 @@ Google has restricted `FAQPage` rich results to authoritative government and hea
 - **静的な構造化データ**（`build_static_seo.py`、各ページ `<head>` の `SEO:BEGIN〜END`）：日本語の `WebPage`・`BreadcrumbList`、faq.html は `FAQPage`。`i18n.js` が同じ id を上書きするので二重にならない（こどもむけでは WebPage を消す）。**publisher は書かない・日付は入れない**（dateModified は PAGE RECENT）。古くても読者には見えないので check 31 は警告だけ、週1回の `site_lint.py` と番号照合（check-contacts.yml）で作り直す。題名・説明文・パンくず・faq_q*/faq_a* を変えたら回す。ページを足したら回せば自動で入る。
 - **JS 無効のときの一覧**：トップと community.html の自動取得の一覧に `<noscript>` で feed.xml への案内（日本語だけ）。
 
-## ツールのページを単独で見つけてもらう（2026-12-15 ユーザー指示）
+## ツールのページを単独で見つけてもらう（2026-12-15 ユーザー指示。同日 map・schedule にも広げた）
+
+**広げた先（2026-12-15）**：map.html と schedule.html（ユーザーが候補から選んだ）。2ページとも主な中身は HTML にあるので、JS なしの本文は作らず、題名・説明文（14言語）・構造化データ（`build_static_seo.py` の `map_jsonld()`＝再編後の4校の `ItemList`〈`School`〉、`schedule_jsonld()`＝予定ページ `events/*.html` の `ItemList`）・llms.txt の「ツール」の節（町名から学校を調べる、月別カレンダー・学年で見る・.ics）・専用のカード画像。**題名の例外（Search Console を待たない）は pubcom・quiz・map・schedule の4ページ**。schedule の `ItemList` は予定ページを作り直したら古くなる（check 31 は警告だけ、`site_lint.py` が週1回知らせる）ので、`build_event_pages.py` のあとに `build_static_seo.py` も回す。
+
 
 「パブコメジェネレータ」「東部たんけんクイズ」を、サイトの一部としてだけでなく、単独でも検索エンジンや生成AIから見つかりやすくする。どちらも JavaScript で中身を組み立てるので、JS を動かさないクローラには本文がほとんど見えなかった（クイズ 474字・ジェネレータ 1,949字）。
 
