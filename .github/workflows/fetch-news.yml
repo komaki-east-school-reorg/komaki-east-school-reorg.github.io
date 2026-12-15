@@ -313,6 +313,23 @@ jobs:
             git push
           fi
 
+      # ツールのページ（pubcom.html・quiz.html）の、JavaScript なしで読む本文（build_tool_static.py、2026-12-15）。
+      # 「いま募集している案件」は今日の日付で変わるので、ほかに変化が無い日も毎日作り直す。AI は使わない。
+      - name: Refresh static text of tool pages
+        continue-on-error: true
+        run: |
+          python3 .github/scripts/build_tool_static.py
+          if git diff --quiet -- pubcom.html quiz.html; then
+            echo "Nothing to commit"
+          else
+            git config user.name  "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add pubcom.html quiz.html
+            git commit -m "chore: refresh static text of tool pages [skip ci]" -- pubcom.html quiz.html
+            git pull --rebase --autostash
+            git push
+          fi
+
       - name: Open issue for content changes
         id: issue
         if: steps.report.outputs.pages_changed == 'true'

@@ -10,6 +10,42 @@
 - 14言語で読めます（URL に ?lang=en / pt / vi / tl / es / zh / id / ko / ne / tr / my / ur / th）。この案内と本文は日本語です。
 - 最新の動き：Atom フィード https://komaki-east-school-reorg.github.io/feed.xml 、予定：https://komaki-east-school-reorg.github.io/calendar.ja.ics 、全文：https://komaki-east-school-reorg.github.io/llms-full.txt
 
+## ツール
+
+このサイトには、JavaScript で動く2つのツールがあります。どちらも無料で、登録はいりません。ジェネレータに入力した内容は、読者が AI を使うと選んだときを除いて端末の外に送らず、クイズの記録も端末の中だけに残ります。
+
+- [パブコメジェネレータ｜小牧市のパブリックコメント意見文づくり](https://komaki-east-school-reorg.github.io/pubcom.html): 小牧市のパブリックコメント（パブコメ・意見募集）に出す意見文を、質問に答えるだけで作れる無料のツール。書き方が分からなくても、該当箇所・要旨・修正案・理由の順に整います。入力は端末の外に出ません。
+  - 選択肢は書き方の例で、当サイトは意見の中身を決めません。できた文は、市の案件ページにある方法で本人が提出します。
+  - 要約のページがある案件（募集期間。最新の募集状況は市の案件ページで確かめてください）：
+    - [第5次小牧市男女共同参画基本計画ハーモニー5（案）に関するパブリックコメント](https://komaki-east-school-reorg.github.io/pubcom/53002.html)（2026年12月1日〜2027年1月5日）
+    - [東部振興構想中間見直し(案)に関するパブリックコメント](https://komaki-east-school-reorg.github.io/pubcom/53096.html)（2026年11月27日〜2026年12月28日）
+    - [第2次小牧市教育大綱及び第2次小牧市教育振興基本計画（案）に係る意見募集について](https://komaki-east-school-reorg.github.io/pubcom/53093.html)（2026年11月27日〜2026年12月28日）
+    - [小牧市まちづくり推進計画第3次基本計画（案）に係る意見募集について](https://komaki-east-school-reorg.github.io/pubcom/53074.html)（2026年11月27日〜2026年12月28日）
+- [東部たんけんクイズ｜桃花台・篠岡のご当地クイズ](https://komaki-east-school-reorg.github.io/quiz.html): 小牧市東部（桃花台・篠岡地区）の歴史や地名、祭り、お店のご当地クイズ。確かめた事実から毎回ちがう問題を作り、答えに合わせて次の問題が変わります。親子でどうぞ。
+  - 21のテーマ・全201問：歴史、桃花台のまち、祭りと伝統、特産物、自然と公園、お店1（喫茶・カフェ）、お店2（パン・お菓子）、地名と読み方、戦国と昔の村、川・道・産業と目じるし、お店3（ごはん処）、お店4（農園・直売）、地域クラブと活動、会社とものづくり、催しと地域の取組、郡誌1（昔の村）、郡誌2（寺社と伝説）、郡誌3（山の産物）、飛行船1（桃花台の歩み）、飛行船2（古墳と自然）、医療と健康
+  - 各テーマの問いの例（答えはクイズで確かめる。リンクは答えを確かめられるサイト内のページ）：
+    - 歴史：小牧市にある国の史跡は、小牧山とどこ？ → https://komaki-east-school-reorg.github.io/community.html#legacy-hist
+    - 桃花台のまち：「桃花台線」の愛称は？ → https://komaki-east-school-reorg.github.io/community.html#legacy-peach
+    - 祭りと伝統：「棒の手」とは、もともと何の型？ → https://komaki-east-school-reorg.github.io/community.html#legacy-bonote
+    - 特産物：「桃花台」という名前の由来になった景色は？ → https://komaki-east-school-reorg.github.io/community.html#legacy-momo
+    - 自然と公園：大山川でゲンジボタルが飛び交うのは、いつごろ？ → https://komaki-east-school-reorg.github.io/community.html#legacy-hotaru
+    - お店1（喫茶・カフェ）：喫茶みなとで有名なモーニングは？（出典：コマキタイムズ）
+    - お店2（パン・お菓子）：ゑびすやの「信長公」の名がつくお菓子は？（出典：ゑびすや 公式サイト）
+    - 地名と読み方：地名の「陶」の読みは？（出典：葵エンジニアリング「地名の由来」）
+    - 戦国と昔の村：大草が秀吉方の拠点になった戦いは？（出典：葵エンジニアリング「地名の由来」）
+    - 川・道・産業と目じるし：スカイステージ33は地上何階建て？ → https://komaki-east-school-reorg.github.io/community.html#legacy-sky
+    - お店3（ごはん処）：「木木の釜座」は、何の創作料理のお店？（出典：木木の釜座 公式サイト）
+    - お店4（農園・直売）：上末のリッチファームで「掘る」体験ができるものは？（出典：リッチファーム 公式サイト）
+    - 地域クラブと活動：光ヶ丘チェリーズは、何のチーム？ → https://komaki-east-school-reorg.github.io/clubs.html#schools
+    - 会社とものづくり：大草の田村屋製菓が作っているお菓子は？（出典：田村屋製菓 公式サイト）
+    - 催しと地域の取組：桃花台音楽まつりを続けている団体は？ → https://komaki-east-school-reorg.github.io/community.html#legacy-music
+    - 郡誌1（昔の村）：『東春日井郡誌』によると、上末・下末のあたりの昔の名前は？ → https://komaki-east-school-reorg.github.io/history.html#hy-view
+    - 郡誌2（寺社と伝説）：福厳寺の「金剛水」は、僧が何をしているとき湧いたと伝わる？ → https://komaki-east-school-reorg.github.io/history.html#hy-temple
+    - 郡誌3（山の産物）：大山で採れた「大山砥」は何に使う石？ → https://komaki-east-school-reorg.github.io/history.html#hy-mine
+    - 飛行船1（桃花台の歩み）：桃花台の「飛行船」とは何？ → https://komaki-east-school-reorg.github.io/history.html#hikousen
+    - 飛行船2（古墳と自然）：大山川で観察されたカメは何種類？ → https://komaki-east-school-reorg.github.io/history.html#hy-turtle
+    - 医療と健康：スマイルファーム桃花台の「医食同源」。医療と源が同じなのは？（出典：スマイルファーム桃花台 公式サイト）
+
 ## 小牧市東部（篠岡地区）学校再編ナビ｜桃花台エリアの非公式でもわかりやすい地域情報メディア
 
 URL: https://komaki-east-school-reorg.github.io/

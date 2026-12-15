@@ -4368,3 +4368,10 @@ html[dir="rtl"] .nz-ladder li:not(:last-child)::after { content: "←"; right: a
 
 /* パブコメジェネレータ：空白の少ないビルマ語などの長い語が、スマートフォンの幅からはみ出さないように折り返す（2026-12-14） */
 .pcg-step, .pcg-topic, .pcg-info, .pcg-topic label { overflow-wrap: anywhere; min-width: 0; }
+
+/* ツールのページの、JavaScript なしで読む本文（build_tool_static.py。2026-12-15）。JS が動けば hidden になる */
+.tool-static { margin-block-start: 1rem; padding: 1rem 1.2rem; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--white); overflow-wrap: anywhere; }
+.tool-static[hidden] { display: none; }
+.tool-static-h { margin: .2rem 0 .5rem; font-size: 1.05rem; }
+.tool-static-list { margin: .4rem 0 0; padding-inline-start: 1.2rem; }
+.tool-static-list li { margin-block: .45rem; line-height: 1.7; }

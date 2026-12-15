@@ -104,6 +104,7 @@ The bottom of **`community.html`** lists the city's community-council event anno
 - **更新履歴**：新しくピックアップした案件（募集が終わっていないもの）を1行（「「<短い題>」の意見募集を掲載」、`auto_key: "pubcom:<ページID>"`、`link: council.html#pubcom`）。生成モードのときだけ。
 - 見出しは元の案件のページへ直リンク（`official_links.py` の `data/pubcom.json` の範囲）。出典の索引 `.../shisei/shisei/2/index.html` は許可URL（council.html と js/main.js だけ）。題名は日本語以外で `headline_i18n.json` の訳（`current_headlines()` に追加済み）。担当課は日本語のまま。FETCH STATUS の `MAP` に `pubcom-container`。
 - 【事実】だけの欄。当サイトの見方は書かない。
+- **ツールのページへ**（2026-12-15）：`fetch-news.yml` の「Refresh static text of tool pages」が毎日 `build_tool_static.py` を回し、pubcom.html の「いま意見を募集している案件」（JS なしで読む本文）を作り直す（docs/claude/seo.md「ツールのページを単独で見つけてもらう」）。
 
 ## パブリックコメント案件の要約ページ（`.github/workflows/pubcom-summary.yml`、2026-12-06）
 
@@ -156,6 +157,7 @@ The bottom of **`community.html`** lists the city's community-council event anno
 - 2026-11-22 に3つ足した（日次アイデア 11/11・11/12）：日付と曜日の食い違い（`weekday_mismatch`。年が直前に無い日付は 2025〜2027 年のどれとも合わないものだけ）、許可する市の URL の記載もれ（`permitted_sync`。`auto_gates.py` の `PERMITTED_LINKS` と CLAUDE.md・`CONTRIBUTING.txt`・`README.md`）、関連リンクの偏り（`crosslink_balance`。どこからも指されないページ・3割超が集まるページ）。
 - `build_search_index.py` は、1つの `<section>` に h2 が複数あるページ（nationwide.html）を **h2 ごとの項目に分ける**（飛び先は PAGE TOC と同じ規則）。
 - **検査を足したいときは、まずここに点検を1つ足す**（関数を書いて `CHECKS` に足す）。`auto_gates.py` に足すのは、壊れると読者に見えるものだけ — 止める検査が増えると、毎日の自動更新が小さなことで止まる。いま上げてあるのは check 28（辞書に無いキー）と 29（サイト内リンク切れ）の2つで、どちらも `site_lint.py` の関数を呼ぶ（実装は1か所）。
+- 2026-12-15：ツールのページの静的な本文の古さ（`tool_static`、`build_tool_static.py --check`）。毎朝 `fetch-news.yml` が作り直すので、古いままなら毎日の工程が止まっている。
 - 固有名詞を足したら `SHIMIN_OK`、言語を足したら `LANGS`、Issue の種類を足したら `HANDOVER.md` の表も直す（点検が食い違いを知らせる）。
 - 2026-11-11 に、点検で見つかった使われていないキー9つ（`rel_voices_*`・`rev_f11_*`・`rev_f12_*`・`rev_src_pref`・`site_op_label`）を13辞書から消した。
 

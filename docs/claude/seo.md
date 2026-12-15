@@ -42,6 +42,17 @@ Google has restricted `FAQPage` rich results to authoritative government and hea
 - **静的な構造化データ**（`build_static_seo.py`、各ページ `<head>` の `SEO:BEGIN〜END`）：日本語の `WebPage`・`BreadcrumbList`、faq.html は `FAQPage`。`i18n.js` が同じ id を上書きするので二重にならない（こどもむけでは WebPage を消す）。**publisher は書かない・日付は入れない**（dateModified は PAGE RECENT）。古くても読者には見えないので check 31 は警告だけ、週1回の `site_lint.py` と番号照合（check-contacts.yml）で作り直す。題名・説明文・パンくず・faq_q*/faq_a* を変えたら回す。ページを足したら回せば自動で入る。
 - **JS 無効のときの一覧**：トップと community.html の自動取得の一覧に `<noscript>` で feed.xml への案内（日本語だけ）。
 
+## ツールのページを単独で見つけてもらう（2026-12-15 ユーザー指示）
+
+「パブコメジェネレータ」「東部たんけんクイズ」を、サイトの一部としてだけでなく、単独でも検索エンジンや生成AIから見つかりやすくする。どちらも JavaScript で中身を組み立てるので、JS を動かさないクローラには本文がほとんど見えなかった（クイズ 474字・ジェネレータ 1,949字）。
+
+- **題名**：頭（ツール名）はそのまま、「｜」のあとに検索で使われる語を足す（「パブコメジェネレータ｜小牧市のパブリックコメント意見文づくり」「東部たんけんクイズ｜桃花台・篠岡のご当地クイズ」）。**「題名は Search Console の語を受け取ってから」の例外は、この2ページだけ**（ユーザー決定）。説明文に「パブコメ」「書き方」「無料」、クイズは「小牧市東部（桃花台・篠岡地区）」「親子」。
+- **種類を伝える構造化データ**：`build_static_seo.py` の `tool_jsonld()` が pubcom.html に `WebApplication`、quiz.html に `Quiz`（id `app-jsonld`、`i18n.js` は触らない）。文は辞書（`pcg_h`・`quiz_h`・`pcg_about_li*`）・`<head>`・`data/quiz/ja.json` のテーマ名から取る。**publisher と評価（aggregateRating）は書かない**。
+- **JS なしで読む本文**：`build_tool_static.py` が `TOOL-STATIC:BEGIN〜END` に日本語で書く — ジェネレータは「いま意見を募集している案件」（`pubcom.js` の `openCases()` と同じく今日の日付で決める）と、終わった案件のうち要約ページのあるもの。クイズは21テーマ・問題数・各テーマの問い1つ（**答えは出さない**。サイトの中に確かめ先 `more` のある問いを優先してリンク、無ければ出典の名前）。JS が動けば `pubcom.js`・`quiz.js` が `#pcg-static`・`#quiz-static` を隠す（同じ中身を表示言語で出すため）。見出しは `h3.tool-static-h`（PAGE TOC に入れない）、検索の索引にも入れない（`SKIP_CLASSES` の `tool-static`）。毎朝 `fetch-news.yml` が作り直してコミットする（日付で変わるため）。古さは `site_lint.py` が知らせる。
+- **llms.txt / llms-full.txt**：冒頭に「## ツール」の節（`build_llms.py` の `tools()`）。日付で変わるものは入れない（check 30 が日によって落ちないように）— 要約のある案件は `pubcom_summary_index.json` の控えから、クイズのテーマと問いの例は `build_tool_static.quiz_items()` から。
+- **専用のカード画像**：`img/og-pubcom.png`・`img/og-quiz.png`（下絵をユーザーに見せてから）。共有欄の「共有するとこう見える」は各ページの `og:image` を読む。
+- **ほかのページへの展開**は、公開から約4週後（`data/ops_calendar.json` の `reach-tools-review`）に、Search Console の語・週報の参照元（検索・AI）・AI での引用を見て決める。候補：題名＝about・schedule・map・clubs／JS なしの本文＝map・schedule・index・community／構造化データ＝schedule・map・history・shinooka／カード画像＝faq・schedule・map・review。
+
 ## ウェブアプリ化（ホーム画面に追加。2026-10-17 ユーザー指示）
 
 「📲 アプリにする」でサイトをホーム画面に置け、アイコンから全画面で開ける。仕組みは3つ。

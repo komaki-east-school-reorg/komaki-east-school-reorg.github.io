@@ -9,6 +9,13 @@
       "how": "① 週次の利用状況（📈）と Search Console から、週の閲覧数・参照元・入口ページ・表示回数が多いのにクリックの少ない検索語を書き出す（目標の数字は決めない） ② その検索語をもとに meta_title_* / meta_desc_*（13辞書）を書き直す（宣伝文にしない）→ build_page_dicts.py・build_manifest.py・build_search_index.py。紙の案内は作らない（2026-11-16 ユーザー決定）。"
     },
     {
+      "id": "reach-tools-review",
+      "due": "2027-01-18",
+      "notice_days": 7,
+      "title": "ツール2ページ（パブコメジェネレータ・クイズ）の検索・AI対策の効き目を見て、ほかのページに広げるか決める",
+      "how": "2026-12-15 に題名・説明文・構造化データ（WebApplication／Quiz）・JS なしで読む本文（build_tool_static.py）・llms.txt の「ツール」の節を入れた（専用のカード画像はユーザーが下絵を承認してから）。① Search Console で pubcom.html・quiz.html が登録され、「パブコメ」「クイズ」「桃花台」を含む語で表示が出ているか（数字はユーザーから受け取る。目標の数字は決めない） ② 週報（📈）の参照元に検索・AI（chatgpt.com・perplexity.ai など）が出ているか ③ 主な AI に「小牧市 パブコメ 書き方」などを尋ねて引用されるか。効いていれば docs/claude/seo.md「ツールのページを単独で見つけてもらう」の候補（題名＝about・schedule・map・clubs／JS なしの本文＝map・schedule・index・community／構造化データ＝schedule・map・history・shinooka／カード画像＝faq・schedule・map・review）から順番を決めてユーザーに計画を出す。"
+    },
+    {
       "id": "reach-enrollment-guide",
       "due": "2027-01-05",
       "notice_days": 14,

@@ -17,8 +17,12 @@ meta_title_* / meta_desc_*、ページの並びは sitemap.xml。自動取得の
 build_search_index.py のあとに実行すること。
 """
 import json
+import os
 import re
 import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import build_tool_static as tool_static  # noqa: E402  ツールの中身（JS で組み立てる部分）を llms にも
 
 ORIGIN = "https://komaki-east-school-reorg.github.io/"
 OFFICIAL = "https://www.city.komaki.aichi.jp/admin/soshiki/kyoiku/kyouikusoumu/303/index.html"
@@ -82,11 +86,37 @@ def head(ja):
     ]
 
 
+def tools(ja, full=False):
+    """「## ツール」の節（2026-12-15 ユーザー指示「パブコメジェネレータや東部たんけんクイズ単独でも
+    検索エンジンや生成AIからのアクセスに掛かりやすく」）。2つのツールは JavaScript で動くので、
+    何ができるかと中身（要約のある案件・クイズのテーマと問いの例）をここに書く。
+    日付で変わるもの（いま募集中かどうか）は入れない — --check（check 30）が日によって落ちないように。"""
+    out = ["## ツール", "",
+           "このサイトには、JavaScript で動く2つのツールがあります。どちらも無料で、登録はいりません。ジェネレータに入力した内容は、読者が AI を使うと選んだときを除いて端末の外に送らず、クイズの記録も端末の中だけに残ります。", ""]
+    out.append(f"- [{title(ja, 'pubcom')}]({url('pubcom')}): {clean(ja.get('meta_desc_pubcom'))}")
+    out.append("  - 選択肢は書き方の例で、当サイトは意見の中身を決めません。できた文は、市の案件ページにある方法で本人が提出します。")
+    cases = tool_static.summary_cases()
+    if cases:
+        out.append("  - 要約のページがある案件（募集期間。最新の募集状況は市の案件ページで確かめてください）：")
+        for c in cases:
+            when = f"（{tool_static.jdate(c['start'])}〜{tool_static.jdate(c['end'])}）" if c["start"] and c["end"] else ""
+            out.append(f"    - [{clean(c['title'])}]({ORIGIN}pubcom/{c['id']}.html){when}")
+    items, total = tool_static.quiz_items()
+    out.append(f"- [{title(ja, 'quiz')}]({url('quiz')}): {clean(ja.get('meta_desc_quiz'))}")
+    out.append(f"  - {len(items)}のテーマ・全{total}問：" + "、".join(clean(it["name"]) for it in items))
+    if full:
+        out.append("  - 各テーマの問いの例（答えはクイズで確かめる。リンクは答えを確かめられるサイト内のページ）：")
+        for it in items:
+            tail = f" → {ORIGIN}{it['href']}" if it["href"] else (f"（出典：{it['src']}）" if it["src"] else "")
+            out.append(f"    - {clean(it['name'])}：{clean(it['q'])}{tail}")
+    return out + [""]
+
+
 def build(idx, ja, order):
     by_page = {}
     for page, frag, heading, text in idx["items"]:
         by_page.setdefault(page, []).append((frag, clean(heading), clean(text)))
-    lines = head(ja) + ["## ページ", ""]
+    lines = head(ja) + tools(ja) + ["## ページ", ""]
     for page in order:
         lines.append(f"- [{title(ja, page)}]({url(page)}): {clean(ja.get(f'meta_desc_{page}'))}")
         for frag, heading, _ in by_page.get(page, []):
@@ -98,7 +128,7 @@ def build(idx, ja, order):
               ""]
     index = "\n".join(lines)
 
-    full = head(ja)
+    full = head(ja) + tools(ja, full=True)
     for page in order:
         full += [f"## {title(ja, page)}", "", f"URL: {url(page)}", ""]
         if page in VIEW_PAGES:

@@ -722,6 +722,15 @@ def static_seo():
     return [] if r.returncode == 0 else [r.stdout.strip() + "（build_static_seo.py を実行してコミット）"]
 
 
+def tool_static():
+    """ツールのページの JS なしで読む本文（build_tool_static.py の TOOL-STATIC:BEGIN〜END）が古くないか（2026-12-15）。
+    毎朝 fetch-news.yml が作り直すので、古いままなら毎日の工程が止まっている。読者には見えないので止めない。"""
+    import subprocess
+    r = subprocess.run([sys.executable, ".github/scripts/build_tool_static.py", "--check"],
+                       capture_output=True, text=True)
+    return [] if r.returncode == 0 else [(r.stdout.strip() or r.stderr.strip()) + "（build_tool_static.py を実行してコミット）"]
+
+
 def pubcom_gen_topics():
     """募集中のパブリックコメントに、パブコメジェネレータの箇所の中身（data/pubcom_gen/cases/<ID>.json）があるか（2026-12-12）。
     ジェネレータは募集中の案件をすべて対象にする（2026-12-06 ユーザー指示）。無くても共通の質問だけで動くので、止めずに知らせる。
@@ -820,6 +829,7 @@ CHECKS = [
     ("許可する市の URL の記載もれ", permitted_sync),
     ("関連リンクの偏り", crosslink_balance),
     ("静的な構造化データの古さ", static_seo),
+    ("ツールのページの静的な本文の古さ", tool_static),
     ("パブコメジェネレータの箇所の中身・画面の文", pubcom_gen_topics),
     ("パブコメの要約ページが無い募集中の案件", pubcom_summary_missing),
     ("1年以上確かめていないパブコメの実例", pubcom_examples_old),

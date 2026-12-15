@@ -1208,6 +1208,8 @@
       cleanDrafts();
       st = fresh('');
       root.hidden = false;
+      var stat = document.getElementById('pcg-static');   // JS なしで読む案件の一覧（build_tool_static.py）。同じものを選択肢で出すので隠す
+      if (stat) stat.hidden = true;
       if (first) choose(first.id); else render();
     }).catch(function () {
       var err = document.getElementById('pcg-error');

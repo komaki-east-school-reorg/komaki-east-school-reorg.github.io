@@ -147,7 +147,8 @@ sitemap.xml                 全11ページのサイトマップ。各URLに14言
 .github/scripts/build_page_dicts.py  data/i18n/pages/ を生成する。辞書やHTMLのdata-i18nを変えたら実行してコミットすること。--check で鮮度検証のみ。
 .github/scripts/build_search_index.py  data/search/ を生成する（サイト内検索の索引）。辞書やページの文を変えたら実行してコミットすること。--check で鮮度検証のみ（auto_gates.py check 23）。
 .github/scripts/build_llms.py       llms.txt / llms-full.txt を生成する。build_search_index.py のあとに実行。--check で鮮度検証（auto_gates.py check 30）。
-.github/scripts/build_static_seo.py 各ページ <head> の SEO:BEGIN〜END に WebPage・BreadcrumbList（faq.html は FAQPage も）の JSON-LD を書く。--check（auto_gates.py check 31 は警告だけ、site_lint.py が週1回知らせる）。
+.github/scripts/build_static_seo.py 各ページ <head> の SEO:BEGIN〜END に WebPage・BreadcrumbList（faq.html は FAQPage も）の JSON-LD を書く。（pubcom.html は WebApplication・quiz.html は Quiz も、2026-12-15）--check（auto_gates.py check 31 は警告だけ、site_lint.py が週1回知らせる）。
+.github/scripts/build_tool_static.py pubcom.html・quiz.html の TOOL-STATIC:BEGIN〜END に、JavaScript なしで読む本文（募集中の案件／クイズのテーマと問いの例、日本語）を書く。毎朝 fetch-news.yml が実行。--check（site_lint.py が知らせる）。
 .github/scripts/build_crosslinks.py  data/crosslinks/ を生成する（関連リンク）。build_search_index.py のあとに実行してコミットすること。--check で鮮度検証のみ（auto_gates.py check 27）、--show で選ばれた組み合わせを一覧。
 .github/scripts/build_qr.py         共有欄の「QR」ボタンが使うQRコード（qr/<ページ>.<言語>.svg）を生成する。segnoが必要（pip install segno）。--check で鮮度検証のみ。
 .github/scripts/auto_gates.py       自動更新のガードレール検証（編集範囲・スキーマ・ja/enキー一致・こどもモード1行の長さ・ページ別辞書の鮮度・外部リンク規則・出典実在チェック）。exit 0=合格/3=変更なし/1=不合格。

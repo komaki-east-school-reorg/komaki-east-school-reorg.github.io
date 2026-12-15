@@ -571,9 +571,19 @@
       if (!r.ok) throw new Error('facts');
       return r.json();
     }).catch(function () { return null; });   // 読めなければ、手書きの問いだけで出題する
-    Promise.all([fetch('data/quiz/' + l + '.json').then(function (res) {
-      if (!res.ok) throw new Error('quiz');
-      return res.json();
+    // 問題の訳がまだない言語（ur・th、2026-12-15 時点）は英語で出す（i18n.js と同じく英語で補う）。
+    // それまでは 404 で欄ごと消えていた。英語で出す部分には lang="en"・左から右を付ける。
+    var used = l;
+    function getQuiz(x) {
+      return fetch('data/quiz/' + x + '.json').then(function (res) {
+        if (!res.ok) throw new Error('quiz');
+        return res.json();
+      });
+    }
+    Promise.all([getQuiz(l).catch(function (e) {
+      if (l === 'ja' || l === 'en' || l === 'ja-kids') throw e;
+      used = 'en';
+      return getQuiz('en');
     }), getMeta, getFacts]).then(function (got) {
       if (l !== loaded) return;
       var first = !byId;
@@ -584,11 +594,17 @@
       byId = {};
       items.forEach(function (it) { byId[it.id] = it; });
       engine = Engine(items, meta, state);
-      gen = facts ? Gen(facts, ui, l) : null;
+      gen = facts ? Gen(facts, ui, used) : null;
+      [box, mapBox.querySelector('.quiz-map-grid')].forEach(function (e) {   // 見出しは辞書の言語のままなので、問題と制覇マップの中だけ
+        if (!e) return;
+        if (used !== l) { e.lang = 'en'; e.dir = 'ltr'; } else { e.removeAttribute('lang'); e.removeAttribute('dir'); }
+      });
       // 言語が変わったとき、組み立てた問題が出ていたら新しい回にする（その言語で作り直せないため）
       if (!first && round.some(function (r) { return r && !byId[r.id]; })) newRound();
       if (first) newRound();
       box.hidden = false;
+      var stat = document.getElementById('quiz-static');   // JS なしで読むテーマと問いの例（build_tool_static.py）。クイズが動いたら隠す
+      if (stat) stat.hidden = true;
       draw();
       drawMap();
     }).catch(function () { if (!byId) box.hidden = true; });
