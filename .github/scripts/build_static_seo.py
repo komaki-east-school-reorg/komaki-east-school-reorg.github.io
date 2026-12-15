@@ -11,6 +11,7 @@ i18n.js は同じ id（webpage-jsonld / breadcrumb-jsonld / faq-jsonld）の要�
   WebPage        ：全ページ（404・voices を除く）。<title>・meta description・canonical から。
                    publisher は書かない（公式に見せないため。index.html の WebSite と同じ方針）。
   BreadcrumbList ：.breadcrumb のあるページ。静的な日本語の文字から。
+  WebApplication／Quiz：pubcom.html／quiz.html だけ（tool_jsonld、id は app-jsonld。2026-12-15）。
   FAQPage        ：faq.html だけ。data/i18n/ja.json の faq_q<N> / faq_a<N> の連番から（最初の欠番で止まる）。
 
 書く場所は各ページの <!-- SEO:BEGIN … --> 〜 <!-- SEO:END --> の間だけ（無ければ </head> の直前に作る）。
@@ -120,6 +121,59 @@ def faq_items(ja):
     return out
 
 
+def tool_jsonld(page, src, ja, canonical, origin, site_name, image):
+    """ツールのページに、種類を伝える型（2026-12-15 ユーザー指示「パブコメジェネレータや東部たんけんクイズ
+    単独でも検索エンジンや生成AIからのアクセスに掛かりやすく」）。
+    pubcom.html＝WebApplication、quiz.html＝Quiz。id は app-jsonld（i18n.js は触らない）。
+    publisher と評価（aggregateRating）は書かない — 公式に見せない・作り話の評価を書かない。
+    文は辞書（ja / en）と <head> から取り、ここに文を書き足さない（辞書とずれないように）。"""
+    if page not in ("pubcom.html", "quiz.html"):
+        return None
+    try:
+        with open("data/i18n/en.json", encoding="utf-8") as f:
+            en = json.load(f)
+    except (OSError, ValueError):
+        en = {}
+    langs = [h for h in re.findall(r'<link rel="alternate" hreflang="([^"]+)"', src) if h != "x-default"]
+    key = "pcg_h" if page == "pubcom.html" else "quiz_h"
+    data = {
+        "@context": "https://schema.org",
+        "name": strip_tags(ja.get(key, "")),
+        "alternateName": strip_tags(en.get(key, "")),
+        "description": meta(src, "name", "description"),
+        "url": canonical,
+        "inLanguage": langs,
+        "isAccessibleForFree": True,
+        "isPartOf": {"@type": "WebSite", "name": site_name, "url": origin},
+        "image": image,
+    }
+    if page == "pubcom.html":
+        data.update({
+            "@type": "WebApplication",
+            "applicationCategory": "UtilitiesApplication",
+            "operatingSystem": "Web ブラウザ（JavaScript）",
+            "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"},
+            "featureList": [strip_tags(ja[k]) for k in ("pcg_about_li1", "pcg_about_li2", "pcg_about_li4") if ja.get(k)],
+            "about": [{"@type": "Thing", "name": "パブリックコメント（意見公募手続）"},
+                      {"@type": "City", "name": "小牧市", "containedInPlace": {"@type": "State", "name": "愛知県"}}],
+        })
+    else:
+        try:
+            with open("data/quiz/ja.json", encoding="utf-8") as f:
+                ui = json.load(f).get("ui", {})
+        except (OSError, ValueError):
+            ui = {}
+        themes = [re.sub(r"\d+（", "（", strip_tags(ui[k])) for k in sorted(ui) if re.fullmatch(r"th_[a-z]", k)]  # 「お店1（…）」の通し番号は外す
+        data.update({
+            "@type": "Quiz",
+            "learningResourceType": "クイズ",
+            "keywords": ", ".join(themes),
+            "about": [{"@type": "Place", "name": n, "containedInPlace": {"@type": "City", "name": "小牧市"}}
+                      for n in ("桃花台", "篠岡地区")],
+        })
+    return {k: v for k, v in data.items() if v not in ("", None, [])}
+
+
 def script(id_, payload):
     body = json.dumps(payload, ensure_ascii=False, indent=2).replace("</", "<\\/")
     body = "\n".join("  " + line for line in body.splitlines())
@@ -156,6 +210,9 @@ def build(page, src, ja):
             parts.append(script("faq-jsonld", {
                 "@context": "https://schema.org", "@type": "FAQPage",
                 "inLanguage": "ja", "mainEntity": items}))
+    app = tool_jsonld(page, src, ja, canonical, origin, site_name, image)
+    if app:
+        parts.append(script("app-jsonld", app))
     return "  " + BEGIN + "\n" + "\n".join(parts) + "\n  " + END + "\n"
 
 
