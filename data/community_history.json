@@ -278,6 +278,30 @@
    "place": "篠岡小学校"
   },
   {
+   "key": "sched:51",
+   "title": "ありがとう篠岡小",
+   "badge": "citizen",
+   "start": "2027-01-09",
+   "date": "2027-01-09",
+   "page": "events/2027-01-09-51.html",
+   "names": {
+    "ja": "ありがとう篠岡小",
+    "en": "Arigato Shinooka-sho",
+    "pt": "Arigato Shinooka-sho",
+    "vi": "Arigato Shinooka-sho",
+    "tl": "Arigato Shinooka-sho",
+    "es": "Arigato Shinooka-sho",
+    "zh": "感谢篠冈小",
+    "id": "Arigato Shinooka-sho",
+    "ko": "고마워요 시노오카 초등학교",
+    "ne": "धन्यवाद सिनोओका प्राथमिक विद्यालय",
+    "tr": "Arigato Shinooka-sho",
+    "my": "Arigato Shinooka-sho",
+    "ur": "شکریہ شینوؤکا پرائمری",
+    "th": "ขอบคุณ ประถมชิโนโอกะ"
+   }
+  },
+  {
    "key": "https://www.city.komaki.aichi.jp/admin/soshiki/kenkouikigai/sasaeai/3/3_2/chiikikyougikaievent/52817.html",
    "title": "大城小学校区地域協議会 シニアのためのスマホ使い方相談会",
    "badge": "council",

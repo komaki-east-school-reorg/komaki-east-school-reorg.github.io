@@ -327,6 +327,10 @@ PERMITTED_INSTAGRAM = {
     # 大にこにこ祭り ニコサイ（主催：にこにこマルシェ。市の東部地域トライアル活動）。
     # 同じく「地域の取組」欄を描くページだけ（2026-11-15 ユーザー指示）
     "instagram.com/2525marche.komaki": ("community.html", "index.html"),
+    # 「ありがとう篠岡小」（2027-01-09、篠岡小・篠岡中の閉校記念イベント）のチラシを紹介した投稿のアカウント。
+    # 主催者のホームページ・Instagram がまだ無いため、発信元ではなく「参考」の行（ref_url）にだけ張る。
+    # 同じく「地域の取組」欄を描くページだけ（2026-12-18 ユーザー指示）
+    "instagram.com/clown_canon": ("community.html", "index.html"),
     # 校区内で活動している地域クラブ（clubs.html のみ。2026-09-22 ユーザー指示）。
     # いずれもクラブ自身の発信で、計画の内容・数値・日程の根拠には決して使わない。
     "instagram.com/rikimaru_sport_club": ("clubs.html",),

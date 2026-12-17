@@ -572,6 +572,16 @@ DESCRIPTION:Estas datas foram reunidas por um site de moradores. Confirme
 URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=pt
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-09-komaki-saihen@komaki-east-school-reorg.github.io
+DTSTAMP:20270109T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Arigato Shinooka-sho (moradores)
+DESCRIPTION:Estas datas foram reunidas por um site de moradores. Confirme
+  o aviso oficial nos documentos enviados pela prefeitura.
+URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=pt
+END:VEVENT
+BEGIN:VEVENT
 UID:council-12sy5in-2027-01-26@komaki-east-school-reorg.github.io
 DTSTAMP:20270126T000000Z
 DTSTART:20270126T040000Z

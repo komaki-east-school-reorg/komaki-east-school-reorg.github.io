@@ -617,6 +617,17 @@ DESCRIPTION:Bu tarihler bölge sakinlerinin yürüttüğü bir sitede der
 URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=tr
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-09-komaki-saihen@komaki-east-school-reorg.github.io
+DTSTAMP:20270109T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Arigato Shinooka-sho (bölge sakinleri)
+DESCRIPTION:Bu tarihler bölge sakinlerinin yürüttüğü bir sitede der
+ lenmiştir. Resmî duyuru için belediyenin gönderdiği belgelere bakı
+ n.
+URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=tr
+END:VEVENT
+BEGIN:VEVENT
 UID:council-12sy5in-2027-01-26@komaki-east-school-reorg.github.io
 DTSTAMP:20270126T000000Z
 DTSTART:20270126T040000Z

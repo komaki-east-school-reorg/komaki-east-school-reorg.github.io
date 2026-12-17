@@ -568,6 +568,16 @@ DESCRIPTION:Tanggal-tanggal ini dihimpun oleh situs yang dikelola warga.
 URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=id
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-09-komaki-saihen@komaki-east-school-reorg.github.io
+DTSTAMP:20270109T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Arigato Shinooka-sho (warga)
+DESCRIPTION:Tanggal-tanggal ini dihimpun oleh situs yang dikelola warga. 
+ Periksa dokumen yang dikirim pemerintah kota untuk pemberitahuan resmi.
+URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=id
+END:VEVENT
+BEGIN:VEVENT
 UID:council-12sy5in-2027-01-26@komaki-east-school-reorg.github.io
 DTSTAMP:20270126T000000Z
 DTSTART:20270126T040000Z

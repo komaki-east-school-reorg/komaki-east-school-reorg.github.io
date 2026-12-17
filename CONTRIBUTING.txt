@@ -198,12 +198,14 @@
   grep -rn "instagram\.com" *.html js/*.js data/i18n/*.json \
     | grep -v -e "arigato\.ohshirosho" -e "tokadaidancefestival" \
            -e "bamboo_installation_ookusa" -e "shinookajidoukan" -e "warabekan" \
-           -e "2525marche\.komaki"
+           -e "2525marche\.komaki" -e "clown_canon"
   → 出力があれば違反箇所。
     ・arigato.ohshirosho …「地域の取組」欄を描く community.html・index.html のみ
     ・tokadaidancefestival … 同じく community.html・index.html のみ
     ・bamboo_installation_ookusa / shinookajidoukan / warabekan … 同じく community.html・index.html のみ
     ・2525marche.komaki … 大にこにこ祭り ニコサイの主催者（にこにこマルシェ）。同じく community.html・index.html のみ
+    ・clown_canon … 「ありがとう篠岡小」（2027-01-09）のチラシを紹介した投稿のアカウント。主催者の発信がまだ無いため、
+      発信元ではなく「参考」の行（data/community_actions.json の ref_url）にだけ置く。同じく community.html・index.html のみ
     ほかの市の実例（2026-12-13）：data/pubcom_examples.json の src にある国・県・市の公式ページ（HTML だけ）は、
     要約ページ pubcom/<ID>.html にだけリンクしてよい。足すときは check_pubcom_examples.py を通す。
     auto_gates.py の PERMITTED_INSTAGRAM は「アカウント → 出してよいページ」の

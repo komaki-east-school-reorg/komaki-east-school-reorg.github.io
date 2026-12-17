@@ -708,6 +708,19 @@ DESCRIPTION:یہ تاریخیں مقامی رہائشیوں کی ایک
 URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=ur
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-09-komaki-saihen@komaki-east-school-reorg.github.io
+DTSTAMP:20270109T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:شکریہ شینوؤکا پرائمری (مقامی رہائشی
+ وں کے زیرِ انتظام)
+DESCRIPTION:یہ تاریخیں مقامی رہائشیوں کی ایک 
+ ویب سائٹ نے مرتب کی ہیں۔ سرکاری اطلاع کے
+  لیے شہر کی طرف سے بھیجے گئے کاغذات دیکھ
+ یں۔
+URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=ur
+END:VEVENT
+BEGIN:VEVENT
 UID:council-12sy5in-2027-01-26@komaki-east-school-reorg.github.io
 DTSTAMP:20270126T000000Z
 DTSTART:20270126T040000Z
