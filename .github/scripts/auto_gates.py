@@ -1468,7 +1468,16 @@ def main():
                 prev = []
             k = len(cur) - len(prev)
             bad22 = []
-            if k < 0 or cur[k:] != prev:
+            # 2026-12-18 から更新履歴は14言語。en 以外の訳（pt … th）は i18n_job.py が既存の行にも足すので、
+            # 比べるときは訳を除く。訳そのものは下でまとめて検査する。
+            TR22 = ("pt", "vi", "tl", "es", "zh", "id", "ko", "ne", "tr", "my", "ur", "th")
+            base22 = lambda rows: [{kk: vv for kk, vv in r.items() if kk not in TR22} if isinstance(r, dict) else r for r in rows]
+            for it in cur:
+                for lang in TR22:
+                    v = it.get(lang) if isinstance(it, dict) else None
+                    if v is not None and (not isinstance(v, str) or re.search(r"[<>]|https?:|\n", v)):
+                        bad22.append(f"{lang} にタグ・URL・改行は書けない: {v!r}"[:160])
+            if k < 0 or base22(cur[k:]) != base22(prev):
                 bad22.append("既存の行が書き換え・削除・並べ替えされている（先頭に足すことだけができる）")
             elif k > 2:
                 bad22.append(f"一度に足せるのは2行まで（{k}行）")
@@ -1478,7 +1487,7 @@ def main():
                 today = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).date()
                 for it in cur[:k]:
                     # 要約ページの作成（--pubcom-summary）では build_pubcom_pages.py が auto_key つきの1行を足す
-                    keys22 = {"date", "type", "ja", "en", "link"} | ({"auto_key"} if PUBCOM_MODE else set())
+                    keys22 = {"date", "type", "ja", "en", "link"} | set(TR22) | ({"auto_key"} if PUBCOM_MODE else set())
                     if not isinstance(it, dict) or set(it) - keys22:
                         bad22.append(f"使えるのは {' / '.join(sorted(keys22))} だけ: {it!r}"[:160]); continue
                     if "auto_key" in it and not re.fullmatch(r"pubcom-summary:\d+", str(it["auto_key"])):

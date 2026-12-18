@@ -5,10 +5,15 @@ name: Translate Site Text
 # ふだんは会話の中で i18n_job.py collect → 訳 → apply を回す。こちらはその同じ手順を GitHub で回すだけ。
 # 訳の下書きは AI が auto_i18n/out.json に書き、i18n_job.py apply が機械検証して合格したものだけを取り込む。
 # 市サーバ・学校サイトには一切アクセスしない。
+# 2026-12-18 から更新履歴（data/site-updates.json）も14言語。自動で足される行（協議会の催し・都市計画・
+# パブコメ・起案AI）は ja・en だけなので、毎日の取得のあとにも動いて残りの言語を埋める。
 on:
   push:
     branches: [main]
     paths: ["data/i18n_pending.json"]
+  workflow_run:
+    workflows: ["Fetch Official News"]
+    types: [completed]
   workflow_dispatch:
 
 permissions:
@@ -35,7 +40,7 @@ jobs:
         run: gh workflow run translate-i18n.yml --repo "$GITHUB_REPOSITORY" --ref main
 
   translate:
-    if: github.event_name == 'workflow_dispatch'
+    if: github.event_name == 'workflow_dispatch' || (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success')
     runs-on: ubuntu-latest
     steps:
       - name: Check OAuth token availability
@@ -89,6 +94,7 @@ jobs:
               es=中南米のスペイン語, zh=簡体字中国語, id=インドネシア語, ko=韓国語, ne=ネパール語,
               tr=トルコ語, my=ビルマ語, ur=ウルドゥー語（パキスタン）, th=タイ語,
               ja-kids=小学3年生が読めるやさしい日本語（訳ではなく言いかえ）。
+            - 更新履歴の行（upd: で始まるキー）は、名詞で終わる短い一行にし、句点で終えない。
             - 原文（context.ja）にある情報だけを訳す。説明・補足・推測・評価を足さない。
             - HTML タグと属性は ja と同じものを同じ順で残す。
 
@@ -150,7 +156,7 @@ jobs:
             echo "同じ Issue が開いています"; exit 0
           fi
           {
-            echo "日本語・英語で先に公開した文（\`data/i18n_pending.json\`）の訳を自動で作りましたが、検査に通らなかったので取り込んでいません。"
+            echo "日本語・英語で先に公開した文（\`data/i18n_pending.json\`）や更新履歴の新しい行の訳を自動で作りましたが、検査に通らなかったので取り込んでいません。"
             echo "**サイトは止まっていません**（画面にはその言語の代わりに英語が出ています）。"
             echo
             echo "直し方：手元で \`python3 .github/scripts/i18n_job.py collect --pending-only\` → 訳を書く → \`python3 .github/scripts/i18n_job.py apply <訳のファイル>\`。直したら閉じます。"

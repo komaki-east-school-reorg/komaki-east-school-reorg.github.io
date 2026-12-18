@@ -253,6 +253,24 @@ def quiz_write(merged, backups):
     return []
 
 
+# ---------------------------------------------------------------- 更新履歴（data/site-updates.json、2026-12-18 から14言語）
+# 行に ID が無いので、日付と ja の文から作る：upd:<日付>:<ja の sha1 の先頭8桁>。
+# 新しい行は ja・en だけで書いてよく（自動で足す行も同じ）、残りの言語は collect（--pending-only でも）が拾う。
+UPDATES = "data/site-updates.json"
+UPD_LANGS = LANGS[2:]                       # en は書く人が書く。pt … th を埋める
+
+
+def upd_key(it):
+    import hashlib
+    return f"upd:{it.get('date', '')}:{hashlib.sha1(it.get('ja', '').encode('utf-8')).hexdigest()[:8]}"
+
+
+def upd_order(it):
+    """date, type, ja, en, pt … th, そのほか（link・auto_key など）の順に並べる。"""
+    head = ["date", "type", "ja", "en"] + UPD_LANGS
+    return {k: it[k] for k in head if k in it} | {k: v for k, v in it.items() if k not in head}
+
+
 def event_entries(events):
     """(id, 予定の辞書) を返す。id は events:<日付>#<番号>。"""
     for date, ev in events.get("events", {}).items():
@@ -316,6 +334,17 @@ def cmd_collect(args):
         if miss and (only is None or eid in only):
             ev_items[eid] = {"reason": "event", "needs": miss}
 
+    # 3b. 更新履歴（英語のある行で、ほかの言語が欠けているもの）
+    up_items = {}
+    for it in (load(UPDATES, {}) or {}).get("updates", []):
+        if not isinstance(it.get("en"), str) or not it["en"].strip():
+            continue
+        miss = [l for l in UPD_LANGS if not (isinstance(it.get(l), str) and it[l].strip())]
+        k = upd_key(it)
+        if miss and (only is None or k in only):
+            up_items[k] = {"reason": "update", "needs": miss, "context": {"ja": it["ja"], "en": it["en"]},
+                           "pages": ["サイトの更新履歴の1行（名詞で終わる短い一行・文にしない・句点なし）"]}
+
     # 4. クイズ（無い言語・足された問い・日本語が変わった問い）
     qz_items = {}
     if not pending_only:
@@ -346,9 +375,9 @@ def cmd_collect(args):
             if needs:
                 out[k] = {**it, "needs": needs}
         return out
-    items, ev_items, qz_items = narrow(items), narrow(ev_items), narrow(qz_items)
+    items, ev_items, qz_items, up_items = narrow(items), narrow(ev_items), narrow(qz_items), narrow(up_items)
 
-    if not items and not ev_items and not qz_items:
+    if not items and not ev_items and not qz_items and not up_items:
         print("訳すものはありません。")
         return 2
 
@@ -368,6 +397,7 @@ def cmd_collect(args):
             ctx["en"] = e["en"]
         out_items[eid] = {**it, "context": ctx, "pages": ["schedule.html（予定の名前・1行）"]}
     out_items.update(qz_items)
+    out_items.update(up_items)
 
     os.makedirs(os.path.dirname(out_path) or ".", exist_ok=True)
     job = {"rules": RULES + (QUIZ_RULES if qz_items else ""),
@@ -535,6 +565,8 @@ def cmd_apply(args):
         for k, it in load(jf, {"items": {}}).get("items", {}).items():
             job.setdefault(k, {"needs": []})["needs"] += it.get("needs", [])
     ja_quiz = quiz_values("ja")
+    updates = load(UPDATES, {"updates": []})
+    up_map = {upd_key(it): it for it in updates.get("updates", [])}
     dicts = {l: load(f"{I18N}/{l}.json", {}) for l in ["ja"] + DICT_LANGS}
     events = load(EVENTS, {})
     ev_map = dict(event_entries(events))
@@ -543,7 +575,17 @@ def cmd_apply(args):
     errs, warns = [], []
     for k, langs in merged.items():
         is_event = k.startswith("events:") or k.startswith(QUIZ_PREFIXES)
-        if k.startswith(QUIZ_PREFIXES):
+        if k.startswith("upd:"):
+            if k not in up_map:
+                errs.append(f"{k}: その更新履歴の行がありません（日本語が変わった？）")
+                continue
+            src = up_map[k]["ja"]
+            allowed = UPD_LANGS
+            is_event = True
+            for l, v in langs.items():
+                if isinstance(v, str) and (re.search(r"https?:|<|>", v) or v.rstrip().endswith(("。", "."))):
+                    errs.append(f"{k} {l}: 更新履歴は URL・タグ・句点なしの一行")
+        elif k.startswith(QUIZ_PREFIXES):
             if k not in ja_quiz:
                 errs.append(f"{k}: クイズに無いキー")
                 continue
@@ -609,6 +651,10 @@ def cmd_apply(args):
     for k, langs in merged.items():
         if k.startswith(QUIZ_PREFIXES):
             continue
+        if k.startswith("upd:"):
+            up_map[k].update(langs)
+            touched.add("updates")
+            continue
         if k.startswith("events:"):
             ev_map[k].update(langs)          # 同じ辞書を指しているので events に反映される
             touched.add("events")
@@ -616,7 +662,10 @@ def cmd_apply(args):
         for l, v in langs.items():
             dicts[l] = insert_ordered(dicts[l], dicts["ja"], k, v)
             touched.add(l)
-    for l in {t for t in touched if t != "events" and not t.startswith("quiz:")}:
+    if "updates" in touched:
+        updates["updates"] = [upd_order(it) for it in updates["updates"]]
+        dump(UPDATES, updates)
+    for l in {t for t in touched if t not in ("events", "updates") and not t.startswith("quiz:")}:
         dump(f"{I18N}/{l}.json", dicts[l])
     if "events" in touched:
         dump(EVENTS, events)

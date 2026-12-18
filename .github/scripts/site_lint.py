@@ -784,6 +784,22 @@ def i18n_pending():
     return [f"{k}: {'・'.join(v)} — i18n_job.py collect → apply で訳を入れる" for k, v in keys.items()]
 
 
+def updates_untranslated(days=3):
+    """更新履歴で、足されてから days 日を過ぎても14言語がそろっていない行（2026-12-18 から14言語）。"""
+    langs = ["pt", "vi", "tl", "es", "zh", "id", "ko", "ne", "tr", "my", "ur", "th"]
+    today = datetime.date.today()
+    out = []
+    for it in json.loads(read("data/site-updates.json")).get("updates", []):
+        try:
+            old = (today - datetime.date.fromisoformat(it.get("date", ""))).days > days
+        except ValueError:
+            old = True
+        miss = [l for l in langs if not it.get(l)]
+        if miss and old:
+            out.append(f"{it.get('date')} {it.get('ja', '')[:30]}: {'・'.join(miss)} — i18n_job.py collect → apply")
+    return cap(out)
+
+
 def pubcom_pending():
     """パブコメの実例・場面のカード・ジェネレータの箇所の中身で、訳がまだの言語（pending。画面では英語で出ている。2026-12-13）。"""
     out = []
@@ -841,6 +857,7 @@ CHECKS = [
     ("1年以上確かめていないパブコメの実例", pubcom_examples_old),
     ("パブコメの実例・場面のカード・箇所の中身の訳がまだの言語", pubcom_pending),
     ("先に公開した文の訳がまだの言語（data/i18n_pending.json）", i18n_pending),
+    ("更新履歴の訳がそろっていない行", updates_untranslated),
 ]
 
 
