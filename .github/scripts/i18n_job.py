@@ -74,6 +74,16 @@ RULES = """訳の決まり（このサイト共通。必ず守る）
 """
 
 
+QUIZ_RULES = """
+クイズの決まり（quiz:・quizui:・qfact: のキー）
+- quiz:<id>:o0 が正解、o1・o2 はまちがいの選択肢。どれも意味を変えずに訳し、3つが同じ文字列にならないようにする。
+- 「地名の読み方」の問い（en に漢字が残っているもの）は en と同じく漢字を問いに残し、選択肢は en と同じローマ字の読みのまま。
+- 町・寺・お店・団体の名前は en と同じ形（ローマ字）を基本に、その言語の文字で音写してよい。
+- quizui: と qfact:tpl: の {x} {n} {t} {k} などの差し込みはそのまま残す。
+- 答えが分かってしまう言い回しや、原文に無いヒントを足さない。
+"""
+
+
 # ---------------------------------------------------------------- 読み書き
 
 def load(path, default=None):
@@ -113,6 +123,136 @@ def key_pages():
     return out
 
 
+# ---------------------------------------------------------------- クイズ（data/quiz/<言語>.json・data/quiz_facts.json）
+# 辞書のキーと同じ「キー → 言語 → 文」の形にそろえて扱う（2026-12-18 追加）。
+#   quiz:<問いのid>:q / quiz:<id>:o0..o2（o0 が正解）/ quizui:<ui のキー>
+#   qfact:facts|years|months:<id>（名前）/ qfact:kinds:<種類> / qfact:tpl:<型> / qfact:towns:<町>
+# 出どころ（src）は全言語で同じ日本語なので訳さず en から写す。
+QUIZ_DIR = "data/quiz"
+QFACTS = "data/quiz_facts.json"
+QUIZ_PREFIXES = ("quiz:", "quizui:", "qfact:")
+NAME_ORDER = ["ja", "ja-kids"] + LANGS[1:]
+
+
+def disk(path):
+    return load(path)
+
+
+def quiz_values(lang, loader=disk):
+    """その言語のいまのクイズの文を キー → 文 で返す（無い言語は空）。"""
+    out = {}
+    q = loader(f"{QUIZ_DIR}/{lang}.json")
+    if q:
+        for x in q.get("items", []):
+            out[f"quiz:{x['id']}:q"] = x["q"]
+            for i, o in enumerate(x["o"]):
+                out[f"quiz:{x['id']}:o{i}"] = o
+        for k, v in q.get("ui", {}).items():
+            out[f"quizui:{k}"] = v
+    F = loader(QFACTS) or {}
+    for sec in ("facts", "years", "months"):
+        for x in F.get(sec, []):
+            if (x.get("name") or {}).get(lang):
+                out[f"qfact:{sec}:{x['id']}"] = x["name"][lang]
+    for k, v in F.get("kinds", {}).items():
+        if v["name"].get(lang):
+            out[f"qfact:kinds:{k}"] = v["name"][lang]
+    for sec in ("tpl", "towns"):
+        for k, v in F.get(sec, {}).items():
+            if v.get(lang):
+                out[f"qfact:{sec}:{k}"] = v[lang]
+    return out
+
+
+def quiz_hint(key):
+    if key.startswith("quiz:"):
+        part = key.rsplit(":", 1)[1]
+        return {"q": "クイズの問い", "o0": "選択肢（正解）", "o1": "選択肢（まちがい）", "o2": "選択肢（まちがい）"}.get(part, "")
+    if key.startswith("quizui:"):
+        return "クイズの画面の短い文言（{x}{n} などはそのまま残す）"
+    if key.startswith("qfact:tpl:"):
+        return "組み立てる問題の型（{x}{t}{k} はそのまま残す）"
+    return "組み立てる問題の選択肢に出る名前（短く）"
+
+
+def quiz_write(merged, backups):
+    """クイズの訳をファイルに組み立てて書く。問題があれば (エラー一覧) を返し、何も書かない。"""
+    ja = load(f"{QUIZ_DIR}/ja.json")
+    en = load(f"{QUIZ_DIR}/en.json")
+    en_items = {x["id"]: x for x in en["items"]}
+    F = load(QFACTS)
+    by_lang = {}
+    for k, langs in merged.items():
+        for l, v in langs.items():
+            by_lang.setdefault(l, {})[k] = v
+    errs, files = [], {}
+    for l in [x for x in NAME_ORDER if x in by_lang]:
+        vals = by_lang[l]
+        allv = {**quiz_values(l), **vals}
+        path = f"{QUIZ_DIR}/{l}.json"
+        q = load(path)
+        if q is None or any(k.startswith(("quiz:", "quizui:")) for k in vals):
+            q = q or {"description": en["description"], "ui": {}, "items": []}
+            old = {x["id"]: x for x in q["items"]}
+            items = []
+            for x in ja["items"]:
+                base = dict(old.get(x["id"]) or en_items[x["id"]])
+                qq = allv.get(f"quiz:{x['id']}:q")
+                oo = [allv.get(f"quiz:{x['id']}:o{i}") for i in range(len(x["o"]))]
+                if not qq or None in oo:
+                    errs.append(f"{l} {x['id']}: 問いか選択肢の訳が無い")
+                    continue
+                if len(set(oo)) != len(oo):
+                    errs.append(f"{l} {x['id']}: 選択肢が重なっている {oo}")
+                base["q"], base["o"] = qq, oo
+                items.append(base)
+            ui = dict(q.get("ui", {}))
+            for k in ja["ui"]:
+                v = allv.get(f"quizui:{k}")
+                if v is None:
+                    errs.append(f"{l} ui {k}: 訳が無い")
+                else:
+                    ui[k] = v
+            q["items"], q["ui"] = items, ui
+            files[path] = q
+        for k, v in vals.items():
+            if not k.startswith("qfact:"):
+                continue
+            _, sec, ident = k.split(":", 2)
+            if sec in ("facts", "years", "months"):
+                hit = [x for x in F[sec] if x["id"] == ident]
+                if not hit:
+                    errs.append(f"{k}: その事実がありません")
+                    continue
+                hit[0]["name"][l] = v
+            elif sec == "kinds":
+                F["kinds"][ident]["name"][l] = v
+            else:
+                F[sec][ident][l] = v
+    if errs:
+        return errs
+    # 名前の言語の並びを ja, ja-kids, en, pt … th にそろえる
+    def order(d):
+        return {k: d[k] for k in NAME_ORDER if k in d} | {k: v for k, v in d.items() if k not in NAME_ORDER}
+    for sec in ("facts", "years", "months"):
+        for x in F[sec]:
+            x["name"] = order(x["name"])
+    for v in F["kinds"].values():
+        v["name"] = order(v["name"])
+    for sec in ("tpl", "towns"):
+        for k in F[sec]:
+            F[sec][k] = order(F[sec][k])
+    files[QFACTS] = F
+    for path, data in files.items():
+        if path not in backups:
+            backups[path] = open(path, encoding="utf-8").read() if os.path.exists(path) else None
+        tmp = path + ".tmp"
+        with open(tmp, "w", encoding="utf-8") as f:
+            f.write(json.dumps(data, ensure_ascii=False, indent=1) + "\n")
+        os.replace(tmp, path)
+    return []
+
+
 def event_entries(events):
     """(id, 予定の辞書) を返す。id は events:<日付>#<番号>。"""
     for date, ev in events.get("events", {}).items():
@@ -131,6 +271,9 @@ def cmd_collect(args):
         since = args[args.index("--since") + 1]
     if "--keys" in args:
         only = set(args[args.index("--keys") + 1].split(","))
+    want_langs = set(args[args.index("--langs") + 1].split(",")) if "--langs" in args else None
+    prefixes = tuple(args[args.index("--prefix") + 1].split(",")) if "--prefix" in args else ()
+    out_path = args[args.index("--out") + 1] if "--out" in args else JOB
 
     cur = {l: load(f"{I18N}/{l}.json", {}) for l in ["ja"] + DICT_LANGS}
     items = {}
@@ -173,7 +316,39 @@ def cmd_collect(args):
         if miss and (only is None or eid in only):
             ev_items[eid] = {"reason": "event", "needs": miss}
 
-    if not items and not ev_items:
+    # 4. クイズ（無い言語・足された問い・日本語が変わった問い）
+    qz_items = {}
+    if not pending_only:
+        units = []
+        ja_q = quiz_values("ja")
+        old_ja = quiz_values("ja", lambda p: git_json(since, p) or None)
+        en_q = quiz_values("en")
+        cur_q = {l: quiz_values(l) for l in DICT_LANGS}
+        old_q = {l: quiz_values(l, lambda p: git_json(since, p) or None) for l in DICT_LANGS}
+        for k, v in ja_q.items():
+            if only is not None and k not in only:
+                continue
+            miss = [l for l in DICT_LANGS if k not in cur_q[l]]
+            if k in old_ja and old_ja[k] != v:
+                miss += [l for l in DICT_LANGS if old_q[l].get(k) == cur_q[l].get(k) and l not in miss]
+            if miss:
+                qz_items[k] = {"reason": "quiz", "needs": [l for l in DICT_LANGS if l in miss],
+                               "context": {"ja": v, **({"en": en_q[k]} if k in en_q and "en" not in miss else {})},
+                               "pages": [quiz_hint(k)]}
+
+    # 絞り込み（任せる相手ごとに作業ファイルを分けるため）
+    def narrow(d):
+        out = {}
+        for k, it in d.items():
+            if prefixes and not k.startswith(prefixes):
+                continue
+            needs = [l for l in it["needs"] if not want_langs or l in want_langs]
+            if needs:
+                out[k] = {**it, "needs": needs}
+        return out
+    items, ev_items, qz_items = narrow(items), narrow(ev_items), narrow(qz_items)
+
+    if not items and not ev_items and not qz_items:
         print("訳すものはありません。")
         return 2
 
@@ -192,17 +367,21 @@ def cmd_collect(args):
         if "en" not in it["needs"]:
             ctx["en"] = e["en"]
         out_items[eid] = {**it, "context": ctx, "pages": ["schedule.html（予定の名前・1行）"]}
+    out_items.update(qz_items)
 
-    os.makedirs(JOB_DIR, exist_ok=True)
-    job = {"rules": RULES,
+    os.makedirs(os.path.dirname(out_path) or ".", exist_ok=True)
+    job = {"rules": RULES + (QUIZ_RULES if qz_items else ""),
            "term_rules": [{"langs": r["langs"], "avoid": r["avoid"], "use": r["use"]}
                           for r in load("data/term_rules.json")["rules"]],
            "items": out_items}
-    dump(JOB, job)
+    dump(out_path, job)
     n_cells = sum(len(v["needs"]) for v in out_items.values())
-    print(f"{JOB} に {len(out_items)} 件（訳 {n_cells} 本）を書きました。")
-    for k, v in out_items.items():
+    print(f"{out_path} に {len(out_items)} 件（訳 {n_cells} 本）を書きました。")
+    shown = list(out_items.items())
+    for k, v in shown[:30]:
         print(f"  - {k} [{v['reason']}] {len(v['needs'])}言語")
+    if len(shown) > 30:
+        print(f"  …ほか {len(shown) - 30} 件")
     if len(out_items) > SPLIT_AT:
         print(f"多いので、言語を3つに分けて訳すと早い（{SPLIT_AT}件超）。")
     return 0
@@ -332,7 +511,8 @@ def run_builds():
 
 def cmd_apply(args):
     no_build = "--no-build" in args
-    files = [a for a in args if not a.startswith("--")]
+    job_files = [args[i + 1] for i, a in enumerate(args) if a == "--job"]
+    files = [a for i, a in enumerate(args) if not a.startswith("--") and (i == 0 or args[i - 1] != "--job")]
     if not files:
         print("訳のファイルを指定してください。")
         return 1
@@ -350,7 +530,11 @@ def cmd_apply(args):
     if not merged:
         return 2
 
-    job = load(JOB, {"items": {}}).get("items", {})
+    job = {}
+    for jf in job_files or ([JOB] if os.path.exists(JOB) else []):
+        for k, it in load(jf, {"items": {}}).get("items", {}).items():
+            job.setdefault(k, {"needs": []})["needs"] += it.get("needs", [])
+    ja_quiz = quiz_values("ja")
     dicts = {l: load(f"{I18N}/{l}.json", {}) for l in ["ja"] + DICT_LANGS}
     events = load(EVENTS, {})
     ev_map = dict(event_entries(events))
@@ -358,8 +542,14 @@ def cmd_apply(args):
 
     errs, warns = [], []
     for k, langs in merged.items():
-        is_event = k.startswith("events:")
-        if is_event:
+        is_event = k.startswith("events:") or k.startswith(QUIZ_PREFIXES)
+        if k.startswith(QUIZ_PREFIXES):
+            if k not in ja_quiz:
+                errs.append(f"{k}: クイズに無いキー")
+                continue
+            src = ja_quiz[k]
+            allowed = DICT_LANGS
+        elif is_event:
             if k not in ev_map:
                 errs.append(f"{k}: その予定がありません")
                 continue
@@ -390,9 +580,35 @@ def cmd_apply(args):
             print("  - " + e)
         return 1
 
-    # 書き込み
+    # 書き込み（クイズは組み立ててから。組み立てで落ちたら何も書かない）
     touched = set()
+    backups = {}
+    quiz_merged = {k: v for k, v in merged.items() if k.startswith(QUIZ_PREFIXES)}
+    if quiz_merged:
+        qerr = quiz_write(quiz_merged, backups)
+        if qerr:
+            print(f"✗ クイズの組み立てで不合格（{len(qerr)}件）。何も書いていません。")
+            for e in qerr[:60]:
+                print("  - " + e)
+            return 1
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import site_lint
+        probs = site_lint.quiz_data()
+        if probs:
+            for path, text in backups.items():
+                if text is None:
+                    os.remove(path)
+                else:
+                    with open(path, "w", encoding="utf-8") as f:
+                        f.write(text)
+            print("✗ クイズの検査（site_lint.py quiz_data）に落ちたので元に戻しました:")
+            for e in probs[:40]:
+                print("  - " + e)
+            return 1
+        touched.add("quiz")
     for k, langs in merged.items():
+        if k.startswith(QUIZ_PREFIXES):
+            continue
         if k.startswith("events:"):
             ev_map[k].update(langs)          # 同じ辞書を指しているので events に反映される
             touched.add("events")
@@ -400,7 +616,7 @@ def cmd_apply(args):
         for l, v in langs.items():
             dicts[l] = insert_ordered(dicts[l], dicts["ja"], k, v)
             touched.add(l)
-    for l in touched - {"events"}:
+    for l in touched - {"events", "quiz"}:
         dump(f"{I18N}/{l}.json", dicts[l])
     if "events" in touched:
         dump(EVENTS, events)

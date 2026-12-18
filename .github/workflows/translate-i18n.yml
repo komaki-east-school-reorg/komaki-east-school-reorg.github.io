@@ -15,13 +15,27 @@ permissions:
   contents: write   # 辞書と生成物のコミット
   id-token: write   # claude-code-action の認証（OIDC）
   issues: write     # 取り込みに失敗したときの Issue
+  actions: write    # push のとき、自分を workflow_dispatch で起動し直す
 
 concurrency:
   group: translate-i18n
   cancel-in-progress: false
 
 jobs:
+  # claude-code-action は push のきっかけでは動かない（「Unsupported event type: push」、2026-12-18 の初回で判明）。
+  # push のときは自分を手動実行（workflow_dispatch）として起動し直すだけにする。
+  # GITHUB_TOKEN からの workflow_dispatch は、ほかの push と違って新しい実行を起こせる。
+  redispatch:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Start this workflow as workflow_dispatch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run translate-i18n.yml --repo "$GITHUB_REPOSITORY" --ref main
+
   translate:
+    if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     steps:
       - name: Check OAuth token availability
@@ -78,8 +92,10 @@ jobs:
             - 原文（context.ja）にある情報だけを訳す。説明・補足・推測・評価を足さない。
             - HTML タグと属性は ja と同じものを同じ順で残す。
 
+      # AI の段階で落ちても、ここから先（範囲の確認・取り込み・Issue）は動かす
       - name: Restore trusted scripts and check the translator's scope
-        if: steps.job.outputs.todo == 'true'
+        id: scope
+        if: ${{ !cancelled() && steps.job.outputs.todo == 'true' }}
         run: |
           cp "$RUNNER_TEMP/git-config.trusted" .git/config
           git config core.hooksPath /dev/null
@@ -93,7 +109,7 @@ jobs:
 
       - name: Validate and merge translations
         id: apply
-        if: steps.job.outputs.todo == 'true'
+        if: ${{ !cancelled() && steps.job.outputs.todo == 'true' && steps.scope.outcome == 'success' }}
         run: |
           set +e
           if [ ! -f auto_i18n/out.json ]; then
@@ -108,7 +124,7 @@ jobs:
           if [ "$code" -eq 0 ]; then echo "ok=true" >> "$GITHUB_OUTPUT"; else echo "ok=false" >> "$GITHUB_OUTPUT"; fi
 
       - name: Commit translations
-        if: steps.apply.outputs.ok == 'true'
+        if: ${{ !cancelled() && steps.apply.outputs.ok == 'true' }}
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -126,7 +142,7 @@ jobs:
           exit 1
 
       - name: Open an issue when the translations were rejected
-        if: steps.token.outputs.available == 'true' && steps.job.outputs.todo == 'true' && steps.apply.outputs.ok != 'true'
+        if: ${{ !cancelled() && steps.token.outputs.available == 'true' && steps.job.outputs.todo == 'true' && steps.apply.outputs.ok != 'true' }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -140,7 +156,7 @@ jobs:
             echo "直し方：手元で \`python3 .github/scripts/i18n_job.py collect --pending-only\` → 訳を書く → \`python3 .github/scripts/i18n_job.py apply <訳のファイル>\`。直したら閉じます。"
             echo
             echo '```'
-            tail -c 6000 /tmp/apply.log 2>/dev/null || echo "（ログなし）"
+            tail -c 6000 /tmp/apply.log 2>/dev/null || echo "（取り込みまで進みませんでした。AI の段階か、AI が auto_i18n/ 以外を変えたため。実行のログを見てください）"
             echo '```'
             echo
             echo "実行：${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
