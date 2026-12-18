@@ -1,4 +1,17 @@
 {
   "note": "日本語・英語で先に公開して、ほかの言語の訳がまだのキー。画面には英語（ja-kids は日本語）が仮に出ている。i18n_job.py collect が拾い、apply で訳が入ると消える。手で消さない。",
-  "keys": {}
+  "keys": {
+    "council_row2_bill": [
+      "tl"
+    ],
+    "gloss_t_gimu": [
+      "tl"
+    ],
+    "gloss_t_kyougikai": [
+      "tl"
+    ],
+    "contact_tel_ext5099": [
+      "tl"
+    ]
+  }
 }
