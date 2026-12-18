@@ -245,7 +245,7 @@ A manually maintained human-readable index of all site files with descriptions. 
 | ファイル | 中身 | 読むとき | 常に守る要点 |
 |---|---|---|---|
 | `docs/claude/links.md` | 許可URLの表・grep・春日井市・Instagram・SNS・共有の送り先・レガシーの出典一覧・見出しの直リンク | リンクを足す・直す | 上の「1. External links」 |
-| `docs/claude/i18n.md` | 原文の併記、ページ別辞書、`?lang=`・初回の言語判定・`?kids=1` | 言語まわりの仕組みを触る | 辞書を直したら `build_page_dicts.py`。`ja`⇔`en` のキー一致（check 3）を外さない。言語は `window.KomakiLang()` で読む |
+| `docs/claude/i18n.md` | **記事を足したときの訳の手順（`i18n_job.py`）**、原文の併記、ページ別辞書、`?lang=`・初回の言語判定・`?kids=1` | 文を足す・直す（訳を入れる）、言語まわりの仕組みを触る | **訳は辞書を開かず `i18n_job.py collect`→訳→`apply` で入れる（目標15分）**。急ぐときは `pending` で先に公開し GitHub に任せる。辞書を直したら `build_page_dicts.py`。`ja`⇔`en` のキー一致（check 3）を外さない。言語は `window.KomakiLang()` で読む |
 | `docs/claude/pipelines.md` | news.json・監視ページ・添付PDF・自動更新パイプライン・日次アイデア・学校HP・協議会イベント・東部まちづくり・都市計画・子どもの数の推定・リンク確認・取得状況・site_lint・見出しの翻訳・パブコメの要約ページ（AI の全自動） | 自動取得・ワークフロー・生成スクリプトを触る | 自動生成ファイル（`news.json` `school_news.json` `community_events.json` `community_history.json` `tobu_actions.json` `toshikeikaku_east.json` `child_estimate.json` `official_pages/` `headline_i18n.json` の AI 書き込み `pubcom/` `data/pubcom_summary/` など）は手で直さない。市サーバへの負荷を増やさない。AI の工程は信用しない前提の手順を外さない |
 | `docs/claude/ui.md` | `js/main.js` の各機能（共有・検索・関連リンク・カレンダー・.ics・学年ビュー・カットイン・目次・読み上げ・前回からの印・最新の動き）とヘッダのロゴ | 画面の機能・ヘッダを触る | ヘッダの寸法は `--hr`。共有の送り先は `js/main.js` だけ。外部スクリプトは はてなスター だけ |
 | `docs/claude/pages-community.md` | 地域の取組・レガシー・クイズ・東部振興構想 | community.html・クイズ | 地域の取組は必ずスケジュール（schedule.html＋events.json＋`status_digest`）にも載せる。**終わった催しは消さない**（記録は `community.html#past-events`）。Instagram は機械で読まない。マークと発信元の行を外さない |

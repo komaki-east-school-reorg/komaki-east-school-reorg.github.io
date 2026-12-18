@@ -778,6 +778,12 @@ def pubcom_examples_old():
     return [f"{x['id']}（{x.get('checked')} に確認）— 公式ページを開いて、今も合っているかを見直す" for x in ex if x.get("checked", "") < limit]
 
 
+def i18n_pending():
+    """日本語・英語で先に公開して、ほかの言語の訳がまだのキー（data/i18n_pending.json。画面では英語が仮に出ている。2026-12-18）。"""
+    keys = json.loads(read("data/i18n_pending.json")).get("keys", {}) if os.path.exists("data/i18n_pending.json") else {}
+    return [f"{k}: {'・'.join(v)} — i18n_job.py collect → apply で訳を入れる" for k, v in keys.items()]
+
+
 def pubcom_pending():
     """パブコメの実例・場面のカード・ジェネレータの箇所の中身で、訳がまだの言語（pending。画面では英語で出ている。2026-12-13）。"""
     out = []
@@ -834,6 +840,7 @@ CHECKS = [
     ("パブコメの要約ページが無い募集中の案件", pubcom_summary_missing),
     ("1年以上確かめていないパブコメの実例", pubcom_examples_old),
     ("パブコメの実例・場面のカード・箇所の中身の訳がまだの言語", pubcom_pending),
+    ("先に公開した文の訳がまだの言語（data/i18n_pending.json）", i18n_pending),
 ]
 
 

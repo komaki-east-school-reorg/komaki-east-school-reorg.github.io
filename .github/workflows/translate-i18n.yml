@@ -1,0 +1,148 @@
+name: Translate Site Text
+
+# 日本語・英語で先に公開した文（data/i18n_pending.json）を、残りの言語とこどもむけに訳して取り込む
+# （2026-12-18 ユーザー指示「記事の追加・更新の14言語対応を15分で」。急ぎのときや量が多いときの経路）。
+# ふだんは会話の中で i18n_job.py collect → 訳 → apply を回す。こちらはその同じ手順を GitHub で回すだけ。
+# 訳の下書きは AI が auto_i18n/out.json に書き、i18n_job.py apply が機械検証して合格したものだけを取り込む。
+# 市サーバ・学校サイトには一切アクセスしない。
+on:
+  push:
+    branches: [main]
+    paths: ["data/i18n_pending.json"]
+  workflow_dispatch:
+
+permissions:
+  contents: write   # 辞書と生成物のコミット
+  id-token: write   # claude-code-action の認証（OIDC）
+  issues: write     # 取り込みに失敗したときの Issue
+
+concurrency:
+  group: translate-i18n
+  cancel-in-progress: false
+
+jobs:
+  translate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check OAuth token availability
+        id: token
+        env:
+          TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: |
+          if [ -z "$TOKEN" ]; then
+            echo "available=false" >> "$GITHUB_OUTPUT"
+            echo "::warning::CLAUDE_CODE_OAUTH_TOKEN が未登録のため訳をスキップします（画面には英語が仮に出たままです）"
+          else
+            echo "available=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - name: Collect untranslated text
+        id: job
+        run: |
+          set +e
+          python3 .github/scripts/i18n_job.py collect --pending-only
+          code=$?
+          set -e
+          if [ "$code" -eq 0 ]; then echo "todo=true" >> "$GITHUB_OUTPUT"; else echo "todo=false" >> "$GITHUB_OUTPUT"; fi
+
+      - name: Keep a trusted copy of the git config
+        run: cp .git/config "$RUNNER_TEMP/git-config.trusted"
+
+      # ---------- 翻訳AI ----------
+      # 書いてよいのは auto_i18n/out.json の1枚だけ。サイトのファイルは触らせない。
+      - name: Translate (Claude)
+        if: steps.token.outputs.available == 'true' && steps.job.outputs.todo == 'true'
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          github_token: ${{ github.token }}
+          claude_args: '--model sonnet --max-turns 20 --allowedTools "Read,Write"'
+          prompt: |
+            あなたは、小牧市東部（篠岡地区）の学校再編を伝える住民向け非公式サイトの翻訳担当です。
+
+            ## やること
+            1. auto_i18n/job.json を読む。"rules" と "term_rules" が訳の決まり、"items" が訳す文。
+            2. **auto_i18n/out.json を1枚だけ書く**。それ以外のファイルは絶対に作らない・変えない。
+
+            ## out.json の形（この形以外は機械検証で捨てられる）
+            {"items": {"<items のキー>": {"<needs の言語>": "<訳>", ...}, ...}}
+            - items のすべてのキーについて、needs に書かれた言語をすべて書く。
+            - 言語：en=英語（米国式）, pt=ブラジルのポルトガル語, vi=ベトナム語, tl=フィリピノ語,
+              es=中南米のスペイン語, zh=簡体字中国語, id=インドネシア語, ko=韓国語, ne=ネパール語,
+              tr=トルコ語, my=ビルマ語, ur=ウルドゥー語（パキスタン）, th=タイ語,
+              ja-kids=小学3年生が読めるやさしい日本語（訳ではなく言いかえ）。
+            - 原文（context.ja）にある情報だけを訳す。説明・補足・推測・評価を足さない。
+            - HTML タグと属性は ja と同じものを同じ順で残す。
+
+      - name: Restore trusted scripts and check the translator's scope
+        if: steps.job.outputs.todo == 'true'
+        run: |
+          cp "$RUNNER_TEMP/git-config.trusted" .git/config
+          git config core.hooksPath /dev/null
+          git checkout HEAD -- .github
+          changed=$(git status --porcelain --untracked-files=all)
+          if [ -n "$changed" ]; then
+            echo "::error::AI が auto_i18n/ 以外を変更しました。訳は取り込みません。"
+            echo "$changed"
+            exit 1
+          fi
+
+      - name: Validate and merge translations
+        id: apply
+        if: steps.job.outputs.todo == 'true'
+        run: |
+          set +e
+          if [ ! -f auto_i18n/out.json ]; then
+            echo "訳のファイルがありません" > /tmp/apply.log
+            code=1
+          else
+            python3 .github/scripts/i18n_job.py apply auto_i18n/out.json > /tmp/apply.log 2>&1
+            code=$?
+          fi
+          set -e
+          cat /tmp/apply.log
+          if [ "$code" -eq 0 ]; then echo "ok=true" >> "$GITHUB_OUTPUT"; else echo "ok=false" >> "$GITHUB_OUTPUT"; fi
+
+      - name: Commit translations
+        if: steps.apply.outputs.ok == 'true'
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --staged --quiet; then
+            echo "Nothing to commit"
+            exit 0
+          fi
+          git commit -m "chore: translate pending site text [skip ci]"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 10
+          done
+          echo "::error::push に失敗しました"
+          exit 1
+
+      - name: Open an issue when the translations were rejected
+        if: steps.token.outputs.available == 'true' && steps.job.outputs.todo == 'true' && steps.apply.outputs.ok != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "🌐 訳の取り込みに失敗 in:title" --json number --jq '.[0].number' | grep -q .; then
+            echo "同じ Issue が開いています"; exit 0
+          fi
+          {
+            echo "日本語・英語で先に公開した文（\`data/i18n_pending.json\`）の訳を自動で作りましたが、検査に通らなかったので取り込んでいません。"
+            echo "**サイトは止まっていません**（画面にはその言語の代わりに英語が出ています）。"
+            echo
+            echo "直し方：手元で \`python3 .github/scripts/i18n_job.py collect --pending-only\` → 訳を書く → \`python3 .github/scripts/i18n_job.py apply <訳のファイル>\`。直したら閉じます。"
+            echo
+            echo '```'
+            tail -c 6000 /tmp/apply.log 2>/dev/null || echo "（ログなし）"
+            echo '```'
+            echo
+            echo "実行：${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          } > /tmp/issue.md
+          gh issue create --repo "$GITHUB_REPOSITORY" --title "🌐 訳の取り込みに失敗" --body-file /tmp/issue.md

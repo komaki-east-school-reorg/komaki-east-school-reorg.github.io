@@ -19,6 +19,7 @@ GitHub の Issue（通知メールが届きます）と、メールで届きま�
 | 📡 公式ページ更新検知 | 市のページが変わった日 | 自動更新（AI の起案→機械検査→監査→自動マージ）が動きます。合格すれば自動で閉じます。**開いたまま残っていたら**自動更新が失敗しているので、差分を読んで手で直します |
 | 📝 パブコメ要約の自動作成に失敗 | 要約ページを自動で作れなかった日 | 意見募集の案件ごとの要約ページ（`pubcom/<ID>.html`）は、Actions の「Public Comment Summary」が AI の起案→機械検査→監査→自動マージで作ります。失敗の理由（機械検査の NG・監査の差し戻し・PR のリンク）を読み、PR があれば中身を確かめてマージするか閉じます。直せないときは Issue を閉じてから Actions で `id` を入れて実行し直します。**開いている間、その案件は自動では選ばれません** |
 | 📚 パブコメの実例を足したい主題 | 新しい案件の要約で、合う「ほかの市の実例」が一覧に無かったとき | 急ぎません。まずニュータウンの例を探し、無ければ人口10万人以上の都市から選びます（過疎の市町村は使わない）。国・県・その市の公式ページで例を確かめ、`data/pubcom_examples.json` に足して、その案件の `ties` に id を入れます（書き方は `docs/claude/pages-other.md` の「場面のカード」）。 |
+| 🌐 訳の取り込みに失敗 | 日本語・英語で先に公開した文の自動の訳が検査に落ちた日 | サイトは止まっていません（その言語には英語が出ています）。Issue のログの不合格の行を見て、手元で `python3 .github/scripts/i18n_job.py collect --pending-only` → 訳を書く → `python3 .github/scripts/i18n_job.py apply <訳のファイル>` で入れます。直したら閉じます |
 | 🏫 春日井市 学校再編ページ更新検知 | 春日井市のページが変わった日 | `about.html#nearby` の説明と時点表記（`about_nearby_asof`）を13辞書で直します（自動では直りません） |
 | ⚠️ 自動取得の停止 | 取得が止まった日（毎日10:20確認） | Actions の「Fetch Official News」の結果を見ます。相手のサーバの不調なら翌日に直ることもあります |
 | ⏰ 運用作業の期限 | 期限の数日前（毎日10:20確認） | 書いてある作業をします。一覧は `python3 .github/scripts/check_ops_calendar.py --list`。一度きりの作業は済んだら `data/ops_calendar.json` から消します |
@@ -59,6 +60,8 @@ python3 .github/scripts/auto_gates.py            # 全体の検査（「許可�
 
 辞書（`data/i18n/*.json`）は14言語＋こどもむけの15枚。新しい文言は最低でも `ja` と `en` に入れます。
 
+**訳は辞書を開かずに入れます**（2026-12-18〜）：`ja` と `en` を直したら `python3 .github/scripts/i18n_job.py collect` で訳が要る文だけを `auto_i18n/job.json` に抜き出し、訳を `{"items": {キー: {言語: 訳}}}` の形で書いて `python3 .github/scripts/i18n_job.py apply <ファイル>`。検査・14辞書への書き込み・生成物の作り直し・全体の検査まで一度に済みます。急ぐときは `python3 .github/scripts/i18n_job.py pending <キー>` で残りの言語に英語を仮に入れて先に公開すると、`translate-i18n.yml` が GitHub で訳して取り込みます。
+
 ## 5. 触ってはいけないもの
 
 - `bus.html` / `map.html` の**対象エリアの地図**（完成・凍結）。
@@ -70,7 +73,7 @@ python3 .github/scripts/auto_gates.py            # 全体の検査（「許可�
 
 | 名前 | 何に使うか | 無いとき |
 |---|---|---|
-| `CLAUDE_CODE_OAUTH_TOKEN` | 自動更新・見出しの翻訳・新機能アイデア・パブコメの要約の AI | AI の手順だけ黙って飛ばされます（検知 Issue は立つ）。**切れたら作り直す** |
+| `CLAUDE_CODE_OAUTH_TOKEN` | 自動更新・見出しの翻訳・先に公開した文の翻訳・新機能アイデア・パブコメの要約の AI | AI の手順だけ黙って飛ばされます（検知 Issue は立つ）。**切れたら作り直す** |
 | `SMTP_HOST` / `SMTP_USER` / `SMTP_PASS`（任意 `SMTP_PORT` / `MAIL_TO` / `MAIL_FROM`） | アイデアと利用状況のメール | Issue で届きます |
 | `GOATCOUNTER_TOKEN` | 利用状況の報告の閲覧数 | 閲覧数を省いて報告します |
 | 変数 `AUTO_MERGE` | `false` で自動マージを止める | 未設定＝マージする |

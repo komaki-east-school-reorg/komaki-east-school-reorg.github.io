@@ -78,6 +78,7 @@ data/kasugai_reorg.json 春日井市「小中学校の適正規模等につい�
 data/official_pages/kasugai/ 春日井市の学校再編ページの本文スナップショット（fetch_kasugai.py）と添付PDFの本文（pdf/、fetch_pdf_docs.py）。自動生成・手編集不可・古いものも消さない。
 data/official_pages/kitazato/ 北里地区の学校を考える会の資料（再編の方向性・今後の取組）のPDF本文（fetch_pdf_docs.py）。自動生成・手編集不可。
 data/official_pages/tobu_shingikai/ 令和8年度第3回 東部まちづくり審議会（2026-11-12）の会議資料のPDF本文（東部振興構想中間見直し（案）・パブリックコメント実施概要・桃花台地区計画の変更（案）など9点。委員名簿は取り込まない。fetch_pdf_docs.py）。community.html#tobu-kousou の出典。自動生成・手編集不可。
+data/i18n_pending.json      日本語・英語で先に公開して、ほかの言語の訳がまだのキーと言語（i18n_job.py pending が書き、apply が消す。手で消さない）。
 data/headline_i18n.json     自動取得した見出しの9言語訳（translate-headlines.yml が毎日更新）。日本語以外の表示で見出しを置き換える。キーは見出しの原文。
                             市サーバへは行かず、official_pages/のtoubumachidukuri-*スナップショットから組み立てる。載せるのは直近2か月ぶん（これからの催しは日付が未来なので残る）。
                             個別記事ページへのリンクは許可されていないのでurlは持たず、出典の索引ページへのリンクだけをjs/main.jsが持つ。
@@ -145,6 +146,7 @@ sitemap.xml                 全11ページのサイトマップ。各URLに14言
 .github/scripts/check_reach.py      週1回の利用状況レポート（GoatCounter の閲覧数・はてなブックマーク数・Bluesky の公開検索）。X・Instagram 等は取りに行かずリンクだけ載せる。数字はコミットしない。
 .github/scripts/check_links.py      外部リンクの死活確認。Instagram・Facebook・共有ボタンの送り先・Googleマップは見ない。記録は data/link_check.json。exit 0=問題なし/3=切れあり/1=エラー。
 .github/scripts/check_fetch_health.py    data/fetch_status.json を読み、36時間以上確かめていない／取れなかった取得元を報告する（check-fetch.yml が使う）。exit 0=正常・3=問題あり。
+.github/scripts/i18n_job.py         記事を足す・直したときの訳を作業ファイル1枚で14言語にそろえる。collect（訳が要る文を auto_i18n/job.json に）→ apply（検査して14辞書・ja-kids・events.json に流し込み、生成物と auto_gates まで）→ pending（先に公開する分を data/i18n_pending.json に）。
 .github/scripts/term_rules.py       訳語のゆれの検査（data/term_rules.json の規則で辞書・見出しの訳・予定の名前・地域の取組を照合）。auto_gates.py check 18 と headline_i18n.py が使う。
 .github/scripts/record_fetch_status.py 毎日の巡回の最後に、取得元ごとの確認日時と成否を data/fetch_status.json に書く。
 .github/scripts/map_targets.py      変更された公式ページのスラッグをsite-facts.jsonで引き、サイト内の更新候補箇所をMarkdown出力するスクリプト（Issue本文生成用）。
@@ -169,6 +171,7 @@ HANDOVER.md         運営の引き継ぎ（最低限これだけ）。毎週届
 .github/workflows/check-site.yml     毎週月曜 6:20 JST に site_lint.py を回し、気になる所があれば Issue（🧹 サイトの点検）で知らせるワークフロー定義。外部にはアクセスしない。サイトは止めない。
 .github/workflows/check-fetch.yml    毎日1回、自動取得（市・対象8校・春日井市）が止まっていないかを data/fetch_status.json で確かめ、止まっていればIssue（⚠️ 自動取得の停止）で知らせるワークフロー定義。運用カレンダーの期限も同じジョブで確かめ、Issue（⏰ 運用作業の期限）で知らせる。外部にはアクセスしない。
 .github/workflows/feature-ideas.yml 毎朝1回、このサイトに足すとよさそうな機能をAIに考えさせてメールで届けるワークフロー定義。サイトのファイルは変更しない。
+.github/workflows/translate-i18n.yml 日本語・英語で先に公開した文（data/i18n_pending.json）を、push のたびにAIで残りの言語とこどもむけに訳し、i18n_job.py apply の検査に通ったものだけ取り込むワークフロー定義。失敗は Issue 🌐。
 .github/workflows/translate-headlines.yml 取得ワークフローの完了後、新しく入った見出しだけをAIで9言語に訳し、機械検証してheadline_i18n.jsonに取り込むワークフロー定義。
 .github/scripts/headline_i18n.py    見出し翻訳の下ごしらえと検証（pending＝訳の無い見出しを書き出す／apply＝AIの下書きを検証して取り込む／prune＝古い訳を落とす）。
 .github/scripts/send_mail.py        件名と本文ファイルを受け取ってSMTPでメールを1通送るスクリプト。宛先は1件のみ（未指定ならSMTP_USER宛て）。設定が無ければexit 2（呼び出し側はIssueに切り替える）。
