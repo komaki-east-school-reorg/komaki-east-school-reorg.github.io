@@ -642,7 +642,7 @@ GEN_TOWNS = ["okusa", "oyama", "noguchi", "kamisue", "ikenouchi", "hayashi", "ta
 
 
 def quiz_gen_check(page=None):
-    """組み立てる問題（data/quiz_facts.json と js/quiz.js の QUIZ GEN）：13言語のそろい・飛び先・出どころ・
+    """組み立てる問題（data/quiz_facts.json と js/quiz.js の QUIZ GEN）：全言語のそろい・飛び先・出どころ・
     正解がちょうど1つになる条件を確かめ、組み立てられる問題の数（問いの数・選択肢の組み合わせの数）を返す。"""
     from itertools import combinations
     from math import comb

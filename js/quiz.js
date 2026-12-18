@@ -571,7 +571,7 @@
       if (!r.ok) throw new Error('facts');
       return r.json();
     }).catch(function () { return null; });   // 読めなければ、手書きの問いだけで出題する
-    // 問題の訳がまだない言語（ur・th、2026-12-15 時点）は英語で出す（i18n.js と同じく英語で補う）。
+    // 問題の訳がまだない言語は英語で出す（i18n.js と同じく英語で補う。ur・th は 2026-12-15〜12-18 にこの形で出ていた）。
     // それまでは 404 で欄ごと消えていた。英語で出す部分には lang="en"・左から右を付ける。
     var used = l;
     function getQuiz(x) {

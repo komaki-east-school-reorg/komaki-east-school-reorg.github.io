@@ -198,7 +198,7 @@ data/pubcom_gen/<言語>.json  パブコメジェネレータの質問・選択�
 data/pubcom_gen/cases/<ID>.json  案件ごとの箇所の中身（案に書いてあること・使える数字・考えるための問い）。1案件1ファイル・14言語。auto_gates.py check 33
 .github/scripts/check_pubcom_gen.py  上の中身を決定的に検査（原文・数字・資料の範囲の実在、言語のそろい、誘う言い方）
 data/quiz_meta.json  クイズの問題の難しさ（1〜5）と、かんたん→むずかしいに並べたつながり（手で直す）
-data/quiz_facts.json クイズの「組み立てる問題」の元（手で直す）。確かめた事実（町・種類・年・月）と13言語の名前、型 gt_*。js/quiz.js の QUIZ GEN が出題のたびに問題を組み立てる（2026-11-28）
+data/quiz_facts.json クイズの「組み立てる問題」の元（手で直す）。確かめた事実（町・種類・年・月）と14言語＋こどもむけの名前、型 gt_*。js/quiz.js の QUIZ GEN が出題のたびに問題を組み立てる（2026-11-28）
 pubcom/<ID>.html     パブリックコメント案件の要約ページ（2026-12-06、自動生成・手編集不可）。build_pubcom_pages.py が data/pubcom_summary/<ID>.json から作る。外国語は js/main.js の PUBCOM SUMMARY が描き直す
 data/pubcom_summary/<ID>.json  要約ページの中身（pubcom-summary.yml の AI が書き、check_pubcom_summary.py と監査AIを通ったもの）。14言語、【事実】の quote は ja だけで画面には出さない
 data/pubcom_summary_index.json 要約ページのある案件のページID（自動生成）。council.html#pubcom と pubcom.html が「要約を読む」の有無に使う

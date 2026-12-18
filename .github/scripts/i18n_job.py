@@ -605,7 +605,7 @@ def cmd_apply(args):
             for e in probs[:40]:
                 print("  - " + e)
             return 1
-        touched.add("quiz")
+        touched |= {"quiz:" + p for p in backups}
     for k, langs in merged.items():
         if k.startswith(QUIZ_PREFIXES):
             continue
@@ -616,7 +616,7 @@ def cmd_apply(args):
         for l, v in langs.items():
             dicts[l] = insert_ordered(dicts[l], dicts["ja"], k, v)
             touched.add(l)
-    for l in touched - {"events", "quiz"}:
+    for l in {t for t in touched if t != "events" and not t.startswith("quiz:")}:
         dump(f"{I18N}/{l}.json", dicts[l])
     if "events" in touched:
         dump(EVENTS, events)
