@@ -60,7 +60,10 @@
   "pl_event": "eventos",
   "pl_county": "história do condado",
   "pl_airship": "revista “Hikosen”",
-  "pl_health": "saúde"
+  "pl_health": "saúde",
+  "th_v": "História das escolas",
+  "th_w": "História das universidades",
+  "pl_school": "escolas"
  },
  "items": [
   {
@@ -2532,6 +2535,266 @@
     "@y2020"
    ],
    "src": "新井内科クリニック 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "v01",
+   "theme": "v",
+   "more": null,
+   "q": "Qual escola secundária do leste abriu em 1947?",
+   "o": [
+    "Escola Secundária Shinooka",
+    "Escola Secundária Toryou",
+    "Escola Secundária Hikarigaoka"
+   ],
+   "src": "小牧市「第5回こまき検定」の解説",
+   "lv": "hard"
+  },
+  {
+   "id": "v02",
+   "theme": "v",
+   "more": null,
+   "q": "Antes de virar escola da cidade de Komaki em 1955, a Escola Primária Shinooka era mantida por qual município?",
+   "o": [
+    "Vila de Shinooka",
+    "Município de Komaki",
+    "Vila de Ajioka"
+   ],
+   "src": "篠岡小学校「学校の沿革」",
+   "lv": "hard"
+  },
+  {
+   "id": "v03",
+   "theme": "v",
+   "more": null,
+   "q": "Em que ano começou a merenda completa na Escola Primária Shinooka?",
+   "o": [
+    "@y1954",
+    "@y1934",
+    "@y1974"
+   ],
+   "src": "篠岡小学校「学校の沿革」",
+   "lv": "hard"
+  },
+  {
+   "id": "v04",
+   "theme": "v",
+   "more": null,
+   "q": "Em 1957, a Escola Primária Shinooka ganhou um prêmio do Ministro da Agricultura e Florestas. Por quê?",
+   "o": [
+    "Fazer ninhos e observar aves",
+    "Cultivar arroz",
+    "Criar vaga-lumes"
+   ],
+   "src": "篠岡小学校「学校の沿革」",
+   "lv": "hard"
+  },
+  {
+   "id": "v05",
+   "theme": "v",
+   "more": null,
+   "q": "Em que ano as filiais de Ono, Okusa e Sue se juntaram à sede da Escola Primária Shinooka?",
+   "o": [
+    "@y1959",
+    "@y1939",
+    "@y1989"
+   ],
+   "src": "篠岡小学校「学校の沿革」",
+   "lv": "hard"
+  },
+  {
+   "id": "v06",
+   "theme": "v",
+   "more": null,
+   "q": "Que áreas a Escola Primária Momogaoka atendia ao abrir, em 1976?",
+   "o": [
+    "Shimosue, Kamisue e Takane",
+    "Okusa, Oyama e Noguchi",
+    "Hayashi e Ikenouchi"
+   ],
+   "src": "篠岡小学校「学校の沿革」",
+   "lv": "hard"
+  },
+  {
+   "id": "v07",
+   "theme": "v",
+   "more": null,
+   "q": "Em que ano abriu a Escola Secundária Toryou?",
+   "o": [
+    "@y1982",
+    "@y1962",
+    "@y2002"
+   ],
+   "src": "小牧市「小牧市の歩み」",
+   "lv": "hard"
+  },
+  {
+   "id": "v08",
+   "theme": "v",
+   "more": null,
+   "q": "Em que ano abriu a Escola Primária Sue?",
+   "o": [
+    "@y1985",
+    "@y1965",
+    "@y2005"
+   ],
+   "src": "小牧市「小牧市の歩み」",
+   "lv": "hard"
+  },
+  {
+   "id": "v09",
+   "theme": "v",
+   "more": null,
+   "q": "Qual escola secundária abriu no mesmo dia que a Escola Primária Oshiro, 3 de abril de 1990?",
+   "o": [
+    "Escola Secundária Hikarigaoka",
+    "Escola Secundária Toryou",
+    "Escola Secundária Shinooka"
+   ],
+   "src": "小牧市「小牧市の歩み」",
+   "lv": "hard"
+  },
+  {
+   "id": "v10",
+   "theme": "v",
+   "more": null,
+   "q": "Que cerejeira foi plantada nos 100 anos da Escola Primária Shinooka?",
+   "o": [
+    "Yamataka Jindai-zakura",
+    "Usuzumi-zakura",
+    "Shokawa-zakura"
+   ],
+   "src": "篠岡小学校「学校の沿革」",
+   "lv": "hard"
+  },
+  {
+   "id": "w01",
+   "theme": "w",
+   "more": null,
+   "q": "Qual faculdade de artes de curta duração mudou para Okusa, em Komaki, em 1985?",
+   "o": [
+    "Faculdade Nagoya Zokei Geijutsu",
+    "Faculdade Nagoya Ongaku",
+    "Faculdade Feminina Aichi Bunkyo"
+   ],
+   "src": "名古屋造形大学「自己点検評価書」（2022年）",
+   "lv": "hard"
+  },
+  {
+   "id": "w02",
+   "theme": "w",
+   "more": null,
+   "q": "Em que cidade ficava a Faculdade Nagoya Zokei Geijutsu antes de mudar para Okusa?",
+   "o": [
+    "Nagoya",
+    "Inazawa",
+    "Kasugai"
+   ],
+   "src": "名古屋造形大学「自己点検評価書」（2022年）",
+   "lv": "hard"
+  },
+  {
+   "id": "w03",
+   "theme": "w",
+   "more": null,
+   "q": "Em que ano abriu, no campus de Komaki, a Universidade Nagoya Zokei Geijutsu, de quatro anos?",
+   "o": [
+    "@y1990",
+    "@y1970",
+    "@y2010"
+   ],
+   "src": "名古屋造形大学「自己点検評価書」（2022年）",
+   "lv": "hard"
+  },
+  {
+   "id": "w04",
+   "theme": "w",
+   "more": null,
+   "q": "Em que ano a Universidade Nagoya Zokei Geijutsu passou a se chamar Universidade Nagoya Zokei?",
+   "o": [
+    "@y2008",
+    "@y1998",
+    "@y2018"
+   ],
+   "src": "名古屋造形大学「自己点検評価書」（2022年）",
+   "lv": "hard"
+  },
+  {
+   "id": "w05",
+   "theme": "w",
+   "more": null,
+   "q": "Que museu de arte promove aulas abertas com a Universidade Nagoya Zokei desde 1990?",
+   "o": [
+    "Museu de Arte Menard",
+    "Museu de Arte Meito",
+    "Museu de Arte Furukawa"
+   ],
+   "src": "名古屋造形大学「自己点検評価書」（2022年）",
+   "lv": "hard"
+  },
+  {
+   "id": "w06",
+   "theme": "w",
+   "more": null,
+   "q": "Como se chama o novo campus para onde a Universidade Nagoya Zokei mudou em 2022?",
+   "o": [
+    "Campus Meijo Koen",
+    "Campus Tsuruma Koen",
+    "Campus Shirakawa Koen"
+   ],
+   "src": "名古屋造形大学のお知らせ（2022年3月31日）",
+   "lv": "hard"
+  },
+  {
+   "id": "w07",
+   "theme": "w",
+   "more": null,
+   "q": "Qual universidade abriu em abril de 1998 como a segunda de Komaki?",
+   "o": [
+    "Universidade Aichi Bunkyo",
+    "Universidade Nagoya Zokei",
+    "Universidade Chubu"
+   ],
+   "src": "小牧市「小牧市の歩み」",
+   "lv": "hard"
+  },
+  {
+   "id": "w08",
+   "theme": "w",
+   "more": null,
+   "q": "Em que área abriu a Universidade Aichi Bunkyo?",
+   "o": [
+    "Okusa",
+    "Hayashi",
+    "Kamisue"
+   ],
+   "src": "愛知文教大学「自己点検評価書」（2024年）",
+   "lv": "hard"
+  },
+  {
+   "id": "w09",
+   "theme": "w",
+   "more": null,
+   "q": "Que faculdade a Universidade Aichi Bunkyo tinha ao abrir?",
+   "o": [
+    "Faculdade de Culturas Internacionais",
+    "Faculdade de Humanidades",
+    "Faculdade de Educação"
+   ],
+   "src": "愛知文教大学「自己点検評価書」（2024年）",
+   "lv": "hard"
+  },
+  {
+   "id": "w10",
+   "theme": "w",
+   "more": null,
+   "q": "Em que ano a Universidade Aichi Bunkyo abriu a pós-graduação?",
+   "o": [
+    "@y2003",
+    "@y1993",
+    "@y2013"
+   ],
+   "src": "愛知文教大学「自己点検評価書」（2024年）",
    "lv": "hard"
   }
  ]

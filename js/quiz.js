@@ -6,7 +6,7 @@
    ・読者の見立ては localStorage の komaki_quiz（この端末だけ）。外へ送らない（集計は機能の名前だけ）。
    選ぶ処理（Engine）は DOM に触らず、乱数を渡せる。 */
 (function () {
-  var KEY = 'komaki_quiz', ROUND = 5, THEMES = 'abcdehijmnopqrstufgkl'.split('');   // f・g・k・l はお店1〜4、m〜u は 2026-11-30 に追加
+  var KEY = 'komaki_quiz', ROUND = 5, THEMES = 'abcdehijmnopqrstuvwfgkl'.split('');   // f・g・k・l はお店1〜4、m〜u は 2026-11-30、v・w（学校・大学の歩み）は 2026-12-19 に追加
   function groupOf(th) { return 'fgkl'.indexOf(th) >= 0 ? 'shop' : th; }   // お店は1つのまとまりとして偏りを見る
 
   function blank() { return { v: 1, a: 3, rounds: 0, th: {}, rt: {}, seen: {}, miss: {} }; }

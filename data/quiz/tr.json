@@ -60,7 +60,10 @@
   "pl_event": "etkinlikler",
   "pl_county": "ilçe tarihi",
   "pl_airship": "“Hikosen” dergisi",
-  "pl_health": "sağlık"
+  "pl_health": "sağlık",
+  "th_v": "Okulların öyküsü",
+  "th_w": "Üniversitelerin öyküsü",
+  "pl_school": "okullar"
  },
  "items": [
   {
@@ -2532,6 +2535,266 @@
     "@y2020"
    ],
    "src": "新井内科クリニック 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "v01",
+   "theme": "v",
+   "more": null,
+   "q": "Doğudaki hangi ortaokul 1947’de açıldı?",
+   "o": [
+    "Shinooka Ortaokulu",
+    "Toryou Ortaokulu",
+    "Hikarigaoka Ortaokulu"
+   ],
+   "src": "小牧市「第5回こまき検定」の解説",
+   "lv": "hard"
+  },
+  {
+   "id": "v02",
+   "theme": "v",
+   "more": null,
+   "q": "1955’te Komaki şehrine geçmeden önce Shinooka İlkokulu hangi köy ya da kasabanındı?",
+   "o": [
+    "Shinooka Köyü",
+    "Komaki Kasabası",
+    "Ajioka Köyü"
+   ],
+   "src": "篠岡小学校「学校の沿革」",
+   "lv": "hard"
+  },
+  {
+   "id": "v03",
+   "theme": "v",
+   "more": null,
+   "q": "Shinooka İlkokulu’nda tam okul yemeği hangi yıl başladı?",
+   "o": [
+    "@y1954",
+    "@y1934",
+    "@y1974"
+   ],
+   "src": "篠岡小学校「学校の沿革」",
+   "lv": "hard"
+  },
+  {
+   "id": "v04",
+   "theme": "v",
+   "more": null,
+   "q": "Shinooka İlkokulu 1957’de Tarım ve Orman Bakanı ödülünü ne için aldı?",
+   "o": [
+    "Kuş yuvası yapma ve yaban kuşlarını gözlemleme",
+    "Pirinç yetiştirme",
+    "Ateş böceği yetiştirme"
+   ],
+   "src": "篠岡小学校「学校の沿革」",
+   "lv": "hard"
+  },
+  {
+   "id": "v05",
+   "theme": "v",
+   "more": null,
+   "q": "Ono, Okusa ve Sue şubeleri hangi yıl Shinooka İlkokulu’nda birleşti?",
+   "o": [
+    "@y1959",
+    "@y1939",
+    "@y1989"
+   ],
+   "src": "篠岡小学校「学校の沿革」",
+   "lv": "hard"
+  },
+  {
+   "id": "v06",
+   "theme": "v",
+   "more": null,
+   "q": "Momogaoka İlkokulu 1976’da açıldığında hangi bölgelere hizmet ediyordu?",
+   "o": [
+    "Shimosue, Kamisue ve Takane",
+    "Okusa, Oyama ve Noguchi",
+    "Hayashi ve Ikenouchi"
+   ],
+   "src": "篠岡小学校「学校の沿革」",
+   "lv": "hard"
+  },
+  {
+   "id": "v07",
+   "theme": "v",
+   "more": null,
+   "q": "Toryou Ortaokulu hangi yıl açıldı?",
+   "o": [
+    "@y1982",
+    "@y1962",
+    "@y2002"
+   ],
+   "src": "小牧市「小牧市の歩み」",
+   "lv": "hard"
+  },
+  {
+   "id": "v08",
+   "theme": "v",
+   "more": null,
+   "q": "Sue İlkokulu hangi yıl açıldı?",
+   "o": [
+    "@y1985",
+    "@y1965",
+    "@y2005"
+   ],
+   "src": "小牧市「小牧市の歩み」",
+   "lv": "hard"
+  },
+  {
+   "id": "v09",
+   "theme": "v",
+   "more": null,
+   "q": "Oshiro İlkokulu ile aynı gün (3 Nisan 1990) açılan ortaokul hangisi?",
+   "o": [
+    "Hikarigaoka Ortaokulu",
+    "Toryou Ortaokulu",
+    "Shinooka Ortaokulu"
+   ],
+   "src": "小牧市「小牧市の歩み」",
+   "lv": "hard"
+  },
+  {
+   "id": "v10",
+   "theme": "v",
+   "more": null,
+   "q": "Shinooka İlkokulu’nun 100. yılı için hangi kiraz ağacı dikildi?",
+   "o": [
+    "Yamataka Jindai-zakura",
+    "Usuzumi-zakura",
+    "Shokawa-zakura"
+   ],
+   "src": "篠岡小学校「学校の沿革」",
+   "lv": "hard"
+  },
+  {
+   "id": "w01",
+   "theme": "w",
+   "more": null,
+   "q": "1985’te Komaki’nin Okusa bölgesine taşınan iki yıllık sanat okulu hangisi?",
+   "o": [
+    "Nagoya Zokei Geijutsu Yüksekokulu",
+    "Nagoya Ongaku Yüksekokulu",
+    "Aichi Bunkyo Kadın Yüksekokulu"
+   ],
+   "src": "名古屋造形大学「自己点検評価書」（2022年）",
+   "lv": "hard"
+  },
+  {
+   "id": "w02",
+   "theme": "w",
+   "more": null,
+   "q": "Nagoya Zokei Geijutsu Yüksekokulu Okusa’ya taşınmadan önce hangi şehirdeydi?",
+   "o": [
+    "Nagoya",
+    "Inazawa",
+    "Kasugai"
+   ],
+   "src": "名古屋造形大学「自己点検評価書」（2022年）",
+   "lv": "hard"
+  },
+  {
+   "id": "w03",
+   "theme": "w",
+   "more": null,
+   "q": "Dört yıllık Nagoya Zokei Geijutsu Üniversitesi Komaki kampüsünde hangi yıl açıldı?",
+   "o": [
+    "@y1990",
+    "@y1970",
+    "@y2010"
+   ],
+   "src": "名古屋造形大学「自己点検評価書」（2022年）",
+   "lv": "hard"
+  },
+  {
+   "id": "w04",
+   "theme": "w",
+   "more": null,
+   "q": "Nagoya Zokei Geijutsu Üniversitesi hangi yıl Nagoya Zokei Üniversitesi adını aldı?",
+   "o": [
+    "@y2008",
+    "@y1998",
+    "@y2018"
+   ],
+   "src": "名古屋造形大学「自己点検評価書」（2022年）",
+   "lv": "hard"
+  },
+  {
+   "id": "w05",
+   "theme": "w",
+   "more": null,
+   "q": "1990’dan beri Nagoya Zokei Üniversitesi ile halka açık dersler düzenleyen sanat müzesi hangisi?",
+   "o": [
+    "Menard Sanat Müzesi",
+    "Meito Sanat Müzesi",
+    "Furukawa Sanat Müzesi"
+   ],
+   "src": "名古屋造形大学「自己点検評価書」（2022年）",
+   "lv": "hard"
+  },
+  {
+   "id": "w06",
+   "theme": "w",
+   "more": null,
+   "q": "Nagoya Zokei Üniversitesi’nin 2022’de taşındığı yeni kampüsün adı nedir?",
+   "o": [
+    "Meijo Koen Kampüsü",
+    "Tsuruma Koen Kampüsü",
+    "Shirakawa Koen Kampüsü"
+   ],
+   "src": "名古屋造形大学のお知らせ（2022年3月31日）",
+   "lv": "hard"
+  },
+  {
+   "id": "w07",
+   "theme": "w",
+   "more": null,
+   "q": "Nisan 1998’de Komaki’nin ikinci üniversitesi olarak açılan hangisi?",
+   "o": [
+    "Aichi Bunkyo Üniversitesi",
+    "Nagoya Zokei Üniversitesi",
+    "Chubu Üniversitesi"
+   ],
+   "src": "小牧市「小牧市の歩み」",
+   "lv": "hard"
+  },
+  {
+   "id": "w08",
+   "theme": "w",
+   "more": null,
+   "q": "Aichi Bunkyo Üniversitesi hangi bölgede açıldı?",
+   "o": [
+    "Okusa",
+    "Hayashi",
+    "Kamisue"
+   ],
+   "src": "愛知文教大学「自己点検評価書」（2024年）",
+   "lv": "hard"
+  },
+  {
+   "id": "w09",
+   "theme": "w",
+   "more": null,
+   "q": "Aichi Bunkyo Üniversitesi açıldığında hangi fakültesi vardı?",
+   "o": [
+    "Uluslararası Kültürler Fakültesi",
+    "Beşeri Bilimler Fakültesi",
+    "Eğitim Fakültesi"
+   ],
+   "src": "愛知文教大学「自己点検評価書」（2024年）",
+   "lv": "hard"
+  },
+  {
+   "id": "w10",
+   "theme": "w",
+   "more": null,
+   "q": "Aichi Bunkyo Üniversitesi lisansüstü okulunu hangi yıl açtı?",
+   "o": [
+    "@y2003",
+    "@y1993",
+    "@y2013"
+   ],
+   "src": "愛知文教大学「自己点検評価書」（2024年）",
    "lv": "hard"
   }
  ]

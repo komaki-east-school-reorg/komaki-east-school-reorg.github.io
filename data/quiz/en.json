@@ -55,12 +55,15 @@
   "th_s": "“Hikosen” 1 (Tokadai’s Story)",
   "th_t": "“Hikosen” 2 (Tombs & Nature)",
   "th_u": "Medicine & Health",
+  "th_v": "Our Schools’ Story",
+  "th_w": "Our Universities’ Story",
   "pl_club": "clubs",
   "pl_company": "local companies",
   "pl_event": "local events",
   "pl_county": "the county history",
   "pl_airship": "the magazine “Hikosen”",
-  "pl_health": "health"
+  "pl_health": "health",
+  "pl_school": "schools"
  },
  "items": [
   {
@@ -2532,6 +2535,266 @@
     "@y2020"
    ],
    "src": "新井内科クリニック 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "v01",
+   "theme": "v",
+   "more": null,
+   "q": "Which junior high school in the east opened in 1947?",
+   "o": [
+    "Shinooka Junior High School",
+    "Toryo Junior High School",
+    "Hikarigaoka Junior High School"
+   ],
+   "src": "小牧市「第5回こまき検定」の解説",
+   "lv": "hard"
+  },
+  {
+   "id": "v02",
+   "theme": "v",
+   "more": null,
+   "q": "Before it became a Komaki City school in 1955, which village or town ran Shinooka Elementary School?",
+   "o": [
+    "Shinooka Village",
+    "Komaki Town",
+    "Ajioka Village"
+   ],
+   "src": "篠岡小学校「学校の沿革」",
+   "lv": "hard"
+  },
+  {
+   "id": "v03",
+   "theme": "v",
+   "more": null,
+   "q": "In what year did full school lunches begin at Shinooka Elementary School?",
+   "o": [
+    "@y1954",
+    "@y1934",
+    "@y1974"
+   ],
+   "src": "篠岡小学校「学校の沿革」",
+   "lv": "hard"
+  },
+  {
+   "id": "v04",
+   "theme": "v",
+   "more": null,
+   "q": "In 1957 Shinooka Elementary School won a prize from the Minister of Agriculture and Forestry. What for?",
+   "o": [
+    "Making nest boxes and observing wild birds",
+    "Growing rice",
+    "Raising fireflies"
+   ],
+   "src": "篠岡小学校「学校の沿革」",
+   "lv": "hard"
+  },
+  {
+   "id": "v05",
+   "theme": "v",
+   "more": null,
+   "q": "In what year were the Ono, Okusa and Sue branch schools merged into the main Shinooka Elementary School?",
+   "o": [
+    "@y1959",
+    "@y1939",
+    "@y1989"
+   ],
+   "src": "篠岡小学校「学校の沿革」",
+   "lv": "hard"
+  },
+  {
+   "id": "v06",
+   "theme": "v",
+   "more": null,
+   "q": "Which areas did Momogaoka Elementary School serve when it opened in 1976?",
+   "o": [
+    "Shimosue, Kamisue and Takane",
+    "Okusa, Oyama and Noguchi",
+    "Hayashi and Ikenouchi"
+   ],
+   "src": "篠岡小学校「学校の沿革」",
+   "lv": "hard"
+  },
+  {
+   "id": "v07",
+   "theme": "v",
+   "more": null,
+   "q": "In what year did Toryo Junior High School open?",
+   "o": [
+    "@y1982",
+    "@y1962",
+    "@y2002"
+   ],
+   "src": "小牧市「小牧市の歩み」",
+   "lv": "hard"
+  },
+  {
+   "id": "v08",
+   "theme": "v",
+   "more": null,
+   "q": "In what year did Sue Elementary School open?",
+   "o": [
+    "@y1985",
+    "@y1965",
+    "@y2005"
+   ],
+   "src": "小牧市「小牧市の歩み」",
+   "lv": "hard"
+  },
+  {
+   "id": "v09",
+   "theme": "v",
+   "more": null,
+   "q": "Which junior high school opened on the same day as Oshiro Elementary School, April 3, 1990?",
+   "o": [
+    "Hikarigaoka Junior High School",
+    "Toryo Junior High School",
+    "Shinooka Junior High School"
+   ],
+   "src": "小牧市「小牧市の歩み」",
+   "lv": "hard"
+  },
+  {
+   "id": "v10",
+   "theme": "v",
+   "more": null,
+   "q": "Which cherry tree was planted to mark the 100th anniversary of Shinooka Elementary School?",
+   "o": [
+    "Yamataka Jindai-zakura",
+    "Usuzumi-zakura",
+    "Shokawa-zakura"
+   ],
+   "src": "篠岡小学校「学校の沿革」",
+   "lv": "hard"
+  },
+  {
+   "id": "w01",
+   "theme": "w",
+   "more": null,
+   "q": "Which two-year art college moved to Okusa, Komaki, in 1985?",
+   "o": [
+    "Nagoya Zokei Geijutsu Junior College",
+    "Nagoya Ongaku Junior College",
+    "Aichi Bunkyo Women’s College"
+   ],
+   "src": "名古屋造形大学「自己点検評価書」（2022年）",
+   "lv": "hard"
+  },
+  {
+   "id": "w02",
+   "theme": "w",
+   "more": null,
+   "q": "In which city was Nagoya Zokei Geijutsu Junior College before it moved to Okusa?",
+   "o": [
+    "Nagoya",
+    "Inazawa",
+    "Kasugai"
+   ],
+   "src": "名古屋造形大学「自己点検評価書」（2022年）",
+   "lv": "hard"
+  },
+  {
+   "id": "w03",
+   "theme": "w",
+   "more": null,
+   "q": "In what year did the four-year Nagoya Zokei Geijutsu University open on its Komaki campus?",
+   "o": [
+    "@y1990",
+    "@y1970",
+    "@y2010"
+   ],
+   "src": "名古屋造形大学「自己点検評価書」（2022年）",
+   "lv": "hard"
+  },
+  {
+   "id": "w04",
+   "theme": "w",
+   "more": null,
+   "q": "In what year did Nagoya Zokei Geijutsu University change its name to Nagoya Zokei University?",
+   "o": [
+    "@y2008",
+    "@y1998",
+    "@y2018"
+   ],
+   "src": "名古屋造形大学「自己点検評価書」（2022年）",
+   "lv": "hard"
+  },
+  {
+   "id": "w05",
+   "theme": "w",
+   "more": null,
+   "q": "Which art museum has held public lectures with Nagoya Zokei University since 1990?",
+   "o": [
+    "Menard Art Museum",
+    "Meito Art Museum",
+    "Furukawa Art Museum"
+   ],
+   "src": "名古屋造形大学「自己点検評価書」（2022年）",
+   "lv": "hard"
+  },
+  {
+   "id": "w06",
+   "theme": "w",
+   "more": null,
+   "q": "What is the name of the new campus that Nagoya Zokei University moved to in 2022?",
+   "o": [
+    "Meijo Koen Campus",
+    "Tsuruma Koen Campus",
+    "Shirakawa Koen Campus"
+   ],
+   "src": "名古屋造形大学のお知らせ（2022年3月31日）",
+   "lv": "hard"
+  },
+  {
+   "id": "w07",
+   "theme": "w",
+   "more": null,
+   "q": "Which university opened in April 1998 as the second one in Komaki?",
+   "o": [
+    "Aichi Bunkyo University",
+    "Nagoya Zokei University",
+    "Chubu University"
+   ],
+   "src": "小牧市「小牧市の歩み」",
+   "lv": "hard"
+  },
+  {
+   "id": "w08",
+   "theme": "w",
+   "more": null,
+   "q": "In which area did Aichi Bunkyo University open?",
+   "o": [
+    "Okusa",
+    "Hayashi",
+    "Kamisue"
+   ],
+   "src": "愛知文教大学「自己点検評価書」（2024年）",
+   "lv": "hard"
+  },
+  {
+   "id": "w09",
+   "theme": "w",
+   "more": null,
+   "q": "Which faculty did Aichi Bunkyo University have when it opened?",
+   "o": [
+    "Faculty of International Cultures",
+    "Faculty of Humanities",
+    "Faculty of Education"
+   ],
+   "src": "愛知文教大学「自己点検評価書」（2024年）",
+   "lv": "hard"
+  },
+  {
+   "id": "w10",
+   "theme": "w",
+   "more": null,
+   "q": "In what year did Aichi Bunkyo University open its graduate school?",
+   "o": [
+    "@y2003",
+    "@y1993",
+    "@y2013"
+   ],
+   "src": "愛知文教大学「自己点検評価書」（2024年）",
    "lv": "hard"
   }
  ]

@@ -60,7 +60,10 @@
   "pl_event": "sự kiện",
   "pl_county": "sử quận",
   "pl_airship": "tạp chí “Hikosen”",
-  "pl_health": "sức khỏe"
+  "pl_health": "sức khỏe",
+  "th_v": "Chuyện các trường học",
+  "th_w": "Chuyện các trường đại học",
+  "pl_school": "trường học"
  },
  "items": [
   {
@@ -2532,6 +2535,266 @@
     "@y2020"
    ],
    "src": "新井内科クリニック 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "v01",
+   "theme": "v",
+   "more": null,
+   "q": "Trường THCS nào ở phía đông mở năm 1947?",
+   "o": [
+    "Trường THCS Shinooka",
+    "Trường THCS Toryou",
+    "Trường THCS Hikarigaoka"
+   ],
+   "src": "小牧市「第5回こまき検定」の解説",
+   "lv": "hard"
+  },
+  {
+   "id": "v02",
+   "theme": "v",
+   "more": null,
+   "q": "Trước khi thành trường của thành phố Komaki năm 1955, Trường Tiểu học Shinooka thuộc làng hay thị trấn nào?",
+   "o": [
+    "Làng Shinooka",
+    "Thị trấn Komaki",
+    "Làng Ajioka"
+   ],
+   "src": "篠岡小学校「学校の沿革」",
+   "lv": "hard"
+  },
+  {
+   "id": "v03",
+   "theme": "v",
+   "more": null,
+   "q": "Bữa trưa đầy đủ ở Trường Tiểu học Shinooka bắt đầu năm nào?",
+   "o": [
+    "@y1954",
+    "@y1934",
+    "@y1974"
+   ],
+   "src": "篠岡小学校「学校の沿革」",
+   "lv": "hard"
+  },
+  {
+   "id": "v04",
+   "theme": "v",
+   "more": null,
+   "q": "Năm 1957 Trường Tiểu học Shinooka nhận giải của Bộ trưởng Nông Lâm nghiệp nhờ hoạt động gì?",
+   "o": [
+    "Làm tổ chim và quan sát chim trời",
+    "Trồng lúa",
+    "Nuôi đom đóm"
+   ],
+   "src": "篠岡小学校「学校の沿革」",
+   "lv": "hard"
+  },
+  {
+   "id": "v05",
+   "theme": "v",
+   "more": null,
+   "q": "Các phân hiệu Ono, Okusa và Sue nhập vào cơ sở chính của Trường Tiểu học Shinooka năm nào?",
+   "o": [
+    "@y1959",
+    "@y1939",
+    "@y1989"
+   ],
+   "src": "篠岡小学校「学校の沿革」",
+   "lv": "hard"
+  },
+  {
+   "id": "v06",
+   "theme": "v",
+   "more": null,
+   "q": "Khi mở năm 1976, Trường Tiểu học Momogaoka nhận học sinh ở khu nào?",
+   "o": [
+    "Shimosue, Kamisue và Takane",
+    "Okusa, Oyama và Noguchi",
+    "Hayashi và Ikenouchi"
+   ],
+   "src": "篠岡小学校「学校の沿革」",
+   "lv": "hard"
+  },
+  {
+   "id": "v07",
+   "theme": "v",
+   "more": null,
+   "q": "Trường THCS Toryou mở năm nào?",
+   "o": [
+    "@y1982",
+    "@y1962",
+    "@y2002"
+   ],
+   "src": "小牧市「小牧市の歩み」",
+   "lv": "hard"
+  },
+  {
+   "id": "v08",
+   "theme": "v",
+   "more": null,
+   "q": "Trường Tiểu học Sue mở năm nào?",
+   "o": [
+    "@y1985",
+    "@y1965",
+    "@y2005"
+   ],
+   "src": "小牧市「小牧市の歩み」",
+   "lv": "hard"
+  },
+  {
+   "id": "v09",
+   "theme": "v",
+   "more": null,
+   "q": "Trường THCS nào mở cùng ngày với Trường Tiểu học Oshiro (3/4/1990)?",
+   "o": [
+    "Trường THCS Hikarigaoka",
+    "Trường THCS Toryou",
+    "Trường THCS Shinooka"
+   ],
+   "src": "小牧市「小牧市の歩み」",
+   "lv": "hard"
+  },
+  {
+   "id": "v10",
+   "theme": "v",
+   "more": null,
+   "q": "Cây anh đào nào được trồng kỷ niệm 100 năm Trường Tiểu học Shinooka?",
+   "o": [
+    "Yamataka Jindai-zakura",
+    "Usuzumi-zakura",
+    "Shokawa-zakura"
+   ],
+   "src": "篠岡小学校「学校の沿革」",
+   "lv": "hard"
+  },
+  {
+   "id": "w01",
+   "theme": "w",
+   "more": null,
+   "q": "Trường cao đẳng mỹ thuật nào chuyển đến Okusa, Komaki năm 1985?",
+   "o": [
+    "Cao đẳng Nagoya Zokei Geijutsu",
+    "Cao đẳng Nagoya Ongaku",
+    "Cao đẳng Nữ Aichi Bunkyo"
+   ],
+   "src": "名古屋造形大学「自己点検評価書」（2022年）",
+   "lv": "hard"
+  },
+  {
+   "id": "w02",
+   "theme": "w",
+   "more": null,
+   "q": "Trước khi chuyển đến Okusa, Cao đẳng Nagoya Zokei Geijutsu ở thành phố nào?",
+   "o": [
+    "Nagoya",
+    "Inazawa",
+    "Kasugai"
+   ],
+   "src": "名古屋造形大学「自己点検評価書」（2022年）",
+   "lv": "hard"
+  },
+  {
+   "id": "w03",
+   "theme": "w",
+   "more": null,
+   "q": "Đại học Nagoya Zokei Geijutsu hệ bốn năm mở tại cơ sở Komaki năm nào?",
+   "o": [
+    "@y1990",
+    "@y1970",
+    "@y2010"
+   ],
+   "src": "名古屋造形大学「自己点検評価書」（2022年）",
+   "lv": "hard"
+  },
+  {
+   "id": "w04",
+   "theme": "w",
+   "more": null,
+   "q": "Đại học Nagoya Zokei Geijutsu đổi tên thành Đại học Nagoya Zokei năm nào?",
+   "o": [
+    "@y2008",
+    "@y1998",
+    "@y2018"
+   ],
+   "src": "名古屋造形大学「自己点検評価書」（2022年）",
+   "lv": "hard"
+  },
+  {
+   "id": "w05",
+   "theme": "w",
+   "more": null,
+   "q": "Bảo tàng mỹ thuật nào mở các buổi học công cộng cùng Đại học Nagoya Zokei từ năm 1990?",
+   "o": [
+    "Bảo tàng Mỹ thuật Menard",
+    "Bảo tàng Mỹ thuật Meito",
+    "Bảo tàng Mỹ thuật Furukawa"
+   ],
+   "src": "名古屋造形大学「自己点検評価書」（2022年）",
+   "lv": "hard"
+  },
+  {
+   "id": "w06",
+   "theme": "w",
+   "more": null,
+   "q": "Cơ sở mới mà Đại học Nagoya Zokei chuyển đến năm 2022 tên là gì?",
+   "o": [
+    "Cơ sở Meijo Koen",
+    "Cơ sở Tsuruma Koen",
+    "Cơ sở Shirakawa Koen"
+   ],
+   "src": "名古屋造形大学のお知らせ（2022年3月31日）",
+   "lv": "hard"
+  },
+  {
+   "id": "w07",
+   "theme": "w",
+   "more": null,
+   "q": "Trường nào mở tháng 4/1998, là đại học thứ hai ở Komaki?",
+   "o": [
+    "Đại học Aichi Bunkyo",
+    "Đại học Nagoya Zokei",
+    "Đại học Chubu"
+   ],
+   "src": "小牧市「小牧市の歩み」",
+   "lv": "hard"
+  },
+  {
+   "id": "w08",
+   "theme": "w",
+   "more": null,
+   "q": "Đại học Aichi Bunkyo mở ở khu nào?",
+   "o": [
+    "Okusa",
+    "Hayashi",
+    "Kamisue"
+   ],
+   "src": "愛知文教大学「自己点検評価書」（2024年）",
+   "lv": "hard"
+  },
+  {
+   "id": "w09",
+   "theme": "w",
+   "more": null,
+   "q": "Khi mới mở, Đại học Aichi Bunkyo có khoa nào?",
+   "o": [
+    "Khoa Văn hóa Quốc tế",
+    "Khoa Nhân văn",
+    "Khoa Giáo dục"
+   ],
+   "src": "愛知文教大学「自己点検評価書」（2024年）",
+   "lv": "hard"
+  },
+  {
+   "id": "w10",
+   "theme": "w",
+   "more": null,
+   "q": "Đại học Aichi Bunkyo mở hệ sau đại học năm nào?",
+   "o": [
+    "@y2003",
+    "@y1993",
+    "@y2013"
+   ],
+   "src": "愛知文教大学「自己点検評価書」（2024年）",
    "lv": "hard"
   }
  ]

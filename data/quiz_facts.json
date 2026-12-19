@@ -2425,6 +2425,243 @@
     "ur": "اسمائل کلینک ٹوکادائی منتقل ہوا",
     "th": "สไมล์คลินิกย้ายมาโทกาได"
    }
+  },
+  {
+   "id": "shinochu_y",
+   "y": 1947,
+   "theme": "v",
+   "rt": [
+    "school",
+    "shinooka"
+   ],
+   "src": "小牧市「第5回こまき検定」の解説",
+   "name": {
+    "ja": "篠岡中学校ができる",
+    "ja-kids": "篠岡中学校が できる",
+    "en": "Shinooka Junior High School opens",
+    "pt": "Abre a Escola Secundária Shinooka",
+    "vi": "Trường THCS Shinooka mở cửa",
+    "tl": "Nagbukas ang Junior High School ng Shinooka",
+    "es": "Abre la Escuela Secundaria Shinooka",
+    "zh": "篠冈中学开设",
+    "id": "SMP Shinooka dibuka",
+    "ko": "시노오카 중학교 개교",
+    "ne": "सिनोओका निम्न माध्यमिक विद्यालय खुल्यो",
+    "tr": "Shinooka Ortaokulu açılır",
+    "my": "Shinooka အလယ်တန်းကျောင်း ဖွင့်",
+    "ur": "شینوؤکا مڈل اسکول کھلا",
+    "th": "โรงเรียนมัธยมต้นชิโนโอกะเปิด"
+   }
+  },
+  {
+   "id": "momosho_y",
+   "y": 1976,
+   "theme": "v",
+   "rt": [
+    "school"
+   ],
+   "src": "小牧市「小牧市の歩み」",
+   "name": {
+    "ja": "桃ヶ丘小学校が開校する",
+    "ja-kids": "桃ヶ丘小学校が できる",
+    "en": "Momogaoka Elementary School opens",
+    "pt": "Abre a Escola Primária Momogaoka",
+    "vi": "Trường Tiểu học Momogaoka mở cửa",
+    "tl": "Nagbukas ang Elementarya ng Momogaoka",
+    "es": "Abre la Escuela Primaria Momogaoka",
+    "zh": "桃之丘小学开校",
+    "id": "SD Momogaoka dibuka",
+    "ko": "모모가오카 초등학교 개교",
+    "ne": "मोमोगाओका प्राथमिक विद्यालय खुल्यो",
+    "tr": "Momogaoka İlkokulu açılır",
+    "my": "Momogaoka မူလတန်းကျောင်း ဖွင့်",
+    "ur": "موموگاؤکا پرائمری اسکول کھلا",
+    "th": "โรงเรียนประถมโมโมงาโอกะเปิด"
+   }
+  },
+  {
+   "id": "toryochu_y",
+   "y": 1982,
+   "theme": "v",
+   "rt": [
+    "school"
+   ],
+   "src": "小牧市「小牧市の歩み」",
+   "name": {
+    "ja": "桃陵中学校が開校する",
+    "ja-kids": "桃陵中学校が できる",
+    "en": "Toryo Junior High School opens",
+    "pt": "Abre a Escola Secundária Toryou",
+    "vi": "Trường THCS Toryou mở cửa",
+    "tl": "Nagbukas ang Junior High School ng Toryou",
+    "es": "Abre la Escuela Secundaria Toryou",
+    "zh": "桃陵中学开校",
+    "id": "SMP Toryou dibuka",
+    "ko": "도료 중학교 개교",
+    "ne": "तोर्यो निम्न माध्यमिक विद्यालय खुल्यो",
+    "tr": "Toryou Ortaokulu açılır",
+    "my": "Toryou အလယ်တန်းကျောင်း ဖွင့်",
+    "ur": "توریو مڈل اسکول کھلا",
+    "th": "โรงเรียนมัธยมต้นโทเรียวเปิด"
+   }
+  },
+  {
+   "id": "suesho_y",
+   "y": 1985,
+   "theme": "v",
+   "rt": [
+    "school"
+   ],
+   "src": "小牧市「小牧市の歩み」",
+   "name": {
+    "ja": "陶小学校が開校する",
+    "ja-kids": "陶小学校が できる",
+    "en": "Sue Elementary School opens",
+    "pt": "Abre a Escola Primária Sue",
+    "vi": "Trường Tiểu học Sue mở cửa",
+    "tl": "Nagbukas ang Elementarya ng Sue",
+    "es": "Abre la Escuela Primaria Sue",
+    "zh": "陶小学开校",
+    "id": "SD Sue dibuka",
+    "ko": "스에 초등학교 개교",
+    "ne": "सुए प्राथमिक विद्यालय खुल्यो",
+    "tr": "Sue İlkokulu açılır",
+    "my": "Sue မူလတန်းကျောင်း ဖွင့်",
+    "ur": "سوئے پرائمری اسکول کھلا",
+    "th": "โรงเรียนประถมซุเอะเปิด"
+   }
+  },
+  {
+   "id": "hikarisho_y",
+   "y": 1988,
+   "theme": "v",
+   "rt": [
+    "school"
+   ],
+   "src": "小牧市「第5回こまき検定」の解説",
+   "name": {
+    "ja": "光ヶ丘小学校が開校する",
+    "ja-kids": "光ヶ丘小学校が できる",
+    "en": "Hikarigaoka Elementary School opens",
+    "pt": "Abre a Escola Primária Hikarigaoka",
+    "vi": "Trường Tiểu học Hikarigaoka mở cửa",
+    "tl": "Nagbukas ang Elementarya ng Hikarigaoka",
+    "es": "Abre la Escuela Primaria Hikarigaoka",
+    "zh": "光之丘小学开校",
+    "id": "SD Hikarigaoka dibuka",
+    "ko": "히카리가오카 초등학교 개교",
+    "ne": "हिकारिगाओका प्राथमिक विद्यालय खुल्यो",
+    "tr": "Hikarigaoka İlkokulu açılır",
+    "my": "Hikarigaoka မူလတန်းကျောင်း ဖွင့်",
+    "ur": "ہیکاریگاؤکا پرائمری اسکول کھلا",
+    "th": "โรงเรียนประถมฮิการิงาโอกะเปิด"
+   }
+  },
+  {
+   "id": "oshirosho_y",
+   "y": 1990,
+   "theme": "v",
+   "rt": [
+    "school"
+   ],
+   "src": "小牧市「小牧市の歩み」",
+   "name": {
+    "ja": "大城小学校が開校する",
+    "ja-kids": "大城小学校が できる",
+    "en": "Oshiro Elementary School opens",
+    "pt": "Abre a Escola Primária Oshiro",
+    "vi": "Trường Tiểu học Oshiro mở cửa",
+    "tl": "Nagbukas ang Elementarya ng Oshiro",
+    "es": "Abre la Escuela Primaria Oshiro",
+    "zh": "大城小学开校",
+    "id": "SD Oshiro dibuka",
+    "ko": "오시로 초등학교 개교",
+    "ne": "ओसिरो प्राथमिक विद्यालय खुल्यो",
+    "tr": "Oshiro İlkokulu açılır",
+    "my": "Oshiro မူလတန်းကျောင်း ဖွင့်",
+    "ur": "اوشیرو پرائمری اسکول کھلا",
+    "th": "โรงเรียนประถมโอชิโระเปิด"
+   }
+  },
+  {
+   "id": "zotan_y",
+   "y": 1985,
+   "theme": "w",
+   "rt": [
+    "school",
+    "okusa"
+   ],
+   "src": "名古屋造形大学「自己点検評価書」（2022年）",
+   "name": {
+    "ja": "名古屋造形芸術短期大学が大草へ移ってくる",
+    "ja-kids": "美術の 短期大学が 大草へ くる",
+    "en": "Nagoya Zokei Geijutsu Junior College moves to Okusa",
+    "pt": "A Faculdade Nagoya Zokei Geijutsu muda para Okusa",
+    "vi": "Cao đẳng Nagoya Zokei Geijutsu chuyển đến Okusa",
+    "tl": "Lumipat sa Okusa ang Nagoya Zokei Geijutsu Junior College",
+    "es": "El Instituto Superior Nagoya Zokei Geijutsu se muda a Okusa",
+    "zh": "名古屋造形艺术短期大学迁到大草",
+    "id": "Akademi Nagoya Zokei Geijutsu pindah ke Okusa",
+    "ko": "나고야조형예술단기대학 오쿠사 이전",
+    "ne": "नागोया जोकेइ गेइजुत्सु कलेज ओकुसामा सर्‍यो",
+    "tr": "Nagoya Zokei Geijutsu Yüksekokulu Okusa’ya taşınır",
+    "my": "Nagoya Zokei Geijutsu ကောလိပ် Okusa သို့ပြောင်း",
+    "ur": "ناگویا زوکے گیجوتسو کالج اوکوسا منتقل ہوا",
+    "th": "วิทยาลัยนาโงยะโซเกเกจุตสึย้ายมาโอคุสะ"
+   }
+  },
+  {
+   "id": "abu_y",
+   "y": 1998,
+   "theme": "w",
+   "rt": [
+    "school",
+    "okusa"
+   ],
+   "src": "愛知文教大学「自己点検評価書」（2024年）",
+   "name": {
+    "ja": "愛知文教大学が開学する",
+    "ja-kids": "愛知文教大学が できる",
+    "en": "Aichi Bunkyo University opens",
+    "pt": "Abre a Universidade Aichi Bunkyo",
+    "vi": "Đại học Aichi Bunkyo mở cửa",
+    "tl": "Nagbukas ang Aichi Bunkyo University",
+    "es": "Abre la Universidad Aichi Bunkyo",
+    "zh": "爱知文教大学开学",
+    "id": "Universitas Aichi Bunkyo dibuka",
+    "ko": "아이치분쿄대학 개교",
+    "ne": "आइची बुन्क्यो विश्वविद्यालय खुल्यो",
+    "tr": "Aichi Bunkyo Üniversitesi açılır",
+    "my": "Aichi Bunkyo တက္ကသိုလ် ဖွင့်",
+    "ur": "آئچی بنکیو یونیورسٹی کھلی",
+    "th": "มหาวิทยาลัยไอจิบุงเกียวเปิด"
+   }
+  },
+  {
+   "id": "nzu_y",
+   "y": 2022,
+   "theme": "w",
+   "rt": [
+    "school"
+   ],
+   "src": "名古屋造形大学のお知らせ（2022年3月31日）",
+   "name": {
+    "ja": "名古屋造形大学が名古屋市へ移る",
+    "ja-kids": "名古屋造形大学が 名古屋へ うつる",
+    "en": "Nagoya Zokei University moves to Nagoya",
+    "pt": "A Universidade Nagoya Zokei muda para Nagoya",
+    "vi": "Đại học Nagoya Zokei chuyển về thành phố Nagoya",
+    "tl": "Lumipat sa Nagoya ang Nagoya Zokei University",
+    "es": "La Universidad Nagoya Zokei se muda a Nagoya",
+    "zh": "名古屋造形大学迁到名古屋市",
+    "id": "Universitas Nagoya Zokei pindah ke Nagoya",
+    "ko": "나고야조형대학 나고야시 이전",
+    "ne": "नागोया जोकेइ विश्वविद्यालय नागोयामा सर्‍यो",
+    "tr": "Nagoya Zokei Üniversitesi Nagoya’ya taşınır",
+    "my": "Nagoya Zokei တက္ကသိုလ် Nagoya သို့ပြောင်း",
+    "ur": "ناگویا زوکے یونیورسٹی ناگویا شہر منتقل ہوئی",
+    "th": "มหาวิทยาลัยนาโงยะโซเกย้ายไปเมืองนาโงยะ"
+   }
   }
  ],
  "months": [

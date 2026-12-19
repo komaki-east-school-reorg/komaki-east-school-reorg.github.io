@@ -65,7 +65,7 @@
   "langs_lead": "고마키시 동부(시노오카 지구) 학교 재편 정보를 아래 14개 언어로 읽을 수 있습니다. 언어를 누르면 그 언어로 첫 페이지가 열립니다.",
   "langs_li1": "읽고 있는 페이지의 언어를 바꿀 때는 페이지 위쪽의 🌐 메뉴에서 고르세요.",
   "langs_li2": "외국어 글은 이 사이트의 일본어를 바탕으로 AI를 써서 번역한 것입니다. 이해하기 어려운 번역은 <a href=\"#translation\">번역 확인란</a>에서 알려 주세요.",
-  "langs_li3": "시의 자료나 학교 홈페이지 등 연결된 페이지는 대부분 일본어입니다. 퀴즈 문제는 우르두어판과 태국어판에서 영어로 나옵니다.",
+  "langs_li3": "시의 자료나 학교 홈페이지 등 연결된 페이지는 대부분 일본어입니다.",
   "langs_tell": "고마키시 동부(시노오카 지구) 학교 재편 정보를 14개 언어로 읽을 수 있습니다. https://komaki-east-school-reorg.github.io/site.html#languages",
   "langs_tell_h": "아는 사람에게 알리기",
   "llms_line": "생성형 AI와 검색 서비스를 위해 사이트 안내 <a href=\"https://komaki-east-school-reorg.github.io/llms.txt\">llms.txt</a>와 본문 전체 <a href=\"https://komaki-east-school-reorg.github.io/llms-full.txt\">llms-full.txt</a>(일본어)도 두고 있습니다.",

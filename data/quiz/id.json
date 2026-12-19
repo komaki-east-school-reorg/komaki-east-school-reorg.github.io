@@ -60,7 +60,10 @@
   "pl_event": "acara",
   "pl_county": "sejarah kabupaten",
   "pl_airship": "majalah “Hikosen”",
-  "pl_health": "kesehatan"
+  "pl_health": "kesehatan",
+  "th_v": "Kisah sekolah-sekolah",
+  "th_w": "Kisah universitas",
+  "pl_school": "sekolah"
  },
  "items": [
   {
@@ -2532,6 +2535,266 @@
     "@y2020"
    ],
    "src": "新井内科クリニック 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "v01",
+   "theme": "v",
+   "more": null,
+   "q": "SMP mana di wilayah timur yang dibuka pada 1947?",
+   "o": [
+    "SMP Shinooka",
+    "SMP Toryou",
+    "SMP Hikarigaoka"
+   ],
+   "src": "小牧市「第5回こまき検定」の解説",
+   "lv": "hard"
+  },
+  {
+   "id": "v02",
+   "theme": "v",
+   "more": null,
+   "q": "Sebelum menjadi sekolah Kota Komaki pada 1955, SD Shinooka milik desa atau kota kecil mana?",
+   "o": [
+    "Desa Shinooka",
+    "Kota kecil Komaki",
+    "Desa Ajioka"
+   ],
+   "src": "篠岡小学校「学校の沿革」",
+   "lv": "hard"
+  },
+  {
+   "id": "v03",
+   "theme": "v",
+   "more": null,
+   "q": "Tahun berapa makan siang lengkap dimulai di SD Shinooka?",
+   "o": [
+    "@y1954",
+    "@y1934",
+    "@y1974"
+   ],
+   "src": "篠岡小学校「学校の沿革」",
+   "lv": "hard"
+  },
+  {
+   "id": "v04",
+   "theme": "v",
+   "more": null,
+   "q": "Pada 1957 SD Shinooka meraih penghargaan Menteri Pertanian dan Kehutanan. Untuk kegiatan apa?",
+   "o": [
+    "Membuat kotak sarang dan mengamati burung liar",
+    "Menanam padi",
+    "Memelihara kunang-kunang"
+   ],
+   "src": "篠岡小学校「学校の沿革」",
+   "lv": "hard"
+  },
+  {
+   "id": "v05",
+   "theme": "v",
+   "more": null,
+   "q": "Tahun berapa cabang Ono, Okusa, dan Sue digabung ke SD Shinooka pusat?",
+   "o": [
+    "@y1959",
+    "@y1939",
+    "@y1989"
+   ],
+   "src": "篠岡小学校「学校の沿革」",
+   "lv": "hard"
+  },
+  {
+   "id": "v06",
+   "theme": "v",
+   "more": null,
+   "q": "Wilayah mana yang dilayani SD Momogaoka saat dibuka pada 1976?",
+   "o": [
+    "Shimosue, Kamisue, dan Takane",
+    "Okusa, Oyama, dan Noguchi",
+    "Hayashi dan Ikenouchi"
+   ],
+   "src": "篠岡小学校「学校の沿革」",
+   "lv": "hard"
+  },
+  {
+   "id": "v07",
+   "theme": "v",
+   "more": null,
+   "q": "Tahun berapa SMP Toryou dibuka?",
+   "o": [
+    "@y1982",
+    "@y1962",
+    "@y2002"
+   ],
+   "src": "小牧市「小牧市の歩み」",
+   "lv": "hard"
+  },
+  {
+   "id": "v08",
+   "theme": "v",
+   "more": null,
+   "q": "Tahun berapa SD Sue dibuka?",
+   "o": [
+    "@y1985",
+    "@y1965",
+    "@y2005"
+   ],
+   "src": "小牧市「小牧市の歩み」",
+   "lv": "hard"
+  },
+  {
+   "id": "v09",
+   "theme": "v",
+   "more": null,
+   "q": "SMP mana yang dibuka pada hari yang sama dengan SD Oshiro, 3 April 1990?",
+   "o": [
+    "SMP Hikarigaoka",
+    "SMP Toryou",
+    "SMP Shinooka"
+   ],
+   "src": "小牧市「小牧市の歩み」",
+   "lv": "hard"
+  },
+  {
+   "id": "v10",
+   "theme": "v",
+   "more": null,
+   "q": "Pohon sakura apa yang ditanam untuk memperingati 100 tahun SD Shinooka?",
+   "o": [
+    "Yamataka Jindai-zakura",
+    "Usuzumi-zakura",
+    "Shokawa-zakura"
+   ],
+   "src": "篠岡小学校「学校の沿革」",
+   "lv": "hard"
+  },
+  {
+   "id": "w01",
+   "theme": "w",
+   "more": null,
+   "q": "Akademi seni dua tahun mana yang pindah ke Okusa, Komaki, pada 1985?",
+   "o": [
+    "Akademi Nagoya Zokei Geijutsu",
+    "Akademi Nagoya Ongaku",
+    "Akademi Putri Aichi Bunkyo"
+   ],
+   "src": "名古屋造形大学「自己点検評価書」（2022年）",
+   "lv": "hard"
+  },
+  {
+   "id": "w02",
+   "theme": "w",
+   "more": null,
+   "q": "Di kota mana Akademi Nagoya Zokei Geijutsu sebelum pindah ke Okusa?",
+   "o": [
+    "Nagoya",
+    "Inazawa",
+    "Kasugai"
+   ],
+   "src": "名古屋造形大学「自己点検評価書」（2022年）",
+   "lv": "hard"
+  },
+  {
+   "id": "w03",
+   "theme": "w",
+   "more": null,
+   "q": "Tahun berapa Universitas Nagoya Zokei Geijutsu (empat tahun) dibuka di kampus Komaki?",
+   "o": [
+    "@y1990",
+    "@y1970",
+    "@y2010"
+   ],
+   "src": "名古屋造形大学「自己点検評価書」（2022年）",
+   "lv": "hard"
+  },
+  {
+   "id": "w04",
+   "theme": "w",
+   "more": null,
+   "q": "Tahun berapa Universitas Nagoya Zokei Geijutsu berganti nama menjadi Universitas Nagoya Zokei?",
+   "o": [
+    "@y2008",
+    "@y1998",
+    "@y2018"
+   ],
+   "src": "名古屋造形大学「自己点検評価書」（2022年）",
+   "lv": "hard"
+  },
+  {
+   "id": "w05",
+   "theme": "w",
+   "more": null,
+   "q": "Museum seni mana yang mengadakan kuliah umum bersama Universitas Nagoya Zokei sejak 1990?",
+   "o": [
+    "Museum Seni Menard",
+    "Museum Seni Meito",
+    "Museum Seni Furukawa"
+   ],
+   "src": "名古屋造形大学「自己点検評価書」（2022年）",
+   "lv": "hard"
+  },
+  {
+   "id": "w06",
+   "theme": "w",
+   "more": null,
+   "q": "Apa nama kampus baru tempat Universitas Nagoya Zokei pindah pada 2022?",
+   "o": [
+    "Kampus Meijo Koen",
+    "Kampus Tsuruma Koen",
+    "Kampus Shirakawa Koen"
+   ],
+   "src": "名古屋造形大学のお知らせ（2022年3月31日）",
+   "lv": "hard"
+  },
+  {
+   "id": "w07",
+   "theme": "w",
+   "more": null,
+   "q": "Universitas mana yang dibuka April 1998 sebagai universitas kedua di Komaki?",
+   "o": [
+    "Universitas Aichi Bunkyo",
+    "Universitas Nagoya Zokei",
+    "Universitas Chubu"
+   ],
+   "src": "小牧市「小牧市の歩み」",
+   "lv": "hard"
+  },
+  {
+   "id": "w08",
+   "theme": "w",
+   "more": null,
+   "q": "Di wilayah mana Universitas Aichi Bunkyo dibuka?",
+   "o": [
+    "Okusa",
+    "Hayashi",
+    "Kamisue"
+   ],
+   "src": "愛知文教大学「自己点検評価書」（2024年）",
+   "lv": "hard"
+  },
+  {
+   "id": "w09",
+   "theme": "w",
+   "more": null,
+   "q": "Fakultas apa yang dimiliki Universitas Aichi Bunkyo saat dibuka?",
+   "o": [
+    "Fakultas Budaya Internasional",
+    "Fakultas Humaniora",
+    "Fakultas Pendidikan"
+   ],
+   "src": "愛知文教大学「自己点検評価書」（2024年）",
+   "lv": "hard"
+  },
+  {
+   "id": "w10",
+   "theme": "w",
+   "more": null,
+   "q": "Tahun berapa Universitas Aichi Bunkyo membuka program pascasarjana?",
+   "o": [
+    "@y2003",
+    "@y1993",
+    "@y2013"
+   ],
+   "src": "愛知文教大学「自己点検評価書」（2024年）",
    "lv": "hard"
   }
  ]

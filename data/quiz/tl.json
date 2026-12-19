@@ -60,7 +60,10 @@
   "pl_event": "mga kaganapan",
   "pl_county": "kasaysayan ng county",
   "pl_airship": "magasing “Hikosen”",
-  "pl_health": "kalusugan"
+  "pl_health": "kalusugan",
+  "th_v": "Kuwento ng mga paaralan",
+  "th_w": "Kuwento ng mga unibersidad",
+  "pl_school": "mga paaralan"
  },
  "items": [
   {
@@ -2532,6 +2535,266 @@
     "@y2020"
    ],
    "src": "新井内科クリニック 公式サイト",
+   "lv": "hard"
+  },
+  {
+   "id": "v01",
+   "theme": "v",
+   "more": null,
+   "q": "Aling junior high school sa silangan ang nagbukas noong 1947?",
+   "o": [
+    "Junior High School ng Shinooka",
+    "Junior High School ng Toryou",
+    "Junior High School ng Hikarigaoka"
+   ],
+   "src": "小牧市「第5回こまき検定」の解説",
+   "lv": "hard"
+  },
+  {
+   "id": "v02",
+   "theme": "v",
+   "more": null,
+   "q": "Bago ito naging paaralan ng Lungsod ng Komaki noong 1955, aling nayon o bayan ang may hawak sa Elementarya ng Shinooka?",
+   "o": [
+    "Nayon ng Shinooka",
+    "Bayan ng Komaki",
+    "Nayon ng Ajioka"
+   ],
+   "src": "篠岡小学校「学校の沿革」",
+   "lv": "hard"
+  },
+  {
+   "id": "v03",
+   "theme": "v",
+   "more": null,
+   "q": "Anong taon nagsimula ang kumpletong tanghalian sa Elementarya ng Shinooka?",
+   "o": [
+    "@y1954",
+    "@y1934",
+    "@y1974"
+   ],
+   "src": "篠岡小学校「学校の沿革」",
+   "lv": "hard"
+  },
+  {
+   "id": "v04",
+   "theme": "v",
+   "more": null,
+   "q": "Noong 1957, ginawaran ng Ministro ng Agrikultura at Kagubatan ang Elementarya ng Shinooka. Para saan?",
+   "o": [
+    "Paggawa ng bahay-ibon at pagmamasid ng ibon",
+    "Pagtatanim ng palay",
+    "Pag-aalaga ng alitaptap"
+   ],
+   "src": "篠岡小学校「学校の沿革」",
+   "lv": "hard"
+  },
+  {
+   "id": "v05",
+   "theme": "v",
+   "more": null,
+   "q": "Anong taon isinama sa Elementarya ng Shinooka ang mga sangay sa Ono, Okusa at Sue?",
+   "o": [
+    "@y1959",
+    "@y1939",
+    "@y1989"
+   ],
+   "src": "篠岡小学校「学校の沿革」",
+   "lv": "hard"
+  },
+  {
+   "id": "v06",
+   "theme": "v",
+   "more": null,
+   "q": "Aling mga lugar ang sakop ng Elementarya ng Momogaoka nang magbukas ito noong 1976?",
+   "o": [
+    "Shimosue, Kamisue at Takane",
+    "Okusa, Oyama at Noguchi",
+    "Hayashi at Ikenouchi"
+   ],
+   "src": "篠岡小学校「学校の沿革」",
+   "lv": "hard"
+  },
+  {
+   "id": "v07",
+   "theme": "v",
+   "more": null,
+   "q": "Anong taon nagbukas ang Junior High School ng Toryou?",
+   "o": [
+    "@y1982",
+    "@y1962",
+    "@y2002"
+   ],
+   "src": "小牧市「小牧市の歩み」",
+   "lv": "hard"
+  },
+  {
+   "id": "v08",
+   "theme": "v",
+   "more": null,
+   "q": "Anong taon nagbukas ang Elementarya ng Sue?",
+   "o": [
+    "@y1985",
+    "@y1965",
+    "@y2005"
+   ],
+   "src": "小牧市「小牧市の歩み」",
+   "lv": "hard"
+  },
+  {
+   "id": "v09",
+   "theme": "v",
+   "more": null,
+   "q": "Aling junior high school ang nagbukas kasabay ng Elementarya ng Oshiro noong Abril 3, 1990?",
+   "o": [
+    "Junior High School ng Hikarigaoka",
+    "Junior High School ng Toryou",
+    "Junior High School ng Shinooka"
+   ],
+   "src": "小牧市「小牧市の歩み」",
+   "lv": "hard"
+  },
+  {
+   "id": "v10",
+   "theme": "v",
+   "more": null,
+   "q": "Aling puno ng cherry ang itinanim para sa ika-100 taon ng Elementarya ng Shinooka?",
+   "o": [
+    "Yamataka Jindai-zakura",
+    "Usuzumi-zakura",
+    "Shokawa-zakura"
+   ],
+   "src": "篠岡小学校「学校の沿革」",
+   "lv": "hard"
+  },
+  {
+   "id": "w01",
+   "theme": "w",
+   "more": null,
+   "q": "Aling dalawang-taong kolehiyo ng sining ang lumipat sa Okusa, Komaki noong 1985?",
+   "o": [
+    "Nagoya Zokei Geijutsu Junior College",
+    "Nagoya Ongaku Junior College",
+    "Aichi Bunkyo Women’s College"
+   ],
+   "src": "名古屋造形大学「自己点検評価書」（2022年）",
+   "lv": "hard"
+  },
+  {
+   "id": "w02",
+   "theme": "w",
+   "more": null,
+   "q": "Saang lungsod naroon ang Nagoya Zokei Geijutsu Junior College bago lumipat sa Okusa?",
+   "o": [
+    "Nagoya",
+    "Inazawa",
+    "Kasugai"
+   ],
+   "src": "名古屋造形大学「自己点検評価書」（2022年）",
+   "lv": "hard"
+  },
+  {
+   "id": "w03",
+   "theme": "w",
+   "more": null,
+   "q": "Anong taon nagbukas sa Komaki campus ang apat-na-taong Nagoya Zokei Geijutsu University?",
+   "o": [
+    "@y1990",
+    "@y1970",
+    "@y2010"
+   ],
+   "src": "名古屋造形大学「自己点検評価書」（2022年）",
+   "lv": "hard"
+  },
+  {
+   "id": "w04",
+   "theme": "w",
+   "more": null,
+   "q": "Anong taon naging Nagoya Zokei University ang pangalan ng Nagoya Zokei Geijutsu University?",
+   "o": [
+    "@y2008",
+    "@y1998",
+    "@y2018"
+   ],
+   "src": "名古屋造形大学「自己点検評価書」（2022年）",
+   "lv": "hard"
+  },
+  {
+   "id": "w05",
+   "theme": "w",
+   "more": null,
+   "q": "Aling museo ng sining ang nagdaraos ng mga bukas na klase kasama ang Nagoya Zokei University mula 1990?",
+   "o": [
+    "Menard Art Museum",
+    "Meito Art Museum",
+    "Furukawa Art Museum"
+   ],
+   "src": "名古屋造形大学「自己点検評価書」（2022年）",
+   "lv": "hard"
+  },
+  {
+   "id": "w06",
+   "theme": "w",
+   "more": null,
+   "q": "Ano ang pangalan ng bagong campus na nilipatan ng Nagoya Zokei University noong 2022?",
+   "o": [
+    "Meijo Koen Campus",
+    "Tsuruma Koen Campus",
+    "Shirakawa Koen Campus"
+   ],
+   "src": "名古屋造形大学のお知らせ（2022年3月31日）",
+   "lv": "hard"
+  },
+  {
+   "id": "w07",
+   "theme": "w",
+   "more": null,
+   "q": "Aling unibersidad ang nagbukas noong Abril 1998 bilang ikalawa sa Komaki?",
+   "o": [
+    "Aichi Bunkyo University",
+    "Nagoya Zokei University",
+    "Chubu University"
+   ],
+   "src": "小牧市「小牧市の歩み」",
+   "lv": "hard"
+  },
+  {
+   "id": "w08",
+   "theme": "w",
+   "more": null,
+   "q": "Saang lugar nagbukas ang Aichi Bunkyo University?",
+   "o": [
+    "Okusa",
+    "Hayashi",
+    "Kamisue"
+   ],
+   "src": "愛知文教大学「自己点検評価書」（2024年）",
+   "lv": "hard"
+  },
+  {
+   "id": "w09",
+   "theme": "w",
+   "more": null,
+   "q": "Anong fakultad ang mayroon sa Aichi Bunkyo University nang magbukas ito?",
+   "o": [
+    "Fakultad ng Kulturang Internasyonal",
+    "Fakultad ng Humanidades",
+    "Fakultad ng Edukasyon"
+   ],
+   "src": "愛知文教大学「自己点検評価書」（2024年）",
+   "lv": "hard"
+  },
+  {
+   "id": "w10",
+   "theme": "w",
+   "more": null,
+   "q": "Anong taon binuksan ng Aichi Bunkyo University ang graduate school nito?",
+   "o": [
+    "@y2003",
+    "@y1993",
+    "@y2013"
+   ],
+   "src": "愛知文教大学「自己点検評価書」（2024年）",
    "lv": "hard"
   }
  ]
