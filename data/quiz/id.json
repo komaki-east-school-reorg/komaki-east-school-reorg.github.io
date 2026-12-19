@@ -886,19 +886,6 @@
    "lv": "hard"
   },
   {
-   "id": "g08",
-   "theme": "g",
-   "more": null,
-   "q": "Tepung apa yang dipakai Soramimi PAN untuk rotinya?",
-   "o": [
-    "Gandum Jepang",
-    "Gandum impor",
-    "Soba"
-   ],
-   "src": "チルチンびと広場",
-   "lv": "hard"
-  },
-  {
    "id": "g09",
    "theme": "l",
    "more": null,
@@ -1334,32 +1321,6 @@
     "Kue gaya Jepang"
    ],
    "src": "コマキタイムズ",
-   "lv": "hard"
-  },
-  {
-   "id": "k03",
-   "theme": "g",
-   "more": null,
-   "q": "Di area mana toko roti Soramimi PAN?",
-   "o": [
-    "Kamisue",
-    "Shiroyama",
-    "Koga"
-   ],
-   "src": "チルチンびと広場",
-   "lv": "hard"
-  },
-  {
-   "id": "k04",
-   "theme": "g",
-   "more": null,
-   "q": "Dari apa Soramimi PAN menumbuhkan biang rotinya?",
-   "o": [
-    "Herbal dan tanaman liar setempat",
-    "Rumput laut",
-    "Kulit buah"
-   ],
-   "src": "チルチンびと広場",
    "lv": "hard"
   },
   {

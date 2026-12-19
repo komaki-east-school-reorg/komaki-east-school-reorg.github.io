@@ -886,19 +886,6 @@
    "lv": "hard"
   },
   {
-   "id": "g08",
-   "theme": "g",
-   "more": null,
-   "q": "Soramimi PAN dùng loại bột nào để làm bánh?",
-   "o": [
-    "Lúa mì Nhật Bản",
-    "Lúa mì nhập khẩu",
-    "Kiều mạch"
-   ],
-   "src": "チルチンびと広場",
-   "lv": "hard"
-  },
-  {
    "id": "g09",
    "theme": "l",
    "more": null,
@@ -1334,32 +1321,6 @@
     "Bánh kiểu Nhật"
    ],
    "src": "コマキタイムズ",
-   "lv": "hard"
-  },
-  {
-   "id": "k03",
-   "theme": "g",
-   "more": null,
-   "q": "Tiệm Soramimi PAN ở khu nào?",
-   "o": [
-    "Kamisue",
-    "Shiroyama",
-    "Koga"
-   ],
-   "src": "チルチンびと広場",
-   "lv": "hard"
-  },
-  {
-   "id": "k04",
-   "theme": "g",
-   "more": null,
-   "q": "Soramimi PAN nuôi men bánh từ gì?",
-   "o": [
-    "Thảo dược và cây dại địa phương",
-    "Rong biển",
-    "Vỏ trái cây"
-   ],
-   "src": "チルチンびと広場",
    "lv": "hard"
   },
   {

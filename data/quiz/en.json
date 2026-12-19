@@ -886,19 +886,6 @@
    "lv": "hard"
   },
   {
-   "id": "g08",
-   "theme": "g",
-   "more": null,
-   "q": "Which flour does Soramimi PAN bake with?",
-   "o": [
-    "Japanese wheat",
-    "Imported wheat",
-    "Buckwheat"
-   ],
-   "src": "チルチンびと広場",
-   "lv": "hard"
-  },
-  {
    "id": "g09",
    "theme": "l",
    "more": null,
@@ -1334,32 +1321,6 @@
     "Japanese-style cakes"
    ],
    "src": "コマキタイムズ",
-   "lv": "hard"
-  },
-  {
-   "id": "k03",
-   "theme": "g",
-   "more": null,
-   "q": "In which area is the bakery Soramimi PAN?",
-   "o": [
-    "Kamisue",
-    "Shiroyama",
-    "Koga"
-   ],
-   "src": "チルチンびと広場",
-   "lv": "hard"
-  },
-  {
-   "id": "k04",
-   "theme": "g",
-   "more": null,
-   "q": "What does Soramimi PAN grow its bread starter from?",
-   "o": [
-    "Local herbs and wild plants",
-    "Seaweed",
-    "Fruit peel"
-   ],
-   "src": "チルチンびと広場",
    "lv": "hard"
   },
   {

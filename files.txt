@@ -164,6 +164,7 @@ sitemap.xml                 全11ページのサイトマップ。各URLに14言
 .github/ISSUE_TEMPLATE/feedback.yml  読者の声の窓口（index.html#feedback）の Issue フォーム。公開されること・個人情報を書かないことを冒頭に明記。
 .github/ISSUE_TEMPLATE/translation.yml  翻訳の修正提案の窓口（site.html#translation）の Issue フォーム（ラベル translation）。公開されること・個人情報を書かないことを冒頭に明記。
 .github/scripts/site_lint.py            サイトの点検（止めない検査）。使われていない辞書のキー・訳の抜け・言語一覧・meta description・画像の属性・版の表記・文中の数・day:true・古い「時点」・「市民」の表記・HANDOVER.md との食い違いを一覧にする（check-site.yml が週1回使う）。辞書に無いキーとサイト内リンク切れの2つは auto_gates.py check 28・29 からも呼ばれる。exit 0=なし・3=あり。
+.github/scripts/quiz_smoke.js           東部たんけんクイズ（js/quiz.js）を仮の画面で動かし、index・community・quiz の3ページとも枠と問題が出るかを見る点検。site_lint.py の quiz_runs が呼ぶ（Node が無ければ飛ばす）。exit 0=なし・3=あり。
 .github/scripts/check_ops_calendar.py   運用カレンダー（data/ops_calendar.json と HTML の data-expires・辞書の data-until）を読み、期限の近い作業を報告する（check-fetch.yml が使う）。--list で一覧。exit 0=なし・3=あり。
 data/ops_calendar.json  運用カレンダー（人の手でしか直せない期限つきの作業）。手動管理。一度きりの項目は済んだら消す。
 HANDOVER.md         運営の引き継ぎ（最低限これだけ）。毎週届く Issue と対処、人の手でしか直せないこと、直す手順、触ってはいけないもの、Secrets。

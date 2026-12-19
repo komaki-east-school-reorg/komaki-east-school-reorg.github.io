@@ -595,7 +595,7 @@
       items.forEach(function (it) { byId[it.id] = it; });
       engine = Engine(items, meta, state);
       gen = facts ? Gen(facts, ui, used) : null;
-      [box, mapBox.querySelector('.quiz-map-grid')].forEach(function (e) {   // 見出しは辞書の言語のままなので、問題と制覇マップの中だけ
+      [box, mapBox && mapBox.querySelector('.quiz-map-grid')].forEach(function (e) {   // 見出しは辞書の言語のままなので、問題と制覇マップの中だけ（マップは quiz.html だけ）
         if (!e) return;
         if (used !== l) { e.lang = 'en'; e.dir = 'ltr'; } else { e.removeAttribute('lang'); e.removeAttribute('dir'); }
       });
@@ -607,7 +607,11 @@
       if (stat) stat.hidden = true;
       draw();
       drawMap();
-    }).catch(function () { if (!byId) box.hidden = true; });
+    }).catch(function (e) {
+      // 黙って捨てない。2026-12-15〜19、ここで例外が隠れてトップと community.html の枠が出ないことに気づけなかった
+      if (window.console && console.error) console.error('quiz:', e);
+      if (!byId) box.hidden = true;
+    });
   }
   load();
   document.addEventListener('komaki:i18n-applied', load);

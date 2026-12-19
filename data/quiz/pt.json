@@ -886,19 +886,6 @@
    "lv": "hard"
   },
   {
-   "id": "g08",
-   "theme": "g",
-   "more": null,
-   "q": "Que farinha a Soramimi PAN usa em seus pães?",
-   "o": [
-    "Trigo japonês",
-    "Trigo importado",
-    "Trigo-sarraceno"
-   ],
-   "src": "チルチンびと広場",
-   "lv": "hard"
-  },
-  {
    "id": "g09",
    "theme": "l",
    "more": null,
@@ -1334,32 +1321,6 @@
     "Bolos japoneses"
    ],
    "src": "コマキタイムズ",
-   "lv": "hard"
-  },
-  {
-   "id": "k03",
-   "theme": "g",
-   "more": null,
-   "q": "Em que área fica a padaria Soramimi PAN?",
-   "o": [
-    "Kamisue",
-    "Shiroyama",
-    "Koga"
-   ],
-   "src": "チルチンびと広場",
-   "lv": "hard"
-  },
-  {
-   "id": "k04",
-   "theme": "g",
-   "more": null,
-   "q": "De que a Soramimi PAN cultiva seu fermento?",
-   "o": [
-    "Ervas e plantas silvestres locais",
-    "Algas",
-    "Casca de frutas"
-   ],
-   "src": "チルチンびと広場",
    "lv": "hard"
   },
   {

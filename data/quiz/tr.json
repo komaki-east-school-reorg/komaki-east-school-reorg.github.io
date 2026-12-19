@@ -886,19 +886,6 @@
    "lv": "hard"
   },
   {
-   "id": "g08",
-   "theme": "g",
-   "more": null,
-   "q": "Soramimi PAN ekmeklerinde hangi unu kullanır?",
-   "o": [
-    "Japon buğdayı",
-    "İthal buğday",
-    "Karabuğday"
-   ],
-   "src": "チルチンびと広場",
-   "lv": "hard"
-  },
-  {
    "id": "g09",
    "theme": "l",
    "more": null,
@@ -1334,32 +1321,6 @@
     "Japon usulü pastalar"
    ],
    "src": "コマキタイムズ",
-   "lv": "hard"
-  },
-  {
-   "id": "k03",
-   "theme": "g",
-   "more": null,
-   "q": "Soramimi PAN fırını hangi bölgede?",
-   "o": [
-    "Kamisue",
-    "Shiroyama",
-    "Koga"
-   ],
-   "src": "チルチンびと広場",
-   "lv": "hard"
-  },
-  {
-   "id": "k04",
-   "theme": "g",
-   "more": null,
-   "q": "Soramimi PAN ekmek mayasını neyden üretir?",
-   "o": [
-    "Yöredeki şifalı otlar ve yabani bitkiler",
-    "Deniz yosunu",
-    "Meyve kabuğu"
-   ],
-   "src": "チルチンびと広場",
    "lv": "hard"
   },
   {

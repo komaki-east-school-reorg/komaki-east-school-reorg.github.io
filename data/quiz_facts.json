@@ -983,34 +983,6 @@
    }
   },
   {
-   "id": "soramimi",
-   "town": "kamisue",
-   "kind": "bakery",
-   "theme": "g",
-   "rt": [
-    "kamisue",
-    "food"
-   ],
-   "src": "チルチンびと広場",
-   "name": {
-    "ja": "ソラミミPAN",
-    "ja-kids": "ソラミミPAN",
-    "en": "Soramimi PAN",
-    "pt": "Soramimi PAN",
-    "vi": "Soramimi PAN",
-    "tl": "Soramimi PAN",
-    "es": "Soramimi PAN",
-    "zh": "Soramimi PAN",
-    "id": "Soramimi PAN",
-    "ko": "소라미미 PAN",
-    "ne": "सोरामिमी PAN",
-    "tr": "Soramimi PAN",
-    "my": "Soramimi PAN",
-    "ur": "سورامیمی PAN",
-    "th": "โซระมิมิ PAN"
-   }
-  },
-  {
    "id": "ebisuya",
    "town": "ikenouchi",
    "kind": "bakery",

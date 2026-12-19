@@ -602,11 +602,10 @@ def quiz_data():
     themes = {}
     for _, th, _m in base or []:
         themes[th] = themes.get(th, 0) + 1
-    # お店1〜4（f・g・k・l）は中身で分けるので数が違ってよく、合わせて40問。ほかのテーマは同じ数にそろえる
-    shop = sum(themes.get(t, 0) for t in "fgkl")
+    # お店1〜4（f・g・k・l）は中身で分けるので数が違ってよい（2026-12-19 に1店を外して合わせて37問）。ほかのテーマは同じ数にそろえる
     # q・r（郡誌2・3）は 2026-12-02 のユーザー指示で大山峰正福寺・馬の塔の問いを外したので、数をそろえない
     rest = {t: n for t, n in themes.items() if t not in "fglkqr"}
-    if len(set(rest.values())) > 1 or (rest and shop != 4 * next(iter(rest.values()))):
+    if len(set(rest.values())) > 1:
         out.append(f"テーマの問題数がそろっていない {themes}")
     # つながり（data/quiz_meta.json）：全問に難しさと道があり、道は かんたん→むずかしい の順
     meta = json.load(open("data/quiz_meta.json", encoding="utf-8"))
@@ -636,6 +635,23 @@ def quiz_data():
             out.append(f"{name}: 道の名前 pl_* が足りない")
     out += quiz_gen_check(page)[0]
     return out
+
+
+def quiz_runs():
+    """東部たんけんクイズが index・community・quiz の3ページとも表示されるか（quiz_smoke.js で js/quiz.js を実際に動かす。2026-12-19）。"""
+    import shutil
+    import subprocess
+    node = shutil.which("node")
+    if not node:   # 手元の環境では Playwright に付いている Node を使う
+        try:
+            import playwright
+            node = os.path.join(os.path.dirname(playwright.__file__), "driver", "node")
+        except ImportError:
+            pass
+    if not node or not os.path.exists(node):
+        return []   # Node が無ければ飛ばす（GitHub Actions には入っている）
+    r = subprocess.run([node, ".github/scripts/quiz_smoke.js"], capture_output=True, text=True, timeout=120)
+    return [] if r.returncode == 0 else (r.stdout or r.stderr).strip().splitlines()[:10]
 
 
 GEN_TOWNS = ["okusa", "oyama", "noguchi", "kamisue", "ikenouchi", "hayashi", "takane", "shiroyama", "koga"]
@@ -830,6 +846,7 @@ def pubcom_summary_missing():
 
 CHECKS = [
     ("東部たんけんクイズのデータ", quiz_data),
+    ("東部たんけんクイズが3ページで表示されるか", quiz_runs),
     ("辞書に無いキー（HTML の data-i18n）", missing_keys),
     ("サイト内リンクの切れ", broken_links),
     ("使われていない辞書のキー", unused_keys),

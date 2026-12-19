@@ -886,19 +886,6 @@
    "lv": "hard"
   },
   {
-   "id": "g08",
-   "theme": "g",
-   "more": null,
-   "q": "Anong harina ang gamit ng Soramimi PAN sa tinapay?",
-   "o": [
-    "Trigong Hapon",
-    "Imported na trigo",
-    "Buckwheat"
-   ],
-   "src": "チルチンびと広場",
-   "lv": "hard"
-  },
-  {
    "id": "g09",
    "theme": "l",
    "more": null,
@@ -1334,32 +1321,6 @@
     "Japanese-style cake"
    ],
    "src": "コマキタイムズ",
-   "lv": "hard"
-  },
-  {
-   "id": "k03",
-   "theme": "g",
-   "more": null,
-   "q": "Saang lugar ang panaderyang Soramimi PAN?",
-   "o": [
-    "Kamisue",
-    "Shiroyama",
-    "Koga"
-   ],
-   "src": "チルチンびと広場",
-   "lv": "hard"
-  },
-  {
-   "id": "k04",
-   "theme": "g",
-   "more": null,
-   "q": "Saan pinalalaki ng Soramimi PAN ang bread starter nito?",
-   "o": [
-    "Lokal na halamang-gamot at ligaw na halaman",
-    "Damong-dagat",
-    "Balat ng prutas"
-   ],
-   "src": "チルチンびと広場",
    "lv": "hard"
   },
   {
