@@ -529,6 +529,8 @@ def run_builds():
         if r.returncode != 0:
             print(f"✗ {s} が失敗しました:\n{r.stdout[-1500:]}{r.stderr[-1500:]}")
             return False
+    if "build_qa_pages" in stale:   # 問いを足すと qa/ のページが増え、そのページ別辞書もいる（2026-12-19）
+        subprocess.run([sys.executable, py("build_page_dicts")], capture_output=True, text=True)
     print("作り直した生成物: " + "、".join(always + stale))
     g = subprocess.run([sys.executable, ".github/scripts/auto_gates.py"], capture_output=True, text=True)
     bad = gate_problems(g.stdout + g.stderr)
