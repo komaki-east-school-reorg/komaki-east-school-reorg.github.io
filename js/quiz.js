@@ -4,7 +4,10 @@
    ・難しさは1〜5。問いは場所・話題ごとの「道」に、かんたん→むずかしいの順で並ぶ。
    ・正解すると同じ道を一段上へ、まちがえると一段下へ。難易度ボタンは候補の範囲をしぼる。
    ・読者の見立ては localStorage の komaki_quiz（この端末だけ）。外へ送らない（集計は機能の名前だけ）。
-   選ぶ処理（Engine）は DOM に触らず、乱数を渡せる。 */
+   選ぶ処理（Engine）は DOM に触らず、乱数を渡せる。
+   ・2026-12-19（日次アイデアのまとめ）：その日の最初の1問は全員同じ「今日の1問」（日付から決める）。
+     問題は quiz.html?quiz=<問題のid> のリンクで人に出せる（成績・答えは入れない。結果の共有は付けない決まり）。
+     結果の画面から、まちがえた問題だけをもう一度。 */
 (function () {
   var KEY = 'komaki_quiz', ROUND = 5, THEMES = 'abcdehijmnopqrstuvwfgkl'.split('');   // f・g・k・l はお店1〜4、m〜u は 2026-11-30、v・w（学校・大学の歩み）は 2026-12-19 に追加
   function groupOf(th) { return 'fgkl'.indexOf(th) >= 0 ? 'shop' : th; }   // お店は1つのまとまりとして偏りを見る
@@ -261,7 +264,8 @@
     }
     /* 問題の上に出す一言の種類と、名前を出す道 */
     function bridge(id, last, why, opts) {
-      if (why === 'revenge') return { k: 'br_revenge' };
+      if (why === 'daily' || why === 'ask') return { k: 'br_' + why };
+      if (why === 'revenge' || why === 'again') return { k: 'br_revenge' };
       if (why === 'new') return { k: 'br_new' };
       if (!last) return null;
       var d = diff(id), ld = diff(last.id), r = shared(id, last.id);
@@ -296,6 +300,22 @@
   }
   window.KomakiQuizEngine = Engine;
 
+  /* ---------- 今日の1問 ----------
+     日本時間の日付から、手書きの「かんたん」の問いを1つ決める。だれの画面でも同じ問いになる。
+     テーマ順に並べて大きめの歩幅で進むので、次の日は別のテーマになり、全部を一巡するまで同じ問いは出ない。 */
+  function dayNo(now) { return Math.floor(((now == null ? Date.now() : now) + 9 * 36e5) / 864e5); }
+  function gcd(a, b) { return b ? gcd(b, a % b) : a; }
+  function dailyId(items, day) {
+    var list = items.filter(function (x) { return !x.gen && x.lv === 'easy'; })
+      .map(function (x) { return x.theme + ' ' + x.id; }).sort();
+    var n = list.length;
+    if (!n) return null;
+    var step = Math.max(1, Math.round(n * 0.38));
+    while (gcd(step, n) !== 1) step++;
+    return list[(day * step) % n].split(' ')[1];
+  }
+  window.KomakiQuizDaily = dailyId;
+
   /* ---------- 画面 ---------- */
   var box = document.getElementById('east-quiz');
   if (!box) return;
@@ -304,6 +324,8 @@
   var isPage = !!mapBox;
   var state = loadState(), engine = null, items = null, byId = null, meta = null, ui = {}, facts = null, gen = null;
   var pageLink = null, mode = 'normal', modeBox = null, loaded = '', round = [], at = 0, score = 0, picked = -1, counted = false, focus = null, rec = null;
+  var queue = null;        // 「まちがえた問題だけ もういちど」で出す問いの id
+  var asked = askedId();   // リンク（?quiz=）で届いた問い。quiz.html だけ
 
   function loadState() {
     try {
@@ -311,6 +333,23 @@
       if (s && s.v === 1 && s.seen && s.miss && s.th && s.rt) return s;
     } catch (e) {}
     return blank();
+  }
+  function askedId() {
+    if (!isPage) return null;
+    try {
+      var v = new URLSearchParams(window.location.search).get('quiz');
+      return v && /^[a-z]\d{2}$/.test(v) ? v : null;
+    } catch (e) { return null; }
+  }
+  /* 答えたらアドレスからも外す（読み直したときに同じ問いへ戻らないように） */
+  function clearAsked() {
+    if (!asked) return;
+    asked = null;
+    try {
+      var u = new URL(window.location.href);
+      u.searchParams.delete('quiz');
+      window.history.replaceState(null, '', u.href);
+    } catch (e) {}
   }
   function saveState() { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} }
   function t(k) {
@@ -365,20 +404,37 @@
     if (gen) {   // 組み立てた問題の候補を出題のたびに入れ替える（いま出ている問いは残す）
       var keep = {};
       round.forEach(function (r) { if (r) keep[r.id] = 1; });
+      (queue || []).forEach(function (id) { keep[id] = 1; });
       engine.prune(keep);
       engine.add(gen.sample(24));
     }
+    var fixed = null;
+    if (queue) fixed = queue[at] ? { id: queue[at], why: 'again' } : null;
+    else if (!at && !focus) {
+      if (asked && engine.get(asked)) fixed = { id: asked, why: 'ask' };
+      else if (mode !== 'hard' && state.day !== dayNo()) {
+        var today = dailyId(items, dayNo());
+        if (today) fixed = { id: today, why: 'daily' };
+      }
+    }
+    if (fixed) {
+      round[at] = { id: fixed.id, why: fixed.why, ord: shuffle([0, 1, 2]) };
+      return true;
+    }
+    if (queue) return false;
     var ctx = { mode: mode, focus: focus, rec: rec, last: lastAnswer(), round: round.slice(0, at) };
     var p = engine.pick(ctx);
     if (!p) return false;
     round[at] = { id: p.id, why: p.why, ord: shuffle([0, 1, 2]) };
     return true;
   }
-  function newRound() {
+  function newRound(again) {
+    queue = again || null;
     round = []; at = 0; score = 0; picked = -1;
     addNext();
   }
   function want() {
+    if (queue) return queue.length;
     if (!focus) return ROUND;
     var n = items.filter(function (x) { return x.theme === focus && (mode === 'normal' || x.lv === mode); }).length;
     return Math.min(ROUND, n);
@@ -433,6 +489,25 @@
     }
     if (links.childNodes.length) stage.appendChild(links);
     stage.appendChild(btn(t('retry'), 'east-quiz-next', function () { focus = null; newRound(); draw(); }));
+    var wrong = round.filter(function (p) { return !p.ok && engine.get(p.id); }).map(function (p) { return p.id; });
+    if (wrong.length && ui.again) stage.appendChild(btn(ui.again, 'east-quiz-sub', function () {
+      newRound(wrong); draw();
+      if (window.KomakiCount) window.KomakiCount('quiz/again');
+    }));
+  }
+  /* この問題を人に出す。送るのは問いの文とリンクだけ（成績・答え・自分の記録は入れない） */
+  function askButton(q) {
+    var b = btn(ui.ask, 'east-quiz-sub', function () {
+      var u = new URL(pageUrl('quiz.html'), window.location.href);
+      u.searchParams.set('quiz', q.id);
+      if (window.KomakiCount) window.KomakiCount('quiz/ask');
+      if (navigator.share) { navigator.share({ text: q.q, url: u.href }).catch(function () {}); return; }
+      var done = function () { b.textContent = ui.copied || ui.ask; };
+      var manual = function () { window.prompt('', u.href); };
+      if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(q.q + ' ' + u.href).then(done, manual);
+      else manual();
+    });
+    return b;
   }
   /* トップと community.html の枠から専用ページへ（説明文のすぐ下） */
   function drawPageLink() {
@@ -483,6 +558,8 @@
         cur.ok = i === 0;
         if (cur.ok) score++;
         engine.record(cur.id, cur.ok);
+        if (cur.why === 'daily') state.day = dayNo();
+        if (cur.why === 'ask') clearAsked();
         saveState();
         draw();
         drawMap();
@@ -513,6 +590,7 @@
         if (at < want()) addNext();
         draw();
       }));
+      if (!q.gen && ui.ask) stage.appendChild(askButton(q));   // 組み立てた問題は同じ問いを作り直せないので出さない
     }
   }
   /* 記録を消す（専用ページのマップの下と、トップ・community.html の枠の難易度の行。2026-12-02 ユーザー指示） */
@@ -600,7 +678,7 @@
         if (used !== l) { e.lang = 'en'; e.dir = 'ltr'; } else { e.removeAttribute('lang'); e.removeAttribute('dir'); }
       });
       // 言語が変わったとき、組み立てた問題が出ていたら新しい回にする（その言語で作り直せないため）
-      if (!first && round.some(function (r) { return r && !byId[r.id]; })) newRound();
+      if (!first && (round.some(function (r) { return r && !byId[r.id]; }) || (queue || []).some(function (id) { return !byId[id]; }))) newRound();
       if (first) newRound();
       box.hidden = false;
       var stat = document.getElementById('quiz-static');   // JS なしで読むテーマと問いの例（build_tool_static.py）。クイズが動いたら隠す

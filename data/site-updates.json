@@ -3,6 +3,25 @@
   "updates": [
     {
       "date": "2026-12-19",
+      "type": "feature",
+      "ja": "クイズに「今日の1問」と、問題を友だちに送るリンクを追加",
+      "en": "Question of the day and links to send a question to a friend in the quiz",
+      "pt": "Pergunta do dia e link para enviar uma pergunta a um amigo no quiz",
+      "vi": "Câu hỏi hôm nay và liên kết gửi câu hỏi cho bạn bè trong phần đố vui",
+      "tl": "Tanong ng araw at link para ipadala ang tanong sa kaibigan sa quiz",
+      "es": "Pregunta del día y enlace para enviar una pregunta a un amigo en el quiz",
+      "zh": "问答新增“今日一题”和把题目发给朋友的链接",
+      "id": "Soal hari ini dan tautan untuk mengirim soal ke teman di kuis",
+      "ko": "퀴즈에 ‘오늘의 한 문제’와 문제를 친구에게 보내는 링크 추가",
+      "ne": "क्विजमा आजको प्रश्न र साथीलाई प्रश्न पठाउने लिङ्क थप",
+      "tr": "Yarışmaya günün sorusu ve soruyu arkadaşa gönderme bağlantısı",
+      "my": "ပဟေဠိတွင် ယနေ့မေးခွန်းနှင့် သူငယ်ချင်းထံ ပို့နိုင်သော လင့်ခ် ထပ်တိုး",
+      "ur": "کوئز میں آج کا سوال اور سوال دوست کو بھیجنے کا لنک",
+      "th": "เพิ่มคำถามประจำวันและลิงก์ส่งคำถามให้เพื่อนในควิซ",
+      "link": "quiz.html"
+    },
+    {
+      "date": "2026-12-19",
       "type": "content",
       "ja": "通学路が分かる時期・給食費など、入学前の疑問4問をQ&Aに追加",
       "en": "Four Q&A on routes, lunch fees and other questions before enrollment",

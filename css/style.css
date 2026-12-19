@@ -3953,6 +3953,11 @@ html.has-share-sticky .to-top { bottom: calc(var(--share-sticky-h, 3.4rem) + .8r
 .east-quiz-feedback a { color: var(--accent); font-weight: 400; white-space: nowrap; }
 .east-quiz-result { margin: .1rem 0 .7rem; font-family: var(--heading-font); font-size: 1.3rem; font-weight: 800; color: var(--accent); }
 .east-quiz-next { min-height: 2.5rem; padding: .35rem 1.1rem; border: 0; border-radius: var(--radius-pill); background: var(--accent); color: var(--primary-dark); font: inherit; font-weight: 700; cursor: pointer; }
+/* 問題を人に出す・まちがえた問題だけ（2026-12-19）。次へ進むボタンより控えめに */
+.east-quiz-sub { min-height: 2.5rem; padding: .35rem .9rem; border: 1.5px solid rgba(255,255,255,.55); border-radius: var(--radius-pill); background: transparent; color: #fff; font: inherit; font-size: .88rem; cursor: pointer; }
+.east-quiz-sub:hover { border-color: var(--accent); color: var(--accent); }
+.east-quiz-next:not(:last-child) { margin-inline-end: .5rem; }
+.east-quiz-next + .east-quiz-sub { margin-block-start: .4rem; }
 .season-line { padding: .55rem 0; background: var(--accent-light); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
 .season-line[hidden], .season-pick[hidden] { display: none; }
 .season-line-in { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .8rem; }
