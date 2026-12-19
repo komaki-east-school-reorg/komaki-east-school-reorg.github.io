@@ -1,0 +1,540 @@
+{
+ "description": "東部地域の喫茶店・飲食店の表（手で直す。2026-12-19）。対象エリアの地図（bus.html・map.html の「喫茶店・飲食店」）とクイズの両方の元。id はクイズの事実 data/quiz_facts.json の facts と同じで、名前はクイズにある店はそこから、無い店だけ name に書く。直したら .github/scripts/build_shops.py を回す（data/shops_map.json ができる）。載せる条件：新しい通学区域の中・いまも営業していると確かめられた店だけ（src に根拠、checked に確かめた日）。addr は見直し用で画面には出さない。pos は経度・緯度で、pos_src が osm＝OpenStreetMap、gsi＝国土地理院の住所検索（番地まで。誤差はおおむね数十m）。同じ建物の店は place を書くと印が1つにまとまる。電話・営業時間・評価・店へのリンクは載せない。",
+ "places": {
+  "peare": {
+   "ja": "ピアーレ",
+   "en": "Peare"
+  },
+  "piesta": {
+   "ja": "ピエスタ",
+   "en": "Piesta"
+  }
+ },
+ "towns": {
+  "shimosue": {
+   "ja": "下末",
+   "ja-kids": "下末",
+   "en": "Shimosue",
+   "pt": "Shimosue",
+   "vi": "Shimosue",
+   "tl": "Shimosue",
+   "es": "Shimosue",
+   "zh": "下末",
+   "id": "Shimosue",
+   "ko": "시모스에",
+   "ne": "शिमोसुए",
+   "tr": "Shimosue",
+   "my": "Shimosue",
+   "ur": "شیموسوئے",
+   "th": "ชิโมซุเอะ"
+  }
+ },
+ "shops": [
+  {
+   "id": "camarade",
+   "kind": "cafe",
+   "town": "kamisue",
+   "pos": [
+    136.95842,
+    35.29501
+   ],
+   "pos_src": "gsi",
+   "addr": "上末2918-1",
+   "src": "小牧つーしん（2023年2月）",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "shincafe",
+   "kind": "cafe",
+   "town": "okusa",
+   "pos": [
+    136.99365,
+    35.29546
+   ],
+   "pos_src": "gsi",
+   "addr": "大草4185-1",
+   "src": "小牧つーしん（2022年11月）・店舗案内（店名が変わった）",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "bodaiju",
+   "kind": "cafe",
+   "town": "okusa",
+   "pos": [
+    136.99849,
+    35.29018
+   ],
+   "pos_src": "gsi",
+   "addr": "大草2503-3",
+   "src": "小牧つーしん（2023年3月）",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "monterosa",
+   "kind": "cafe",
+   "town": "okusa",
+   "pos": [
+    136.99446,
+    35.29005
+   ],
+   "pos_src": "gsi",
+   "addr": "大草1385",
+   "src": "店舗案内に掲載・閉店の情報なし",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "bambina",
+   "kind": "cafe",
+   "town": "ikenouchi",
+   "pos": [
+    136.9697,
+    35.31531
+   ],
+   "pos_src": "gsi",
+   "addr": "池之内1472-2",
+   "src": "小牧つーしん（2024年4月）",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "pineapple",
+   "kind": "cafe",
+   "town": "hayashi",
+   "pos": [
+    136.98047,
+    35.3148
+   ],
+   "pos_src": "gsi",
+   "addr": "林561-6",
+   "src": "小牧つーしん（2024年1月）",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "mincade",
+   "kind": "cafe",
+   "town": "hayashi",
+   "pos": [
+    136.98091,
+    35.31533
+   ],
+   "pos_src": "gsi",
+   "addr": "林967",
+   "src": "店舗案内に掲載・閉店の情報なし",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "minato",
+   "kind": "cafe",
+   "town": "ikenouchi",
+   "pos": [
+    136.97752,
+    35.31407
+   ],
+   "pos_src": "gsi",
+   "addr": "池之内626",
+   "src": "小牧つーしん（2022年10月）・閉店の情報なし",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "ebisuya",
+   "kind": "bakery",
+   "town": "ikenouchi",
+   "pos": [
+    136.97574,
+    35.31446
+   ],
+   "pos_src": "gsi",
+   "addr": "池之内685-1",
+   "src": "公式サイト",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "panbell",
+   "kind": "bakery",
+   "town": "shiroyama",
+   "pos": [
+    136.98955,
+    35.29513
+   ],
+   "pos_src": "osm",
+   "addr": "城山3-3",
+   "src": "小牧つーしん（2022年9月）・OpenStreetMap（2025年7月）",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "hotei",
+   "kind": "bakery",
+   "town": "ikenouchi",
+   "pos": [
+    136.97759,
+    35.30825
+   ],
+   "pos_src": "gsi",
+   "addr": "池之内3201-5",
+   "src": "コマキタイムズ・閉店の情報なし",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "jiji",
+   "kind": "bakery",
+   "town": "shiroyama",
+   "place": "piesta",
+   "pos": [
+    136.98475,
+    35.29948
+   ],
+   "pos_src": "osm",
+   "addr": "城山1-3 ピエスタ2階",
+   "src": "コマキタイムズ・閉店の情報なし",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "kodanuki",
+   "kind": "food",
+   "town": "kamisue",
+   "pos": [
+    136.9695,
+    35.29332
+   ],
+   "pos_src": "gsi",
+   "addr": "上末3630-2",
+   "src": "公式サイト・小牧つーしん（2023年1月）",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "sasakatsu",
+   "kind": "food",
+   "town": "ikenouchi",
+   "pos": [
+    136.97707,
+    35.30915
+   ],
+   "pos_src": "gsi",
+   "addr": "池之内3261",
+   "src": "小牧つーしん（2023年7月に改装開店）",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "izumi",
+   "kind": "food",
+   "town": "hayashi",
+   "pos": [
+    136.9698,
+    35.31945
+   ],
+   "pos_src": "gsi",
+   "addr": "林1863",
+   "src": "小牧つーしん（2023年4月）",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "chikachan",
+   "kind": "food",
+   "town": "noguchi",
+   "pos": [
+    136.9967,
+    35.31324
+   ],
+   "pos_src": "gsi",
+   "addr": "野口1911",
+   "src": "小牧つーしん（2023年10月）",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "haruto",
+   "kind": "food",
+   "town": "takane",
+   "pos": [
+    136.97998,
+    35.29254
+   ],
+   "pos_src": "gsi",
+   "addr": "高根2-55-1",
+   "src": "小牧つーしん（2024年9月）",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "kigi",
+   "kind": "food",
+   "town": "okusa",
+   "pos": [
+    136.99577,
+    35.3109
+   ],
+   "pos_src": "gsi",
+   "addr": "大草5801-2",
+   "src": "公式サイト・小牧つーしん（2022年12月）",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "benico",
+   "kind": "food",
+   "town": "takane",
+   "pos": [
+    136.97575,
+    35.29334
+   ],
+   "pos_src": "gsi",
+   "addr": "高根1-291",
+   "src": "小牧つーしん（2023年12月）",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "kazenokichi",
+   "kind": "cafe",
+   "town": "okusa",
+   "pos": [
+    136.99577,
+    35.3109
+   ],
+   "pos_src": "gsi",
+   "addr": "大草5801-6",
+   "src": "小牧つーしん（2023年5月開店）",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "vita",
+   "kind": "cafe",
+   "town": "shimosue",
+   "pos": [
+    136.95621,
+    35.28263
+   ],
+   "pos_src": "gsi",
+   "addr": "下末1112",
+   "src": "小牧つーしん（2024年2月）",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "kurabagel",
+   "kind": "bakery",
+   "town": "hayashi",
+   "pos": [
+    136.9794,
+    35.30976
+   ],
+   "pos_src": "gsi",
+   "addr": "林161-8",
+   "src": "小牧つーしん（2026年9月に営業再開）",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "tamichan",
+   "kind": "bakery",
+   "town": "takane",
+   "pos": [
+    136.97215,
+    35.29053
+   ],
+   "pos_src": "gsi",
+   "addr": "高根2-574",
+   "src": "小牧つーしん（2024年11月開店）",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "rr",
+   "kind": "cafe",
+   "town": "noguchi",
+   "pos": [
+    136.9885,
+    35.31464
+   ],
+   "pos_src": "gsi",
+   "addr": "野口惣門11-1",
+   "src": "小牧つーしん（2024年5月）",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "saezuri",
+   "kind": "bakery",
+   "town": "hayashi",
+   "pos": [
+    136.98245,
+    35.31484
+   ],
+   "pos_src": "gsi",
+   "addr": "林514-3",
+   "src": "小牧つーしん（2023年4月）",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "koubaien",
+   "kind": "food",
+   "town": "takane",
+   "pos": [
+    136.97575,
+    35.29334
+   ],
+   "pos_src": "gsi",
+   "addr": "高根1-290",
+   "src": "小牧つーしん（2025年9月開店。291番地の隣）",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "masters",
+   "kind": "food",
+   "town": "koga",
+   "pos": [
+    136.97484,
+    35.30311
+   ],
+   "pos_src": "gsi",
+   "addr": "古雅3-22-12",
+   "src": "小牧つーしん（2026年8月に新装）",
+   "checked": "2026-12-19",
+   "name": {
+    "ja": "MASTERS CAFE（多国籍料理）",
+    "en": "MASTERS CAFE (international food)"
+   }
+  },
+  {
+   "id": "durbar",
+   "kind": "food",
+   "town": "koga",
+   "place": "peare",
+   "pos": [
+    136.98288,
+    35.30089
+   ],
+   "pos_src": "osm",
+   "addr": "古雅1-1 ピアーレ3階",
+   "src": "ピアーレ公式の店舗一覧",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "pennylane",
+   "kind": "cafe",
+   "town": "koga",
+   "place": "peare",
+   "pos": [
+    136.98288,
+    35.30089
+   ],
+   "pos_src": "osm",
+   "addr": "古雅1-1 ピアーレ3階",
+   "src": "ピアーレ公式の店舗一覧",
+   "checked": "2026-12-19"
+  },
+  {
+   "id": "kazamatsuri",
+   "kind": "food",
+   "town": "koga",
+   "place": "peare",
+   "pos": [
+    136.98288,
+    35.30089
+   ],
+   "pos_src": "osm",
+   "addr": "古雅1-1 ピアーレ3階",
+   "src": "ピアーレ公式の店舗一覧",
+   "checked": "2026-12-19",
+   "name": {
+    "ja": "風まつり"
+   }
+  },
+  {
+   "id": "kineya",
+   "kind": "food",
+   "town": "koga",
+   "place": "peare",
+   "pos": [
+    136.98288,
+    35.30089
+   ],
+   "pos_src": "osm",
+   "addr": "古雅1-1 ピアーレ3階",
+   "src": "ピアーレ公式の店舗一覧",
+   "checked": "2026-12-19",
+   "name": {
+    "ja": "自家製麺 杵屋",
+    "en": "Kineya (udon)"
+   }
+  },
+  {
+   "id": "zetteria",
+   "kind": "food",
+   "town": "koga",
+   "place": "peare",
+   "pos": [
+    136.98288,
+    35.30089
+   ],
+   "pos_src": "osm",
+   "addr": "古雅1-1 ピアーレ2階",
+   "src": "ピアーレ公式の店舗一覧・小牧つーしん（2025年10月開店）",
+   "checked": "2026-12-19",
+   "name": {
+    "ja": "ゼッテリア",
+    "en": "Zetteria (burgers)"
+   }
+  },
+  {
+   "id": "komeda",
+   "kind": "cafe",
+   "town": "takane",
+   "pos": [
+    136.97738,
+    35.29362
+   ],
+   "pos_src": "osm",
+   "addr": "高根2-189-5",
+   "src": "公式の店舗案内",
+   "checked": "2026-12-19",
+   "name": {
+    "ja": "コメダ珈琲店 桃花台店",
+    "en": "Komeda’s Coffee Tokadai"
+   }
+  },
+  {
+   "id": "saizeriya",
+   "kind": "food",
+   "town": "shiroyama",
+   "place": "piesta",
+   "pos": [
+    136.98475,
+    35.29948
+   ],
+   "pos_src": "osm",
+   "addr": "城山1-3 ピエスタ2階",
+   "src": "店舗案内に掲載・OpenStreetMap（2025年7月）",
+   "checked": "2026-12-19",
+   "name": {
+    "ja": "サイゼリヤ",
+    "en": "Saizeriya"
+   }
+  },
+  {
+   "id": "hamasushi",
+   "kind": "food",
+   "town": "shimosue",
+   "pos": [
+    136.96335,
+    35.28418
+   ],
+   "pos_src": "gsi",
+   "addr": "下末1571-21",
+   "src": "公式の店舗案内",
+   "checked": "2026-12-19",
+   "name": {
+    "ja": "はま寿司 小牧下末店",
+    "en": "Hama Sushi Komaki Shimosue"
+   }
+  },
+  {
+   "id": "ikkoku",
+   "kind": "food",
+   "town": "shimosue",
+   "pos": [
+    136.95732,
+    35.28531
+   ],
+   "pos_src": "gsi",
+   "addr": "下末1228",
+   "src": "公式の店舗案内・小牧つーしん（2025年5月に改装開店）",
+   "checked": "2026-12-19",
+   "name": {
+    "ja": "一刻魁堂 小牧下末店",
+    "en": "Ikkoku Sakigakedo (ramen)"
+   }
+  }
+ ]
+}

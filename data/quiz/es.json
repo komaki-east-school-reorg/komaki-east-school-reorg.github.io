@@ -17,6 +17,7 @@
   "ask": "Enviar esta pregunta a un amigo",
   "copied": "Enlace copiado",
   "again": "Repetir solo las falladas",
+  "map": "Ver en el mapa →",
   "page": "Ir a la página del quiz →",
   "level": "Dificultad {n} de 5",
   "map_go": "Probar este tema",
@@ -754,7 +755,7 @@
    "id": "f07",
    "theme": "f",
    "more": null,
-   "q": "¿En qué se especializa Shin Cafe, en Okusa?",
+   "q": "¿En qué se especializa la tienda de Okusa que antes se llamaba Shin Cafe?",
    "o": [
     "Café",
     "Té",

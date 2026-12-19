@@ -1,0 +1,778 @@
+{
+ "description": "自動生成（build_shops.py）。手で直さない。元は data/shops.json とクイズのデータ",
+ "places": {
+  "peare": {
+   "ja": "ピアーレ",
+   "en": "Peare"
+  },
+  "piesta": {
+   "ja": "ピエスタ",
+   "en": "Piesta"
+  }
+ },
+ "towns": {
+  "kamisue": {
+   "ja": "上末",
+   "ja-kids": "上末",
+   "en": "Kamisue",
+   "pt": "Kamisue",
+   "vi": "Kamisue",
+   "tl": "Kamisue",
+   "es": "Kamisue",
+   "zh": "上末",
+   "id": "Kamisue",
+   "ko": "가미스에",
+   "ne": "Kamisue",
+   "tr": "Kamisue",
+   "my": "Kamisue",
+   "ur": "کامی سوئے",
+   "th": "คามิซุเอะ"
+  },
+  "okusa": {
+   "ja": "大草",
+   "ja-kids": "大草",
+   "en": "Okusa",
+   "pt": "Okusa",
+   "vi": "Okusa",
+   "tl": "Okusa",
+   "es": "Okusa",
+   "zh": "大草",
+   "id": "Okusa",
+   "ko": "오쿠사",
+   "ne": "Okusa",
+   "tr": "Okusa",
+   "my": "Okusa",
+   "ur": "اوکوسا",
+   "th": "โอคุสะ"
+  },
+  "ikenouchi": {
+   "ja": "池之内",
+   "ja-kids": "池之内",
+   "en": "Ikenouchi",
+   "pt": "Ikenouchi",
+   "vi": "Ikenouchi",
+   "tl": "Ikenouchi",
+   "es": "Ikenouchi",
+   "zh": "池之内",
+   "id": "Ikenouchi",
+   "ko": "이케노우치",
+   "ne": "Ikenouchi",
+   "tr": "Ikenouchi",
+   "my": "Ikenouchi",
+   "ur": "ایکے نو اوچی",
+   "th": "อิเกะโนะอุจิ"
+  },
+  "hayashi": {
+   "ja": "林",
+   "ja-kids": "林",
+   "en": "Hayashi",
+   "pt": "Hayashi",
+   "vi": "Hayashi",
+   "tl": "Hayashi",
+   "es": "Hayashi",
+   "zh": "林",
+   "id": "Hayashi",
+   "ko": "하야시",
+   "ne": "Hayashi",
+   "tr": "Hayashi",
+   "my": "Hayashi",
+   "ur": "ہایاشی",
+   "th": "ฮายาชิ"
+  },
+  "shiroyama": {
+   "ja": "城山",
+   "ja-kids": "城山",
+   "en": "Shiroyama",
+   "pt": "Shiroyama",
+   "vi": "Shiroyama",
+   "tl": "Shiroyama",
+   "es": "Shiroyama",
+   "zh": "城山",
+   "id": "Shiroyama",
+   "ko": "시로야마",
+   "ne": "Shiroyama",
+   "tr": "Shiroyama",
+   "my": "Shiroyama",
+   "ur": "شیرویاما",
+   "th": "ชิโรยามะ"
+  },
+  "noguchi": {
+   "ja": "野口",
+   "ja-kids": "野口",
+   "en": "Noguchi",
+   "pt": "Noguchi",
+   "vi": "Noguchi",
+   "tl": "Noguchi",
+   "es": "Noguchi",
+   "zh": "野口",
+   "id": "Noguchi",
+   "ko": "노구치",
+   "ne": "Noguchi",
+   "tr": "Noguchi",
+   "my": "Noguchi",
+   "ur": "نوگوچی",
+   "th": "โนงุจิ"
+  },
+  "takane": {
+   "ja": "高根",
+   "ja-kids": "高根",
+   "en": "Takane",
+   "pt": "Takane",
+   "vi": "Takane",
+   "tl": "Takane",
+   "es": "Takane",
+   "zh": "高根",
+   "id": "Takane",
+   "ko": "다카네",
+   "ne": "Takane",
+   "tr": "Takane",
+   "my": "Takane",
+   "ur": "تاکانے",
+   "th": "ทาคาเนะ"
+  },
+  "shimosue": {
+   "ja": "下末",
+   "ja-kids": "下末",
+   "en": "Shimosue",
+   "pt": "Shimosue",
+   "vi": "Shimosue",
+   "tl": "Shimosue",
+   "es": "Shimosue",
+   "zh": "下末",
+   "id": "Shimosue",
+   "ko": "시모스에",
+   "ne": "शिमोसुए",
+   "tr": "Shimosue",
+   "my": "Shimosue",
+   "ur": "شیموسوئے",
+   "th": "ชิโมซุเอะ"
+  },
+  "koga": {
+   "ja": "古雅",
+   "ja-kids": "古雅",
+   "en": "Koga",
+   "pt": "Koga",
+   "vi": "Koga",
+   "tl": "Koga",
+   "es": "Koga",
+   "zh": "古雅",
+   "id": "Koga",
+   "ko": "고가",
+   "ne": "Koga",
+   "tr": "Koga",
+   "my": "Koga",
+   "ur": "کوگا",
+   "th": "โคงะ"
+  }
+ },
+ "shops": [
+  {
+   "id": "camarade",
+   "kind": "cafe",
+   "town": "kamisue",
+   "pos": [
+    136.95842,
+    35.29501
+   ],
+   "name": {
+    "ja": "カマラード珈琲店",
+    "en": "Camarade Coffee",
+    "zh": "Camarade咖啡店",
+    "ko": "카마라드 커피",
+    "ne": "कामाराद कफी",
+    "ur": "کاماراد کافی",
+    "th": "คามาราด คอฟฟี่"
+   },
+   "quiz": "f05"
+  },
+  {
+   "id": "shincafe",
+   "kind": "cafe",
+   "town": "okusa",
+   "pos": [
+    136.99365,
+    35.29546
+   ],
+   "name": {
+    "ja": "シンドットコーヒー",
+    "en": "sin.coffee",
+    "ko": "신닷커피",
+    "ne": "सिन डट कफी",
+    "ur": "سِن ڈاٹ کافی",
+    "th": "ซินดอทคอฟฟี่"
+   },
+   "quiz": "f07"
+  },
+  {
+   "id": "bodaiju",
+   "kind": "cafe",
+   "town": "okusa",
+   "pos": [
+    136.99849,
+    35.29018
+   ],
+   "name": {
+    "ja": "喫茶「ぼだい樹」",
+    "en": "Bodaiju",
+    "zh": "喫茶“菩提树”",
+    "ko": "카페 보다이주",
+    "ne": "बोदाइजु",
+    "ur": "بودائی جو",
+    "th": "โบไดจู"
+   },
+   "quiz": "f04"
+  },
+  {
+   "id": "monterosa",
+   "kind": "cafe",
+   "town": "okusa",
+   "pos": [
+    136.99446,
+    35.29005
+   ],
+   "name": {
+    "ja": "喫茶モンテローザ",
+    "en": "Kissa Monte Rosa",
+    "zh": "喫茶Monte Rosa",
+    "ko": "깃사 몬테로자",
+    "ne": "किस्सा मोन्टे रोजा",
+    "ur": "کیسا مونٹے روزا",
+    "th": "คิสซะ มอนเต โรซา"
+   },
+   "quiz": "f10"
+  },
+  {
+   "id": "bambina",
+   "kind": "cafe",
+   "town": "ikenouchi",
+   "pos": [
+    136.9697,
+    35.31531
+   ],
+   "name": {
+    "ja": "カフェ「バンビーナ」",
+    "en": "Bambina",
+    "zh": "咖啡馆Bambina",
+    "ko": "카페 밤비나",
+    "ne": "बाम्बिना",
+    "ur": "بامبینا",
+    "th": "บัมบีนา"
+   }
+  },
+  {
+   "id": "pineapple",
+   "kind": "cafe",
+   "town": "hayashi",
+   "pos": [
+    136.98047,
+    35.3148
+   ],
+   "name": {
+    "ja": "喫茶店パイナップル",
+    "en": "Kissaten Pineapple",
+    "zh": "喫茶店Pineapple",
+    "ko": "깃사텐 파인애플",
+    "ne": "किस्सातेन पाइनएप्पल",
+    "ur": "کیساتین پائن ایپل",
+    "th": "คิสซาเต็น ไพน์แอปเปิล"
+   },
+   "quiz": "l02"
+  },
+  {
+   "id": "mincade",
+   "kind": "cafe",
+   "town": "hayashi",
+   "pos": [
+    136.98091,
+    35.31533
+   ],
+   "name": {
+    "ja": "Min cade KU",
+    "en": "Min cade KU"
+   },
+   "quiz": "l08"
+  },
+  {
+   "id": "minato",
+   "kind": "cafe",
+   "town": "ikenouchi",
+   "pos": [
+    136.97752,
+    35.31407
+   ],
+   "name": {
+    "ja": "喫茶みなと",
+    "en": "Kissa Minato",
+    "zh": "喫茶Minato",
+    "ko": "깃사 미나토",
+    "ne": "किस्सा मिनातो",
+    "ur": "کیسا میناتو",
+    "th": "คิสซะ มินาโตะ"
+   },
+   "quiz": "f01"
+  },
+  {
+   "id": "ebisuya",
+   "kind": "bakery",
+   "town": "ikenouchi",
+   "pos": [
+    136.97574,
+    35.31446
+   ],
+   "name": {
+    "ja": "御菓子処ゑびすや",
+    "en": "Ebisuya",
+    "zh": "点心店Ebisuya",
+    "ko": "과자점 에비스야",
+    "ne": "एबिसुया",
+    "ur": "ایبیسویا",
+    "th": "เอบิซึยะ"
+   },
+   "quiz": "g02"
+  },
+  {
+   "id": "panbell",
+   "kind": "bakery",
+   "town": "shiroyama",
+   "pos": [
+    136.98955,
+    35.29513
+   ],
+   "name": {
+    "ja": "パンベル",
+    "en": "Panbell",
+    "ko": "판벨",
+    "ne": "पानबेल",
+    "ur": "پان بیل",
+    "th": "แพนเบลล์"
+   },
+   "quiz": "g05"
+  },
+  {
+   "id": "hotei",
+   "kind": "bakery",
+   "town": "ikenouchi",
+   "pos": [
+    136.97759,
+    35.30825
+   ],
+   "name": {
+    "ja": "ほていぱん桃花台店",
+    "en": "Hoteipan Tokadai",
+    "zh": "Hoteipan桃花台店",
+    "ko": "호테이빵 도카다이점",
+    "ne": "होतेइपान तोकादाइ",
+    "ur": "ہوتے ای پان ٹوکادائی",
+    "th": "โฮเตอิปัง โทกาได"
+   },
+   "quiz": "g06"
+  },
+  {
+   "id": "jiji",
+   "kind": "bakery",
+   "town": "shiroyama",
+   "pos": [
+    136.98475,
+    35.29948
+   ],
+   "name": {
+    "ja": "まほうのケーキ屋JIJI",
+    "en": "Mahou no Cake-ya JIJI",
+    "zh": "魔法蛋糕店JIJI",
+    "ko": "마법의 케이크 가게 JIJI",
+    "ne": "माहोउ नो केक-या JIJI",
+    "ur": "ماہو نو کیک یا JIJI",
+    "th": "มาโฮโนะเค้กยะ JIJI"
+   },
+   "place": "piesta",
+   "quiz": "k02"
+  },
+  {
+   "id": "kodanuki",
+   "kind": "food",
+   "town": "kamisue",
+   "pos": [
+    136.9695,
+    35.29332
+   ],
+   "name": {
+    "ja": "こだぬき",
+    "en": "Kodanuki",
+    "ko": "고다누키",
+    "ne": "कोदानुकी",
+    "ur": "کوداناکی",
+    "th": "โคดานุกิ"
+   },
+   "quiz": "k07"
+  },
+  {
+   "id": "sasakatsu",
+   "kind": "food",
+   "town": "ikenouchi",
+   "pos": [
+    136.97707,
+    35.30915
+   ],
+   "name": {
+    "ja": "ささかつ",
+    "en": "Sasakatsu",
+    "ko": "사사카쓰",
+    "ne": "सासाकात्सु",
+    "ur": "ساساکاتسو",
+    "th": "ซาซากัตสึ"
+   },
+   "quiz": "f09"
+  },
+  {
+   "id": "izumi",
+   "kind": "food",
+   "town": "hayashi",
+   "pos": [
+    136.9698,
+    35.31945
+   ],
+   "name": {
+    "ja": "自家製麺いづみ",
+    "en": "Jikasei-men Izumi",
+    "zh": "自家制面Izumi",
+    "ko": "자가제면 이즈미",
+    "ne": "जिकासेइ-मेन इजुमी",
+    "ur": "جیکاسی مین ایزومی",
+    "th": "จิกะเซเม็ง อิซุมิ"
+   },
+   "quiz": "k08"
+  },
+  {
+   "id": "chikachan",
+   "kind": "food",
+   "town": "noguchi",
+   "pos": [
+    136.9967,
+    35.31324
+   ],
+   "name": {
+    "ja": "大衆食堂ちかちゃん",
+    "en": "Chika-chan",
+    "zh": "大众食堂Chika-chan",
+    "ko": "대중식당 지카짱",
+    "ne": "चिका-चान",
+    "ur": "چیکا چان",
+    "th": "จิกะจัง"
+   },
+   "quiz": "l04"
+  },
+  {
+   "id": "haruto",
+   "kind": "food",
+   "town": "takane",
+   "pos": [
+    136.97998,
+    35.29254
+   ],
+   "name": {
+    "ja": "らーめん晴都",
+    "en": "Ramen Haruto",
+    "zh": "拉面晴都",
+    "ko": "라멘 하루토",
+    "ne": "रामेन हारुतो",
+    "ur": "رامین ہاروتو",
+    "th": "ราเมนฮารุโตะ"
+   }
+  },
+  {
+   "id": "kigi",
+   "kind": "food",
+   "town": "okusa",
+   "pos": [
+    136.99577,
+    35.3109
+   ],
+   "name": {
+    "ja": "木木の釜座",
+    "en": "Kiki no Kamaza",
+    "zh": "木木の釜座",
+    "ko": "기키노 가마자",
+    "ne": "किकि नो कामाजा",
+    "ur": "کیکی نو کامازا",
+    "th": "คิกิโนะคามาซะ"
+   },
+   "quiz": "l06"
+  },
+  {
+   "id": "benico",
+   "kind": "food",
+   "town": "takane",
+   "pos": [
+    136.97575,
+    35.29334
+   ],
+   "name": {
+    "ja": "和ごはんと珈琲 べにこ",
+    "en": "Beniko",
+    "ko": "베니코",
+    "ne": "बेनिको",
+    "ur": "بینیکو",
+    "th": "เบนิโกะ"
+   }
+  },
+  {
+   "id": "kazenokichi",
+   "kind": "cafe",
+   "town": "okusa",
+   "pos": [
+    136.99577,
+    35.3109
+   ],
+   "name": {
+    "ja": "たまごテラス 風の帰家",
+    "en": "Tamago Terrace Kazenokichi",
+    "zh": "鸡蛋露台 风之归家",
+    "ko": "다마고 테라스 가제노키치",
+    "ne": "तामागो टेरेस काजेनोकिची",
+    "ur": "تاماگو ٹیرس کازے نو کیچی",
+    "th": "ทามาโกะเทอร์เรซ คาเซะโนะคิจิ"
+   }
+  },
+  {
+   "id": "vita",
+   "kind": "cafe",
+   "town": "shimosue",
+   "pos": [
+    136.95621,
+    35.28263
+   ],
+   "name": {
+    "ja": "cafe VITA",
+    "en": "cafe VITA"
+   }
+  },
+  {
+   "id": "kurabagel",
+   "kind": "bakery",
+   "town": "hayashi",
+   "pos": [
+    136.9794,
+    35.30976
+   ],
+   "name": {
+    "ja": "KURAベーグル",
+    "en": "KURA Bagel",
+    "zh": "KURA贝果",
+    "ko": "KURA 베이글",
+    "ne": "KURA बेगल",
+    "ur": "KURA بیگل",
+    "th": "KURA เบเกิล"
+   }
+  },
+  {
+   "id": "tamichan",
+   "kind": "bakery",
+   "town": "takane",
+   "pos": [
+    136.97215,
+    35.29053
+   ],
+   "name": {
+    "ja": "高根屋たみちゃん",
+    "en": "Takaneya Tamichan",
+    "zh": "高根屋Tamichan",
+    "ko": "다카네야 다미짱",
+    "ne": "ताकानेया तामिचान",
+    "ur": "تاکانےیا تامیچان",
+    "th": "ทาคาเนะยะ ทามิจัง"
+   }
+  },
+  {
+   "id": "rr",
+   "kind": "cafe",
+   "town": "noguchi",
+   "pos": [
+    136.9885,
+    35.31464
+   ],
+   "name": {
+    "ja": "RR",
+    "en": "RR"
+   }
+  },
+  {
+   "id": "saezuri",
+   "kind": "bakery",
+   "town": "hayashi",
+   "pos": [
+    136.98245,
+    35.31484
+   ],
+   "name": {
+    "ja": "さえずり",
+    "en": "Saezuri",
+    "ko": "사에즈리",
+    "ne": "साएजुरी",
+    "ur": "سائےزوری",
+    "th": "ซาเอซุริ"
+   }
+  },
+  {
+   "id": "koubaien",
+   "kind": "food",
+   "town": "takane",
+   "pos": [
+    136.97575,
+    35.29334
+   ],
+   "name": {
+    "ja": "紅梅園",
+    "en": "Kobaien",
+    "zh": "红梅园",
+    "ko": "고바이엔",
+    "ne": "कोबाइएन",
+    "ur": "کوبائیئن",
+    "th": "โคไบเอ็น"
+   }
+  },
+  {
+   "id": "masters",
+   "kind": "food",
+   "town": "koga",
+   "pos": [
+    136.97484,
+    35.30311
+   ],
+   "name": {
+    "ja": "MASTERS CAFE（多国籍料理）",
+    "en": "MASTERS CAFE (international food)"
+   }
+  },
+  {
+   "id": "durbar",
+   "kind": "food",
+   "town": "koga",
+   "pos": [
+    136.98288,
+    35.30089
+   ],
+   "name": {
+    "ja": "アジアンキッチン ダルバール",
+    "en": "Asian Kitchen Durbar",
+    "zh": "亚洲厨房 Durbar",
+    "ko": "아시안 키친 다르바르",
+    "ne": "एसियन किचन दरबार",
+    "ur": "ایشین کچن دربار",
+    "th": "เอเชียนคิทเชน ดาร์บาร์"
+   },
+   "place": "peare"
+  },
+  {
+   "id": "pennylane",
+   "kind": "cafe",
+   "town": "koga",
+   "pos": [
+    136.98288,
+    35.30089
+   ],
+   "name": {
+    "ja": "ペニーレーン",
+    "en": "Penny Lane",
+    "ko": "페니 레인",
+    "ne": "पेनी लेन",
+    "ur": "پینی لین",
+    "th": "เพนนี เลน"
+   },
+   "place": "peare"
+  },
+  {
+   "id": "kazamatsuri",
+   "kind": "food",
+   "town": "koga",
+   "pos": [
+    136.98288,
+    35.30089
+   ],
+   "name": {
+    "ja": "風まつり"
+   },
+   "place": "peare"
+  },
+  {
+   "id": "kineya",
+   "kind": "food",
+   "town": "koga",
+   "pos": [
+    136.98288,
+    35.30089
+   ],
+   "name": {
+    "ja": "自家製麺 杵屋",
+    "en": "Kineya (udon)"
+   },
+   "place": "peare"
+  },
+  {
+   "id": "zetteria",
+   "kind": "food",
+   "town": "koga",
+   "pos": [
+    136.98288,
+    35.30089
+   ],
+   "name": {
+    "ja": "ゼッテリア",
+    "en": "Zetteria (burgers)"
+   },
+   "place": "peare"
+  },
+  {
+   "id": "komeda",
+   "kind": "cafe",
+   "town": "takane",
+   "pos": [
+    136.97738,
+    35.29362
+   ],
+   "name": {
+    "ja": "コメダ珈琲店 桃花台店",
+    "en": "Komeda’s Coffee Tokadai"
+   }
+  },
+  {
+   "id": "saizeriya",
+   "kind": "food",
+   "town": "shiroyama",
+   "pos": [
+    136.98475,
+    35.29948
+   ],
+   "name": {
+    "ja": "サイゼリヤ",
+    "en": "Saizeriya"
+   },
+   "place": "piesta"
+  },
+  {
+   "id": "hamasushi",
+   "kind": "food",
+   "town": "shimosue",
+   "pos": [
+    136.96335,
+    35.28418
+   ],
+   "name": {
+    "ja": "はま寿司 小牧下末店",
+    "en": "Hama Sushi Komaki Shimosue"
+   }
+  },
+  {
+   "id": "ikkoku",
+   "kind": "food",
+   "town": "shimosue",
+   "pos": [
+    136.95732,
+    35.28531
+   ],
+   "name": {
+    "ja": "一刻魁堂 小牧下末店",
+    "en": "Ikkoku Sakigakedo (ramen)"
+   }
+  }
+ ]
+}

@@ -17,6 +17,7 @@
   "ask": "Gửi câu này cho bạn bè",
   "copied": "Đã sao chép liên kết",
   "again": "Làm lại các câu sai",
+  "map": "Xem trên bản đồ →",
   "page": "Đến trang câu đố →",
   "level": "Độ khó {n}/5",
   "map_go": "Thử chủ đề này",
@@ -754,7 +755,7 @@
    "id": "f07",
    "theme": "f",
    "more": null,
-   "q": "Shin Cafe ở Okusa chuyên về gì?",
+   "q": "Cửa hàng ở Okusa trước đây tên Shin Cafe chuyên về gì?",
    "o": [
     "Cà phê",
     "Trà",

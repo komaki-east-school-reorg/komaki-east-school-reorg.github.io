@@ -5163,7 +5163,14 @@ window.KomakiGrade = (function () {
    ・縮尺バーと方位記号は画面に対して固定し、縮尺バーの距離は倍率に応じて 1km→500m→200m→100m。
    ・操作: ＋／−／元に戻すボタン、Ctrl（Mac は ⌘）＋ホイール（トラックパッドのピンチを含む）、
      ダブルクリック、拡大中のドラッグ。スマートフォンは2本指で拡大縮小し、拡大中は1本指で動かす。
-     倍率1のあいだは1本指の操作をページのスクロールに残す（地図が画面を塞いでも先へ読めるように）。 */
+     倍率1のあいだは1本指の操作をページのスクロールに残す（地図が画面を塞いでも先へ読めるように）。
+
+   【喫茶店・飲食店（2026-12-19 ユーザー指示で追加）】
+   ・データは data/shops_map.json（build_shops.py が data/shops.json とクイズのデータから作る）。
+     「喫茶店・飲食店」を最初に選んだときだけ読み、<g data-layer="food"> を1つ足す。それまでは図に何も足さないので、
+     開いたときの描画はこれまでと1画素も変わらない。
+   ・同じ建物・同じ番地の店は印を1つにまとめる。地図の下に店の名前の一覧を出し、押すとその店まで拡大する。
+   ・クイズとつながる：map.html?spot=<店のid> で開くとその店を見せ、店の案内からその店のクイズ（quiz.html?quiz=）へ行ける。 */
 (function () {
   var host = document.getElementById('bus-area-map');
   if (!host) return;
@@ -5561,6 +5568,169 @@ window.KomakiGrade = (function () {
         }
         inputs.forEach(function (inp) { inp.addEventListener('change', sync); });
         sync();
+      }
+      setupFood();
+
+      // --- 喫茶店・飲食店
+      function setupFood() {
+        var inp = box && box.querySelector('input[data-layer="food"]');
+        var panel = document.getElementById('bus-map-food');
+        if (!inp || !panel) return;
+        var KIND = {cafe: {icon: '\u55ab', fill: '#7a4f2a'}, food: {icon: '\u98df', fill: '#b0413e'}, bakery: {icon: '\u83d3', fill: '#a8497f'}};
+        var ORDER = ['cafe', 'food', 'bakery'];
+        var lists = panel.querySelector('.bmf-lists'), info = document.getElementById('bus-map-food-info');
+        var data = null, loading = null, ring = null, chosen = null;
+        function kids() { return document.documentElement.classList.contains('kids-mode'); }
+        function pick(o) {
+          var l = window.KomakiLang();
+          return (l === 'ja' && kids() && o['ja-kids']) || o[l] || o.en || o.ja;
+        }
+        function text(k) { var n = panel.querySelector('[data-bmf="' + k + '"]'); return n ? n.textContent : ''; }
+        function load() {
+          if (!loading) loading = fetch('./data/shops_map.json')
+            .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+            .then(function (d) { data = d; drawMarks(); drawList(); render(); })
+            .catch(function (e) { loading = null; if (window.console && console.error) console.error('shops:', e); throw e; });
+          return loading;
+        }
+        function groups() {
+          var by = {}, out = [];
+          data.shops.forEach(function (s) {
+            var k = s.pos.join(',');
+            if (!by[k]) out.push(by[k] = {pos: s.pos, place: s.place, shops: []});
+            by[k].shops.push(s);
+          });
+          return out;
+        }
+        function drawMarks() {
+          var g0 = el('g', {'data-layer': 'food'});
+          svg.insertBefore(g0, gUi);   // 縮尺バーと方位記号より下に
+          layers.food = g0;
+          // 店名の重なりをさける：印の上 → 下の順に空いているほうへ。どちらも埋まっていれば、全体表示のあいだは名前を出さない
+          var taken = [];
+          function room(x, y, t) {
+            var w = 0, i;
+            for (i = 0; i < t.length; i++) w += t.charCodeAt(i) > 0x2e7f ? 13 : 7.2;
+            var b = [x - w / 2 - 3, y - 12, x + w / 2 + 3, y + 4];
+            for (i = 0; i < taken.length; i++) if (b[0] < taken[i][2] && b[2] > taken[i][0] && b[1] < taken[i][3] && b[3] > taken[i][1]) return false;
+            taken.push(b);
+            return true;
+          }
+          var gs = groups();
+          gs.forEach(function (gr) { var x = px(gr.pos[0]), y = py(gr.pos[1]); taken.push([x - 8, y - 8, x + 8, y + 8]); });
+          gs.forEach(function (gr) {
+            var x = px(gr.pos[0]), y = py(gr.pos[1]), m = KIND[gr.shops[0].kind], n = gr.shops.length;
+            var g = scalable(el('g', {'class': 'bmf-mark'}), x, y);
+            g0.appendChild(g);
+            g.appendChild(el('circle', {cx: x, cy: y, r: 14, fill: 'transparent'}));   // 押しやすいように広めに
+            g.appendChild(el('circle', {cx: x, cy: y, r: n > 1 ? 8 : 6.5, fill: m.fill, stroke: 'var(--white)', 'stroke-width': 2}));
+            var t = el('text', {x: x, y: y + 3.7, 'text-anchor': 'middle', 'font-size': n > 1 ? 9 : 7.5, 'font-weight': 700, fill: '#fff'});
+            t.textContent = n > 1 ? String(n) : m.icon;
+            g.appendChild(t);
+            var nm = gr.place ? pick(data.places[gr.place]) : pick(gr.shops[0].name) + (n > 1 ? ' +' + (n - 1) : '');
+            var ly = room(x, y - 12, nm) ? y - 12 : room(x, y + 22, nm) ? y + 22 : 0;
+            var lb = label(x, ly || y - 12, nm, 13, 700, 'var(--text)');
+            if (!ly) lb.setAttribute('class', 'bmf-tight');
+            g.appendChild(lb);
+            g.addEventListener('click', function () { choose(gr.shops[0].id, false, gr); });
+          });
+        }
+        function drawList() {
+          lists.textContent = '';
+          ORDER.forEach(function (k) {
+            var h = document.createElement('p'), ul = document.createElement('ul'), i = document.createElement('span');
+            h.className = 'bmf-kind'; ul.className = 'bmf-list';
+            i.className = 'bus-map-sym'; i.setAttribute('aria-hidden', 'true'); i.style.setProperty('--c', KIND[k].fill); i.textContent = KIND[k].icon;
+            h.appendChild(i); h.appendChild(document.createTextNode(text(k)));
+            data.shops.forEach(function (s) {
+              if (s.kind !== k) return;
+              var li = document.createElement('li'), b = document.createElement('button');
+              b.type = 'button'; b.className = 'bmf-shop'; b.textContent = pick(s.name);
+              b.setAttribute('aria-pressed', chosen === s.id ? 'true' : 'false');
+              b.setAttribute('data-shop', s.id);
+              b.addEventListener('click', function () { choose(s.id, true); });
+              li.appendChild(b); ul.appendChild(li);
+            });
+            lists.appendChild(h); lists.appendChild(ul);
+          });
+        }
+        // 店の案内：名前・町・クイズへのリンク。同じ印に何店かあるときは全部並べる
+        function card(s) {
+          var d = document.createElement('div'), b = document.createElement('b'), t = document.createElement('span');
+          d.className = 'bmf-card';
+          b.textContent = pick(s.name);
+          d.appendChild(b);
+          if (window.KomakiLang() !== 'ja' && s.name.ja !== b.textContent) {   // 看板と照らせるように日本語の名前も
+            var j = document.createElement('span');
+            j.lang = 'ja'; j.setAttribute('translate', 'no'); j.textContent = s.name.ja;
+            d.appendChild(j);
+          }
+          t.className = 'bmf-town';
+          t.textContent = pick(data.towns[s.town]) + (s.place ? '\u30fb' + pick(data.places[s.place]) : '');
+          d.appendChild(t);
+          if (s.quiz) {
+            var a = document.createElement('a'), l = window.KomakiLang();
+            a.href = 'quiz.html?' + (l === 'ja' ? '' : 'lang=' + encodeURIComponent(l) + '&') + 'quiz=' + s.quiz;
+            a.textContent = text('quiz');
+            a.addEventListener('click', function () { if (window.KomakiCount) window.KomakiCount('map/spot-quiz'); });
+            d.appendChild(a);
+          }
+          return d;
+        }
+        function choose(id, zoom, gr) {
+          var s = data.shops.filter(function (x) { return x.id === id; })[0];
+          if (!s) return;
+          chosen = id;
+          var x = px(s.pos[0]), y = py(s.pos[1]);
+          if (ring) {
+            SCALE_ITEMS.splice(SCALE_ITEMS.map(function (it) { return it[0]; }).indexOf(ring), 1);
+            ring.parentNode.removeChild(ring);
+          }
+          ring = scalable(el('g', {'class': 'bmf-ring'}), x, y);
+          ring.appendChild(el('circle', {cx: x, cy: y, r: 13, fill: 'none', stroke: 'var(--accent)', 'stroke-width': 4}));
+          layers.food.insertBefore(ring, layers.food.firstChild);
+          info.textContent = '';
+          (gr ? gr.shops : [s]).forEach(function (q) { info.appendChild(card(q)); });
+          info.hidden = false;
+          lists.querySelectorAll('.bmf-shop').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-shop') === id ? 'true' : 'false'); });
+          if (zoom) {
+            view.w = VIEW_W / 4; view.h = view.w * VIEW_H / VIEW_W;
+            view.x = x - view.w / 2; view.y = y - view.h / 2;
+            clampView();
+            var r = host.getBoundingClientRect(), head = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--header-h')) || 80;
+            if (r.top < head || r.bottom > window.innerHeight) host.scrollIntoView({block: 'start'});
+          }
+          schedule();
+        }
+        function toggle() {
+          panel.hidden = !inp.checked;
+          info.hidden = !inp.checked || !chosen;
+          if (!inp.checked) return Promise.resolve();
+          return load().then(function () { layers.food.style.display = ''; });
+        }
+        inp.addEventListener('change', function () { toggle().catch(function () { panel.hidden = true; }); });
+        // 言語・こどもむけが変わったら、名前を描き直す
+        document.addEventListener('komaki:i18n-applied', function () {
+          if (!data) return;
+          SCALE_ITEMS = SCALE_ITEMS.filter(function (it) { return !layers.food.contains(it[0]); });
+          layers.food.parentNode.removeChild(layers.food);
+          ring = null;
+          drawMarks(); drawList();
+          layers.food.style.display = inp.checked ? '' : 'none';
+          if (chosen) choose(chosen, false); else render();
+        });
+        // クイズの「地図で見る」から（?spot=<店のid>）
+        var want = null;
+        try { want = new URLSearchParams(location.search).get('spot'); } catch (e) {}
+        if (want && /^[a-z]+$/.test(want)) {
+          inp.checked = true;
+          toggle().then(function () {
+            if (window.KomakiCount) window.KomakiCount('map/spot');
+            var go = function () { choose(want, true); };
+            if (document.documentElement.classList.contains('i18n-ready')) setTimeout(go, 120);
+            else document.addEventListener('komaki:i18n-applied', function f() { document.removeEventListener('komaki:i18n-applied', f); setTimeout(go, 120); });
+          }).catch(function () { panel.hidden = true; });
+        }
       }
     })
     .catch(function () {

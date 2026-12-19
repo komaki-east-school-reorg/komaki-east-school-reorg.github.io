@@ -699,6 +699,55 @@ def quiz_runs():
     return [] if r.returncode == 0 else (r.stdout or r.stderr).strip().splitlines()[:10]
 
 
+def shop_spots():
+    """地図の喫茶店・飲食店（data/shops.json）とクイズのつながり（2026-12-19）：どちらかだけ古くなっていないか。"""
+    import subprocess
+    out = []
+    S = json.loads(read("data/shops.json"))["shops"]
+    F = json.loads(read("data/quiz_facts.json"))["facts"]
+    M = json.loads(read("data/quiz_meta.json")).get("spots", {})
+    ids = [s["id"] for s in S]
+    facts = {f["id"]: f for f in F if f.get("kind") in ("cafe", "food", "bakery")}
+    if len(ids) != len(set(ids)):
+        out.append("shops.json: id が重なっている")
+    for i in sorted(set(facts) - set(ids)):
+        out.append(f"クイズの店 {i}（{facts[i]['name']['ja']}）が地図（data/shops.json）に無い")
+    for s in S:
+        f = facts.get(s["id"])
+        if not f and not s.get("name"):
+            out.append(f"shops.json {s['id']}: クイズに無いのに name が無い")
+        if f and (f["kind"] != s["kind"] or f.get("town", s["town"]) != s["town"]):
+            out.append(f"{s['id']}: 種類か町がクイズ（quiz_facts.json）と地図（shops.json）で違う")
+        if (datetime.date.today() - datetime.date.fromisoformat(s["checked"])).days > 365:
+            out.append(f"{s['id']}: 営業を確かめてから1年過ぎた（{s['checked']}、{s['addr']}）")
+    for q, i in M.items():
+        if i not in ids:
+            out.append(f"quiz_meta.json spots {q}: 地図に無い店 {i}")
+    # 新しい通学区域（地図の赤線）の外の店
+    g = json.loads(read("data/bus_map.geojson"))
+    rings = []
+    for f in g["features"]:
+        if f["properties"].get("layer") == "district":
+            c = f["geometry"]["coordinates"]
+            rings += [p[0] for p in (c if f["geometry"]["type"] == "MultiPolygon" else [c])]
+
+    def inside(p, r):
+        hit, j = False, len(r) - 1
+        for i in range(len(r)):
+            (a, b), (x, y) = r[i][:2], r[j][:2]
+            if (b > p[1]) != (y > p[1]) and p[0] < (x - a) * (p[1] - b) / (y - b) + a:
+                hit = not hit
+            j = i
+        return hit
+    for s in S:
+        if not any(inside(s["pos"], r) for r in rings):
+            out.append(f"{s['id']}: 位置が新しい通学区域の外")
+    r = subprocess.run([sys.executable, ".github/scripts/build_shops.py", "--check"], capture_output=True, text=True)
+    if r.returncode:
+        out.append((r.stdout or r.stderr).strip().splitlines()[-1])
+    return cap(out)
+
+
 GEN_TOWNS = ["okusa", "oyama", "noguchi", "kamisue", "ikenouchi", "hayashi", "takane", "shiroyama", "koga"]
 
 
@@ -892,6 +941,7 @@ def pubcom_summary_missing():
 CHECKS = [
     ("東部たんけんクイズのデータ", quiz_data),
     ("東部たんけんクイズが3ページで表示されるか", quiz_runs),
+    ("地図の喫茶店・飲食店とクイズのつながり", shop_spots),
     ("辞書に無いキー（HTML の data-i18n）", missing_keys),
     ("サイト内リンクの切れ", broken_links),
     ("使われていない辞書のキー", unused_keys),

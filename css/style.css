@@ -2879,6 +2879,30 @@ html.has-share-sticky body {
   font-size: .62rem; font-weight: 700; line-height: 1;
   box-shadow: 0 0 0 1.5px var(--white), 0 0 0 2.5px var(--border);
 }
+/* 地図の喫茶店・飲食店（2026-12-19）：印・店の案内・名前の一覧 */
+.bmf-mark { cursor: pointer; }
+.bus-area-map:not(.is-zoomed) .bmf-tight { display: none; }
+#bus-area-map { scroll-margin-top: calc(var(--header-h, 80px) + .6rem); }
+.bus-map-food { margin: .8rem 0 1.2rem; padding: .9rem 1rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--white); }
+.bus-map-food[hidden], .bmf-info[hidden] { display: none; }
+.bmf-info { display: grid; gap: .5rem; margin: .7rem 0 .2rem; padding: .7rem .9rem; border-inline-start: 4px solid var(--accent); background: var(--bg); }
+/* PC では地図が縦に長く、下に出すと画面の外になるので、地図の左上（＋／−の右）に重ねる。地図は右から左の言語でも向きを変えないので左右は物理指定 */
+@media (min-width: 769px) {
+  #bus-map-food-info { position: absolute; top: .55rem; left: 3.9rem; z-index: 2; max-width: 30rem; margin: 0; background: var(--white); border-radius: var(--radius-sm); box-shadow: 0 2px 8px rgba(0,0,0,.22); }
+}
+@media print { #bus-map-food-info { display: none; } }
+.bmf-card { display: flex; flex-wrap: wrap; align-items: baseline; gap: .15rem .8rem; min-width: 0; overflow-wrap: anywhere; }
+.bmf-town { color: var(--text-muted); font-size: .88rem; }
+.bmf-card a { font-size: .9rem; font-weight: 700; }
+.bmf-h { margin: 0 0 .4rem; font-size: 1rem; color: var(--primary); }
+.bmf-kind { display: flex; align-items: center; gap: .4rem; margin: .6rem 0 .3rem; font-size: .86rem; font-weight: 700; }
+.bmf-list { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0; padding: 0; list-style: none; }
+.bmf-list li { min-width: 0; max-width: 100%; }
+.bmf-shop { min-height: 2.5rem; max-width: 100%; padding: .3rem .8rem; border: 1.5px solid var(--border); border-radius: var(--radius-pill); background: var(--white); color: var(--text); font: inherit; font-size: .88rem; text-align: start; overflow-wrap: anywhere; cursor: pointer; }
+.bmf-shop:hover { border-color: var(--primary); }
+.bmf-shop[aria-pressed="true"] { border-color: var(--primary); background: var(--primary); color: var(--white); font-weight: 700; }
+.bmf-note { margin: .8rem 0 0; font-size: .82rem; color: var(--text-muted); }
+@media (forced-colors: active) { .bmf-shop[aria-pressed="true"] { outline: 2px solid Highlight; } }
 .bus-map-sym--dot { width: .7rem; height: .7rem; }
 .bus-map-sym-road { display: inline-block; flex: none; width: 1.2rem; height: .32rem; border-radius: 2px; background: #9aa7ad; }
 .bus-map-sym-road--local { height: .2rem; background: #dde1e4; box-shadow: 0 0 0 1px #c3c9cc; }

@@ -513,7 +513,7 @@ def run_builds():
     always = ["build_page_dicts", "build_search_index", "build_crosslinks", "build_llms"]
     maybe = ["build_static_seo", "build_tool_static", "build_qa_pages", "build_pubcom_pages",
              "build_event_pages", "build_community_history", "build_feed", "build_calendar",
-             "build_nearby_komaki", "build_manifest"]
+             "build_nearby_komaki", "build_manifest", "build_shops"]
     maybe = [s for s in maybe if os.path.exists(py(s))]
     with ThreadPoolExecutor(max_workers=6) as ex:
         stale_f = {s: ex.submit(subprocess.run, [sys.executable, py(s), "--check"], capture_output=True, text=True)

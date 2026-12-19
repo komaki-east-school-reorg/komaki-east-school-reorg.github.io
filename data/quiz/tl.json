@@ -17,6 +17,7 @@
   "ask": "Ipadala ang tanong sa kaibigan",
   "copied": "Nakopya ang link",
   "again": "Ulitin lang ang mga mali",
+  "map": "Tingnan sa mapa →",
   "page": "Pumunta sa pahina ng quiz →",
   "level": "Hirap {n} sa 5",
   "map_go": "Subukan ang temang ito",
@@ -754,7 +755,7 @@
    "id": "f07",
    "theme": "f",
    "more": null,
-   "q": "Ano ang espesyalidad ng Shin Cafe sa Okusa?",
+   "q": "Ano ang espesyalidad ng tindahan sa Okusa na dating Shin Cafe?",
    "o": [
     "Kape",
     "Tsaa",

@@ -8,6 +8,20 @@
 > 2026-08-30 に市の公表図と同じ枠・同じ縮尺に合わせ、紫の対象エリアを公表図からの読み取りに置き換えて完了した。
 > 「もっと良くできそう」に見えても手を出さない。以下は変更するためではなく、なぜこうなっているかを保存するための記録。
 
+> **2026-12-19 の例外（ユーザーの明示の指示）**：①「喫茶店・飲食店」の表示を足した ②コンビニの点を今の店に直した。対象エリア・境界・枠・縮尺・色・道路・ほかの印は変えていない。喫茶店・飲食店もコンビニも初めは消えているので、**開いたときの描画は変更前の公開版と1画素も違わないことを確かめてある**（今後地図に触れるときも同じ確認をすること。文字フォントの読み込みの早さでゆれるので、違いが出たら公開版どうしも比べる）。
+
+### 喫茶店・飲食店（`data-layer="food"`、2026-12-19 ユーザー指示）
+
+- **元は `data/shops.json`（手で直す）→ `build_shops.py` → `data/shops_map.json`（自動生成）。** 名前と町はクイズ（`quiz_facts.json`・`data/quiz/*.json`）と同じものを使い、クイズに無い店（全国チェーンなど）だけ `name` を書く。**クイズの店（種類 cafe・food・bakery の事実）は必ず地図にも載せる**（`site_lint.py` の `shop_spots` が、片方だけの店・種類や町の食い違い・区域の外・確かめて1年過ぎた店を知らせる）。店が閉店・改名したら両方直す。
+- 載せるのは**新しい通学区域の中で、営業を確かめられた店だけ**（`src` に根拠、`checked` に日付）。個人店もチェーンも載せる。電話・営業時間・評価・店へのリンク・推薦に見える言葉は載せない。シリウス（大山）は公式ページに「休業中」とあるので載せていない。ソラミミPAN は扱わない。
+- **位置**：OpenStreetMap にあればそれ（`pos_src: osm`）、無ければ国土地理院の住所検索（`gsi`。`https://msearch.gsi.go.jp/address-search/AddressSearch?q=小牧市…`）。番地まで出れば数十mの差（OpenStreetMap にもある4か所で16〜62m）。グーグルマップや食べログからは取り込まない。
+- 画面：選んだときだけデータを読む。同じ番地・同じ建物の店は印を1つにまとめる。地図の下に名前の一覧（キーボードと読み上げでも使える）、選ぶと4倍に拡大して店の案内（`#bus-map-food-info`）を出す。全体表示で店名が重なる店は、拡大するまで名前を出さない（`.bmf-tight`）。
+- クイズとの行き来：`map.html?spot=<id>` ⇔ `quiz.html?quiz=<問い>`。地図からは、答えが町や建物の名前の問いへは送らない（地図で答えが見えるため）。
+
+### コンビニ（`cat: conveni`）
+
+2026-12-19 に見直した。消した：ローソン 小牧大草南店（2024年7月30日閉店）・小牧池之内店（2026年1月15日閉店）。足した：ローソン 小牧光ヶ丘店（2026年1月16日開店）・セブン-イレブン 小牧大山南店（2024年2月23日開店）・ファミリーマート 小牧上末店（上末767。前から営業していて抜けていた）。池之内交差点のセブン-イレブン（2027年2〜3月ごろ開店の見込み）は運用カレンダー `map-conveni-ikenouchi`。
+
 The 対象エリアの地図 draws **three sources with different accuracy** — see the header comment of the BUS SERVICE AREA MAP block in `js/main.js`. The two that matter:
 
 - **The 通学区域 (red line) is not traced — it is built from government open data**, and must not be redrawn by eye. It composes the five current elementary-school districts from 国土数値情報「小学校区」 (MLIT, A27-21) exactly the way the newsletter says they merge, and splits 大城小学校区 along 町丁 boundaries from the e-Stat census small-area data (Statistics Bureau): 大草・城山三丁目 go east, 城山二・四・五丁目 go west. The resulting areas are **桃花台東 20.31 km² and 桃花台西 6.89 km²** against the newsletter vol.3 published 20.3 and 6.9 — a match to the first decimal in both, which is what validates the composition. Note 城山一丁目 belongs to 桃ヶ丘小 (hence west), not to 大城小.

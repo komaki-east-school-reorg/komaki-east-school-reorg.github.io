@@ -17,6 +17,7 @@
   "ask": "Kirim soal ini ke teman",
   "copied": "Tautan disalin",
   "again": "Ulangi yang salah saja",
+  "map": "Lihat di peta →",
   "page": "Buka halaman kuis →",
   "level": "Kesulitan {n} dari 5",
   "map_go": "Coba tema ini",
@@ -754,7 +755,7 @@
    "id": "f07",
    "theme": "f",
    "more": null,
-   "q": "Apa spesialisasi Shin Cafe di Okusa?",
+   "q": "Apa spesialisasi toko di Okusa yang dulu bernama Shin Cafe?",
    "o": [
     "Kopi",
     "Teh",

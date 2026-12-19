@@ -799,21 +799,21 @@
    ],
    "src": "小牧つーしん",
    "name": {
-    "ja": "シンカフェ",
-    "ja-kids": "シンカフェ",
-    "en": "Shin Cafe",
-    "pt": "Shin Cafe",
-    "vi": "Shin Cafe",
-    "tl": "Shin Cafe",
-    "es": "Shin Cafe",
-    "zh": "Shin Cafe",
-    "id": "Shin Cafe",
-    "ko": "신 카페",
-    "ne": "सिन क्याफे",
-    "tr": "Shin Cafe",
-    "my": "Shin Cafe",
-    "ur": "شن کیفے",
-    "th": "ชิน คาเฟ่"
+    "ja": "シンドットコーヒー",
+    "ja-kids": "シンドットコーヒー",
+    "en": "sin.coffee",
+    "pt": "sin.coffee",
+    "vi": "sin.coffee",
+    "tl": "sin.coffee",
+    "es": "sin.coffee",
+    "zh": "sin.coffee",
+    "id": "sin.coffee",
+    "ko": "신닷커피",
+    "ne": "सिन डट कफी",
+    "tr": "sin.coffee",
+    "my": "sin.coffee",
+    "ur": "سِن ڈاٹ کافی",
+    "th": "ซินดอทคอฟฟี่"
    }
   },
   {
@@ -1592,6 +1592,280 @@
     "my": "Arai Naika Clinic",
     "ur": "آرائی نائیکا کلینک",
     "th": "อาราอิ ไนกะ คลินิก"
+   }
+  },
+  {
+   "id": "benico",
+   "town": "takane",
+   "kind": "food",
+   "theme": "k",
+   "rt": [
+    "takane",
+    "food"
+   ],
+   "src": "小牧つーしん",
+   "name": {
+    "ja": "和ごはんと珈琲 べにこ",
+    "ja-kids": "和ごはんと珈琲 べにこ",
+    "en": "Beniko",
+    "pt": "Beniko",
+    "vi": "Beniko",
+    "tl": "Beniko",
+    "es": "Beniko",
+    "zh": "Beniko",
+    "id": "Beniko",
+    "ko": "베니코",
+    "ne": "बेनिको",
+    "tr": "Beniko",
+    "my": "Beniko",
+    "ur": "بینیکو",
+    "th": "เบนิโกะ"
+   }
+  },
+  {
+   "id": "kazenokichi",
+   "town": "okusa",
+   "kind": "cafe",
+   "theme": "f",
+   "rt": [
+    "okusa",
+    "food"
+   ],
+   "src": "小牧つーしん",
+   "name": {
+    "ja": "たまごテラス 風の帰家",
+    "ja-kids": "たまごテラス 風の帰家",
+    "en": "Tamago Terrace Kazenokichi",
+    "pt": "Tamago Terrace Kazenokichi",
+    "vi": "Tamago Terrace Kazenokichi",
+    "tl": "Tamago Terrace Kazenokichi",
+    "es": "Tamago Terrace Kazenokichi",
+    "zh": "鸡蛋露台 风之归家",
+    "id": "Tamago Terrace Kazenokichi",
+    "ko": "다마고 테라스 가제노키치",
+    "ne": "तामागो टेरेस काजेनोकिची",
+    "tr": "Tamago Terrace Kazenokichi",
+    "my": "Tamago Terrace Kazenokichi",
+    "ur": "تاماگو ٹیرس کازے نو کیچی",
+    "th": "ทามาโกะเทอร์เรซ คาเซะโนะคิจิ"
+   }
+  },
+  {
+   "id": "vita",
+   "kind": "cafe",
+   "theme": "f",
+   "rt": [
+    "food"
+   ],
+   "src": "小牧つーしん",
+   "name": {
+    "ja": "cafe VITA",
+    "ja-kids": "cafe VITA",
+    "en": "cafe VITA",
+    "pt": "cafe VITA",
+    "vi": "cafe VITA",
+    "tl": "cafe VITA",
+    "es": "cafe VITA",
+    "zh": "cafe VITA",
+    "id": "cafe VITA",
+    "ko": "cafe VITA",
+    "ne": "cafe VITA",
+    "tr": "cafe VITA",
+    "my": "cafe VITA",
+    "ur": "cafe VITA",
+    "th": "cafe VITA"
+   }
+  },
+  {
+   "id": "kurabagel",
+   "town": "hayashi",
+   "kind": "bakery",
+   "theme": "g",
+   "rt": [
+    "hayashi",
+    "food"
+   ],
+   "src": "小牧つーしん",
+   "name": {
+    "ja": "KURAベーグル",
+    "ja-kids": "KURAベーグル",
+    "en": "KURA Bagel",
+    "pt": "KURA Bagel",
+    "vi": "KURA Bagel",
+    "tl": "KURA Bagel",
+    "es": "KURA Bagel",
+    "zh": "KURA贝果",
+    "id": "KURA Bagel",
+    "ko": "KURA 베이글",
+    "ne": "KURA बेगल",
+    "tr": "KURA Bagel",
+    "my": "KURA Bagel",
+    "ur": "KURA بیگل",
+    "th": "KURA เบเกิล"
+   }
+  },
+  {
+   "id": "tamichan",
+   "kind": "bakery",
+   "theme": "g",
+   "rt": [
+    "food"
+   ],
+   "src": "小牧つーしん",
+   "name": {
+    "ja": "高根屋たみちゃん",
+    "ja-kids": "高根屋たみちゃん",
+    "en": "Takaneya Tamichan",
+    "pt": "Takaneya Tamichan",
+    "vi": "Takaneya Tamichan",
+    "tl": "Takaneya Tamichan",
+    "es": "Takaneya Tamichan",
+    "zh": "高根屋Tamichan",
+    "id": "Takaneya Tamichan",
+    "ko": "다카네야 다미짱",
+    "ne": "ताकानेया तामिचान",
+    "tr": "Takaneya Tamichan",
+    "my": "Takaneya Tamichan",
+    "ur": "تاکانےیا تامیچان",
+    "th": "ทาคาเนะยะ ทามิจัง"
+   }
+  },
+  {
+   "id": "rr",
+   "town": "noguchi",
+   "kind": "cafe",
+   "theme": "f",
+   "rt": [
+    "noguchi",
+    "food"
+   ],
+   "src": "小牧つーしん",
+   "name": {
+    "ja": "RR",
+    "ja-kids": "RR",
+    "en": "RR",
+    "pt": "RR",
+    "vi": "RR",
+    "tl": "RR",
+    "es": "RR",
+    "zh": "RR",
+    "id": "RR",
+    "ko": "RR",
+    "ne": "RR",
+    "tr": "RR",
+    "my": "RR",
+    "ur": "RR",
+    "th": "RR"
+   }
+  },
+  {
+   "id": "saezuri",
+   "town": "hayashi",
+   "kind": "bakery",
+   "theme": "g",
+   "rt": [
+    "hayashi",
+    "food"
+   ],
+   "src": "小牧つーしん",
+   "name": {
+    "ja": "さえずり",
+    "ja-kids": "さえずり",
+    "en": "Saezuri",
+    "pt": "Saezuri",
+    "vi": "Saezuri",
+    "tl": "Saezuri",
+    "es": "Saezuri",
+    "zh": "Saezuri",
+    "id": "Saezuri",
+    "ko": "사에즈리",
+    "ne": "साएजुरी",
+    "tr": "Saezuri",
+    "my": "Saezuri",
+    "ur": "سائےزوری",
+    "th": "ซาเอซุริ"
+   }
+  },
+  {
+   "id": "koubaien",
+   "town": "takane",
+   "kind": "food",
+   "theme": "k",
+   "rt": [
+    "takane",
+    "food"
+   ],
+   "src": "小牧つーしん",
+   "name": {
+    "ja": "紅梅園",
+    "ja-kids": "紅梅園",
+    "en": "Kobaien",
+    "pt": "Kobaien",
+    "vi": "Kobaien",
+    "tl": "Kobaien",
+    "es": "Kobaien",
+    "zh": "红梅园",
+    "id": "Kobaien",
+    "ko": "고바이엔",
+    "ne": "कोबाइएन",
+    "tr": "Kobaien",
+    "my": "Kobaien",
+    "ur": "کوبائیئن",
+    "th": "โคไบเอ็น"
+   }
+  },
+  {
+   "id": "durbar",
+   "town": "koga",
+   "kind": "food",
+   "theme": "k",
+   "rt": [
+    "food"
+   ],
+   "src": "ピアーレ桃花台 公式サイト",
+   "name": {
+    "ja": "アジアンキッチン ダルバール",
+    "ja-kids": "アジアンキッチン ダルバール",
+    "en": "Asian Kitchen Durbar",
+    "pt": "Asian Kitchen Durbar",
+    "vi": "Asian Kitchen Durbar",
+    "tl": "Asian Kitchen Durbar",
+    "es": "Asian Kitchen Durbar",
+    "zh": "亚洲厨房 Durbar",
+    "id": "Asian Kitchen Durbar",
+    "ko": "아시안 키친 다르바르",
+    "ne": "एसियन किचन दरबार",
+    "tr": "Asian Kitchen Durbar",
+    "my": "Asian Kitchen Durbar",
+    "ur": "ایشین کچن دربار",
+    "th": "เอเชียนคิทเชน ดาร์บาร์"
+   }
+  },
+  {
+   "id": "pennylane",
+   "town": "koga",
+   "kind": "cafe",
+   "theme": "f",
+   "rt": [
+    "food"
+   ],
+   "src": "ピアーレ桃花台 公式サイト",
+   "name": {
+    "ja": "ペニーレーン",
+    "ja-kids": "ペニーレーン",
+    "en": "Penny Lane",
+    "pt": "Penny Lane",
+    "vi": "Penny Lane",
+    "tl": "Penny Lane",
+    "es": "Penny Lane",
+    "zh": "Penny Lane",
+    "id": "Penny Lane",
+    "ko": "페니 레인",
+    "ne": "पेनी लेन",
+    "tr": "Penny Lane",
+    "my": "Penny Lane",
+    "ur": "پینی لین",
+    "th": "เพนนี เลน"
    }
   }
  ],

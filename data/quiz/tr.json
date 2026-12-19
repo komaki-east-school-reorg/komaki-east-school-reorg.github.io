@@ -17,6 +17,7 @@
   "ask": "Bu soruyu arkadaşına gönder",
   "copied": "Bağlantı kopyalandı",
   "again": "Yalnızca yanlışları tekrarla",
+  "map": "Haritada gör →",
   "page": "Quiz sayfasına git →",
   "level": "Zorluk {n} / 5",
   "map_go": "Bu temayı dene",
@@ -754,7 +755,7 @@
    "id": "f07",
    "theme": "f",
    "more": null,
-   "q": "Okusa’daki Shin Cafe neyde uzmandır?",
+   "q": "Okusa’da eskiden adı Shin Cafe olan dükkân neyde uzmandır?",
    "o": [
     "Kahve",
     "Çay",

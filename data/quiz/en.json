@@ -17,6 +17,7 @@
   "ask": "Send this question to a friend",
   "copied": "Link copied",
   "again": "Retry only the ones you missed",
+  "map": "See it on the map →",
   "page": "Go to the quiz page →",
   "level": "Difficulty {n} of 5",
   "map_go": "Try this theme",
@@ -754,7 +755,7 @@
    "id": "f07",
    "theme": "f",
    "more": null,
-   "q": "What does Shin Cafe in Okusa specialize in?",
+   "q": "What does the Okusa shop formerly called Shin Cafe specialize in?",
    "o": [
     "Coffee",
     "Tea",

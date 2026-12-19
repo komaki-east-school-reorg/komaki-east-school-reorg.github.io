@@ -75,6 +75,13 @@
       "repeat": "yearly",
       "title": "福厳寺 あきば大祭（火渡り）の今年の開催を確かめる",
       "how": "公式サイト https://akiba.busshin.or.jp/ で今年の開催日・会場・交通・注意事項を確かめる。開催があれば data/community_actions.json（badge: temple）の日付と本文、schedule.html の予定と sched_date/desc（13辞書）、data/events.json を更新し、status_digest の件数を直して build_event_pages.py ほかを回す。公式サイトの日付が前年のままなら載せず、次の週にもう一度見る。"
+    },
+    {
+      "id": "map-conveni-ikenouchi",
+      "due": "2027-03-15",
+      "notice_days": 14,
+      "title": "対象エリアの地図：池之内交差点のセブン-イレブンを足す",
+      "how": "2027年2〜3月ごろ開店の見込み（小牧つーしん 2026年12月16日）。開店を確かめてから data/bus_map.geojson の conveni の点を1つ足す（池之内交差点の角。変えるのはコンビニの点だけで、ほかは凍結）。docs/claude/bus-map.md の「コンビニ」に日付を書き、この項目を消す。"
     }
   ]
 }

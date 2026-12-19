@@ -324,6 +324,7 @@
         <label><input type="checkbox" data-layer="facility"><span class="bus-map-sym" style="--c:#587595" aria-hidden="true">公</span><span data-i18n="bus_map_lyr_facility">公共施設・大学</span></label>
         <label><input type="checkbox" data-layer="shop"><span class="bus-map-sym" style="--c:#b8722a" aria-hidden="true">店</span><span data-i18n="bus_map_lyr_shop">スーパー・商業施設</span></label>
         <label><input type="checkbox" data-layer="conveni"><span class="bus-map-sym" style="--c:#8a7f2a" aria-hidden="true">C</span><span data-i18n="bus_map_lyr_conveni">コンビニ</span></label>
+        <label><input type="checkbox" data-layer="food"><span class="bus-map-sym" style="--c:#7a4f2a" aria-hidden="true">喫</span><span class="bus-map-sym" style="--c:#b0413e" aria-hidden="true">食</span><span data-i18n="bus_map_lyr_food">喫茶店・飲食店</span></label>
         <label><input type="checkbox" data-layer="worship"><span class="bus-map-sym" style="--c:#8a5a8a" aria-hidden="true">神</span><span data-i18n="bus_map_lyr_worship">神社・寺</span></label>
         <label><input type="checkbox" data-layer="park"><span class="bus-map-sym bus-map-sym--dot" style="--c:#4a8a4a" aria-hidden="true"></span><span data-i18n="bus_map_lyr_park">公園・児童遊園</span></label>
       </div>
@@ -337,6 +338,8 @@
           <button type="button" data-zoom="out" aria-label="縮小" data-i18n-aria="bus_map_zoom_out">−</button>
           <button type="button" data-zoom="reset" aria-label="元の範囲に戻す" data-i18n-aria="bus_map_zoom_reset">⟲</button>
         </div>
+        <!-- 選んだ店の案内（喫茶店・飲食店。js/main.js の setupFood） -->
+        <div class="bmf-info" id="bus-map-food-info" aria-live="polite" hidden></div>
         <figcaption class="bus-map-caption">
           <p class="bus-map-zoom-hint" data-i18n="bus_map_zoom_hint">地図は拡大できます：＋／−のボタン、スマートフォンは2本指、パソコンは Ctrl（Mac は ⌘）＋ホイールかダブルクリック。拡大中はドラッグで動かせます。</p>
           <ul class="bus-map-legend">
@@ -350,6 +353,14 @@
           <p class="bus-map-osm" data-i18n="bus_map_osm">道路・地区名・施設の位置は OpenStreetMap（&copy; OpenStreetMap contributors, ODbL）、通学区域は国土数値情報「小学校区」（国土交通省）と国勢調査 小地域境界（e-Stat・総務省統計局）によります。</p>
         </figcaption>
       </figure>
+      <!-- 喫茶店・飲食店の一覧（2026-12-19 ユーザー指示）。「喫茶店・飲食店」を選んだときだけ js/main.js（BUS SERVICE AREA MAP の setupFood）が出す。
+           データは data/shops_map.json。bus.html と map.html で同じものを置く -->
+      <div class="bus-map-food" id="bus-map-food" hidden>
+        <h4 class="bmf-h" data-i18n="bus_map_food_h">喫茶店・飲食店の一覧</h4>
+        <div class="bmf-lists"></div>
+        <p class="bmf-note" data-i18n="bus_map_food_note">名前を押すと、地図がその店まで拡大します。2026年12月に営業を確かめた、新しい通学区域の中の店だけを載せています。閉店や移転の反映が遅れることがあります。位置は OpenStreetMap と、所在地をもとにした国土地理院の住所検索によるおおよその場所で、数十mずれることがあります。</p>
+        <div hidden><span data-bmf="cafe" data-i18n="bus_map_food_cafe">喫茶店・カフェ</span><span data-bmf="food" data-i18n="bus_map_food_food">食事のお店</span><span data-bmf="bakery" data-i18n="bus_map_food_bakery">パン・お菓子の店</span><span data-bmf="quiz" data-i18n="bus_map_food_quiz">この店のクイズに挑戦 →</span></div>
+      </div>
 
       <div class="info-box info-box--warn" data-i18n-html="bus_map_caveat">⚠️ <strong>紫（スクールバスの対象エリア）は、市が公表している対象エリア図の色の部分を、そのまま写し取ったものです。</strong>地図の枠と縮尺は原図（1639×1179ピクセル、1ピクセル約3.8m）にそろえてあり、原図とのずれはおおむね4mです。確かめとして枠の中の徒歩エリアを測ると8.4km²で、市の公表値8.7km²とほぼ同じです。ただし原図は縮尺の小さい図なので、番地単位の線引きまでは読み取れません。 <strong>赤線（通学区域の境）も正確です。</strong>国土数値情報「小学校区」（国土交通省）と国勢調査の町丁の境（総務省統計局）を、『学校再編だより』が示す統合の組み合わせどおりに合わせたもので、町丁の境まで一致しています（面積は桃花台東20.3km²・桃花台西6.9km²で、市の公表値と同じです）。 <strong>この図に描いたのは、原図に写っている範囲だけです。</strong>桃花台東の通学区域は、図の上（北）と右（東）の枠の外へさらに広がっていて（大字大山・野口の山側）、原図もそこで切れています。公表されているバスエリア18.5km²のうち、この図に入っているのは12.3km²で、枠の外の対象エリアは描けていません。 <strong>ご自宅が対象かどうかは、市から届いた書類で必ずご確認ください。</strong>この図では判断できません。</div>
 

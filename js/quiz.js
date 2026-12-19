@@ -395,6 +395,19 @@
     if (p.length === 2) return pageUrl(p[0], '#' + p[1]);
     return document.getElementById(id) ? '#' + id : pageUrl('community.html', '#' + id);
   }
+  /* お店の問題なら、その店の id（地図の data/shops.json と同じ）。手書きの問いは quiz_meta.json の spots、組み立てた問題は正解の事実 */
+  function spotOf(q) {
+    if (!q.gen) return (meta && meta.spots && meta.spots[q.id]) || null;
+    var id = /^g(?:w|i|k):([a-z]+)$/.exec(q.id) || /^g(?:n|nk):[a-z]+:([a-z]+)$/.exec(q.id);
+    var f = id && facts && facts.facts.filter(function (x) { return x.id === id[1]; })[0];
+    return f && /^(cafe|food|bakery)$/.test(f.kind || '') ? f.id : null;
+  }
+  function mapLink(id) {
+    var u = pageUrl('map.html'), a = el('a', 'east-quiz-map', ui.map);
+    a.href = u + (u.indexOf('?') < 0 ? '?' : '&') + 'spot=' + id;
+    a.addEventListener('click', function () { if (window.KomakiCount) window.KomakiCount('quiz/map'); });
+    return a;
+  }
   function lastAnswer() {
     if (!at) return null;
     var p = round[at - 1];
@@ -584,6 +597,8 @@
         c.lang = 'ja'; c.setAttribute('translate', 'no');
         f.appendChild(c);
       }
+      var spot = ui.map && spotOf(q);
+      if (spot) { f.appendChild(document.createTextNode(' ')); f.appendChild(mapLink(spot)); }
       stage.appendChild(f);
       stage.appendChild(btn(t('next'), 'east-quiz-next', function () {
         at++; picked = -1;
