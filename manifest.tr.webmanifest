@@ -10,6 +10,52 @@
   "display": "standalone",
   "theme_color": "#1b3826",
   "background_color": "#2e5c3a",
+  "shortcuts": [
+    {
+      "name": "Takvim",
+      "url": "/schedule.html?lang=tr",
+      "icons": [
+        {
+          "src": "/img/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Doğu Keşif Bilmecesi",
+      "url": "/quiz.html?lang=tr",
+      "icons": [
+        {
+          "src": "/img/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Sıkça sorulan sorular",
+      "url": "/faq.html?lang=tr",
+      "icons": [
+        {
+          "src": "/img/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Mahalleye Göre Okulunu Bul",
+      "url": "/map.html?lang=tr#town-lookup",
+      "icons": [
+        {
+          "src": "/img/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ],
   "icons": [
     {
       "src": "/img/icon-192.png",

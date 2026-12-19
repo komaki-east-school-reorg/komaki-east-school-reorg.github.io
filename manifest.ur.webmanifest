@@ -10,6 +10,52 @@
   "display": "standalone",
   "theme_color": "#1b3826",
   "background_color": "#2e5c3a",
+  "shortcuts": [
+    {
+      "name": "شیڈول",
+      "url": "/schedule.html?lang=ur",
+      "icons": [
+        {
+          "src": "/img/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "مشرقی علاقے کا کھوج کوئز",
+      "url": "/quiz.html?lang=ur",
+      "icons": [
+        {
+          "src": "/img/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "اکثر پوچھے جانے والے سوالات",
+      "url": "/faq.html?lang=ur",
+      "icons": [
+        {
+          "src": "/img/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "محلے کے نام سے اپنا اسکول تلاش کریں",
+      "url": "/map.html?lang=ur#town-lookup",
+      "icons": [
+        {
+          "src": "/img/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ],
   "icons": [
     {
       "src": "/img/icon-192.png",

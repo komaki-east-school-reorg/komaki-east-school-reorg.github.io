@@ -10,6 +10,52 @@
   "display": "standalone",
   "theme_color": "#1b3826",
   "background_color": "#2e5c3a",
+  "shortcuts": [
+    {
+      "name": "日程安排",
+      "url": "/schedule.html?lang=zh",
+      "icons": [
+        {
+          "src": "/img/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "东部探险小测验",
+      "url": "/quiz.html?lang=zh",
+      "icons": [
+        {
+          "src": "/img/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "常见问题",
+      "url": "/faq.html?lang=zh",
+      "icons": [
+        {
+          "src": "/img/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "按町名查询学校",
+      "url": "/map.html?lang=zh#town-lookup",
+      "icons": [
+        {
+          "src": "/img/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ],
   "icons": [
     {
       "src": "/img/icon-192.png",

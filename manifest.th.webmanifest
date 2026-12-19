@@ -10,6 +10,52 @@
   "display": "standalone",
   "theme_color": "#1b3826",
   "background_color": "#2e5c3a",
+  "shortcuts": [
+    {
+      "name": "กำหนดการ",
+      "url": "/schedule.html?lang=th",
+      "icons": [
+        {
+          "src": "/img/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "ควิซสำรวจฝั่งตะวันออก",
+      "url": "/quiz.html?lang=th",
+      "icons": [
+        {
+          "src": "/img/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "คำถามที่พบบ่อย",
+      "url": "/faq.html?lang=th",
+      "icons": [
+        {
+          "src": "/img/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "ค้นหาโรงเรียนจากชื่อย่าน",
+      "url": "/map.html?lang=th#town-lookup",
+      "icons": [
+        {
+          "src": "/img/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ],
   "icons": [
     {
       "src": "/img/icon-192.png",

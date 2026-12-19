@@ -10,6 +10,52 @@
   "display": "standalone",
   "theme_color": "#1b3826",
   "background_color": "#2e5c3a",
+  "shortcuts": [
+    {
+      "name": "အချိန်ဇယား",
+      "url": "/schedule.html?lang=my",
+      "icons": [
+        {
+          "src": "/img/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "အရှေ့ပိုင်း စူးစမ်းပဟေဠိ",
+      "url": "/quiz.html?lang=my",
+      "icons": [
+        {
+          "src": "/img/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "မေးလေ့ရှိသော မေးခွန်းများ",
+      "url": "/faq.html?lang=my",
+      "icons": [
+        {
+          "src": "/img/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "ရပ်ကွက်အမည်ဖြင့် ကျောင်းရှာရန်",
+      "url": "/map.html?lang=my#town-lookup",
+      "icons": [
+        {
+          "src": "/img/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ],
   "icons": [
     {
       "src": "/img/icon-192.png",

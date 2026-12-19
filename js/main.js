@@ -385,6 +385,8 @@ window.KomakiIcs = (function () {
       if (e.description) L.push(fold('DESCRIPTION:' + esc(e.description)));
       if (e.location) L.push(fold('LOCATION:' + esc(e.location)));
       if (e.url) L.push(fold('URL:' + String(e.url).replace(/[\r\n]/g, '')));
+      // 前の日の午前9時に知らせる（終日の予定の始まり＝その日の0時の15時間前）。意見募集の締め切りだけ
+      if (e.alarm) L.push('BEGIN:VALARM', 'ACTION:DISPLAY', 'TRIGGER:-PT15H', fold('DESCRIPTION:' + esc(e.summary)), 'END:VALARM');
       L.push('END:VEVENT');
     });
     L.push('END:VCALENDAR');
@@ -450,6 +452,7 @@ window.KomakiIcs = (function () {
     return sameM ? f(pa, true) : f(pa, !sameY) + ' – ' + f(pb, true);
   }
 
+  var DEADLINE = {ja:'締め切り：', en:'Deadline: ', pt:'Prazo final: ', vi:'Hạn cuối: ', tl:'Huling araw: ', es:'Fecha límite: ', zh:'截止：', id:'Batas akhir: ', ko:'마감: ', ne:'अन्तिम मिति: ', tr:'Son gün: ', my:'နောက်ဆုံးရက် - ', ur:'آخری تاریخ: ', th:'วันสุดท้าย: '};
   // 予定1件（KomakiEvents() の key 日の idx 件目）→ .ics の1件。
   //   "day": true … その日の終日（"until" があればその日まで）。地域協議会の催しは時刻つき（ev.ics）
   //   "span": true … 始まりと終わりの日が決まった期間（都市計画の閲覧・意見募集）
@@ -470,6 +473,14 @@ window.KomakiIcs = (function () {
         e.summary += str('tbd').replace('{p}', p);
         e.description = str('tbd_desc').replace('{p}', p) + '\n' + e.description;
       }
+    }
+    // 意見募集は、募集の期間ではなく締め切りの日を入れ、前の日に知らせる（2026-12-19、日次アイデア 12/07）。
+    // 1か月の帯で入っていても締め切りに気づけないため
+    if (ev._kind === 'pubcom' || ev.pubcom) {
+      e.date = key;
+      e.end = null;
+      e.alarm = true;
+      e.summary = (DEADLINE[lang] || DEADLINE.en) + label;
     }
     var x = ev.ics;   // 自動で足した催しの付帯情報（KomakiTokadaiEvents）
     if (x) {
@@ -3952,6 +3963,9 @@ window.KomakiGrade = (function () {
     var g = document.getElementById('grade-select');
     var code = g && g.value;
     if (code) u += (u.indexOf('?') === -1 ? '?' : '&') + 'grade=' + code;
+    // 町名早見で町を選んでいるときは、その結果が開くリンクに（map.html。2026-12-19）
+    var tl = document.getElementById('town-lookup'), town = tl && tl.getAttribute('data-town');
+    if (town) u += (u.indexOf('?') === -1 ? '?' : '&') + 'town=' + town;
     return u;
   }
 
@@ -7720,13 +7734,28 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
 
 /* ===== TOWN LOOKUP（map.html #town-lookup、町名から再編後の学校を調べる。2026-11-23、日次アイデア 10/01） =====
    文字はすべて下の表（辞書で訳される）から読む。JS が無いときは表のまま読める。
-   選んだ町名は保存も送信もしない（集計は town/lookup の1回だけで、町名は送らない）。 */
+   選んだ町名は保存も送信もしない（集計は town/lookup の1回だけで、町名は送らない）。
+   2026-12-19（日次アイデア 11/24・12/11）：選ぶとアドレスが map.html?town=<番号> になり、そのリンクを開くと同じ町の結果が出る。
+   番号は表の行のキー map_tl_t<番号>。共有ボタンのリンクにも付く（shareUrl が data-town を読む）。 */
 (function () {
   var box = document.getElementById('town-lookup');
   if (!box) return;
   var ui = box.querySelector('.tl-ui'), towns = box.querySelector('.tl-towns'), out = box.querySelector('.tl-result');
   var rows = Array.prototype.slice.call(box.querySelectorAll('tbody tr'));
   var at = 2, counted = false;
+  function code(tr) { return ((tr.cells[0].getAttribute('data-i18n') || '').match(/^map_tl_t(\d+)$/) || [])[1] || ''; }
+  var fromLink = (function () {
+    try {
+      var v = new URLSearchParams(location.search).get('town');
+      for (var i = 0; v && i < rows.length; i++) if (code(rows[i]) === v) { at = i; box.setAttribute('data-town', v); return true; }
+    } catch (e) {}
+    return false;
+  })();
+  function putUrl() {
+    var c = code(rows[at]);
+    box.setAttribute('data-town', c);
+    try { var u = new URL(location.href); u.searchParams.set('town', c); history.replaceState(null, '', u.href); } catch (e) {}
+  }
   function school(cell, label, cls) {
     var d = document.createElement('div'), l = document.createElement('span'), n = document.createElement('strong'), f = document.createElement('em');
     d.className = 'tl-school ' + cls;
@@ -7744,7 +7773,7 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
       b.textContent = tr.cells[0].textContent;
       b.setAttribute('aria-pressed', i === at ? 'true' : 'false');
       b.addEventListener('click', function () {
-        at = i; draw();
+        at = i; putUrl(); draw();
         var again = towns.querySelector('[aria-pressed="true"]');
         if (again) again.focus();
         if (!counted && window.KomakiCount) { counted = true; window.KomakiCount('town/lookup'); }
@@ -7769,6 +7798,11 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
   box.classList.add('tl-has-ui');
   draw();
   document.addEventListener('komaki:i18n-applied', draw);
+  if (fromLink && !location.hash) {   // リンクで来た人は、結果のところから見せる
+    var land = function () { document.removeEventListener('komaki:i18n-applied', land); setTimeout(function () { box.scrollIntoView({ block: 'start' }); }, 60); };
+    if (document.documentElement.classList.contains('i18n-ready')) land();
+    else document.addEventListener('komaki:i18n-applied', land);
+  }
 })();
 
 /* QUIZ（東部たんけんクイズ）は js/quiz.js（index・community・quiz の3ページだけで読む）。 */

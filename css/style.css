@@ -2395,6 +2395,7 @@ footer {
   white-space: nowrap;
 }
 /* 見出しの字は .action-title と同じ */
+.tobu-item, .tobu-title { min-width: 0; overflow-wrap: anywhere; }   /* 長い題名が文節の折り返しで縮まず、幅360pxではみ出していた（2026-12-19） */
 .tobu-title {
   font-family: var(--heading-font);
   font-weight: 700;
@@ -3413,7 +3414,8 @@ main p, main li, main dd, main blockquote { overflow-wrap: anywhere; }
 .qa-h1 .faq-tag { vertical-align: middle; }
 .qa-single { background: var(--card-bg, #fff); border: 1px solid var(--border); border-inline-start: 4px solid var(--primary); border-radius: var(--radius-sm, 6px); padding: .4rem 1.2rem 1.1rem; overflow-wrap: anywhere; scroll-margin-top: calc(var(--header-h, 80px) + 12px); }
 .qa-single-a { line-height: 1.9; }
-.qa-single ~ .event-nav .event-nav-date { font-weight: 500; font-size: .85rem; max-width: 20rem; }
+.qa-single ~ .event-nav .event-nav-date { font-weight: 500; font-size: .85rem; max-width: min(20rem, 100%); }
+.event-nav a { box-sizing: border-box; min-width: 0; overflow-wrap: anywhere; }
 @media print { .qa-permalink { display: none !important; } }
 
 /* ===== 共有欄の QR（2026-10-11） ===== */
@@ -3889,6 +3891,13 @@ html.has-share-sticky .to-top { bottom: calc(var(--share-sticky-h, 3.4rem) + .8r
 
 /* 日本語の本文は文節の切れ目で折り返す（2026-11-22、日次アイデア 11/13）。未対応のブラウザは今までどおり。
    表・ヘッダ・窓口で見せる日本語には効かせない。スマートフォンで全ページ実測：横のはみ出しの増加なし */
+/* 見出しの行の長さをそろえ、本文の最後の行に1語だけ残らないように（2026-12-19、日次アイデア 11/28・12/16）。
+   ラテン文字の言語は、スマートフォンの幅で12文字以上の単語だけハイフンで折る（地名・学校名はほとんど11文字以下）。 */
+main :is(h1, h2, h3, h4) { text-wrap: balance; }
+main :is(p, li, dd) { text-wrap: pretty; }
+@media (max-width: 600px) {
+  html:is(:lang(en), :lang(pt), :lang(es), :lang(id), :lang(tr), :lang(tl)) main :is(p, li, dd, td) { hyphens: auto; hyphenate-limit-chars: 12 4 4; }
+}
 @supports (word-break: auto-phrase) {
   html:lang(ja) main :is(p, li, dd) { word-break: auto-phrase; overflow-wrap: break-word; }
   html:lang(ja) main .mc-ja { word-break: normal; }

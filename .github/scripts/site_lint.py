@@ -428,6 +428,38 @@ def shimin():
     return cap(out)
 
 
+REORG_WORDS = "閉校|開校|再編|新学校区|お別れ|桃花台東|桃花台西|しのおか学園|プレ登|スクールバス"
+
+
+def reorg_flag():
+    """学校再編の予定なのに "reorg": true が無いもの（トップの「いまの状況」に出ない。2026-12-19）。判断は人がする。"""
+    out = []
+    today = datetime.date.today().isoformat()
+    for day, evs in json.loads(read("data/events.json"))["events"].items():
+        for e in (evs if isinstance(evs, list) else [evs]):
+            if (e.get("until") or day) >= today and not e.get("reorg") and re.search(REORG_WORDS, e.get("ja", "")):
+                out.append(f"{day}「{e['ja']}」に reorg の印が無い — 学校再編に直接かかわる予定なら付ける")
+    return out
+
+
+PHYSICAL = re.compile(r"(?:margin|padding|border)-(?:left|right)\b|(?<![-\w])(?:left|right)\s*:|text-align:\s*(?:left|right)|float:\s*(?:left|right)")
+
+
+def physical_css():
+    """左右を直接指定した CSS（右から左に読むウルドゥー語で崩れる。2026-12-19）。margin-inline-start などで書く。
+    見ないもの：凍結したバスの地図、RTL の打ち消し（dir="rtl" の行と、その打ち消しがある .nz-ladder）、コメント。"""
+    out = []
+    for f in ["css/style.css"] + sorted(glob.glob("*.html")):
+        t = read(f)
+        blocks = [t] if f.endswith(".css") else re.findall(r"<style>(.*?)</style>", t, re.S)
+        for css in blocks:
+            css = re.sub(r"/\*.*?\*/", "", css, flags=re.S)
+            for sel, body in re.findall(r"([^{}]+)\{([^{}]*)\}", css):
+                if PHYSICAL.search(body) and not re.search(r"bus-map|bus-area|rtl|nz-ladder", sel):
+                    out.append(f"{f}: {' '.join(sel.split())[-60:]} {{ {PHYSICAL.search(body).group(0)} … }}")
+    return cap(out)
+
+
 def shuraku():
     """「集落」と書いている所（サイトは「地域」と書く。2026-12-19 ユーザー指示）。市の資料の原文（data/official_pages/）は見ない。"""
     out = []
@@ -872,6 +904,8 @@ CHECKS = [
     ("版の表記・OGP 画像の版番号", versions),
     ("文中の数と実数", counts_in_text),
     ("「day: true」の付け忘れ", day_flag),
+    ("「reorg: true」の付け忘れ", reorg_flag),
+    ("左右を直接指定した CSS（ウルドゥー語で崩れる）", physical_css),
     ("ページ別辞書の重さ", page_dict_size),
     ("古い「時点」表記", old_asof),
     ("「市民」の表記（サイトは「住民」）", shimin),

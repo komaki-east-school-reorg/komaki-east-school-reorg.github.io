@@ -8,6 +8,7 @@
   name        … meta_title_index（サイトの各言語名。外国語名は据え置き）
   short_name  … logo_main からタグを外したもの（ホーム画面のアイコンの下に出る名前）
   description … meta_desc_index
+  shortcuts   … アイコンの長押しで直接開くページ（2026-12-19、日次アイデア 12/03・12/12）。名前は下の SHORTCUTS のキー
 
 出力: manifest.<lang>.webmanifest（リポジトリの根）
 実行: python3 .github/scripts/build_manifest.py [--check]
@@ -23,6 +24,18 @@ LANGS = ["ja", "en", "pt", "vi", "tl", "es", "zh", "id", "ko", "ne", "tr", "my",
 LANG_ATTR = {"es": "es-419", "pt": "pt-BR", "zh": "zh-Hans"}
 THEME = "#1b3826"        # --primary-dark（ヘッダの帯）
 BACKGROUND = "#2e5c3a"   # --primary（黒板の緑。起動画面の背景）
+
+
+SHORTCUTS = [   # (辞書のキー, ページ, #節)。クイズは開くとその日の「今日の1問」から始まる
+    ("nav_schedule", "schedule.html", ""),
+    ("quiz_h", "quiz.html", ""),
+    ("faq_qa_h", "faq.html", ""),
+    ("map_tl_h", "map.html", "#town-lookup"),
+]
+
+
+def heading(s):
+    return strip_tags(re.sub(r"<small>.*?</small>", "", s))
 
 
 def strip_tags(s):
@@ -44,6 +57,11 @@ def build(lang):
         "display": "standalone",
         "theme_color": THEME,
         "background_color": BACKGROUND,
+        "shortcuts": [
+            {"name": heading(d[k]), "url": f"/{page}" + ("" if lang == "ja" else f"?lang={lang}") + anchor,
+             "icons": [{"src": "/img/icon-192.png", "sizes": "192x192", "type": "image/png"}]}
+            for k, page, anchor in SHORTCUTS
+        ],
         "icons": [
             {"src": "/img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
             {"src": "/img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
