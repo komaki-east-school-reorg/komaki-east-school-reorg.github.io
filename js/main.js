@@ -1803,7 +1803,7 @@ window.KomakiGrade = (function () {
 /* ===== NOW BAR（index.html「いまの状況」） =====
    2026-10-05 ユーザー指示：過ぎた日付の内容を「これから」のように残さない。now_text の中で
    これからの予定・続いていることは <span data-until="YYYY-MM-DD"> で囲んであり、その日を過ぎたら
-   ここで画面から外す（済んだことは data-past で、過去形で書いてあるので残す）。
+   ここで画面から外す。済んだこと（data-past、過去形で書く）も、2日過ぎたら外す（2026-12-19 ユーザー指示）。
    辞書が当たるたびに中身ごと書き換わるので、komaki:i18n-applied のたびに外し直す。
    文面そのものは手書きで随時更新する欄（外すのは書き直しが間に合わなかったときの保険）。 */
 (function () {
@@ -1814,6 +1814,11 @@ window.KomakiGrade = (function () {
     var today = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
     el.querySelectorAll('[data-until]').forEach(function (n) {
       if ((n.getAttribute('data-until') || '') < today) n.remove();
+    });
+    var y = new Date(d.getFullYear(), d.getMonth(), d.getDate() - 1);
+    var yesterday = y.getFullYear() + '-' + String(y.getMonth() + 1).padStart(2, '0') + '-' + String(y.getDate()).padStart(2, '0');
+    el.querySelectorAll('[data-past]').forEach(function (n) {
+      if ((n.getAttribute('data-past') || '') < yesterday) n.remove();
     });
   }
   prune();
@@ -1827,7 +1832,8 @@ window.KomakiGrade = (function () {
    使う予定は events.json の "reorg": true（学校再編・閉校・新しい学校区に直接かかわるもの。お別れの催しを含む）だけ。
    自動で足される催し・都市計画・パブリックコメントは印が無いので出ない。
      ① 開校までのカウントダウン：帯の手書きの第1期再編（.upcoming-item[data-event-key]）の日まで。過ぎたら出さない
-     ② 最近済んだこと：きのうまでの7日以内に終わった日の決まった予定を最大2件、過去の書き方で
+     ② 最近済んだこと：きのう終わった日の決まった予定だけを最大2件、過去の書き方で。2日過ぎたら出さない
+        （2026-12-19 ユーザー指示。それまでは7日間出していた。何日か続く予定は最終日から数える）
      ③ いまの時期のこと：今日がその日の予定（最大2件）と、月単位の予定（"start"〜キーの月）で今日がその間にあるもの
         1件（同じ月の予定が並ぶと「12月には…。12月には…。」と続くので、1日1件にして日ごとに入れ替える）
      ④ 次の予定：いちばん近い "day": true の予定と「あと◯日」
@@ -1868,7 +1874,7 @@ window.KomakiGrade = (function () {
     var kids = lang === 'ja' && document.documentElement.classList.contains('kids-mode');
     var t = new Date(); t.setHours(0, 0, 0, 0);
     var today = iso(t), day = Math.round(t.getTime() / 864e5), v = day % 2 === 0 ? 'a' : 'b';
-    var weekAgo = iso(new Date(t.getTime() - 7 * 864e5));
+    var yesterday = iso(new Date(t.getFullYear(), t.getMonth(), t.getDate() - 1));
     var label = function (ev) { return kids ? ev.ja : (ev[lang] || ev.en || ev.ja || ''); };
     var fmt = function (k) { return window.KomakiDayLabel ? window.KomakiDayLabel(k, lang) : k; };
     var fmtMonth = function (a, b) { return window.KomakiMonthLabel ? window.KomakiMonthLabel(a, b, lang) : b; };
@@ -1878,7 +1884,7 @@ window.KomakiGrade = (function () {
         if (!ev || ev.reorg !== true || k === openKey) return;
         if (ev.day === true) {
           var end = ev.until && ev.until > k ? ev.until : k;
-          if (end < today && end >= weekAgo) done.push({ev: ev, end: end});
+          if (end === yesterday) done.push({ev: ev, end: end});
           else if (k <= today && end >= today) now.push({ev: ev, today: true});
           else if (k > today && (!next || k < next.start)) next = {ev: ev, start: k};
         } else if (k >= today && monthStart(ev.start || k) <= today) {
