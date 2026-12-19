@@ -428,6 +428,19 @@ def shimin():
     return cap(out)
 
 
+def shuraku():
+    """「集落」と書いている所（サイトは「地域」と書く。2026-12-19 ユーザー指示）。市の資料の原文（data/official_pages/）は見ない。"""
+    out = []
+    for f in ["data/i18n/ja.json", "data/i18n/ja-kids.json", "data/quiz/ja.json", "data/quiz/ja-kids.json", "data/quiz_facts.json",
+              "data/events.json", "data/site-updates.json", "data/pubcom_examples.json"] \
+            + sorted(glob.glob("data/pubcom_summary/*.json") + glob.glob("data/pubcom_gen/cases/*.json") + glob.glob("*.html")):
+        t = read(f)
+        if "集落" in t:
+            i = t.index("集落")
+            out.append(f"{f}: …{t[max(0, i - 12):i + 14]}…（{t.count('集落')}か所）")
+    return cap(out)
+
+
 def handover():
     """HANDOVER.md と実際のワークフロー・Secrets の食い違い。"""
     out = []
@@ -862,6 +875,7 @@ CHECKS = [
     ("ページ別辞書の重さ", page_dict_size),
     ("古い「時点」表記", old_asof),
     ("「市民」の表記（サイトは「住民」）", shimin),
+    ("「集落」の表記（サイトは「地域」）", shuraku),
     ("HANDOVER.md との食い違い", handover),
     ("検索の入口の語・言い換え語が索引に当たらない", search_words),
     ("日付と曜日の食い違い", weekday_mismatch),
