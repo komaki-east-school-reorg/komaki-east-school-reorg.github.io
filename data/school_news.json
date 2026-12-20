@@ -1,8 +1,66 @@
 {
-  "fetched_at": "2026-12-19T01:33:32Z",
+  "fetched_at": "2026-12-20T01:28:53Z",
   "source": "各校公式ホームページ（小牧市立学校）",
   "max_items": 3,
   "schools": [
+    {
+      "slug": "hikarigaoka-j",
+      "level": "jhs",
+      "names": {
+        "ja": "光ヶ丘中学校",
+        "ja_kids": "ひかりがおか中学校",
+        "en": "Hikarigaoka Junior High",
+        "zh": "光之丘中学"
+      },
+      "url": "https://www.komaki-aic.ed.jp/hikarigaoka-j/",
+      "latest_date": "2026-12-20",
+      "items": [
+        {
+          "title": "本日の門松作りは中止です",
+          "date": "2026-12-20",
+          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_j/weblog/136847092?tm=20261220082522"
+        },
+        {
+          "title": "12/12(土)歳末助け合い募金",
+          "date": "2026-12-14",
+          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_j/weblog/136810132?tm=20261214083028"
+        },
+        {
+          "title": "夢にときめけ！明日にきらめけ！",
+          "date": "2026-12-11",
+          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_j/weblog/136801026?tm=20261211083933"
+        }
+      ]
+    },
+    {
+      "slug": "shinooka-j",
+      "level": "jhs",
+      "names": {
+        "ja": "篠岡中学校",
+        "ja_kids": "しのおか中学校",
+        "en": "Shinooka Junior High",
+        "zh": "篠冈中学"
+      },
+      "url": "https://www.komaki-aic.ed.jp/shinooka-j/",
+      "latest_date": "2026-12-19",
+      "items": [
+        {
+          "title": "【Ｓクルー】餅つき大会＆クリスマス会",
+          "date": "2026-12-19",
+          "url": "https://www.komaki-aic.ed.jp/shinooka_j/weblog/136846833?tm=20261219143310"
+        },
+        {
+          "title": "2年生 進路学習",
+          "date": "2026-12-18",
+          "url": "https://www.komaki-aic.ed.jp/shinooka_j/weblog/136845923?tm=20261218174821"
+        },
+        {
+          "title": "2年生英語 MTA",
+          "date": "2026-12-18",
+          "url": "https://www.komaki-aic.ed.jp/shinooka_j/weblog/136845861?tm=20261218173706"
+        }
+      ]
+    },
     {
       "slug": "momogaoka-e",
       "level": "elem",
@@ -58,35 +116,6 @@
           "title": "12/17 今日の給食",
           "date": "2026-12-18",
           "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136835392?tm=20261217133611"
-        }
-      ]
-    },
-    {
-      "slug": "shinooka-j",
-      "level": "jhs",
-      "names": {
-        "ja": "篠岡中学校",
-        "ja_kids": "しのおか中学校",
-        "en": "Shinooka Junior High",
-        "zh": "篠冈中学"
-      },
-      "url": "https://www.komaki-aic.ed.jp/shinooka-j/",
-      "latest_date": "2026-12-18",
-      "items": [
-        {
-          "title": "2年生 進路学習",
-          "date": "2026-12-18",
-          "url": "https://www.komaki-aic.ed.jp/shinooka_j/weblog/136845923?tm=20261218174821"
-        },
-        {
-          "title": "2年生英語 MTA",
-          "date": "2026-12-18",
-          "url": "https://www.komaki-aic.ed.jp/shinooka_j/weblog/136845861?tm=20261218173706"
-        },
-        {
-          "title": "保健美化委員会 第２回歯磨き週間",
-          "date": "2026-12-18",
-          "url": "https://www.komaki-aic.ed.jp/shinooka_j/weblog/136844667?tm=20261218155453"
         }
       ]
     },
@@ -203,35 +232,6 @@
           "title": "本のリサイクル",
           "date": "2026-12-16",
           "url": "https://www.komaki-aic.ed.jp/shinooka_e2/weblog/136824927?tm=20261216093516"
-        }
-      ]
-    },
-    {
-      "slug": "hikarigaoka-j",
-      "level": "jhs",
-      "names": {
-        "ja": "光ヶ丘中学校",
-        "ja_kids": "ひかりがおか中学校",
-        "en": "Hikarigaoka Junior High",
-        "zh": "光之丘中学"
-      },
-      "url": "https://www.komaki-aic.ed.jp/hikarigaoka-j/",
-      "latest_date": "2026-12-14",
-      "items": [
-        {
-          "title": "12/12(土)歳末助け合い募金",
-          "date": "2026-12-14",
-          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_j/weblog/136810132?tm=20261214083028"
-        },
-        {
-          "title": "夢にときめけ！明日にきらめけ！",
-          "date": "2026-12-11",
-          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_j/weblog/136801026?tm=20261211083933"
-        },
-        {
-          "title": "来年の朝、そこにあるものは？",
-          "date": "2026-12-07",
-          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_j/weblog/136775851?tm=20261207151712"
         }
       ]
     }
