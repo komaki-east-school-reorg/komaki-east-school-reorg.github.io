@@ -468,20 +468,6 @@ DESCRIPTION:These dates were compiled by a resident-run site. Check the d
 URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=en
 END:VEVENT
 BEGIN:VEVENT
-UID:council-19vpscb-2026-12-19@komaki-east-school-reorg.github.io
-DTSTAMP:20261219T000000Z
-DTSTART:20261219T010000Z
-DTEND:20261219T030000Z
-SUMMARY:Shinooka District Community Council: Rice Cake Pounding Event (co
- mmunity council)
-DESCRIPTION:These dates were compiled by a resident-run site. Check the d
- ocuments sent by the city for the official notice.\n12月19日 10時～1
- 2時
-LOCATION:Shinooka Elementary School
-URL:https://www.city.komaki.aichi.jp/admin/soshiki/kenkouikigai/sasaeai/3
- /3_2/chiikikyougikaievent/53003.html
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-25-komaki-saihen@komaki-east-school-reorg.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261225
