@@ -1,8 +1,95 @@
 {
-  "fetched_at": "2026-12-20T01:28:53Z",
+  "fetched_at": "2026-12-21T01:29:14Z",
   "source": "各校公式ホームページ（小牧市立学校）",
   "max_items": 3,
   "schools": [
+    {
+      "slug": "shinooka-e",
+      "level": "elem",
+      "names": {
+        "ja": "篠岡小学校",
+        "ja_kids": "しのおか小学校",
+        "en": "Shinooka Elem. School",
+        "zh": "篠冈小学"
+      },
+      "url": "https://www.komaki-aic.ed.jp/shinooka-e/",
+      "latest_date": "2026-12-21",
+      "items": [
+        {
+          "title": "地域協議会：もちつき大会・クリスマス会",
+          "date": "2026-12-21",
+          "url": "https://www.komaki-aic.ed.jp/shinooka_e2/weblog/136847636?tm=20261221080333"
+        },
+        {
+          "title": "音楽：リコーダー演奏",
+          "date": "2026-12-16",
+          "url": "https://www.komaki-aic.ed.jp/shinooka_e2/weblog/136825023?tm=20261216094911"
+        },
+        {
+          "title": "初めてのカッターナイフ",
+          "date": "2026-12-16",
+          "url": "https://www.komaki-aic.ed.jp/shinooka_e2/weblog/136824991?tm=20261216094353"
+        }
+      ]
+    },
+    {
+      "slug": "ohshiro-e",
+      "level": "elem",
+      "names": {
+        "ja": "大城小学校",
+        "ja_kids": "おおしろ小学校",
+        "en": "Oshiro Elem. School",
+        "zh": "大城小学"
+      },
+      "url": "https://www.komaki-aic.ed.jp/ohshiro-e/",
+      "latest_date": "2026-12-21",
+      "items": [
+        {
+          "title": "門松づくりをしました",
+          "date": "2026-12-21",
+          "url": "https://www.komaki-aic.ed.jp/ohshiro_e/weblog/136847654?tm=20261221081056"
+        },
+        {
+          "title": "1年国語 たぬきの糸車",
+          "date": "2026-12-18",
+          "url": "https://www.komaki-aic.ed.jp/ohshiro_e/weblog/136845010?tm=20261218162318"
+        },
+        {
+          "title": "通学団会を行いました",
+          "date": "2026-12-18",
+          "url": "https://www.komaki-aic.ed.jp/ohshiro_e/weblog/136844863?tm=20261218161131"
+        }
+      ]
+    },
+    {
+      "slug": "momogaoka-e",
+      "level": "elem",
+      "names": {
+        "ja": "桃ヶ丘小学校",
+        "ja_kids": "ももがおか小学校",
+        "en": "Momogaoka Elem. School",
+        "zh": "桃之丘小学"
+      },
+      "url": "https://www.komaki-aic.ed.jp/momogaoka-e/",
+      "latest_date": "2026-12-20",
+      "items": [
+        {
+          "title": "門松づくり",
+          "date": "2026-12-20",
+          "url": "https://www.komaki-aic.ed.jp/momogaoka_e/weblog/136847349?tm=20261220174442"
+        },
+        {
+          "title": "５年生：たてわりなかよし・ありがとう会",
+          "date": "2026-12-19",
+          "url": "https://www.komaki-aic.ed.jp/momogaoka_e/weblog/136837707?tm=20261217165507"
+        },
+        {
+          "title": "トトロの会 読み聞かせ １年生＆４年生",
+          "date": "2026-12-16",
+          "url": "https://www.komaki-aic.ed.jp/momogaoka_e/weblog/136824884?tm=20261216092924"
+        }
+      ]
+    },
     {
       "slug": "hikarigaoka-j",
       "level": "jhs",
@@ -62,35 +149,6 @@
       ]
     },
     {
-      "slug": "momogaoka-e",
-      "level": "elem",
-      "names": {
-        "ja": "桃ヶ丘小学校",
-        "ja_kids": "ももがおか小学校",
-        "en": "Momogaoka Elem. School",
-        "zh": "桃之丘小学"
-      },
-      "url": "https://www.komaki-aic.ed.jp/momogaoka-e/",
-      "latest_date": "2026-12-19",
-      "items": [
-        {
-          "title": "５年生：たてわりなかよし・ありがとう会",
-          "date": "2026-12-19",
-          "url": "https://www.komaki-aic.ed.jp/momogaoka_e/weblog/136837707?tm=20261217165507"
-        },
-        {
-          "title": "トトロの会 読み聞かせ １年生＆４年生",
-          "date": "2026-12-16",
-          "url": "https://www.komaki-aic.ed.jp/momogaoka_e/weblog/136824884?tm=20261216092924"
-        },
-        {
-          "title": "４年生 : 理科「金ぞくのあたたまり方」",
-          "date": "2026-12-15",
-          "url": "https://www.komaki-aic.ed.jp/momogaoka_e/weblog/136816867?tm=20261215074246"
-        }
-      ]
-    },
-    {
       "slug": "sue-e",
       "level": "elem",
       "names": {
@@ -116,35 +174,6 @@
           "title": "12/17 今日の給食",
           "date": "2026-12-18",
           "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136835392?tm=20261217133611"
-        }
-      ]
-    },
-    {
-      "slug": "ohshiro-e",
-      "level": "elem",
-      "names": {
-        "ja": "大城小学校",
-        "ja_kids": "おおしろ小学校",
-        "en": "Oshiro Elem. School",
-        "zh": "大城小学"
-      },
-      "url": "https://www.komaki-aic.ed.jp/ohshiro-e/",
-      "latest_date": "2026-12-18",
-      "items": [
-        {
-          "title": "1年国語 たぬきの糸車",
-          "date": "2026-12-18",
-          "url": "https://www.komaki-aic.ed.jp/ohshiro_e/weblog/136845010?tm=20261218162318"
-        },
-        {
-          "title": "通学団会を行いました",
-          "date": "2026-12-18",
-          "url": "https://www.komaki-aic.ed.jp/ohshiro_e/weblog/136844863?tm=20261218161131"
-        },
-        {
-          "title": "おはなしのさくしゃになろう",
-          "date": "2026-12-18",
-          "url": "https://www.komaki-aic.ed.jp/ohshiro_e/weblog/136844097?tm=20261218151044"
         }
       ]
     },
@@ -203,35 +232,6 @@
           "title": "１年生 職業新聞発表",
           "date": "2026-12-11",
           "url": "https://www.komaki-aic.ed.jp/toryo_j/weblog/136807105?tm=20261211210340"
-        }
-      ]
-    },
-    {
-      "slug": "shinooka-e",
-      "level": "elem",
-      "names": {
-        "ja": "篠岡小学校",
-        "ja_kids": "しのおか小学校",
-        "en": "Shinooka Elem. School",
-        "zh": "篠冈小学"
-      },
-      "url": "https://www.komaki-aic.ed.jp/shinooka-e/",
-      "latest_date": "2026-12-16",
-      "items": [
-        {
-          "title": "音楽：リコーダー演奏",
-          "date": "2026-12-16",
-          "url": "https://www.komaki-aic.ed.jp/shinooka_e2/weblog/136825023?tm=20261216094911"
-        },
-        {
-          "title": "初めてのカッターナイフ",
-          "date": "2026-12-16",
-          "url": "https://www.komaki-aic.ed.jp/shinooka_e2/weblog/136824991?tm=20261216094353"
-        },
-        {
-          "title": "本のリサイクル",
-          "date": "2026-12-16",
-          "url": "https://www.komaki-aic.ed.jp/shinooka_e2/weblog/136824927?tm=20261216093516"
         }
       ]
     }
