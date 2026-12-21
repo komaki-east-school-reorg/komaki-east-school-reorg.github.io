@@ -663,22 +663,6 @@ DESCRIPTION:यी मिति स्वयंसेवी बासि
 URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=ne
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-25-komaki-saihen@komaki-east-school-reorg.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:ओवारी सहरी योजनाको तोका
- दाइ क्षेत्र योजना परिवर्तन
- सम्बन्धी सार्वजनिक सुनुवा
- इको आयोजना (सहरी योजना)
-DESCRIPTION:यी मिति स्वयंसेवी बासि
- न्दाहरूको साइटले जम्मा गरे
- का हुन्। औपचारिक सूचना नगर
- बाट आउने कागजातमै पक्का गर
- ्नुहोस्।
-URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=ne
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-28-komaki-saihen@komaki-east-school-reorg.github.io
 DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20261127

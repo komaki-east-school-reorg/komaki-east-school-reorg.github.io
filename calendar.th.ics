@@ -619,21 +619,6 @@ DESCRIPTION:วันที่เหล่านี้รวบรวม
 URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=th
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-25-komaki-saihen@komaki-east-school-reorg.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:การรับฟังความคิดเห็นส
- าธารณะเรื่องการแก้ไขแผนย
- ่านโทกาได ผังเมืองโอวาริ (
- ผังเมือง)
-DESCRIPTION:วันที่เหล่านี้รวบรวม
- โดยเว็บไซต์ของผู้อยู่อาศ
- ัย ประกาศทางการโปรดดูจาก
- เอกสารที่เมืองส่งมา
-URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=th
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-28-komaki-saihen@komaki-east-school-reorg.github.io
 DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20261127

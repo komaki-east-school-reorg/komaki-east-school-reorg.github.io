@@ -473,17 +473,6 @@ DESCRIPTION:Estas datas foram reunidas por um site de moradores. Confirme
 URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=pt
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-25-komaki-saihen@komaki-east-school-reorg.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:Realização de audiência pública sobre a alteração do plano 
- distrital de Tokadai do plano urbano de Owari (planejamento urbano)
-DESCRIPTION:Estas datas foram reunidas por um site de moradores. Confirme
-  o aviso oficial nos documentos enviados pela prefeitura.
-URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=pt
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-28-komaki-saihen@komaki-east-school-reorg.github.io
 DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20261127
