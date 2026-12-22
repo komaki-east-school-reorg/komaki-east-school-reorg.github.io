@@ -1,8 +1,124 @@
 {
-  "fetched_at": "2026-12-21T01:29:14Z",
+  "fetched_at": "2026-12-22T03:32:35Z",
   "source": "各校公式ホームページ（小牧市立学校）",
   "max_items": 3,
   "schools": [
+    {
+      "slug": "hikarigaoka-e",
+      "level": "elem",
+      "names": {
+        "ja": "光ヶ丘小学校",
+        "ja_kids": "ひかりがおか小学校",
+        "en": "Hikarigaoka Elem. School",
+        "zh": "光之丘小学"
+      },
+      "url": "https://www.komaki-aic.ed.jp/hikarigaoka-e/",
+      "latest_date": "2026-12-22",
+      "items": [
+        {
+          "title": "１年生 国語 てがみでしらせよう",
+          "date": "2026-12-22",
+          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_e/weblog/136851855?tm=20261221151638"
+        },
+        {
+          "title": "６年生 レクリ",
+          "date": "2026-12-22",
+          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_e/weblog/136848772?tm=20261221105702"
+        },
+        {
+          "title": "６年生 外国語",
+          "date": "2026-12-18",
+          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_e/weblog/136845331?tm=20261218164717"
+        }
+      ]
+    },
+    {
+      "slug": "toryo-j",
+      "level": "jhs",
+      "names": {
+        "ja": "桃陵中学校",
+        "ja_kids": "とうりょう中学校",
+        "en": "Toryo Junior High",
+        "zh": "桃陵中学"
+      },
+      "url": "https://www.komaki-aic.ed.jp/toryo-j/",
+      "latest_date": "2026-12-21",
+      "items": [
+        {
+          "title": "門松つくりました",
+          "date": "2026-12-21",
+          "url": "https://www.komaki-aic.ed.jp/toryo_j/weblog/136854057?tm=20261221231128"
+        },
+        {
+          "title": "リサイクル本の配布",
+          "date": "2026-12-17",
+          "url": "https://www.komaki-aic.ed.jp/toryo_j/weblog/136835700?tm=20261217142910"
+        },
+        {
+          "title": "命の授業",
+          "date": "2026-12-15",
+          "url": "https://www.komaki-aic.ed.jp/toryo_j/weblog/136815181?tm=20261214163626"
+        }
+      ]
+    },
+    {
+      "slug": "sue-e",
+      "level": "elem",
+      "names": {
+        "ja": "陶小学校",
+        "ja_kids": "すえ小学校",
+        "en": "Sue Elem. School",
+        "zh": "陶小学"
+      },
+      "url": "https://www.komaki-aic.ed.jp/sue-e/",
+      "latest_date": "2026-12-21",
+      "items": [
+        {
+          "title": "12/21 今日の給食",
+          "date": "2026-12-21",
+          "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136850821?tm=20261221135044"
+        },
+        {
+          "title": "12/21 体育：縄跳び（２年生）",
+          "date": "2026-12-21",
+          "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136849216?tm=20261221114558"
+        },
+        {
+          "title": "12/18 今日の給食",
+          "date": "2026-12-18",
+          "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136842910?tm=20261218135225"
+        }
+      ]
+    },
+    {
+      "slug": "shinooka-j",
+      "level": "jhs",
+      "names": {
+        "ja": "篠岡中学校",
+        "ja_kids": "しのおか中学校",
+        "en": "Shinooka Junior High",
+        "zh": "篠冈中学"
+      },
+      "url": "https://www.komaki-aic.ed.jp/shinooka-j/",
+      "latest_date": "2026-12-21",
+      "items": [
+        {
+          "title": "２年生 ２学期最後の学年集会",
+          "date": "2026-12-21",
+          "url": "https://www.komaki-aic.ed.jp/shinooka_j/weblog/136853848?tm=20261221190645"
+        },
+        {
+          "title": "１年生 ２学期最後の学年集会",
+          "date": "2026-12-21",
+          "url": "https://www.komaki-aic.ed.jp/shinooka_j/weblog/136852877?tm=20261221165420"
+        },
+        {
+          "title": "【Ｓクルー】餅つき大会＆クリスマス会",
+          "date": "2026-12-19",
+          "url": "https://www.komaki-aic.ed.jp/shinooka_j/weblog/136846833?tm=20261219143310"
+        }
+      ]
+    },
     {
       "slug": "shinooka-e",
       "level": "elem",
@@ -71,22 +187,22 @@
         "zh": "桃之丘小学"
       },
       "url": "https://www.komaki-aic.ed.jp/momogaoka-e/",
-      "latest_date": "2026-12-20",
+      "latest_date": "2026-12-21",
       "items": [
+        {
+          "title": "２年生：図書館見学",
+          "date": "2026-12-21",
+          "url": "https://www.komaki-aic.ed.jp/momogaoka_e/weblog/136851868?tm=20261221151546"
+        },
+        {
+          "title": "２学期はあと３日…。",
+          "date": "2026-12-21",
+          "url": "https://www.komaki-aic.ed.jp/momogaoka_e/weblog/136851717?tm=20261221150026"
+        },
         {
           "title": "門松づくり",
           "date": "2026-12-20",
           "url": "https://www.komaki-aic.ed.jp/momogaoka_e/weblog/136847349?tm=20261220174442"
-        },
-        {
-          "title": "５年生：たてわりなかよし・ありがとう会",
-          "date": "2026-12-19",
-          "url": "https://www.komaki-aic.ed.jp/momogaoka_e/weblog/136837707?tm=20261217165507"
-        },
-        {
-          "title": "トトロの会 読み聞かせ １年生＆４年生",
-          "date": "2026-12-16",
-          "url": "https://www.komaki-aic.ed.jp/momogaoka_e/weblog/136824884?tm=20261216092924"
         }
       ]
     },
@@ -116,122 +232,6 @@
           "title": "夢にときめけ！明日にきらめけ！",
           "date": "2026-12-11",
           "url": "https://www.komaki-aic.ed.jp/hikarigaoka_j/weblog/136801026?tm=20261211083933"
-        }
-      ]
-    },
-    {
-      "slug": "shinooka-j",
-      "level": "jhs",
-      "names": {
-        "ja": "篠岡中学校",
-        "ja_kids": "しのおか中学校",
-        "en": "Shinooka Junior High",
-        "zh": "篠冈中学"
-      },
-      "url": "https://www.komaki-aic.ed.jp/shinooka-j/",
-      "latest_date": "2026-12-19",
-      "items": [
-        {
-          "title": "【Ｓクルー】餅つき大会＆クリスマス会",
-          "date": "2026-12-19",
-          "url": "https://www.komaki-aic.ed.jp/shinooka_j/weblog/136846833?tm=20261219143310"
-        },
-        {
-          "title": "2年生 進路学習",
-          "date": "2026-12-18",
-          "url": "https://www.komaki-aic.ed.jp/shinooka_j/weblog/136845923?tm=20261218174821"
-        },
-        {
-          "title": "2年生英語 MTA",
-          "date": "2026-12-18",
-          "url": "https://www.komaki-aic.ed.jp/shinooka_j/weblog/136845861?tm=20261218173706"
-        }
-      ]
-    },
-    {
-      "slug": "sue-e",
-      "level": "elem",
-      "names": {
-        "ja": "陶小学校",
-        "ja_kids": "すえ小学校",
-        "en": "Sue Elem. School",
-        "zh": "陶小学"
-      },
-      "url": "https://www.komaki-aic.ed.jp/sue-e/",
-      "latest_date": "2026-12-18",
-      "items": [
-        {
-          "title": "12/18 今日の給食",
-          "date": "2026-12-18",
-          "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136842910?tm=20261218135225"
-        },
-        {
-          "title": "12/18 生活科：リース作り（１年生）",
-          "date": "2026-12-18",
-          "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136844602?tm=20261218155424"
-        },
-        {
-          "title": "12/17 今日の給食",
-          "date": "2026-12-18",
-          "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136835392?tm=20261217133611"
-        }
-      ]
-    },
-    {
-      "slug": "hikarigaoka-e",
-      "level": "elem",
-      "names": {
-        "ja": "光ヶ丘小学校",
-        "ja_kids": "ひかりがおか小学校",
-        "en": "Hikarigaoka Elem. School",
-        "zh": "光之丘小学"
-      },
-      "url": "https://www.komaki-aic.ed.jp/hikarigaoka-e/",
-      "latest_date": "2026-12-18",
-      "items": [
-        {
-          "title": "６年生 外国語",
-          "date": "2026-12-18",
-          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_e/weblog/136845331?tm=20261218164717"
-        },
-        {
-          "title": "令和8年度 朝会（表彰）を行いました",
-          "date": "2026-12-18",
-          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_e/weblog/136840300?tm=20261218101900"
-        },
-        {
-          "title": "やまももくらぶ「西俣先生のサイエンスショー & ふーふースノードーム作り」",
-          "date": "2026-12-18",
-          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_e/weblog/136840211?tm=20261218100843"
-        }
-      ]
-    },
-    {
-      "slug": "toryo-j",
-      "level": "jhs",
-      "names": {
-        "ja": "桃陵中学校",
-        "ja_kids": "とうりょう中学校",
-        "en": "Toryo Junior High",
-        "zh": "桃陵中学"
-      },
-      "url": "https://www.komaki-aic.ed.jp/toryo-j/",
-      "latest_date": "2026-12-17",
-      "items": [
-        {
-          "title": "リサイクル本の配布",
-          "date": "2026-12-17",
-          "url": "https://www.komaki-aic.ed.jp/toryo_j/weblog/136835700?tm=20261217142910"
-        },
-        {
-          "title": "命の授業",
-          "date": "2026-12-15",
-          "url": "https://www.komaki-aic.ed.jp/toryo_j/weblog/136815181?tm=20261214163626"
-        },
-        {
-          "title": "１年生 職業新聞発表",
-          "date": "2026-12-11",
-          "url": "https://www.komaki-aic.ed.jp/toryo_j/weblog/136807105?tm=20261211210340"
         }
       ]
     }
