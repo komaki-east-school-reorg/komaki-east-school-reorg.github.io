@@ -4,6 +4,15 @@
   "window_days": 60,
   "items": [
     {
+      "kind": "event",
+      "title": "東部地域トライアル活動実施報告会",
+      "date": "2027-01-24",
+      "date_note": "令和9年1月24日 午後1時から午後4時30分",
+      "place": "東部市民センター  講堂",
+      "from": "東部地域トライアル活動",
+      "url": "https://www.city.komaki.aichi.jp/admin/soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/purattofo-mu/trial/reiwa8nenndo/53097.html"
+    },
+    {
       "kind": "report",
       "title": "大にこにこ祭り 初開催！！！",
       "date": "2026-12-05",
