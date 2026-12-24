@@ -1,8 +1,66 @@
 {
-  "fetched_at": "2026-12-23T02:39:59Z",
+  "fetched_at": "2026-12-24T02:52:57Z",
   "source": "各校公式ホームページ（小牧市立学校）",
   "max_items": 3,
   "schools": [
+    {
+      "slug": "sue-e",
+      "level": "elem",
+      "names": {
+        "ja": "陶小学校",
+        "ja_kids": "すえ小学校",
+        "en": "Sue Elem. School",
+        "zh": "陶小学"
+      },
+      "url": "https://www.komaki-aic.ed.jp/sue-e/",
+      "latest_date": "2026-12-24",
+      "items": [
+        {
+          "title": "12/23 二学期終業式",
+          "date": "2026-12-24",
+          "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136871574?tm=20261224110715"
+        },
+        {
+          "title": "12/22 今日の給食",
+          "date": "2026-12-22",
+          "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136857251?tm=20261222130002"
+        },
+        {
+          "title": "12/22 図工：切って楽しい きっと使える（４年生）",
+          "date": "2026-12-22",
+          "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136859709?tm=20261222155805"
+        }
+      ]
+    },
+    {
+      "slug": "ohshiro-e",
+      "level": "elem",
+      "names": {
+        "ja": "大城小学校",
+        "ja_kids": "おおしろ小学校",
+        "en": "Oshiro Elem. School",
+        "zh": "大城小学"
+      },
+      "url": "https://www.komaki-aic.ed.jp/ohshiro-e/",
+      "latest_date": "2026-12-24",
+      "items": [
+        {
+          "title": "【３年生】ぶじにとどきますように！",
+          "date": "2026-12-24",
+          "url": "https://www.komaki-aic.ed.jp/ohshiro_e/weblog/136870723?tm=20261224093422"
+        },
+        {
+          "title": "2学期終業式",
+          "date": "2026-12-24",
+          "url": "https://www.komaki-aic.ed.jp/ohshiro_e/weblog/136870781?tm=20261224094438"
+        },
+        {
+          "title": "【３年生】おおしろまつり",
+          "date": "2026-12-24",
+          "url": "https://www.komaki-aic.ed.jp/ohshiro_e/weblog/136870657?tm=20261224092631"
+        }
+      ]
+    },
     {
       "slug": "toryo-j",
       "level": "jhs",
@@ -45,6 +103,11 @@
       "latest_date": "2026-12-23",
       "items": [
         {
+          "title": "１年生 さあ冬休み",
+          "date": "2026-12-23",
+          "url": "https://www.komaki-aic.ed.jp/shinooka_j/weblog/136864367?tm=20261223115322"
+        },
+        {
           "title": "１年生 通知表返却",
           "date": "2026-12-23",
           "url": "https://www.komaki-aic.ed.jp/shinooka_j/weblog/136863624?tm=20261223110546"
@@ -53,11 +116,64 @@
           "title": "２年生 終業式・学活",
           "date": "2026-12-23",
           "url": "https://www.komaki-aic.ed.jp/shinooka_j/weblog/136863492?tm=20261223105657"
+        }
+      ]
+    },
+    {
+      "slug": "shinooka-e",
+      "level": "elem",
+      "names": {
+        "ja": "篠岡小学校",
+        "ja_kids": "しのおか小学校",
+        "en": "Shinooka Elem. School",
+        "zh": "篠冈小学"
+      },
+      "url": "https://www.komaki-aic.ed.jp/shinooka-e/",
+      "latest_date": "2026-12-23",
+      "items": [
+        {
+          "title": "2学期終業式",
+          "date": "2026-12-23",
+          "url": "https://www.komaki-aic.ed.jp/shinooka_e2/weblog/136866656?tm=20261223141049"
         },
         {
-          "title": "シノッチュウ感謝プロジェクト③ 大掃除",
+          "title": "地域協議会：もちつき大会・クリスマス会",
+          "date": "2026-12-21",
+          "url": "https://www.komaki-aic.ed.jp/shinooka_e2/weblog/136847636?tm=20261221080333"
+        },
+        {
+          "title": "音楽：リコーダー演奏",
+          "date": "2026-12-16",
+          "url": "https://www.komaki-aic.ed.jp/shinooka_e2/weblog/136825023?tm=20261216094911"
+        }
+      ]
+    },
+    {
+      "slug": "momogaoka-e",
+      "level": "elem",
+      "names": {
+        "ja": "桃ヶ丘小学校",
+        "ja_kids": "ももがおか小学校",
+        "en": "Momogaoka Elem. School",
+        "zh": "桃之丘小学"
+      },
+      "url": "https://www.komaki-aic.ed.jp/momogaoka-e/",
+      "latest_date": "2026-12-23",
+      "items": [
+        {
+          "title": "終業式",
+          "date": "2026-12-23",
+          "url": "https://www.komaki-aic.ed.jp/momogaoka_e/weblog/136865686?tm=20261223131221"
+        },
+        {
+          "title": "明日は終業式‼",
           "date": "2026-12-22",
-          "url": "https://www.komaki-aic.ed.jp/shinooka_j/weblog/136860973?tm=20261222175204"
+          "url": "https://www.komaki-aic.ed.jp/momogaoka_e/weblog/136858417?tm=20261222141507"
+        },
+        {
+          "title": "２年生：図書館見学",
+          "date": "2026-12-21",
+          "url": "https://www.komaki-aic.ed.jp/momogaoka_e/weblog/136851868?tm=20261221151546"
         }
       ]
     },
@@ -87,122 +203,6 @@
           "title": "1年生 図工「すきまちゃんの すきな すきま」",
           "date": "2026-12-22",
           "url": "https://www.komaki-aic.ed.jp/hikarigaoka_e/weblog/136817615?tm=20261222134924"
-        }
-      ]
-    },
-    {
-      "slug": "sue-e",
-      "level": "elem",
-      "names": {
-        "ja": "陶小学校",
-        "ja_kids": "すえ小学校",
-        "en": "Sue Elem. School",
-        "zh": "陶小学"
-      },
-      "url": "https://www.komaki-aic.ed.jp/sue-e/",
-      "latest_date": "2026-12-22",
-      "items": [
-        {
-          "title": "12/22 今日の給食",
-          "date": "2026-12-22",
-          "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136857251?tm=20261222130002"
-        },
-        {
-          "title": "12/22 図工：切って楽しい きっと使える（４年生）",
-          "date": "2026-12-22",
-          "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136859709?tm=20261222155805"
-        },
-        {
-          "title": "12/21 今日の給食",
-          "date": "2026-12-21",
-          "url": "https://www.komaki-aic.ed.jp/sue_e/weblog/136850821?tm=20261221135044"
-        }
-      ]
-    },
-    {
-      "slug": "ohshiro-e",
-      "level": "elem",
-      "names": {
-        "ja": "大城小学校",
-        "ja_kids": "おおしろ小学校",
-        "en": "Oshiro Elem. School",
-        "zh": "大城小学"
-      },
-      "url": "https://www.komaki-aic.ed.jp/ohshiro-e/",
-      "latest_date": "2026-12-22",
-      "items": [
-        {
-          "title": "楽しいクラブ活動",
-          "date": "2026-12-22",
-          "url": "https://www.komaki-aic.ed.jp/ohshiro_e/weblog/136859413?tm=20261222153153"
-        },
-        {
-          "title": "2年音楽 鍵盤ハーモニカでおいかけっこ",
-          "date": "2026-12-22",
-          "url": "https://www.komaki-aic.ed.jp/ohshiro_e/weblog/136844471?tm=20261222131755"
-        },
-        {
-          "title": "門松づくりをしました",
-          "date": "2026-12-21",
-          "url": "https://www.komaki-aic.ed.jp/ohshiro_e/weblog/136847654?tm=20261221081056"
-        }
-      ]
-    },
-    {
-      "slug": "momogaoka-e",
-      "level": "elem",
-      "names": {
-        "ja": "桃ヶ丘小学校",
-        "ja_kids": "ももがおか小学校",
-        "en": "Momogaoka Elem. School",
-        "zh": "桃之丘小学"
-      },
-      "url": "https://www.komaki-aic.ed.jp/momogaoka-e/",
-      "latest_date": "2026-12-22",
-      "items": [
-        {
-          "title": "明日は終業式‼",
-          "date": "2026-12-22",
-          "url": "https://www.komaki-aic.ed.jp/momogaoka_e/weblog/136858417?tm=20261222141507"
-        },
-        {
-          "title": "２年生：図書館見学",
-          "date": "2026-12-21",
-          "url": "https://www.komaki-aic.ed.jp/momogaoka_e/weblog/136851868?tm=20261221151546"
-        },
-        {
-          "title": "２学期はあと３日…。",
-          "date": "2026-12-21",
-          "url": "https://www.komaki-aic.ed.jp/momogaoka_e/weblog/136851717?tm=20261221150026"
-        }
-      ]
-    },
-    {
-      "slug": "shinooka-e",
-      "level": "elem",
-      "names": {
-        "ja": "篠岡小学校",
-        "ja_kids": "しのおか小学校",
-        "en": "Shinooka Elem. School",
-        "zh": "篠冈小学"
-      },
-      "url": "https://www.komaki-aic.ed.jp/shinooka-e/",
-      "latest_date": "2026-12-21",
-      "items": [
-        {
-          "title": "地域協議会：もちつき大会・クリスマス会",
-          "date": "2026-12-21",
-          "url": "https://www.komaki-aic.ed.jp/shinooka_e2/weblog/136847636?tm=20261221080333"
-        },
-        {
-          "title": "音楽：リコーダー演奏",
-          "date": "2026-12-16",
-          "url": "https://www.komaki-aic.ed.jp/shinooka_e2/weblog/136825023?tm=20261216094911"
-        },
-        {
-          "title": "初めてのカッターナイフ",
-          "date": "2026-12-16",
-          "url": "https://www.komaki-aic.ed.jp/shinooka_e2/weblog/136824991?tm=20261216094353"
         }
       ]
     },
