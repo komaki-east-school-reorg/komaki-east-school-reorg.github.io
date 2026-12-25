@@ -1,8 +1,66 @@
 {
-  "fetched_at": "2026-12-24T02:52:57Z",
+  "fetched_at": "2026-12-25T02:49:13Z",
   "source": "各校公式ホームページ（小牧市立学校）",
   "max_items": 3,
   "schools": [
+    {
+      "slug": "hikarigaoka-j",
+      "level": "jhs",
+      "names": {
+        "ja": "光ヶ丘中学校",
+        "ja_kids": "ひかりがおか中学校",
+        "en": "Hikarigaoka Junior High",
+        "zh": "光之丘中学"
+      },
+      "url": "https://www.komaki-aic.ed.jp/hikarigaoka-j/",
+      "latest_date": "2026-12-25",
+      "items": [
+        {
+          "title": "テニス部（男子・女子）本日の練習は中止",
+          "date": "2026-12-25",
+          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_j/weblog/136876100?tm=20261225073510"
+        },
+        {
+          "title": "本日の門松作りは中止です",
+          "date": "2026-12-20",
+          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_j/weblog/136847092?tm=20261220082522"
+        },
+        {
+          "title": "12/12(土)歳末助け合い募金",
+          "date": "2026-12-14",
+          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_j/weblog/136810132?tm=20261214083028"
+        }
+      ]
+    },
+    {
+      "slug": "toryo-j",
+      "level": "jhs",
+      "names": {
+        "ja": "桃陵中学校",
+        "ja_kids": "とうりょう中学校",
+        "en": "Toryo Junior High",
+        "zh": "桃陵中学"
+      },
+      "url": "https://www.komaki-aic.ed.jp/toryo-j/",
+      "latest_date": "2026-12-24",
+      "items": [
+        {
+          "title": "2学期最後の学年集会",
+          "date": "2026-12-24",
+          "url": "https://www.komaki-aic.ed.jp/toryo_j/weblog/136874002?tm=20261224150040"
+        },
+        {
+          "title": "【サッカー部】 U-13選手権小牧支部予選 優勝",
+          "date": "2026-12-24",
+          "url": "https://www.komaki-aic.ed.jp/toryo_j/weblog/136873446?tm=20261224135924"
+        },
+        {
+          "title": "2学期終業式・表彰",
+          "date": "2026-12-23",
+          "url": "https://www.komaki-aic.ed.jp/toryo_j/weblog/136863052?tm=20261223112834"
+        }
+      ]
+    },
     {
       "slug": "sue-e",
       "level": "elem",
@@ -45,6 +103,11 @@
       "latest_date": "2026-12-24",
       "items": [
         {
+          "title": "【３年生】２学期終業式",
+          "date": "2026-12-24",
+          "url": "https://www.komaki-aic.ed.jp/ohshiro_e/weblog/136870911?tm=20261224095731"
+        },
+        {
           "title": "【３年生】ぶじにとどきますように！",
           "date": "2026-12-24",
           "url": "https://www.komaki-aic.ed.jp/ohshiro_e/weblog/136870723?tm=20261224093422"
@@ -53,40 +116,35 @@
           "title": "2学期終業式",
           "date": "2026-12-24",
           "url": "https://www.komaki-aic.ed.jp/ohshiro_e/weblog/136870781?tm=20261224094438"
-        },
-        {
-          "title": "【３年生】おおしろまつり",
-          "date": "2026-12-24",
-          "url": "https://www.komaki-aic.ed.jp/ohshiro_e/weblog/136870657?tm=20261224092631"
         }
       ]
     },
     {
-      "slug": "toryo-j",
-      "level": "jhs",
+      "slug": "hikarigaoka-e",
+      "level": "elem",
       "names": {
-        "ja": "桃陵中学校",
-        "ja_kids": "とうりょう中学校",
-        "en": "Toryo Junior High",
-        "zh": "桃陵中学"
+        "ja": "光ヶ丘小学校",
+        "ja_kids": "ひかりがおか小学校",
+        "en": "Hikarigaoka Elem. School",
+        "zh": "光之丘小学"
       },
-      "url": "https://www.komaki-aic.ed.jp/toryo-j/",
-      "latest_date": "2026-12-23",
+      "url": "https://www.komaki-aic.ed.jp/hikarigaoka-e/",
+      "latest_date": "2026-12-24",
       "items": [
         {
-          "title": "2学期終業式・表彰",
-          "date": "2026-12-23",
-          "url": "https://www.komaki-aic.ed.jp/toryo_j/weblog/136863052?tm=20261223112834"
+          "title": "６年生 2学期最終日",
+          "date": "2026-12-24",
+          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_e/weblog/136863176?tm=20261223103434"
         },
         {
-          "title": "二学期が終わります",
+          "title": "２学期終業式を行いました",
           "date": "2026-12-23",
-          "url": "https://www.komaki-aic.ed.jp/toryo_j/weblog/136862903?tm=20261223112543"
+          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_e/weblog/136862768?tm=20261223100253"
         },
         {
-          "title": "１年生 学年集会",
-          "date": "2026-12-23",
-          "url": "https://www.komaki-aic.ed.jp/toryo_j/weblog/136860523?tm=20261223081128"
+          "title": "６年生 大掃除",
+          "date": "2026-12-22",
+          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_e/weblog/136859132?tm=20261222151030"
         }
       ]
     },
@@ -174,64 +232,6 @@
           "title": "２年生：図書館見学",
           "date": "2026-12-21",
           "url": "https://www.komaki-aic.ed.jp/momogaoka_e/weblog/136851868?tm=20261221151546"
-        }
-      ]
-    },
-    {
-      "slug": "hikarigaoka-e",
-      "level": "elem",
-      "names": {
-        "ja": "光ヶ丘小学校",
-        "ja_kids": "ひかりがおか小学校",
-        "en": "Hikarigaoka Elem. School",
-        "zh": "光之丘小学"
-      },
-      "url": "https://www.komaki-aic.ed.jp/hikarigaoka-e/",
-      "latest_date": "2026-12-23",
-      "items": [
-        {
-          "title": "２学期終業式を行いました",
-          "date": "2026-12-23",
-          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_e/weblog/136862768?tm=20261223100253"
-        },
-        {
-          "title": "６年生 大掃除",
-          "date": "2026-12-22",
-          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_e/weblog/136859132?tm=20261222151030"
-        },
-        {
-          "title": "1年生 図工「すきまちゃんの すきな すきま」",
-          "date": "2026-12-22",
-          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_e/weblog/136817615?tm=20261222134924"
-        }
-      ]
-    },
-    {
-      "slug": "hikarigaoka-j",
-      "level": "jhs",
-      "names": {
-        "ja": "光ヶ丘中学校",
-        "ja_kids": "ひかりがおか中学校",
-        "en": "Hikarigaoka Junior High",
-        "zh": "光之丘中学"
-      },
-      "url": "https://www.komaki-aic.ed.jp/hikarigaoka-j/",
-      "latest_date": "2026-12-20",
-      "items": [
-        {
-          "title": "本日の門松作りは中止です",
-          "date": "2026-12-20",
-          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_j/weblog/136847092?tm=20261220082522"
-        },
-        {
-          "title": "12/12(土)歳末助け合い募金",
-          "date": "2026-12-14",
-          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_j/weblog/136810132?tm=20261214083028"
-        },
-        {
-          "title": "夢にときめけ！明日にきらめけ！",
-          "date": "2026-12-11",
-          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_j/weblog/136801026?tm=20261211083933"
         }
       ]
     }
