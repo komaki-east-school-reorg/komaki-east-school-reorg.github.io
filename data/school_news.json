@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T02:49:13Z",
+  "fetched_at": "2026-12-26T02:33:28Z",
   "source": "各校公式ホームページ（小牧市立学校）",
   "max_items": 3,
   "schools": [
@@ -13,22 +13,22 @@
         "zh": "光之丘中学"
       },
       "url": "https://www.komaki-aic.ed.jp/hikarigaoka-j/",
-      "latest_date": "2026-12-25",
+      "latest_date": "2026-12-26",
       "items": [
         {
-          "title": "テニス部（男子・女子）本日の練習は中止",
+          "title": "門松制作 ボランティア活動",
+          "date": "2026-12-26",
+          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_j/weblog/136879460?tm=20261226111146"
+        },
+        {
+          "title": "第76回“社会を明るくする運動”作文コンテスト表彰式",
           "date": "2026-12-25",
-          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_j/weblog/136876100?tm=20261225073510"
+          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_j/weblog/136877826?tm=20261225131431"
         },
         {
-          "title": "本日の門松作りは中止です",
-          "date": "2026-12-20",
-          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_j/weblog/136847092?tm=20261220082522"
-        },
-        {
-          "title": "12/12(土)歳末助け合い募金",
-          "date": "2026-12-14",
-          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_j/weblog/136810132?tm=20261214083028"
+          "title": "１年生 校外学習",
+          "date": "2026-12-25",
+          "url": "https://www.komaki-aic.ed.jp/hikarigaoka_j/weblog/136867886?tm=20261223154454"
         }
       ]
     },
