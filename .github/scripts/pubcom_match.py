@@ -7,6 +7,7 @@ pubcom/<ID>.html の「あなたの意見は、どう扱われたか」（js/pub
   ・行ごとの s：回答のまとまりの分け方 k と、見出し＋回答の印 g
   ・行ごとの t：当サイトの言葉の要旨（ja・en。AI が書き、check_pubcom_result.py が確かめる。無い行もある）
       {"ja": {"op": "…", "ans": ["まとまりごと"]}, "en": {…}}。先の番号と同じ回答（参照）は、その番号の文を写す
+      （元のまとまりを1つに決められないときは「No.◯ への回答と同じ。」）
 印の作り方（KEEP・hash24・grams）は js/pubcom-mine.js と同じ。直すときは両方を直し、確かめる。
 
 使い方:
@@ -22,6 +23,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import pubcom_result as pr  # noqa: E402
 
 OUT_DIR = "data/pubcom_match"
+SAME = {"ja": "No.{} への回答と同じ。", "en": "Same as the reply to No. {}."}
 
 
 def plain(s):
@@ -81,6 +83,8 @@ def build(cid, over, texts):
                     at = ref_of(rows, s) if s.get("ref") and not a else None
                     if at and at[0] in texts:
                         a = texts[at[0]][lang]["ans"][at[1]]
+                    if s.get("ref") and not a:      # 元のまとまりを1つに決められない・元の番号の要旨が無い
+                        a = SAME[lang].format(s["ref"])
                     ans.append(a)
                 x["t"][lang] = {"op": t[lang]["op"], "ans": ans}
         out.append(x)

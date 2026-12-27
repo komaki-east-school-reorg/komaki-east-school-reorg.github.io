@@ -17,7 +17,7 @@
 | `.../kyoiku/bunkazai/52305.html` | こまき歴史発見館 (the city's history museum on Lapio 4F, Cultural Properties Division) — `community.html` (#legacy) and `analysis.html` (#rev-legacy) only, linked from the museum's name in the 大山廃寺 / 古窯 cards and proposal 8 (added 2026-10-31 on the user's instruction; `CITY_PAGE_ONLY`) |
 | `.../shisei/jyohokokai/kaigikoukai/4/53024.html` | 令和8年度第3回 東部まちづくり審議会の会議資料のページ — `community.html` `#tobu-kousou` の出典行 **only** (added 2026-11-15 on the user's instruction; `CITY_PAGE_ONLY`). The PDFs attached to it stay forbidden |
 
-**地域のレガシーのカードの出典（2026-11-22 ユーザー指示、community.html だけ）：市の5ページ shiteibunkazai/1/9109.html・midokoro/kankou/2/10630.html・shiteibunkazai/4/9128.html・sisetuunnei/2_1/3492.html・dragons/51869.html と、komakici.jp・dragons.jp・www.kashiwabara.co.jp・www.blue-style.com・komaki2.jp の各1〜2ページ（`LEGACY_SOURCES`）。PDF へは今までどおり直リンクしない。**
+**地域のレガシーのカードの出典（2026-11-22 ユーザー指示、community.html だけ）：市の4ページ shiteibunkazai/1/9109.html・shiteibunkazai/4/9128.html・sisetuunnei/2_1/3492.html・dragons/51869.html と、komakici.jp・dragons.jp・www.kashiwabara.co.jp・www.blue-style.com・komaki2.jp の各1〜2ページ（`LEGACY_SOURCES`）。PDF へは今までどおり直リンクしない。**
 
 ```bash
 grep -rn "city\.komaki\.aichi\.jp" *.html js/*.js \
@@ -26,7 +26,7 @@ grep -rn "city\.komaki\.aichi\.jp" *.html js/*.js \
            -e "toshikeikaku/1/index\.html" -e "jp/shigikai/index\.html" \
            -e "shigikai/houkoku/43556\.html" -e "kyoiku/bunkazai/52305\.html" \
            -e "kaigikoukai/4/53024\.html" \
-           -e "shiteibunkazai/1/9109\.html" -e "midokoro/kankou/2/10630\.html" \
+           -e "shiteibunkazai/1/9109\.html" \
            -e "shiteibunkazai/4/9128\.html" -e "sisetuunnei/2_1/3492\.html" -e "dragons/51869\.html"
 # Any output = violation. Replace with one of the permitted URLs.
 ```

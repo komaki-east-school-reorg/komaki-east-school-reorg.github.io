@@ -3,6 +3,13 @@
   "updates": [
     {
       "date": "2026-12-27",
+      "type": "content",
+      "link": "about.html#nearby",
+      "ja": "春日井市の学校再編の説明を、決まった方針と12月の計画案に合わせて更新",
+      "en": "Kasugai City school mergers updated with the adopted policy and the December draft plan"
+    },
+    {
+      "date": "2026-12-27",
       "type": "feature",
       "ja": "出した意見の扱われ方を、市の結果の資料と照らし合わせる機能を追加",
       "en": "New tool to compare a submitted comment with the city’s published results",

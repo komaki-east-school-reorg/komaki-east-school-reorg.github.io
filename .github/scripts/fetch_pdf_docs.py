@@ -148,6 +148,22 @@ SOURCES = [
         "prefix": "kozoji-",
     },
     {
+        # 決定した基本方針（2026年11月掲載。上の1040361は中間案と市民意見募集）
+        "key": "kasugai-kozoji-hoshin",
+        "pages": ["https://www.city.kasugai.lg.jp/kosodate/kyouiku/school/1009208/1040675.html"],
+        "title_re": re.compile(r"^全編"),
+        "out_dir": "kasugai/pdf",
+        "prefix": "kozoji-hoshin-",
+    },
+    {
+        # 坂下中学校区の意見交換会の会議録（会議録に発言者の氏名があるものは取り込まない。次第・資料だけ）
+        "key": "kasugai-ikenkoukan",
+        "pages": ["https://www.city.kasugai.lg.jp/kosodate/kyouiku/school/1009208/1040236/1040285.html"],
+        "title_re": re.compile(r"^次第及び資料"),
+        "out_dir": "kasugai/pdf",
+        "prefix": "sakashita-koukan-",
+    },
+    {
         "key": "kasugai-tsushin",
         "pages": ["https://www.city.kasugai.lg.jp/kosodate/kyouiku/school/1009208/1040208.html",
                   "https://www.city.kasugai.lg.jp/kosodate/kyouiku/school/1009208/1040209.html"],

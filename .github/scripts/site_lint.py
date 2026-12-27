@@ -496,7 +496,10 @@ def handover():
         mark = title.split()[0]
         if mark and mark not in ho:
             out.append(f"Issue「{title}」の印 {mark} が HANDOVER.md の一覧に無い")
+    ignored = tuple(x.strip() for x in read(".gitignore").splitlines() if x.strip().endswith("/"))
     for name in re.findall(r"`([\w./-]+\.(?:py|yml|json|md))`", ho):
+        if name.startswith(ignored):        # 作業のときだけできるファイル（auto_i18n/ など）
+            continue
         cand = [name, os.path.join(".github/scripts", name), os.path.join(".github/workflows", name),
                 os.path.join("data", name)]
         if not any(os.path.exists(c) for c in cand):

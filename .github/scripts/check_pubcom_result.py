@@ -47,6 +47,8 @@ def copied(s, corpus):
 
 
 ROW_LIMITS = {"op": 130, "ans": 110}
+# 「今後の参考・検討」（later）の回答の要旨に、決まっていないことが分かる言葉があるか（2026-12-27 の試しで1件、決まったように読めた）
+OPEN_JA = re.compile("検討|参考|研究|協議|今後|これから|考え|予定|伝え|共有|調査|調整|目指|めざ|見直|と同じ")
 
 
 def fact_nums(text, extra=()):
@@ -79,6 +81,8 @@ def row_errors(row, t, corpus, rules):
                     errs.append(f"ja: 資料に無い数字 {sorted(nums(s) - ok)}")
                 if copied(s, corpus):
                     errs.append(f"ja: 資料の文と{COPY_RUN}字以上同じ")
+                if i and row["secs"][i - 1]["k"] == "later" and not OPEN_JA.search(s):
+                    errs.append("ja: 検討・参考にするという答えなのに、決まったように読める")
             else:
                 if nums(s) - ok - fact_nums(json.dumps(t["ja"], ensure_ascii=False)):
                     errs.append(f"{lang}: 資料に無い数字")
