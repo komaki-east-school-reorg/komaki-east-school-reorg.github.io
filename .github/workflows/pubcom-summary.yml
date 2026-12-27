@@ -226,6 +226,7 @@ jobs:
 
             - 形と件数は ja と同じ（rel.<観点>.ties の h・v も訳す）。一番外側の ties（参照の番号と id）は変えない。facts に quote は書かない（ja だけ）
             - 数字は ja と同じ値。新しい数字を足さない
+            - 「20〜40歳代」は20〜49歳のこと。「20〜40歳」と訳さず、「20代から40代」にあたる言い方にする（en: in their 20s to 40s、es: de 20 a 40 y tantos años、id: 20-an sampai 40-an）
             - pt はブラジル（ônibus, usuário, porcentagem, fato。中学校は escola secundária、ginásio は体育館だけ）
             - es は中南米（bus, computadora, celular。vosotros を使わない。中学校は secundaria）
             - zh は中国大陸の簡体字（家长、来源、指南、小学、中学、学区。「初中」を学校名に使わない）
