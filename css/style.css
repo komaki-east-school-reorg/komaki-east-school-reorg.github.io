@@ -1307,6 +1307,14 @@ nav a:hover, nav a.active { background: rgba(255,255,255,.22); color: #fff; text
   font-size: .92rem;
 }
 .info-box strong { color: var(--primary); }
+/* 市の「こども版」の計画への案内（about.html#kids-plan、2026-12-27） */
+.kidsver { display: flex; align-items: center; gap: 1.1rem; margin-block: 0 1.6rem; }
+.kidsver-pic { flex: none; width: 6.5rem; height: auto; }
+.kidsver p { margin: 0 0 .35rem; line-height: 1.8; }
+.kidsver p:last-child { margin-bottom: 0; }
+.kidsver-h { font-size: 1rem; font-weight: 800; color: var(--primary); }
+.kidsver a { font-weight: 700; }
+@media (max-width: 520px) { .kidsver { gap: .8rem; padding: 1rem; } .kidsver-pic { width: 4.6rem; } }
 
 /* ===== TIMELINE ===== */
 .timeline { position: relative; padding-inline-start: 2.5rem; }

@@ -16,6 +16,7 @@
 | `.../shigikai/houkoku/43556.html` | 市議会だより (the council newsletter page) — `council.html` only, same line (added 2026-10-26 on the user's instruction; `CITY_PAGE_ONLY`). The newsletter PDFs it lists stay forbidden |
 | `.../kyoiku/bunkazai/52305.html` | こまき歴史発見館 (the city's history museum on Lapio 4F, Cultural Properties Division) — `community.html` (#legacy) and `analysis.html` (#rev-legacy) only, linked from the museum's name in the 大山廃寺 / 古窯 cards and proposal 8 (added 2026-10-31 on the user's instruction; `CITY_PAGE_ONLY`) |
 | `.../shisei/jyohokokai/kaigikoukai/4/53024.html` | 令和8年度第3回 東部まちづくり審議会の会議資料のページ — `community.html` `#tobu-kousou` の出典行 **only** (added 2026-11-15 on the user's instruction; `CITY_PAGE_ONLY`). The PDFs attached to it stay forbidden |
+| `.../soshiki/kyoiku/kyouikusoumu/303/shinooka_gsaihen/51199.html` | 「篠岡地区学校再編計画【こども版】」のページ — `about.html#kids-plan` **only** (added 2026-12-27 with the user's permission; `CITY_PAGE_ONLY`). The two PDFs on it (小学生向け / 中学生向け) are not linked directly |
 
 **地域のレガシーのカードの出典（2026-11-22 ユーザー指示、community.html だけ）：市の4ページ shiteibunkazai/1/9109.html・shiteibunkazai/4/9128.html・sisetuunnei/2_1/3492.html・dragons/51869.html と、komakici.jp・dragons.jp・www.kashiwabara.co.jp・www.blue-style.com・komaki2.jp の各1〜2ページ（`LEGACY_SOURCES`）。PDF へは今までどおり直リンクしない。**
 
@@ -25,7 +26,7 @@ grep -rn "city\.komaki\.aichi\.jp" *.html js/*.js \
            -e "tobumachidukurisingikai/index\.html" -e "purattofo-mu/38222\.html" \
            -e "toshikeikaku/1/index\.html" -e "jp/shigikai/index\.html" \
            -e "shigikai/houkoku/43556\.html" -e "kyoiku/bunkazai/52305\.html" \
-           -e "kaigikoukai/4/53024\.html" \
+           -e "kaigikoukai/4/53024\.html" -e "shinooka_gsaihen/51199\.html" \
            -e "shiteibunkazai/1/9109\.html" \
            -e "shiteibunkazai/4/9128\.html" -e "sisetuunnei/2_1/3492\.html" -e "dragons/51869\.html"
 # Any output = violation. Replace with one of the permitted URLs.
