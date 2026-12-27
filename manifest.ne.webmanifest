@@ -56,6 +56,36 @@
       ]
     }
   ],
+  "screenshots": [
+    {
+      "src": "/img/app/home-en.webp",
+      "sizes": "780x1386",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "कोमाकी नगर पूर्वी भाग (सिनोओका क्षेत्र) विद्यालय पुनर्गठन योजना – स्थानीय सूचना मिडिया (गैरआधिकारिक)"
+    },
+    {
+      "src": "/img/app/map-en.webp",
+      "sizes": "780x1386",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "टोलको नामबाट विद्यालय खोज्नुहोस्"
+    },
+    {
+      "src": "/img/app/quiz-en.webp",
+      "sizes": "780x1386",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "पूर्व खोज प्रश्नोत्तरी"
+    },
+    {
+      "src": "/img/app/wide-en.webp",
+      "sizes": "1280x720",
+      "type": "image/webp",
+      "form_factor": "wide",
+      "label": "टोलको नामबाट विद्यालय खोज्नुहोस्"
+    }
+  ],
   "icons": [
     {
       "src": "/img/icon-192.png",

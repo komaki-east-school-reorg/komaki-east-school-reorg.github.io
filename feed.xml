@@ -11,6 +11,14 @@
   <icon>https://komaki-east-school-reorg.github.io/favicon.svg</icon>
   <rights>このサイトは「これがまちつくサイトの解。」THE UNIT（住民有志）が運営しており、小牧市・教育委員会とは無関係です。</rights>
   <entry>
+    <title>言語の一覧に「やさしい日本語」を追加</title>
+    <link rel="alternate" type="text/html" href="https://komaki-east-school-reorg.github.io/site.html#languages"/>
+    <id>tag:komaki-east-school-reorg.github.io,2026:05438cb43fe4c4d3</id>
+    <updated>2026-12-27T00:00:00+09:00</updated>
+    <category term="サイトの更新履歴"/>
+    <summary>サイトの更新履歴｜言語の一覧に「やさしい日本語」を追加</summary>
+  </entry>
+  <entry>
     <title>東部まちづくりの動きの決まった日程を、予定に自動で掲載</title>
     <link rel="alternate" type="text/html" href="https://komaki-east-school-reorg.github.io/schedule.html"/>
     <id>tag:komaki-east-school-reorg.github.io,2026:373ac9deec1c97da</id>
@@ -49,6 +57,14 @@
     <updated>2026-12-27T00:00:00+09:00</updated>
     <category term="サイトの更新履歴"/>
     <summary>サイトの更新履歴｜パブコメジェネレータ：募集が終わった翌日に、意見の控えをお知らせ</summary>
+  </entry>
+  <entry>
+    <title>トップの予定の下に、カレンダーやフィードで受け取る入口</title>
+    <link rel="alternate" type="text/html" href="https://komaki-east-school-reorg.github.io/schedule.html#cal-sub"/>
+    <id>tag:komaki-east-school-reorg.github.io,2026:082a3d6b68e57eaa</id>
+    <updated>2026-12-27T00:00:00+09:00</updated>
+    <category term="サイトの更新履歴"/>
+    <summary>サイトの更新履歴｜トップの予定の下に、カレンダーやフィードで受け取る入口</summary>
   </entry>
   <entry>
     <title>通学路が分かる時期・給食費など、入学前の疑問4問をQ&amp;Aに追加</title>
@@ -313,21 +329,5 @@
     <updated>2026-12-05T00:00:00+09:00</updated>
     <category term="サイトの更新履歴"/>
     <summary>サイトの更新履歴｜ウルドゥー語・タイ語を追加（一部は英語で表示）</summary>
-  </entry>
-  <entry>
-    <title>「今後のスケジュール」をジャンル別の3つの欄に</title>
-    <link rel="alternate" type="text/html" href="https://komaki-east-school-reorg.github.io/index.html"/>
-    <id>tag:komaki-east-school-reorg.github.io,2026:c99aa03fc9d471ea</id>
-    <updated>2026-12-05T00:00:00+09:00</updated>
-    <category term="サイトの更新履歴"/>
-    <summary>サイトの更新履歴｜「今後のスケジュール」をジャンル別の3つの欄に</summary>
-  </entry>
-  <entry>
-    <title>「いまの状況」を学校再編の話題だけの毎日変わる文に</title>
-    <link rel="alternate" type="text/html" href="https://komaki-east-school-reorg.github.io/index.html"/>
-    <id>tag:komaki-east-school-reorg.github.io,2026:a2dec853bf97c910</id>
-    <updated>2026-12-04T00:00:00+09:00</updated>
-    <category term="サイトの更新履歴"/>
-    <summary>サイトの更新履歴｜「いまの状況」を学校再編の話題だけの毎日変わる文に</summary>
   </entry>
 </feed>

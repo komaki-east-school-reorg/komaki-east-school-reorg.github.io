@@ -117,6 +117,10 @@ jobs:
       - name: Build subscribable calendars
         run: python3 .github/scripts/build_calendar.py
 
+      # フィードの「今週の東部」（週に1件。2026-12-27）。月曜の回で data/weekly.json に書き足す。市サーバへは行かない。
+      - name: Add this week's digest for the feed
+        run: python3 .github/scripts/build_weekly.py
+
       # 「最新の動き」の Atom フィード（feed.xml）。上で作ったデータと更新履歴から決定的に作る。
       # 市サーバへは行かない。これらのデータの【あと】に置くこと（2026-10-11）。
       - name: Build Atom feed
@@ -219,6 +223,22 @@ jobs:
           fi
 
       # 再編対象8校のホームページ新着記事（別ドメイン・各校が更新）
+
+      # 市の情報に変化が無かった日でも、月曜の「今週の東部」（data/weekly.json）は載せる（上のコミットに入らなかったときだけ）
+      - name: Commit this week's digest
+        run: |
+          git reset -q
+          if git diff --quiet -- data/weekly.json; then
+            echo "Nothing to commit"
+          else
+            git config user.name  "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add data/weekly.json feed.xml
+            git commit -m "chore: add this week's digest to the feed [skip ci]"
+            git pull --rebase --autostash
+            git push
+          fi
+
       # 学校再編の一次情報ではないため、変化しても Issue や自動更新ジョブは動かさない。
       # data/school_news.json を差し替えるだけ。失敗してもワークフローは止めない。
       - name: Fetch target-school website updates
@@ -260,7 +280,7 @@ jobs:
         id: report
         if: steps.fetch.outputs.changed == 'true' || steps.newsletters.outputs.changed == 'true'
         run: |
-          git add data/news.json data/official_pages ':!data/official_pages/kasugai' data/community_events.json data/community_history.json data/tobu_actions.json data/toshikeikaku_east.json data/pubcom.json data/nearby_komaki.json data/site-updates.json feed.xml calendar.*.ics
+          git add data/news.json data/official_pages ':!data/official_pages/kasugai' data/community_events.json data/community_history.json data/tobu_actions.json data/toshikeikaku_east.json data/pubcom.json data/nearby_komaki.json data/site-updates.json data/weekly.json feed.xml calendar.*.ics
           if git diff --staged --quiet -- data/official_pages; then
             echo "pages_changed=false" >> "$GITHUB_OUTPUT"
           else

@@ -67,6 +67,7 @@
   var _currentLang = DEFAULT;
   var _kidsMode = false;
   var KIDS_PARAM = 'kids';
+  var EASY = 'ja-easy';   // 言語の一覧の「やさしい日本語」（こどもむけ表示を開く）
   var _origMode = false;   // 日本語の原文を並べて出すか（日本語表示では使わない）
   var _jaDictPromise = null;
 
@@ -376,7 +377,7 @@
       if (dict[key] != null) el.setAttribute('alt', dict[key]);
     });
     document.querySelectorAll('.lang-select').forEach(function (sel) {
-      sel.value = lang;
+      sel.value = lang === DEFAULT && _kidsMode ? EASY : lang;
     });
 
     var langAttr = { ja: 'ja', en: 'en', pt: 'pt-BR', vi: 'vi', tl: 'tl', es: 'es-419', zh: 'zh-Hans', id: 'id', ko: 'ko', ne: 'ne', tr: 'tr', my: 'my', ur: 'ur', th: 'th' };
@@ -793,8 +794,18 @@
       a.addEventListener('click', function () { try { localStorage.setItem('komaki_lang', v); } catch (e) {} });
     });
     document.querySelectorAll('.lang-select').forEach(function (sel) {
+      // 「やさしい日本語」＝こどもむけ表示（2026-12-27、日次アイデア 12/20）。日本語を学んでいる人は「こどもむけ」が
+      // 自分に役立つと気づきにくいので、言語の一覧からも選べるようにする。選択肢は JS が無いと使えないため、ここで足す
+      var easy = document.createElement('option');
+      easy.value = EASY;
+      easy.lang = 'ja';
+      easy.textContent = '🇯🇵 やさしい日本語';
+      sel.insertBefore(easy, sel.options[1] || null);
       sel.addEventListener('change', function () {
+        var kids = sel.value === EASY;
         var v = LANGS.indexOf(sel.value) !== -1 ? sel.value : DEFAULT;
+        if (v === DEFAULT && _currentLang === DEFAULT) { setKidsMode(kids); return; }   // 日本語どうしは読み直さない
+        if (v === DEFAULT) { try { localStorage.setItem('komaki_kids', kids ? '1' : '0'); } catch (e) {} }
         try { localStorage.setItem('komaki_lang', v); } catch (e) {}
         saveReadingPos();
         try {

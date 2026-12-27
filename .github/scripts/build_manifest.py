@@ -10,6 +10,9 @@
   description … meta_desc_index
   shortcuts   … アイコンの長押しで直接開くページ（2026-12-19、日次アイデア 12/03・12/12）。名前は下の SHORTCUTS のキー
 
+  screenshots … Android などの「ホーム画面に追加」の案内に出る、実際の画面の見本（2026-12-27、日次アイデア 12/19）。
+                img/app/。日本語と英語の2組だけで、ほかの言語には英語を出す。画面が大きく変わったら shot_app.py で撮り直す
+
 出力: manifest.<lang>.webmanifest（リポジトリの根）
 実行: python3 .github/scripts/build_manifest.py [--check]
       --check は書き出さずに、コミット済みの内容と一致するかだけを見る（終了コード1で不一致）。
@@ -31,6 +34,14 @@ SHORTCUTS = [   # (辞書のキー, ページ, #節)。クイズは開くとそ�
     ("quiz_h", "quiz.html", ""),
     ("faq_qa_h", "faq.html", ""),
     ("map_tl_h", "map.html", "#town-lookup"),
+]
+
+
+SHOTS = [       # (img/app/ の名前, 大きさ, 向き, 説明のキー)
+    ("home", "780x1386", "narrow", "meta_title_index"),
+    ("map", "780x1386", "narrow", "map_tl_h"),
+    ("quiz", "780x1386", "narrow", "quiz_h"),
+    ("wide", "1280x720", "wide", "map_tl_h"),
 ]
 
 
@@ -61,6 +72,11 @@ def build(lang):
             {"name": heading(d[k]), "url": f"/{page}" + ("" if lang == "ja" else f"?lang={lang}") + anchor,
              "icons": [{"src": "/img/icon-192.png", "sizes": "192x192", "type": "image/png"}]}
             for k, page, anchor in SHORTCUTS
+        ],
+        "screenshots": [
+            {"src": f"/img/app/{n}-{'ja' if lang == 'ja' else 'en'}.webp", "sizes": size, "type": "image/webp",
+             "form_factor": form, "label": heading(d[k])}
+            for n, size, form, k in SHOTS
         ],
         "icons": [
             {"src": "/img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},

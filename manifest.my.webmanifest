@@ -56,6 +56,36 @@
       ]
     }
   ],
+  "screenshots": [
+    {
+      "src": "/img/app/home-en.webp",
+      "sizes": "780x1386",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "Komaki အရှေ့ပိုင်း ကျောင်းပြန်လည်ဖွဲ့စည်းရေး အစီအစဉ် – ဒေသသတင်း မီဒီယာ (တရားဝင်မဟုတ်)"
+    },
+    {
+      "src": "/img/app/map-en.webp",
+      "sizes": "780x1386",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "ရပ်ကွက်အမည်ဖြင့် ကျောင်းရှာရန်"
+    },
+    {
+      "src": "/img/app/quiz-en.webp",
+      "sizes": "780x1386",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "အရှေ့ပိုင်း စူးစမ်းပဟေဠိ"
+    },
+    {
+      "src": "/img/app/wide-en.webp",
+      "sizes": "1280x720",
+      "type": "image/webp",
+      "form_factor": "wide",
+      "label": "ရပ်ကွက်အမည်ဖြင့် ကျောင်းရှာရန်"
+    }
+  ],
   "icons": [
     {
       "src": "/img/icon-192.png",

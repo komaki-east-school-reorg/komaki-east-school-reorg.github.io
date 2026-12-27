@@ -56,6 +56,36 @@
       ]
     }
   ],
+  "screenshots": [
+    {
+      "src": "/img/app/home-en.webp",
+      "sizes": "780x1386",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "Kế hoạch Tái cơ cấu Trường học phía Đông Komaki – Kênh Thông tin Địa phương (Không chính thức)"
+    },
+    {
+      "src": "/img/app/map-en.webp",
+      "sizes": "780x1386",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "Tra cứu trường theo khu phố"
+    },
+    {
+      "src": "/img/app/quiz-en.webp",
+      "sizes": "780x1386",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "Câu đố khám phá miền đông"
+    },
+    {
+      "src": "/img/app/wide-en.webp",
+      "sizes": "1280x720",
+      "type": "image/webp",
+      "form_factor": "wide",
+      "label": "Tra cứu trường theo khu phố"
+    }
+  ],
   "icons": [
     {
       "src": "/img/icon-192.png",

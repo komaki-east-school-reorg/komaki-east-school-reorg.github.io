@@ -56,6 +56,36 @@
       ]
     }
   ],
+  "screenshots": [
+    {
+      "src": "/img/app/home-en.webp",
+      "sizes": "780x1386",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "Komaki East School Reorganization Plan – Community Info Media (Unofficial)"
+    },
+    {
+      "src": "/img/app/map-en.webp",
+      "sizes": "780x1386",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "Find Your School by Town"
+    },
+    {
+      "src": "/img/app/quiz-en.webp",
+      "sizes": "780x1386",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "East Explorer Quiz"
+    },
+    {
+      "src": "/img/app/wide-en.webp",
+      "sizes": "1280x720",
+      "type": "image/webp",
+      "form_factor": "wide",
+      "label": "Find Your School by Town"
+    }
+  ],
   "icons": [
     {
       "src": "/img/icon-192.png",

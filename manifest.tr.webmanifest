@@ -56,6 +56,36 @@
       ]
     }
   ],
+  "screenshots": [
+    {
+      "src": "/img/app/home-en.webp",
+      "sizes": "780x1386",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "Komaki Doğu Okul Yeniden Yapılandırma Planı – Yerel Bilgi Medyası (Resmî Değildir)"
+    },
+    {
+      "src": "/img/app/map-en.webp",
+      "sizes": "780x1386",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "Mahalleye Göre Okulunu Bul"
+    },
+    {
+      "src": "/img/app/quiz-en.webp",
+      "sizes": "780x1386",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "Doğu Keşif Bilmecesi"
+    },
+    {
+      "src": "/img/app/wide-en.webp",
+      "sizes": "1280x720",
+      "type": "image/webp",
+      "form_factor": "wide",
+      "label": "Mahalleye Göre Okulunu Bul"
+    }
+  ],
   "icons": [
     {
       "src": "/img/icon-192.png",

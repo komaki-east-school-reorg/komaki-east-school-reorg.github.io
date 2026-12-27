@@ -31,6 +31,9 @@ Google has restricted `FAQPage` rich results to authoritative government and hea
 - **404.html** — GitHub Pages が存在しない URL にそのまま返す。**`<base href="/">` を外さないこと**（深いパスで css・js・data・リンクが壊れる）。ページ ID はパスから決められないので `<html data-page="404">`（`i18n.js` の `PAGE_ID` がこれを優先）。`noindex`、sitemap 対象外（check 12）、共有欄なし（check 11 の対象外）。キーは `nf_*` と `meta_*_404`。
 - **ページごとの QR** — `build_qr.py` が13ページ×12言語＝156枚（`qr/<ページ>.<言語>.svg`）。共有欄の「▣」（`share_qr*`、`RUNTIME_KEYS`）が `<dialog>` で表示・保存させる。QR に入るのは canonical（表示言語の URL）。**ページを足したら `build_qr.py` の `PAGES` と `js/main.js` の `QR_PAGES` の両方に足す。** JS で QR を作らない方針はそのまま。予定ページ・404 には出さない。
 - **Atom フィード（`feed.xml`）** — `.github/scripts/build_feed.py` が `news.json`・`community_events.json`（東部のみ）・`tobu_actions.json`（催しを除く — 開催日は公表日ではないため）・`site-updates.json`（fix を除く）から作る。**リンクはこのサイトの該当コーナーだけ**で、市の個別ページへは張らない。見出しはカットインと同じ一行（「市が「…」のページを更新」）。出力は入力だけで決まる（`--check` のため）。毎日のワークフローが作り直し、更新履歴を手で足したときは手で回す（check 14）。**配信していることは画面にも出す**（2026-10-13 ユーザー指示）：全ページのフッタの `.footer-feed`（`feed_link`）と、トップ「最新の動き」の見出し下の**一行**の `.feed-box.feed-line`（`feed_link` と `site.html#feed` への `feed_more`）。くわしい説明（届くもの・受け取り方・リンク先・日本語であること）は `site.html#feed`（`feed_h` / `feed_lead` / `feed_li1`〜`4`、2026-10-30 ユーザー指示でトップから移して書き直した）。`feed_li4` に「フィードは日本語」と書いてある — フィードを多言語にしたら、また届くものを変えたら `feed_li1` も直す。
+- **週に1件の「今週の東部」（2026-12-27、日次アイデア 12/26）** — `build_weekly.py` が毎日の取得のあとに走り、その週（月〜日）の分が `data/weekly.json` に無ければ書き足す（予定は `build_calendar.py` の `merged_events()` から日の決まったものと締め切りだけ、新着は前の週の件数だけ。AI は使わない）。**一度書いた週は直さない**。`build_feed.py` はこのファイルを読むだけなので、出力は今までどおり入力だけで決まる。
+- **購読の導線（2026-12-27）** — トップの予定の帯のいちばん下に `.upcoming-sub` の1行（カレンダー購読 `schedule.html#cal-sub`・`feed.xml`・`site.html#app`）。新しい欄にはしない。
+- **見本画像（manifest の `screenshots`、2026-12-27）** — `img/app/`（ja・en の各4枚、実際の画面）。ほかの言語は英語の画面。見た目が大きく変わったら `shot_app.py` で撮り直し、`build_manifest.py` を回す。
 - **パンくずの構造化データ** — SEO の表を参照。
 
 ## 生成AI・JS を実行しないクローラへの対応（2026-11-24 ユーザー指示）

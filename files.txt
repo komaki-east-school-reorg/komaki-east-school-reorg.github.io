@@ -31,10 +31,13 @@ css/style.css       サイト全体のデザイン・レイアウト・カラー
 qr/                 QRコード。<ページ>.<言語>.svg の252枚（18ページ×14言語）。全ページの共有欄「QR」ボタンが使う。.github/scripts/build_qr.py が生成する。手編集不可。
 .github/scripts/build_event_pages.py 予定ごとの固有ページ（events/*.html）を schedule.html から生成し、各予定に id と固有ページへのリンク、sitemap.xml の EVENTS ブロックを書き込む。--check で鮮度検証（auto_gates.py check 13）。
 .github/scripts/build_feed.py       「最新の動き」の Atom フィード（feed.xml）を生成する。--check で鮮度検証（auto_gates.py check 14）。
+.github/scripts/build_weekly.py     フィードの「今週の東部」を週に1件 data/weekly.json に書き足す（月曜。一度書いた週は直さない）。
+.github/scripts/shot_app.py         「ホーム画面に追加」の案内に出る見本画像（img/app/）を実際の画面から撮り直す、手元の道具。
 .github/scripts/build_qa_pages.py Q&A の1問ずつのページ（qa/*.html）を辞書と faq.html・bus.html から生成し、各問いに固有ページへのリンク、sitemap.xml の QA ブロックを書く。--check で鮮度検証（auto_gates.py check 13b）。
 qa/                 Q&A の1問ずつのページ（faq-q<N>.html・bus-faq-q<N>.html）。.github/scripts/build_qa_pages.py が生成する。手編集不可。
 events/             予定ごとの固有ページ（<開始日>-<N>.html、schedule.html の手書きの予定1件ずつ）。.github/scripts/build_event_pages.py が生成する。手編集不可。
 feed.xml            「最新の動き」の Atom フィード（市のお知らせ・東部の地域協議会の催し・東部まちづくり・更新履歴）。.github/scripts/build_feed.py が生成する。手編集不可。
+data/weekly.json    フィードの「今週の東部」（build_weekly.py が生成。手編集しない）。
 sw.js               ウェブアプリ化（ホーム画面に追加）の service worker。同じオリジンの GET だけを network-first で扱い、つながらないときだけ前に開いた内容を返す。
 manifest.<言語>.webmanifest  ウェブアプリのマニフェスト（14言語）。.github/scripts/build_manifest.py が辞書から生成する。手編集不可。
 .github/scripts/build_manifest.py   マニフェスト12枚を生成する。--check で鮮度検証（auto_gates.py check 16）。
@@ -108,6 +111,7 @@ img/og-pubcom.png           パブコメジェネレータ専用の共有カー�
 img/og-quiz.png             東部たんけんクイズ専用の共有カード画像（1200×630、2026-12-15）。quiz.html の og:image。
 img/og-map.png              学校の場所専用の共有カード画像（1200×630、2026-12-16）。map.html の og:image。
 img/og-schedule.png         スケジュール専用の共有カード画像（1200×630、2026-12-16）。schedule.html の og:image。
+img/app/            「ホーム画面に追加」の案内に出る画面の見本（manifest の screenshots。ja・en の各4枚）。
 img/icon-192.png / icon-512.png / icon-maskable-512.png / icon-180.png  ウェブアプリのアイコン（favicon.svg の桃の花を描き直したもの。180 は iPhone のホーム画面用）。
 
 ■ ページ別辞書（自動生成）

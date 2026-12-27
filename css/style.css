@@ -1053,11 +1053,17 @@ nav a:hover, nav a.active { background: rgba(255,255,255,.22); color: #fff; text
    予定が1行のときに帯が太らないよう、挿絵の高さは抑える。モバイル・印刷では出さない。 */
 .upcoming-inner { align-items: flex-start; }
 .upcoming-inner > .upcoming-more { align-self: flex-start; margin-top: .1rem; }
+/* 予定を続けて受け取る入口（カレンダー・フィード・アプリ）。帯のいちばん下に1行（2026-12-27） */
+.upcoming-sub { flex: 1 0 100%; display: flex; flex-wrap: wrap; justify-content: flex-end; gap: .15rem 1.3rem; margin: 0; font-size: .8rem; line-height: 1.7; }
+.upcoming-sub a { color: #f0e8c0; text-decoration: underline; text-decoration-color: rgba(240,232,192,.4); text-underline-offset: .2em; }
+.upcoming-sub a:hover, .upcoming-sub a:focus-visible { color: #fff; text-decoration-color: currentColor; }
+@media print { .upcoming-sub { display: none; } }
 .upcoming-head { display: flex; flex-direction: column; align-items: flex-start; gap: .35rem; flex-shrink: 0; }
 .upcoming-head > .upcoming-label { padding-top: .28rem; }
 .upcoming-ill { display: block; width: 6.2rem; height: auto; max-height: 4.6rem; object-fit: contain; object-position: left top; }
 
 @media (max-width: 768px) {
+  .upcoming-sub { flex: none; justify-content: flex-start; }
   .upcoming-ill { display: none; }
   .upcoming-head > .upcoming-label { padding-top: 0; }
   .upcoming-inner { flex-direction: column; align-items: flex-start; gap: .6rem; }

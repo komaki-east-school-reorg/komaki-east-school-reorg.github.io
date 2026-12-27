@@ -8,6 +8,7 @@ RSS リーダーで地域の情報を追う人（他地域の保護者・記者�
   ・東部の地域協議会の催し       data/community_events.json（shinooka: true のもの）
   ・東部まちづくりの動き         data/tobu_actions.json
   ・このサイトの更新履歴         data/site-updates.json（type が fix のものは除く）
+  ・「今週の東部」（週に1件）    data/weekly.json（build_weekly.py が月曜に書き足す）
 
   ・リンクは**このサイトの該当コーナー**だけ。市の個別ページへは張らない（外部リンク規則と同じ。
     読者がサイトの説明を読まずに外へ抜けないようにするため — カットインと同じ考え方）。
@@ -63,6 +64,17 @@ def entry_id(*parts):
     return f"tag:komaki-east-school-reorg.github.io,2026:{h}"
 
 
+def weekly_text(w):
+    """今週の東部：題名（はじめの予定と残りの数）と、本文（予定の一覧と前の週の新着の数）。"""
+    import build_weekly as bw
+    md = lambda s: f"{int(s[5:7])}月{int(s[8:10])}日"
+    ev = [f"{bw.label(e['date'])}{'まで' if e.get('end') else ''}：{e['ja']}" for e in w["events"]]
+    head = f"今週の東部（{md(w['start'])}〜{md(w['end'])}）"
+    title = head + ("：" + w["events"][0]["ja"] + (f" ほか{len(ev) - 1}件" if len(ev) > 1 else "") if ev else "：日の決まった予定はありません")
+    news = "先週の新着：" + "、".join(f"{n['ja']} {n['n']}件" for n in w["news"]) if w["news"] else ""
+    return title, "\n".join(ev + ([news] if news else []))
+
+
 def collect():
     out = []
     for it in load("data/news.json").get("items", []):
@@ -99,6 +111,9 @@ def collect():
             link = it.get("link", "")
             href = link if re.fullmatch(r"[a-z0-9-]+\.html(#[A-Za-z0-9_-]+)?", link or "") else "index.html#site-updates"
             out.append((d, t, "サイトの更新履歴", href, entry_id("site", d, t)))
+    for w in load("data/weekly.json").get("weeks", []):
+        t, body = weekly_text(w)
+        out.append((w["start"], t, "今週の東部", "schedule.html", entry_id("weekly", w["start"]), body))
     # 新しい順。同じ日付の中は種類と題名で決まった順にして、出力を毎回同じにする。
     out.sort(key=lambda e: (e[0], e[2], e[1]), reverse=True)
     seen, uniq = set(), []
@@ -127,7 +142,7 @@ def build():
         f"  <icon>{SITE}favicon.svg</icon>",
         "  <rights>このサイトは「これがまちつくサイトの解。」THE UNIT（住民有志）が運営しており、小牧市・教育委員会とは無関係です。</rights>",
     ]
-    for d, title, cat, href, eid in entries:
+    for d, title, cat, href, eid, *body in entries:
         lines += [
             "  <entry>",
             f"    <title>{escape(title)}</title>",
@@ -135,7 +150,7 @@ def build():
             f"    <id>{eid}</id>",
             f"    <updated>{d}T00:00:00+09:00</updated>",
             f'    <category term="{escape(cat)}"/>',
-            f"    <summary>{escape(cat + '｜' + title)}</summary>",
+            f"    <summary>{escape(body[0] if body else cat + '｜' + title)}</summary>",
             "  </entry>",
         ]
     lines.append("</feed>")

@@ -56,6 +56,36 @@
       ]
     }
   ],
+  "screenshots": [
+    {
+      "src": "/img/app/home-ja.webp",
+      "sizes": "780x1386",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "小牧市東部（篠岡地区）学校再編ナビ｜桃花台エリアの非公式でもわかりやすい地域情報メディア"
+    },
+    {
+      "src": "/img/app/map-ja.webp",
+      "sizes": "780x1386",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "町名から学校を調べる"
+    },
+    {
+      "src": "/img/app/quiz-ja.webp",
+      "sizes": "780x1386",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "東部たんけんクイズ"
+    },
+    {
+      "src": "/img/app/wide-ja.webp",
+      "sizes": "1280x720",
+      "type": "image/webp",
+      "form_factor": "wide",
+      "label": "町名から学校を調べる"
+    }
+  ],
   "icons": [
     {
       "src": "/img/icon-192.png",

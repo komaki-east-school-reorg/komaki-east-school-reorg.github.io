@@ -56,6 +56,36 @@
       ]
     }
   ],
+  "screenshots": [
+    {
+      "src": "/img/app/home-en.webp",
+      "sizes": "780x1386",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "کوماکی مشرقی اسکول تنظیمِ نو کا منصوبہ – کمیونٹی معلوماتی میڈیا (غیر سرکاری)"
+    },
+    {
+      "src": "/img/app/map-en.webp",
+      "sizes": "780x1386",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "محلے کے نام سے اپنا اسکول تلاش کریں"
+    },
+    {
+      "src": "/img/app/quiz-en.webp",
+      "sizes": "780x1386",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "مشرقی علاقے کا کھوج کوئز"
+    },
+    {
+      "src": "/img/app/wide-en.webp",
+      "sizes": "1280x720",
+      "type": "image/webp",
+      "form_factor": "wide",
+      "label": "محلے کے نام سے اپنا اسکول تلاش کریں"
+    }
+  ],
   "icons": [
     {
       "src": "/img/icon-192.png",

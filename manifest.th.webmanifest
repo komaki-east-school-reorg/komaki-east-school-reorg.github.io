@@ -56,6 +56,36 @@
       ]
     }
   ],
+  "screenshots": [
+    {
+      "src": "/img/app/home-en.webp",
+      "sizes": "780x1386",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "แผนปรับโครงสร้างโรงเรียนโคมากิฝั่งตะวันออก – สื่อข้อมูลชุมชน (ไม่เป็นทางการ)"
+    },
+    {
+      "src": "/img/app/map-en.webp",
+      "sizes": "780x1386",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "ค้นหาโรงเรียนจากชื่อย่าน"
+    },
+    {
+      "src": "/img/app/quiz-en.webp",
+      "sizes": "780x1386",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "ควิซสำรวจฝั่งตะวันออก"
+    },
+    {
+      "src": "/img/app/wide-en.webp",
+      "sizes": "1280x720",
+      "type": "image/webp",
+      "form_factor": "wide",
+      "label": "ค้นหาโรงเรียนจากชื่อย่าน"
+    }
+  ],
   "icons": [
     {
       "src": "/img/icon-192.png",
