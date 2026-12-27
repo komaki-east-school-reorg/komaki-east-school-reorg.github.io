@@ -27,6 +27,14 @@
     <summary>サイトの更新履歴｜意見募集の結果が公表されたら、要約ページに結果も掲載</summary>
   </entry>
   <entry>
+    <title>出した意見の扱われ方を、市の結果の資料と照らし合わせる機能を追加</title>
+    <link rel="alternate" type="text/html" href="https://komaki-east-school-reorg.github.io/council.html#pubcom"/>
+    <id>tag:komaki-east-school-reorg.github.io,2026:70effe3c786dceab</id>
+    <updated>2026-12-27T00:00:00+09:00</updated>
+    <category term="サイトの更新履歴"/>
+    <summary>サイトの更新履歴｜出した意見の扱われ方を、市の結果の資料と照らし合わせる機能を追加</summary>
+  </entry>
+  <entry>
     <title>パブコメジェネレータ：募集が終わった翌日に、意見の控えをお知らせ</title>
     <link rel="alternate" type="text/html" href="https://komaki-east-school-reorg.github.io/pubcom.html#generator"/>
     <id>tag:komaki-east-school-reorg.github.io,2026:42223c184db267a9</id>
@@ -321,13 +329,5 @@
     <updated>2026-12-03T00:00:00+09:00</updated>
     <category term="サイトの更新履歴"/>
     <summary>サイトの更新履歴｜議会審議のページにパブリックコメント（意見募集）のコーナーを新設</summary>
-  </entry>
-  <entry>
-    <title>クイズの「かんたん」を地域のレガシーに絞り、記録をどのページでも消去可に</title>
-    <link rel="alternate" type="text/html" href="https://komaki-east-school-reorg.github.io/community.html#east-quiz-h"/>
-    <id>tag:komaki-east-school-reorg.github.io,2026:5fa0280786f1c597</id>
-    <updated>2026-12-03T00:00:00+09:00</updated>
-    <category term="サイトの更新履歴"/>
-    <summary>サイトの更新履歴｜クイズの「かんたん」を地域のレガシーに絞り、記録をどのページでも消去可に</summary>
   </entry>
 </feed>

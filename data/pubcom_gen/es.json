@@ -118,6 +118,7 @@
   "mine_end": "La consulta terminó el {d}.",
   "mine_wait": "Hasta ahora, el municipio ha publicado los resultados unas 5 a 9 semanas después del cierre. Cuando salgan, verá un aviso al abrir este sitio.",
   "mine_res": "El municipio publicó los resultados.",
+  "mine_judge": "Ver cómo se trató",
   "mine_view": "Ver el texto de la opinión",
   "mine_ask": "Este borrador se guardó con la promesa de borrarlo al terminar la consulta, por eso se borrará después del {d}. ¿Quiere conservarlo hasta que salga el resultado?",
   "mine_keep": "Conservar (hasta un año después del cierre)",

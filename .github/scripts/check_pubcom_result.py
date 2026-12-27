@@ -6,6 +6,7 @@
   ・fix（計画が変わったところ）と topics（論点）の番号が表に実在し、quote がその番号の「市の考え方」にある
   ・分け方「計画を直した」（fix）は、市の回答にその言い回しがあるときだけ。逆に、計画を直すという回答を落としていない
   ・ja の文が市の資料・出された意見の文と COPY_RUN 字以上同じ並びでない（原文を載せない決まり）
+  ・照らし合わせのファイル（data/pubcom_match/<ID>.json）の印と分け方が表と同じで、意見ごとの要旨（ja・en）も同じ決まりを守る
   ・14言語の件数がそろい、ja・資料に無い数字・URL・タグ・表記のゆれ・あおる語が無い
 
 使い方:
@@ -19,6 +20,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import pubcom_match as pm  # noqa: E402
 import pubcom_result as pr  # noqa: E402
 import term_rules  # noqa: E402
 from check_pubcom_summary import BAD_TEXT, FOREIGN_FACTOR, HYPE_JA, LANGS, norm, nums  # noqa: E402
@@ -42,6 +44,65 @@ def walk(d):
 def copied(s, corpus):
     z = norm(s)
     return next((z[i:i + COPY_RUN] for i in range(len(z) - COPY_RUN + 1) if z[i:i + COPY_RUN] in corpus), None)
+
+
+ROW_LIMITS = {"op": 130, "ans": 110}
+
+
+def fact_nums(text, extra=()):
+    """資料にある数字（令和→西暦・「07」→「7」などの読みかえも含む）。"""
+    ok = nums(text) | {str(n) for n in extra}
+    ok |= {n.split(".")[0] for n in ok} | {n.lstrip("0") or "0" for n in ok}
+    return ok | {str(int(n) + b) for n in list(ok) for b, m in ((2018, 40), (1988, 31)) if n.isdigit() and 1 <= int(n) <= m}
+
+
+def row_errors(row, t, corpus, rules):
+    """意見1行ぶんの要旨（{"ja": {op, ans[]}, "en": …}）の NG。take はこれが空でない行の要旨を外す。"""
+    errs, ok = [], fact_nums(row["op"] + "\n" + row["ans"], [row["no"]])
+    if not isinstance(t, dict) or set(t) != {"ja", "en"}:
+        return ["ja と en だけ"]
+    for lang, x in t.items():
+        if not isinstance(x, dict) or set(x) != {"op", "ans"} or not isinstance(x["ans"], list) or len(x["ans"]) != len(row["secs"]):
+            return [f"{lang}: op と、まとまりと同じ数の ans"]
+        for i, (kind, s) in enumerate([("op", x["op"])] + [("ans", a) for a in x["ans"]]):
+            if not isinstance(s, str) or (not s.strip() and not (i and row["secs"][i - 1].get("ref"))):
+                errs.append(f"{lang}: {kind} が空")
+                continue
+            if len(s) > ROW_LIMITS[kind] * (1 if lang == "ja" else FOREIGN_FACTOR):
+                errs.append(f"{lang}: 長すぎる（{len(s)}字）")
+            if BAD_TEXT.search(s):
+                errs.append(f"{lang}: URL・タグ・実体参照")
+            if lang == "ja":
+                if HYPE_JA.search(s) or "市民は" in s:
+                    errs.append("ja: あおる語・「市民」")
+                if nums(s) - ok and not row["secs"][i - 1].get("ref"):
+                    errs.append(f"ja: 資料に無い数字 {sorted(nums(s) - ok)}")
+                if copied(s, corpus):
+                    errs.append(f"ja: 資料の文と{COPY_RUN}字以上同じ")
+            else:
+                if nums(s) - ok - fact_nums(json.dumps(t["ja"], ensure_ascii=False)):
+                    errs.append(f"{lang}: 資料に無い数字")
+                errs += [f"{lang}: 表記「{hit}」→ {rule['use']}" for rule, hit in term_rules.violations(lang, s, rules)]
+    return errs
+
+
+def check_match(d, rows, corpus, rules):
+    """data/pubcom_match/<ID>.json：印と分け方は表から作り直したものと同じか、要旨は決まりどおりか。"""
+    p = f"{pm.OUT_DIR}/{d['id']}.json"
+    if not rows:
+        return [f"表が無いのに {p} がある"] if os.path.exists(p) else []
+    try:
+        with open(p, encoding="utf-8") as f:
+            m = json.load(f)
+        texts = {r["no"]: r["t"] for r in m["rows"] if "t" in r}
+    except (OSError, ValueError, KeyError, TypeError) as e:
+        return [f"{p} が読めない: {e}"]
+    errs, by = [], {r["no"]: r for r in pr.analyse([dict(r) for r in rows], d.get("over") or [])}
+    for no, t in texts.items():
+        errs += [f"{p} No.{no}: {e}" for e in (row_errors(by[no], t, corpus, rules) if no in by else ["表に無い番号"])]
+    if not errs and pm.build(d["id"], d.get("over") or [], texts) != m:
+        errs.append(f"{p} の印・分け方が表と違う（作り直す）")
+    return errs
 
 
 def check_file(path, rules):
@@ -135,9 +196,8 @@ def check_file(path, rules):
     if set(langs) != set(LANGS):
         errs.append(f"言語がそろっていない（足りない {sorted(set(LANGS) - set(langs))}・余分 {sorted(set(langs) - set(LANGS))}）")
     ja = langs.get("ja") or {}
-    ok_nums = nums(text) | nums(json.dumps([counts, d.get("kinds")])) | {str(n) for n in ans}
-    ok_nums |= {n.split(".")[0] for n in ok_nums} | {n.lstrip("0") or "0" for n in ok_nums}
-    ok_nums |= {str(int(n) + b) for n in list(ok_nums) for b, m in ((2018, 40), (1988, 31)) if n.isdigit() and 1 <= int(n) <= m}
+    ok_nums = fact_nums(text + "\n" + json.dumps([counts, d.get("kinds")]), ans)
+    errs += check_match(d, rows, corpus, rules)
     for lang, x in langs.items():
         if not isinstance(x, dict) or set(x) - {"lead", "fix", "topics"} or not isinstance(x.get("fix"), list) or not isinstance(x.get("topics"), list):
             errs.append(f"{lang}: lead・fix・topics だけ")

@@ -5,6 +5,8 @@
   1. 作業ツリーの変更が、AI が書いてよい場所（auto_pubcom/result.json）と機械が用意したものだけかを確かめる
   2. auto_pubcom/result.json から決まったキーだけを data/pubcom_result/<ID>.json へ写す。
      **人数・件数・出し方・分け方の数は AI の値を使わず、市のページと表から機械で入れる**
+  3. 意見ごとの要旨（auto_pubcom/rows-*.json）を確かめ、決まりに合う行だけを data/pubcom_match/<ID>.json へ入れる。
+     合わない行は要旨だけを外す（番号と分け方は出る）。DROP（監査AIが誤りとした番号、コンマ区切り）の行も外す
   --zero：意見が0件の案件。AI を使わず、数だけの JSON を作る
 
 環境変数 ID に案件のページID、TODAY に日付。
@@ -17,11 +19,14 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import glob  # noqa: E402
+import check_pubcom_result as cr  # noqa: E402
+import pubcom_match as pm  # noqa: E402
 import pubcom_result as pr  # noqa: E402
+import term_rules  # noqa: E402
 
-OK = re.compile(r"^(auto_pubcom/(case|result)\.json|auto_pubcom/(brief\.md|check\.log)"
+OK = re.compile(r"^(auto_pubcom/(case|result|rows-[0-9]+)\.json|auto_pubcom/(brief\.md|check\.log)"
                 r"|data/official_pages/pubcom_cases/[0-9]+-[A-Za-z0-9_-]+\.(txt|table\.json)"
-                r"|data/pubcom_result/[0-9]+\.json)$")
+                r"|data/pubcom_(result|match)/[0-9]+\.json)$")
 
 
 def stop(msg):
@@ -30,6 +35,35 @@ def stop(msg):
     print("::error::" + msg.splitlines()[0])
     print(msg)
     sys.exit(1)
+
+
+def row_texts(rows, over):
+    """AI が書いた意見ごとの要旨のうち、検査に合うもの。"""
+    drop = {int(x) for x in re.findall(r"\d+", os.environ.get("DROP", ""))}
+    done, out, ng = pr.analyse([dict(r) for r in rows], over), {}, 0
+    by = {r["no"]: r for r in done}
+    corpus = "\n".join(cr.norm(r["op"]) + "\n" + cr.norm(r["ans"]) for r in rows)
+    rules = term_rules.load_rules()
+    for p in sorted(glob.glob("auto_pubcom/rows-*.json")):
+        try:
+            with open(p, encoding="utf-8") as f:
+                xs = json.load(f)["rows"]
+        except Exception as e:
+            print(f"::warning::{p} が読めない: {e}")
+            continue
+        for x in xs if isinstance(xs, list) else []:
+            no = x.get("no") if isinstance(x, dict) else None
+            if no not in by or no in drop:
+                continue
+            t = {k: x.get(k) for k in ("ja", "en")}
+            errs = cr.row_errors(by[no], t, corpus, rules)
+            if errs:
+                ng += 1
+                print(f"No.{no} の要旨を外した: {errs[:3]}")
+            else:
+                out[no] = t
+    print(f"意見ごとの要旨: {len(out)} / {len(rows)} 行（検査で外した {ng} 行）")
+    return out
 
 
 def main():
@@ -61,6 +95,12 @@ def main():
             res["kinds"] = pr.tally(pr.analyse(rows, res["over"])) if rows else None
         except Exception as e:
             stop(f"over の形がちがう: {e}")
+        try:
+            m = pm.build(cid, res["over"], row_texts(rows, res["over"]))
+        except Exception as e:
+            stop(f"照らし合わせのファイルを作れない: {e}")
+        if m:
+            pm.write(cid, m)
         res.update({"fix": d.get("fix"), "topics": d.get("topics"), "lang": d.get("lang")})
     os.makedirs("data/pubcom_result", exist_ok=True)
     with open(f"data/pubcom_result/{cid}.json", "w", encoding="utf-8") as f:

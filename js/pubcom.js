@@ -1042,6 +1042,11 @@
           var p = el('p', 'pcg-mine-res', u('mine_res') + ' '), a = caseLink(it);
           if (a) p.appendChild(a);
           card.appendChild(p);
+          if (judged[c.id] && c.x) {   // 結果の要約がある案件：意見がどう扱われたかを見るページへ
+            var j = el('a', 'btn pcg-mine-judge', u('mine_judge') + ' →');
+            j.href = 'pubcom/' + c.id + '.html#pcm';
+            card.appendChild(j);
+          }
         }
         if (!c.keep) {   // 「終わると消えます」と約束していた下書き。黙って延ばさずに聞く
           card.appendChild(el('p', 'pcg-warn', fill(u('mine_ask'), {d: fmtDate(M.plus(c.ask || M.today(), M.ASK_DAYS), true)})));
@@ -1079,6 +1084,7 @@
       if (jump && location.hash === '#mine') box.scrollIntoView();
     });
   }
+  var judged = {};   // 「あなたの意見は、どう扱われたか」がある案件（data/pubcom_summary_index.json の judge）
   var foundBox = null;
   function drawFound() {   // 前に残した下書きで、まだ開いていないもの
     if (!foundBox) return;
@@ -1365,6 +1371,7 @@
     Promise.all([getJSON('./data/pubcom.json'), getJSON('./data/pubcom_gen/ja.json'), soft('./data/pubcom_summary_index.json')]).then(function (r) {
       JA = r[1];
       ((r[2] && r[2].ids) || []).forEach(function (x) { SUMMARY[x] = true; });
+      ((r[2] && r[2].judge) || []).forEach(function (x) { judged[x] = true; });
       EXMAP = (r[2] && r[2].ex) || {};
       cases = (r[0].gen || r[0].items || []).slice();   // gen＝絞り込みをしないすべての案件（2026-12-06）
       return loadLang();

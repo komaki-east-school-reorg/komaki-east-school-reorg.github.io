@@ -75,7 +75,7 @@ ALLOWED_GENERATED = re.compile(r"^(data/i18n/pages/[A-Za-z0-9-]+\.[A-Za-z-]+\.js
 # check_pubcom_summary.py（【事実】の引用が資料の本文に実在するか）で行う。
 PUBCOM_MODE = "--pubcom-summary" in sys.argv
 PUBCOM_ALLOWED = re.compile(r"^(pubcom/\d+\.html|data/pubcom_summary/\d+\.json|data/pubcom_summary_index\.json"
-                            r"|data/pubcom_result/\d+\.json|data/official_pages/pubcom_cases/\d+-[A-Za-z0-9_-]+\.(?:txt|table\.json)|data/site-updates\.json"
+                            r"|data/pubcom_(?:result|match)/\d+\.json|data/official_pages/pubcom_cases/\d+-[A-Za-z0-9_-]+\.(?:txt|table\.json)|data/site-updates\.json"
                             r"|data/i18n/pages/[A-Za-z0-9-]+\.[A-Za-z-]+\.json|sitemap\.xml|feed\.xml"
                             r"|data/search/[A-Za-z-]+\.json|data/crosslinks/[a-z0-9-]+\.json|llms\.txt|llms-full\.txt)$")
 

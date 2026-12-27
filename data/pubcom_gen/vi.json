@@ -118,6 +118,7 @@
   "mine_end": "Đợt lấy ý kiến đã kết thúc vào {d}.",
   "mine_wait": "Cho đến nay, thành phố công bố kết quả khoảng 5 đến 9 tuần sau khi kết thúc. Khi có kết quả, bạn sẽ thấy thông báo khi mở trang này.",
   "mine_res": "Thành phố đã công bố kết quả.",
+  "mine_judge": "Xem ý kiến được xử lý thế nào",
   "mine_view": "Xem nội dung ý kiến",
   "mine_ask": "Bản nháp này được lưu với lời hứa sẽ xóa khi kết thúc đợt lấy ý kiến, nên sẽ bị xóa sau {d}. Bạn có muốn giữ đến khi có kết quả không?",
   "mine_keep": "Giữ lại (tối đa một năm sau khi kết thúc)",

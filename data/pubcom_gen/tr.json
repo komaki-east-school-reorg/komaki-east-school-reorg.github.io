@@ -118,6 +118,7 @@
   "mine_end": "Görüş toplama {d} tarihinde sona erdi.",
   "mine_wait": "Belediye bugüne kadar sonuçları, sürenin bitiminden yaklaşık 5–9 hafta sonra açıkladı. Açıklandığında bu siteyi açınca bir bildirim görürsünüz.",
   "mine_res": "Belediye sonucu açıkladı.",
+  "mine_judge": "Nasıl ele alındığını gör",
   "mine_view": "Görüş metnini gör",
   "mine_ask": "Bu taslak, süre bitince silineceği sözüyle saklandı; bu yüzden {d} tarihinden sonra silinecek. Sonuç çıkana kadar saklamak ister misiniz?",
   "mine_keep": "Sakla (bitişten sonra en çok bir yıl)",

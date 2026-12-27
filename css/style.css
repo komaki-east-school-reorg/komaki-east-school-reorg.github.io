@@ -4150,7 +4150,7 @@ html:lang(ja) .sn-gist { display: none; }
 /* ===== パブコメジェネレータ（pubcom.html・js/pubcom.js。2026-12-05 ユーザー指示）=====
    番号つきの5つの段（案件 → あなたについて → 箇所 → それぞれの意見 → できあがり）。
    左右はすべて論理プロパティで書く（ur の右から左でそのまま鏡になる）。 */
-.pcg { display: grid; gap: 1.2rem; margin-top: 1rem; }
+.pcg { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.2rem; margin-top: 1rem; }
 .pcg-step { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.1rem 1.2rem 1.2rem; box-shadow: var(--shadow); }
 .pcg-step-h { display: flex; align-items: center; gap: .6rem; font-family: var(--heading-font); font-size: 1.08rem; color: var(--primary-dark); margin-bottom: .8rem; }
 .pcg-step-n { flex: none; display: inline-grid; place-items: center; width: 1.8rem; height: 1.8rem; border-radius: 50%; background: var(--primary); color: #fff; font-size: .92rem; }
@@ -4234,7 +4234,7 @@ html:lang(ja) .sn-gist { display: none; }
 .pcg-days { font-weight: 800; margin: 0 0 .3rem; }
 .pcg-draft { border-block-start: 1px dashed var(--border); padding-block-start: .9rem; margin: 1rem 0 .4rem; }
 .pcg-draft > .pcg-note { margin-inline-start: .3rem; }
-.pcg-found { background: var(--accent-light); border: 2px solid var(--accent); border-radius: var(--radius); padding: .9rem 1.1rem; }
+.pcg-found { background: var(--accent-light); border: 2px solid var(--accent); border-radius: var(--radius); padding: .9rem 1.1rem; overflow-wrap: anywhere; }
 .pcg-found p { margin: 0; }
 /* 募集が終わったあとの控え（pubcom.html#mine。2026-12-27） */
 .pcg-mine { margin-block-end: 1.6rem; scroll-margin-top: calc(var(--header-h, 70px) + .6rem); }
@@ -4459,3 +4459,39 @@ html[dir="rtl"] .nz-ladder li:not(:last-child)::after { content: "←"; right: a
 .tool-static-h { margin: .2rem 0 .5rem; font-size: 1.05rem; }
 .tool-static-list { margin: .4rem 0 0; padding-inline-start: 1.2rem; }
 .tool-static-list li { margin-block: .45rem; line-height: 1.7; }
+
+/* ===== あなたの意見は、どう扱われたか（pubcom/<ID>.html の #pcm。js/pubcom-mine.js。2026-12-27） ===== */
+.pcm { border-block-start: 2px solid var(--border); margin-block-start: 1.6rem; clear: both; }
+.pcm [hidden] { display: none; }
+.pcm-label { display: block; font-weight: 700; margin-block-end: .3rem; }
+.pcm textarea { inline-size: 100%; font: inherit; padding: .6rem .8rem; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--white); color: var(--text); resize: vertical; }
+.pcm-in { display: flex; flex-wrap: wrap; gap: .6rem 1.2rem; align-items: center; margin: .6rem 0; }
+.pcm-file { font-size: .92rem; min-inline-size: 0; max-inline-size: 100%; }
+.pcm-file input { max-inline-size: 100%; font: inherit; }
+.pcm-msg:empty { display: none; }
+#pcm-out { scroll-margin-top: calc(var(--header-h, 80px) + 1rem); outline-offset: 4px; }
+.pcm-sum { font-weight: 700; }
+.pcm-tabs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .5rem; margin: .4rem 0 .8rem; }
+.pcm-tab { display: flex; flex-direction: column; align-items: center; justify-content: space-between; gap: .1rem; font: inherit; font-size: .85rem; font-weight: 700; line-height: 1.4; padding: .5rem .3rem; border: 2px solid var(--border); border-radius: var(--radius-sm); background: var(--white); color: var(--text); cursor: pointer; overflow-wrap: anywhere; }
+.pcm-tab b { font-family: var(--heading-font); font-size: 1.4rem; }
+.pcm-tab:disabled { cursor: default; opacity: .6; }
+.pcm-tab[aria-pressed="true"] { border-color: var(--primary); background: var(--primary-light); }
+.pcm-fixn { background: var(--accent-light); border-radius: var(--radius-sm); padding: .5rem .9rem; font-weight: 700; }
+.pcm-card { border: 1px solid var(--border); border-radius: var(--radius-sm); padding: .8rem 1rem; margin-block-end: .8rem; overflow-wrap: anywhere; }
+.pcm .pcm-card p { margin: 0 0 .4rem; }
+.pcm .pcm-st { display: inline-block; font-size: .8rem; font-weight: 700; border: 1px solid var(--border); border-radius: 999px; padding: 0 .7rem; background: var(--white); }
+.pcm .pcm-st.pcm-st--yes { background: var(--primary); border-color: var(--primary); color: var(--white); }
+.pcm .pcm-st.pcm-st--near { background: var(--accent-light); border-color: var(--accent); }
+.pcm-q summary, .pcm-others summary { cursor: pointer; }
+.pcm-q summary { font-weight: 700; }
+.pcm-full { white-space: pre-wrap; background: var(--bg); padding: .6rem .8rem; border-radius: var(--radius-sm); margin-block-start: .4rem; }
+.pcm-no { font-size: .85rem; color: var(--text-muted); margin-block-start: .5rem; }
+.pcm-ans { border-inline-start: 4px solid var(--primary); background: var(--primary-light); padding: .5rem .9rem; border-radius: var(--radius-sm); }
+.pcm-ans-h, .pcm-fix { font-weight: 700; }
+.pcm-a .pcs-res-k { margin-inline-end: .5rem; }
+.pcm-pick { border: 0; margin: 0; padding: 0; min-inline-size: 0; }
+.pcm-cand { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: .6rem; align-items: start; padding: .5rem .6rem; border: 1px solid var(--border); border-radius: var(--radius-sm); margin-block-end: .4rem; cursor: pointer; line-height: 1.7; }
+.pcm-cand input { margin-block-start: .45em; }
+.pcm-bar { margin-block: .8rem; }
+@media print { .pcm { display: none; } }
+@media (forced-colors: active) { .pcm-tab[aria-pressed="true"] { border-color: Highlight; } }

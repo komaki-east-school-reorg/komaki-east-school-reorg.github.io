@@ -118,6 +118,7 @@
   "mine_end": "The comment period ended on {d}.",
   "mine_wait": "So far, the city has published results about 5 to 9 weeks after a comment period ends. Once they are out, you will see a notice when you open this site.",
   "mine_res": "The city has published the results.",
+  "mine_judge": "See how it was handled",
   "mine_view": "View the comment text",
   "mine_ask": "You saved this draft on the understanding that it would be deleted when the period ended, so it will be deleted after {d}. Do you want to keep it until the results are out?",
   "mine_keep": "Keep it (up to one year after the end)",

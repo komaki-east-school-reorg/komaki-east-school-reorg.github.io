@@ -44,6 +44,7 @@ js/i18n.js          言語JSONファイルを非同期取得してページ内�
 js/main.js          ハンバーガーメニュー・カレンダー・日付自動ステータス更新・公式ニュース表示・共有ボタン（SNS＋はてな）・学年ビュー（schedule.html）・回覧板シート印刷などのUIロジックを担うメインスクリプト。
 js/quiz.js          東部たんけんクイズの出題と画面（index・community・quiz の3ページだけで読む）。
 js/pubcom.js        パブコメジェネレータ（pubcom.html だけで読む）。意見文の組み立て・出す前の点検・印刷・控え（募集が終わったあとの #mine とカレンダー）を端末の中で行う。オプションで読者自身の API キーから api.anthropic.com を呼ぶ
+js/pubcom-mine.js   結果のある案件の要約ページの「あなたの意見は、どう扱われたか」（#pcm、2026-12-27）。出した意見の文を1件ずつに分け、市の結果の資料と端末の中で照らし合わせる。送信も保存もしない
 
 ■ データ
 data/news.json              GitHub Actionsが定期取得した市公式サイトの最新お知らせを格納するJSONファイル。
@@ -212,6 +213,8 @@ data/official_pages/pubcom_cases/  意見募集の案件の添付PDF（計画案
 .github/scripts/check_pubcom_summary.py 要約の JSON を決定的に検査（形・引用の実在・数字・表記・あおり語）。auto_gates.py check 32
 .github/scripts/pubcom_summary_take.py pubcom-summary.yml の AI の工程のあとに、作業範囲を確かめて要約を data/pubcom_summary/<ID>.json に写す（検査に落ちたときの手直しAIのあとにも使う）
 data/pubcom_result/<ID>.json   意見募集の結果の要約（2026-12-27。pubcom-result.yml の AI が書き、検査と監査AIを通ったもの）。人数・件数・分け方の数は機械が入れる。意見0件の案件は数だけ
+data/pubcom_match/<ID>.json    照らし合わせ用のファイル（自動生成・手編集不可、2026-12-27）。意見の原文は入れず、文の並びの印（ハッシュ）と、回答の分け方、当サイトの言葉の要旨（ja・en）だけ
+.github/scripts/pubcom_match.py   上のファイルを作る。印の作り方は js/pubcom-mine.js と同じ
 .github/workflows/pubcom-result.yml 市が結果を公表した案件を1件選び、表の取り出し→AI の起案→訳→機械検査→監査AI→自動マージで pubcom/<ID>.html#result を作る。trial=true で公開せずに試せる。失敗は Issue 📝
 .github/scripts/pubcom_result.py  結果の PDF から意見と「市の考え方」の表を取り出し、市の言い回しで分ける（計画を直した／すでにある／今後の参考／説明／対象の外）。案件ページの人数・件数も読む。AI は使わない
 .github/scripts/pubcom_result_take.py AI の工程のあとに、作業範囲を確かめて data/pubcom_result/<ID>.json に写す（数は機械で入れる）

@@ -130,6 +130,7 @@ The bottom of **`community.html`** lists the city's community-council event anno
 - **分け方**（`pubcom_result.py` の `KINDS`）：fix 計画を直した／in すでに計画にある／later 今後の参考・検討／explain 考えや理由を説明／out 対象の外。市の回答を「■見出し」ごとに分け、言い回しで決める。「No.7 の回答のとおり」は先の回答までたどる。AI は `over` で直せるが、引用が要り、fix にする・外すことはできない。
 - **数は機械が入れる**：人数・件数・出し方は市のページから、分け方の数は表から（`pubcom_result_take.py`）。意見0件なら AI を使わず数だけ。
 - **検査**：`check_pubcom_result.py`（check 35）→ 生成 → `auto_gates.py --pubcom-summary` → 監査AI → 自動マージ。失敗は Issue「📝 パブコメ結果の要約の自動作成に失敗 <ID>」。
+- **意見ごとの要旨と照らし合わせのファイル**（`data/pubcom_match/<ID>.json`、2026-12-27）：要旨AI（sonnet）が `auto_pubcom/rows-*.json` に番号ごとの短い要旨（ja・en）を書き、`pubcom_result_take.py` が `row_errors` に合う行だけを取り込む。**合わない行・監査AIが `bad_rows` に挙げた行は、要旨だけを外して公開する**（番号と分け方は残る。この工程の失敗では全体を止めない）。300件を超える案件では要旨を作らない。印（3文字ずつのハッシュ）の作り方は `pubcom_match.py` と `js/pubcom-mine.js` で同じ — 直すときは両方。
 - **試し**：`gh workflow run pubcom-result.yml -f id=49830 -f trial=true`。どの案件でも選べて、公開も Issue もしない。できたものは Artifacts の `pubcom-result-<ID>`（`final.json`・`verdict.json`・`brief.md`）。規則やプロンプトを直したら、公表済みの3件（49830 学校再編・46884 小牧駅前・52267 こども計画）で試す。
 
 ## `data/toshikeikaku_east.json`（都市計画の動き・東部地域）

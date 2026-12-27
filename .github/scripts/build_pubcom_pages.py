@@ -148,6 +148,7 @@ def result_section(res, case, k, kh):
                 for kd in KIND_KEYS) + "\n        </ul>")
             out.append(f'        <p class="pcs-where" data-i18n="pcs_res_kinds_note">{k("pcs_res_kinds_note")}</p>')
         out.append(f'        <p class="pcs-auto" data-i18n="pcs_res_note">{k("pcs_res_note")}</p>')
+        out.append(mine_section(str(res["id"]), res, k)[0])
     out.append(f'        <p><a class="card-link" href="{E(case["url"])}" target="_blank" rel="noopener" data-i18n="pcs_res_city">{k("pcs_res_city")}</a></p>')
     body = "\n".join(out)
     return "", f'''  <section class="section section-alt" id="result"{" data-res" if j else ""}>
@@ -161,6 +162,39 @@ def result_section(res, case, k, kh):
   </section>
 
 '''
+
+
+MINE_STRINGS = ("pcm_empty", "pcm_busy", "pcm_fail", "pcm_file_ng", "pcm_sum", "pcm_st_yes", "pcm_st_near",
+                "pcm_st_no", "pcm_chosen", "pcm_fixn", "pcm_near", "pcm_no", "pcm_none", "pcm_again",
+                "pcm_topic", "pcm_topics", "pcm_others", "pcm_fix", "pcm_save", "pcm_ai", "pcm_copied",
+                "pcm_copy_ng", "pcm_more", "pcm_note")
+
+
+def mine_section(cid, res, k):
+    """「あなたの意見は、どう扱われたか」（#pcm、2026-12-27 ユーザー承認）。照らし合わせは js/pubcom-mine.js が端末の中で行う。
+    data/pubcom_match/<ID>.json がある案件だけ。意見ごとの表が無い資料の案件は、できないことを1行で伝える。"""
+    if not (res.get("lang") or {}).get("ja"):
+        return "", ""
+    if not os.path.exists(f"data/pubcom_match/{cid}.json"):
+        return f'''        <h3 class="pcs-res-h" id="pcm" data-i18n="pcm_h">{k("pcm_h")}</h3>
+        <p data-i18n="pcm_notable">{k("pcm_notable")}</p>''', ""
+    s = lambda name, key: f'<span data-m="{name}" data-i18n="{key}">{k(key)}</span>'     # noqa: E731
+    strings = "".join(s(x[4:], x) for x in MINE_STRINGS) + s("no_label", "pcs_res_no") + "".join(s("k_" + x, y) for x, y in KIND_KEYS.items())
+    return f'''        <div class="pcm" id="pcm">
+          <h3 class="pcs-res-h" data-i18n="pcm_h">{k("pcm_h")}</h3>
+          <p data-i18n="pcm_lead">{k("pcm_lead")}</p>
+          <p><button type="button" class="btn" id="pcm-use" data-i18n="pcm_use" hidden>{k("pcm_use")}</button></p>
+          <label class="pcm-label" for="pcm-text" data-i18n="pcm_paste">{k("pcm_paste")}</label>
+          <textarea id="pcm-text" rows="5" dir="auto"></textarea>
+          <div class="pcm-in">
+            <button type="button" class="btn" id="pcm-run" data-i18n="pcm_run">{k("pcm_run")}</button>
+            <label class="pcm-file"><span data-i18n="pcm_file">{k("pcm_file")}</span> <input type="file" id="pcm-file" accept=".txt,.md,.csv,text/plain"></label>
+          </div>
+          <p class="pcs-where" data-i18n="pcm_file_note">{k("pcm_file_note")}</p>
+          <p class="pcm-msg" id="pcm-msg" role="status"></p>
+          <div id="pcm-out" tabindex="-1" hidden></div>
+          <div hidden>{strings}</div>
+        </div>''', '<script src="js/pubcom-mine.js"></script>\n'
 
 
 def examples():
@@ -398,7 +432,7 @@ def page(cid, s, case, ja, frame, lib, res=None):
   </section>
 
 {frame["share"]}</main>
-{frame["footer"]}'''
+{frame["footer"] if not res or not mine_section(cid, res, k)[1] else frame["footer"].replace("</body>", mine_section(cid, res, k)[1] + "</body>")}'''
 
 
 def frame_parts():
@@ -451,7 +485,7 @@ def build():
     index = json.dumps({"description": "パブリックコメント案件の要約ページがある案件のページID（自動生成・手編集不可。"
                                        "build_pubcom_pages.py が data/pubcom_summary/ から作る）。"
                                        "cases は案件の控えで、募集が終わって市の一覧から外れてもページを残すためのもの（2026-12-13）。",
-                        "ids": sorted(pages_ids(pages)), "results": sorted(set(res) & set(pages_ids(pages))), "ex": ex_by_topic(),
+                        "ids": sorted(pages_ids(pages)), "results": sorted(set(res) & set(pages_ids(pages))), "judge": sorted(c for c in set(res) & set(pages_ids(pages)) if os.path.exists(f"data/pubcom_match/{c}.json")), "ex": ex_by_topic(),
                         "cases": {c: kept[c] for c in sorted(kept)}}, ensure_ascii=False, indent=2) + "\n"
     return pages, sm, order, index
 
