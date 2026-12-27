@@ -198,7 +198,8 @@ def pubcom_case_sources():
         except (OSError, ValueError):
             return {}
     extra = os.environ.get("PUBCOM_EXTRA", "")
-    cases = {it.get("id"): it for it in load(PUBCOM_JSON).get("items", [])
+    pc = load(PUBCOM_JSON)      # gen＝パブコメジェネレータで選べる案件（一覧の items に無いものもある。2026-12-27）
+    cases = {it.get("id"): it for it in pc.get("gen", []) + pc.get("items", [])
              if (it.get("end") or "") >= SUMMARY_SINCE or it.get("id") == extra}
     for cid, it in load(PUBCOM_INDEX).get("cases", {}).items():
         if cid not in cases and not os.path.exists(os.path.join(PUBCOM_RESULT, cid + ".json")):

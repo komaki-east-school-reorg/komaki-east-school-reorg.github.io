@@ -19,6 +19,8 @@ GitHub の Issue（通知メールが届きます）と、メールで届きま�
 | 📡 公式ページ更新検知 | 市のページが変わった日 | 自動更新（AI の起案→機械検査→監査→自動マージ）が動きます。合格すれば自動で閉じます。**開いたまま残っていたら**自動更新が失敗しているので、差分を読んで手で直します |
 | 📝 パブコメ要約の自動作成に失敗 | 要約ページを自動で作れなかった日 | 意見募集の案件ごとの要約ページ（`pubcom/<ID>.html`）は、Actions の「Public Comment Summary」が AI の起案→機械検査→監査→自動マージで作ります。失敗の理由（機械検査の NG・監査の差し戻し・PR のリンク）を読み、PR があれば中身を確かめてマージするか閉じます。直せないときは Issue を閉じてから Actions で `id` を入れて実行し直します。**開いている間、その案件は自動では選ばれません** |
 | 📝 パブコメ結果の要約の自動作成に失敗 | 市が意見募集の結果を公表したあと、結果の要約を自動で作れなかった日 | 要約ページの「意見募集の結果」（`pubcom/<ID>.html#result`）は、Actions の「Public Comment Result」が作ります。Issue の理由と Artifacts（`pubcom-result-<ID>`）を見て直し、Issue を閉じてから id を入れて実行し直します。`trial` に印を付けると、公開せずに試せます。結果の PDF がまだ載っていないだけなら、載ってから実行し直します |
+| 📝 パブコメジェネレータの中身の自動作成に失敗 | 募集中の案件の「箇所の中身」を自動で作れなかった日 | `data/pubcom_gen/cases/<ID>.json` は「Public Comment Summary」の2つ目のジョブが1日1件作ります。Issue の理由と Artifacts（`pubcom-gen-<ID>`）を見て直し、Issue を閉じてから id を入れて実行し直します。`trial` に印を付けると、公開せずに試せます。無くても、その案件は共通の質問だけで使えます |
+| 🔑 AI の処理が止まっています | AI の手順が2回続けて失敗したとき、または3日間一度も成功しないとき（毎日10:20確認） | 多くは `CLAUDE_CODE_OAUTH_TOKEN` の期限切れです。Issue に書いた手順で `claude setup-token` の値を Secrets に入れ直します。直ると、翌日の点検で自動的に閉じます |
 | 📚 パブコメの実例を足したい主題 | 新しい案件の要約で、合う「ほかの市の実例」が一覧に無かったとき | 急ぎません。まずニュータウンの例を探し、無ければ人口10万人以上の都市から選びます（過疎の市町村は使わない）。国・県・その市の公式ページで例を確かめ、`data/pubcom_examples.json` に足して、その案件の `ties` に id を入れます（書き方は `docs/claude/pages-other.md` の「場面のカード」）。 |
 | 🌐 訳の取り込みに失敗 | 日本語・英語で先に公開した文や、更新履歴の新しい行（毎日の取得のあとに自動で訳す）の訳が検査に落ちた日 | サイトは止まっていません（その言語には英語が出ています）。Issue のログの不合格の行を見て、手元で `python3 .github/scripts/i18n_job.py collect --pending-only` → 訳を書く → `python3 .github/scripts/i18n_job.py apply <訳のファイル>` で入れます。直したら閉じます |
 | 🏫 春日井市 学校再編ページ更新検知 | 春日井市のページが変わった日 | `about.html#nearby` の説明と時点表記（`about_nearby_asof`）を13辞書で直します（自動では直りません） |
@@ -38,7 +40,7 @@ GitHub の Issue（通知メールが届きます）と、メールで届きま�
 - **「いまの状況」**（トップの `now_text`）は、状況が動いたら13辞書で書き直します（`CLAUDE.md` の「いまの状況」の節）。
 - **市議会だより**は画像の PDF なので、`council.html` は人が紙面を読んで書き起こします。
 - **Instagram**（地域の取組）は機械で読むことが禁じられているので、人が見て反映します。
-- **パブコメジェネレータの箇所の中身**（`data/pubcom_gen/cases/<ID>.json`）：新しい意見募集が拾われたら、資料を読んで足します（形は `.github/scripts/check_pubcom_gen.py` の冒頭、書き方は `docs/claude/pages-other.md`）。無くても共通の質問だけで動きます。
+- **パブコメジェネレータの箇所の中身**（`data/pubcom_gen/cases/<ID>.json`）：新しい意見募集が拾われたら、Actions の「Public Comment Summary」の `gen_case` が自動で作ります（書き方は `docs/claude/pubcom-gen-brief.md`）。手で直すときも同じ書き方で、`check_pubcom_gen.py` を通します。無くても共通の質問だけで動きます。
 
 ## 4. 直すときの手順
 
@@ -74,7 +76,7 @@ python3 .github/scripts/auto_gates.py            # 全体の検査（「許可�
 
 | 名前 | 何に使うか | 無いとき |
 |---|---|---|
-| `CLAUDE_CODE_OAUTH_TOKEN` | 自動更新・見出しの翻訳・先に公開した文の翻訳・新機能アイデア・パブコメの要約の AI | AI の手順だけ黙って飛ばされます（検知 Issue は立つ）。**切れたら作り直す** |
+| `CLAUDE_CODE_OAUTH_TOKEN` | 自動更新・見出しの翻訳・先に公開した文の翻訳・新機能アイデア・パブコメの要約の AI | AI の手順だけ飛ばされます（検知 Issue は立つ）。毎日の点検が Issue「🔑 AI の処理が止まっています」で知らせます。**切れたら `claude setup-token` で作り直し、Secrets に入れ直す**（直ると、翌日の点検で Issue は閉じます） |
 | `SMTP_HOST` / `SMTP_USER` / `SMTP_PASS`（任意 `SMTP_PORT` / `MAIL_TO` / `MAIL_FROM`） | アイデアと利用状況のメール | Issue で届きます |
 | `GOATCOUNTER_TOKEN` | 利用状況の報告の閲覧数 | 閲覧数を省いて報告します |
 | 変数 `AUTO_MERGE` | `false` で自動マージを止める | 未設定＝マージする |

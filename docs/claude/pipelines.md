@@ -121,6 +121,15 @@ The bottom of **`community.html`** lists the city's community-council event anno
 - **検査**：`check_pubcom_summary.py`（auto_gates check 32 と同じ）→ `build_pubcom_pages.py` ほか生成物 → `auto_gates.py --pubcom-summary`（範囲は要約・資料・生成物・更新履歴だけ、evidence.json の代わりに check 32）→ 監査AI（`auto_pubcom/verdict.json`）→ PR → 承認なら squash で自動マージ（`AUTO_MERGE=false` で保留）。差し戻し・保留・どこかの失敗は Issue 📝 にまとめて知らせる。
 - 更新履歴の1行（`auto_key: "pubcom-summary:<ID>"`、`link: pubcom/<ID>.html`）は `build_pubcom_pages.py` が足す（check 22 は `--pubcom-summary` のときだけ auto_key を認める）。
 
+## パブコメジェネレータの「箇所の中身」の自動作成（`pubcom-summary.yml` の `gen_case`、2026-12-27）
+
+募集中の案件（`data/pubcom.json` の `gen`、締め切りの近い順）のうち `data/pubcom_gen/cases/<ID>.json` がまだ無いものを、要約のジョブのあとに**1日1件**作る。要約の要点とその訳を `ref` で使い回すので、要約が先。要約が失敗した日も動く。
+- **流れ**：起案AI（ja・en、`auto_pubcom/gen.json`）→ `pubcom_gen_take.py src` で訳す分だけ取り出す → 訳AI ×2（残り12言語）→ `take` で1つにまとめる → `check_pubcom_gen.py`（check 33 と同じ）→ 落ちたら手直しAI 1回 → `auto_gates.py --pubcom-gen`（変わってよいのは案件のファイルと資料の本文だけ）→ 監査AI → PR を自動マージ。書き方の決まりは `docs/claude/pubcom-gen-brief.md`（手で書くときも同じ）。
+- **守り**は要約と同じ：AI の工程のたびに `.git/config` を戻し、フックを切り、`.github/` を main から取り直す。`pubcom_gen_take.py scope` が、書いてよい場所の外の変更を止める。
+- **試し**：手で動かすとき `trial` に印を付けて id を入れると、要約のジョブは動かず、今の中身を外して作り直し、公開しないで Artifacts（`pubcom-gen-<ID>`）に残す。
+- 失敗は Issue「📝 パブコメジェネレータの中身の自動作成に失敗 <ID>」。開いている間、その案件は自動では選ばない。中身が無くても `pubcom.html` は共通の質問だけで動く。
+- 資料の取り込み（`fetch_pdf_docs.py` の `pubcom_cases`）は、一覧の `items` に加えて `gen` の案件も対象にした。
+
 ## パブリックコメントの結果の要約（`.github/workflows/pubcom-result.yml`、2026-12-27）
 
 市が意見募集の結果を公表したら、要約ページ `pubcom/<ID>.html` の上のほうに「意見募集の結果」（`#result`）を足す。全自動（ユーザー決定）。流れと守りは `pubcom-summary.yml` と同じで、concurrency も同じ（同時に走らせない）。**片方を直したら、もう片方も見る。**
@@ -162,6 +171,7 @@ The bottom of **`community.html`** lists the city's community-council event anno
 - **外部リンクの死活確認**（`.github/workflows/check-links.yml`、毎週月曜 5:40 JST）。`check_links.py` が `*.html`・`js/*.js`・`data/i18n/*.json` と `data/community_actions.json`（まだ終わっていない項目だけ）の URL を、`fetch_news._curl_get` で1本ずつ3〜5秒あけて取りに行く。**Instagram・Facebook は robots.txt が機械での収集を禁じているので見ない**。共有ボタンの送り先と Google マップ（検索語のリンク）も外す。一時的な不調（メンテナンスの 503 など）で騒がないよう、**2週続けて開けない URL だけ**を Issue（🔗、開いているものがあれば追記）で知らせる。記録は `data/link_check.json`（自動生成）。**自動では直さない** — 移転先は発信元の公表で確かめてから差し替え、市・文科省の URL なら許可URLの表と `PERMITTED_LINKS` も直す。
 - **自動取得の各コーナーの下に「最後に確かめた日時」**（FETCH STATUS in `js/main.js`）。`news.json` などの `fetched_at` は内容に変化の無い日はコミットされないので使えない。代わりに `fetch-news.yml` の最後のステップ（`if: always()`）が `record_fetch_status.py` で `data/fetch_status.json` に取得元（`city` / `schools`）ごとの `checked_at`・`ok`・`last_ok_at` を毎回書いてコミットする。**取れなかった日は「取得できませんでした。この一覧は◯日に確かめた時点の内容です」、36時間以上確かめていなければ「◯日から確かめられていません」と、一覧が古いことを赤字で書く** — 古い一覧を最新に見せないため（オフラインの断り書きと同じ考え方）。対象は市のお知らせ・学校HP・地域協議会のイベント・東部まちづくりの動き・都市計画の動き。新しい自動取得コーナーを足したら `MAP` にも足す。
 - **止まったら運営者に Issue で知らせる**（2026-11-07、日次アイデア 11/2）。`.github/workflows/check-fetch.yml`（毎日 10:20 JST）が `check_fetch_health.py` で `data/fetch_status.json` を読み、`ok:false` か `checked_at` が36時間より古い取得元があれば「⚠️ 自動取得の停止」の Issue を作る（開いていれば追記。自動では閉じない）。毎日の巡回とは別のワークフローなので、巡回そのものが動かなくなっても気づける。外部にはアクセスせず、AI も使わない。取得元を足したら `record_fetch_status.py` の `LABELS` に足せば、ここも自動で見る。
+- **AI の処理が止まったときも知らせる**（2026-12-27）。同じワークフローで `check_ai_auth.py` が、AI を使う7つの処理の「AI の手順」（名前に Claude が入る手順）の成否を GitHub の実行の記録から読み、**新しい順に2回続けて失敗**、または**3日間一度も成功していない**とき、Issue「🔑 AI の処理が止まっています」を1つだけ立てる（直ると自動で閉じる）。AI は呼ばない。**AI の手順を足すときは、名前に Claude を入れる**こと。新しいワークフローなら `WORKFLOWS` にも足す。
 
 ## サイトの点検（`site_lint.py`、週1回。2026-11-11）
 

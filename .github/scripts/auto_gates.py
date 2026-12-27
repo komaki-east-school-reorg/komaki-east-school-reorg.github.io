@@ -74,6 +74,10 @@ ALLOWED_GENERATED = re.compile(r"^(data/i18n/pages/[A-Za-z0-9-]+\.[A-Za-z-]+\.js
 # 辞書・ほかのページ・スクリプトには触れない。出典の確認は evidence.json ではなく
 # check_pubcom_summary.py（【事実】の引用が資料の本文に実在するか）で行う。
 PUBCOM_MODE = "--pubcom-summary" in sys.argv
+# パブコメジェネレータの箇所の中身の作成（同じワークフローの gen_case が --pubcom-gen で呼ぶ。2026-12-27）。
+# 変わってよいのは、案件のファイルと取り込んだ資料の本文だけ。中身と出典は check 33 が確かめる。
+PUBCOM_GEN_MODE = "--pubcom-gen" in sys.argv
+PUBCOM_GEN_ALLOWED = re.compile(r"^(data/pubcom_gen/cases/\d+\.json|data/official_pages/pubcom_cases/\d+-[A-Za-z0-9_-]+\.txt)$")
 PUBCOM_ALLOWED = re.compile(r"^(pubcom/\d+\.html|data/pubcom_summary/\d+\.json|data/pubcom_summary_index\.json"
                             r"|data/pubcom_(?:result|match)/\d+\.json|data/official_pages/pubcom_cases/\d+-[A-Za-z0-9_-]+\.(?:txt|table\.json)|data/site-updates\.json"
                             r"|data/i18n/pages/[A-Za-z0-9-]+\.[A-Za-z-]+\.json|sitemap\.xml|feed\.xml"
@@ -81,6 +85,8 @@ PUBCOM_ALLOWED = re.compile(r"^(pubcom/\d+\.html|data/pubcom_summary/\d+\.json|d
 
 
 def is_allowed_path(p):
+    if PUBCOM_GEN_MODE:
+        return bool(PUBCOM_GEN_ALLOWED.match(p))
     if PUBCOM_MODE:
         return bool(PUBCOM_ALLOWED.match(p))
     return p in ALLOWED or bool(ALLOWED_GENERATED.match(p))
@@ -1539,6 +1545,12 @@ def main():
             fail("要約の作成なのに data/pubcom_summary/<ID>.json・data/pubcom_result/<ID>.json の変更が無い")
         else:
             ok(f"出典は check 32・35 で確認済み（{', '.join(summaries)}）")
+    elif PUBCOM_GEN_MODE:
+        cases = [p for p in changed if re.fullmatch(r"data/pubcom_gen/cases/\d+\.json", p)]
+        if not cases:
+            fail("箇所の中身の作成なのに data/pubcom_gen/cases/<ID>.json の変更が無い")
+        else:
+            ok(f"出典は check 33 で確認済み（{', '.join(cases)}）")
     elif not os.path.exists(EVIDENCE):
         fail(f"{EVIDENCE} がない（変更には出典が必須）")
     else:

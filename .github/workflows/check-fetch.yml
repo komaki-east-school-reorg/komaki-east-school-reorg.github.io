@@ -4,6 +4,7 @@ name: Check Fetch Health
 # 2026-11-07、日次アイデア 11/2。画面の赤字（FETCH STATUS）だけでは運営者が気づけないため。
 # data/fetch_status.json を読むだけで、外部のサーバにはアクセスしない。AI も使わない。
 # 2026-11-08 から、運用カレンダー（data/ops_calendar.json）の期限も同じジョブで確かめ、Issue（⏰ 運用作業の期限）で知らせる。
+# 2026-12-27 から、AI（Claude）の処理が続けて失敗していないかも確かめ、Issue（🔑 AI の処理）で知らせる（多くはトークンの期限切れ）。
 # 毎日の巡回（07:17 JST）が終わったあとの時刻に動く。巡回そのものが止まっていても、こちらは別に動くので気づける。
 
 on:
@@ -14,6 +15,7 @@ on:
 permissions:
   contents: read
   issues: write
+  actions: read     # AI の手順の成否（実行の記録）を読む
 
 concurrency:
   group: check-fetch
@@ -97,4 +99,33 @@ jobs:
             gh issue create --repo "$GITHUB_REPOSITORY" \
               --title "⏰ 運用作業の期限 $(TZ=Asia/Tokyo date +%Y-%m-%d)" \
               --body-file /tmp/ops.md
+          fi
+
+      # AI の処理（2026-12-27）：トークンの期限切れで、訳・要約・アイデアが気づかれずに止まるのを防ぐ。
+      # AI は呼ばない。GitHub の実行の記録を読むだけ。直ったら、開いている Issue を自動で閉じる。
+      - name: Check AI steps
+        id: ai
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set +e
+          python3 .github/scripts/check_ai_auth.py --report /tmp/ai.md
+          code=$?
+          set -e
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+
+      - name: Report AI steps
+        if: ${{ !cancelled() && (steps.ai.outputs.code == '0' || steps.ai.outputs.code == '3') }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CODE: ${{ steps.ai.outputs.code }}
+        run: |
+          open=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "🔑 AI の処理が止まっています in:title" --json number --jq '.[0].number')
+          if [ "$CODE" = "3" ] && [ -z "$open" ]; then
+            gh issue create --repo "$GITHUB_REPOSITORY" \
+              --title "🔑 AI の処理が止まっています $(TZ=Asia/Tokyo date +%Y-%m-%d)" \
+              --body-file /tmp/ai.md
+          elif [ "$CODE" = "0" ] && [ -n "$open" ]; then
+            gh issue close "$open" --repo "$GITHUB_REPOSITORY" --comment "AI の処理がまた成功するようになったので閉じます。"
           fi

@@ -255,4 +255,5 @@ A manually maintained human-readable index of all site files with descriptions. 
 | `docs/claude/bus-map.md` | 対象エリアの地図の由来、喫茶店・飲食店とコンビニの点（2026-12-19） | 地図に触れる前に。お店の問い・事実を足す・消すとき | ⛔ **地図は凍結。ユーザーの明示的な指示がないかぎり一切変更しない**（例外は店の点だけ）。店の表 `data/shops.json` はクイズと共通で、直したら `build_shops.py` |
 | `docs/claude/seo.md` | SEO の表・直リンク・予定ページ・Q&A ページ・404・QR・フィード・AI クローラ・ウェブアプリ・計測・ハッシュタグ | ページを足す・予定や Q&A を直す | 予定を直したら `build_event_pages.py`、Q&A なら `build_qa_pages.py`、更新履歴なら `build_feed.py`、文を変えたら `build_search_index.py`→`build_crosslinks.py`→`build_llms.py`。トラッキング・第三者スクリプトを増やさない |
 | `docs/claude/gates.md` | `auto_gates.py` の各 check の意味 | ゲートが落ちたとき・検査を足すとき | 検査を足すならまず `site_lint.py`（止めない点検）に |
+| `docs/claude/pubcom-gen-brief.md` | パブコメジェネレータの「箇所の中身」の書き方 | `data/pubcom_gen/cases/` を足す・直すとき | ふだんは `gen_case` が自動で作る。原文の写し・数字・問いの中立は検査と監査で確かめる |
 | `docs/claude/pr-card.md` | 地域の団体のお知らせ（PR カード）のひな形・載せ方・消し方 | 団体の仲間募集などを載せるよう頼まれたとき | いま載せているカードは無い。「PR」の印と断り書きを外さない。更新履歴には載せない |

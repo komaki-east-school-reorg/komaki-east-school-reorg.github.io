@@ -151,6 +151,7 @@ sitemap.xml                 全11ページのサイトマップ。各URLに14言
 .github/scripts/check_reach.py      週1回の利用状況レポート（GoatCounter の閲覧数・はてなブックマーク数・Bluesky の公開検索）。X・Instagram 等は取りに行かずリンクだけ載せる。数字はコミットしない。
 .github/scripts/check_links.py      外部リンクの死活確認。Instagram・Facebook・共有ボタンの送り先・Googleマップは見ない。記録は data/link_check.json。exit 0=問題なし/3=切れあり/1=エラー。
 .github/scripts/check_fetch_health.py    data/fetch_status.json を読み、36時間以上確かめていない／取れなかった取得元を報告する（check-fetch.yml が使う）。exit 0=正常・3=問題あり。
+.github/scripts/check_ai_auth.py         AI（Claude）の手順が続けて失敗していないかを、GitHub の実行の記録から確かめる（check-fetch.yml が使う）。AI は呼ばない
 .github/scripts/i18n_job.py         記事を足す・直したときの訳を作業ファイル1枚で14言語にそろえる。collect（訳が要る文を auto_i18n/job.json に）→ apply（検査して14辞書・ja-kids・events.json に流し込み、生成物と auto_gates まで）→ pending（先に公開する分を data/i18n_pending.json に）。
 .github/scripts/term_rules.py       訳語のゆれの検査（data/term_rules.json の規則で辞書・見出しの訳・予定の名前・地域の取組を照合）。auto_gates.py check 18 と headline_i18n.py が使う。
 .github/scripts/record_fetch_status.py 毎日の巡回の最後に、取得元ごとの確認日時と成否を data/fetch_status.json に書く。
@@ -213,6 +214,9 @@ data/pubcom_summary/<ID>.json  要約ページの中身（pubcom-summary.yml の
 data/pubcom_summary_index.json 要約ページのある案件のページID（自動生成）。council.html#pubcom と pubcom.html が「要約を読む」の有無に使う
 data/official_pages/pubcom_cases/  意見募集の案件の添付PDF（計画案）の本文（自動生成・手編集不可）。fetch_pdf_docs.py の pubcom_cases 群。pubcom-summary.yml だけが取り込む
 .github/workflows/pubcom-summary.yml 要約のない一覧の案件を1件選び、AI の起案（ja・en）→訳（10言語）→機械検査→監査AI→自動マージで要約ページを作る。失敗は Issue 📝
+                             2つ目のジョブ gen_case は、パブコメジェネレータの「箇所の中身」（data/pubcom_gen/cases/<ID>.json）を同じ手順で1日1件作る
+.github/scripts/pubcom_gen_take.py  gen_case で案件を選び、訳す分を取り出し、AI が書いたものを確かめて cases/<ID>.json にまとめる
+docs/claude/pubcom-gen-brief.md  「箇所の中身」の書き方の決まり（AI も手で書くときも同じ）
 .github/scripts/build_pubcom_pages.py 要約ページ・sitemap の PUBCOM ブロック・要約の索引・更新履歴の1行を作る。--check（auto_gates.py check 32）、--pending（次に作る案件のID）
 .github/scripts/check_pubcom_summary.py 要約の JSON を決定的に検査（形・引用の実在・数字・表記・あおり語）。auto_gates.py check 32
 .github/scripts/pubcom_summary_take.py pubcom-summary.yml の AI の工程のあとに、作業範囲を確かめて要約を data/pubcom_summary/<ID>.json に写す（検査に落ちたときの手直しAIのあとにも使う）
