@@ -111,6 +111,10 @@ img/og-pubcom.png           パブコメジェネレータ専用の共有カー�
 img/og-quiz.png             東部たんけんクイズ専用の共有カード画像（1200×630、2026-12-15）。quiz.html の og:image。
 img/og-map.png              学校の場所専用の共有カード画像（1200×630、2026-12-16）。map.html の og:image。
 img/og-schedule.png         スケジュール専用の共有カード画像（1200×630、2026-12-16）。schedule.html の og:image。
+img/og-bus.png              スクールバス計画専用の共有カード画像（1200×630、2026-12-27）。bus.html の og:image。
+img/og-faq.png              Q&A専用の共有カード画像（1200×630、2026-12-27）。faq.html の og:image。
+img/og-community.png        地域協議会とまちづくり専用の共有カード画像（1200×630、2026-12-27）。community.html の og:image。
+img/og-history.png          東部の記録を読む専用の共有カード画像（1200×630、2026-12-27）。history.html の og:image。
 img/app/            「ホーム画面に追加」の案内に出る画面の見本（manifest の screenshots。ja・en の各4枚）。
 img/icon-192.png / icon-512.png / icon-maskable-512.png / icon-180.png  ウェブアプリのアイコン（favicon.svg の桃の花を描き直したもの。180 は iPhone のホーム画面用）。
 
