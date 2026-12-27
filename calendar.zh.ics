@@ -550,6 +550,29 @@ DESCRIPTION:这些日程由居民自发运营的网站整理。正式通
 URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=zh
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-12-komaki-saihen@komaki-east-school-reorg.github.io
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270113
+SUMMARY:小牧市东部城镇建设审议会委员公开招募（东部
+ 城市建设・申请期间）
+DESCRIPTION:这些日程由居民自发运营的网站整理。正式通
+ 知请以市里寄送的文件为准。\n午後4時00分まで
+URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=zh
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-24-komaki-saihen@komaki-east-school-reorg.github.io
+DTSTAMP:20270124T000000Z
+DTSTART:20270124T040000Z
+DTEND:20270124T073000Z
+SUMMARY:东部地区试行活动实施报告会（东部城市建设）
+DESCRIPTION:这些日程由居民自发运营的网站整理。正式通
+ 知请以市里寄送的文件为准。\n令和9年1月24日 午後1時
+ から午後4時30分
+LOCATION:东部市民中心 礼堂
+URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=zh
+END:VEVENT
+BEGIN:VEVENT
 UID:council-12sy5in-2027-01-26@komaki-east-school-reorg.github.io
 DTSTAMP:20270126T000000Z
 DTSTART:20270126T040000Z

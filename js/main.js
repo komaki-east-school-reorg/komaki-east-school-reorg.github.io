@@ -254,6 +254,14 @@ window.KomakiCount = (function () {
    ・opts.timeOnly のときは時刻だけを返す（日付を別の欄で出しているコーナー用）。
      時刻が無く日付だけ読めたときは空文字（＝同じ日付を二度出さない）。
    ・日付も時刻も読めなければ原文を返す（欠測より原文のほうがまし）。 */
+// 全角の数字を半角に、「午後1時」「正午」を24時間の「13時」「12時」にそろえる（2026-12-27）。終わりの時刻に午後が
+// 付いていない「午後1時～4時」は、終わりも午後とみなす。build_calendar.py の hours24 と同じ規則（直すときは両方）。
+window.KomakiHours24 = function (text) {
+  return String(text).replace(/[０-９]/g, function (c) { return String.fromCharCode(c.charCodeAt(0) - 0xFEE0); })
+    .replace(/正午/g, '12時')
+    .replace(/午後\s*(\d{1,2})(時(?:\d{1,2}分)?\s*(?:から|[～〜~\-－ー])\s*)(\d{1,2})時/g, function (m, a, mid, b) { return '午後' + a + mid + (+b < 12 ? '午後' : '') + b + '時'; })
+    .replace(/(午前|午後)\s*(\d{1,2})時/g, function (m, ap, h) { return (ap === '午後' && +h < 12 ? +h + 12 : ap === '午前' && +h === 12 ? 0 : +h) + '時'; });
+};
 window.KomakiJaWhen = (function () {
   var DOORS = {en: 'doors open', pt: 'abertura', vi: 'mở cửa', tl: 'bukas ang pinto', es: 'apertura de puertas',
                zh: '入场', id: 'pintu dibuka', ko: '개장', ne: 'ढोका खुल्ने', tr: 'kapılar açılır', my: 'တံခါးဖွင့်', ur: 'دروازے کھلنے کا وقت', th: 'ประตูเปิด'};
@@ -262,7 +270,7 @@ window.KomakiJaWhen = (function () {
   return function (text, lang, opts) {
     opts = opts || {};
     if (!text || lang === 'ja') return text || '';
-    var t = String(text).replace(/[０-９]/g, function (c) { return String.fromCharCode(c.charCodeAt(0) - 0xFEE0); });
+    var t = window.KomakiHours24(text);
     var date = '';
     var dm = /(?:令和(\d+)年)?(\d{1,2})月(\d{1,2})日/.exec(t);
     if (dm) {
@@ -296,7 +304,7 @@ window.KomakiJaWhen = (function () {
 // KomakiJaWhen と同じ。読めなければ null、終わりの時刻が無ければ eh / em は null。
 window.KomakiJaWhen.times = function (text) {
   if (!text) return null;
-  var t = String(text).replace(/[０-９]/g, function (c) { return String.fromCharCode(c.charCodeAt(0) - 0xFEE0); })
+  var t = window.KomakiHours24(text)
                       .replace(/開場\s*(\d{1,2})時(?:(\d{1,2})分)?/, '');
   var rm = /(\d{1,2})時(?:(\d{1,2})分)?\s*(?:から|[～〜~\-－ー])\s*(\d{1,2})時(?:(\d{1,2})分)?/.exec(t);
   if (rm) return {sh: +rm[1], sm: +(rm[2] || 0), eh: +rm[3], em: +(rm[4] || 0)};
@@ -477,7 +485,7 @@ window.KomakiIcs = (function () {
     }
     // 意見募集は、募集の期間ではなく締め切りの日を入れ、前の日に知らせる（2026-12-19、日次アイデア 12/07）。
     // 1か月の帯で入っていても締め切りに気づけないため
-    if (ev._kind === 'pubcom' || ev.pubcom) {
+    if (ev._kind === 'pubcom' || ev.pubcom || (ev._kind === 'tobu' && ev.span)) {
       e.date = key;
       e.end = null;
       e.alarm = true;
@@ -662,6 +670,13 @@ window.KomakiTokadaiEvents = (function () {
      （毎日自動生成）。src.kind が 'pubcom'。募集期間を span: true の期間として足す。
      events.json に同じ案件の手書きの予定（"pubcom": "<ページID>"）があれば KomakiEvents() が足さない。 */
   var TAG_PUBCOM = {ja:'（意見募集）', en:' (public comments)', pt:' (consulta pública)', vi:' (lấy ý kiến)', tl:' (pagtanggap ng opinyon)', es:' (consulta pública)', zh:'（征求意见）', id:' (konsultasi publik)', ko:'(의견 모집)', ne:' (राय सङ्कलन)', tr:' (görüş toplama)', my:' (အကြံပြုချက် ကောက်ခံခြင်း)', ur:' (عوامی رائے)', th:' (รับฟังความคิดเห็น)'};
+  /* 東部まちづくりの動き（市の東部まちづくり推進室）の決まった日程（2026-12-27 ユーザー指示）。data/tobu_actions.json の
+     schedule（毎日自動生成）。src.kind が 'tobu'。role が day＝催し・会議の日（何日か続くときは until）、
+     apply＝申込み・応募の受付期間（span: true）。桃花台を考える会の催しは上の①で足すので、ここには入らない。 */
+  var TAG_TOBU = {
+    day:   {ja:'（東部まちづくり）', en:' (eastern district development)', pt:' (desenvolvimento da zona leste)', vi:' (phát triển khu vực phía Đông)', tl:' (pagpapaunlad ng silangang distrito)', es:' (desarrollo de la zona este)', zh:'（东部城市建设）', id:' (pembangunan wilayah timur)', ko:'(동부 마을만들기)', ne:' (पूर्वी क्षेत्र विकास)', tr:' (doğu bölgesi kalkınması)', my:' (အရှေ့ပိုင်းဒေသ ဖွံ့ဖြိုးရေး)', ur:' (مشرقی علاقے کی ترقی)', th:' (การพัฒนาพื้นที่ฝั่งตะวันออก)'},
+    apply: {ja:'（東部まちづくり・申込期間）', en:' (eastern district development: application period)', pt:' (desenvolvimento da zona leste: período de inscrição)', vi:' (phát triển khu vực phía Đông: thời gian đăng ký)', tl:' (pagpapaunlad ng silangang distrito: panahon ng aplikasyon)', es:' (desarrollo de la zona este: plazo de solicitud)', zh:'（东部城市建设・申请期间）', id:' (pembangunan wilayah timur: masa pendaftaran)', ko:'(동부 마을만들기・신청 기간)', ne:' (पूर्वी क्षेत्र विकास: आवेदन अवधि)', tr:' (doğu bölgesi kalkınması: başvuru süresi)', my:' (အရှေ့ပိုင်းဒေသ ဖွံ့ဖြိုးရေး - လျှောက်လွှာတင်ချိန်)', ur:' (مشرقی علاقے کی ترقی: درخواست کی مدت)', th:' (การพัฒนาพื้นที่ฝั่งตะวันออก: ช่วงรับสมัคร)'}
+  };
   var PUBCOM_TAIL = /\s*(に係る意見募集について|に関するパブリックコメント|に係るパブリックコメント|に対する意見募集)$/;   // build_calendar.py と同じ
   var ISO = /^\d{4}-\d{2}-\d{2}$/;
   var p = null;
@@ -698,13 +713,19 @@ window.KomakiTokadaiEvents = (function () {
         }).map(function (e) {
           return {title: e.title, place: '', date_note: '', date: e.date, start: e.start, id: e.id, url: e.url || '', kind: 'pubcom'};
         });
-        return tokadai.concat(council, toshi, pubcom).map(function (t) {
-          var tags = t.kind === 'council' ? TAG_COUNCIL : t.kind === 'toshi' ? TAG_TOSHI[t.role] : t.kind === 'pubcom' ? TAG_PUBCOM : TAG;
-          var ev = (t.kind === 'toshi' && t.role !== 'day') || t.kind === 'pubcom' ? {start: t.start, span: true} : {day: true};
+        var tobu = ((res[0] && res[0].schedule) || []).filter(function (e) {
+          return TAG_TOBU[e.role] && ISO.test(e.date || '') && (e.role === 'day' || ISO.test(e.start || ''));
+        }).map(function (e) {
+          return {title: e.title, place: e.place || '', date_note: e.date_note || '', date: e.date, start: e.start || '', until: e.until || '', role: e.role, url: e.url || '', kind: 'tobu'};
+        });
+        return tokadai.concat(council, toshi, pubcom, tobu).map(function (t) {
+          var tags = t.kind === 'council' ? TAG_COUNCIL : t.kind === 'toshi' ? TAG_TOSHI[t.role] : t.kind === 'pubcom' ? TAG_PUBCOM : t.kind === 'tobu' ? TAG_TOBU[t.role] : TAG;
+          var ev = ((t.kind === 'toshi' || t.kind === 'tobu') && t.role !== 'day') || t.kind === 'pubcom' ? {start: t.start, span: true} : {day: true};
+          if (t.until) ev.until = t.until;
           // 「📅 カレンダーに追加」（KomakiIcs.entry）用の付帯情報。地域協議会の催しは community.html の
           // 各行と同じ UID にして、どちらから取り込んでも二重にならないようにする。時刻は読めたときだけ。
           if (t.kind !== 'toshi' && t.kind !== 'pubcom') {
-            ev.ics = {times: window.KomakiJaWhen.times(t.date_note), when: t.date_note, place: t.place};
+            ev.ics = {times: ev.day && !t.until ? window.KomakiJaWhen.times(t.date_note) : null, when: t.date_note, place: t.place};
             if (t.kind === 'council') {
               ev.ics.uid = window.KomakiIcs.councilUid(t.url || t.title, t.date);
               ev.ics.url = t.url;
@@ -728,6 +749,7 @@ window.KomakiTokadaiEvents = (function () {
   get.TAG_COUNCIL = TAG_COUNCIL;
   get.TAG_TOSHI = TAG_TOSHI;
   get.TAG_PUBCOM = TAG_PUBCOM;
+  get.TAG_TOBU = TAG_TOBU;
   // 照合用の題名の候補：そのまま／先頭の「◯◯地域協議会 」を外したもの
   get.names = function (title) {
     var t = String(title || ''), short = t.replace(/^\S*地域協議会\s+/, '');
@@ -1347,6 +1369,23 @@ window.KomakiGrade = (function () {
     tr:'Belediyenin görüş topladığı bir plan vb. (doğu bölgesi, şehir gelişimi, eğitim veya çocuklarla ilgili). Bkz. {a}kamuoyu görüşü{/a}.',
     my:'မြို့တော်က အကြံပြုချက် ကောက်ခံနေသော စီမံကိန်းစသည် (အရှေ့ပိုင်း၊ မြို့ပြဖွံ့ဖြိုးရေး၊ ပညာရေး သို့မဟုတ် ကလေးများနှင့် သက်ဆိုင်သည်)။ {a}အများပြည်သူ အကြံပြုချက်{/a} ကြည့်ပါ။', ur:'شہر کا کوئی منصوبہ وغیرہ جس پر عوامی رائے لی جا رہی ہے (مشرقی علاقہ، شہری ترقی، تعلیم یا بچوں سے متعلق)۔ دیکھیں {a}عوامی رائے{/a}۔', th:'แผนหรือเรื่องอื่นของเมืองที่เปิดรับฟังความคิดเห็น (เกี่ยวกับเขตตะวันออก การพัฒนาเมือง การศึกษา หรือเด็ก) ดู {a}การรับฟังความคิดเห็นสาธารณะ{/a}'
   };
+  // 東部まちづくりの動き（市の東部まちづくり推進室）の日程（2026-12-27 追加）の本文。
+  var BODY_TOBU = {
+    ja:'市の東部まちづくり推進室が公表している日程です。詳しくは{a}東部まちづくりの動き{/a}と、市のページをご覧ください。',
+    en:'A date published by the city’s Eastern District Development Office. See {a}eastern district development updates{/a} and the city’s page.',
+    pt:'Data divulgada pelo Escritório de Desenvolvimento da Zona Leste da prefeitura. Ver {a}novidades da zona leste{/a} e a página da prefeitura.',
+    vi:'Lịch do Phòng Xúc tiến Phát triển khu vực phía Đông của thành phố công bố. Xem {a}động thái phát triển khu vực phía Đông{/a} và trang của thành phố.',
+    tl:'Petsang inilathala ng Eastern District Development Office ng lungsod. Tingnan ang {a}mga balita sa silangang distrito{/a} at ang pahina ng lungsod.',
+    es:'Fecha publicada por la Oficina de Desarrollo de la Zona Este de la ciudad. Véanse {a}las novedades de la zona este{/a} y la página de la ciudad.',
+    zh:'市东部城市建设推进室公布的日程。详情请见{a}东部城市建设动态{/a}和市政府页面。',
+    id:'Jadwal yang diumumkan Kantor Pembangunan Wilayah Timur kota. Lihat {a}perkembangan wilayah timur{/a} dan halaman kota.',
+    ko:'시의 동부 마을만들기 추진실이 공표한 일정입니다. 자세한 내용은 {a}동부 마을만들기 동향{/a}과 시 페이지를 참고해 주세요.',
+    ne:'नगरको पूर्वी क्षेत्र विकास कार्यालयले सार्वजनिक गरेको मिति। हेर्नुहोस् {a}पूर्वी क्षेत्र विकासका गतिविधि{/a} र नगरको पृष्ठ।',
+    tr:'Belediyenin Doğu Bölgesi Kalkınma Ofisi’nin duyurduğu tarih. Bkz. {a}doğu bölgesi gelişmeleri{/a} ve belediyenin sayfası.',
+    my:'မြို့တော်၏ အရှေ့ပိုင်း မြို့ပြဖွံ့ဖြိုးရေးရုံးက ထုတ်ပြန်ထားသော ရက်စွဲဖြစ်သည်။ {a}အရှေ့ပိုင်းဒေသ ဖွံ့ဖြိုးရေး သတင်းများ{/a} နှင့် မြို့တော်စာမျက်နှာကို ကြည့်ပါ။',
+    ur:'شہر کے مشرقی علاقے کے ترقیاتی دفتر کی شائع کردہ تاریخ۔ دیکھیں {a}مشرقی علاقے کی ترقی کی خبریں{/a} اور شہر کا صفحہ۔',
+    th:'กำหนดการที่สำนักงานพัฒนาพื้นที่ฝั่งตะวันออกของเมืองเผยแพร่ ดู{a}ความเคลื่อนไหวของพื้นที่ฝั่งตะวันออก{/a}และหน้าเว็บของเมือง'
+  };
   var MY_DIGITS = '၀၁၂၃၄၅၆၇၈၉';
   var extra = null;
   function fmtDay(k, lang) {
@@ -1377,29 +1416,31 @@ window.KomakiGrade = (function () {
       extra.forEach(function (x) {
         var t = x.src, key = x.key;
         // 終わった地域の取組（桃花台を考える会・地域協議会の催し）は一覧に出さない（2026-11-05 ユーザー指示）。
-        // 都市計画の日程は地域の取組ではないので、終わっても残す。
-        if (t.kind !== 'toshi' && t.kind !== 'pubcom' && key < today) return;
+        // 都市計画・東部まちづくりの日程は市の動きなので、終わっても残す。
+        if (t.kind !== 'toshi' && t.kind !== 'pubcom' && t.kind !== 'tobu' && key < today) return;
         var list = listFor(key.slice(0, 4));
         if (!list) return;
-        var start = t.start || key;   // 期間（都市計画の閲覧・意見募集）は始まりの日から
-        var date = fmtDay(start, lang) + (start !== key ? (lang === 'ja' || lang === 'zh' ? ' 〜 ' : ' – ') + fmtDay(key, lang) : '');
-        var state = key < today ? 'done' : start <= today ? 'current' : 'upcoming';
+        var start = t.start || key;   // 期間（都市計画の閲覧・意見募集・申込み）は始まりの日から
+        var last = t.until || key;    // 何日か続く催しは最終日まで
+        var date = fmtDay(start, lang) + (start !== last ? (lang === 'ja' || lang === 'zh' ? ' 〜 ' : ' – ') + fmtDay(last, lang) : '');
+        var state = last < today ? 'done' : start <= today ? 'current' : 'upcoming';
         var badge = window.KomakiEventStatus(state);
         var title = window.KomakiHeadline.text(map, t.title);
         var place = t.place ? window.KomakiHeadline.text(map, t.place) : '';
         var when = lang === 'ja' ? (t.date_note || '') : window.KomakiJaWhen(t.date_note || '', lang, {timeOnly: true});
+        if (t.kind === 'tobu' && t.role === 'apply' && when && lang !== 'ja') when = '– ' + when;   // 受付は最終日のこの時刻まで
         var line = [place, when].filter(Boolean).join(lang === 'ja' || lang === 'zh' ? '　' : ' · ');
-        var isCouncil = t.kind === 'council', isToshi = t.kind === 'toshi', isPubcom = t.kind === 'pubcom';
-        var bodies = isCouncil ? BODY_COUNCIL : isToshi ? BODY_TOSHI : isPubcom ? BODY_PUBCOM : BODY;
-        var href = isToshi ? 'community.html#toshikeikaku' : isPubcom ? 'council.html#pubcom' : 'community.html#community-actions';
+        var isCouncil = t.kind === 'council', isToshi = t.kind === 'toshi', isPubcom = t.kind === 'pubcom', isTobu = t.kind === 'tobu';
+        var bodies = isCouncil ? BODY_COUNCIL : isToshi ? BODY_TOSHI : isPubcom ? BODY_PUBCOM : isTobu ? BODY_TOBU : BODY;
+        var href = isToshi ? 'community.html#toshikeikaku' : isPubcom ? 'council.html#pubcom' : isTobu ? 'community.html#tobu-actions-container' : 'community.html#community-actions';
         var body = (bodies[lang] || bodies.en).replace('{a}', '<a href="' + href + '">').replace('{/a}', '</a>');
-        var tags = isCouncil ? window.KomakiTokadaiEvents.TAG_COUNCIL : isToshi ? window.KomakiTokadaiEvents.TAG_TOSHI[t.role] : isPubcom ? window.KomakiTokadaiEvents.TAG_PUBCOM : window.KomakiTokadaiEvents.TAG;
+        var tags = isCouncil ? window.KomakiTokadaiEvents.TAG_COUNCIL : isToshi ? window.KomakiTokadaiEvents.TAG_TOSHI[t.role] : isPubcom ? window.KomakiTokadaiEvents.TAG_PUBCOM : isTobu ? window.KomakiTokadaiEvents.TAG_TOBU[t.role] : window.KomakiTokadaiEvents.TAG;
         var tag = tags[lang] || tags.en;
         var item = document.createElement('div');
         item.className = 'event-item ' + state;
         item.setAttribute('data-start', start);
-        item.setAttribute('data-event-date', key);
-        item.setAttribute('data-auto', isCouncil ? 'council' : isToshi ? 'toshi' : isPubcom ? 'pubcom' : 'tokadai');
+        item.setAttribute('data-event-date', last);
+        item.setAttribute('data-auto', isCouncil ? 'council' : isToshi ? 'toshi' : isPubcom ? 'pubcom' : isTobu ? 'tobu' : 'tokadai');
         // 「📅 カレンダーに追加」（KomakiIcs.attach）が読む印。何件目かはその日の予定の並びで決まる
         var same = allEvents[key];
         var at = (Array.isArray(same) ? same : [same]).indexOf(x.ev);
@@ -1703,7 +1744,7 @@ window.KomakiGrade = (function () {
   if (!boxes.reorg) return;
   function genre(ev) {
     if (ev.reorg === true) return 'reorg';
-    if (ev._kind === 'toshi' || ev._kind === 'pubcom' || ev.pubcom) return 'plan';
+    if (ev._kind === 'toshi' || ev._kind === 'pubcom' || ev.pubcom || (ev._kind === 'tobu' && ev.span)) return 'plan';
     return 'local';
   }
   // 2026-12-02 ユーザー指示：最大20件。帯の枠の高さは固定で、中身（.upcoming-list）だけがスクロールする（css/style.css）

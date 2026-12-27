@@ -735,6 +735,41 @@ DESCRIPTION:วันที่เหล่านี้รวบรวม
 URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=th
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-12-komaki-saihen@komaki-east-school-reorg.github.io
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270113
+SUMMARY:เปิดรับสมัครกรรมการสภ
+ าการพัฒนาเขตตะวันออกของเ
+ มืองโคมากิ (การพัฒนาพื้นท
+ ี่ฝั่งตะวันออก: ช่วงรับสม
+ ัคร)
+DESCRIPTION:วันที่เหล่านี้รวบรวม
+ โดยเว็บไซต์ของผู้อยู่อาศ
+ ัย ประกาศทางการโปรดดูจาก
+ เอกสารที่เมืองส่งมา\n午後4時00
+ 分まで
+URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=th
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-24-komaki-saihen@komaki-east-school-reorg.github.io
+DTSTAMP:20270124T000000Z
+DTSTART:20270124T040000Z
+DTEND:20270124T073000Z
+SUMMARY:การประชุมรายงานผลการด
+ ำเนินกิจกรรมทดลองพื้นที่
+ ฝั่งตะวันออก (การพัฒนาพื้
+ นที่ฝั่งตะวันออก)
+DESCRIPTION:วันที่เหล่านี้รวบรวม
+ โดยเว็บไซต์ของผู้อยู่อาศ
+ ัย ประกาศทางการโปรดดูจาก
+ เอกสารที่เมืองส่งมา\n令和9年1
+ 月24日 午後1時から午後4時30分
+LOCATION:ศูนย์พลเมืองฝั่งตะวัน
+ ออก หอประชุม
+URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=th
+END:VEVENT
+BEGIN:VEVENT
 UID:council-12sy5in-2027-01-26@komaki-east-school-reorg.github.io
 DTSTAMP:20270126T000000Z
 DTSTART:20270126T040000Z

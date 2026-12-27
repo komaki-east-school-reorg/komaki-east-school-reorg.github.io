@@ -553,6 +553,31 @@ DESCRIPTION:Tanggal-tanggal ini dihimpun oleh situs yang dikelola warga.
 URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=id
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-12-komaki-saihen@komaki-east-school-reorg.github.io
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270113
+SUMMARY:Pengumuman Rekrutmen Terbuka Anggota Dewan Pembangunan Kawasan Ti
+ mur Kota Komaki (pembangunan wilayah timur: masa pendaftaran)
+DESCRIPTION:Tanggal-tanggal ini dihimpun oleh situs yang dikelola warga. 
+ Periksa dokumen yang dikirim pemerintah kota untuk pemberitahuan resmi.\
+ n午後4時00分まで
+URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=id
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-24-komaki-saihen@komaki-east-school-reorg.github.io
+DTSTAMP:20270124T000000Z
+DTSTART:20270124T040000Z
+DTEND:20270124T073000Z
+SUMMARY:Rapat laporan pelaksanaan kegiatan percobaan wilayah timur (pemba
+ ngunan wilayah timur)
+DESCRIPTION:Tanggal-tanggal ini dihimpun oleh situs yang dikelola warga. 
+ Periksa dokumen yang dikirim pemerintah kota untuk pemberitahuan resmi.\
+ n令和9年1月24日 午後1時から午後4時30分
+LOCATION:Pusat Warga Timur\, auditorium
+URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=id
+END:VEVENT
+BEGIN:VEVENT
 UID:council-12sy5in-2027-01-26@komaki-east-school-reorg.github.io
 DTSTAMP:20270126T000000Z
 DTSTART:20270126T040000Z

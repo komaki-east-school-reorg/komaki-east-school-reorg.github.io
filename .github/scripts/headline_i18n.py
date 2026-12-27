@@ -69,7 +69,8 @@ def current_headlines():
         add(ev.get("title"))
         if ev.get("shinooka"):   # 東部の催しは「地域の取組」に会場名つきで出る
             add(ev.get("place"))
-    for it in load("data/tobu_actions.json", {}).get("items", []):
+    tobu = load("data/tobu_actions.json", {})
+    for it in tobu.get("items", []) + tobu.get("schedule", []):   # schedule はスケジュールに載る日程（2026-12-27）
         add(it.get("title"))
         add(it.get("place"))
     for it in load("data/community_actions.json", {}).get("actions", []):

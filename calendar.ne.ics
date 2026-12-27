@@ -784,6 +784,41 @@ DESCRIPTION:यी मिति स्वयंसेवी बासि
 URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=ne
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-12-komaki-saihen@komaki-east-school-reorg.github.io
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270113
+SUMMARY:कोमाकी सहरको पूर्वी क्ष
+ ेत्र विकास परिषद् सदस्यका 
+ लागि खुला आह्वान (पूर्वी क्
+ षेत्र विकास: आवेदन अवधि)
+DESCRIPTION:यी मिति स्वयंसेवी बासि
+ न्दाहरूको साइटले जम्मा गरे
+ का हुन्। औपचारिक सूचना नगर
+ बाट आउने कागजातमै पक्का गर
+ ्नुहोस्।\n午後4時00分まで
+URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=ne
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-24-komaki-saihen@komaki-east-school-reorg.github.io
+DTSTAMP:20270124T000000Z
+DTSTART:20270124T040000Z
+DTEND:20270124T073000Z
+SUMMARY:पूर्वी क्षेत्र परीक्षण 
+ गतिविधि कार्यान्वयन प्रति
+ वेदन बैठक (पूर्वी क्षेत्र व
+ िकास)
+DESCRIPTION:यी मिति स्वयंसेवी बासि
+ न्दाहरूको साइटले जम्मा गरे
+ का हुन्। औपचारिक सूचना नगर
+ बाट आउने कागजातमै पक्का गर
+ ्नुहोस्।\n令和9年1月24日 午後1時から午後4時
+ 30分
+LOCATION:पूर्वी नागरिक केन्द्र स
+ भाहल
+URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=ne
+END:VEVENT
+BEGIN:VEVENT
 UID:council-12sy5in-2027-01-26@komaki-east-school-reorg.github.io
 DTSTAMP:20270126T000000Z
 DTSTART:20270126T040000Z

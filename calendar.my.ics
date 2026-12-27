@@ -891,6 +891,47 @@ DESCRIPTION:ဤရက်စွဲများကို ဒေသခံမ
 URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=my
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-12-komaki-saihen@komaki-east-school-reorg.github.io
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270113
+SUMMARY:Komaki မြို့အရှေ့ပိုင်း မြိ
+ ု့ရွာဖွံ့ဖြိုးရေး ကောင်စ
+ ီ အဖွဲ့ဝင် ပွင့်လင်းစုဆော
+ င်းခြင်း (အရှေ့ပိုင်းဒေသ ဖ
+ ွံ့ဖြိုးရေး - လျှောက်လွှာတ
+ င်ချိန်)
+DESCRIPTION:ဤရက်စွဲများကို ဒေသခံမ
+ ျား လုပ်ဆောင်သော ဝဘ်ဆိုက်
+ မှ စုစည်းထားခြင်း ဖြစ်သည်
+ ။ တရားဝင် အကြောင်းကြားချက
+ ်ကို မြို့တော်မှ ပေးပို့သ
+ ော စာရွက်စာတမ်းများဖြင့် 
+ စစ်ဆေးပါ။\n午後4時00分まで
+URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=my
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-24-komaki-saihen@komaki-east-school-reorg.github.io
+DTSTAMP:20270124T000000Z
+DTSTART:20270124T040000Z
+DTEND:20270124T073000Z
+SUMMARY:အရှေ့ပိုင်းဒေသ စမ်းသပ်
+ လုပ်ဆောင်ချက် အစီရင်ခံပွ
+ ဲ (အရှေ့ပိုင်းဒေသ ဖွံ့ဖြို
+ းရေး)
+DESCRIPTION:ဤရက်စွဲများကို ဒေသခံမ
+ ျား လုပ်ဆောင်သော ဝဘ်ဆိုက်
+ မှ စုစည်းထားခြင်း ဖြစ်သည်
+ ။ တရားဝင် အကြောင်းကြားချက
+ ်ကို မြို့တော်မှ ပေးပို့သ
+ ော စာရွက်စာတမ်းများဖြင့် 
+ စစ်ဆေးပါ။\n令和9年1月24日 午後1時から午後4
+ 時30分
+LOCATION:အရှေ့ပိုင်း မြို့သူမြိ
+ ု့သားစင်တာ၊ ခန်းမ
+URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=my
+END:VEVENT
+BEGIN:VEVENT
 UID:council-12sy5in-2027-01-26@komaki-east-school-reorg.github.io
 DTSTAMP:20270126T000000Z
 DTSTART:20270126T040000Z

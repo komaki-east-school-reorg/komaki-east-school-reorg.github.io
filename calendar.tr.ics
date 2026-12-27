@@ -602,6 +602,31 @@ DESCRIPTION:Bu tarihler bölge sakinlerinin yürüttüğü bir sitede der
 URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=tr
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-12-komaki-saihen@komaki-east-school-reorg.github.io
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270113
+SUMMARY:Komaki Şehri Doğu Bölgesi Kalkınma Konseyi Üyeleri İçin A
+ çık Çağrı (doğu bölgesi kalkınması: başvuru süresi)
+DESCRIPTION:Bu tarihler bölge sakinlerinin yürüttüğü bir sitede der
+ lenmiştir. Resmî duyuru için belediyenin gönderdiği belgelere bakı
+ n.\n午後4時00分まで
+URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=tr
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-24-komaki-saihen@komaki-east-school-reorg.github.io
+DTSTAMP:20270124T000000Z
+DTSTART:20270124T040000Z
+DTEND:20270124T073000Z
+SUMMARY:Doğu bölgesi deneme etkinlikleri uygulama raporu toplantısı (
+ doğu bölgesi kalkınması)
+DESCRIPTION:Bu tarihler bölge sakinlerinin yürüttüğü bir sitede der
+ lenmiştir. Resmî duyuru için belediyenin gönderdiği belgelere bakı
+ n.\n令和9年1月24日 午後1時から午後4時30分
+LOCATION:Doğu Halk Merkezi\, konferans salonu
+URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=tr
+END:VEVENT
+BEGIN:VEVENT
 UID:council-12sy5in-2027-01-26@komaki-east-school-reorg.github.io
 DTSTAMP:20270126T000000Z
 DTSTART:20270126T040000Z

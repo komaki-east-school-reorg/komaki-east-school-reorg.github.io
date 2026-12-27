@@ -11,6 +11,14 @@
   <icon>https://komaki-east-school-reorg.github.io/favicon.svg</icon>
   <rights>このサイトは「これがまちつくサイトの解。」THE UNIT（住民有志）が運営しており、小牧市・教育委員会とは無関係です。</rights>
   <entry>
+    <title>東部まちづくりの動きの決まった日程を、予定に自動で掲載</title>
+    <link rel="alternate" type="text/html" href="https://komaki-east-school-reorg.github.io/schedule.html"/>
+    <id>tag:komaki-east-school-reorg.github.io,2026:373ac9deec1c97da</id>
+    <updated>2026-12-27T00:00:00+09:00</updated>
+    <category term="サイトの更新履歴"/>
+    <summary>サイトの更新履歴｜東部まちづくりの動きの決まった日程を、予定に自動で掲載</summary>
+  </entry>
+  <entry>
     <title>意見募集の結果が公表されたら、要約ページに結果も掲載</title>
     <link rel="alternate" type="text/html" href="https://komaki-east-school-reorg.github.io/council.html#pubcom"/>
     <id>tag:komaki-east-school-reorg.github.io,2026:930093fa2639e698</id>
@@ -321,13 +329,5 @@
     <updated>2026-12-03T00:00:00+09:00</updated>
     <category term="サイトの更新履歴"/>
     <summary>サイトの更新履歴｜クイズの「かんたん」を地域のレガシーに絞り、記録をどのページでも消去可に</summary>
-  </entry>
-  <entry>
-    <title>いまの状況を毎日自動で更新、今後のスケジュールは20件まで表示</title>
-    <link rel="alternate" type="text/html" href="https://komaki-east-school-reorg.github.io/index.html"/>
-    <id>tag:komaki-east-school-reorg.github.io,2026:87c4dd53595bcabe</id>
-    <updated>2026-12-03T00:00:00+09:00</updated>
-    <category term="サイトの更新履歴"/>
-    <summary>サイトの更新履歴｜いまの状況を毎日自動で更新、今後のスケジュールは20件まで表示</summary>
   </entry>
 </feed>

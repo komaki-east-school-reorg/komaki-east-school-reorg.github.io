@@ -550,6 +550,31 @@ DESCRIPTION:These dates were compiled by a resident-run site. Check the d
 URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=en
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-12-komaki-saihen@komaki-east-school-reorg.github.io
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270113
+SUMMARY:Open Call for Members of the Komaki City Eastern District Develop
+ ment Council (eastern district development: application period)
+DESCRIPTION:These dates were compiled by a resident-run site. Check the d
+ ocuments sent by the city for the official notice.\n午後4時00分ま
+ で
+URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=en
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-24-komaki-saihen@komaki-east-school-reorg.github.io
+DTSTAMP:20270124T000000Z
+DTSTART:20270124T040000Z
+DTEND:20270124T073000Z
+SUMMARY:Eastern District trial activities report meeting (eastern distric
+ t development)
+DESCRIPTION:These dates were compiled by a resident-run site. Check the d
+ ocuments sent by the city for the official notice.\n令和9年1月24日 
+ 午後1時から午後4時30分
+LOCATION:Eastern Civic Center\, auditorium
+URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=en
+END:VEVENT
+BEGIN:VEVENT
 UID:council-12sy5in-2027-01-26@komaki-east-school-reorg.github.io
 DTSTAMP:20270126T000000Z
 DTSTART:20270126T040000Z

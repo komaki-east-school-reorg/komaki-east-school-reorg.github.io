@@ -1,5 +1,5 @@
 {
-  "description": "東部まちづくりの取組（自動生成・手編集不可）。.github/scripts/build_tobu_actions.py が data/official_pages/toubumachidukuri-tobumachidukurisingikai-*.txt から組み立てる。日付が直近60日より古いものは載せない（これからの催しは残す）。url は見出しから張る元の公式ページ（official_links.py の範囲の HTML だけ）。",
+  "description": "東部まちづくりの取組（自動生成・手編集不可）。.github/scripts/build_tobu_actions.py が data/official_pages/toubumachidukuri-tobumachidukurisingikai-*.txt から組み立てる。日付が直近60日より古いものは載せない（これからの催しは残す）。url は見出しから張る元の公式ページ（official_links.py の範囲の HTML だけ）。schedule は日程の決まっているもの（スケジュールに自動で載る。2026-12-27）。",
   "source_label": "小牧市 都市政策部 東部まちづくり推進室",
   "window_days": 60,
   "items": [
@@ -63,6 +63,26 @@
       "from": "協働提案事業",
       "organizer": "桃花台を考える会",
       "url": "https://www.city.komaki.aichi.jp/admin/soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/kyoudouteianjigyou/52429.html"
+    }
+  ],
+  "schedule": [
+    {
+      "title": "小牧市東部まちづくり審議会委員の公募について",
+      "role": "apply",
+      "start": "2026-12-01",
+      "date": "2027-01-12",
+      "date_note": "午後4時00分まで",
+      "url": "https://www.city.komaki.aichi.jp/admin/soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/46244.html",
+      "slug": "46244"
+    },
+    {
+      "title": "東部地域トライアル活動実施報告会",
+      "role": "day",
+      "date": "2027-01-24",
+      "date_note": "令和9年1月24日 午後1時から午後4時30分",
+      "place": "東部市民センター  講堂",
+      "url": "https://www.city.komaki.aichi.jp/admin/soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/purattofo-mu/trial/reiwa8nenndo/53097.html",
+      "slug": "toubumatidukurinyu-su-purattofo-mu-trial-reiwa8nenndo-53097"
     }
   ]
 }

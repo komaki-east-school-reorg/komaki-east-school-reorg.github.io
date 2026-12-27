@@ -39,6 +39,11 @@ TAG_TOSHI = {
     "pubcom": {"ja": "（都市計画・意見募集）", "en": " (city planning: public comments)", "pt": " (planejamento urbano: consulta pública)", "vi": " (quy hoạch đô thị: lấy ý kiến)", "tl": " (pagpaplano ng lungsod: pagtanggap ng opinyon)", "es": " (planificación urbana: consulta pública)", "zh": "（城市规划・征求意见）", "id": " (tata kota: konsultasi publik)", "ko": "(도시계획・의견 모집)", "ne": " (सहरी योजना: राय सङ्कलन)", "tr": " (şehir planlaması: görüş toplama)", "my": " (မြို့ပြစီမံကိန်း: အကြံပြုချက် ကောက်ခံခြင်း)", "ur": " (شہری منصوبہ بندی: عوامی رائے)", "th": " (ผังเมือง: รับฟังความคิดเห็น)"},
 }
 
+TAG_TOBU = {
+    "day": {"ja": "（東部まちづくり）", "en": " (eastern district development)", "pt": " (desenvolvimento da zona leste)", "vi": " (phát triển khu vực phía Đông)", "tl": " (pagpapaunlad ng silangang distrito)", "es": " (desarrollo de la zona este)", "zh": "（东部城市建设）", "id": " (pembangunan wilayah timur)", "ko": "(동부 마을만들기)", "ne": " (पूर्वी क्षेत्र विकास)", "tr": " (doğu bölgesi kalkınması)", "my": " (အရှေ့ပိုင်းဒေသ ဖွံ့ဖြိုးရေး)", "ur": " (مشرقی علاقے کی ترقی)", "th": " (การพัฒนาพื้นที่ฝั่งตะวันออก)"},
+    "apply": {"ja": "（東部まちづくり・申込期間）", "en": " (eastern district development: application period)", "pt": " (desenvolvimento da zona leste: período de inscrição)", "vi": " (phát triển khu vực phía Đông: thời gian đăng ký)", "tl": " (pagpapaunlad ng silangang distrito: panahon ng aplikasyon)", "es": " (desarrollo de la zona este: plazo de solicitud)", "zh": "（东部城市建设・申请期间）", "id": " (pembangunan wilayah timur: masa pendaftaran)", "ko": "(동부 마을만들기・신청 기간)", "ne": " (पूर्वी क्षेत्र विकास: आवेदन अवधि)", "tr": " (doğu bölgesi kalkınması: başvuru süresi)", "my": " (အရှေ့ပိုင်းဒေသ ဖွံ့ဖြိုးရေး - လျှောက်လွှာတင်ချိန်)", "ur": " (مشرقی علاقے کی ترقی: درخواست کی مدت)", "th": " (การพัฒนาพื้นที่ฝั่งตะวันออก: ช่วงรับสมัคร)"},
+}
+
 
 def load(path, default):
     try:
@@ -48,11 +53,20 @@ def load(path, default):
         return default
 
 
+def hours24(text):
+    """KomakiHours24（js/main.js）と同じ：全角の数字を半角に、「午後1時」「正午」を24時間の書き方に。"""
+    t = re.sub(r"[０-９]", lambda m: chr(ord(m.group(0)) - 0xFEE0), str(text)).replace("正午", "12時")
+    t = re.sub(r"午後\s*(\d{1,2})(時(?:\d{1,2}分)?\s*(?:から|[～〜~\-－ー])\s*)(\d{1,2})時",
+               lambda m: f"午後{m[1]}{m[2]}{'午後' if int(m[3]) < 12 else ''}{m[3]}時", t)
+    return re.sub(r"(午前|午後)\s*(\d{1,2})時",
+                  lambda m: str(int(m[2]) + 12 if m[1] == "午後" and int(m[2]) < 12 else 0 if m[1] == "午前" and int(m[2]) == 12 else int(m[2])) + "時", t)
+
+
 def times(text):
     """KomakiJaWhen.times と同じ読み方（読めなければ None）。"""
     if not text:
         return None
-    t = re.sub(r"[０-９]", lambda m: chr(ord(m.group(0)) - 0xFEE0), str(text))
+    t = hours24(text)
     t = re.sub(r"開場\s*(\d{1,2})時(?:(\d{1,2})分)?", "", t, count=1)
     rm = re.search(r"(\d{1,2})時(?:(\d{1,2})分)?\s*(?:から|[～〜~\-－ー])\s*(\d{1,2})時(?:(\d{1,2})分)?", t)
     if rm:
@@ -101,12 +115,18 @@ def auto_events(hl):
         if ISO.match(e.get("date") or "") and ISO.match(e.get("start") or ""):
             srcs.append({"title": e["title"], "place": "", "date_note": "", "date": e["date"], "start": e["start"],
                          "id": e.get("id") or "", "kind": "pubcom"})
+    for e in load("data/tobu_actions.json", {}).get("schedule", []):
+        if e.get("role") in TAG_TOBU and ISO.match(e.get("date") or "") and (e["role"] == "day" or ISO.match(e.get("start") or "")):
+            srcs.append({"title": e["title"], "place": e.get("place") or "", "date_note": e.get("date_note") or "", "date": e["date"],
+                         "start": e.get("start") or "", "until": e.get("until") or "", "role": e["role"], "kind": "tobu"})
     out = []
     for t in srcs:
-        tags = TAG_COUNCIL if t["kind"] == "council" else TAG_TOSHI[t["role"]] if t["kind"] == "toshi" else TAG_PUBCOM if t["kind"] == "pubcom" else TAG
-        ev = {"start": t["start"], "span": True} if ((t["kind"] == "toshi" and t["role"] != "day") or t["kind"] == "pubcom") else {"day": True}
+        tags = TAG_COUNCIL if t["kind"] == "council" else TAG_TOSHI[t["role"]] if t["kind"] == "toshi" else TAG_PUBCOM if t["kind"] == "pubcom" else TAG_TOBU[t["role"]] if t["kind"] == "tobu" else TAG
+        ev = {"start": t["start"], "span": True} if ((t["kind"] in ("toshi", "tobu") and t["role"] != "day") or t["kind"] == "pubcom") else {"day": True}
+        if t.get("until"):
+            ev["until"] = t["until"]
         if t["kind"] not in ("toshi", "pubcom"):
-            ev["ics"] = {"times": times(t["date_note"]), "when": t["date_note"], "place": t["place"]}
+            ev["ics"] = {"times": times(t["date_note"]) if ev.get("day") and not t.get("until") else None, "when": t["date_note"], "place": t["place"]}
             if t["kind"] == "council":
                 ev["ics"]["uid"] = council_uid(t.get("url") or t["title"], t["date"])
                 ev["ics"]["url"] = t.get("url") or ""

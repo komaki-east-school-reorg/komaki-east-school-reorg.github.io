@@ -45,6 +45,16 @@
    スケジュールは過去の予定も残す年表なので、TOKADAI_SINCE 以降の同会の催しは
    直近2か月の窓・MAX_ITEMS の上限にかけず、終わったあとも残す。
 
+■ 日程が決まっているものはスケジュールへ（2026-12-27 ユーザー指示。schedule）
+   市の動きのうち、SCHEDULE_SINCE 以降の日付が読めたものを schedule に入れる。js/main.js の
+   KomakiTokadaiEvents と build_calendar.py が、カレンダー・一覧・トップの帯・購読カレンダーに足す。
+     role "day"   … 催しの開催日（何日か続けば until）、「日時：」などの行の日付、
+                    『審議会』などの見出し行の日付のうち、これから先のもの
+     role "apply" … 催し以外のページ（委員の公募など）の申込み・応募の受付期間（start〜date）
+   桃花台を考える会の催し（organizer）と、パブリックコメント（build_pubcom.py が足す）は入れない。
+   中止・延期と書かれたページは入れない。終わった日程は、ページが消えても前回の分を残す。
+   新しく載った日程は data/site-updates.json に1行足す（auto_key「tobu:…」）。
+
 ■ 出力は生成物。手で編集しないこと（次回実行で上書きされる）。
 
 終了コード: 0 = 生成した（変化の有無は問わない）, 1 = 致命的エラー
@@ -74,6 +84,13 @@ REIWA_RE = re.compile(r"令和(\d{1,2})年(\d{1,2})月(\d{1,2})日")
 UPDATED_RE = re.compile(r"^更新日：\s*(\d{4})年(\d{1,2})月(\d{1,2})日")
 # 見出しではない行（ページの meta 行や本文の途中）を落とす
 SKIP_WORDS = ("更新日", "ページID", "詳しくはこちら", "お問い合わせ", "電話番号")
+
+SCHEDULE_SINCE = "2026-12-27"   # スケジュールへの反映を始めた日
+SITE_UPDATES = "data/site-updates.json"
+UPDATE_MAX_CHARS = 45
+DAY_LABEL = re.compile(r"^[【●・■]?(?:開催日時|開催日程|開催日|開催期日|日時|日程|とき)[】]?\s*[:：]?\s*(.*)$")
+APPLY_LABEL = re.compile(r"^[【●・■]?(?:申込み?期間|申込み|応募期間|応募|募集期間|受付期間)[】]?\s*[:：]?\s*(.*)$")
+TIME_RE = re.compile(r"(?:午前|午後)?\s*\d{1,2}時(?:\d{1,2}分)?|正午")
 
 TOKADAI_GROUP = "桃花台を考える会"
 TOKADAI_SERIES = ("桃花台音楽まつり", "我が家の相続セミナー", "桃花台を考える講演会", "住まいの相談会")
@@ -188,6 +205,123 @@ def parse_page(path):
     return _with_url(out, link)
 
 
+def _range(text, first):
+    """「令和9年2月1日（月）から2月5日まで」のように、すぐ続く終わりの日（無ければ None）。"""
+    m = re.match(r"(?:\s*[（(][^）)]*[）)])?\s*(?:から|[～〜~－\-])\s*(?:令和(\d{1,2})年)?(\d{1,2})月(\d{1,2})日", text)
+    if not m:
+        return None
+    y = 2018 + int(m.group(1)) if m.group(1) else int(first[:4])
+    end = f"{y:04d}-{int(m.group(2)):02d}-{int(m.group(3)):02d}"
+    if end < first and not m.group(1):
+        end = f"{y + 1:04d}{end[4:]}"
+    return end if end > first else None
+
+
+def schedule_of(path, today_s):
+    """スケジュールに載せる、日程の決まっているもの。[{title, role, date, …}]"""
+    url, lines = read_snapshot(path)
+    if not lines:
+        return []
+    title, text = lines[0], "\n".join(lines[:80])
+    if re.search(r"中止|延期", title) or re.search(r"(中止|延期)(と|に|いた)(なり|します|しました|いたします)", text) or "パブリックコメント" in title:
+        return []
+    found = parse_page(path)
+    if any(i.get("organizer") for i in found):
+        return []
+    link, out = article_url(url, OUTPUT), []
+    slug = os.path.basename(path)[len(PREFIX):-4]
+
+    def add(**kw):
+        if link:
+            kw["url"] = link
+        if not any((o["title"], o["role"], o["date"]) == (kw["title"], kw["role"], kw["date"]) for o in out):
+            out.append(dict(kw, slug=slug))
+    events = [i for i in found if i["kind"] == "event"]
+    for it in events:
+        m = REIWA_RE.search(it["date_note"])
+        if not m:
+            continue                                  # 日の決まっていないもの（「3月下旬」など）は載せない
+        kw = {"title": title, "role": "day", "date": it["date"], "date_note": it["date_note"], "place": it["place"]}   # 会場名は訳の鍵なので、空白もそのまま
+        until = _range(it["date_note"][m.end():], it["date"])
+        if until:
+            kw["until"] = until
+        add(**kw)
+    if events:
+        return out
+    for it in found:
+        if it["kind"] == "report" and it["date"] >= today_s:
+            add(title=it["title"], role="day", date=it["date"])
+    for i, l in enumerate(lines[:-1]):
+        m = DAY_LABEL.match(l)
+        if m:
+            val = m.group(1) or lines[i + 1]
+            d = REIWA_RE.match(val)
+            if d and reiwa_to_iso(*d.groups()) >= today_s:
+                iso = reiwa_to_iso(*d.groups())
+                until = _range(val[d.end():], iso)
+                add(**dict({"title": title, "role": "day", "date": iso, "date_note": val[:60]}, **({"until": until} if until else {})))
+            continue
+        m = APPLY_LABEL.match(l)
+        if m:
+            val = " ".join([m.group(1)] + lines[i + 1:i + 3])
+            ds = list(REIWA_RE.finditer(val))
+            if len(ds) >= 2 and "まで" in val[ds[1].end():]:
+                a, b = reiwa_to_iso(*ds[0].groups()), reiwa_to_iso(*ds[1].groups())
+                if a < b:
+                    t = TIME_RE.search(val[ds[1].end():ds[1].end() + 24])
+                    add(**dict({"title": title, "role": "apply", "start": a, "date": b}, **({"date_note": t.group(0) + "まで"} if t else {})))
+    return out
+
+
+def build_schedule(paths, today_s, old):
+    """これからの日程＋、前に載せて終わったもの。"""
+    out, seen = [], set()
+    for path in paths:
+        if path.endswith("-index.txt"):
+            continue
+        try:
+            found = schedule_of(path, today_s)
+        except Exception as e:
+            print(f"  WARN 日程を読めない: {path}: {e}", file=sys.stderr)
+            continue
+        for e in found:
+            k = (e["title"], e["role"], e["date"])
+            if (e.get("until") or e["date"]) >= SCHEDULE_SINCE and k not in seen:
+                seen.add(k)
+                out.append(e)
+    for e in old:
+        # 終わった日程は、ページが監視から外れても残す（これからの日程は、市のページが正）
+        if (e.get("until") or e["date"]) < today_s and (e["title"], e["role"], e["date"]) not in seen:
+            out.append(e)
+    return sorted(out, key=lambda e: (e.get("start") or e["date"], e["date"], e["slug"]))
+
+
+def add_site_updates(schedule, old, today_s):
+    """新しくスケジュールに載った日程を、更新履歴の先頭に1件ずつ足す。"""
+    if not os.path.exists(SITE_UPDATES):
+        return 0
+    with open(SITE_UPDATES, encoding="utf-8") as f:
+        data = json.load(f)
+    seen = {u.get("auto_key") for u in data.get("updates", [])}
+    had = {(e["title"], e["role"], e["date"]) for e in old}
+    added = []
+    for e in schedule:
+        key = f"tobu:{e['slug']}|{e['role']}|{e['date']}"
+        if key in seen or (e["title"], e["role"], e["date"]) in had or (e.get("until") or e["date"]) < today_s:
+            continue
+        tail = "」の申込期間を予定に掲載" if e["role"] == "apply" else "」を予定に掲載"
+        room = UPDATE_MAX_CHARS - 1 - len(tail)
+        title = e["title"] if len(e["title"]) <= room else e["title"][:room - 1] + "…"
+        added.append({"date": today_s, "type": "content", "ja": "「" + title + tail,
+                      "en": "Eastern district development date added to the schedule",
+                      "link": "schedule.html", "auto_key": key})
+    if added:
+        data["updates"] = added + data["updates"]
+        with open(SITE_UPDATES, "w", encoding="utf-8") as f:
+            f.write(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
+    return len(added)
+
+
 def _with_url(items, link):
     """見出しから元の公式ページへ直リンクする（2026-11-27 ユーザー指示。official_links.py の範囲だけ）。"""
     if link:
@@ -240,15 +374,24 @@ def main():
                     key=lambda i: i["date"], reverse=True)
     items = (upcoming + recent)[:MAX_ITEMS] + group
 
+    try:
+        with open(OUTPUT, encoding="utf-8") as f:
+            before = json.load(f).get("schedule")
+    except (OSError, ValueError):
+        before = None
+    schedule = build_schedule(paths, today_s, before or [])
+
     data = {
         "description": ("東部まちづくりの取組（自動生成・手編集不可）。"
                         ".github/scripts/build_tobu_actions.py が "
                         "data/official_pages/" + PREFIX + "*.txt から組み立てる。"
                         f"日付が直近{WINDOW_DAYS}日より古いものは載せない（これからの催しは残す）。"
-                        "url は見出しから張る元の公式ページ（official_links.py の範囲の HTML だけ）。"),
+                        "url は見出しから張る元の公式ページ（official_links.py の範囲の HTML だけ）。"
+                        "schedule は日程の決まっているもの（スケジュールに自動で載る。2026-12-27）。"),
         "source_label": "小牧市 都市政策部 東部まちづくり推進室",
         "window_days": WINDOW_DAYS,
         "items": items,
+        "schedule": schedule,
     }
     text = json.dumps(data, ensure_ascii=False, indent=2) + "\n"
     old = open(OUTPUT, encoding="utf-8").read() if os.path.exists(OUTPUT) else None
@@ -259,6 +402,10 @@ def main():
               f"/ スナップショット {len(paths)}枚）")
     else:
         print(f"変化なし: {OUTPUT}（{len(items)}件）")
+    if before is not None:          # しくみを入れた最初の1回は、載っている分を履歴に並べない
+        n = add_site_updates(schedule, before, today_s)
+        if n:
+            print(f"更新履歴に {n}件 追加: {SITE_UPDATES}")
     return 0
 
 
