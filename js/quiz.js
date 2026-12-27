@@ -534,9 +534,26 @@
     pageLink.textContent = ui.page;
     pageLink.href = pageUrl('quiz.html');
   }
+  /* 問題と選択肢を声で読むボタン（2026-12-27、日次アイデア 12/12）。漢字をまだ読めない子や日本語を学んでいる人も
+     ひとりで遊べるように。声は main.js の READ ALOUD と同じ。声の無い言語では出ない。
+     ⚠️ 答える前に正解がわかることを読まない：読むのは画面と同じ順の選択肢だけ。答えたあとは結果の1行だけを読む。 */
+  var speakBtn = null;
+  function speakLines() {
+    var say = [], add = function (n) { if (n) say.push({ el: n, text: n.textContent }); };
+    if (picked >= 0) {
+      var f = stage.querySelector('.east-quiz-feedback');
+      if (f && f.firstChild) say.push({ el: f, text: f.firstChild.nodeValue || '' });
+    } else {
+      add(stage.querySelector('.east-quiz-q'));
+      stage.querySelectorAll('.east-quiz-opt').forEach(add);
+    }
+    return say;
+  }
   function draw() {
     drawPageLink();
     drawModes();
+    if (window.KomakiSpeak) window.KomakiSpeak.stop(speakBtn);   // 次の問題に移ったら、読みかけを止める
+    speakBtn = null;
     stage.textContent = '';
     var n = want();
     if (at >= n || !round[at]) {
@@ -558,6 +575,7 @@
       num.appendChild(document.createTextNode(' '));
       num.appendChild(stars);
     }
+    if (window.KomakiSpeak) { speakBtn = window.KomakiSpeak.button(speakLines); num.appendChild(speakBtn); }
     stage.appendChild(num);
     var line = picked < 0 ? bridgeText(cur) : (cur.line || '');
     if (picked < 0) cur.line = line;

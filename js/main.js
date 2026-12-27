@@ -7179,7 +7179,7 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
         el.classList.add('tts-reading');
         try {
           el.scrollIntoView({
-            block: 'center',
+            block: item.near ? 'nearest' : 'center',
             behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'
           });
         } catch (e) { }
@@ -7226,6 +7226,9 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
         });
       });
     });
+    run(queue, btn, voice);
+  }
+  function run(queue, btn, voice) {
     if (!queue.length) return;
     var my = token;
     setActive(btn);
@@ -7257,6 +7260,40 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
 
   // --- ボタン
   var rows = [];
+  /* 節の本文ではない所（東部たんけんクイズ）を、同じ声・同じ速さで読む（2026-12-27、日次アイデア 12/12）。
+     js/quiz.js が問題ごとに button() を呼ぶ。lines() は押したときに読む [{el, text}] を返す
+     （答える前は問題と選択肢だけ。正解は答えたあとにしか渡さない — quiz.js 側の決まり）。 */
+  var extra = null;
+  window.KomakiSpeak = {
+    button: function (lines) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'tts-btn';
+      b.setAttribute('aria-pressed', 'false');
+      b.innerHTML = '<span data-i18n="tts_play">🔊 読み上げる</span><span data-i18n="tts_stop" hidden>■ 止める</span>';
+      var ref = rows[0] && rows[0].querySelector('.tts-btn');   // 辞書が入ったあとに作るので、訳は節のボタンから写す
+      if (ref) { b.children[0].textContent = ref.children[0].textContent; b.children[1].textContent = ref.children[1].textContent; }
+      b.hidden = !pickVoice();
+      extra = b;
+      b.addEventListener('click', function () {
+        if (activeBtn === b) { stop(); return; }
+        var voice = pickVoice(), queue = [];
+        stop();
+        if (!voice) return;
+        lines().forEach(function (x) {
+          var unit = {el: x.el};   // 問題・選択肢ごとに間を置くための目印
+          sentenceRanges(x.text).forEach(function (r) {
+            var say = speakable(x.text.slice(r[0], r[1]));
+            if (say) queue.push({el: x.el, s: say, b: unit, near: true});
+          });
+        });
+        run(queue, b, voice);
+        if (window.KomakiCount) window.KomakiCount('tts/quiz');
+      });
+      return b;
+    },
+    stop: function (b) { if (b && activeBtn === b) stop(); }
+  };
   heads.forEach(function (h) {
     var row = document.createElement('div');
     row.className = 'tts-row';
@@ -7329,6 +7366,7 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
   function reveal() {
     var ok = !!pickVoice();
     rows.forEach(function (r) { r.hidden = !ok; });
+    if (extra) extra.hidden = !ok;
     if (!ok && activeBtn) stop();
   }
   reveal();
@@ -7338,6 +7376,146 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
   try { synth.cancel(); } catch (e) {}   // 前のページで読みかけていたものを残さない
   document.addEventListener('komaki:i18n-applied', function () { if (activeBtn) stop(); });
   window.addEventListener('pagehide', function () { try { synth.cancel(); } catch (e) {} });
+})();
+
+/* ===== GLOSSARY POP（全ページ・日本語／こどもむけ／英語）=====
+   2026-12-27（日次アイデア 12/9）。本文の中の「ことばメモ」の言葉（about.html#glossary の10語）に点線を付け、
+   ふれる・押す・Tab で止まると、その場で意味を出す。むずかしい言葉のたびにページを移らなくて済むように。
+   ・意味の文は about のページ別辞書（gloss_t_* / gloss_d_*）を、最初にふれたときに1回だけ読みに行く（ふだんは読まない）。
+   ・付けるのは辞書から流した本文（p・li・td・dd）だけ。見出し・リンク・ボタン・Q&A の問い・原文併記・自動の見出しには付けない。
+   ・1つの言葉につき、節ごとに最初の1か所。「学校再編」「学区」は何度も出るので、ページで最初の1か所だけ
+     （Q&A の答えでは付けない）。Q&A の答えは、それぞれを1つの節と同じに数える。
+   ・日本語は前後が漢字・カタカナのとき付けない（「篠岡地区学校再編計画」「通学区域審議会」のような名前の一部を避ける）。
+   ・ほかの言語は語形が変わるので付けていない。足すときは当たり方を数えてから TERMS に足す。
+   ・文字は変えずに span で包むだけなので、読み上げ・検索・原文併記の文は変わらない。
+     辞書が入れ直されると包みは消えるので、komaki:i18n-applied のたびに付け直す。 */
+(function () {
+  var main = document.querySelector('main');
+  if (!main) return;
+  var lang = window.KomakiLang();
+  // [辞書のキーの後ろ, 言葉, ページで1か所だけか]
+  var TERMS = {
+    ja: [['kangaeru', /学校を考える会/g], ['saihen', /学校再編(?!だより)/g, 1], ['tekisei', /適正規模/g], ['ikkan', /小中一貫(?:教育|校)?/g],
+         ['gimu', /義務教育学校/g], ['gakku', /通学区域|学区/g, 1], ['tsugakudan', /通学団/g],
+         ['pubcom', /パブリックコメント|パブコメ(?! ?ジェネレータ)/g], ['kyougikai', /地域協議会/g], ['chiikiikou', /部活動の地域移行|地域移行/g]],
+    en: [['saihen', /\bschool reorgani[sz]ation\b/gi, 1], ['tekisei', /\bappropriate (?:school )?size\b/gi],
+         ['ikkan', /\bintegrated elementary[–-](?:and[ -])?junior high(?: school)?(?: education)?\b/gi],
+         ['gimu', /\bcompulsory education schools?\b/gi], ['gakku', /\bschool districts?\b/gi, 1],
+         ['tsugakudan', /\bwalking groups?\b/gi], ['pubcom', /\bpublic comments?\b(?! (?:generator|cases))/gi],
+         ['kyougikai', /\bcommunity councils?\b/gi]]
+  }[lang];
+  if (!TERMS) return;
+  var SKIP = 'a,button,summary,label,h1,h2,h3,h4,h5,h6,[role="button"],[data-hl],[aria-hidden="true"],.faq-q,.orig-ja,.breadcrumb,' +
+             '.page-toc,.tts-row,.share,.related,.xlinks,.east-quiz,.gloss-list,.gloss-pointer,.now-bar,.upcoming-bar,.bus-map-card,.leg-src,.pf-src,.contact-box,.mc-card,.ask-tools,.ask-pick';
+  var KANJI = /[一-鿿々ァ-ヶー]/;
+  var defs = null, pop = null, cur = null, pinned = false, timer = null, counted = false;
+
+  function load() {
+    var name = lang === 'ja' && isKids() ? 'ja-kids' : lang;
+    if (defs && defs.name === name) return defs.p;
+    var s = document.querySelector('script[src*="js/main.js"]');
+    var url = (s ? s.src.replace(/js\/main\.js.*$/, '') : './') + 'data/i18n/pages/about.' + name + '.json';
+    defs = {name: name, p: fetch(url).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })};
+    defs.p.catch(function () { defs = null; });
+    return defs.p;
+  }
+  function isKids() { try { return localStorage.getItem('komaki_kids') === '1'; } catch (e) { return false; } }
+
+  function hide() {
+    clearTimeout(timer);
+    if (cur) { cur.setAttribute('aria-expanded', 'false'); cur.removeAttribute('aria-describedby'); }
+    cur = null; pinned = false;
+    if (pop) pop.hidden = true;
+  }
+  function place(w) {
+    var r = w.getClientRects()[0] || w.getBoundingClientRect();
+    var dw = document.documentElement.clientWidth, gap = 8;
+    pop.style.left = Math.max(12, Math.min(r.left, dw - pop.offsetWidth - 12)) + window.pageXOffset + 'px';
+    var last = w.getClientRects(); last = last[last.length - 1] || r;
+    var bar = document.querySelector('.share-sticky'), foot = window.innerHeight - (bar ? bar.offsetHeight : 0);
+    var below = last.bottom + gap, above = r.top - gap - pop.offsetHeight;
+    pop.style.top = (below + pop.offsetHeight > foot && above > 0 ? above : below) + window.pageYOffset + 'px';
+  }
+  function show(w, pin) {
+    clearTimeout(timer);
+    if (cur && cur !== w) hide();
+    cur = w; pinned = pin || pinned;
+    load().then(function (d) {
+      if (cur !== w) return;
+      var k = w.getAttribute('data-gloss'), t = d['gloss_t_' + k], x = d['gloss_d_' + k];
+      if (!t || !x) { hide(); return; }
+      if (!pop) {
+        pop = document.createElement('div');
+        pop.className = 'gloss-pop'; pop.id = 'gloss-pop'; pop.setAttribute('role', 'tooltip');
+        pop.appendChild(document.createElement('strong')); pop.appendChild(document.createElement('span'));
+        pop.addEventListener('mouseenter', function () { clearTimeout(timer); });
+        pop.addEventListener('mouseleave', later);
+        document.body.appendChild(pop);
+      }
+      pop.children[0].textContent = t; pop.children[1].textContent = x;
+      pop.hidden = false;
+      w.setAttribute('aria-expanded', 'true'); w.setAttribute('aria-describedby', 'gloss-pop');
+      place(w);
+      if (!counted && window.KomakiCount) { counted = true; window.KomakiCount('gloss/open'); }
+    }).catch(function () { hide(); });
+  }
+  function later() { clearTimeout(timer); if (!pinned) timer = setTimeout(hide, 250); }
+
+  function wrap(node, from, to, key) {
+    var mid = node.splitText(from), rest = mid.splitText(to - from);
+    var w = document.createElement('span');
+    w.className = 'gloss-w'; w.tabIndex = 0;
+    w.setAttribute('role', 'button'); w.setAttribute('aria-expanded', 'false'); w.setAttribute('data-gloss', key);
+    mid.parentNode.insertBefore(w, mid); w.appendChild(mid);
+    w.addEventListener('mouseenter', function () { clearTimeout(timer); timer = setTimeout(function () { show(w, false); }, 120); });
+    w.addEventListener('mouseleave', later);
+    w.addEventListener('focus', function () { show(w, false); });
+    w.addEventListener('blur', function () { if (cur === w) hide(); });
+    w.addEventListener('click', function (e) { e.stopPropagation(); if (cur === w && pinned) hide(); else show(w, true); });
+    w.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); w.click(); } });
+    return rest;
+  }
+  function mark() {
+    hide();
+    main.querySelectorAll('.gloss-w').forEach(function (w) {
+      var p = w.parentNode;
+      while (w.firstChild) p.insertBefore(w.firstChild, w);
+      p.removeChild(w); p.normalize();
+    });
+    var page = {}, bySec = new Map();
+    main.querySelectorAll('[data-i18n],[data-i18n-html]').forEach(function (el) {
+      if (!el.closest('p,li,td,dd') || el.closest(SKIP)) return;
+      // Q&A の答えは1問ずつ開いて読むので、それぞれを1つの節と同じに数える
+      var fold = el.closest('.faq-a'), sec = fold || el.closest('section') || main, done = bySec.get(sec);
+      if (!done) bySec.set(sec, done = {});
+      var nodes = [], tw = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), n;
+      while ((n = tw.nextNode())) nodes.push(n);
+      nodes.forEach(function (node) {
+        while (node) {
+          if (!node.parentElement || node.parentElement.closest(SKIP)) return;
+          var text = node.nodeValue, hit = null;
+          TERMS.forEach(function (t) {
+            if (done[t[0]] || (t[2] && (fold || page[t[0]]))) return;
+            var m; t[1].lastIndex = 0;
+            while ((m = t[1].exec(text))) {
+              var a = m.index, b = a + m[0].length;
+              if (lang === 'ja' && ((a && KANJI.test(text.charAt(a - 1))) || KANJI.test(text.charAt(b)))) continue;
+              if (!hit || a < hit[0]) hit = [a, b, t[0]];
+              break;
+            }
+          });
+          if (!hit) return;
+          done[hit[2]] = page[hit[2]] = 1;
+          node = wrap(node, hit[0], hit[1], hit[2]);
+        }
+      });
+    });
+  }
+  document.addEventListener('komaki:i18n-applied', mark);
+  if (document.documentElement.classList.contains('i18n-ready')) mark();
+  document.addEventListener('click', function (e) { if (cur && !(pop && pop.contains(e.target))) hide(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && cur) hide(); });
+  window.addEventListener('resize', function () { if (cur) hide(); });
 })();
 
 /* ===== SINCE LAST VISIT（index.html「最新の動き」）=====

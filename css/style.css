@@ -3908,6 +3908,14 @@ html.has-share-sticky .to-top { bottom: calc(var(--share-sticky-h, 3.4rem) + .8r
 @keyframes just-landed { 0%, 35% { background-color: var(--accent-light); box-shadow: 0 0 0 .35rem var(--accent-light); } 100% { background-color: transparent; box-shadow: 0 0 0 .35rem transparent; } }
 @media (prefers-reduced-motion: reduce) { .just-landed { animation: none; outline: 2px solid var(--accent); outline-offset: 3px; } }
 @media (forced-colors: active) { ::highlight(site-q) { background-color: Mark; color: MarkText; } .just-landed { animation: none; outline: 2px solid Highlight; } }
+/* 本文の中の「ことばメモ」の言葉（main.js の GLOSSARY POP、2026-12-27）。ふれる・押す・Tab で意味が出る */
+.gloss-w { text-decoration: underline dotted; text-decoration-color: var(--accent); text-decoration-thickness: .13em; text-underline-offset: .22em; cursor: help; }
+.gloss-w:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; border-radius: 2px; }
+.gloss-w[aria-expanded="true"] { background: var(--accent-light); }
+.gloss-pop { position: absolute; z-index: 85; box-sizing: border-box; width: max-content; max-width: min(23rem, calc(100vw - 24px)); padding: .75rem .95rem; background: #fff; color: var(--text); border: 2px solid var(--primary); border-radius: var(--radius-sm, 6px); box-shadow: 0 6px 20px rgba(0,0,0,.2); font-size: .88rem; line-height: 1.75; }
+.gloss-pop[hidden] { display: none; }
+.gloss-pop strong { display: block; margin-bottom: .15rem; color: var(--primary); font-size: .92rem; }
+@media print { .gloss-w { text-decoration: none; } .gloss-pop { display: none; } }
 .gloss-pointer { margin: -.3rem 0 1rem; font-size: .88rem; color: var(--text-muted); }
 @media print { .gloss-pointer { display: none; } }
 
@@ -3986,7 +3994,12 @@ main :is(p, li, dd) { text-wrap: pretty; }
 .leg-more-link a:hover, .leg-more-link a:focus-visible { color: var(--primary); }
 .east-quiz-mode-note { margin: .1rem 0 0; font-size: .72rem; color: rgba(255,255,255,.66); }
 .east-quiz-feedback small { font-weight: 400; color: rgba(255,255,255,.82); }
-.east-quiz-num { margin: 0; font-size: .78rem; font-weight: 700; color: var(--accent); }
+.east-quiz-num { margin: 0; font-size: .78rem; font-weight: 700; color: var(--accent); display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .5rem; }
+.east-quiz-num .tts-btn { margin-inline-start: auto; }
+.east-quiz .tts-btn { background: transparent; border-color: rgba(255,255,255,.45); color: #fff; }
+.east-quiz .tts-btn:hover, .east-quiz .tts-btn:focus-visible { border-color: var(--accent); }
+.east-quiz .tts-btn[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--primary-dark, #1b3826); }
+.east-quiz .east-quiz-q.tts-reading, .east-quiz .east-quiz-feedback.tts-reading { background: rgba(212,170,48,.28); box-shadow: 0 0 0 .25rem rgba(212,170,48,.28); }
 .east-quiz-q { margin: .15rem 0 .7rem; font-weight: 700; font-size: 1.05rem; }
 .east-quiz-opts { display: grid; gap: .45rem; }
 .east-quiz-opt { min-height: 2.75rem; padding: .45rem .9rem; text-align: start; border: 2px solid transparent; border-radius: var(--radius-sm); background: var(--white); color: var(--text); font: inherit; cursor: pointer; }
