@@ -84,7 +84,7 @@
   "pcg_about_li1": "Görüş toplamalar her gün belediyenin sayfalarından otomatik alınır. Alanı ne olursa olsun, açık olan tüm görüş toplamalar seçilebilir.",
   "pcg_about_li2": "Biçim, belediyenin görüş formundaki alanlara (adres, ad, kategori, görüş) ve belediyenin görüş saymadığı durumlara (gerekçesiz yalnızca evet/hayır; adres veya ad olmaması) dayanır.",
   "pcg_about_li3": "Bölüm listesi ve “Taslakta neler yazıyor” kısmı, belediyenin belgeleri okunarak bu sitece yeniden yazılmıştır. Belediyenin kendi metni değildir. Sayfa numaraları belgelerdeki numaralardır.",
-  "pcg_about_li4": "Yazdıklarınız yalnızca bu cihazda metne dönüştürülür ve gönderilmez. Yalnızca “Bu cihazda taslak sakla” seçeneğini seçerseniz, adres ve ad hariç cihazda saklanır. Yapay zekâ yalnızca siz seçerseniz kullanılır.",
+  "pcg_about_li4": "Yazdıklarınız yalnızca bu cihazda metne dönüştürülür ve gönderilmez. Yalnızca kopya saklamayı seçerseniz, adres ve ad hariç cihazda kalır. Kopya, görüş toplama bittikten bir yıl sonra silinir; daha önce de silebilirsiniz. Yapay zekâ yalnızca siz seçerseniz kullanılır.",
   "pcg_about_li5": "Herkes kendi sözleriyle yazsın diye hazır örnek metin bulunmuyor.",
   "pcg_contact_h": "İletişim<small>Who to Contact</small>",
   "pcg_error": "Liste yüklenemedi. Lütfen daha sonra tekrar deneyin.",

@@ -4236,6 +4236,18 @@ html:lang(ja) .sn-gist { display: none; }
 .pcg-draft > .pcg-note { margin-inline-start: .3rem; }
 .pcg-found { background: var(--accent-light); border: 2px solid var(--accent); border-radius: var(--radius); padding: .9rem 1.1rem; }
 .pcg-found p { margin: 0; }
+/* 募集が終わったあとの控え（pubcom.html#mine。2026-12-27） */
+.pcg-mine { margin-block-end: 1.6rem; scroll-margin-top: calc(var(--header-h, 70px) + .6rem); }
+.pcg-mine[hidden] { display: none; }
+.pcg-mine-h { font-family: var(--heading-font); font-size: 1.1rem; margin: 0 0 .7rem; }
+.pcg-mine-card { background: #fff; border: 1px solid var(--border); border-radius: var(--radius-sm); padding: .9rem 1rem; display: grid; gap: .6rem; }
+.pcg-mine-card + .pcg-mine-card { margin-block-start: .8rem; }
+.pcg-mine-card .pcg-mirror { margin: 0; }
+.pcg-mine-card .pcg-mirror-t { max-height: 24rem; overflow-y: auto; }
+.pcg-mine-t { font-weight: 800; }
+.pcg-mine-res { font-weight: 700; }
+.pcg-mine-bar { margin-block: .5rem .3rem; }
+.mine-notice a { font-weight: 700; white-space: nowrap; }
 #pcg-sheet { display: none; }
 .pcg-about { padding-inline-start: 1.2rem; display: grid; gap: .5rem; }
 .pcg-more { margin-top: 1rem; font-weight: 700; }

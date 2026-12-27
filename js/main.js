@@ -386,7 +386,8 @@ window.KomakiIcs = (function () {
       if (e.location) L.push(fold('LOCATION:' + esc(e.location)));
       if (e.url) L.push(fold('URL:' + String(e.url).replace(/[\r\n]/g, '')));
       // 前の日の午前9時に知らせる（終日の予定の始まり＝その日の0時の15時間前）。意見募集の締め切りだけ
-      if (e.alarm) L.push('BEGIN:VALARM', 'ACTION:DISPLAY', 'TRIGGER:-PT15H', fold('DESCRIPTION:' + esc(e.summary)), 'END:VALARM');
+      // e.alarm が 'same' なら、その日の午前9時（意見の控え。募集が終わった翌日の知らせ。2026-12-27）
+      if (e.alarm) L.push('BEGIN:VALARM', 'ACTION:DISPLAY', 'TRIGGER:' + (e.alarm === 'same' ? 'PT9H' : '-PT15H'), fold('DESCRIPTION:' + esc(e.summary)), 'END:VALARM');
       L.push('END:VEVENT');
     });
     L.push('END:VCALENDAR');
@@ -3860,6 +3861,147 @@ window.KomakiGrade = (function () {
   }
 })();
 
+/* ===== MY COMMENT（パブコメジェネレータで作った意見の控えと、全ページの知らせ。2026-12-27 ユーザー指示） =====
+   募集が終わった翌日から、控えのある人にだけ、ヘッダの下に1行「終わりました。控えがあります」と出す。
+   市が結果を公表したら（data/pubcom.json の result）、もう1度だけ知らせる。× か「控えを見る」で、同じ知らせは出さない。
+   ・控えは pubcom.js が「この端末に残す」を選んだ人の分だけ localStorage（komaki_pcg_draft）に残したもの。
+     住所・氏名は入っていない。どこにも送らない。控えの無い人には、何も読み込まず何も出さない。
+   ・終わった控えの扱い（clean）：keep のあるものは終わりから1年で消す。keep の無いもの（「募集が終わると消えます」と
+     約束していた 2026-12-27 より前の下書き）は、終わったあと初めて開いた日から7日間だけ残し、
+     その間に pubcom.html#mine で「残す・消す」を選んでもらう。黙って延ばさない。
+   ・pubcom.html では帯を出さない（#mine に控えそのものが出る）。 */
+window.KomakiMine = (function () {
+  var STORE = 'komaki_pcg_draft', KEEP_DAYS = 365, ASK_DAYS = 7;
+  function iso(d) { return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
+  function today() { return iso(new Date()); }
+  function plus(day, n) { var p = String(day).split('-'); return iso(new Date(+p[0], +p[1] - 1, +p[2] + n)); }
+  function read() {
+    try {
+      var d = JSON.parse(localStorage.getItem(STORE) || 'null');
+      return d && d.v === 2 && d.cases ? d : null;
+    } catch (e) { return null; }
+  }
+  function write(d) {
+    try {
+      if (d && Object.keys(d.cases).length) localStorage.setItem(STORE, JSON.stringify(d));
+      else localStorage.removeItem(STORE);
+      return true;
+    } catch (e) { return false; }
+  }
+  function clean() {
+    var d = read(), t = today(), touched = false;
+    if (!d) return null;
+    Object.keys(d.cases).forEach(function (id) {
+      var c = d.cases[id];
+      if (!/^\d+$/.test(id) || !c || !/^\d{4}-\d{2}-\d{2}$/.test(c.end || '')) { delete d.cases[id]; touched = true; return; }
+      if (c.end >= t) return;
+      if (!c.keep && !c.ask) { c.ask = t; touched = true; }
+      if (t > (c.keep ? plus(c.end, KEEP_DAYS) : plus(c.ask, ASK_DAYS))) { delete d.cases[id]; touched = true; }
+    });
+    if (touched) write(d);
+    return Object.keys(d.cases).length ? d : null;
+  }
+  // 終わった案件の控え（終わりが新しい順）
+  function closed() {
+    var d = clean(), t = today();
+    if (!d) return [];
+    return Object.keys(d.cases).filter(function (id) { return d.cases[id].end < t; })
+      .sort(function (a, b) { return d.cases[a].end < d.cases[b].end ? 1 : -1; })
+      .map(function (id) { return Object.assign({id: id}, d.cases[id]); });
+  }
+  function change(id, fn) {
+    var d = read();
+    if (!d || !d.cases[id]) return;
+    if (fn(d.cases[id]) === false) delete d.cases[id];
+    write(d);
+  }
+  function seen(ids, what) {
+    ids.forEach(function (id) { change(id, function (c) { c.seen = c.seen || {}; c.seen[what] = 1; }); });
+  }
+  return {read: read, write: write, clean: clean, closed: closed, change: change, seen: seen, today: today, plus: plus, ASK_DAYS: ASK_DAYS};
+})();
+(function () {
+  if (document.getElementById('mine')) return;   // pubcom.html には控えそのものが出る
+  var header = document.querySelector('header'), list = window.KomakiMine.closed();
+  if (!header || !list.length) return;
+  var lang = window.KomakiLang(), kids = false;
+  try { kids = lang === 'ja' && localStorage.getItem('komaki_kids') === '1'; } catch (e) {}
+  // {t}＝案件の題名、{n}＝件数
+  var T = {
+    end1: {ja: '「{t}」の意見募集が終わりました。あなたの意見の控えがあります。', kids: '「{t}」の いけんの ぼしゅうが おわりました。あなたの いけんの ひかえが あります。',
+           en: 'The public comment period for “{t}” has ended. Your copy of your comment is here.', pt: 'A consulta “{t}” terminou. A cópia da sua opinião está guardada.', vi: 'Đợt lấy ý kiến “{t}” đã kết thúc. Bản lưu ý kiến của bạn vẫn còn đây.',
+           tl: 'Tapos na ang pagkuha ng komento para sa “{t}”. Nandito ang kopya ng iyong komento.', es: 'La consulta «{t}» ha terminado. Aquí está la copia de tu opinión.', zh: '“{t}”的意见征集已结束。您的意见留有副本。',
+           id: 'Masa pengumpulan pendapat “{t}” sudah berakhir. Salinan pendapat Anda tersimpan.', ko: '「{t}」의 의견 모집이 끝났습니다. 작성하신 의견의 사본이 있습니다.', ne: '“{t}” को राय सङ्कलन सकियो। तपाईंको रायको प्रतिलिपि यहाँ छ।',
+           tr: '“{t}” için görüş toplama sona erdi. Görüşünüzün kopyası burada.', my: '“{t}” အတွက် အကြံပြုချက်ကောက်ခံမှု ပြီးဆုံးပါပြီ။ သင့်အကြံပြုချက် မိတ္တူ ရှိပါသည်။',
+           ur: '“{t}” پر رائے لینے کی مدت ختم ہو گئی۔ آپ کی رائے کی نقل محفوظ ہے۔', th: 'การรับฟังความคิดเห็นเรื่อง “{t}” สิ้นสุดแล้ว สำเนาความคิดเห็นของคุณยังเก็บไว้'},
+    endn: {ja: '{n}件の意見募集が終わりました。あなたの意見の控えがあります。', kids: '{n}この いけんの ぼしゅうが おわりました。あなたの いけんの ひかえが あります。',
+           en: '{n} public comment periods have ended. Your copies of your comments are here.', pt: '{n} consultas terminaram. As cópias das suas opiniões estão guardadas.', vi: '{n} đợt lấy ý kiến đã kết thúc. Bản lưu ý kiến của bạn vẫn còn đây.',
+           tl: 'Tapos na ang {n} pagkuha ng komento. Nandito ang kopya ng iyong mga komento.', es: 'Han terminado {n} consultas. Aquí están las copias de tus opiniones.', zh: '{n}项意见征集已结束。您的意见留有副本。',
+           id: '{n} masa pengumpulan pendapat sudah berakhir. Salinan pendapat Anda tersimpan.', ko: '의견 모집 {n}건이 끝났습니다. 작성하신 의견의 사본이 있습니다.', ne: '{n} वटा राय सङ्कलन सकिए। तपाईंका रायका प्रतिलिपि यहाँ छन्।',
+           tr: '{n} görüş toplama süreci sona erdi. Görüşlerinizin kopyaları burada.', my: 'အကြံပြုချက်ကောက်ခံမှု {n} ခု ပြီးဆုံးပါပြီ။ သင့်အကြံပြုချက် မိတ္တူများ ရှိပါသည်။',
+           ur: 'رائے لینے کی {n} مدتیں ختم ہو گئیں۔ آپ کی آراء کی نقول محفوظ ہیں۔', th: 'การรับฟังความคิดเห็น {n} เรื่องสิ้นสุดแล้ว สำเนาความคิดเห็นของคุณยังเก็บไว้'},
+    res1: {ja: '市が「{t}」の意見募集の結果を公表しました。', kids: '市が「{t}」の いけんの けっかを はっぴょうしました。',
+           en: 'The city has published the results of the public comments on “{t}”.', pt: 'A prefeitura publicou o resultado da consulta “{t}”.', vi: 'Thành phố đã công bố kết quả lấy ý kiến “{t}”.',
+           tl: 'Inilabas na ng lungsod ang resulta ng mga komento sa “{t}”.', es: 'El municipio publicó los resultados de la consulta «{t}».', zh: '市政府已公布“{t}”意见征集的结果。',
+           id: 'Pemerintah kota mengumumkan hasil pengumpulan pendapat “{t}”.', ko: '시가 「{t}」 의견 모집 결과를 공표했습니다.', ne: 'सहरले “{t}” को राय सङ्कलनको नतिजा सार्वजनिक गर्‍यो।',
+           tr: 'Belediye “{t}” için toplanan görüşlerin sonucunu açıkladı.', my: 'မြို့တော်က “{t}” အကြံပြုချက်ကောက်ခံမှု ရလဒ်ကို ထုတ်ပြန်ပါပြီ။',
+           ur: 'شہر نے “{t}” پر لی گئی رائے کے نتائج شائع کر دیے۔', th: 'เทศบาลประกาศผลการรับฟังความคิดเห็นเรื่อง “{t}” แล้ว'},
+    resn: {ja: '市が{n}件の意見募集の結果を公表しました。', kids: '市が {n}この いけんの けっかを はっぴょうしました。',
+           en: 'The city has published the results of {n} public comment periods.', pt: 'A prefeitura publicou o resultado de {n} consultas.', vi: 'Thành phố đã công bố kết quả của {n} đợt lấy ý kiến.',
+           tl: 'Inilabas na ng lungsod ang resulta ng {n} pagkuha ng komento.', es: 'El municipio publicó los resultados de {n} consultas.', zh: '市政府已公布{n}项意见征集的结果。',
+           id: 'Pemerintah kota mengumumkan hasil {n} pengumpulan pendapat.', ko: '시가 의견 모집 {n}건의 결과를 공표했습니다.', ne: 'सहरले {n} वटा राय सङ्कलनको नतिजा सार्वजनिक गर्‍यो।',
+           tr: 'Belediye {n} görüş toplama sürecinin sonucunu açıkladı.', my: 'မြို့တော်က အကြံပြုချက်ကောက်ခံမှု {n} ခု၏ ရလဒ်ကို ထုတ်ပြန်ပါပြီ။',
+           ur: 'شہر نے رائے لینے کی {n} مدتوں کے نتائج شائع کر دیے۔', th: 'เทศบาลประกาศผลการรับฟังความคิดเห็น {n} เรื่องแล้ว'},
+    open: {ja: '控えを見る →', kids: 'ひかえを 見る →', en: 'View your copy →', pt: 'Ver a cópia →', vi: 'Xem bản lưu →', tl: 'Tingnan ang kopya →', es: 'Ver la copia →', zh: '查看副本 →', id: 'Lihat salinan →', ko: '사본 보기 →', ne: 'प्रतिलिपि हेर्नुहोस् →', tr: 'Kopyayı gör →', my: 'မိတ္တူ ကြည့်ရန် →', ur: 'نقل دیکھیں ←', th: 'ดูสำเนา →'},
+    close: {ja: '閉じる', kids: 'とじる', en: 'Close', pt: 'Fechar', vi: 'Đóng', tl: 'Isara', es: 'Cerrar', zh: '关闭', id: 'Tutup', ko: '닫기', ne: 'बन्द गर्नुहोस्', tr: 'Kapat', my: 'ပိတ်ရန်', ur: 'بند کریں', th: 'ปิด'}
+  };
+  function t(k) { return T[k][kids ? 'kids' : lang] || T[k].en; }
+  function show(items, what, titles) {
+    var bar = document.createElement('div');
+    bar.className = 'partial-notice mine-notice';
+    bar.setAttribute('role', 'status');
+    var msg = document.createElement('span');
+    var title = items[0].t || titles[items[0].id] || '';   // 前の形の控えは題名を持たない
+    var parts = t(what + (items.length > 1 || !title ? 'n' : '1')).replace('{n}', items.length).split('{t}');
+    msg.appendChild(document.createTextNode(parts[0]));
+    if (parts.length > 1) {
+      var name = document.createElement('span');
+      name.setAttribute('data-hl', title);
+      name.textContent = title.replace(/\s*(に係る意見募集について|に関するパブリックコメント|に係るパブリックコメント|に対する意見募集)$/, '');
+      msg.appendChild(name);
+      msg.appendChild(document.createTextNode(parts[1]));
+    }
+    bar.appendChild(msg);
+    bar.appendChild(document.createTextNode(' '));
+    var a = document.createElement('a');
+    a.href = 'pubcom.html#mine';
+    a.textContent = t('open');
+    bar.appendChild(a);
+    var x = document.createElement('button');
+    x.type = 'button';
+    x.className = 'auto-lang-close';
+    x.textContent = '×';
+    x.setAttribute('aria-label', t('close'));
+    x.addEventListener('click', function () {
+      window.KomakiMine.seen(items.map(function (i) { return i.id; }), what === 'res' ? 'res' : 'end');
+      bar.remove();
+    });
+    bar.appendChild(x);
+    header.parentNode.insertBefore(bar, header.nextSibling);
+    if (lang !== 'ja' && parts.length > 1) window.KomakiHeadline.apply(bar);
+  }
+  function has(c, k) { return !!(c.seen && c.seen[k]); }
+  var fresh = list.filter(function (c) { return !has(c, 'res'); });
+  if (!fresh.length) return;
+  fetch('./data/pubcom.json').then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }).then(function (d) {
+    var out = {}, titles = {};
+    ((d && d.gen) || []).forEach(function (c) { titles[c.id] = c.title; if (c.result) out[c.id] = true; });
+    var res = fresh.filter(function (c) { return out[c.id]; });
+    var end = fresh.filter(function (c) { return !out[c.id] && !has(c, 'end'); });
+    if (end.length) show(end, 'end', titles);
+    if (res.length) show(res, 'res', titles);
+  });
+})();
 /* ===== SHARE BUTTONS ===== */
 /* 全ページ共通の「このページを共有する」欄。HTML 側には見出しと空の入れ物だけがあり、
    ボタンはここで組み立てる（共有先URLに表示中の言語を載せるため、静的に書けない）。

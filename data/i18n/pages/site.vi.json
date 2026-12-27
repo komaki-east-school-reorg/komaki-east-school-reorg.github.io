@@ -105,6 +105,7 @@
   "privacy_li3": "Việc đếm dùng GoatCounter, một dịch vụ thống kê mã nguồn mở. Không tải script bên ngoài nào. Như mọi kết nối, địa chỉ IP của bạn sẽ đến dịch vụ đếm.",
   "privacy_li4": "Không đếm khi trình duyệt được đặt “không theo dõi” (Do Not Track hoặc Global Privacy Control). Bạn cũng có thể tắt việc đếm trên thiết bị này bằng nút bên dưới.",
   "privacy_li5": "Bản ghi câu đố (chủ đề giỏi, câu đã gặp) chỉ lưu trên thiết bị này và không được gửi đi. Bạn có thể xóa bằng nút ở trang câu đố.",
+  "privacy_li6": "Nếu bạn chọn lưu bản sao trong công cụ soạn ý kiến, nội dung ý kiến cũng chỉ lưu trên thiết bị này và không được gửi đi. Nội dung bị xóa sau một năm kể từ khi kết thúc lấy ý kiến, và bạn có thể xóa bất cứ lúc nào ở trang đó.",
   "privacy_state_dnt": "Trình duyệt của bạn đặt “không theo dõi”, nên lượt xem không được đếm.",
   "privacy_state_off": "Lượt xem từ thiết bị này không được đếm.",
   "privacy_state_on": "Lượt xem từ thiết bị này đang được đếm.",

@@ -105,6 +105,7 @@
   "privacy_li3": "Penghitungan memakai GoatCounter, layanan statistik sumber terbuka. Tidak ada skrip luar yang dimuat. Seperti koneksi apa pun, alamat IP Anda sampai ke layanan penghitung.",
   "privacy_li4": "Tidak ada yang dihitung bila peramban diatur “jangan lacak” (Do Not Track atau Global Privacy Control). Anda juga bisa mematikan penghitungan di perangkat ini dengan tombol di bawah.",
   "privacy_li5": "Catatan kuis (tema unggulan, soal yang muncul) hanya tersimpan di perangkat ini dan tidak dikirim. Anda dapat menghapusnya dengan tombol di halaman kuis.",
+  "privacy_li6": "Jika Anda memilih menyimpan salinan di pembuat pendapat, teks pendapat juga hanya tersimpan di perangkat ini dan tidak dikirim. Teks dihapus satu tahun setelah pengumpulan pendapat berakhir, dan Anda bisa menghapusnya kapan saja di halaman itu.",
   "privacy_state_dnt": "Peramban Anda diatur “jangan lacak”, jadi kunjungan tidak dihitung.",
   "privacy_state_off": "Kunjungan dari perangkat ini tidak dihitung.",
   "privacy_state_on": "Kunjungan dari perangkat ini sedang dihitung.",

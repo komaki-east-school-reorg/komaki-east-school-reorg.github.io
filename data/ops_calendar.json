@@ -62,11 +62,11 @@
       "how": "community.html#tobu-kousou の .kz-pubcom と index.html の .kz-line（data-expires=2026-12-28）が隠れる。HTML から消し、キー comm_kz_pc_* / idx_kz_line を13辞書から外す。意見と市の考え方・構想の決定が公表されたら、節の本文・時点（comm_kz_asof）・analysis の rev_e7_* / rev_p8_*・質問集 rev_o41〜43 を見直す。桃花台地区計画の変更は 2026年12月 公聴会 → 2027年6月 決定の予定（決まったら「案」を外す）。年度の切り替えは fetch_news.py が「令和N年度」の索引を自動で選ぶので手作業は要らない（2026-12-02）。"
     },
     {
-      "id": "dragons-farm-decision",
-      "due": "2027-05-01",
-      "notice_days": 14,
-      "title": "中日ドラゴンズのファーム移転先（優先交渉権者）の決定を確かめる",
-      "how": "球団と市の公表を確かめ、community.html#legacy-farm（comm_leg_farm_p）、analysis.html#rev-l-f14・rev_l_v2・rev-l-p12、質問集 rev_o44〜46、council_r3_site_p を13辞書で直す。"
+      "id": "pubcom-result-2027",
+      "due": "2027-03-08",
+      "notice_days": 0,
+      "title": "12月〜1月に終わった意見募集4件の結果が公表されたか確かめる",
+      "how": "53096（東部振興構想）・53093（教育大綱）・53074（わたまち）・53002（ハーモニー5）。これまでの例では終了から36〜62日で公表される。data/pubcom.json の result が付いていない案件があれば、市の案件ページを開いて確かめる（題名や書き方が変わって build_pubcom.py が見落としていないか）。公表されていれば、全ページの知らせ（main.js の MY COMMENT）が出ることも見る。"
     },
     {
       "id": "akiba-taisai",

@@ -43,7 +43,7 @@ manifest.<言語>.webmanifest  ウェブアプリのマニフェスト（14言�
 js/i18n.js          言語JSONファイルを非同期取得してページ内テキストを多言語に切り替える国際化スクリプト。
 js/main.js          ハンバーガーメニュー・カレンダー・日付自動ステータス更新・公式ニュース表示・共有ボタン（SNS＋はてな）・学年ビュー（schedule.html）・回覧板シート印刷などのUIロジックを担うメインスクリプト。
 js/quiz.js          東部たんけんクイズの出題と画面（index・community・quiz の3ページだけで読む）。
-js/pubcom.js        パブコメジェネレータ（pubcom.html だけで読む）。意見文の組み立て・出す前の点検・印刷・下書きを端末の中で行う。オプションで読者自身の API キーから api.anthropic.com を呼ぶ
+js/pubcom.js        パブコメジェネレータ（pubcom.html だけで読む）。意見文の組み立て・出す前の点検・印刷・控え（募集が終わったあとの #mine とカレンダー）を端末の中で行う。オプションで読者自身の API キーから api.anthropic.com を呼ぶ
 
 ■ データ
 data/news.json              GitHub Actionsが定期取得した市公式サイトの最新お知らせを格納するJSONファイル。

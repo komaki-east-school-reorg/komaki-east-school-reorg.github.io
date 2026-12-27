@@ -7,7 +7,8 @@
      案件ごとの箇所の中身（案に書いてあること・使える数字・考えるための問い）は data/pubcom_gen/cases/<ID>.json
      （1案件1ファイル。形は check_pubcom_gen.py の説明）。表示言語 → en → ja の順に補う（i18n.js と同じ連鎖）。
    ・組み立てと点検はこの端末の中だけ（AI なし）。住所・氏名は文に差し込むだけで、保存も送信もしない。
-     下書きは「この端末に下書きを残す」を選んだ人だけ localStorage に残す（住所・氏名は入れない。募集が終わったら消す）。
+     控え（下書き）は「この端末に控えを残す」を選んだ人だけ localStorage に残す（住所・氏名は入れない。終わりから1年で消える）。
+     募集が終わった翌日から、#mine にその控えを出し、ほかのページにも1行の知らせを出す（main.js の MY COMMENT。2026-12-27）。
    ・自由に書いた外国語は、ブラウザ内蔵の翻訳（Translator API）があるときだけ、端末の中で日本語にできる。
    ・オプションの AI（ユーザー決定 2026-12-05・12-12）：できることは、足りない点を質問する・読者の答えだけで下書きする・
      文を整える、の3つまで。渡すのは読者の答えと、選んだ箇所の計画案の本文（src の範囲。公開されている市の資料）。
@@ -411,17 +412,22 @@
     st = stash[id] || (draftOn && openDraft(id)) || fresh(id);   // 下書きのある案件は、その続きから
     _defs = null;
     if (CASE[id] !== undefined) { fitKeys(); render(); return; }
-    Promise.all([soft('./data/pubcom_gen/cases/' + id + '.json'),
-                 EXMAP[id] && !Object.keys(EX).length ? soft('./data/pubcom_examples.json') : null]).then(function (r) {
-      var d = r[0];
-      CASE[id] = d && d.base && d.lang && d.lang.ja ? d : null;
-      ((r[1] && r[1].ex) || []).forEach(function (x) { EX[x.id] = x; });
+    loadCase(id).then(function () {
       if (st.c !== id) return;
       _defs = null; fitKeys();
       var go = wantTopic; wantTopic = '';
       if (go && kOf(go) === go && topicDef(go) && st.order.indexOf(go) < 0) { st.order.push(go); sortOrder(); }
       render();
       if (go && st.order.indexOf(go) >= 0 && eachBox) eachBox.scrollIntoView();
+    });
+  }
+  function loadCase(id) {
+    if (CASE[id] !== undefined) return Promise.resolve();
+    return Promise.all([soft('./data/pubcom_gen/cases/' + id + '.json'),
+                        EXMAP[id] && !Object.keys(EX).length ? soft('./data/pubcom_examples.json') : null]).then(function (r) {
+      var d = r[0];
+      CASE[id] = d && d.base && d.lang && d.lang.ja ? d : null;
+      ((r[1] && r[1].ex) || []).forEach(function (x) { EX[x.id] = x; });
     });
   }
   // 下書きを残したあとで箇所の一覧が変わったとき：無くなった箇所に書いた意見は「その他の箇所」に移し、文を失わない
@@ -694,6 +700,7 @@
     checkBox = el('div', 'pcg-check');
     checkBox.setAttribute('role', 'status');
     box.appendChild(checkBox);
+    box.appendChild(renderDraft());   // 控えは、出すところ（コピー・印刷）の手前に置く（2026-12-27）
 
     var it = caseById(st.c);
     var sub = el('div', 'pcg-submit');
@@ -721,7 +728,6 @@
     sub.appendChild(el('p', 'pcg-note', u('submit_more')));
     box.appendChild(sub);
     box.appendChild(renderAi());
-    box.appendChild(renderDraft());
     box.appendChild(button('pcg-reset', u('reset'), function () {
       if (!window.confirm(u('reset_confirm'))) return;
       delete stash[st.c];
@@ -830,7 +836,9 @@
     window.print();
   }
 
-  /* ---------- 下書き（選んだ人だけ。住所・氏名は入れない。募集が終わったら消す） ---------- */
+  /* ---------- 控え（下書き。選んだ人だけ。住所・氏名は入れない） ----------
+     1件の形：{end, at, st, x: できあがった意見文, t: 案件の題名, u: 市の案件ページ, keep, ask, seen}
+     keep＝「終わったあとも残して知らせる」を選んだもの。ask・seen と、終わった控えを消す時期は main.js の KomakiMine（全ページの知らせと共通）。 */
   function readDrafts() {
     try {
       var d = JSON.parse(localStorage.getItem(DRAFT_STORE) || 'null');
@@ -844,13 +852,6 @@
       return true;
     } catch (e) { return false; }
   }
-  function cleanDrafts() {
-    var d = readDrafts();
-    if (!d) return null;
-    Object.keys(d.cases).forEach(function (id) { if (!(d.cases[id].end >= today())) delete d.cases[id]; });
-    writeDrafts(d);
-    return Object.keys(d.cases).length ? d : null;
-  }
   var opened = {};   // この画面で開いたか書いた下書き。まだ開いていない下書きは、上書きも削除もしない
   function openDraft(id) {
     var d = readDrafts(), c = d && d.cases[id];
@@ -862,7 +863,7 @@
     if (!who.attrOther) who.attrOther = w.attrOther || '';
     return Object.assign(fresh(id), c.st);
   }
-  var draftTimer = null;
+  var draftTimer = null, agreed = false;   // agreed＝今の約束の文を見て、この画面で欄を選んだ
   function storeDraft() {
     draftTimer = null;
     if (!draftOn || !st || !st.c) return;
@@ -872,7 +873,10 @@
       // 箇所の名前も残す（あとで箇所の一覧が変わっても、どこへの意見かわかるように。fitKeys）
       st.names = {};
       st.order.forEach(function (oid) { var t = topicDef(oid); if (t && t.o) st.names[oid] = placeText(t, op(oid), true); });
-      d.cases[st.c] = {end: it ? it.end : today(), at: today(), st: st};
+      // 前の約束（募集が終わると消える）で残した下書きは、自分で欄を選び直すまで keep を付けない
+      var old = d.cases[st.c];
+      d.cases[st.c] = {end: it ? it.end : today(), at: today(), st: st, x: body(), t: it ? it.title : '', u: it ? it.url : '',
+                       keep: !old || !!old.keep || agreed};
       opened[st.c] = true;
     } else if (opened[st.c]) delete d.cases[st.c];
     var ok = writeDrafts(d);
@@ -889,7 +893,7 @@
   function renderDraft() {
     var w = el('div', 'pcg-draft');
     w.appendChild(choice('checkbox', 'pcg-draft', u('draft_on'), draftOn, function (on) {
-      draftOn = on;
+      draftOn = agreed = on;
       if (on) {
         count('draft');
         // 何も書かずに選んだときは、前の下書きの続きを開く
@@ -908,7 +912,133 @@
     draftMsg.setAttribute('aria-live', 'polite');
     w.appendChild(draftMsg);
     w.appendChild(el('p', 'pcg-note', u('draft_note')));
+    if (dropsData()) w.appendChild(el('p', 'pcg-note', u('mine_ios')));
+    var it = caseById(st.c);
+    if (it) {
+      w.appendChild(tools(function () { return {id: it.id, end: it.end, t: it.title, u: it.url, x: body()}; }, true));
+      w.appendChild(el('p', 'pcg-note', u('mine_ics_note')));
+    }
     return w;
+  }
+
+  /* ---------- 募集が終わったあとの控え（#mine。2026-12-27） ---------- */
+  // Safari と、iPhone・iPad のブラウザは、7日間使われないサイトの保存データを消す（ホーム画面のアプリは別）
+  function dropsData() {
+    var ua = navigator.userAgent || '';
+    if (window.KomakiApp && window.KomakiApp.installed()) return false;
+    return /iPad|iPhone|iPod/.test(ua) || (/^((?!chrome|chromium|android|edg|firefox).)*safari/i.test(ua));
+  }
+  function mineText(c) {   // ファイル・共有・カレンダーに入れる控え。住所・氏名は入れない
+    return [fill(JA.out.title, {case: shortTitle(c.t)}), c.u || '', '', c.x].join('\n');
+  }
+  function saveFile(name, text) {
+    var a = el('a');
+    a.href = URL.createObjectURL(new Blob(['\ufeff' + text], {type: 'text/plain;charset=utf-8'}));
+    a.download = name;
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
+  }
+  function mineIcs(c) {   // 終わった翌日の予定（朝9時に知らせる）
+    var here = location.origin + '/pubcom.html#mine';
+    window.KomakiHeadline.load().then(function (map) {
+      var name = lang === 'ja' ? shortTitle(c.t) : window.KomakiHeadline.text(map, c.t);
+      window.KomakiIcs.download(window.KomakiIcs.calendar(lang, window.KomakiIcs.str('calname'), [{
+        uid: 'pubcom-mine-' + c.id + '-komaki-saihen@' + 'komaki-east-school-reorg.github.io',
+        date: window.KomakiMine.plus(c.end, 1), alarm: 'same',
+        summary: fill(u('mine_ics_sum'), {t: name}),
+        description: u('mine_wait') + '\n' + here + '\n\n' + mineText(c),
+        url: here
+      }]), 'pubcom-' + c.id + '.ics');
+    });
+  }
+  function tools(get, before) {
+    var bar = el('div', 'pcg-bar pcg-mine-bar');
+    if (before && window.KomakiIcs && window.KomakiMine) {
+      bar.appendChild(button('btn btn-outline', '📅 ' + u('mine_ics'), function () { count('ics'); mineIcs(get()); }));
+    }
+    if (navigator.share) {
+      bar.appendChild(button('btn btn-outline', u('mine_share'), function () {
+        var c = get();
+        count('share');
+        navigator.share({title: shortTitle(c.t), text: mineText(c)}).catch(function () {});
+      }));
+    }
+    bar.appendChild(button('btn btn-outline', u('mine_file'), function () {
+      var c = get();
+      count('file');
+      saveFile('pubcom-' + c.id + '.txt', mineText(c));
+    }));
+    return bar;
+  }
+  // 前の形の控え（できあがった文を持たない）は、答えから組み立て直す
+  function mineBody(c, w) {
+    if (c.x) return Promise.resolve(c.x);
+    return loadCase(c.id).then(function () {
+      var keep = [st, who, _defs];
+      try {
+        st = Object.assign(fresh(c.id), c.st); st.c = c.id; _defs = null;
+        who = {resid: w.resid || '', attrs: w.attrs || {}, attrOther: w.attrOther || '', addr: '', name: ''};
+        fitKeys();
+        return body();
+      } finally { st = keep[0]; who = keep[1]; _defs = keep[2]; }
+    });
+  }
+  function drawMine(jump) {
+    var box = document.getElementById('mine'), M = window.KomakiMine;
+    if (!box || !M) return;
+    var list = M.closed(), w = (M.read() || {}).who || {};
+    Promise.all(list.map(function (c) { return mineBody(c, w).catch(function () { return ''; }); })).then(function (texts) {
+      box.innerHTML = '';
+      box.hidden = !list.length;
+      if (!list.length) return;
+      box.appendChild(el('h3', 'pcg-mine-h', u('mine_h')));
+      list.forEach(function (c, i) {
+        var it = caseById(c.id), card = el('div', 'pcg-mine-card');
+        c.x = texts[i]; c.t = c.t || (it ? it.title : ''); c.u = c.u || (it ? it.url : '');
+        var t = el('p', 'pcg-mine-t', shortTitle(c.t));
+        t.setAttribute('data-hl', c.t);
+        card.appendChild(t);
+        var done = !!(it && it.result);
+        card.appendChild(el('p', null, fill(u('mine_end'), {d: fmtDate(c.end, true)}) + (done ? '' : ' ' + u('mine_wait'))));
+        if (done) {
+          var p = el('p', 'pcg-mine-res', u('mine_res') + ' '), a = caseLink(it);
+          if (a) p.appendChild(a);
+          card.appendChild(p);
+        }
+        if (!c.keep) {   // 「終わると消えます」と約束していた下書き。黙って延ばさずに聞く
+          card.appendChild(el('p', 'pcg-warn', fill(u('mine_ask'), {d: fmtDate(M.plus(c.ask || M.today(), M.ASK_DAYS), true)})));
+        }
+        if (c.x) {
+          var d = el('details', 'pcg-mirror');
+          d.appendChild(el('summary', null, u('mine_view')));
+          var pre = el('pre', 'pcg-mirror-t', c.x);
+          pre.setAttribute('lang', 'ja'); pre.setAttribute('dir', 'ltr');
+          d.appendChild(pre);
+          d.open = list.length === 1;
+          card.appendChild(d);
+        }
+        var bar = c.x ? tools(function () { return c; }) : el('div', 'pcg-bar');
+        if (c.x) bar.insertBefore(button('btn btn-outline', u('copy'), function (b) { copyText(c.x, b, u('copy')); }), bar.firstChild);
+        if (!c.keep) {
+          bar.insertBefore(button('btn', u('mine_keep'), function () {
+            count('keep');
+            M.change(c.id, function (x) { x.keep = true; delete x.ask; x.x = c.x; x.t = c.t; x.u = c.u; });
+            drawMine();
+          }), bar.firstChild);
+        }
+        bar.appendChild(button('pcg-reset', u('mine_del'), function () {
+          if (!window.confirm(u('mine_del_q'))) return;
+          M.change(c.id, function () { return false; });
+          drawMine();
+        }));
+        card.appendChild(bar);
+        box.appendChild(card);
+        M.seen([c.id], 'end');
+        if (done) M.seen([c.id], 'res');
+      });
+      if (window.KomakiHeadline) window.KomakiHeadline.apply(box);
+      if (jump && location.hash === '#mine') box.scrollIntoView();
+    });
   }
   var foundBox = null;
   function drawFound() {   // 前に残した下書きで、まだ開いていないもの
@@ -1205,12 +1335,12 @@
       if (!want) wantTopic = '';
       var open = openCases();
       var first = open.filter(function (c) { return c.id === want; })[0] || (open.length === 1 ? open[0] : null);
-      cleanDrafts();
       st = fresh('');
       root.hidden = false;
       var stat = document.getElementById('pcg-static');   // JS なしで読む案件の一覧（build_tool_static.py）。同じものを選択肢で出すので隠す
       if (stat) stat.hidden = true;
       if (first) choose(first.id); else render();
+      drawMine(true);
     }).catch(function () {
       var err = document.getElementById('pcg-error');
       if (err) err.hidden = false;
@@ -1222,7 +1352,9 @@
     if (l === lang || !JA) return;
     lang = l;
     trState = null;
-    loadLang().then(render);
+    loadLang().then(render).then(function () { drawMine(); });
   });
+  // すでに pubcom.html を開いている人が「控えを見る」や予定のリンクから来たとき
+  window.addEventListener('hashchange', function () { if (location.hash === '#mine' && JA) drawMine(true); });
   start();
 })();

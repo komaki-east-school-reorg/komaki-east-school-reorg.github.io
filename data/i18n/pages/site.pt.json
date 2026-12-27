@@ -105,6 +105,7 @@
   "privacy_li3": "A contagem usa o GoatCounter, um serviço de estatísticas de código aberto. Nenhum script externo é carregado. Como em qualquer conexão, seu endereço IP chega ao serviço de contagem.",
   "privacy_li4": "Nada é contado quando o navegador está configurado para “não rastrear” (Do Not Track ou Global Privacy Control). Você também pode desligar a contagem neste aparelho com o botão abaixo.",
   "privacy_li5": "O registro do quiz (temas fortes, perguntas vistas) fica só neste aparelho e não é enviado. Você pode apagá-lo pelo botão na página do quiz.",
+  "privacy_li6": "Se você escolher guardar uma cópia no gerador de opiniões, o texto da opinião também fica só neste aparelho e não é enviado. Ele é apagado um ano após o fim da consulta, e você pode apagá-lo naquela página a qualquer momento.",
   "privacy_state_dnt": "Seu navegador está configurado para “não rastrear”, então os acessos não estão sendo contados.",
   "privacy_state_off": "Os acessos deste aparelho não estão sendo contados.",
   "privacy_state_on": "Os acessos deste aparelho estão sendo contados.",
