@@ -138,7 +138,11 @@
   "tr_no": "Trình duyệt này không dịch được ngay trên thiết bị. Bạn có thể nhờ chuyển sang tiếng Nhật bằng lời nhờ trong mục “Nhờ AI giúp” bên dưới.",
   "tr_err": "Không dịch được. Bạn cũng có thể dùng lời nhờ trong mục “Nhờ AI giúp” bên dưới.",
   "tr_back": "Bản dịch ngược:",
-  "reset_confirm": "Xóa toàn bộ câu trả lời của đợt này và làm lại từ đầu?"
+  "reset_confirm": "Xóa toàn bộ câu trả lời của đợt này và làm lại từ đầu?",
+  "push_on": "Nhận cả thông báo của ứng dụng",
+  "push_note": "Thông báo đến từ ngày sau khi kết thúc, và sau khi có kết quả. Trình duyệt quyết định thời điểm nên có thể đến muộn hoặc không đến. Thông báo không hiện nội dung ý kiến.",
+  "push_ng": "Không bật được thông báo. Hãy kiểm tra xem thông báo có được cho phép trong cài đặt của thiết bị và trình duyệt không.",
+  "push_need": "Cài trang này thành ứng dụng để nhận cả thông báo →"
  },
  "out": {
   "attr": "Về tôi",

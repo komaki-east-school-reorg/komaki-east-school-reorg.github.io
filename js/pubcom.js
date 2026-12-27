@@ -849,6 +849,7 @@
     try {
       if (d && Object.keys(d.cases).length) localStorage.setItem(DRAFT_STORE, JSON.stringify(d));
       else localStorage.removeItem(DRAFT_STORE);
+      if (window.KomakiMine && window.KomakiMine.sync) window.KomakiMine.sync();   // アプリの通知の写しも直す
       return true;
     } catch (e) { return false; }
   }
@@ -894,6 +895,7 @@
     var w = el('div', 'pcg-draft');
     w.appendChild(choice('checkbox', 'pcg-draft', u('draft_on'), draftOn, function (on) {
       draftOn = agreed = on;
+      push.hidden = !on;
       if (on) {
         count('draft');
         // 何も書かずに選んだときは、前の下書きの続きを開く
@@ -912,6 +914,9 @@
     draftMsg.setAttribute('aria-live', 'polite');
     w.appendChild(draftMsg);
     w.appendChild(el('p', 'pcg-note', u('draft_note')));
+    var push = pushBox();
+    push.hidden = !draftOn;
+    w.appendChild(push);
     if (dropsData()) w.appendChild(el('p', 'pcg-note', u('mine_ios')));
     var it = caseById(st.c);
     if (it) {
@@ -927,6 +932,39 @@
     var ua = navigator.userAgent || '';
     if (window.KomakiApp && window.KomakiApp.installed()) return false;
     return /iPad|iPhone|iPod/.test(ua) || (/^((?!chrome|chromium|android|edg|firefox).)*safari/i.test(ua));
+  }
+  // 「アプリの通知も受け取る」。使える端末にだけ中身を出す（仕組みは main.js の MY COMMENT と /sw.js）
+  function pushBox() {
+    var box = el('div', 'pcg-push'), M = window.KomakiMine;
+    if (!M || !M.pushState) return box;
+    M.pushState().then(function (state) {
+      if (!state) return;
+      if (state === 'app') {
+        var p = el('p', 'pcg-note'), a = el('a', null, u('push_need'));
+        a.href = 'site.html#app';
+        p.appendChild(a);
+        box.appendChild(p);
+        return;
+      }
+      var msg = el('p', 'pcg-warn');
+      msg.hidden = true;
+      msg.setAttribute('role', 'status');
+      var w = choice('checkbox', 'pcg-push', u('push_on'), M.pushOn(), function (on) {
+        var i = w.querySelector('input');
+        i.disabled = true; msg.hidden = true;
+        if (on) { count('push'); flushDraft(); }
+        M.pushSet(on).then(function (now) {
+          i.disabled = false;
+          // 書く所と #mine の両方に欄が出ていることがある
+          document.querySelectorAll('input[name=pcg-push]').forEach(function (x) { x.checked = now; });
+          if (on && !now) { msg.textContent = u('push_ng'); msg.hidden = false; }
+        });
+      });
+      box.appendChild(w);
+      box.appendChild(el('p', 'pcg-note', u('push_note')));
+      box.appendChild(msg);
+    });
+    return box;
   }
   function mineText(c) {   // ファイル・共有・カレンダーに入れる控え。住所・氏名は入れない
     return [fill(JA.out.title, {case: shortTitle(c.t)}), c.u || '', '', c.x].join('\n');
@@ -1036,6 +1074,7 @@
         M.seen([c.id], 'end');
         if (done) M.seen([c.id], 'res');
       });
+      box.appendChild(pushBox());
       if (window.KomakiHeadline) window.KomakiHeadline.apply(box);
       if (jump && location.hash === '#mine') box.scrollIntoView();
     });

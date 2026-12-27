@@ -4247,6 +4247,9 @@ html:lang(ja) .sn-gist { display: none; }
 .pcg-mine-t { font-weight: 800; }
 .pcg-mine-res { font-weight: 700; }
 .pcg-mine-bar { margin-block: .5rem .3rem; }
+.pcg-push { margin-block: .5rem; }
+.pcg-push[hidden], .pcg-push:empty { display: none; }
+.pcg-mine > .pcg-push { margin-block-start: .9rem; }
 .mine-notice a { font-weight: 700; white-space: nowrap; }
 #pcg-sheet { display: none; }
 .pcg-about { padding-inline-start: 1.2rem; display: grid; gap: .5rem; }

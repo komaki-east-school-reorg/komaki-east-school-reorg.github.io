@@ -3693,7 +3693,7 @@ window.KomakiGrade = (function () {
    - それ以外・条件がそろわないとき … ブラウザのメニューから追加する手順を案内する
    すでにアプリとして開いているとき（display-mode: standalone）と、インストールし終えたときは出さない。
    オフラインで開いたときは、ヘッダの下に「前に開いたときの内容」である旨を1行出す（古い内容を
-   最新に見せないため。外さないこと）。通知・追跡はしない。 */
+   最新に見せないため。外さないこと）。追跡はしない。通知は、パブコメジェネレータで選んだ人だけ（MY COMMENT）。 */
 (function () {
   var APP_ICON = '📲';
   var buttons = [];
@@ -3730,7 +3730,7 @@ window.KomakiGrade = (function () {
   var hTpl = tplSpan('app_install_h', 'ホーム画面に追加して、アプリとして使う');
   var iosTpl = tplSpan('app_ios_steps', '画面下（iPad は右上）の共有ボタン（四角から上向きの矢印）を押し、「ホーム画面に追加」を選んでください。');
   var otherTpl = tplSpan('app_other_steps', 'ブラウザのメニュー（︙ や …）から「アプリをインストール」または「ホーム画面に追加」を選んでください。');
-  var noteTpl = tplSpan('app_note', 'アイコンから全画面で開けます。前に開いたページは、電波のない所でも読めます。通知や利用状況の記録はしません。');
+  var noteTpl = tplSpan('app_note', 'アイコンから全画面で開けます。前に開いたページは、電波のない所でも読めます。通知は、パブコメジェネレータで選んだときだけ届きます。閲覧数は個人を特定しない形で数えます。');
   var closeTpl = tplSpan('share_qr_close', '閉じる');
 
   function isIos() {
@@ -3885,6 +3885,7 @@ window.KomakiMine = (function () {
     try {
       if (d && Object.keys(d.cases).length) localStorage.setItem(STORE, JSON.stringify(d));
       else localStorage.removeItem(STORE);
+      sync();
       return true;
     } catch (e) { return false; }
   }
@@ -3918,14 +3919,6 @@ window.KomakiMine = (function () {
   function seen(ids, what) {
     ids.forEach(function (id) { change(id, function (c) { c.seen = c.seen || {}; c.seen[what] = 1; }); });
   }
-  return {read: read, write: write, clean: clean, closed: closed, change: change, seen: seen, today: today, plus: plus, ASK_DAYS: ASK_DAYS};
-})();
-(function () {
-  if (document.getElementById('mine')) return;   // pubcom.html には控えそのものが出る
-  var header = document.querySelector('header'), list = window.KomakiMine.closed();
-  if (!header || !list.length) return;
-  var lang = window.KomakiLang(), kids = false;
-  try { kids = lang === 'ja' && localStorage.getItem('komaki_kids') === '1'; } catch (e) {}
   // {t}＝案件の題名、{n}＝件数
   var T = {
     end1: {ja: '「{t}」の意見募集が終わりました。あなたの意見の控えがあります。', kids: '「{t}」の いけんの ぼしゅうが おわりました。あなたの いけんの ひかえが あります。',
@@ -3955,7 +3948,97 @@ window.KomakiMine = (function () {
     open: {ja: '控えを見る →', kids: 'ひかえを 見る →', en: 'View your copy →', pt: 'Ver a cópia →', vi: 'Xem bản lưu →', tl: 'Tingnan ang kopya →', es: 'Ver la copia →', zh: '查看副本 →', id: 'Lihat salinan →', ko: '사본 보기 →', ne: 'प्रतिलिपि हेर्नुहोस् →', tr: 'Kopyayı gör →', my: 'မိတ္တူ ကြည့်ရန် →', ur: 'نقل دیکھیں ←', th: 'ดูสำเนา →'},
     close: {ja: '閉じる', kids: 'とじる', en: 'Close', pt: 'Fechar', vi: 'Đóng', tl: 'Isara', es: 'Cerrar', zh: '关闭', id: 'Tutup', ko: '닫기', ne: 'बन्द गर्नुहोस्', tr: 'Kapat', my: 'ပိတ်ရန်', ur: 'بند کریں', th: 'ปิด'}
   };
-  function t(k) { return T[k][kids ? 'kids' : lang] || T[k].en; }
+  function text(k) {
+    var lang = window.KomakiLang(), kids = false;
+    try { kids = lang === 'ja' && localStorage.getItem('komaki_kids') === '1'; } catch (e) {}
+    return T[k][kids ? 'kids' : lang] || T[k].en;
+  }
+  function short(title) { return String(title || '').replace(/\s*(に係る意見募集について|に関するパブリックコメント|に係るパブリックコメント|に対する意見募集)$/, ''); }
+
+  /* ---- アプリの通知（2026-12-27。選んだ人だけ） ----
+     Chrome 系でアプリにした端末だけで使える（Periodic Background Sync）。/sw.js がときどき動いて、
+     募集が終わった翌日以降と、結果が公表されたあとの2回だけ知らせる。いつ動くかはブラウザが決める。
+     sw.js は localStorage を読めないので、IndexedDB（komaki-mine）に写しを置く。写すのは案件の番号・題名・
+     締め切り・知らせたかどうかと、通知の決まり文句だけ。**意見の文は写さない。** 控えを消すと写しも消える。 */
+  var PUSH = 'komaki_push', TAG = 'komaki-mine', queue = Promise.resolve();
+  function pushOn() {
+    try { return localStorage.getItem(PUSH) === '1' && Notification.permission === 'granted'; } catch (e) { return false; }
+  }
+  // 'yes'＝使える、'app'＝アプリにすれば使える、''＝この端末では使えない
+  function pushState() {
+    if (!('serviceWorker' in navigator) || !window.isSecureContext || !window.Notification || !window.indexedDB || !window.PeriodicSyncManager ||
+        !navigator.permissions) return Promise.resolve('');
+    return navigator.permissions.query({name: 'periodic-background-sync'}).then(function (r) {
+      return r.state === 'granted' ? 'yes' : 'app';
+    }).catch(function () { return ''; });
+  }
+  function db() {
+    return new Promise(function (ok, ng) {
+      var r = indexedDB.open('komaki-mine', 1);
+      r.onupgradeneeded = function () { r.result.createObjectStore('kv'); };
+      r.onsuccess = function () { ok(r.result); };
+      r.onerror = function () { ng(r.error); };
+    });
+  }
+  function copyToApp(on, map) {   // 控えの今の状態を写す。知らせた印（told）は消さずに引き継ぐ
+    var d = on ? read() : null, cases = {}, lang = window.KomakiLang();
+    Object.keys((d && d.cases) || {}).forEach(function (id) {
+      var c = d.cases[id];
+      cases[id] = {end: c.end, keep: !!c.keep, last: c.keep ? plus(c.end, KEEP_DAYS) : plus(c.end, ASK_DAYS),
+                   name: lang === 'ja' ? short(c.t) : window.KomakiHeadline.text(map, c.t || ''), told: Object.assign({}, c.seen)};
+    });
+    var any = Object.keys(cases).length > 0, logo = document.querySelector('.logo-mn');
+    return db().then(function (x) {
+      return new Promise(function (ok, ng) {
+        var tx = x.transaction('kv', 'readwrite'), st = tx.objectStore('kv'), g = st.get('mine');
+        g.onsuccess = function () {
+          var old = (g.result && g.result.cases) || {};
+          Object.keys(cases).forEach(function (id) { if (old[id]) Object.assign(cases[id].told, old[id].told); });
+          if (!any) { st.delete('mine'); return; }
+          st.put({cases: cases, lang: lang, dir: document.documentElement.dir || 'ltr', title: (logo && logo.textContent.trim()) || '学校再編ナビ',
+                  text: {end1: text('end1'), endn: text('endn'), res1: text('res1'), resn: text('resn')}}, 'mine');
+        };
+        tx.oncomplete = function () { x.close(); ok(); };
+        tx.onerror = tx.onabort = function () { x.close(); ng(tx.error); };
+      });
+    }).then(function () { return navigator.serviceWorker.ready; }).then(function (r) {
+      if (!r.periodicSync) return;
+      return any ? r.periodicSync.register(TAG, {minInterval: 12 * 3600 * 1000}) : r.periodicSync.unregister(TAG);
+    });
+  }
+  function put(on) {   // 順番に1つずつ（続けて書いたときに古い内容で上書きしないように）
+    queue = queue.catch(function () {}).then(function () {
+      return on && window.KomakiLang() !== 'ja' ? window.KomakiHeadline.load() : {};
+    }).then(function (map) { return copyToApp(on, map); });
+    return queue;
+  }
+  function sync() { if (pushOn()) put(true).catch(function () {}); }
+  // 許可は、欄を選んだときにだけ求める。使えるようになったら true
+  function pushSet(on) {
+    if (!on) {
+      try { localStorage.removeItem(PUSH); } catch (e) {}
+      return put(false).then(function () { return false; }, function () { return false; });
+    }
+    return Notification.requestPermission().then(function (p) {
+      if (p !== 'granted') return false;
+      localStorage.setItem(PUSH, '1');
+      return put(true).then(function () { return true; });
+    }).catch(function () {
+      try { localStorage.removeItem(PUSH); } catch (e) {}
+      return false;
+    });
+  }
+  // 言語を替えたときと、ページを開いたとき（期限の切れた控えを写しからも除く）
+  document.addEventListener('komaki:i18n-applied', function () { if (pushOn()) { clean(); sync(); } });
+
+  return {text: text, short: short, pushState: pushState, pushOn: pushOn, pushSet: pushSet, sync: sync,
+          read: read, write: write, clean: clean, closed: closed, change: change, seen: seen, today: today, plus: plus, ASK_DAYS: ASK_DAYS};
+})();
+(function () {
+  if (document.getElementById('mine')) return;   // pubcom.html には控えそのものが出る
+  var header = document.querySelector('header'), list = window.KomakiMine.closed();
+  if (!header || !list.length) return;
+  var lang = window.KomakiLang(), t = window.KomakiMine.text;
   function show(items, what, titles) {
     var bar = document.createElement('div');
     bar.className = 'partial-notice mine-notice';
@@ -3967,7 +4050,7 @@ window.KomakiMine = (function () {
     if (parts.length > 1) {
       var name = document.createElement('span');
       name.setAttribute('data-hl', title);
-      name.textContent = title.replace(/\s*(に係る意見募集について|に関するパブリックコメント|に係るパブリックコメント|に対する意見募集)$/, '');
+      name.textContent = window.KomakiMine.short(title);
       msg.appendChild(name);
       msg.appendChild(document.createTextNode(parts[1]));
     }

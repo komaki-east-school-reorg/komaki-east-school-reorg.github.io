@@ -138,7 +138,11 @@
   "tr_no": "On-device translation is not available in this browser. You can have the text put into Japanese with a request under “Get help from AI” below.",
   "tr_err": "The translation did not work. You can also use a request under “Get help from AI” below.",
   "tr_back": "Translated back:",
-  "reset_confirm": "Delete all your answers for this case and start over?"
+  "reset_confirm": "Delete all your answers for this case and start over?",
+  "push_on": "Also get app notifications",
+  "push_note": "They arrive the day after the period ends or later, and again after the results are published. Your browser decides when, so they may be late or may not arrive. Your comment text is not shown in them.",
+  "push_ng": "Notifications could not be turned on. Please check that they are allowed in your device and browser settings.",
+  "push_need": "Install this site as an app to get notifications too →"
  },
  "out": {
   "attr": "About me",

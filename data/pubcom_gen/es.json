@@ -138,7 +138,11 @@
   "tr_no": "Este navegador no permite traducir en el propio dispositivo. Puede pedir el texto en japonés con una petición de «Pedir ayuda a la IA», más abajo.",
   "tr_err": "No se pudo traducir. También puede usar una petición de «Pedir ayuda a la IA», más abajo.",
   "tr_back": "Texto traducido de vuelta:",
-  "reset_confirm": "¿Borrar todas sus respuestas de esta consulta y empezar de nuevo?"
+  "reset_confirm": "¿Borrar todas sus respuestas de esta consulta y empezar de nuevo?",
+  "push_on": "Recibir también notificaciones de la app",
+  "push_note": "Llegan a partir del día siguiente al cierre y después de que se publique el resultado. El navegador decide cuándo, así que pueden retrasarse o no llegar. No muestran el texto de su opinión.",
+  "push_ng": "No se pudieron activar las notificaciones. Compruebe que estén permitidas en la configuración del dispositivo y del navegador.",
+  "push_need": "Instale este sitio como app para recibir también notificaciones →"
  },
  "out": {
   "attr": "Sobre mí",

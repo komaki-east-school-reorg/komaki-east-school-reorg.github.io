@@ -138,7 +138,11 @@
   "tr_no": "Walang pagsasalin sa mismong device sa browser na ito. Puwede mong ipasalin sa Japanese gamit ang hiling sa “Magpatulong sa AI” sa ibaba.",
   "tr_err": "Hindi naisalin. Puwede mo ring gamitin ang hiling sa “Magpatulong sa AI” sa ibaba.",
   "tr_back": "Isinalin pabalik:",
-  "reset_confirm": "Burahin ang lahat ng sagot mo sa konsultasyong ito at magsimulang muli?"
+  "reset_confirm": "Burahin ang lahat ng sagot mo sa konsultasyong ito at magsimulang muli?",
+  "push_on": "Tumanggap din ng notification ng app",
+  "push_note": "Darating ito mula sa araw pagkatapos magsara, at muli kapag inilabas na ang resulta. Ang browser ang nagpapasya kung kailan, kaya maaaring mahuli o hindi dumating. Hindi ipinapakita rito ang teksto ng komento mo.",
+  "push_ng": "Hindi ma-on ang notification. Tingnan kung pinapayagan ito sa settings ng device at browser.",
+  "push_need": "I-install ang site na ito bilang app para makatanggap din ng notification →"
  },
  "out": {
   "attr": "Tungkol sa akin",

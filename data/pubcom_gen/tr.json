@@ -138,7 +138,11 @@
   "tr_no": "Bu tarayıcıda cihaz içinde çeviri yapılamıyor. Aşağıdaki “Yapay zekâdan yardım alın” bölümündeki istek metniyle Japoncaya çevirtebilirsiniz.",
   "tr_err": "Çeviri yapılamadı. Aşağıdaki “Yapay zekâdan yardım alın” bölümündeki istek metnini de kullanabilirsiniz.",
   "tr_back": "Geri çevrilmiş metin:",
-  "reset_confirm": "Bu konudaki tüm yanıtlarınız silinsin ve baştan başlansın mı?"
+  "reset_confirm": "Bu konudaki tüm yanıtlarınız silinsin ve baştan başlansın mı?",
+  "push_on": "Uygulama bildirimlerini de al",
+  "push_note": "Sürenin bitiminin ertesi gününden itibaren ve sonuç açıklandıktan sonra gelir. Zamanı tarayıcı belirler; gecikebilir veya gelmeyebilir. Bildirimde görüş metniniz görünmez.",
+  "push_ng": "Bildirimler açılamadı. Cihaz ve tarayıcı ayarlarında bildirimlere izin verildiğini kontrol edin.",
+  "push_need": "Bildirim de almak için bu siteyi uygulama olarak yükleyin →"
  },
  "out": {
   "attr": "Benim hakkımda",
