@@ -52,6 +52,7 @@ from html import unescape
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import fetch_news  # noqa: E402  （curl/WAF 対応の取得処理をそのまま使う）
+import pubcom_result  # noqa: E402
 
 # 取り込む資料群。1件＝1つの「掲載ページ群」で、
 #   pages     … 添付 PDF が並んでいる市の掲載ページ（fetch_news.py のキャッシュを使う）
@@ -166,22 +167,37 @@ PUBCOM_JSON = os.path.join("data", "pubcom.json")
 SUMMARY_SINCE = "2026-11-27"
 
 
+PUBCOM_INDEX = os.path.join("data", "pubcom_summary_index.json")
+PUBCOM_RESULT = os.path.join("data", "pubcom_result")
+
+
 def pubcom_case_sources():
-    try:
-        with open(PUBCOM_JSON, encoding="utf-8") as f:
-            items = json.load(f).get("items", [])
-    except (OSError, ValueError):
-        return []
+    """一覧（items）の案件と、一覧から外れたが要約ページを残している案件（控え。結果の要約がまだのものだけ）。
+    環境変数 PUBCOM_EXTRA に案件のページIDを入れると、期間の条件なしでその案件も対象にする
+    （公表済みの案件で pubcom-result.yml を試すとき。2026-12-27）。"""
+    def load(path):
+        try:
+            with open(path, encoding="utf-8") as f:
+                return json.load(f)
+        except (OSError, ValueError):
+            return {}
+    extra = os.environ.get("PUBCOM_EXTRA", "")
+    cases = {it.get("id"): it for it in load(PUBCOM_JSON).get("items", [])
+             if (it.get("end") or "") >= SUMMARY_SINCE or it.get("id") == extra}
+    for cid, it in load(PUBCOM_INDEX).get("cases", {}).items():
+        if cid not in cases and not os.path.exists(os.path.join(PUBCOM_RESULT, cid + ".json")):
+            cases[cid] = it
     out = []
-    for it in items:
-        if (it.get("end") or "") < SUMMARY_SINCE or not it.get("url") or not it.get("id"):
+    for cid, it in cases.items():
+        if not it.get("url") or not cid:
             continue
         out.append({
-            "key": "pubcom_cases-" + it["id"],
+            "key": "pubcom_cases-" + cid,
             "pages": [it["url"]],
             "title_re": re.compile(r"^(?!.*(?:提出用紙|様式|記入例)).+"),
             "out_dir": "pubcom_cases",
-            "prefix": it["id"] + "-",
+            "prefix": cid + "-",
+            "result_prefix": cid + "-result-",
         })
     return out
 
@@ -300,6 +316,26 @@ def extract_pdf_text(path):
     return "\n".join(line for line in lines if line)
 
 
+def save_result_table(pdf_path, path, url, title):
+    """「提出された意見と市の考え方」の表を {rows:[{no, op, ans}]} で残す。表が読めない資料なら作らない。"""
+    if not pubcom_result.RESULT_TITLE.search(title):
+        return
+    try:
+        rows = pubcom_result.table(pdf_path)
+    except Exception as e:
+        print(f"  WARN: 表を読めない {url}: {e}", file=sys.stderr)
+        rows = []
+    if not rows:
+        print("  WARN: 意見と回答の表が見つからない（本文だけを残す）", file=sys.stderr)
+        if os.path.exists(path):
+            os.remove(path)
+        return
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump({"url": url, "title": title, "rows": rows}, f, ensure_ascii=False, indent=1)
+        f.write("\n")
+    print(f"  saved {path}（{len(rows)}件）")
+
+
 def main():
     changed = False
     failures = 0
@@ -331,7 +367,9 @@ def main():
                 if not source["title_re"].search(title):
                     continue
                 found += 1
-                slug = slug_for(source, title, pdf_url)
+                # 意見募集の結果の資料は別の名前で残す（計画案の要約の出典に混ぜない。2026-12-27）
+                result = bool(source.get("result_prefix")) and "結果公示" in html and pubcom_result.is_result_title(title)
+                slug = slug_for(dict(source, prefix=source["result_prefix"]) if result else source, title, pdf_url)
                 path = os.path.join(out_dir, slug + ".txt")
                 previous = read_size_label(path)
                 if previous is not None and previous == size:
@@ -348,6 +386,8 @@ def main():
                     continue
                 try:
                     text = extract_pdf_text(pdf_path)
+                    if result:
+                        save_result_table(pdf_path, os.path.join(out_dir, slug + ".table.json"), pdf_url, title)
                 except Exception as e:
                     print(f"  ERROR: PDF を読めない {pdf_url}: {e}", file=sys.stderr)
                     failures += 1

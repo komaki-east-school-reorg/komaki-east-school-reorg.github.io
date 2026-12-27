@@ -5283,8 +5283,17 @@ window.KomakiMine = (function () {
     fetch('./data/pubcom_summary/' + id + '.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }),
     window.KomakiHeadline.apply(main),
     // 東部のいま・ほかの市の実例（どの案件でも使い回す一覧。使っているページだけ）
-    document.querySelector('[data-pcx]') ? fetch('./data/pubcom_examples.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }) : null
+    document.querySelector('[data-pcx]') ? fetch('./data/pubcom_examples.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }) : null,
+    // 意見募集の結果の要約（#result。結果の文があるページだけ。2026-12-27）
+    document.querySelector('#result[data-res]') ? fetch('./data/pubcom_result/' + id + '.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }) : null
   ]).then(function (res) {
+    var rl = (res[3] && res[3].lang) || null;
+    if (rl) document.querySelectorAll('[data-pcr]').forEach(function (el) {
+      var key = el.getAttribute('data-pcr'), own = rl[lang] && get(rl[lang], key), v = own || (rl.en && get(rl.en, key));
+      if (typeof v !== 'string' || !v) return;
+      el.textContent = v;
+      if (own) el.removeAttribute('lang'); else { el.setAttribute('lang', 'en'); el.setAttribute('dir', 'ltr'); }
+    });
     var langs = (res[0] && res[0].lang) || {};
     var d = langs[lang] || langs.en;
     if (!d) return;
@@ -6493,6 +6502,7 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
     srcname:{ja:'小牧市「パブリックコメント」', en:'Komaki City “Public Comments” (Japanese)', pt:'Prefeitura de Komaki “Public Comments” (em japonês)', vi:'Thành phố Komaki “Public Comments” (tiếng Nhật)', tl:'Lungsod ng Komaki “Public Comments” (Hapon)', es:'Municipio de Komaki “Public Comments” (en japonés)', zh:'小牧市“公众意见征集”（日文）', id:'Kota Komaki “Public Comments” (bahasa Jepang)', ko:'고마키시 「퍼블릭 코멘트」(일본어)', ne:'कोमाकी नगर “Public Comments” (जापानी)', tr:'Komaki Belediyesi “Public Comments” (Japonca)', my:'Komaki မြို့ “Public Comments” (ဂျပန်)', ur:'کوماکی شہر “عوامی رائے” (جاپانی)', th:'เมืองโคมากิ “การรับฟังความคิดเห็นสาธารณะ” (ภาษาญี่ปุ่น)'},
     empty:  {ja:'いま、該当する意見募集は見つかっていません。', en:'No matching public comment periods at the moment.', pt:'No momento, não há consultas correspondentes.', vi:'Hiện chưa có đợt lấy ý kiến phù hợp.', tl:'Wala pang katugmang public comment sa ngayon.', es:'Por ahora no hay consultas que correspondan.', zh:'目前没有相关的意见征集。', id:'Saat ini belum ada konsultasi yang sesuai.', ko:'지금은 해당하는 의견 모집이 없습니다.', ne:'अहिले मिल्ने राय सङ्कलन छैन।', tr:'Şu anda uygun bir görüş toplama yok.', my:'ယခု ကိုက်ညီသော အကြံပြုချက် ကောက်ခံမှု မရှိပါ။', ur:'اس وقت عوامی رائے کی کوئی متعلقہ مدت نہیں۔', th:'ขณะนี้ไม่มีการรับฟังความคิดเห็นที่เกี่ยวข้อง'},
     write:  {ja:'この案件で意見を書く（パブコメジェネレータ）→', en:'Write a comment on this (comment generator) →', pt:'Escrever uma opinião sobre esta consulta (gerador) →', vi:'Viết góp ý cho đợt này (công cụ soạn) →', tl:'Sumulat ng komento dito (generator) →', es:'Escribir una opinión sobre esta consulta (generador) →', zh:'就此项目撰写意见（意见生成器）→', id:'Tulis pendapat untuk konsultasi ini (pembuat pendapat) →', ko:'이 안건에 의견 쓰기(의견문 만들기) →', ne:'यस विषयमा राय लेख्नुहोस् (राय बनाउने साधन) →', tr:'Bu konuya görüş yaz (görüş oluşturucu) →', my:'ဤကိစ္စအတွက် အကြံရေးရန် (အကြံပြုစာ ဖန်တီးကိရိယာ) →', ur:'اس پر رائے لکھیں (رائے ساز) ←', th:'เขียนความเห็นในเรื่องนี้ (ตัวช่วยเขียนความเห็น) →'},
+    ressum: {ja:'意見募集の結果の要約を読む →', en:'Read a summary of the results →', pt:'Ler o resumo dos resultados →', vi:'Đọc bản tóm tắt kết quả →', tl:'Basahin ang buod ng resulta →', es:'Leer el resumen de los resultados →', zh:'阅读意见征集结果的摘要 →', id:'Baca ringkasan hasilnya →', ko:'의견 모집 결과 요약 읽기 →', ne:'नतिजाको सारांश पढ्नुहोस् →', tr:'Sonuçların özetini okuyun →', my:'ရလဒ်အကျဉ်းချုပ်ကို ဖတ်ရန် →', ur:'نتائج کا خلاصہ پڑھیں ←', th:'อ่านสรุปผล →'},
     summary:{ja:'この計画案の要約を読む →', en:'Read a plain-language summary of this draft →', pt:'Ler o resumo desta proposta →', vi:'Đọc bản tóm tắt dự thảo này →', tl:'Basahin ang buod ng draft na ito →', es:'Leer el resumen de este borrador →', zh:'阅读这份草案的摘要 →', id:'Baca ringkasan rancangan ini →', ko:'이 계획안의 요약 읽기 →', ne:'यो मस्यौदाको सारांश पढ्नुहोस् →', tr:'Bu taslağın özetini okuyun →', my:'ဤမူကြမ်း၏ အနှစ်ချုပ်ကို ဖတ်ရန် →', ur:'اس مسودے کا خلاصہ پڑھیں ←', th:'อ่านสรุปร่างแผนนี้ →'},
     error:  {ja:'意見募集の一覧を取得できませんでした。', en:'Could not load the public comment list.', pt:'Não foi possível carregar a lista.', vi:'Không tải được danh sách.', tl:'Hindi ma-load ang listahan.', es:'No se pudo cargar la lista.', zh:'无法加载意见征集列表。', id:'Gagal memuat daftar.', ko:'의견 모집 목록을 가져오지 못했습니다.', ne:'सूची लोड गर्न सकिएन।', tr:'Liste yüklenemedi.', my:'စာရင်းကို မဖွင့်နိုင်ပါ။', ur:'عوامی رائے کی فہرست لوڈ نہیں ہو سکی۔', th:'โหลดรายการรับฟังความคิดเห็นไม่สำเร็จ'}
   };
@@ -6516,7 +6526,7 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
 
   // 要約ページへのボタンとパブコメジェネレータへのリンクを1行にそろえる（2026-12-06）
   function actions(it, st) {
-    var a = (SUMMARY[it.id] ? '<a class="pc-summary" href="pubcom/' + esc(it.id) + '.html">' + esc(tt('summary')) + '</a>' : '') +
+    var a = (RESULT[it.id] ? '<a class="pc-summary" href="pubcom/' + esc(it.id) + '.html#result">' + esc(tt('ressum')) + '</a>' : '') + (SUMMARY[it.id] ? '<a class="pc-summary" href="pubcom/' + esc(it.id) + '.html">' + esc(tt('summary')) + '</a>' : '') +
             (st === 'open' && /^\d+$/.test(it.id || '') ? '<a class="pc-write" href="pubcom.html?id=' + esc(it.id) + '">' + esc(tt('write')) + '</a>' : '');
     return a ? '<div class="pc-actions">' + a + '</div>' : '';
   }
@@ -6538,7 +6548,7 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
            '</li>';
   }
 
-  var SUMMARY = {};
+  var SUMMARY = {}, RESULT = {};
   Promise.all([
     fetch('./data/pubcom.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }),
     fetch('./data/pubcom_summary_index.json').then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })
@@ -6546,6 +6556,7 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
     .then(function (res) {
       var data = res[0];
       ((res[1] && res[1].ids) || []).forEach(function (x) { if (/^\d+$/.test(x)) SUMMARY[x] = true; });
+      ((res[1] && res[1].results) || []).forEach(function (x) { if (/^\d+$/.test(x)) RESULT[x] = true; });   // 結果の要約がある案件（2026-12-27）
       var now = today();
       // 募集中・これからを上に、その下に終わったもの（どちらも募集の終わりが遅い順＝JSON の並び）
       var items = (data.items || []).slice();

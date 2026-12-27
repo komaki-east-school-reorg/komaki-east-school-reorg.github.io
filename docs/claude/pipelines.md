@@ -119,6 +119,17 @@ The bottom of **`community.html`** lists the city's community-council event anno
 - **検査**：`check_pubcom_summary.py`（auto_gates check 32 と同じ）→ `build_pubcom_pages.py` ほか生成物 → `auto_gates.py --pubcom-summary`（範囲は要約・資料・生成物・更新履歴だけ、evidence.json の代わりに check 32）→ 監査AI（`auto_pubcom/verdict.json`）→ PR → 承認なら squash で自動マージ（`AUTO_MERGE=false` で保留）。差し戻し・保留・どこかの失敗は Issue 📝 にまとめて知らせる。
 - 更新履歴の1行（`auto_key: "pubcom-summary:<ID>"`、`link: pubcom/<ID>.html`）は `build_pubcom_pages.py` が足す（check 22 は `--pubcom-summary` のときだけ auto_key を認める）。
 
+## パブリックコメントの結果の要約（`.github/workflows/pubcom-result.yml`、2026-12-27）
+
+市が意見募集の結果を公表したら、要約ページ `pubcom/<ID>.html` の上のほうに「意見募集の結果」（`#result`）を足す。全自動（ユーザー決定）。流れと守りは `pubcom-summary.yml` と同じで、concurrency も同じ（同時に走らせない）。**片方を直したら、もう片方も見る。**
+
+- **選び方**：`pubcom_result.py --pending`。要約ページがあり、`data/pubcom.json` の `result` が true（一覧から外れた案件は、結果の PDF が取れているか）で、`data/pubcom_result/<ID>.json` がまだの案件。
+- **資料**：`fetch_pdf_docs.py` が、ページに「結果公示」がある案件の「提出された意見…」「実施結果概要」「計画修正案」を `pubcom_cases/<ID>-result-*.txt` に、意見と回答の表を `<ID>-result-*.table.json`（番号・意見・市の考え方）に残す。**計画案の要約の出典（`<ID>-*.txt`）には混ぜない**（check 32 が止める）。
+- **分け方**（`pubcom_result.py` の `KINDS`）：fix 計画を直した／in すでに計画にある／later 今後の参考・検討／explain 考えや理由を説明／out 対象の外。市の回答を「■見出し」ごとに分け、言い回しで決める。「No.7 の回答のとおり」は先の回答までたどる。AI は `over` で直せるが、引用が要り、fix にする・外すことはできない。
+- **数は機械が入れる**：人数・件数・出し方は市のページから、分け方の数は表から（`pubcom_result_take.py`）。意見0件なら AI を使わず数だけ。
+- **検査**：`check_pubcom_result.py`（check 35）→ 生成 → `auto_gates.py --pubcom-summary` → 監査AI → 自動マージ。失敗は Issue「📝 パブコメ結果の要約の自動作成に失敗 <ID>」。
+- **試し**：`gh workflow run pubcom-result.yml -f id=49830 -f trial=true`。どの案件でも選べて、公開も Issue もしない。できたものは Artifacts の `pubcom-result-<ID>`（`final.json`・`verdict.json`・`brief.md`）。規則やプロンプトを直したら、公表済みの3件（49830 学校再編・46884 小牧駅前・52267 こども計画）で試す。
+
 ## `data/toshikeikaku_east.json`（都市計画の動き・東部地域）
 
 2026-10-17 追加（ユーザー指示）。**`community.html` の `#toshikeikaku`**（「地域の取組」の次。2026-10-31 に review.html から analysis.html へ、**2026-11-07 にユーザー指示で community.html へ**移した。キー名 `rev_s11_h` / `rev_tk_*` は据え置き。古いアンカー `analysis.html#rev-toshikeikaku` / `review.html#rev-toshikeikaku` は MOVED ANCHORS の `RENAMED` が送る。analysis の `#rev-power` の末尾に案内 `rev_tk_moved` がある）に、市の都市計画課の配下（`.../toshiseisakubu/toshikeikaku/1/`：都市計画審議会・景観審議会の会議録、地区計画、公聴会、電子告示、マスタープラン・立地適正化計画、パブコメ）のうち、**題名か本文に東部の地名があるページを更新日の新しい順に5件**（ユーザー指定）並べる。14日以内の更新には「新着」。

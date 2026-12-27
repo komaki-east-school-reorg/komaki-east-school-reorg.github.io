@@ -34,6 +34,7 @@ from build_qa_pages import HREFLANG, SITE, SITE_NAME, chunk  # noqa: E402
 
 OUT_DIR = "pubcom"
 DATA_DIR = "data/pubcom_summary"
+RESULT_DIR = "data/pubcom_result"        # 結果の要約（pubcom-result.yml。2026-12-27）
 SRC_DIR = "data/official_pages/pubcom_cases"
 PUBCOM_JSON = "data/pubcom.json"
 SITE_UPDATES = "data/site-updates.json"
@@ -84,6 +85,82 @@ def summaries():
             d = json.load(f)
         out[str(d["id"])] = d
     return out
+
+
+def results():
+    """案件ID → 結果の要約。要約ページのある案件だけに使う。"""
+    out = {}
+    for p in sorted(glob.glob(os.path.join(RESULT_DIR, "*.json"))):
+        with open(p, encoding="utf-8") as f:
+            d = json.load(f)
+        out[str(d["id"])] = d
+    return out
+
+
+KIND_KEYS = {"fix": "pcs_res_k_fix", "in": "pcs_res_k_in", "later": "pcs_res_k_later", "explain": "pcs_res_k_explain", "out": "pcs_res_k_out"}
+WAY_KEYS = {"post": "pcs_res_post", "mail": "pcs_res_mail", "fax": "pcs_res_fax", "hand": "pcs_res_hand", "form": "pcs_res_form"}
+
+
+def result_section(res, case, k, kh):
+    """結果の節（#result、2026-12-27 ユーザー承認）。市の原文は出さず、当サイトの言葉の要約と数だけ。
+    結果がまだの案件は、募集が終わってから見える1行だけ（main.js が pcs-send-closed を日付で切り替える）。
+    文は data/pubcom_result/<ID>.json の lang（data-pcr）、数は言語によらない。"""
+    if not res:
+        return f'''      <p class="pcs-send-closed" id="result" data-i18n="pcs_res_wait" hidden>{k("pcs_res_wait")}</p>\n''', ""
+    c, j = res.get("counts") or {}, (res.get("lang") or {}).get("ja")
+    lab = lambda key: f'<span data-i18n="{key}">{k(key)}</span>'     # noqa: E731
+    dl = []
+    for key, name in (("people", "pcs_res_people"), ("opinions", "pcs_res_opinions")):
+        if key in c:
+            dl.append(f"<div><dt>{lab(name)}</dt><dd>{c[key]}</dd></div>")
+    ways = [w for w in WAY_KEYS if (c.get("by") or {}).get(w)]
+    if ways:
+        dl.append(f"<div><dt>{lab('pcs_res_by')}</dt><dd class=\"pcs-res-ways\">"
+                  + "".join(f"<span>{lab(WAY_KEYS[w])} {c['by'][w]}</span>" for w in ways) + "</dd></div>")
+    out = [f'        <dl class="pcs-res-n">{"".join(dl)}</dl>'] if dl else []
+    nos = lambda x: (f'<p class="pcs-where">{lab("pcs_res_no")}{", ".join(str(n) for n in x["nos"])}</p>'     # noqa: E731
+                     if x.get("nos") else "")
+    chip = lambda kd: f'<span class="pcs-res-k pcs-res-k--{kd}" data-i18n="{KIND_KEYS[kd]}">{k(KIND_KEYS[kd])}</span>'     # noqa: E731
+    if not j:
+        out.append(f'        <p data-i18n="pcs_res_zero">{k("pcs_res_zero")}</p>')
+    else:
+        out.insert(0, f'        <p class="pcs-res-lead" data-pcr="lead">{E(j["lead"])}</p>')
+        out.append(f'        <h3 class="pcs-res-h" data-i18n="pcs_res_fix_h">{k("pcs_res_fix_h")}</h3>')
+        if res["fix"]:
+            out.append('        <ul class="pcs-res-fix">\n' + "\n".join(
+                f'          <li><p data-pcr="fix.{i}">{E(t)}</p>{nos(x)}</li>'
+                for i, (x, t) in enumerate(zip(res["fix"], j["fix"]))) + "\n        </ul>")
+        else:
+            out.append(f'        <p data-i18n="pcs_res_nofix">{k("pcs_res_nofix")}</p>')
+        out.append(f'        <h3 class="pcs-res-h" data-i18n="pcs_res_topics_h">{k("pcs_res_topics_h")}</h3>')
+        for i, (x, t) in enumerate(zip(res["topics"], j["topics"])):
+            out.append(f'''        <div class="pcs-res-t">
+          <h4 data-pcr="topics.{i}.h">{E(t["h"])}</h4>
+          <p><strong data-i18n="pcs_res_op">{k("pcs_res_op")}</strong><span data-pcr="topics.{i}.op">{E(t["op"])}</span></p>
+          <p><strong data-i18n="pcs_res_ans">{k("pcs_res_ans")}</strong><span data-pcr="topics.{i}.ans">{E(t["ans"])}</span></p>
+          <p class="pcs-res-ks">{"".join(chip(kd) for kd in KIND_KEYS if kd in x["k"])}</p>{nos(x)}
+        </div>''')
+        if res.get("kinds"):
+            top = max(res["kinds"].values()) or 1
+            out.append(f'        <h3 class="pcs-res-h" data-i18n="pcs_res_kinds_h">{k("pcs_res_kinds_h")}</h3>')
+            out.append('        <ul class="pcs-res-bars">\n' + "\n".join(
+                f'          <li>{chip(kd)}<span class="pcs-res-bar" aria-hidden="true"><i class="pcs-res-k--{kd}" style="inline-size:{round(res["kinds"][kd] / top * 100)}%"></i></span><b>{res["kinds"][kd]}</b></li>'
+                for kd in KIND_KEYS) + "\n        </ul>")
+            out.append(f'        <p class="pcs-where" data-i18n="pcs_res_kinds_note">{k("pcs_res_kinds_note")}</p>')
+        out.append(f'        <p class="pcs-auto" data-i18n="pcs_res_note">{k("pcs_res_note")}</p>')
+    out.append(f'        <p><a class="card-link" href="{E(case["url"])}" target="_blank" rel="noopener" data-i18n="pcs_res_city">{k("pcs_res_city")}</a></p>')
+    body = "\n".join(out)
+    return "", f'''  <section class="section section-alt" id="result"{" data-res" if j else ""}>
+    <div class="container pcs-wrap">
+      <h2 class="section-title" data-i18n-html="pcs_res_h">{kh("pcs_res_h")}</h2>
+      <div class="pcs-res">
+        <img class="pcs-res-ill" src="img/illust/voices.svg" alt="" width="160" height="120" loading="lazy" decoding="async">
+{body}
+      </div>
+    </div>
+  </section>
+
+'''
 
 
 def examples():
@@ -155,7 +232,7 @@ def tie_cards(cid, key, r, ties, lib, case, k):
     return "\n".join(out)
 
 
-def page(cid, s, case, ja, frame, lib):
+def page(cid, s, case, ja, frame, lib, res=None):
     url = f"{SITE}{OUT_DIR}/{cid}.html"
     j = s["lang"]["ja"]
     st = short_title(case["title"])
@@ -199,6 +276,7 @@ def page(cid, s, case, ja, frame, lib):
         </div>''')
     rels = "\n".join(rels)
 
+    res_wait, res_html = result_section(res, case, k, kh)
     how = (case.get("submit") or {}).get("how", "")
     how_html = (f'      <p class="pcs-how"><span data-i18n="pcs_send_how">{k("pcs_send_how")}</span>'
                 f'<span lang="ja" translate="no">{E(how)}</span></p>\n') if how else ""
@@ -265,11 +343,11 @@ def page(cid, s, case, ja, frame, lib):
       </dl>
       <p class="pcs-fallback" data-i18n="pcs_ja_only" hidden>{k("pcs_ja_only")}</p>
       <p class="pcs-auto" data-i18n="pcs_auto_note">{k("pcs_auto_note")}</p>
-      <p class="event-page-note" data-i18n="recomposed_note">{k("recomposed_note")}</p>
+{res_wait}      <p class="event-page-note" data-i18n="recomposed_note">{k("recomposed_note")}</p>
     </div>
   </section>
 
-  <section class="section" id="summary">
+{res_html}  <section class="section" id="summary">
     <div class="container pcs-wrap">
       <h2 class="section-title" data-i18n-html="pcs_sum_h">{kh("pcs_sum_h")}</h2>
       <div class="pcs-summary">
@@ -342,7 +420,7 @@ def build():
     allc, _ = cases()
     frame = frame_parts()
     lib = examples()
-    old, kept = kept_cases(), {}
+    old, kept, res = kept_cases(), {}, results()
     pages, order = {}, []
     for cid, s in summaries().items():
         # いまの一覧にあればその情報、無ければ控え（終わった案件のページも残す）
@@ -351,7 +429,7 @@ def build():
             print(f"WARN: 案件 {cid} の情報が data/pubcom.json にも控えにも無い（ページはそのまま残す）", file=sys.stderr)
             continue
         kept[cid] = case
-        pages[f"{OUT_DIR}/{cid}.html"] = page(cid, s, case, ja, frame, lib)
+        pages[f"{OUT_DIR}/{cid}.html"] = page(cid, s, case, ja, frame, lib, res.get(cid))
         order.append((case.get("start", ""), cid))
     order = [c for _, c in sorted(order, reverse=True)]
 
@@ -373,7 +451,7 @@ def build():
     index = json.dumps({"description": "パブリックコメント案件の要約ページがある案件のページID（自動生成・手編集不可。"
                                        "build_pubcom_pages.py が data/pubcom_summary/ から作る）。"
                                        "cases は案件の控えで、募集が終わって市の一覧から外れてもページを残すためのもの（2026-12-13）。",
-                        "ids": sorted(pages_ids(pages)), "ex": ex_by_topic(),
+                        "ids": sorted(pages_ids(pages)), "results": sorted(set(res) & set(pages_ids(pages))), "ex": ex_by_topic(),
                         "cases": {c: kept[c] for c in sorted(kept)}}, ensure_ascii=False, indent=2) + "\n"
     return pages, sm, order, index
 
@@ -420,6 +498,16 @@ def add_site_updates(order):
                       "en": "Plain-language summary page for a draft plan open for public comment",
                       "link": f"{OUT_DIR}/{cid}.html", "auto_key": key})
         seen.add(key)
+    for cid in sorted(set(results()) & set(order)):          # 結果の要約（2026-12-27）
+        key = "pubcom-result:" + cid
+        if key in seen:
+            continue
+        head, tail = "「", "」への意見募集の結果を要約"
+        title, room = short_title(allc[cid]["title"]), UPDATE_MAX_CHARS - len(head) - len(tail)
+        added.append({"date": today, "type": "content", "ja": head + (title if len(title) <= room else title[:room - 1] + "…") + tail,
+                      "en": "Plain-language summary of the results of a public comment period",
+                      "link": f"{OUT_DIR}/{cid}.html#result", "auto_key": key})
+        seen.add(key)
     if not added:
         return 0
     data["updates"] = added + ups
@@ -436,7 +524,7 @@ def pending(skip):
         it = allc[cid]
         if cid in have or cid in skip or (it.get("end") or "") < SUMMARY_SINCE:
             continue
-        if glob.glob(os.path.join(SRC_DIR, f"{cid}-*.txt")):
+        if [p for p in glob.glob(os.path.join(SRC_DIR, f"{cid}-*.txt")) if f"{cid}-result-" not in p]:
             return cid
     return None
 

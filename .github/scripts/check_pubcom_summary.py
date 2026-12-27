@@ -179,6 +179,9 @@ def check_file(path, rules):
         if not isinstance(s, str) or not s.startswith(f"{SRC_DIR}{cid}-") or ".." in s or not s.endswith(".txt"):
             errs.append(f"sources は {SRC_DIR}{cid}-*.txt だけ: {s}")
             continue
+        if f"/{cid}-result-" in s:
+            errs.append(f"意見募集の結果の資料は、計画案の要約の出典に使わない: {s}")
+            continue
         if not os.path.isfile(s):
             errs.append(f"sources のファイルが無い: {s}")
             continue

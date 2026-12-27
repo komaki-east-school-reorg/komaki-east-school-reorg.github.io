@@ -14,7 +14,7 @@ import re
 import subprocess
 import sys
 
-OK = re.compile(r"^(auto_pubcom/(case|summary|need)\.json|data/official_pages/pubcom_cases/[0-9]+-[A-Za-z0-9_-]+\.txt"
+OK = re.compile(r"^(auto_pubcom/(case|summary|need)\.json|data/official_pages/pubcom_cases/[0-9]+-[A-Za-z0-9_-]+\.(txt|table\.json)"
                 r"|data/pubcom_summary/[0-9]+\.json)$")
 
 

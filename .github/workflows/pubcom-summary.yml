@@ -95,7 +95,8 @@ jobs:
         run: |
           pip install --quiet --disable-pip-version-check 'pdfminer.six==20260107'
           python3 .github/scripts/fetch_pdf_docs.py --only="pubcom_cases-$ID" || true
-          ls data/official_pages/pubcom_cases/"$ID"-*.txt > /tmp/sources.txt 2>/dev/null || true
+          # 意見募集の結果の資料（<ID>-result-*）は、計画案の要約には使わない（結果は pubcom-result.yml）
+          ls data/official_pages/pubcom_cases/"$ID"-*.txt 2>/dev/null | grep -v -- "/$ID-result-" > /tmp/sources.txt || true
           if [ ! -s /tmp/sources.txt ]; then
             echo "::error::$ID の資料の本文が取れていません"; exit 1
           fi

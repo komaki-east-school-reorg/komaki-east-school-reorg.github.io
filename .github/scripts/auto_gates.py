@@ -75,7 +75,7 @@ ALLOWED_GENERATED = re.compile(r"^(data/i18n/pages/[A-Za-z0-9-]+\.[A-Za-z-]+\.js
 # check_pubcom_summary.py（【事実】の引用が資料の本文に実在するか）で行う。
 PUBCOM_MODE = "--pubcom-summary" in sys.argv
 PUBCOM_ALLOWED = re.compile(r"^(pubcom/\d+\.html|data/pubcom_summary/\d+\.json|data/pubcom_summary_index\.json"
-                            r"|data/official_pages/pubcom_cases/\d+-[A-Za-z0-9_-]+\.txt|data/site-updates\.json"
+                            r"|data/pubcom_result/\d+\.json|data/official_pages/pubcom_cases/\d+-[A-Za-z0-9_-]+\.(?:txt|table\.json)|data/site-updates\.json"
                             r"|data/i18n/pages/[A-Za-z0-9-]+\.[A-Za-z-]+\.json|sitemap\.xml|feed\.xml"
                             r"|data/search/[A-Za-z-]+\.json|data/crosslinks/[a-z0-9-]+\.json|llms\.txt|llms-full\.txt)$")
 
@@ -1165,6 +1165,8 @@ def main():
     # data/pubcom_summary/*.json は AI が書くので、形・【事実】の引用の実在・数字・表記を決定的に確かめ、
     # pubcom/*.html・sitemap.xml の PUBCOM ブロック・data/pubcom_summary_index.json が最新かを見る。
     for script, args, label in ((".github/scripts/check_pubcom_summary.py", [], "パブコメの要約"),
+                                # 35. 結果の要約（2026-12-27）：根拠の引用・数・原文の写し・分け方の言い回し
+                                (".github/scripts/check_pubcom_result.py", [], "パブコメの結果の要約"),
                                 (".github/scripts/build_pubcom_pages.py", ["--check"], "パブコメの要約ページ")):
         r = subprocess.run([sys.executable, script] + args, capture_output=True, text=True)
         if r.returncode != 0:
@@ -1490,8 +1492,8 @@ def main():
                     keys22 = {"date", "type", "ja", "en", "link"} | set(TR22) | ({"auto_key"} if PUBCOM_MODE else set())
                     if not isinstance(it, dict) or set(it) - keys22:
                         bad22.append(f"使えるのは {' / '.join(sorted(keys22))} だけ: {it!r}"[:160]); continue
-                    if "auto_key" in it and not re.fullmatch(r"pubcom-summary:\d+", str(it["auto_key"])):
-                        bad22.append(f"auto_key は pubcom-summary:<ID> だけ: {it['auto_key']!r}")
+                    if "auto_key" in it and not re.fullmatch(r"pubcom-(?:summary|result):\d+", str(it["auto_key"])):
+                        bad22.append(f"auto_key は pubcom-summary:<ID> / pubcom-result:<ID> だけ: {it['auto_key']!r}")
                     if "link" in it and not re.fullmatch(r"(?:pubcom/\d+|[a-z0-9-]+)\.html(#[A-Za-z0-9_-]+)?", str(it["link"])):
                         bad22.append(f"link はサイト内の「ページ.html(#id)」だけ: {it['link']!r}"[:160])
                     try:
@@ -1530,11 +1532,11 @@ def main():
     # --- 7. 出典実在チェック ---
     if PUBCOM_MODE:
         # 要約の【事実】の引用は check 32（check_pubcom_summary.py）が資料の本文と照らした
-        summaries = [p for p in changed if re.fullmatch(r"data/pubcom_summary/\d+\.json", p)]
+        summaries = [p for p in changed if re.fullmatch(r"data/pubcom_(?:summary|result)/\d+\.json", p)]
         if not summaries:
-            fail("要約の作成なのに data/pubcom_summary/<ID>.json の変更が無い")
+            fail("要約の作成なのに data/pubcom_summary/<ID>.json・data/pubcom_result/<ID>.json の変更が無い")
         else:
-            ok(f"出典は check 32 で確認済み（{', '.join(summaries)}）")
+            ok(f"出典は check 32・35 で確認済み（{', '.join(summaries)}）")
     elif not os.path.exists(EVIDENCE):
         fail(f"{EVIDENCE} がない（変更には出典が必須）")
     else:
