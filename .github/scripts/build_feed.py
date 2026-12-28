@@ -101,7 +101,7 @@ def collect():
         t = it.get("title", "")
         if d and t:
             out.append((d, f"東部まちづくり：{t}", "東部まちづくりの動き",
-                        "community.html#community-actions", entry_id("tobu", d, t)))
+                        "community.html#tobu-machi", entry_id("tobu", d, t)))
     for it in load("data/site-updates.json").get("updates", []):
         if it.get("type") == "fix":
             continue

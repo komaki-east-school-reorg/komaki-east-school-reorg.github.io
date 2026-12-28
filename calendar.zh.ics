@@ -561,6 +561,17 @@ DESCRIPTION:这些日程由居民自发运营的网站整理。正式通
 URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=zh
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-22-komaki-saihen@komaki-east-school-reorg.github.io
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270123
+SUMMARY:关于尾张都市计划桃花台地区计划变更方案的公
+ 开查阅（城市规划・草案公开查阅）
+DESCRIPTION:这些日程由居民自发运营的网站整理。正式通
+ 知请以市里寄送的文件为准。
+URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=zh
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-24-komaki-saihen@komaki-east-school-reorg.github.io
 DTSTAMP:20270124T000000Z
 DTSTART:20270124T040000Z
@@ -584,6 +595,17 @@ DESCRIPTION:这些日程由居民自发运营的网站整理。正式通
 LOCATION:大草会馆
 URL:https://www.city.komaki.aichi.jp/admin/soshiki/kenkouikigai/sasaeai/3
  /3_2/chiikikyougikaievent/52817.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-29-komaki-saihen@komaki-east-school-reorg.github.io
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:关于尾张都市计划桃花台地区计划变更方案的公
+ 开查阅（城市规划・意见书提交截止）
+DESCRIPTION:这些日程由居民自发运营的网站整理。正式通
+ 知请以市里寄送的文件为准。
+URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=zh
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-28-komaki-saihen@komaki-east-school-reorg.github.io

@@ -616,6 +616,18 @@ DESCRIPTION:이 예정은 뜻있는 주민들의 사이트가 정리한
 URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=ko
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-22-komaki-saihen@komaki-east-school-reorg.github.io
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270123
+SUMMARY:오와리 도시계획 도카다이 지구계획 변경안 공람
+  안내(도시계획・안 열람)
+DESCRIPTION:이 예정은 뜻있는 주민들의 사이트가 정리한 
+ 것입니다. 정식 안내는 시에서 도착하는 서류로 확인
+ 해 주세요.
+URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=ko
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-24-komaki-saihen@komaki-east-school-reorg.github.io
 DTSTAMP:20270124T000000Z
 DTSTART:20270124T040000Z
@@ -641,6 +653,18 @@ DESCRIPTION:이 예정은 뜻있는 주민들의 사이트가 정리한
 LOCATION:오쿠사 회관
 URL:https://www.city.komaki.aichi.jp/admin/soshiki/kenkouikigai/sasaeai/3
  /3_2/chiikikyougikaievent/52817.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-29-komaki-saihen@komaki-east-school-reorg.github.io
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:오와리 도시계획 도카다이 지구계획 변경안 공람
+  안내(도시계획・의견서 마감)
+DESCRIPTION:이 예정은 뜻있는 주민들의 사이트가 정리한 
+ 것입니다. 정식 안내는 시에서 도착하는 서류로 확인
+ 해 주세요.
+URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=ko
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-28-komaki-saihen@komaki-east-school-reorg.github.io

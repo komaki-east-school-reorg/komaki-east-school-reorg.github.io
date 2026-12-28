@@ -2,6 +2,23 @@
 
 > `CLAUDE.md` から移した詳細（2026-11-28）。この作業をするときに読む。要点と禁止事項は `CLAUDE.md` にある。
 
+## ページの並びと、置き場所の決め方（2026-12-28 ユーザー決定「目的ごとにまとめ直す」）
+
+ページは4つのまとまりの順に並べる。**節やコーナーを足すときは、どのまとまりに当たるかで置き場所を決める**（足した順に下へ積まない）。
+
+| まとまり | 節（この順） |
+|---|---|
+| ① 地域協議会 | `#what` / `#schools` / `#changes` / `#qa` / 一般に言われていること |
+| ② 参加できる催し | `#council-events`（協議会のイベント）→ `#community-actions`（地域の取組、`#past-events`） |
+| ③ まちの計画と意見募集 | `#pubcom`（パブリックコメント）→ `#toshikeikaku`（都市計画の動き）→ `#tobu-machi`（東部まちづくりの動き、`#tobu-cases`、`#platform`）→ `#tobu-kousou` |
+| ④ 地域のレガシー | `#legacy`（季節めぐり・カード・クイズ） |
+
+- **理由**：直す前はスマートフォンで約58画面分あり、22画面分のレガシーが中ほどにあったため、「地域の取組」は35画面目、「都市計画の動き」は49画面目だった。日付のある動き（②③）を先に、いつ読んでもよいもの（④）を後ろに置く。トップの帯の3つのジャンル（学校再編／地域の催し／まちの計画・意見募集）の行き先ともそろう。
+- **パブリックコメントの一覧は `council.html` から移した**（募集しているのは議会ではなく市）。`council.html#council-voice` に案内の1行（`council_pc_moved`）があり、古い `council.html#pubcom` は MOVED ANCHORS の `RENAMED` が送る。
+- **「東部まちづくりの動き」は「地域の取組」の下半分から独立した節（`#tobu-machi`、h2）にした。** `index.html` では今までどおり「地域の取組」の下に出る。`#tobu-actions-container` の id は変えていない。
+- **「地域の取組」に自動で足すのは、協議会の催し（`council`）と桃花台を考える会の催し（`tokadai`）だけ**（COMMUNITY ACTIONS が種類を名指しで選ぶ）。市の日程（都市計画・意見募集・東部まちづくり）は入れない — 12/27 に東部まちづくりの日程を予定へ足したとき、市の委員公募などが「住民有志」として混ざったため、「外す種類」ではなく「出す種類」で選ぶ形に直した（2026-12-28）。
+- 節の背景（`section-alt`）は1つおきに付ける。並べ替えたら付け直す。目次の下のカード（`.ill-steps`）もこの順。
+
 ## `data/community_actions.json` (地域の取組)
 
 The **地域の取組 section on `community.html`**, directly below the 地域協議会のイベント案内 corner, lists things done in the district — resident-run events, council events, children's centres, temples and so on. Closing-school events are where it started, but it is not limited to them. A private organiser's personal details (e.g. where the head lives) are never written, even when they were the reason for the badge. An event not tied to one school district shows 「ALL」 on its 学校区 line. Hand-maintained; rendered by the COMMUNITY ACTIONS block in `js/main.js`. Past events drop off the list automatically (`date` compared with today).
@@ -67,7 +84,7 @@ The **地域の取組 section on `community.html`**, directly below the 地域�
 
 ## `community.html#tobu-kousou`（東部振興構想の見直しと桃花台の土地利用）
 
-2026-11-15 追加（ユーザー指示）。令和8年度第3回 東部まちづくり審議会（2026-11-12）の会議資料にもとづく**【事実】だけの節**（「地域の取組」と「都市計画の動き」のあいだ）。東部振興構想（2022〜2031年度）の中間見直し（案）と、桃花台の戸建て住宅地（地区計画のA・B地区）で開ける店の種類を広げる地区計画の変更（案）を、当サイトの言葉で書き直して載せる。**どちらも案の段階** — 時点 `comm_kz_asof`、「市の資料から」のマーク `comm_kz_tag`、緑の左帯。
+2026-11-15 追加（ユーザー指示）。令和8年度第3回 東部まちづくり審議会（2026-11-12）の会議資料にもとづく**【事実】だけの節**（「東部まちづくりの動き」の次）。東部振興構想（2022〜2031年度）の中間見直し（案）と、桃花台の戸建て住宅地（地区計画のA・B地区）で開ける店の種類を広げる地区計画の変更（案）を、当サイトの言葉で書き直して載せる。**どちらも案の段階** — 時点 `comm_kz_asof`、「市の資料から」のマーク `comm_kz_tag`、緑の左帯。
 
 - **出典は `data/official_pages/tobu_shingikai/`**（`fetch_pdf_docs.py` の `tobu-shingikai` 群。資料2〜9と参考資料だけを取り、**委員名簿（資料1）と次第は取り込まない** — 個人名の一覧のため）。図や地図の中の文字は読めていない（`comm_kz_src` に明記）。出典リンクは9本目の許可URL（会議資料のページ、このページ限定）。
 - **当サイトの考えはここに書かない。** analysis.html の `#rev-e7`（検証「構想の中間見直し（案）で変わること・変わらないこと」）と `#rev-p8`（提案「県営住宅の空き住戸を、子育てを始める世帯の住まいにも」）、年表 `rev_y16`、質問集 `rev_o41`〜`43` に置き、節の末尾の `comm_kz_more` で送る。

@@ -571,6 +571,18 @@ DESCRIPTION:Estas fechas las ha reunido un sitio vecinal. Confirme el avi
 URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=es
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-22-komaki-saihen@komaki-east-school-reorg.github.io
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270123
+SUMMARY:Exhibición pública de la propuesta de modificación del Plan Di
+ strital de Tokadai del Plan Urbano de Owari (planificación urbana: cons
+ ulta del borrador)
+DESCRIPTION:Estas fechas las ha reunido un sitio vecinal. Confirme el avi
+ so oficial en los documentos que le envíe el ayuntamiento.
+URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=es
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-24-komaki-saihen@komaki-east-school-reorg.github.io
 DTSTAMP:20270124T000000Z
 DTSTART:20270124T040000Z
@@ -597,6 +609,18 @@ DESCRIPTION:Estas fechas las ha reunido un sitio vecinal. Confirme el avi
 LOCATION:Salón Okusa
 URL:https://www.city.komaki.aichi.jp/admin/soshiki/kenkouikigai/sasaeai/3
  /3_2/chiikikyougikaievent/52817.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-29-komaki-saihen@komaki-east-school-reorg.github.io
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Exhibición pública de la propuesta de modificación del Plan Di
+ strital de Tokadai del Plan Urbano de Owari (planificación urbana: fech
+ a límite para opiniones por escrito)
+DESCRIPTION:Estas fechas las ha reunido un sitio vecinal. Confirme el avi
+ so oficial en los documentos que le envíe el ayuntamiento.
+URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=es
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-28-komaki-saihen@komaki-east-school-reorg.github.io

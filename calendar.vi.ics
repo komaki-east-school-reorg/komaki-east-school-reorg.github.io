@@ -626,6 +626,19 @@ DESCRIPTION:Các mốc thời gian này do một trang do người dân l
 URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=vi
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-22-komaki-saihen@komaki-east-school-reorg.github.io
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270123
+SUMMARY:Công bố để xem xét đề xuất thay đổi Quy hoạch kh
+ u vực Tokadai thuộc Quy hoạch đô thị Owari (quy hoạch đô t
+ hị: công khai dự thảo)
+DESCRIPTION:Các mốc thời gian này do một trang do người dân l
+ ập tổng hợp. Hãy kiểm tra thông báo chính thức trong giấ
+ y tờ thành phố gửi.
+URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=vi
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-24-komaki-saihen@komaki-east-school-reorg.github.io
 DTSTAMP:20270124T000000Z
 DTSTART:20270124T040000Z
@@ -653,6 +666,19 @@ DESCRIPTION:Các mốc thời gian này do một trang do người dân l
 LOCATION:Hội quán Okusa
 URL:https://www.city.komaki.aichi.jp/admin/soshiki/kenkouikigai/sasaeai/3
  /3_2/chiikikyougikaievent/52817.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-29-komaki-saihen@komaki-east-school-reorg.github.io
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Công bố để xem xét đề xuất thay đổi Quy hoạch kh
+ u vực Tokadai thuộc Quy hoạch đô thị Owari (quy hoạch đô t
+ hị: hạn nộp ý kiến bằng văn bản)
+DESCRIPTION:Các mốc thời gian này do một trang do người dân l
+ ập tổng hợp. Hãy kiểm tra thông báo chính thức trong giấ
+ y tờ thành phố gửi.
+URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=vi
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-28-komaki-saihen@komaki-east-school-reorg.github.io

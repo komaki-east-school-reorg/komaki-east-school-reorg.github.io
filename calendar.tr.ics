@@ -614,6 +614,19 @@ DESCRIPTION:Bu tarihler bölge sakinlerinin yürüttüğü bir sitede der
 URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=tr
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-22-komaki-saihen@komaki-east-school-reorg.github.io
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270123
+SUMMARY:Owari Kent Planı Tokadai Bölge Planı değişiklik taslağını
+ n askıya çıkarılması hakkında (şehir planlaması: taslak inceleme
+ ye açık)
+DESCRIPTION:Bu tarihler bölge sakinlerinin yürüttüğü bir sitede der
+ lenmiştir. Resmî duyuru için belediyenin gönderdiği belgelere bakı
+ n.
+URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=tr
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-24-komaki-saihen@komaki-east-school-reorg.github.io
 DTSTAMP:20270124T000000Z
 DTSTART:20270124T040000Z
@@ -639,6 +652,19 @@ DESCRIPTION:Bu tarihler bölge sakinlerinin yürüttüğü bir sitede der
 LOCATION:Okusa Salonu
 URL:https://www.city.komaki.aichi.jp/admin/soshiki/kenkouikigai/sasaeai/3
  /3_2/chiikikyougikaievent/52817.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-29-komaki-saihen@komaki-east-school-reorg.github.io
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Owari Kent Planı Tokadai Bölge Planı değişiklik taslağını
+ n askıya çıkarılması hakkında (şehir planlaması: yazılı görü
+ ş için son gün)
+DESCRIPTION:Bu tarihler bölge sakinlerinin yürüttüğü bir sitede der
+ lenmiştir. Resmî duyuru için belediyenin gönderdiği belgelere bakı
+ n.
+URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=tr
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-28-komaki-saihen@komaki-east-school-reorg.github.io

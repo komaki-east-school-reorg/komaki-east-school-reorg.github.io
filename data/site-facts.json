@@ -285,7 +285,7 @@
     },
     {
       "slug_prefix": "admin-shisei-shisei-2-",
-      "topic": "市のパブリックコメント（広報広聴課・監視のみ。2026-12-02 から配下全体）。東部・市全体の計画・教育・子どもに関わる案件は build_pubcom.py が data/pubcom.json に自動で反映し、council.html#pubcom・スケジュール・カレンダー・トップの帯・更新履歴に自動で載るので、events.json や schedule.html に手で書かない。東部振興構想の案件の結果が公示されたら community.html#tobu-kousou の囲み（comm_kz_pc_*）を事実の書き方に直す",
+      "topic": "市のパブリックコメント（広報広聴課・監視のみ。2026-12-02 から配下全体）。東部・市全体の計画・教育・子どもに関わる案件は build_pubcom.py が data/pubcom.json に自動で反映し、community.html#pubcom・スケジュール・カレンダー・トップの帯・更新履歴に自動で載るので、events.json や schedule.html に手で書かない。東部振興構想の案件の結果が公示されたら community.html#tobu-kousou の囲み（comm_kz_pc_*）を事実の書き方に直す",
       "targets": [
         "tobu_kousou"
       ]

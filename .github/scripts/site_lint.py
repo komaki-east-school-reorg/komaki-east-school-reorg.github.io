@@ -924,7 +924,7 @@ def pubcom_pending():
 
 
 def pubcom_summary_missing():
-    """一覧（council.html#pubcom）に載る募集中の案件で、要約ページ（pubcom/<ID>.html）が無いもの（2026-12-06）。
+    """一覧（community.html#pubcom）に載る募集中の案件で、要約ページ（pubcom/<ID>.html）が無いもの（2026-12-06）。
     ふつうは pubcom-summary.yml が翌日までに作る。残っていれば、失敗の Issue（📝）か、資料の取り込みを見る。"""
     try:
         items = json.load(open("data/pubcom.json", encoding="utf-8")).get("items", [])
@@ -941,6 +941,14 @@ def pubcom_summary_missing():
     return out
 
 
+def toshi_unread_dates():
+    """都市計画の東部に関係するページにある、これからの日付のうち、スケジュールに載っていないもの（2026-12-28）。
+    市の書き方が変わると build_toshikeikaku.py が日程を読み落とすので、だまって抜けないように知らせる。"""
+    import build_toshikeikaku
+    return cap([f"{slug}「{title}」に {d}（{line}）— 予定にあたる日付なら build_toshikeikaku.py の読み取りを広げる"
+                for slug, title, d, line in build_toshikeikaku.unread_dates()])
+
+
 CHECKS = [
     ("東部たんけんクイズのデータ", quiz_data),
     ("東部たんけんクイズが3ページで表示されるか", quiz_runs),
@@ -949,6 +957,7 @@ CHECKS = [
     ("サイト内リンクの切れ", broken_links),
     ("使われていない辞書のキー", unused_keys),
     ("訳の抜け（言語・こどもむけ）", missing_translations),
+    ("都市計画のページにあって、予定に載っていないこれからの日付", toshi_unread_dates),
     ("言語の一覧の食い違い", lang_lists),
     ("対応言語の数の書き方", language_counts),
     ("meta description の長さ", meta_desc_length),

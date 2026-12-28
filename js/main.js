@@ -14,6 +14,8 @@
   var RENAMED = {
     'review#rev-toshikeikaku': 'community.html#toshikeikaku',
     'analysis#rev-toshikeikaku': 'community.html#toshikeikaku',
+    // 2026-12-28：パブリックコメント（意見募集）の一覧を council.html から community.html へ移した
+    'council#pubcom': 'community.html#pubcom',
     // 2026-11-14：「中高一貫という形」の見出しに id を付けた（それまでは目次が作る toc-… だった）
     'nationwide#toc-nationwide_s5b_h': 'nationwide.html#nw-chuko'
   };
@@ -658,13 +660,15 @@ window.KomakiTokadaiEvents = (function () {
   var TAG_COUNCIL = {ja:'（地域協議会）', en:' (community council)', pt:' (conselho comunitário)', vi:' (hội đồng cộng đồng)', tl:' (konseho ng komunidad)', es:' (consejo comunitario)', zh:'（地区协议会）', id:' (dewan komunitas)', ko:'(지역 협의회)', ne:' (सामुदायिक परिषद्)', tr:' (bölge konseyi)', my:' (ဒေသဆိုင်ရာ ကောင်စီ)', ur:' (کمیونٹی کونسل)', th:' (สภาชุมชน)'};
   /* 都市計画の動き（東部地域）の決まった日程（2026-10-18 ユーザー指示）。data/toshikeikaku_east.json の
      events（毎日自動生成）。src.kind が 'toshi'。role が day＝1日の予定（審議会・公聴会の開催日）、
-     viewing＝案の閲覧・縦覧期間、pubcom＝意見募集期間。期間は events.json の月単位の予定と同じく
+     viewing＝案の閲覧・縦覧期間、pubcom＝意見募集期間、opinion＝意見書の締切（1日の予定。2026-12-28 ユーザー決定。
+     notes に arrive＝必着・limited＝出せるのは利害関係のある人だけ、があれば schedule.html の一覧が添え書きを出す）。期間は events.json の月単位の予定と同じく
      キー＝終わりの日・start＝始まりの日で、"day" を付けない（.ics の日カード・「あと◯日」には入らない）。
      span: true は「始まりと終わりの日が決まった期間」の印で、帯と一覧が日付まで出すのに使う。 */
   var TAG_TOSHI = {
     day:     {ja:'（都市計画）', en:' (city planning)', pt:' (planejamento urbano)', vi:' (quy hoạch đô thị)', tl:' (pagpaplano ng lungsod)', es:' (planificación urbana)', zh:'（城市规划）', id:' (tata kota)', ko:'(도시계획)', ne:' (सहरी योजना)', tr:' (şehir planlaması)', my:' (မြို့ပြစီမံကိန်း)', ur:' (شہری منصوبہ بندی)', th:' (ผังเมือง)'},
     viewing: {ja:'（都市計画・案の閲覧）', en:' (city planning: draft open for viewing)', pt:' (planejamento urbano: consulta à proposta)', vi:' (quy hoạch đô thị: công khai dự thảo)', tl:' (pagpaplano ng lungsod: pagtingin sa draft)', es:' (planificación urbana: consulta del borrador)', zh:'（城市规划・草案公开查阅）', id:' (tata kota: draf dapat dilihat)', ko:'(도시계획・안 열람)', ne:' (सहरी योजना: मस्यौदा अवलोकन)', tr:' (şehir planlaması: taslak incelemeye açık)', my:' (မြို့ပြစီမံကိန်း: မူကြမ်း ကြည့်ရှုခြင်း)', ur:' (شہری منصوبہ بندی: مسودہ دیکھنے کے لیے دستیاب)', th:' (ผังเมือง: เปิดให้ดูร่าง)'},
-    pubcom:  {ja:'（都市計画・意見募集）', en:' (city planning: public comments)', pt:' (planejamento urbano: consulta pública)', vi:' (quy hoạch đô thị: lấy ý kiến)', tl:' (pagpaplano ng lungsod: pagtanggap ng opinyon)', es:' (planificación urbana: consulta pública)', zh:'（城市规划・征求意见）', id:' (tata kota: konsultasi publik)', ko:'(도시계획・의견 모집)', ne:' (सहरी योजना: राय सङ्कलन)', tr:' (şehir planlaması: görüş toplama)', my:' (မြို့ပြစီမံကိန်း: အကြံပြုချက် ကောက်ခံခြင်း)', ur:' (شہری منصوبہ بندی: عوامی رائے)', th:' (ผังเมือง: รับฟังความคิดเห็น)'}
+    pubcom:  {ja:'（都市計画・意見募集）', en:' (city planning: public comments)', pt:' (planejamento urbano: consulta pública)', vi:' (quy hoạch đô thị: lấy ý kiến)', tl:' (pagpaplano ng lungsod: pagtanggap ng opinyon)', es:' (planificación urbana: consulta pública)', zh:'（城市规划・征求意见）', id:' (tata kota: konsultasi publik)', ko:'(도시계획・의견 모집)', ne:' (सहरी योजना: राय सङ्कलन)', tr:' (şehir planlaması: görüş toplama)', my:' (မြို့ပြစီမံကိန်း: အကြံပြုချက် ကောက်ခံခြင်း)', ur:' (شہری منصوبہ بندی: عوامی رائے)', th:' (ผังเมือง: รับฟังความคิดเห็น)'},
+    opinion: {ja:'（都市計画・意見書の締切）', en:' (city planning: deadline for written opinions)', pt:' (planejamento urbano: prazo para opiniões por escrito)', vi:' (quy hoạch đô thị: hạn nộp ý kiến bằng văn bản)', tl:' (pagpaplano ng lungsod: huling araw ng nakasulat na opinyon)', es:' (planificación urbana: fecha límite para opiniones por escrito)', zh:'（城市规划・意见书提交截止）', id:' (tata kota: batas akhir pendapat tertulis)', ko:'(도시계획・의견서 마감)', ne:' (सहरी योजना: लिखित राय बुझाउने अन्तिम मिति)', tr:' (şehir planlaması: yazılı görüş için son gün)', my:' (မြို့ပြစီမံကိန်း: စာဖြင့် အကြံပြုချက် ပေးပို့ရန် နောက်ဆုံးရက်)', ur:' (شہری منصوبہ بندی: تحریری رائے کی آخری تاریخ)', th:' (ผังเมือง: กำหนดส่งความเห็นเป็นลายลักษณ์อักษร)'}
   };
   /* パブリックコメント（意見募集）のピックアップ（2026-12-02 ユーザー指示）。data/pubcom.json の events
      （毎日自動生成）。src.kind が 'pubcom'。募集期間を span: true の期間として足す。
@@ -704,9 +708,9 @@ window.KomakiTokadaiEvents = (function () {
           return {title: e.title, place: e.place || '', date_note: e.when || '', date: e.date, url: e.url || '', kind: 'council'};
         });
         var toshi = ((res[3] && res[3].events) || []).filter(function (e) {
-          return TAG_TOSHI[e.role] && ISO.test(e.date || '') && (e.role === 'day' || ISO.test(e.start || ''));
+          return TAG_TOSHI[e.role] && ISO.test(e.date || '') && (e.role === 'day' || e.role === 'opinion' || ISO.test(e.start || ''));
         }).map(function (e) {
-          return {title: e.title, place: '', date_note: e.date_note || '', date: e.date, start: e.start || '', role: e.role, url: e.url || '', kind: 'toshi'};
+          return {title: e.title, place: '', date_note: e.date_note || '', date: e.date, start: e.start || '', role: e.role, notes: e.notes || [], url: e.url || '', kind: 'toshi'};
         });
         var pubcom = ((res[4] && res[4].events) || []).filter(function (e) {
           return ISO.test(e.date || '') && ISO.test(e.start || '');
@@ -720,7 +724,7 @@ window.KomakiTokadaiEvents = (function () {
         });
         return tokadai.concat(council, toshi, pubcom, tobu).map(function (t) {
           var tags = t.kind === 'council' ? TAG_COUNCIL : t.kind === 'toshi' ? TAG_TOSHI[t.role] : t.kind === 'pubcom' ? TAG_PUBCOM : t.kind === 'tobu' ? TAG_TOBU[t.role] : TAG;
-          var ev = ((t.kind === 'toshi' || t.kind === 'tobu') && t.role !== 'day') || t.kind === 'pubcom' ? {start: t.start, span: true} : {day: true};
+          var ev = ((t.kind === 'toshi' || t.kind === 'tobu') && t.role !== 'day' && t.role !== 'opinion') || t.kind === 'pubcom' ? {start: t.start, span: true} : {day: true};
           if (t.until) ev.until = t.until;
           // 「📅 カレンダーに追加」（KomakiIcs.entry）用の付帯情報。地域協議会の催しは community.html の
           // 各行と同じ UID にして、どちらから取り込んでも二重にならないようにする。時刻は読めたときだけ。
@@ -774,7 +778,12 @@ window.KomakiEvents = function () {
       // 協議会の催しは、手書き側が協議会名の前置きを外した題名で書いていることがある
       // （「光ヶ丘小学校区地域協議会 新学校区交流 …」→「新学校区交流 …（地域協議会）」）ので両方で照らす
       var names = window.KomakiTokadaiEvents.names(x.src.title);
-      if (list.some(function (e) { return e && e.ja && names.some(function (n) { return e.ja.indexOf(n) === 0; }); })) return;
+      // 都市計画どうしは、同じ題名でも種類が違えば別の予定（縦覧の最終日と意見書の締切が同じ日になる案件がある。2026-12-28）
+      if (list.some(function (e) {
+        if (!e || !e.ja) return false;
+        if (e._kind === 'toshi' && x.src.kind === 'toshi') return e.ja === x.ev.ja;
+        return names.some(function (n) { return e.ja.indexOf(n) === 0; });
+      })) return;
       list.push(x.ev);
       events[x.key] = list.length === 1 ? list[0] : list;
       extra.push(x);
@@ -1354,6 +1363,11 @@ window.KomakiGrade = (function () {
     tr:'Belediyenin Şehir Planlama Bölümü’nün doğu bölgesiyle ilgili duyurduğu tarih. Bkz. {a}şehir planlaması gelişmeleri (doğu bölgesi){/a}.',
     my:'မြို့တော်၏ မြို့ပြစီမံကိန်းဌာနက ထုတ်ပြန်ထားသော အရှေ့ပိုင်းဒေသနှင့် သက်ဆိုင်သည့် ရက်စွဲ။ {a}မြို့ပြစီမံကိန်း လှုပ်ရှားမှုများ (အရှေ့ပိုင်း){/a} ကြည့်ပါ။', ur:'مشرقی علاقے سے متعلق معاملے کے لیے شہر کے شعبۂ شہری منصوبہ بندی کی شائع کردہ تاریخ۔ دیکھیں {a}شہری منصوبہ بندی کی تازہ معلومات (مشرقی علاقہ){/a}۔', th:'วันที่ที่ฝ่ายผังเมืองของเมืองประกาศสำหรับเรื่องที่เกี่ยวกับเขตตะวันออก ดู {a}ความเคลื่อนไหวด้านผังเมือง (เขตตะวันออก){/a}'
   };
+  // 都市計画の意見書の締切に添える1行（events の notes。2026-12-28 ユーザー決定）
+  var NOTE_TOSHI = {
+    arrive:  {ja:'この日までに届いたものが受け付けられます（必着）。', en:'Opinions must arrive by this date.', pt:'As opiniões precisam chegar até esta data.', vi:'Ý kiến phải đến nơi chậm nhất vào ngày này.', tl:'Dapat makarating ang mga opinyon sa petsang ito o bago nito.', es:'Las opiniones deben llegar a más tardar en esta fecha.', zh:'意见书须在当天之前（含当天）送达。', id:'Pendapat harus sudah diterima paling lambat tanggal ini.', ko:'이날까지 도착한 것만 접수됩니다(필착).', ne:'राय यो मितिसम्म पुगिसक्नुपर्छ।', tr:'Görüşlerin en geç bu tarihte ulaşmış olması gerekir.', my:'အကြံပြုချက်များသည် ဤရက်နောက်ဆုံးထား၍ ရောက်ရှိရပါမည်။', ur:'رائے اس تاریخ تک پہنچ جانی چاہیے۔', th:'ความเห็นต้องส่งถึงภายในวันนี้'},
+    limited: {ja:'意見書を出せるのは、区域内の土地の所有者など、利害関係のある人に限られます。', en:'Only landowners in the area and others with a legal interest may submit one.', pt:'Só podem enviar os proprietários de terrenos na área e outras pessoas com interesse legal.', vi:'Chỉ chủ đất trong khu vực và những người có quyền lợi liên quan theo luật mới được nộp.', tl:'Ang mga may-ari ng lupa sa lugar at iba pang may legal na interes lamang ang maaaring magsumite.', es:'Solo pueden presentarlas los propietarios de terrenos de la zona y otras personas con interés legal.', zh:'仅限区域内的土地所有者等利害关系人提交。', id:'Hanya pemilik tanah di kawasan itu dan pihak lain yang berkepentingan menurut hukum yang dapat mengajukannya.', ko:'의견서는 구역 안의 토지 소유자 등 이해관계가 있는 사람만 낼 수 있습니다.', ne:'क्षेत्रभित्रका जग्गाधनी र कानुनी सरोकार भएका अन्य व्यक्तिले मात्र बुझाउन सक्छन्।', tr:'Yalnızca bölgedeki arazi sahipleri ve yasal ilgisi bulunan diğer kişiler sunabilir.', my:'ဧရိယာအတွင်းရှိ မြေပိုင်ရှင်များနှင့် ဥပဒေအရ အကျိုးသက်ဆိုင်သူများသာ တင်သွင်းနိုင်ပါသည်။', ur:'صرف علاقے کے زمین مالکان اور قانونی مفاد رکھنے والے دیگر افراد ہی رائے جمع کرا سکتے ہیں۔', th:'ผู้ที่ส่งได้มีเฉพาะเจ้าของที่ดินในพื้นที่และผู้มีส่วนได้เสียตามกฎหมาย'}
+  };
   // パブリックコメント（意見募集）の募集期間（2026-12-02 追加）の本文。
   var BODY_PUBCOM = {
     ja:'市が意見を募集している計画などです（東部・まちづくり・教育・子どもに関わるもの）。詳しくは{a}パブリックコメント（意見募集）{/a}をご覧ください。',
@@ -1432,8 +1446,9 @@ window.KomakiGrade = (function () {
         var line = [place, when].filter(Boolean).join(lang === 'ja' || lang === 'zh' ? '　' : ' · ');
         var isCouncil = t.kind === 'council', isToshi = t.kind === 'toshi', isPubcom = t.kind === 'pubcom', isTobu = t.kind === 'tobu';
         var bodies = isCouncil ? BODY_COUNCIL : isToshi ? BODY_TOSHI : isPubcom ? BODY_PUBCOM : isTobu ? BODY_TOBU : BODY;
-        var href = isToshi ? 'community.html#toshikeikaku' : isPubcom ? 'council.html#pubcom' : isTobu ? 'community.html#tobu-actions-container' : 'community.html#community-actions';
+        var href = isToshi ? 'community.html#toshikeikaku' : isPubcom ? 'community.html#pubcom' : isTobu ? 'community.html#tobu-machi' : 'community.html#community-actions';
         var body = (bodies[lang] || bodies.en).replace('{a}', '<a href="' + href + '">').replace('{/a}', '</a>');
+        var notes = (t.notes || []).map(function (n) { return NOTE_TOSHI[n] ? NOTE_TOSHI[n][lang] || NOTE_TOSHI[n].en : ''; }).filter(Boolean).join(lang === 'ja' || lang === 'zh' ? '' : ' ');
         var tags = isCouncil ? window.KomakiTokadaiEvents.TAG_COUNCIL : isToshi ? window.KomakiTokadaiEvents.TAG_TOSHI[t.role] : isPubcom ? window.KomakiTokadaiEvents.TAG_PUBCOM : isTobu ? window.KomakiTokadaiEvents.TAG_TOBU[t.role] : window.KomakiTokadaiEvents.TAG;
         var tag = tags[lang] || tags.en;
         var item = document.createElement('div');
@@ -1450,7 +1465,7 @@ window.KomakiGrade = (function () {
           '<div class="event-desc"><strong>' + (t.url && window.KomakiSafeUrl(t.url) !== '#'
               ? '<a class="title-link" href="' + esc(window.KomakiSafeUrl(t.url)) + '" target="_blank" rel="noopener">' + esc(title) + '</a>'
               : esc(title)) + esc(tag) + '</strong><br>' +
-            (line ? esc(line) + '<br>' : '') + body + '</div>';
+            (line ? esc(line) + '<br>' : '') + (notes ? esc(notes) + '<br>' : '') + body + '</div>';
         var before = null;
         list.querySelectorAll('.event-item').forEach(function (it) {
           if (!before && (it.getAttribute('data-start') || '') > start) before = it;
@@ -6126,8 +6141,9 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
   // 自動で足す催しは KomakiTokadaiEvents()（スケジュールと同じ元）から取る。終わったものは notPast が落とす。
   var tobuP = window.KomakiTokadaiEvents()
     .then(function (list) {
-      // 都市計画の日程（kind 'toshi'）は地域の催しではないので、この欄には出さない（review.html に出る）
-      return list.filter(function (x) { return x.src.kind !== 'toshi' && x.src.kind !== 'pubcom'; })
+      // この欄に出すのは、協議会の催し（council）と桃花台を考える会の催し（tokadai）だけ。市の日程（都市計画・意見募集・
+      // 東部まちづくり）は住民の取組ではないので、それぞれの節に任せる。種類が増えても混ざらないよう、出すものを名指しする
+      return list.filter(function (x) { return x.src.kind === 'council' || x.src.kind === 'tokadai'; })
         .map(function (x) { return x.src.kind === 'council' ? fromCouncil(x.src) : fromTobu(x.src); });
     })
     .catch(function () { return []; });
@@ -6516,7 +6532,8 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
     });
 })();
 
-/* ===== PUBCOM（council.html#pubcom「パブリックコメント（意見募集）」。2026-12-02 ユーザー指示）=====
+/* ===== PUBCOM（community.html#pubcom「パブリックコメント（意見募集）」。2026-12-02 ユーザー指示。
+   2026-12-28 に council.html から移した）=====
    市のパブリックコメント（admin/shisei/shisei/2/ 配下）のうち、東部・市全体の計画・教育・子どもと、
    家族・暮らし（男女共同参画・福祉・健康・住まいなど。2026-12-06 ユーザー指示）に関わる案件を並べる。data/pubcom.json は .github/scripts/build_pubcom.py が毎日の取得結果から
    組み立てる生成物で、手編集しない。募集中か終わったかは、期間と今日の日付からここで決める。
@@ -8504,6 +8521,43 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
       if (window.KomakiCount) window.KomakiCount('ask/copy');
     });
   });
+})();
+
+/* ===== LANDING SETTLE（直リンクの着地を合わせ直す。2026-12-28） =====
+   community.html#pubcom のようなリンクで開くと、上にある自動の一覧があとから描かれて、その高さの分だけ行き先がずれる。
+   開いてから6秒のあいだ、ページの高さが変わるたびに行き先へ合わせ直す。読者が自分で動かしたらやめる。
+   「戻る」と再読み込みでは何もしない（ブラウザが前の位置に戻すので）。#at-… のようにページに無い id は対象外。 */
+(function () {
+  var id = '';
+  try { id = decodeURIComponent((location.hash || '').slice(1)); } catch (e) {}
+  var el = id && document.getElementById(id);
+  if (!el || !window.ResizeObserver) return;
+  var nav = window.performance && performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+  if (nav && nav.type !== 'navigate') return;
+  var EVENTS = ['wheel', 'touchstart', 'pointerdown', 'keydown'], y = null, h = 0, queued = false;
+  function stop() {
+    ro.disconnect();
+    clearTimeout(timer);
+    EVENTS.forEach(function (t) { window.removeEventListener(t, stop); });
+    window.removeEventListener('scroll', onScroll);
+    window.removeEventListener('hashchange', stop);
+  }
+  function align() {
+    queued = false;
+    if (!el.isConnected || !el.getClientRects().length) return;   // まだ出ていない（クイズの欄など）
+    el.scrollIntoView({block: 'start'});
+    y = window.scrollY; h = document.documentElement.scrollHeight;
+  }
+  // 高さが変わっていないのに位置だけ動いた＝読者が動かした（スクロールバーなど）
+  function onScroll() {
+    if (y !== null && document.documentElement.scrollHeight === h && Math.abs(window.scrollY - y) > 4) stop();
+  }
+  var ro = new ResizeObserver(function () { if (!queued) { queued = true; requestAnimationFrame(align); } });
+  var timer = setTimeout(stop, 6000);
+  EVENTS.forEach(function (t) { window.addEventListener(t, stop, {passive: true}); });
+  window.addEventListener('scroll', onScroll, {passive: true});
+  window.addEventListener('hashchange', stop);
+  ro.observe(document.body);
 })();
 
 /* ===== LANDING（検索・関連リンクから着いた所を示す。2026-11-21、日次アイデア 9/21・11/21） =====

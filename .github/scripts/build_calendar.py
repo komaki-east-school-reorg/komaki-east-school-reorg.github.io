@@ -37,6 +37,7 @@ TAG_TOSHI = {
     "day": {"ja": "（都市計画）", "en": " (city planning)", "pt": " (planejamento urbano)", "vi": " (quy hoạch đô thị)", "tl": " (pagpaplano ng lungsod)", "es": " (planificación urbana)", "zh": "（城市规划）", "id": " (tata kota)", "ko": "(도시계획)", "ne": " (सहरी योजना)", "tr": " (şehir planlaması)", "my": " (မြို့ပြစီမံကိန်း)", "ur": " (شہری منصوبہ بندی)", "th": " (ผังเมือง)"},
     "viewing": {"ja": "（都市計画・案の閲覧）", "en": " (city planning: draft open for viewing)", "pt": " (planejamento urbano: consulta à proposta)", "vi": " (quy hoạch đô thị: công khai dự thảo)", "tl": " (pagpaplano ng lungsod: pagtingin sa draft)", "es": " (planificación urbana: consulta del borrador)", "zh": "（城市规划・草案公开查阅）", "id": " (tata kota: draf dapat dilihat)", "ko": "(도시계획・안 열람)", "ne": " (सहरी योजना: मस्यौदा अवलोकन)", "tr": " (şehir planlaması: taslak incelemeye açık)", "my": " (မြို့ပြစီမံကိန်း: မူကြမ်း ကြည့်ရှုခြင်း)", "ur": " (شہری منصوبہ بندی: مسودہ دیکھنے کے لیے دستیاب)", "th": " (ผังเมือง: เปิดให้ดูร่าง)"},
     "pubcom": {"ja": "（都市計画・意見募集）", "en": " (city planning: public comments)", "pt": " (planejamento urbano: consulta pública)", "vi": " (quy hoạch đô thị: lấy ý kiến)", "tl": " (pagpaplano ng lungsod: pagtanggap ng opinyon)", "es": " (planificación urbana: consulta pública)", "zh": "（城市规划・征求意见）", "id": " (tata kota: konsultasi publik)", "ko": "(도시계획・의견 모집)", "ne": " (सहरी योजना: राय सङ्कलन)", "tr": " (şehir planlaması: görüş toplama)", "my": " (မြို့ပြစီမံကိန်း: အကြံပြုချက် ကောက်ခံခြင်း)", "ur": " (شہری منصوبہ بندی: عوامی رائے)", "th": " (ผังเมือง: รับฟังความคิดเห็น)"},
+    "opinion": {"ja": "（都市計画・意見書の締切）", "en": " (city planning: deadline for written opinions)", "pt": " (planejamento urbano: prazo para opiniões por escrito)", "vi": " (quy hoạch đô thị: hạn nộp ý kiến bằng văn bản)", "tl": " (pagpaplano ng lungsod: huling araw ng nakasulat na opinyon)", "es": " (planificación urbana: fecha límite para opiniones por escrito)", "zh": "（城市规划・意见书提交截止）", "id": " (tata kota: batas akhir pendapat tertulis)", "ko": "(도시계획・의견서 마감)", "ne": " (सहरी योजना: लिखित राय बुझाउने अन्तिम मिति)", "tr": " (şehir planlaması: yazılı görüş için son gün)", "my": " (မြို့ပြစီမံကိန်း: စာဖြင့် အကြံပြုချက် ပေးပို့ရန် နောက်ဆုံးရက်)", "ur": " (شہری منصوبہ بندی: تحریری رائے کی آخری تاریخ)", "th": " (ผังเมือง: กำหนดส่งความเห็นเป็นลายลักษณ์อักษร)"},
 }
 
 TAG_TOBU = {
@@ -108,7 +109,7 @@ def auto_events(hl):
             srcs.append({"title": e["title"], "place": e.get("place") or "", "date_note": e.get("when") or "",
                          "date": e["date"], "url": e.get("url") or "", "kind": "council"})
     for e in toshi_ev:
-        if e.get("role") in TAG_TOSHI and ISO.match(e.get("date") or "") and (e["role"] == "day" or ISO.match(e.get("start") or "")):
+        if e.get("role") in TAG_TOSHI and ISO.match(e.get("date") or "") and (e["role"] in ("day", "opinion") or ISO.match(e.get("start") or "")):
             srcs.append({"title": e["title"], "place": "", "date_note": e.get("date_note") or "", "date": e["date"],
                          "start": e.get("start") or "", "role": e["role"], "kind": "toshi"})
     for e in load("data/pubcom.json", {}).get("events", []):
@@ -122,7 +123,7 @@ def auto_events(hl):
     out = []
     for t in srcs:
         tags = TAG_COUNCIL if t["kind"] == "council" else TAG_TOSHI[t["role"]] if t["kind"] == "toshi" else TAG_PUBCOM if t["kind"] == "pubcom" else TAG_TOBU[t["role"]] if t["kind"] == "tobu" else TAG
-        ev = {"start": t["start"], "span": True} if ((t["kind"] in ("toshi", "tobu") and t["role"] != "day") or t["kind"] == "pubcom") else {"day": True}
+        ev = {"start": t["start"], "span": True} if ((t["kind"] in ("toshi", "tobu") and t["role"] not in ("day", "opinion")) or t["kind"] == "pubcom") else {"day": True}
         if t.get("until"):
             ev["until"] = t["until"]
         if t["kind"] not in ("toshi", "pubcom"):
@@ -134,6 +135,7 @@ def auto_events(hl):
         # 意見募集の題名の「〜に係る意見募集について」などはタグと重なるので日本語では外す（js/main.js の PUBCOM_TAIL と同じ）
         ja = re.sub(r"\s*(に係る意見募集について|に関するパブリックコメント|に係るパブリックコメント|に対する意見募集)$", "", t["title"]) \
             if t["kind"] == "pubcom" else t["title"]
+        ev["_kind"] = t["kind"]
         for l in tags:
             ev[l] = (ja if l == "ja" else (h.get(l) or t["title"])) + tags[l]
         out.append({"key": t["date"], "ev": ev, "src": t})
@@ -157,7 +159,9 @@ def merged_events():
             continue
         lst = events.get(x["key"], [])
         ns = names(x["src"]["title"])
-        if any(e and e.get("ja") and any(e["ja"].startswith(n) for n in ns) for e in lst):
+        # 都市計画どうしは、同じ題名でも種類が違えば別の予定（js/main.js の KomakiEvents と同じ）
+        toshi = x["src"]["kind"] == "toshi"
+        if any(e and e.get("ja") and (e["ja"] == x["ev"]["ja"] if toshi and e.get("_kind") == "toshi" else any(e["ja"].startswith(n) for n in ns)) for e in lst):
             continue
         events[x["key"]] = lst + [x["ev"]]
     return events, hl

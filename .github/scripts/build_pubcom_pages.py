@@ -38,7 +38,7 @@ RESULT_DIR = "data/pubcom_result"        # 結果の要約（pubcom-result.yml�
 SRC_DIR = "data/official_pages/pubcom_cases"
 PUBCOM_JSON = "data/pubcom.json"
 SITE_UPDATES = "data/site-updates.json"
-INDEX_JSON = "data/pubcom_summary_index.json"   # 要約のある案件の一覧（council.html#pubcom と pubcom.html が読む）
+INDEX_JSON = "data/pubcom_summary_index.json"   # 要約のある案件の一覧（community.html#pubcom と pubcom.html が読む）
 EXAMPLES = "data/pubcom_examples.json"   # 東部のいま・ほかの市の実例（確かめ済みの一覧。2026-12-13）
 GEN_CASES = "data/pubcom_gen/cases"      # パブコメジェネレータの箇所の中身（「この点で意見を書く」の飛び先）
 FRAME_PAGE = "pubcom.html"
@@ -359,7 +359,7 @@ def page(cid, s, case, ja, frame, lib, res=None):
 
   <section class="page-hero">
     <div class="container">
-      <div class="breadcrumb"><a href="index.html" data-i18n="nav_home">ホーム</a> <span>›</span> <a href="council.html#pubcom" data-i18n="nav_council">{k("nav_council")}</a> <span>›</span> <span class="pcs-crumb" data-hl="{E(case["title"])}">{E(st)}</span></div>
+      <div class="breadcrumb"><a href="index.html" data-i18n="nav_home">ホーム</a> <span>›</span> <a href="community.html#pubcom" data-i18n="nav_community">{k("nav_community")}</a> <span>›</span> <span class="pcs-crumb" data-hl="{E(case["title"])}">{E(st)}</span></div>
       <img class="page-hero-ill" src="img/illust/form.svg" alt="" width="160" height="120" decoding="async">
       <p class="pcs-kicker" data-i18n="pcs_kicker">{k("pcs_kicker")}</p>
       <h1 class="pcs-h1" data-hl="{E(case["title"])}">{E(st)}</h1>
@@ -424,7 +424,7 @@ def page(cid, s, case, ja, frame, lib, res=None):
     <div class="container">
       <h2 class="related-h" data-i18n="related_h">{k("related_h")}</h2>
       <div class="related-list">
-        <a href="council.html#pubcom" class="related-link" data-i18n="rel_pubcom_council">{k("rel_pubcom_council")}</a>
+        <a href="community.html#pubcom" class="related-link" data-i18n="rel_pubcom_council">{k("rel_pubcom_council")}</a>
         <a href="pubcom.html" class="related-link" data-i18n="rel_pcs_gen">{k("rel_pcs_gen")}</a>
         <a href="review.html" class="related-link" data-i18n="rel_pcs_review">{k("rel_pcs_review")}</a>
       </div>

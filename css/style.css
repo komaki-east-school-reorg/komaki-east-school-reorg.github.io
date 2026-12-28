@@ -2427,6 +2427,7 @@ a.tobu-title, a.action-title { color: var(--primary); }
 .tobu-label {
   display: inline-block;
   min-width: 3.2rem;
+  padding-inline-end: .5em;   /* 「募集期間」のように長い見出しでも、あとの字とくっつかない */
   font-weight: 700;
   color: var(--text-muted);
   font-size: .8rem;
@@ -4143,7 +4144,7 @@ html:lang(ja) .sn-gist { display: none; }
   .op-card, .pr-card { align-items: flex-start; }
 }
 
-/* ===== パブリックコメント（council.html#pubcom、2026-12-02）=====
+/* ===== パブリックコメント（community.html#pubcom、2026-12-02）=====
    状態のマーク（募集中・これから・終了）と理由のマーク（東部・まちづくり・教育・子ども）。一覧の形は .tobu-list を使い回す */
 .pc-state { display: inline-block; padding: 0 .5rem; border-radius: var(--radius-pill); font-size: .74rem; font-weight: 700; line-height: 1.6; white-space: nowrap; }
 .pc-state--open { background: var(--accent); color: var(--primary-dark); }
@@ -4157,7 +4158,7 @@ html:lang(ja) .sn-gist { display: none; }
 /* 募集中の案件から、パブコメジェネレータ（pubcom.html）へ */
 .pc-write { display: inline-block; margin-top: .35rem; font-size: .84rem; font-weight: 700; color: var(--primary); }
 /* 要約ページ（pubcom/<ID>.html）へのリンクは目立つ塗りのボタン（2026-12-06 ユーザー指示「要約へのリンクが目立つように」）。
-   議会ページの一覧（.pc-summary）とパブコメジェネレータの案件カード（.pcg-case-summary）で同じ見た目。
+   意見募集の一覧（.pc-summary）とパブコメジェネレータの案件カード（.pcg-case-summary）で同じ見た目。
    📄 は ::before（読み上げ・原文併記に混ぜない）。強制カラーでも枠線でボタンとわかる。 */
 .pc-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.1rem; margin-top: .6rem; }
 .pc-actions .pc-write { margin-top: 0; }

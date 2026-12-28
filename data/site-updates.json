@@ -2,6 +2,84 @@
   "description": "このサイト自身の更新履歴。トップページ最下部の「サイトの更新履歴」コーナーが実行時に fetch して描画する（表示は新しい順に6件まで。このファイルには全履歴を残す）。手動管理（例外：東部地域の地域協議会の催しが自動取得されたときは、.github/scripts/build_community_events.py が1行足す。その行は auto_key に記事 URL を持ち、同じ催しを二度足さないための目印なので消さないこと。東部に関係する都市計画の日程がスケジュールに載ったときも、.github/scripts/build_toshikeikaku.py が auto_key「toshikeikaku:…」付きの1行を足す）。新しいものを配列の先頭に足す。自動反映の起案AI（fetch-news.yml の auto-update ジョブ）も、読者が気づく変更のときは先頭に1行足す（2026-11-04 ユーザー指示。既存の行は変えられないことを auto_gates.py check 22 が確かめる）。type は content（掲載内容）/ feature（機能追加）/ fix（修正）のいずれか。link は任意で、その行に関係するコーナーへのサイト内リンク（「ページ.html」か「ページ.html#id」。外部 URL は不可。2026-11-10 ユーザー指示）— 行の本文がそのリンクになり、フィードの飛び先にもなる。飛び先がもう無い行（廃止した機能など）には付けない。auto_gates.py check 26 が飛び先の実在を確かめる。ja は必須、en は推奨（未記載なら ja が出る）。他言語は en → ja の順にフォールバックする。文体は体言止めの短い一行にすること（ja は30〜40字を目安に、長くても45字まで。入りきらない詳細はコミットメッセージへ）（「〜しました。」と文章にしない。コミットメッセージの貼り付けもしない）。読者が画面上で気づかない内部改修（表示の高速化・リファクタ・SEO の内部設定・ドキュメント修正など）は載せない。priority は任意で、high なら上げ、low なら下げる — ヘッダ下のカットイン帯（js/main.js の TOP CUT-IN）の並び順にだけ効く。帯はふだん「新しいかつ重要度が高い順」に自動で並ぶので、ふつうは書かなくてよい。ja に「都市計画」を含む行は帯に出ない（auto_key が toshikeikaku: で始まる自動の行だけは出る。2026-10-18 ユーザー指示）。関連する小さな修正はまとめて1件にする。機能や内容を廃止したことは載せない（2026-10-11 ユーザー指示）。",
   "updates": [
     {
+      "date": "2026-12-28",
+      "type": "feature",
+      "ja": "「地域とまちづくり」のページを、催し・計画・歴史の順に整理",
+      "en": "Community & Town page rearranged: events, plans, then heritage",
+      "pt": "Página “Comunidade” reorganizada: eventos, planos e patrimônio",
+      "vi": "Sắp xếp lại trang “Cộng đồng”: sự kiện, quy hoạch, di sản",
+      "tl": "Inayos na pahinang “Komunidad”: kaganapan, plano, pamana",
+      "es": "Página «Comunidad» reordenada: eventos, planes y patrimonio",
+      "zh": "“地区与城建”页面按活动、规划、历史的顺序重新整理",
+      "id": "Halaman “Komunitas” ditata ulang: acara, rencana, warisan",
+      "ko": "「지역·마을」 페이지를 행사·계획·역사 순으로 정리",
+      "ne": "“समुदाय” पृष्ठ कार्यक्रम, योजना, सम्पदाको क्रममा मिलाइएको",
+      "tr": "“Mahalle” sayfasında yeni sıra: etkinlikler, planlar, miras",
+      "my": "“ရပ်ရွာ” စာမျက်နှာကို ပွဲများ၊ စီမံကိန်း၊ အမွေအနှစ် အစဉ်ဖြင့် ပြန်စီခြင်း",
+      "ur": "”کمیونٹی اور شہر“ صفحے کی نئی ترتیب: تقریبات، منصوبے، ورثہ",
+      "th": "จัดเรียงหน้า “ชุมชนและเมือง” ใหม่: กิจกรรม แผน มรดก",
+      "link": "community.html"
+    },
+    {
+      "date": "2026-12-28",
+      "type": "content",
+      "ja": "パブリックコメントの一覧を「地域とまちづくり」のページへ移動",
+      "en": "Public comments list moved to the Community & Town page",
+      "pt": "Lista de consultas públicas transferida para a página “Comunidade”",
+      "vi": "Chuyển danh sách lấy ý kiến công chúng sang trang “Cộng đồng”",
+      "tl": "Paglipat ng listahan ng public comment sa pahinang “Komunidad”",
+      "es": "Lista de consultas públicas trasladada a la página «Comunidad»",
+      "zh": "公众意见征集一览移至“地区与城建”页面",
+      "id": "Daftar konsultasi publik dipindahkan ke halaman “Komunitas”",
+      "ko": "퍼블릭 코멘트 목록을 「지역·마을」 페이지로 이동",
+      "ne": "सार्वजनिक राय सङ्कलनको सूची “समुदाय” पृष्ठमा सारिएको",
+      "tr": "Kamuoyu görüşü listesinin “Mahalle” sayfasına taşınması",
+      "my": "အများပြည်သူ အကြံပြုချက် ကောက်ခံမှုစာရင်းကို “ရပ်ရွာ” စာမျက်နှာသို့ ရွှေ့ခြင်း",
+      "ur": "عوامی رائے کی فہرست ”کمیونٹی اور شہر“ صفحے پر منتقل",
+      "th": "ย้ายรายการรับฟังความคิดเห็นสาธารณะไปหน้า “ชุมชนและเมือง”",
+      "link": "community.html#pubcom"
+    },
+    {
+      "date": "2026-12-28",
+      "type": "content",
+      "ja": "都市計画「尾張都市計画桃花台地区計画の変更の案の縦覧について」の閲覧期間を予定に掲載",
+      "en": "Viewing period for an eastern district city planning draft added to the schedule",
+      "pt": "Período de consulta de uma proposta de plano urbano da zona leste na agenda",
+      "vi": "Đưa vào lịch thời gian xem dự thảo quy hoạch đô thị của khu vực phía Đông",
+      "tl": "Panahon ng pagtingin sa draft na plano ng silangang distrito, nasa iskedyul na",
+      "es": "Período de consulta de un borrador de plan urbano de la zona este en el calendario",
+      "zh": "日程新增东部地区城市规划草案的查阅期间",
+      "id": "Masa peninjauan rancangan tata kota wilayah timur di jadwal",
+      "ko": "동부 지역 도시계획안의 열람 기간을 일정에 게재",
+      "ne": "पूर्वी क्षेत्रको सहरी योजना मस्यौदा हेर्ने अवधि कार्यतालिकामा",
+      "tr": "Doğu bölgesi şehir planı taslağının inceleme süresi takvimde",
+      "my": "အရှေ့ပိုင်းဒေသ မြို့ပြစီမံကိန်းမူကြမ်း ကြည့်ရှုနိုင်သည့်ကာလကို အချိန်ဇယားတွင် ထည့်သွင်းခြင်း",
+      "ur": "مشرقی علاقے کے شہری منصوبے کا مسودہ دیکھنے کی مدت شیڈول میں شامل",
+      "th": "เพิ่มช่วงเปิดให้ดูร่างผังเมืองของฝั่งตะวันออกในกำหนดการ",
+      "link": "community.html#toshikeikaku",
+      "auto_key": "toshikeikaku:toshikeikaku-1-2_1-tochiriyou-1-53188|viewing|2027-01-08|2027-01-22"
+    },
+    {
+      "date": "2026-12-28",
+      "type": "content",
+      "ja": "都市計画「尾張都市計画桃花台地区計画の変更の案の縦覧について」の意見書の締切を予定に掲載",
+      "en": "Deadline for written opinions on an eastern district city plan added to the schedule",
+      "pt": "Prazo para opiniões por escrito sobre um plano urbano da zona leste na agenda",
+      "vi": "Đưa vào lịch hạn nộp ý kiến bằng văn bản về quy hoạch đô thị khu vực phía Đông",
+      "tl": "Huling araw ng nakasulat na opinyon sa plano ng silangang distrito, nasa iskedyul na",
+      "es": "Fecha límite para opiniones por escrito sobre un plan urbano de la zona este en el calendario",
+      "zh": "日程新增东部地区城市规划意见书的提交截止日",
+      "id": "Batas akhir pendapat tertulis tentang tata kota wilayah timur di jadwal",
+      "ko": "동부 지역 도시계획 의견서 마감일을 일정에 게재",
+      "ne": "पूर्वी क्षेत्रको सहरी योजनामा लिखित राय बुझाउने अन्तिम मिति कार्यतालिकामा",
+      "tr": "Doğu bölgesi şehir planı için yazılı görüşlerin son günü takvimde",
+      "my": "အရှေ့ပိုင်းဒေသ မြို့ပြစီမံကိန်းအတွက် စာဖြင့်အကြံပြုချက် နောက်ဆုံးရက်ကို အချိန်ဇယားတွင် ထည့်သွင်းခြင်း",
+      "ur": "مشرقی علاقے کے شہری منصوبے پر تحریری رائے کی آخری تاریخ شیڈول میں شامل",
+      "th": "เพิ่มกำหนดส่งความเห็นเป็นลายลักษณ์อักษรเรื่องผังเมืองฝั่งตะวันออกในกำหนดการ",
+      "link": "community.html#toshikeikaku",
+      "auto_key": "toshikeikaku:toshikeikaku-1-2_1-tochiriyou-1-53188|opinion||2027-01-29"
+    },
+    {
       "date": "2026-12-27",
       "type": "feature",
       "ja": "スクールバス・Q&A・地域・東部の記録のページに、共有用の専用画像",
@@ -22,7 +100,6 @@
     {
       "date": "2026-12-27",
       "type": "feature",
-      "link": "quiz.html",
       "ja": "クイズの問題と選択肢を声で読むボタンを追加",
       "en": "Listen button for quiz questions and choices",
       "pt": "Botão para ouvir as perguntas e opções do quiz",
@@ -36,12 +113,12 @@
       "tr": "Bilgi yarışması soru ve seçeneklerini dinleme düğmesi",
       "my": "ပဟေဠိမေးခွန်းနှင့် ရွေးချယ်စရာများကို နားထောင်ရန် ခလုတ်",
       "ur": "کوئز کے سوال اور جوابات سننے کا بٹن",
-      "th": "ปุ่มฟังคำถามและตัวเลือกของควิซ"
+      "th": "ปุ่มฟังคำถามและตัวเลือกของควิซ",
+      "link": "quiz.html"
     },
     {
       "date": "2026-12-27",
       "type": "feature",
-      "link": "about.html#glossary",
       "ja": "点線の言葉にふれると意味が出る表示（日本語・英語）",
       "en": "Meanings shown on dotted words (Japanese and English)",
       "pt": "Significado ao tocar nas palavras pontilhadas (japonês e inglês)",
@@ -55,12 +132,12 @@
       "tr": "Noktalı sözcüklere dokununca anlamı (Japonca ve İngilizce)",
       "my": "အစက်မျဉ်းပါ စကားလုံးကို ထိလျှင် အဓိပ္ပာယ်ပြခြင်း (ဂျပန်နှင့် အင်္ဂလိပ်)",
       "ur": "نقطہ دار الفاظ کو چھونے پر معنی (جاپانی اور انگریزی)",
-      "th": "แสดงความหมายเมื่อแตะคำที่มีเส้นประ (ญี่ปุ่นและอังกฤษ)"
+      "th": "แสดงความหมายเมื่อแตะคำที่มีเส้นประ (ญี่ปุ่นและอังกฤษ)",
+      "link": "about.html#glossary"
     },
     {
       "date": "2026-12-27",
       "type": "content",
-      "link": "about.html#kids-plan",
       "ja": "市の「こども版」の再編計画への案内を追加",
       "en": "Link to the city’s children’s version of the plan",
       "pt": "Link para a versão infantil do plano da prefeitura",
@@ -74,12 +151,12 @@
       "tr": "Belediye planının çocuk sürümüne bağlantı",
       "my": "မြို့တော်အစီအစဉ်၏ ကလေးများအတွက် မူသို့ လင့်ခ်",
       "ur": "شہر کے منصوبے کے “بچوں کے ایڈیشن” کا لنک",
-      "th": "ลิงก์ไปยังแผนฉบับเด็กของเมือง"
+      "th": "ลิงก์ไปยังแผนฉบับเด็กของเมือง",
+      "link": "about.html#kids-plan"
     },
     {
       "date": "2026-12-27",
       "type": "content",
-      "link": "community.html#tobu-cases",
       "ja": "親子の工場見学と子ども服の交換会を紹介",
       "en": "Factory visits for families and a children’s clothes swap",
       "pt": "Visita a fábricas para famílias e troca de roupas infantis",
@@ -93,7 +170,8 @@
       "tr": "Ailelere fabrika gezisi ve çocuk giysisi takası",
       "my": "မိသားစု စက်ရုံလေ့လာရေးနှင့် ကလေးအဝတ်အစား လဲလှယ်ပွဲ",
       "ur": "خاندانوں کا فیکٹری دورہ اور بچوں کے کپڑوں کا تبادلہ",
-      "th": "ครอบครัวเยี่ยมชมโรงงานและแลกเปลี่ยนเสื้อผ้าเด็ก"
+      "th": "ครอบครัวเยี่ยมชมโรงงานและแลกเปลี่ยนเสื้อผ้าเด็ก",
+      "link": "community.html#tobu-cases"
     },
     {
       "date": "2026-12-27",
@@ -169,7 +247,7 @@
       "my": "တင်ခဲ့သော အကြံပြုချက်ကို မြို့တော်၏ ရလဒ်နှင့် တိုက်ဆိုင်သည့် လုပ်ဆောင်ချက် ထည့်သွင်း",
       "ur": "بھیجی گئی رائے کا شہر کے نتائج سے موازنہ کرنے کی سہولت شامل",
       "th": "เพิ่มเครื่องมือเทียบความคิดเห็นที่ส่งกับผลที่เทศบาลประกาศ",
-      "link": "council.html#pubcom"
+      "link": "community.html#pubcom"
     },
     {
       "date": "2026-12-27",
@@ -207,7 +285,7 @@
       "my": "ရလဒ်ထုတ်ပြန်ပြီးပါက အကျဉ်းချုပ်စာမျက်နှာများတွင် ရလဒ်ကိုပါ ဖော်ပြမည်",
       "ur": "نتائج شائع ہونے پر خلاصے کے صفحات میں نتائج بھی شامل ہوں گے",
       "th": "หน้าสรุปจะลงผลด้วยเมื่อมีการเผยแพร่ผลการรับฟังความคิดเห็น",
-      "link": "council.html#pubcom"
+      "link": "community.html#pubcom"
     },
     {
       "date": "2026-12-27",
@@ -819,7 +897,7 @@
       "my": "ကောင်စီစာမျက်နှာနှင့် အချိန်ဇယားတွင် အများပြည်သူ သဘောထားရယူရန် ကာလ ထည့်သွင်း",
       "ur": "کونسل کے صفحے اور شیڈول میں عوامی رائے کی مدت شامل",
       "th": "เพิ่มช่วงรับฟังความคิดเห็นสาธารณะในหน้าสภาและกำหนดการ",
-      "link": "council.html#pubcom",
+      "link": "community.html#pubcom",
       "auto_key": "pubcom:53002"
     },
     {
@@ -915,7 +993,7 @@
       "my": "ကောင်စီစာမျက်နှာတွင် အများပြည်သူ သဘောထား ကဏ္ဍသစ်၊ အချိန်ဇယားနှင့် ချိတ်ဆက်",
       "ur": "کونسل کے صفحے پر عوامی رائے کا نیا حصہ، شیڈول سے منسلک",
       "th": "เพิ่มมุมความคิดเห็นสาธารณะใหม่ในหน้าสภา เชื่อมกับกำหนดการ",
-      "link": "council.html#pubcom"
+      "link": "community.html#pubcom"
     },
     {
       "date": "2026-12-03",
@@ -953,7 +1031,7 @@
       "my": "ကောင်စီစာမျက်နှာနှင့် အချိန်ဇယားတွင် အများပြည်သူ သဘောထားရယူရန် ကာလ ထည့်သွင်း",
       "ur": "کونسل کے صفحے اور شیڈول میں عوامی رائے کی مدت شامل",
       "th": "เพิ่มช่วงรับฟังความคิดเห็นสาธารณะในหน้าสภาและกำหนดการ",
-      "link": "council.html#pubcom",
+      "link": "community.html#pubcom",
       "auto_key": "pubcom:53096"
     },
     {
@@ -973,7 +1051,7 @@
       "my": "ကောင်စီစာမျက်နှာနှင့် အချိန်ဇယားတွင် အများပြည်သူ သဘောထားရယူရန် ကာလ ထည့်သွင်း",
       "ur": "کونسل کے صفحے اور شیڈول میں عوامی رائے کی مدت شامل",
       "th": "เพิ่มช่วงรับฟังความคิดเห็นสาธารณะในหน้าสภาและกำหนดการ",
-      "link": "council.html#pubcom",
+      "link": "community.html#pubcom",
       "auto_key": "pubcom:53093"
     },
     {
@@ -993,7 +1071,7 @@
       "my": "ကောင်စီစာမျက်နှာနှင့် အချိန်ဇယားတွင် အများပြည်သူ သဘောထားရယူရန် ကာလ ထည့်သွင်း",
       "ur": "کونسل کے صفحے اور شیڈول میں عوامی رائے کی مدت شامل",
       "th": "เพิ่มช่วงรับฟังความคิดเห็นสาธารณะในหน้าสภาและกำหนดการ",
-      "link": "council.html#pubcom",
+      "link": "community.html#pubcom",
       "auto_key": "pubcom:53074"
     },
     {

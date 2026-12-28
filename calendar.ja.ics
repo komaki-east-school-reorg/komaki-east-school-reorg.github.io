@@ -618,6 +618,18 @@ DESCRIPTION:この予定は住民有志のサイトがまとめたもの
 URL:https://komaki-east-school-reorg.github.io/schedule.html
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-22-komaki-saihen@komaki-east-school-reorg.github.io
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270123
+SUMMARY:尾張都市計画桃花台地区計画の変更の案の縦覧
+ について（都市計画・案の閲覧）
+DESCRIPTION:この予定は住民有志のサイトがまとめたもの
+ です。正式な案内は市から届く書類でご確認ください
+ 。
+URL:https://komaki-east-school-reorg.github.io/schedule.html
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-24-komaki-saihen@komaki-east-school-reorg.github.io
 DTSTAMP:20270124T000000Z
 DTSTART:20270124T040000Z
@@ -643,6 +655,18 @@ DESCRIPTION:この予定は住民有志のサイトがまとめたもの
 LOCATION:大草会館
 URL:https://www.city.komaki.aichi.jp/admin/soshiki/kenkouikigai/sasaeai/3
  /3_2/chiikikyougikaievent/52817.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-29-komaki-saihen@komaki-east-school-reorg.github.io
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:尾張都市計画桃花台地区計画の変更の案の縦覧
+ について（都市計画・意見書の締切）
+DESCRIPTION:この予定は住民有志のサイトがまとめたもの
+ です。正式な案内は市から届く書類でご確認ください
+ 。
+URL:https://komaki-east-school-reorg.github.io/schedule.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-28-komaki-saihen@komaki-east-school-reorg.github.io

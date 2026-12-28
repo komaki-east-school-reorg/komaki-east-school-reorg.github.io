@@ -453,7 +453,7 @@
       return box;
     }
     var list = el('div', 'pcg-cases');
-    open.forEach(function (c) {   // 選べるのは募集中の案件だけ（終わった案件・これからの案件は council.html#pubcom の一覧で）
+    open.forEach(function (c) {   // 選べるのは募集中の案件だけ（終わった案件・これからの案件は community.html#pubcom の一覧で）
       var card = el('div', 'pcg-case' + (st.c === c.id ? ' is-on' : ''));
       var w = choice('radio', 'pcg-case', '', st.c === c.id, function () { count('case'); choose(c.id); });
       // 日本語では短い題名を出し、ほかの言語では data/headline_i18n.json の訳（キーは正式な題名）に置き換える

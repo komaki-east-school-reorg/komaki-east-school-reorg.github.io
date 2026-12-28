@@ -1,7 +1,7 @@
 name: Public Comment Summary
 
 # パブリックコメント案件の要約ページ（pubcom/<ID>.html）を全自動で作る（2026-12-06 ユーザー指示・全自動はユーザー決定）。
-#   1. data/pubcom.json の一覧（items。council.html#pubcom に載る案件）のうち、要約がまだ無い案件を1件選ぶ
+#   1. data/pubcom.json の一覧（items。community.html#pubcom に載る案件）のうち、要約がまだ無い案件を1件選ぶ
 #   2. その案件の添付 PDF の本文を data/official_pages/pubcom_cases/ に取り込む（新しい PDF だけ）
 #   3. 起案AI が ja・en、訳AI が残り12言語を書く（書いてよいのは auto_pubcom/ だけ）
 #   4. check_pubcom_summary.py（形・【事実】の引用が資料に実在するか・数字・表記）→ ページ生成 →

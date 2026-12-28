@@ -90,6 +90,10 @@ Every page carries a `<section class="section share" id="share">` just above `</
 
 日次アイデア 9/21・9/27・11/8・11/15・11/21 を統合。**言い換え語**は `data/search_aliases.json`（手編集可。値は本文で実際に使う語だけ。言語は `ja`〈こどもむけも使う〉と `en`）。**入口の語**は `search_hints`（`|` 区切り、`RUNTIME_KEYS`）で、検索の窓の中だけに出す（トップの欄は入力欄1本のまま）。語を変えたら `site_lint.py` の `search_words` が索引に当たるかを見る。**LANDING**（`js/main.js`）は検索結果と「あわせて読みたい」から着いたときだけ見出しを強調し、検索語を CSS Custom Highlight API で示す。語は `sessionStorage` の `komaki_land` に15秒だけ置き、**URL・集計には載せない**。`faq.html`・`bus.html` の Q&A の冒頭にことばメモへの案内（`gloss_pointer`）。
 
+### 直リンクの着地を合わせ直す（LANDING SETTLE、全ページ、2026-12-28）
+
+`community.html#pubcom` のように節を指して開くと、上にある自動の一覧があとから描かれて、その高さの分だけ行き先がずれる（最大で数画面）。開いてから6秒のあいだ、`body` の高さが変わるたびに行き先へ合わせ直す。読者がホイール・タッチ・キー・スクロールバーで動かしたらやめる。「戻る」と再読み込みでは何もしない。はじめ隠れている行き先（クイズの欄）は、出てから合わせる。
+
 ### 自動取得の見出しの原文併記と、質問集のコピー（2026-11-21）
 
 日次アイデア 9/26・11/10。**原文併記**は `data-hl`（見出しの原文）にも効く（`window.KomakiOrigHl`。`KomakiHeadline.apply` のあとにも呼ぶ）。**ASK COPY**（`js/main.js`）は `review.html#rev-open` の問いに印を付けて、宛先の部署ごとに日本語の問い（外国語表示では訳も）をコピーする。先頭の断り書き `ask_copy_note`（運営者が送ったものではない）は外さない。**送信機能は作らない**、選択は保存しない、問いの中身は集計に送らない（`ask/copy` のみ）。問いを足すと印は自動で付く。

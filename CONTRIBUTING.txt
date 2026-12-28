@@ -49,11 +49,11 @@
       https://www.city.komaki.aichi.jp/admin/shisei/jyohokokai/kaigikoukai/4/53024.html
       ※2026-11-15 に追加（ユーザー指示）。添付の PDF へは直リンクしない。
         auto_gates.py の CITY_PAGE_ONLY が community.html に限っている。
-  (10) パブリックコメントの索引＝council.html の「パブリックコメント（意見募集）」（#pubcom）の
+  (10) パブリックコメントの索引＝community.html の「パブリックコメント（意見募集）」（#pubcom）の
       出典行でのみ使用
       https://www.city.komaki.aichi.jp/admin/shisei/shisei/2/index.html
       ※2026-12-02 に追加（ユーザー指示）。リンクの文字列は js/main.js の PUBCOM ブロックが持つ。
-        auto_gates.py の CITY_PAGE_ONLY が council.html（と js/main.js）に限っている。
+        auto_gates.py の CITY_PAGE_ONLY が community.html（と js/main.js）に限っている。
         配下の案件のページへは下の「見出しの直リンク」だけ（data/pubcom.json）。PDF は不可。
   (11) 「篠岡地区学校再編計画【こども版】」のページ＝about.html の #kids-plan でのみ使用
       https://www.city.komaki.aichi.jp/admin/soshiki/kyoiku/kyouikusoumu/303/shinooka_gsaihen/51199.html

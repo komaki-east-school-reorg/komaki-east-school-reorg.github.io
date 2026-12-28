@@ -174,7 +174,7 @@ SOURCES = [
 ]
 
 # --- パブリックコメントの案件の資料（2026-12-06 ユーザー指示。pubcom/<ID>.html の要約の出典） ---
-# 案件は data/pubcom.json の items（council.html#pubcom の一覧）のうち、募集の終わりが
+# 案件は data/pubcom.json の items（community.html#pubcom の一覧）のうち、募集の終わりが
 # SUMMARY_SINCE 以降のもの。案件ごとに1群（key は pubcom_cases-<ID>）を実行時に組み立てる。
 # 意見提出用紙・様式は資料ではないので取らない。PDF だけを取り、Word などは取らない。
 # この群は pubcom-summary.yml だけが --only=pubcom_cases で回す（fetch-news.yml は --skip する。

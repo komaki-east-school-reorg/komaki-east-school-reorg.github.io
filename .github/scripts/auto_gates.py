@@ -110,7 +110,7 @@ PERMITTED_LINKS = ("303/index.html", "sasaeai/3/3_2/index.html",
                    "tobumachidukurisingikai/index.html",
                    "purattofo-mu/38222.html",
                    "toshikeikaku/1/index.html",
-                   # パブリックコメントの索引（2026-12-02 ユーザー指示）。council.html#pubcom の出典行だけ
+                   # パブリックコメントの索引（2026-12-02 ユーザー指示）。community.html#pubcom の出典行だけ
                    # （URL は js/main.js の PUBCOM）。配下の年度の索引・案件のページへは自動の一覧の直リンクだけ（official_links.py）
                    "shisei/shisei/2/index.html",
                    "jp/shigikai/index.html",
@@ -152,7 +152,7 @@ PERMITTED_LINKS = ("303/index.html", "sasaeai/3/3_2/index.html",
 # council.html の出典欄の下だけに置く。配下の会議録・個別記事・PDF は不可のまま。
 CITY_PAGE_ONLY = {"purattofo-mu/38222.html": ("community.html",),
                   "toshikeikaku/1/index.html": ("community.html", "js/main.js"),
-                  "shisei/shisei/2/index.html": ("council.html", "js/main.js"),
+                  "shisei/shisei/2/index.html": ("community.html", "js/main.js"),
                   "jp/shigikai/index.html": ("council.html",),
                   "jp/shigikai/houkoku/43556.html": ("council.html",),
                   # 8つ目＝こまき歴史発見館（文化財課、ラピオ4階。2026-10-31 ユーザー指示）。

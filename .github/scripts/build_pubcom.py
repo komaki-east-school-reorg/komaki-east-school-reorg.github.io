@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 市のパブリックコメント（意見募集）のうち、東部・市全体の計画・教育・子ども・家族と暮らしに関わる案件を
-data/pubcom.json に組み立てる。2026-12-02 追加（ユーザー指示）。council.html#pubcom の
+data/pubcom.json に組み立てる。2026-12-02 追加（ユーザー指示）。community.html#pubcom の
 「パブリックコメント（意見募集）」と、スケジュール（js/main.js の KomakiTokadaiEvents）の元。
 
 ■ 市サーバへは一切アクセスしない
@@ -180,7 +180,7 @@ def build():
     # gen＝パブコメジェネレータ（pubcom.html）が選べる案件。ピックアップの絞り込みをしない「すべての案件」
     # （2026-12-06 ユーザー指示「募集中の案件はすべてジェネレータの対象に」）。reasons は付けない
     gen = [{k: v for k, v in i.items() if k != "reasons"} for i in allc]
-    # items＝council.html#pubcom の一覧とスケジュール。東部・市全体・教育/子ども・家族/暮らしに絞る
+    # items＝community.html#pubcom の一覧とスケジュール。東部・市全体・教育/子ども・家族/暮らしに絞る
     # （2026-12-02 の決定、2026-12-06 に家族・暮らしを追加）
     items = [i for i in allc if i["reasons"]]
     total = len(items)
@@ -230,7 +230,7 @@ def add_site_updates(items):
             "type": "content",
             "ja": head + title + tail,
             "en": "Public comment period listed on the council page and schedule",
-            "link": "council.html#pubcom",
+            "link": "community.html#pubcom",
             "auto_key": key,
         })
         seen.add(key)

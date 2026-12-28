@@ -705,6 +705,21 @@ DESCRIPTION:یہ تاریخیں مقامی رہائشیوں کی ایک
 URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=ur
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-22-komaki-saihen@komaki-east-school-reorg.github.io
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270123
+SUMMARY:اوواری شہری منصوبہ بندی کے ٹوکادائی
+  ضلعی منصوبے میں مجوزہ تبدیلی کی عوامی ن
+ مائش کے بارے میں (شہری منصوبہ بندی: مسود
+ ہ دیکھنے کے لیے دستیاب)
+DESCRIPTION:یہ تاریخیں مقامی رہائشیوں کی ایک 
+ ویب سائٹ نے مرتب کی ہیں۔ سرکاری اطلاع کے
+  لیے شہر کی طرف سے بھیجے گئے کاغذات دیکھ
+ یں۔
+URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=ur
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-24-komaki-saihen@komaki-east-school-reorg.github.io
 DTSTAMP:20270124T000000Z
 DTSTART:20270124T040000Z
@@ -734,6 +749,21 @@ DESCRIPTION:یہ تاریخیں مقامی رہائشیوں کی ایک
 LOCATION:اوکوسا ہال
 URL:https://www.city.komaki.aichi.jp/admin/soshiki/kenkouikigai/sasaeai/3
  /3_2/chiikikyougikaievent/52817.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-29-komaki-saihen@komaki-east-school-reorg.github.io
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:اوواری شہری منصوبہ بندی کے ٹوکادائی
+  ضلعی منصوبے میں مجوزہ تبدیلی کی عوامی ن
+ مائش کے بارے میں (شہری منصوبہ بندی: تحری
+ ری رائے کی آخری تاریخ)
+DESCRIPTION:یہ تاریخیں مقامی رہائشیوں کی ایک 
+ ویب سائٹ نے مرتب کی ہیں۔ سرکاری اطلاع کے
+  لیے شہر کی طرف سے بھیجے گئے کاغذات دیکھ
+ یں۔
+URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=ur
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-28-komaki-saihen@komaki-east-school-reorg.github.io

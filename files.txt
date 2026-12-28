@@ -8,7 +8,7 @@ index.html          サイトのトップページ。計画概要・現在の状
 about.html          学校再編計画の背景・目的・対象校・新校名などを詳しく解説する計画概要ページ。
 schedule.html       フェーズ別タイムライン・月別カレンダー・主要イベント一覧を掲載するスケジュールページ。
 council.html        市議会での審議内容（令和8年第1回定例会）を整理した議会審議ページ。
-community.html      地域協議会・区長会への報告経緯と住民意見をまとめた地域協議会ページ。
+community.html      地域協議会とまちづくりのページ。①地域協議会 ②参加できる催し（協議会のイベント・地域の取組） ③まちの計画と意見募集（パブリックコメント・都市計画の動き・東部まちづくりの動き・東部振興構想） ④地域のレガシーとクイズ、の順。
 voices.html         faq.html へ統合したあとの移動案内（noindex。共有済みリンクのために残している）。
 faq.html            よくある質問と賛否の声。Q&A（アコーディオン）・賛成反対中立の声・パブリックコメントの論点。
 bus.html            スクールバスの運行予定・対象校・費用負担などを解説するスクールバス情報ページ。
@@ -72,10 +72,10 @@ data/bus_map.geojson        bus.htmlの地図が描画する全データ（手�
 data/community_actions.json 地域で行われている催し・取組（手動管理）。community.html「地域の取組」（地域協議会イベント案内の直下）と、index.html「最新の動き」の同名コーナーが実行時にfetchして描画。市の公式情報でも報道でもなく主催者自身の発信であり、計画の内容・数値の根拠には使わない。badgeで住民有志（citizen）と地域協議会（council）を書き分ける。source_urlはauto_gates.pyのPERMITTED_INSTAGRAMにあるアカウントのみ。
 data/community_history.json これまでの地域の催しの記録（自動生成・手編集不可。2026-12-14 ユーザー指示）。終わった催しを消さずに残し、community.html#past-events が新しい順に出す。
 data/i18n/ja.json           日本語（デフォルト言語）の翻訳テキストをすべて格納する言語ファイル。
-data/tobu_actions.json      東部まちづくりの取組（自動生成・手編集不可）。community.htmlとindex.htmlの「地域の取組」欄の下半分が実行時にfetchして描画。
+data/tobu_actions.json      東部まちづくりの取組（自動生成・手編集不可）。community.htmlの「東部まちづくりの動き」（#tobu-machi）とindex.htmlの「地域の取組」欄の下半分が実行時にfetchして描画。
 data/child_estimate.json 東部地域の0〜17歳の推定の係数（自動生成・手編集不可）。index.htmlの「いまの状況」の下の枠が実行時にfetchし、閲覧日の推定値を小数第1位まで計算して表示。
 data/official_pages/population/ 市の人口統計（指定区別年齢別男女別人口統計表・人口世帯表）のうち東部の町字の行（自動取得・手編集不可・古いものも消さない）。
-data/pubcom.json      市のパブリックコメント（意見募集）のうち東部・市全体の計画・教育・子ども・家族と暮らしに関わるもの（自動生成・手編集不可、2026-12-02）。council.html#pubcom が描画し、募集期間はスケジュール・カレンダー・トップの帯にも自動で載る。
+data/pubcom.json      市のパブリックコメント（意見募集）のうち東部・市全体の計画・教育・子ども・家族と暮らしに関わるもの（自動生成・手編集不可、2026-12-02）。community.html#pubcom が描画し、募集期間はスケジュール・カレンダー・トップの帯にも自動で載る。
 data/toshikeikaku_east.json 都市計画課の掲載のうち東部に関係するもの（自動生成・手編集不可）。community.htmlの「都市計画の動き（東部地域）」が実行時にfetchして描画。決まった日程（events）はスケジュール・カレンダー・トップの帯にも自動で載る。
 data/nearby_komaki.json 小牧市の篠岡地区以外の地区の学校再編の掲載（自動生成・手編集不可）。about.htmlの「近隣他地区の状況」が実行時にfetchして描画。build_nearby_komaki.pyが作る。
 data/kasugai_reorg.json 春日井市「小中学校の適正規模等について」の配下ページの一覧（自動生成・手編集不可）。about.htmlの「近隣他地区の状況」が実行時にfetchして描画。fetch_kasugai.pyが毎日作る。
@@ -215,7 +215,7 @@ data/quiz_meta.json  クイズの問題の難しさ（1〜5）と、かんたん
 data/quiz_facts.json クイズの「組み立てる問題」の元（手で直す）。確かめた事実（町・種類・年・月）と14言語＋こどもむけの名前、型 gt_*。js/quiz.js の QUIZ GEN が出題のたびに問題を組み立てる（2026-11-28）
 pubcom/<ID>.html     パブリックコメント案件の要約ページ（2026-12-06、自動生成・手編集不可）。build_pubcom_pages.py が data/pubcom_summary/<ID>.json から作る。外国語は js/main.js の PUBCOM SUMMARY が描き直す
 data/pubcom_summary/<ID>.json  要約ページの中身（pubcom-summary.yml の AI が書き、check_pubcom_summary.py と監査AIを通ったもの）。14言語、【事実】の quote は ja だけで画面には出さない
-data/pubcom_summary_index.json 要約ページのある案件のページID（自動生成）。council.html#pubcom と pubcom.html が「要約を読む」の有無に使う
+data/pubcom_summary_index.json 要約ページのある案件のページID（自動生成）。community.html#pubcom と pubcom.html が「要約を読む」の有無に使う
 data/official_pages/pubcom_cases/  意見募集の案件の添付PDF（計画案）の本文（自動生成・手編集不可）。fetch_pdf_docs.py の pubcom_cases 群。pubcom-summary.yml だけが取り込む
 .github/workflows/pubcom-summary.yml 要約のない一覧の案件を1件選び、AI の起案（ja・en）→訳（10言語）→機械検査→監査AI→自動マージで要約ページを作る。失敗は Issue 📝
                              2つ目のジョブ gen_case は、パブコメジェネレータの「箇所の中身」（data/pubcom_gen/cases/<ID>.json）を同じ手順で1日1件作る

@@ -752,6 +752,21 @@ DESCRIPTION:วันที่เหล่านี้รวบรวม
 URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=th
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-22-komaki-saihen@komaki-east-school-reorg.github.io
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270123
+SUMMARY:การเปิดให้ตรวจดูร่างก
+ ารเปลี่ยนแปลงแผนเขตโทกาไ
+ ดของแผนผังเมืองโอวาริ (ผั
+ งเมือง: เปิดให้ดูร่าง)
+DESCRIPTION:วันที่เหล่านี้รวบรวม
+ โดยเว็บไซต์ของผู้อยู่อาศ
+ ัย ประกาศทางการโปรดดูจาก
+ เอกสารที่เมืองส่งมา
+URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=th
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-24-komaki-saihen@komaki-east-school-reorg.github.io
 DTSTAMP:20270124T000000Z
 DTSTART:20270124T040000Z
@@ -786,6 +801,22 @@ DESCRIPTION:วันที่เหล่านี้รวบรวม
 LOCATION:ศาลาชุมชนโอคุสะ
 URL:https://www.city.komaki.aichi.jp/admin/soshiki/kenkouikigai/sasaeai/3
  /3_2/chiikikyougikaievent/52817.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-29-komaki-saihen@komaki-east-school-reorg.github.io
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:การเปิดให้ตรวจดูร่างก
+ ารเปลี่ยนแปลงแผนเขตโทกาไ
+ ดของแผนผังเมืองโอวาริ (ผั
+ งเมือง: กำหนดส่งความเห็นเ
+ ป็นลายลักษณ์อักษร)
+DESCRIPTION:วันที่เหล่านี้รวบรวม
+ โดยเว็บไซต์ของผู้อยู่อาศ
+ ัย ประกาศทางการโปรดดูจาก
+ เอกสารที่เมืองส่งมา
+URL:https://komaki-east-school-reorg.github.io/schedule.html?lang=th
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-28-komaki-saihen@komaki-east-school-reorg.github.io
