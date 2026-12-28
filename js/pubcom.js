@@ -9,9 +9,12 @@
    ・組み立てと点検はこの端末の中だけ（AI なし）。住所・氏名は文に差し込むだけで、保存も送信もしない。
      控え（下書き）は「この端末に控えを残す」を選んだ人だけ localStorage に残す（住所・氏名は入れない。終わりから1年で消える）。
      募集が終わった翌日から、#mine にその控えを出し、ほかのページにも1行の知らせを出す（main.js の MY COMMENT。2026-12-27）。
+   ・箇所を選ばなくても、自由に書いた文から箇所と項目を選べる（2026-12-28）。読み取りは js/pubcom-read.js が端末の中で行い、
+     書いた文は一字も変えずに、理由か「市へ求めること」の欄へ入れる。
    ・自由に書いた外国語は、ブラウザ内蔵の翻訳（Translator API）があるときだけ、端末の中で日本語にできる。
-   ・オプションの AI（ユーザー決定 2026-12-05・12-12）：できることは、足りない点を質問する・読者の答えだけで下書きする・
-     文を整える、の3つまで。渡すのは読者の答えと、選んだ箇所の計画案の本文（src の範囲。公開されている市の資料）。
+   ・オプションの AI（ユーザー決定 2026-12-05・12-12・12-28）：できることは、足りない点を質問する・読者の答えだけで下書きする・
+     文を整える・書いた文を箇所に仕分ける、の4つまで。渡すのは読者の答えと、選んだ箇所の計画案の本文（src の範囲。公開されている市の資料）。
+     仕分けで返してもらうのは文の番号と選択肢の記号だけ（文は書かせない）。仕分けだけは、ブラウザに入っている AI も使える。
      使い方は2通り：①依頼文をコピーして読者が自分の AI に貼る
      ②読者自身の Claude API キーで、この画面から api.anthropic.com を直接呼ぶ（キーは既定 sessionStorage、
      「記憶する」を選んだときだけ localStorage）。どちらも住所・氏名は送らず、意見の本文だけを渡す。
@@ -160,7 +163,8 @@
   /* ---------- 状態 ---------- */
   function fresh(caseId) {
     // edited＝手か AI で直した本文。from＝そのときの答えから作った本文（答えが変わったかを見る）
-    return {c: caseId, order: [], t: {}, style: 'list', edited: null, by: '', from: '', tr: {}, qa: [], stray: []};
+    return {c: caseId, order: [], t: {}, style: 'list', edited: null, by: '', from: '', tr: {}, qa: [], stray: [],
+            read: {text: ''}};   // read＝自由に書いた文と、その読み取りの結果
   }
   function op(oid) {
     if (!st.t[oid]) st.t[oid] = {sub: '', stance: '', summary: '', reasons: {}, eg: {}, facts: {}, exs: {}, reasonFree: '',
@@ -433,6 +437,8 @@
   // 下書きを残したあとで箇所の一覧が変わったとき：無くなった箇所に書いた意見は「その他の箇所」に移し、文を失わない
   function fitKeys() {
     var names = st.names || {};
+    // 無くなった箇所があれば、読み取りの結果は捨てて書いた文だけ残す（意見に入れた文は、下でそのまま残る）
+    if (hasRead() && st.read.at.some(function (a) { return a.some(function (k) { return k !== '_skip' && !topicDef(k); }); })) st.read = {text: st.read.text};
     st.order = st.order.map(function (oid) {
       if (topicDef(oid)) return oid;
       var t = op(oid), n = 1, id = '_other';
@@ -501,8 +507,501 @@
     return box;
   }
 
+  /* ---------- 書いた文から箇所を選ぶ（2026-12-28 ユーザー指示。読み取りは js/pubcom-read.js） ---------- */
+  // st.read＝{text: 書いた文, s: [1文ずつ], at: [文ごとの行き先の箇所。[]＝まだ決まらない、['_skip']＝使わない], c: [文ごとの候補],
+  //           w: [求める文か], weak: [たぶん], pick: {箇所: {sub, stance, reasons, reqs}}, fixed: {文: 手で選んだ行き先}, auto: {意見: 自動で入れたもの}}
+  // 文は一字も変えない。自動で入れたものは auto に覚えておき、手で直したところ（hand）には二度と触らない。
+  var READ_DIR = './data/pubcom_gen/read/', TABLE_WAIT = 12000;
+  var readKit = null, readModel = {}, readBack = {}, freeBox = null, freeBusy = false, freeOpen = -1;
+  function rd() { if (!st.read) st.read = {text: ''}; return st.read; }
+  function hasRead() { return !!(st.read && st.read.s); }
+  // 読み取りに使うもの（辞書と、言葉の近さの表）。書きはじめたときに読み込みを始める。表が読めなければ辞書だけで読む
+  function loadKit() {
+    if (!readKit) {
+      var save = navigator.connection && navigator.connection.saveData;
+      var table = save ? null : Promise.race([
+        fetch(READ_DIR + 'near-ja.bin').then(function (r) { return r.ok ? r.arrayBuffer() : null; }).then(function (b) { return b && window.KomakiPubcomRead.openTable(b); }).catch(function () { return null; }),
+        new Promise(function (ok) { setTimeout(ok, TABLE_WAIT, null); })]);
+      readKit = Promise.all([getJSON(READ_DIR + 'ja.json'), table]).then(function (r) { return {dict: r[0], table: r[1]}; });
+      readKit.catch(function () { readKit = null; });
+    }
+    return readKit;
+  }
+  function planFile(f) {
+    if (!/^[\w.-]+\.txt$/.test(f)) return Promise.resolve('');
+    PLAN[f] = PLAN[f] || fetch(PLAN_DIR + f).then(function (r) { return r.ok ? r.text() : ''; }).catch(function () { return ''; });
+    return PLAN[f].then(function (t) { return t.split('\n---\n').slice(1).join('\n---\n') || t; });
+  }
+  function loadModel(id) {
+    if (!readModel[id]) {
+      readModel[id] = Promise.all([loadKit()].concat(CASE[id].base.map(function (b) {
+        return b.src ? planFile(b.src.f).then(function (t) { return excerpt(t, b.src.from, b.src.to); }) : '';
+      }))).then(function (r) {
+        var src = {};
+        CASE[id].base.forEach(function (b, i) { src[b.k] = r[i + 1]; });
+        return window.KomakiPubcomRead.prepare(CASE[id], src, r[0].dict, r[0].table);
+      });
+      readModel[id].catch(function () { delete readModel[id]; });
+    }
+    return readModel[id];
+  }
+  function readHere(target, sents) {   // 端末の中で読み取る。返す形は AI の返事と同じ
+    if (!CASE[target.c]) {
+      return loadKit().then(function (kit) {
+        var all = sents.map(function (x, i) { return i; });
+        return {ops: [Object.assign({k: '_all'}, window.KomakiPubcomRead.choices(window.KomakiPubcomRead.cues(kit.dict), all, sents))], rest: []};
+      });
+    }
+    return loadModel(target.c).then(function (m) { return window.KomakiPubcomRead.read(m, sents); });
+  }
+  function readCtx(sents) {
+    var keys = function (g) { return C[g].map(function (x) { return x.k; }); };
+    return {n: sents.length, topics: topicDefs().map(function (d) { return {k: d.k, sub: d.sub.map(function (s) { return s.k; })}; }),
+            stance: keys('stance'), reasons: keys('reason'), reqs: keys('req')};
+  }
+  function setRead(sents, raw) {   // 読み取りの結果を st.read に入れて、意見に反映する
+    var r = rd(), res = window.KomakiPubcomRead.clean(raw, readCtx(sents)), fixed = r.fixed || {};
+    readBack[st.c] = {before: JSON.stringify({order: st.order, t: st.t, read: r})};
+    r.s = sents; r.fixed = fixed; r.auto = r.auto || {}; r.src = r.text; r.pick = {};
+    r.at = sents.map(function () { return []; });
+    r.w = r.at.map(function () { return false; }); r.weak = r.w.slice();
+    res.ops.forEach(function (o) {
+      r.pick[o.k] = {sub: o.sub, stance: o.stance, reasons: o.reasons, reqs: o.reqs};
+      o.s.concat(o.w).forEach(function (i) { r.at[i] = r.at[i].concat(o.k); });
+      o.w.forEach(function (i) { r.w[i] = true; });
+      o.weak.forEach(function (i) { r.weak[i] = true; });
+    });
+    r.c = res.cand;
+    sents.forEach(function (s, i) {   // 前に手で選んだ行き先は、読み直しても変えない
+      var f = Object.prototype.hasOwnProperty.call(fixed, s) ? fixed[s] : null;
+      if (f && (f === '_skip' || topicDef(f)) && (r.at[i].length !== 1 || r.at[i][0] !== f)) { r.at[i].concat(f).forEach(function (k) { delete r.pick[k]; }); r.at[i] = [f]; }
+      if (f) r.weak[i] = false;
+    });
+    freeOpen = -1;
+    syncRead();
+    readBack[st.c].after = JSON.stringify({order: st.order, t: st.t});
+  }
+  function pickFor(k, mine) {
+    var r = rd();
+    if (!r.pick[k]) {   // 手で動かした箇所は、入っている文から選び直す
+      var x = window.KomakiPubcomRead.choices(readCue, mine, r.s);
+      r.pick[k] = {sub: '', stance: x.stance, reasons: x.reasons, reqs: x.reqs};
+    }
+    return r.pick[k];
+  }
+  var readCue = null;
+  function joinRead(list) {   // 続いている文は1行に、離れた文は行を分ける（意見文では1行が1つの箇条書きになる）
+    var r = rd(), out = '';
+    list.forEach(function (i, n) { out += (n ? (list[n - 1] === i - 1 ? '' : '\n') : '') + r.s[i]; });
+    return out;
+  }
+  function syncRead() {
+    var r = rd(), by = {};
+    r.at.forEach(function (a, i) { a.forEach(function (k) { if (k !== '_skip') (by[k] = by[k] || []).push(i); }); });
+    Object.keys(r.auto).forEach(function (oid) { if (!by[kOf(oid)]) by[kOf(oid)] = []; });
+    Object.keys(by).forEach(function (k) {
+      if (!topicDef(k)) return;
+      var mine = by[k], oid = Object.keys(r.auto).filter(function (x) { return kOf(x) === k; })[0] || st.order.filter(function (x) { return kOf(x) === k; })[0] || k;
+      var a = r.auto[oid] = r.auto[oid] || {had: {reasonFree: [], reqFree: []}, text: {reasonFree: '', reqFree: ''}, sub: '', stance: '', reasons: [], reqs: [], hand: {}};
+      var t = op(oid), p = mine.length ? pickFor(k, mine) : {sub: '', stance: '', reasons: [], reqs: []};
+      ['reasonFree', 'reqFree'].forEach(function (f) {
+        var list = mine.filter(function (i) { return r.w[i] === (f === 'reqFree'); }), want = list.map(function (i) { return r.s[i]; }), text = joinRead(list);
+        if (t[f] === a.text[f]) t[f] = a.text[f] = text;   // 手で触っていない
+        else {   // 手で直した欄：外した文だけを消し、新しく来た文だけを足す
+          a.had[f].forEach(function (s) { if (want.indexOf(s) < 0) t[f] = t[f].split(s).join('').replace(/\n{2,}/g, '\n').trim(); });
+          want.forEach(function (s) { if (a.had[f].indexOf(s) < 0 && t[f].indexOf(s) < 0) t[f] += (t[f].trim() ? '\n' : '') + s; });
+        }
+        a.had[f] = want;
+      });
+      ['sub', 'stance'].forEach(function (f) {
+        if (a.hand[f] || (t[f] && t[f] !== a[f])) return;
+        t[f] = a[f] = p[f] || '';
+      });
+      ['reasons', 'reqs'].forEach(function (g) {
+        a[g].forEach(function (x) { if (p[g].indexOf(x) < 0) delete t[g][x]; });
+        a[g] = p[g].filter(function (x) { if (a.hand[g + x] || (t[g][x] && a[g].indexOf(x) < 0)) return false; t[g][x] = true; return true; });
+      });
+      if (mine.length) { if (st.order.indexOf(oid) < 0) st.order.push(oid); }
+      else {
+        delete r.auto[oid];
+        if (blankOp(t)) { st.order = st.order.filter(function (x) { return x !== oid; }); delete st.t[oid]; }
+      }
+    });
+    sortOrder();
+  }
+  function blankOp(t) {
+    var on = function (o) { return Object.keys(o || {}).some(function (k) { return o[k]; }); };
+    return !(t.summary || t.reasonFree.trim() || t.reqFree.trim() || t.where || t.fix || t.stance || t.sub || on(t.reasons) || on(t.reqs) || on(t.facts) || on(t.exs));
+  }
+  // 自動で選んだものか（「書いた文から」の印を付けるか）
+  function isAuto(oid, f, key) {
+    var a = st.read && st.read.auto && st.read.auto[oid], t = st.t[oid];
+    if (!a || !t) return false;
+    if (f === 'reasonFree' || f === 'reqFree') return !!a.text[f] && t[f] === a.text[f];
+    return key ? a[f].indexOf(key) >= 0 && !!t[f][key] : !!a[f] && t[f] === a[f];
+  }
+  function byHand(oid, f, key, node) {   // 手で直した：印を消し、これから先の読み直しでも触らない
+    var a = st.read && st.read.auto && st.read.auto[oid];
+    if (!a) return;
+    if (f !== 'reasonFree' && f !== 'reqFree') a.hand[f + (key || '')] = true;
+    if (key) a[f] = a[f].filter(function (x) { return x !== key; }); else if (f === 'sub' || f === 'stance') a[f] = '';
+    if (node) Array.prototype.forEach.call(node.querySelectorAll('.pcg-auto'), function (m) { m.remove(); });
+  }
+  function autoMark(node, oid, f, key) {
+    if (isAuto(oid, f, key)) node.appendChild(el('span', 'pcg-auto', u('free_mark')));
+    return node;
+  }
+  function placeRead(i, k) {   // 1文の行き先を手で決める
+    var r = rd();
+    r.at[i].concat(k).forEach(function (x) { delete r.pick[x]; });
+    r.c[i] = r.at[i].filter(function (x) { return x !== '_skip'; }).concat(r.c[i]).filter(function (x, n, a) { return x !== k && a.indexOf(x) === n; }).slice(0, 3);
+    r.at[i] = [k]; r.weak[i] = false; r.fixed[r.s[i]] = k;
+    freeOpen = -1;
+    redrawRead(i);
+  }
+  function releaseTopic(k) {   // 箇所を外したとき：入っていた文は捨てずに「行き先を選ぶ」に戻す
+    if (!hasRead()) return;
+    var r = rd();
+    r.at.forEach(function (a, i) {
+      if (a.indexOf(k) < 0) return;
+      r.at[i] = a.filter(function (x) { return x !== k; });
+      if (!r.at[i].length) { r.c[i] = [k].concat(r.c[i].filter(function (x) { return x !== k; })).slice(0, 3); delete r.fixed[r.s[i]]; }
+    });
+    delete r.pick[k];
+    Object.keys(r.auto).forEach(function (oid) { if (kOf(oid) === k) delete r.auto[oid]; });
+  }
+  function redrawRead(from) {
+    var pos = freeBox ? freeBox.getBoundingClientRect().top : 0;
+    syncRead();
+    renderTopics(); renderEach(); update();
+    if (freeBox && pos < 0) window.scrollBy(0, freeBox.getBoundingClientRect().top - pos);
+    if (from == null || !freeBox) return;
+    var r = rd(), next = -1;   // 続けて選べるように、次の「行き先を選ぶ」文へ
+    for (var i = 0; i < r.at.length && next < 0; i++) if (!r.at[i].length) next = i;
+    var f = freeBox.querySelector(next >= 0 ? '[data-n="' + next + '"] button' : '.pcg-free-res-h');
+    if (f) f.focus({preventScroll: next < 0});
+  }
+  function runRead(btn) {
+    var target = st, r = rd(), text = r.text;
+    var sents = window.KomakiPubcomRead.split(text, 'ja');
+    if (!sents.length) { freeSay(u('free_empty')); freeBox.querySelector('textarea').focus(); return; }
+    if (freeBusy) return;
+    freeBusy = true; btn.disabled = true;
+    freeSay(u('free_busy'));
+    count('read');
+    loadKit().then(function (kit) {
+      readCue = readCue || window.KomakiPubcomRead.cues(kit.dict);
+      return readHere(target, sents);
+    }).then(function (raw) {
+      freeBusy = false; btn.disabled = false;
+      if (target !== st) return;
+      setRead(sents, raw);
+      renderTopics(); renderEach(); update();
+      var h = freeBox.querySelector('.pcg-free-res-h');
+      if (h) { h.focus({preventScroll: true}); h.scrollIntoView({block: 'nearest'}); }
+    }).catch(function () {
+      freeBusy = false; btn.disabled = false;
+      if (target === st) freeSay(u('free_err'));
+    });
+  }
+  function undoRead() {
+    var b = readBack[st.c];
+    if (!b) return;
+    if (JSON.stringify({order: st.order, t: st.t}) !== b.after && !window.confirm(u('free_confirm'))) return;
+    var old = JSON.parse(b.before), text = rd().text;
+    st.order = old.order; st.t = old.t; st.read = old.read; st.read.text = text;
+    delete readBack[st.c];
+    renderTopics(); renderEach(); update();
+    freeBox.querySelector('textarea').focus();
+  }
+  function freeSay(t) { var p = freeBox && freeBox.querySelector('.pcg-free-msg'); if (p) p.textContent = t; }
+  function topicName(k) { var d = topicDef(k); return d ? d.l : ''; }
+  function chooser(i, cand) {   // 行き先を選ぶ：候補・ほかの箇所・使わない
+    var w = el('div', 'pcg-free-to'), now = rd().at[i];
+    cand.filter(function (k) { return topicDef(k) && now.indexOf(k) < 0; }).forEach(function (k) {
+      w.appendChild(button('pcg-chip', topicName(k), function () { placeRead(i, k); }));
+    });
+    var sel = el('select', 'pcg-select');
+    sel.setAttribute('aria-label', u('free_pick'));
+    sel.appendChild(el('option', null, u('free_pick'))).value = '';
+    topicDefs().forEach(function (d) { if (now.indexOf(d.k) < 0) sel.appendChild(el('option', null, d.l)).value = d.k; });
+    sel.addEventListener('change', function () { if (sel.value) placeRead(i, sel.value); });
+    w.appendChild(sel);
+    w.appendChild(button('pcg-reset', u('free_skip'), function () { placeRead(i, '_skip'); }));
+    return w;
+  }
+  function readRow(i, tag) {
+    var li = el(tag || 'li', 'pcg-free-s'), r = rd();
+    li.setAttribute('data-n', i);
+    var q = el('span', 'pcg-free-q', r.s[i]);
+    q.setAttribute('dir', 'auto');
+    li.appendChild(q);
+    return li;
+  }
+  function renderRead(box) {   // 読み取りの結果
+    var r = rd(), left = [], skip = [], by = {};
+    r.at.forEach(function (a, i) {
+      if (!a.length) left.push(i);
+      a.forEach(function (k) { if (k === '_skip') skip.push(i); else (by[k] = by[k] || []).push(i); });
+    });
+    var w = el('div', 'pcg-free-res'), h = el('p', 'pcg-info-h pcg-free-res-h', u('free_res_h'));
+    h.tabIndex = -1;
+    w.appendChild(h);
+    w.appendChild(el('p', 'pcg-note', u(hasContent() ? 'free_res' : 'free_res_all')));
+    if (left.length) {
+      var ask = el('div', 'pcg-free-ask');
+      ask.appendChild(el('p', 'pcg-label', fill(u('free_ask_h'), {n: left.length})));
+      var ul = el('ul', 'pcg-free-list');
+      left.forEach(function (i) { var li = readRow(i); li.appendChild(chooser(i, r.c[i])); ul.appendChild(li); });
+      ask.appendChild(ul);
+      w.appendChild(ask);
+    }
+    topicDefs().forEach(function (d) {
+      if (!by[d.k]) return;
+      var g = el('div', 'pcg-free-k'), ul = el('ul', 'pcg-free-list');
+      g.appendChild(el('p', 'pcg-label', d.l));
+      by[d.k].forEach(function (i) {
+        var li = readRow(i);
+        if (r.weak[i]) li.appendChild(el('span', 'pcg-auto', u('free_weak')));
+        var bar = el('span', 'pcg-free-bar');
+        var mv = button('pcg-reset', u('free_move'), function () { freeOpen = freeOpen === i ? -1 : i; renderTopics(); var f = freeBox.querySelector('[data-n="' + i + '"] ' + (freeOpen === i ? '.pcg-free-to button, .pcg-free-to select' : 'button')); if (f) f.focus(); });
+        mv.setAttribute('aria-expanded', String(freeOpen === i));
+        bar.appendChild(mv);
+        bar.appendChild(button('pcg-reset', u('free_drop'), function () { placeRead(i, '_skip'); }));
+        li.appendChild(bar);
+        if (freeOpen === i) li.appendChild(chooser(i, r.c[i]));
+        ul.appendChild(li);
+      });
+      g.appendChild(ul);
+      w.appendChild(g);
+    });
+    if (skip.length) {
+      var de = el('details', 'pcg-free-skip'), us = el('ul', 'pcg-free-list');
+      de.appendChild(el('summary', null, fill(u('free_skip_h'), {n: skip.length})));
+      skip.forEach(function (i) {
+        var li = readRow(i);
+        li.appendChild(button('pcg-reset', u('free_unskip'), function () { r.at[i] = []; delete r.fixed[r.s[i]]; redrawRead(i); }));
+        us.appendChild(li);
+      });
+      de.appendChild(us);
+      w.appendChild(de);
+    }
+    renderReadAi(w);
+    if (Object.keys(by).length) {
+      var go = el('a', 'pcg-free-go', fill(u('free_done'), {n: Object.keys(by).length}) + ' ↓');
+      go.href = '#pcg-each';
+      go.addEventListener('click', function (e) { e.preventDefault(); eachBox.scrollIntoView(); eachBox.focus({preventScroll: true}); });
+      w.appendChild(go);
+    }
+    box.appendChild(w);
+  }
+  function renderFree() {
+    if (!window.KomakiPubcomRead || (lang !== 'ja' && !(st.read && st.read.text))) return null;   // いまは日本語の画面だけ
+    var r = rd(), box = el('div', 'pcg-free');
+    freeBox = box;
+    var f = field(u('free_h'), r.text, function (v) {
+      r = rd(); r.text = v;
+      loadKit().catch(function () {});
+      freeSay(hasRead() && v !== r.src ? u('free_stale') : '');
+      saveDraft();
+    }, {multi: true, rows: 7, ph: u('free_ph')});
+    var note = el('p', 'pcg-note', u('free_note'));
+    f.insertBefore(note, f.lastChild);
+    box.appendChild(f);
+    var bar = el('div', 'pcg-bar');
+    bar.appendChild(button('btn pcg-free-run', u(hasRead() ? 'free_again' : 'free_go'), runRead));
+    if (readBack[st.c]) bar.appendChild(button('pcg-reset', u('free_back'), undoRead));
+    box.appendChild(bar);
+    var msg = el('p', 'pcg-note pcg-free-msg', hasRead() && r.text !== r.src ? u('free_stale') : '');
+    msg.setAttribute('aria-live', 'polite');
+    box.appendChild(msg);
+    box.appendChild(el('p', 'pcg-note', u('free_private')));
+    if (hasRead()) renderRead(box);
+    return box;
+  }
+
+  /* ----- AI で読み取る（選んだ人だけ。返してもらうのは文の番号と選択肢の記号だけで、文は書かせない） ----- */
+  // 3通り：①ブラウザに入っている AI（LanguageModel。文は端末の外に出ない）②依頼文を自分の AI に貼り、返事を貼り戻す ③自分の API キー
+  var NANO_OPT = {expectedInputs: [{type: 'text', languages: ['ja']}], expectedOutputs: [{type: 'text', languages: ['ja']}]};
+  var nano = null, readAsk = {}, readAiOpen = false, readAiMsg = '';
+  function sortTopics() { return topicDefs().filter(function (d) { return d.k !== '_other'; }); }
+  function sortSchema() {
+    var many = function (list) { return {type: 'array', items: {type: 'string', enum: list}}; }, nums = {type: 'array', items: {type: 'integer'}};
+    var keys = function (g) { return C[g].map(function (x) { return x.k; }); };
+    var subs = ['none'];
+    sortTopics().forEach(function (d) { d.sub.forEach(function (s) { if (subs.indexOf(s.k) < 0) subs.push(s.k); }); });
+    return {type: 'object', additionalProperties: false, required: ['ops', 'rest'], properties: {
+      ops: {type: 'array', items: {type: 'object', additionalProperties: false, required: ['k', 'sub', 'stance', 's', 'w', 'reasons', 'reqs'], properties: {
+        k: {type: 'string', enum: sortTopics().map(function (d) { return d.k; })}, sub: {type: 'string', enum: subs},
+        stance: {type: 'string', enum: ['none'].concat(keys('stance'))}, s: nums, w: nums, reasons: many(keys('reason')), reqs: many(keys('req'))}}},
+      rest: nums}};
+  }
+  function sortSource(sents, brief) {   // brief＝小さい AI 向けに、箇所の説明を短くする
+    var it = caseById(st.c);
+    var pairs = function (g) { return JA.common[g].map(function (x) { return x.k + '＝' + x.l; }).join('／'); };
+    return ['案件：「' + shortTitle(it ? it.title : '') + '」', '', '＝＝ 計画案の箇所（記号：名前） ＝＝'].concat(sortTopics().map(function (d) {
+      var c = CASE[st.c], t = c && c.lang.ja[d.k], x = d.k + '：' + d.o;
+      if (t && !brief) x += '\n　書いてあること：' + t.d;
+      if (d.sub.length && !brief) x += '\n　小見出し：' + d.sub.map(function (s) { return s.k + '＝' + s.o; }).join('／');
+      return x;
+    }), ['', '＝＝ 選択肢 ＝＝', 'stance（考え）：none＝はっきり書いていない／' + pairs('stance'), 'reasons（理由）：' + pairs('reason'), 'reqs（市に求めること）：' + pairs('req'),
+      '', '＝＝ 住民が書いた文 ＝＝'], sents.map(function (s, i) { return (i + 1) + '. ' + s; })).join('\n');
+  }
+  function fromAi(text, n) {   // AI の返事から JSON を取り出し、1から始まる番号を0からに直す。読めなければ例外
+    var t = String(text || ''), a = t.indexOf('{'), b = t.lastIndexOf('}'), j = null;
+    if (a < 0 || b < a) throw new Error('json');
+    t = t.slice(a, b + 1);
+    try { j = JSON.parse(t); } catch (e) { j = JSON.parse(t.replace(/[“”„]/g, '"').replace(/\u00a0/g, ' ').replace(/,\s*([\]}])/g, '$1')); }
+    if (!j || !Array.isArray(j.ops)) throw new Error('json');
+    var back = function (l) { return (Array.isArray(l) ? l : []).map(function (x) { return Number(x) - 1; }); };
+    return {ops: j.ops.filter(function (o) { return o && typeof o === 'object'; }).map(function (o) { return Object.assign({}, o, {s: back(o.s), w: back(o.w)}); }), rest: []};
+  }
+  function takeAi(target, sents, raw) {   // 決まらなかった文の候補は、端末の中の読み取りから出す
+    return readHere(target, sents).then(function (h) { raw.cand = h.cand; return raw; }, function () { return raw; }).then(function () {
+      if (target !== st) return;
+      if (!window.KomakiPubcomRead.clean(raw, readCtx(sents)).ops.length) throw new Error('json');
+      setRead(sents, raw);
+      readAiMsg = u('free_ai_done');
+      renderTopics(); renderEach(); update();
+      var h = freeBox.querySelector('.pcg-free-res-h');
+      if (h) { h.focus({preventScroll: true}); h.scrollIntoView({block: 'nearest'}); }
+    });
+  }
+  function aiSay(t) { readAiMsg = t; var p = freeBox && freeBox.querySelector('.pcg-free-ai-msg'); if (p) p.textContent = t; }
+  function readWith(btn, run) {   // run(文の一覧) → 返事（Promise）
+    var target = st, sents = window.KomakiPubcomRead.split(rd().text, 'ja');
+    if (!sents.length || freeBusy || aiBusy) { if (!sents.length) freeSay(u('free_empty')); return; }
+    freeBusy = true; btn.disabled = true;
+    aiSay(u('free_ai_wait'));
+    var end = function () { freeBusy = false; btn.disabled = false; };
+    run(sents).then(function (t) { return takeAi(target, sents, fromAi(t, sents.length)); }).then(end, function (e) {
+      end();
+      if (target !== st) return;
+      var m = String(e && e.message || e);
+      aiSay(m === 'json' || e instanceof SyntaxError ? u('free_ai_bad') : fill(u('ai_err'), {e: m.slice(0, 160)}));
+    });
+  }
+  function nanoState() {   // ブラウザの AI が使えるか（使えない端末には出さない）
+    if (!nano) {
+      nano = !('LanguageModel' in self) ? Promise.resolve('unavailable')
+        : Promise.resolve().then(function () { return self.LanguageModel.availability(NANO_OPT); }).catch(function () { return 'unavailable'; });
+    }
+    return nano;
+  }
+  function askNano(sents) {
+    var stop = window.AbortController ? new AbortController() : null, timer = setTimeout(function () { if (stop) stop.abort(); }, 1800000);
+    function once(brief) {
+      return self.LanguageModel.create(Object.assign({
+        initialPrompts: [{role: 'system', content: prompt('p_sort')}],
+        monitor: function (m) {
+          m.addEventListener('downloadprogress', function (e) { aiSay(e.loaded < 1 ? fill(u('free_ai_load'), {n: Math.floor(e.loaded * 100)}) : u('free_ai_wait')); });
+        }
+      }, stop ? {signal: stop.signal} : {}, NANO_OPT)).then(function (s) {
+        nano = Promise.resolve('available');
+        var close = function () { try { s.destroy(); } catch (e) {} };
+        return s.prompt(sortSource(sents, brief), Object.assign({responseConstraint: sortSchema()}, stop ? {signal: stop.signal} : {}))
+          .then(function (t) { close(); return t; }, function (e) { close(); throw e; });
+      });
+    }
+    return once(false).catch(function (e) {   // 長すぎて入らないときは、箇所の説明を短くしてもう一度
+      if (e && e.name === 'QuotaExceededError') return once(true);
+      throw e;
+    }).then(function (t) { clearTimeout(timer); return t; }, function (e) { clearTimeout(timer); throw e; });
+  }
+  function renderReadAi(box) {
+    if (!hasContent() || !CASE[st.c]) return;
+    var d = el('details', 'pcg-ai pcg-free-ai');
+    d.open = readAiOpen;
+    d.addEventListener('toggle', function () { readAiOpen = d.open; });
+    d.appendChild(el('summary', null, u('free_ai_h')));
+    d.appendChild(el('p', 'pcg-ai-lead', u('free_ai_note')));
+    var own = el('div', 'pcg-free-way');
+    own.hidden = true;
+    d.appendChild(own);
+    nanoState().then(function (s) {
+      if (s === 'unavailable') return;
+      own.appendChild(el('p', 'pcg-label', u('free_ai_own_h')));
+      own.appendChild(button('btn btn-outline pcg-free-nano', u('free_ai_own'), function (b) { count('read-browser'); readWith(b, askNano); }));
+      own.appendChild(el('p', 'pcg-note', u('free_ai_own_note') + (s === 'available' ? '' : ' ' + u('free_ai_own_load'))));
+      own.hidden = false;
+    });
+    var ext = el('div', 'pcg-free-way'), row = el('div', 'pcg-bar');
+    ext.appendChild(el('p', 'pcg-label', u('free_ai_paste_h')));
+    row.appendChild(button('btn btn-outline pcg-free-copy', u('free_ai_copy'), function (b) {
+      var sents = window.KomakiPubcomRead.split(rd().text, 'ja');
+      if (!sents.length) { freeSay(u('free_empty')); return; }
+      readAsk[st.c] = {text: rd().text, s: sents};   // 返事の番号は、このときの文につく
+      copyText(prompt('p_sort') + '\n\n' + sortSource(sents), b, u('free_ai_copy'));
+      count('read-copy');
+    }));
+    ext.appendChild(row);
+    ext.appendChild(el('p', 'pcg-note', u('free_ai_copy_note')));
+    var pf = field(u('free_ai_reply'), '', function () {}, {multi: true, rows: 3}), reply = pf.querySelector('textarea');
+    ext.appendChild(pf);
+    ext.appendChild(button('btn btn-outline pcg-free-take', u('free_ai_take'), function (b) {
+      var q = readAsk[st.c], v = reply.value;
+      if (!v.trim()) { reply.focus(); return; }
+      if (!q) q = {text: rd().text, s: window.KomakiPubcomRead.split(rd().text, 'ja')};   // 画面を開き直したあとの貼り付け
+      if (q.text !== rd().text) { aiSay(u('free_ai_old')); return; }
+      count('read-paste');
+      readWith(b, function () { return Promise.resolve(v); });
+    }));
+    d.appendChild(ext);
+    var key = el('details', 'pcg-ai-adv'), kb = keyBox();
+    key.appendChild(el('summary', null, u('free_ai_key_h')));
+    key.appendChild(kb.box);
+    key.appendChild(el('p', 'pcg-note', u('free_ai_key_note')));
+    var kbar = el('div', 'pcg-bar');
+    kbar.appendChild(button('btn btn-outline pcg-free-key', u('free_ai_key'), function (b) {
+      kb.use(function (k) { count('read-key'); readWith(b, function (sents) { return callApi(k, prompt('p_sort'), sortSource(sents), sortSchema()); }); });
+    }));
+    kbar.appendChild(kb.forget);
+    key.appendChild(kbar);
+    d.appendChild(key);
+    var msg = el('p', 'pcg-note pcg-free-ai-msg', readAiMsg);
+    msg.setAttribute('aria-live', 'polite');
+    d.appendChild(msg);
+    box.appendChild(d);
+  }
+  // 自分の API キーの欄（手順3と手順5で使う。片方に入れた値は、もう片方にも入る）
+  var keyFields = [];
+  function keyBox() {
+    var saved = '', kept = false;
+    try { saved = sessionStorage.getItem(KEY_STORE) || localStorage.getItem(KEY_STORE) || ''; kept = !!localStorage.getItem(KEY_STORE); } catch (e) {}
+    keyFields = keyFields.filter(function (x) { return x.input.isConnected; });
+    keyFields.forEach(function (x) { if (x.input.value) saved = x.input.value; });
+    var box = el('div'), kf = field(u('ai_key'), saved, function (v) { keyFields.forEach(function (x) { if (x.input !== input) x.input.value = v; }); }, {type: 'password', auto: 'off'});
+    var input = kf.querySelector('input');
+    input.spellcheck = false;
+    var rem = choice('checkbox', 'pcg-remember', u('ai_remember'), kept, function (on) { keyFields.forEach(function (x) { x.rem.checked = on; }); });
+    box.appendChild(kf); box.appendChild(rem);
+    keyFields.push({input: input, rem: rem.querySelector('input')});
+    return {
+      box: box,
+      use: function (run) {
+        var key = input.value.trim();
+        if (!key || aiBusy) { if (!key) input.focus(); return; }
+        try {
+          sessionStorage.setItem(KEY_STORE, key);
+          if (rem.querySelector('input').checked) localStorage.setItem(KEY_STORE, key); else localStorage.removeItem(KEY_STORE);
+        } catch (e) {}
+        run(key);
+      },
+      forget: button('pcg-reset', u('ai_forget'), function () {
+        try { sessionStorage.removeItem(KEY_STORE); localStorage.removeItem(KEY_STORE); } catch (e) {}
+        keyFields.forEach(function (x) { x.input.value = ''; x.rem.checked = false; });
+      })
+    };
+  }
+
   /* ---------- 手順3：意見を出す箇所 ---------- */
   var topicBox = null;
+  function leaveTopic(k) {   // 箇所を外した：書いた文から来た分は「行き先を選ぶ」に戻す
+    if (!hasRead() || !rd().at.some(function (a) { return a.indexOf(k) >= 0; })) return;
+    Object.keys(rd().auto).forEach(function (oid) { if (kOf(oid) === k) delete st.t[oid]; });
+    releaseTopic(k);
+    renderTopics();
+  }
   function renderTopics() {
     var box = topicBox || stepBox(3, u('step_topics'));
     if (topicBox) { while (box.childNodes.length > 1) box.removeChild(box.lastChild); }
@@ -514,12 +1013,14 @@
     if (rl) read.appendChild(rl);
     box.appendChild(read);
     if (!hasContent()) box.appendChild(el('p', 'pcg-note', u('topics_none')));
+    var free = renderFree();
+    if (free) box.appendChild(free);
     box.appendChild(group(u('topics_q'), topicDefs().map(function (d) {
       var label = d.l + (d.p ? (lang === 'ja' ? '（' + d.p + '）' : ' (' + d.p + ')') : '');
       var on = st.order.some(function (x) { return kOf(x) === d.k; });
       return choice('checkbox', 'pcg-topic', label, on, function (v) {
         if (v) { st.order.push(d.k); sortOrder(); }
-        else st.order = st.order.filter(function (x) { return kOf(x) !== d.k; });
+        else { st.order = st.order.filter(function (x) { return kOf(x) !== d.k; }); leaveTopic(d.k); }
         renderEach();
         update();
       });
@@ -585,12 +1086,15 @@
           var o = el('option', null, (x.l === x.o ? x.o : x.l + ' — ' + x.o) + (lang === 'ja' ? '（' + x.p + '）' : ' (' + x.p + ')'));
           o.value = x.k; o.selected = t.sub === x.k; sel.appendChild(o);
         });
-        sel.addEventListener('change', function () { t.sub = sel.value; update(); });
+        autoMark(sl, oid, 'sub');
+        sel.addEventListener('change', function () { t.sub = sel.value; byHand(oid, 'sub', '', sw); update(); });
         sw.appendChild(sl); sw.appendChild(sel); card.appendChild(sw);
       }
-      card.appendChild(group(u('stance_q'), C.stance.map(function (x) {
-        return choice('radio', 'pcg-st-' + oid, x.l, t.stance === x.k, function () { t.stance = x.k; update(); });
-      })));
+      var stg = group(u('stance_q'), C.stance.map(function (x) {
+        var c = choice('radio', 'pcg-st-' + oid, x.l, t.stance === x.k, function () { t.stance = x.k; byHand(oid, 'stance', '', stg); update(); });
+        return t.stance === x.k ? autoMark(c, oid, 'stance') : c;
+      }));
+      card.appendChild(stg);
       card.appendChild(field(u('summary_q'), t.summary, function (v) { t.summary = v; update(); }, {ph: u('summary_ph')}));
       var facts = d.n.filter(function (x) { return x.show || t.facts[x.k]; });
       if (facts.length) {
@@ -614,6 +1118,12 @@
         var exg = group(u('ex_q'), nodes, 'pcg-group--list');
         card.appendChild(exg);
       }
+      function freeText(f, label, rows) {   // 書いた文がそのまま入る欄。長いときは全部見えるように高くする
+        var w = field(label, t[f], function (v) { t[f] = v; if (!isAuto(oid, f)) byHand(oid, f, '', w); update(); },
+                      {multi: true, rows: Math.min(12, Math.max(rows, Math.ceil(t[f].length / 34) + 1))});
+        autoMark(w.querySelector('label'), oid, f);
+        return w;
+      }
       // 理由：選ぶと「たとえば、どんなことですか」の欄が開き、定型文と自分の言葉が1つにつながる
       var egs = el('div', 'pcg-egs');
       function drawEgs() {
@@ -624,16 +1134,18 @@
         });
       }
       card.appendChild(group(u('reason_q'), C.reason.map(function (x) {
-        return choice('checkbox', 'pcg-rs-' + oid, x.l, t.reasons[x.k], function (on) { t.reasons[x.k] = on; drawEgs(); update(); });
+        var c = choice('checkbox', 'pcg-rs-' + oid, x.l, t.reasons[x.k], function (on) { t.reasons[x.k] = on; byHand(oid, 'reasons', x.k, c); drawEgs(); update(); });
+        return autoMark(c, oid, 'reasons', x.k);
       })));
       card.appendChild(egs);
       drawEgs();
-      card.appendChild(field(u('reason_free'), t.reasonFree, function (v) { t.reasonFree = v; update(); }, {multi: true, rows: 4}));
+      card.appendChild(freeText('reasonFree', u('reason_free'), 4));
       card.appendChild(renderFix(t, oid));
       card.appendChild(group(u('req_q'), C.req.map(function (x) {
-        return choice('checkbox', 'pcg-rq-' + oid, x.l, t.reqs[x.k], function (on) { t.reqs[x.k] = on; update(); });
+        var c = choice('checkbox', 'pcg-rq-' + oid, x.l, t.reqs[x.k], function (on) { t.reqs[x.k] = on; byHand(oid, 'reqs', x.k, c); update(); });
+        return autoMark(c, oid, 'reqs', x.k);
       })));
-      card.appendChild(field(u('req_free'), t.reqFree, function (v) { t.reqFree = v; update(); }, {multi: true, rows: 2}));
+      card.appendChild(freeText('reqFree', u('req_free'), 2));
       var bar = el('div', 'pcg-op-bar');
       var same = st.order.filter(function (x) { return kOf(x) === d.k; });
       if (same.length < MAX_SAME) {
@@ -648,6 +1160,7 @@
       bar.appendChild(button('pcg-reset', u('op_drop'), function () {
         st.order = st.order.filter(function (x) { return x !== oid; });
         delete st.t[oid];
+        if (st.read && st.read.auto && st.read.auto[oid]) releaseTopic(kOf(oid));
         renderTopics(); renderEach(); update();
       }));
       card.appendChild(bar);
@@ -870,13 +1383,14 @@
     if (!draftOn || !st || !st.c) return;
     var d = readDrafts() || {v: 2, cases: {}}, it = caseById(st.c);
     d.who = {resid: who.resid, attrs: who.attrs, attrOther: who.attrOther};   // 住所・氏名は書かない
-    if (st.order.length) {
+    var only = !st.order.length && st.read ? st.read.text.trim() : '';   // 書いただけで、まだ箇所を選んでいない文
+    if (st.order.length || only) {
       // 箇所の名前も残す（あとで箇所の一覧が変わっても、どこへの意見かわかるように。fitKeys）
       st.names = {};
       st.order.forEach(function (oid) { var t = topicDef(oid); if (t && t.o) st.names[oid] = placeText(t, op(oid), true); });
       // 前の約束（募集が終わると消える）で残した下書きは、自分で欄を選び直すまで keep を付けない
       var old = d.cases[st.c];
-      d.cases[st.c] = {end: it ? it.end : today(), at: today(), st: st, x: body(), t: it ? it.title : '', u: it ? it.url : '',
+      d.cases[st.c] = {end: it ? it.end : today(), at: today(), st: st, x: only || body(), t: it ? it.title : '', u: it ? it.url : '',
                        keep: !old || !!old.keep || agreed};
       opened[st.c] = true;
     } else if (opened[st.c]) delete d.cases[st.c];
@@ -1137,11 +1651,8 @@
     });
     var each = Math.min(PLAN_EACH, Math.floor(PLAN_ALL / Math.max(1, list.length)));
     return Promise.all(list.map(function (d) {
-      var f = d.src.f;
-      if (!/^[\w.-]+\.txt$/.test(f)) return '';
-      PLAN[f] = PLAN[f] || fetch(PLAN_DIR + f).then(function (r) { return r.ok ? r.text() : ''; }).catch(function () { return ''; });
-      return PLAN[f].then(function (t) {
-        var x = excerpt(t.split('\n---\n').slice(1).join('\n---\n') || t, d.src.from, d.src.to);
+      return planFile(d.src.f).then(function (t) {
+        var x = excerpt(t, d.src.from, d.src.to);
         if (!x) return '';
         return '〔' + d.o + '（' + d.p + '）〕\n' + (x.length > each ? x.slice(0, each) + '\n（長いので、ここまで）' : x);
       });
@@ -1176,36 +1687,18 @@
 
     var adv = el('details', 'pcg-ai-adv');
     adv.appendChild(el('summary', null, u('ai_key_h')));
-    var saved = '', remembered = false;
-    try { saved = sessionStorage.getItem(KEY_STORE) || localStorage.getItem(KEY_STORE) || ''; remembered = !!localStorage.getItem(KEY_STORE); } catch (e) {}
-    var kf = field(u('ai_key'), saved, function () {}, {type: 'password', auto: 'off'});
-    var keyInput = kf.querySelector('input');
-    keyInput.spellcheck = false;
-    adv.appendChild(kf);
-    var rem = choice('checkbox', 'pcg-remember', u('ai_remember'), remembered, function () {});
-    adv.appendChild(rem);
+    var kb = keyBox();
+    adv.appendChild(kb.box);
     adv.appendChild(el('p', 'pcg-note', u('ai_key_note')));
     aiMsg = el('p', 'pcg-note pcg-ai-msg');
     aiMsg.setAttribute('aria-live', 'polite');
-    function withKey(run) {
-      var key = keyInput.value.trim();
-      if (!key || aiBusy || !st.order.length) { if (!key) keyInput.focus(); return; }
-      try {
-        sessionStorage.setItem(KEY_STORE, key);
-        if (rem.querySelector('input').checked) localStorage.setItem(KEY_STORE, key); else localStorage.removeItem(KEY_STORE);
-      } catch (e) {}
-      run(key);
-    }
+    function withKey(run) { if (st.order.length) kb.use(run); }
     qsBox = el('div', 'pcg-ai-qs');
     qsBox.run = function (b) { withKey(function (key) { aiDraft(key, b); }); };
     var bar = el('div', 'pcg-bar');
     bar.appendChild(button('btn pcg-ai-ask', u('ai_ask'), function (b) { withKey(function (key) { aiAsk(key, b); }); }));
     bar.appendChild(button('btn btn-outline pcg-ai-run', u('ai_run'), function (b) { withKey(function (key) { aiTidy(key, b); }); }));
-    bar.appendChild(button('pcg-reset', u('ai_forget'), function () {
-      try { sessionStorage.removeItem(KEY_STORE); localStorage.removeItem(KEY_STORE); } catch (e) {}
-      keyInput.value = '';
-      rem.querySelector('input').checked = false;
-    }));
+    bar.appendChild(kb.forget);
     adv.appendChild(bar);
     adv.appendChild(aiMsg);
     adv.appendChild(qsBox);
@@ -1356,6 +1849,7 @@
     root.appendChild(renderWho());
     root.appendChild(renderTopics());
     eachBox = el('div', 'pcg-step pcg-each');
+    eachBox.id = 'pcg-each'; eachBox.tabIndex = -1;
     root.appendChild(eachBox);
     renderEach();
     root.appendChild(renderOut());

@@ -4218,6 +4218,39 @@ html:lang(ja) .sn-gist { display: none; }
 .pcg-case-link--card { font-weight: 400; font-size: .82rem; }
 .pcg-read { background: var(--primary-light); border-inline-start: 4px solid var(--primary); border-radius: var(--radius-sm); padding: .7rem .9rem; margin-bottom: 1rem; font-size: .9rem; line-height: 1.7; }
 .pcg-read p { margin-bottom: .3rem; }
+/* 書いた文から箇所を選ぶ（2026-12-28） */
+.pcg-free { border: 2px solid var(--accent); border-radius: var(--radius); background: #fffdf5; padding: 1rem 1.1rem; margin-bottom: 1.3rem; }
+.pcg-free > .pcg-field { margin-bottom: .6rem; }
+.pcg-free > .pcg-field > .pcg-label { font-family: var(--heading-font); font-size: 1.05rem; }
+.pcg-free textarea { background: #fff; font-size: 1rem; line-height: 1.8; }
+.pcg-free > .pcg-note:last-child { margin-bottom: 0; }
+.pcg-free-msg:empty { display: none; }
+.pcg-free-res { border-block-start: 1px dashed var(--border); padding-block-start: .9rem; margin-block-start: .8rem; overflow-wrap: anywhere; }
+.pcg-free-res-h { font-size: 1rem; }
+.pcg-free-res-h:focus { outline: none; }
+.pcg-free-res .pcg-label { margin: 0 0 .35rem; }
+.pcg-free-ask { background: var(--accent-light); border-radius: var(--radius-sm); padding: .8rem .9rem; margin-bottom: 1rem; }
+.pcg-free-k { border-inline-start: 4px solid var(--primary); padding-inline-start: .8rem; margin-bottom: 1rem; }
+.pcg-free-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .5rem; }
+.pcg-free-s { font-size: .93rem; line-height: 1.75; }
+.pcg-free-ask .pcg-free-s { background: #fff; border-radius: var(--radius-sm); padding: .6rem .75rem; }
+.pcg-free-bar { display: inline-flex; flex-wrap: wrap; gap: .1rem .9rem; margin-inline-start: .6rem; }
+.pcg-free-bar .pcg-reset, .pcg-free-to .pcg-reset, .pcg-free-skip .pcg-reset { min-height: 1.9rem; }
+.pcg-free-to { display: grid; gap: .4rem; margin: .5rem 0 .3rem; justify-items: start; }
+.pcg-chip { font: inherit; font-size: .88rem; line-height: 1.5; text-align: start; color: var(--primary-dark); background: var(--primary-light); border: 1px solid var(--primary); border-radius: var(--radius-sm); padding: .4rem .75rem; cursor: pointer; }
+.pcg-chip:hover { background: var(--primary); color: #fff; }
+.pcg-chip:focus-visible { outline: 3px solid var(--accent); outline-offset: 1px; }
+.pcg-free-skip { margin-bottom: .9rem; }
+.pcg-free-skip > summary { cursor: pointer; font-size: .88rem; color: var(--text-muted); }
+.pcg-free-skip .pcg-free-q { color: var(--text-muted); margin-inline-end: .6rem; }
+.pcg-free-go { font-weight: 700; color: var(--primary); }
+.pcg-auto { display: inline-block; font-size: .74rem; font-weight: 700; line-height: 1.5; color: #6b5200; background: var(--accent-light); border: 1px solid var(--accent); border-radius: var(--radius-pill); padding: 0 .55rem; margin-inline-start: .5rem; white-space: nowrap; }
+.pcg-free-way { margin-bottom: 1rem; }
+.pcg-free-way[hidden] { display: none; }
+.pcg-free-way .pcg-bar { margin: .3rem 0 .4rem; }
+.pcg-free-way .pcg-label { margin-bottom: .3rem; }
+.pcg-free-ai-msg:empty { display: none; }
+.pcg-each:focus { outline: none; }
 .pcg-ai { margin: 1rem 0 .4rem; border: 1px solid var(--border); border-radius: var(--radius-sm); padding: .6rem .9rem; background: #fff; }
 .pcg-ai > summary, .pcg-ai-adv > summary { cursor: pointer; font-weight: 700; color: var(--primary); }
 .pcg-ai[open] > summary { margin-bottom: .7rem; }
@@ -4287,6 +4320,8 @@ html:lang(ja) .sn-gist { display: none; }
   .pcg-choice:has(input:checked) { outline: 2px solid Highlight; }
   .pcg-case.is-on { outline: 2px solid Highlight; }
   .pcg-info, .pcg-found { border: 1px solid CanvasText; border-inline-start-width: 4px; }
+  .pcg-free-k { border-inline-start: 4px solid CanvasText; }
+  .pcg-free-ask, .pcg-chip, .pcg-auto, .pcg-free-run { border: 1px solid CanvasText; }
   .pcg-op-n { border: 1px solid CanvasText; }
   .pcg-submit { border: 1px solid CanvasText; border-inline-start-width: 4px; }
 }

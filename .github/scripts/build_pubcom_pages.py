@@ -439,7 +439,8 @@ def frame_parts():
     with open(FRAME_PAGE, encoding="utf-8") as f:
         text = f.read()
     footer = text[text.index("<footer>"):]
-    footer = footer.replace('<script src="js/pubcom.js"></script>\n', "")
+    for name in ("pubcom-read", "pubcom"):   # ジェネレータの画面だけで使うもの
+        footer = footer.replace(f'<script src="js/{name}.js"></script>\n', "")
     return {
         "header": chunk(text, '<div class="notice-banner"', "<main>"),
         "contact": chunk(text, '  <section class="section" id="contact">', '  <section class="section related">'),

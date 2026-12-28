@@ -47,6 +47,7 @@ js/i18n.js          言語JSONファイルを非同期取得してページ内�
 js/main.js          ハンバーガーメニュー・カレンダー・日付自動ステータス更新・公式ニュース表示・共有ボタン（SNS＋はてな）・学年ビュー（schedule.html）・回覧板シート印刷などのUIロジックを担うメインスクリプト。
 js/quiz.js          東部たんけんクイズの出題と画面（index・community・quiz の3ページだけで読む）。
 js/pubcom.js        パブコメジェネレータ（pubcom.html だけで読む）。意見文の組み立て・出す前の点検・印刷・控え（募集が終わったあとの #mine とカレンダー）を端末の中で行う。オプションで読者自身の API キーから api.anthropic.com を呼ぶ
+js/pubcom-read.js   自由に書いた文から意見を出す箇所と項目を選ぶ計算（2026-12-28）。pubcom.html だけで読む。画面も通信も無く、文は変えない
 js/pubcom-mine.js   結果のある案件の要約ページの「あなたの意見は、どう扱われたか」（#pcm、2026-12-27）。出した意見の文を1件ずつに分け、市の結果の資料と端末の中で照らし合わせる。送信も保存もしない
 
 ■ データ
@@ -206,7 +207,10 @@ data/pubcom_examples.json  パブコメの要約ページとジェネレータ�
 data/official_pages/examples/  実例の出典の控え（根拠に使った部分だけ）
 .github/scripts/check_pubcom_examples.py  実例の一覧の検査（auto_gates check 34）
 data/pubcom_gen/<言語>.json  パブコメジェネレータの質問・選択肢（14言語、手で直す）。o は意見文に入る日本語で ja.json だけが持つ。out は意見文の見出しと文型
+data/pubcom_gen/read/  「書いた文から箇所を選ぶ」の読み取り用（2026-12-28）。ja.json＝暮らしの言葉の辞書（手で直す）、near-ja.bin＝言葉の近さの表（make_near_table.py が作る）、NOTICE.txt＝表の出どころとライセンス
 data/pubcom_gen/cases/<ID>.json  案件ごとの箇所の中身（案に書いてあること・使える数字・考えるための問い）。1案件1ファイル・14言語。auto_gates.py check 33
+.github/scripts/test_pubcom_read.py  「書いた文から箇所を選ぶ」の当たりを、見本 pubcom_read_samples.json と実ブラウザで測る（手元で使う）
+.github/scripts/make_near_table.py  言葉の近さの表を作り直す（ふだんは回さない）
 .github/scripts/check_pubcom_gen.py  上の中身を決定的に検査（原文・数字・資料の範囲の実在、言語のそろい、誘う言い方）
 data/shops.json       東部の喫茶店・飲食店の表（手で直す）。対象エリアの地図とクイズの共通の元。住所・位置・営業を確かめた根拠と日付。
 data/shops_map.json   地図が読む形（build_shops.py が自動生成。手で直さない）。
