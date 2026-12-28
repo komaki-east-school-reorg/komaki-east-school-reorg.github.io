@@ -130,7 +130,7 @@
   "turn": "^(at saka|bukod (dito|doon)|isa pa|nga pala|panghuli|tungkol naman|saka)",
   "wish": "sana|gusto (ko|namin)|pakiusap|paki|dapat|kailangan|mas mabuti kung|makabubuti kung|puwede ba|pwede ba|nais (ko|namin)|please",
   "hard": "nag-?aalala|mahirap|hirap|hindi|wala|kulang|problema|delikado|takot|pagod|malayo|mahal |kaunti|konti|mag-?isa|sarado|luma|madilim|malungkot|abala|kailangan(g)? (kong|naming)|ako lang|di (ko|kami|makapag)",
-  "me": "^(ako|kami) |^(may|mayroon) (akong|kaming) |^(nakatira|galing|nagtatrabaho|taga|sumali|lumipat|pumunta|isa akong|isa ako) ?|^ang (asawa|anak|nanay|tatay|apo)(ng [a-z]+)? ko ",
+  "me": "^(ako ay|ako'y|kami ay|taga-?|nakatira|naninirahan|nagtatrabaho|ipinanganak|lumaki|lumipat|galing|nanggaling|dumating|sumali|miyembro|nagtuturo|nag-?aaral|mahilig|gusto ko ang|pumunta|dumalo|binasa|nabasa|isa akong|may asawa) ?|^may(roon)? (akong|kaming) (isa|dalawa|tatlo|apat|[0-9]+|anak|aso|pusa|apo)|^ang (asawa|anak|nanay|tatay|apo)(ng [a-z]+)? ko ay (isang|nagtatrabaho|nakatira|nasa|nag-?aaral|[0-9]+)|^[a-z]+ (ako|kami)[.]?$|^may (isa|dalawa|tatlo|apat|[0-9]+)(ng)? (akong|kaming) (anak|apo|aso|pusa)",
   "lean": "^(ito|iyon|iyan|yun|yan|siya|sila|kaya|dahil|doon|dito|ganoon) ",
   "stance": {
    "agree": "sang-?ayon|suportado (ko|namin)|sinusuportahan|(magandang|mabuting) (plano|ideya)|pabor (ako|kami)",

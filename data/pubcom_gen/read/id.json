@@ -130,7 +130,7 @@
   "turn": "^(selain itu|juga|lalu|satu lagi|omong-omong|terakhir|oh ya|tentang)",
   "wish": "tolong|mohon|saya (ingin|mau|harap|berharap)|kami (ingin|mau|harap|berharap)|sebaiknya|seharusnya|harus|semoga|alangkah baik|akan lebih baik|bisakah|perlu|minta",
   "hard": "khawatir|cemas|sulit|susah|tidak (ada|bisa|tahu|mengerti|cukup|dapat|paham|pernah|punya)|kurang|masalah|bahaya|takut|lelah|capek|jauh|mahal|sedikit|sendirian|sendiri|belum|tanpa|sedih|repot|tutup|tua |gelap|terpaksa|ditolak|hanya saya|terlalu|harus",
-  "me": "^(saya|kami) (?!rasa|pikir|kira)|^(suami|istri|anak|ibu|ayah|cucu|orang tua)( [a-z]+)? saya ",
+  "me": "^(saya|kami|keluarga saya|aku)( (adalah|sedang|sudah|juga|pernah))* (tinggal|berasal|lahir|besar|pindah|datang|bekerja (di|sebagai)|seorang|ibu |ayah |mahasiswa|pelajar|karyawan|pensiunan|punya (satu|dua|tiga|empat|[0-9]+|anak|cucu|anjing|kucing)|belajar|mengajar|suka|senang|ikut|bergabung|membuka|membaca|pergi ke|menghadiri|berumur|berusia)|^(saya|kami) [a-z]+[.]?$|^(suami|istri|anak|ibu|ayah|cucu|orang tua)( [a-z]+)? saya (seorang|adalah|bekerja|tinggal|berumur|berusia|sekolah di|kelas)",
   "lean": "^(itu|ini|dia|mereka|hal itu|hal ini|jadi|karena|oleh karena|maka|di sana) ",
   "stance": {
    "agree": "(saya )?(setuju|mendukung)|(rencana|ide|gagasan) (yang )?(bagus|baik)",

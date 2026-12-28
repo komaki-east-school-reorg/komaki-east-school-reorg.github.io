@@ -10291,5 +10291,1435 @@
   ],
   "me": [],
   "t": "防災の放送が家の中では聞こえません。"
+ },
+ {
+  "set": "one",
+  "l": "en",
+  "c": "53002",
+  "g": [
+   "I walk forty minutes to the clinic in the rain."
+  ],
+  "me": [],
+  "t": "I walk forty minutes to the clinic in the rain."
+ },
+ {
+  "set": "one",
+  "l": "en",
+  "c": "53002",
+  "g": [
+   "We pay half of my salary for the nursery."
+  ],
+  "me": [],
+  "t": "We pay half of my salary for the nursery."
+ },
+ {
+  "set": "one",
+  "l": "en",
+  "c": "53002",
+  "g": [
+   "My son comes home from school crying."
+  ],
+  "me": [],
+  "t": "My son comes home from school crying."
+ },
+ {
+  "set": "one",
+  "l": "en",
+  "c": "53002",
+  "g": [
+   "I wait an hour for the bus every evening."
+  ],
+  "me": [],
+  "t": "I wait an hour for the bus every evening."
+ },
+ {
+  "set": "one",
+  "l": "en",
+  "c": "53002",
+  "g": [
+   "I do all the housework after my night shift."
+  ],
+  "me": [],
+  "t": "I do all the housework after my night shift."
+ },
+ {
+  "set": "one",
+  "l": "en",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "I live in Tokadai with my husband."
+  ],
+  "t": "I live in Tokadai with my husband."
+ },
+ {
+  "set": "one",
+  "l": "en",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "I am a nurse."
+  ],
+  "t": "I am a nurse."
+ },
+ {
+  "set": "one",
+  "l": "en",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "We moved to Komaki in April."
+  ],
+  "t": "We moved to Komaki in April."
+ },
+ {
+  "set": "one",
+  "l": "en",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "I have two kids in elementary school."
+  ],
+  "t": "I have two kids in elementary school."
+ },
+ {
+  "set": "one",
+  "l": "en",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "My husband works at a car factory."
+  ],
+  "t": "My husband works at a car factory."
+ },
+ {
+  "set": "one",
+  "l": "en",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "I went to the briefing last week."
+  ],
+  "t": "I went to the briefing last week."
+ },
+ {
+  "set": "one",
+  "l": "pt",
+  "c": "53002",
+  "g": [
+   "Eu espero uma hora pelo ônibus toda noite."
+  ],
+  "me": [],
+  "t": "Eu espero uma hora pelo ônibus toda noite."
+ },
+ {
+  "set": "one",
+  "l": "pt",
+  "c": "53002",
+  "g": [
+   "Meu filho volta da escola chorando."
+  ],
+  "me": [],
+  "t": "Meu filho volta da escola chorando."
+ },
+ {
+  "set": "one",
+  "l": "pt",
+  "c": "53002",
+  "g": [
+   "Eu gasto metade do salário com a creche."
+  ],
+  "me": [],
+  "t": "Eu gasto metade do salário com a creche."
+ },
+ {
+  "set": "one",
+  "l": "pt",
+  "c": "53002",
+  "g": [
+   "Minha mãe caiu na calçada quebrada."
+  ],
+  "me": [],
+  "t": "Minha mãe caiu na calçada quebrada."
+ },
+ {
+  "set": "one",
+  "l": "pt",
+  "c": "53002",
+  "g": [
+   "Eu faço todo o serviço de casa depois do turno da noite."
+  ],
+  "me": [],
+  "t": "Eu faço todo o serviço de casa depois do turno da noite."
+ },
+ {
+  "set": "one",
+  "l": "pt",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "Moro em Tokadai com meu marido."
+  ],
+  "t": "Moro em Tokadai com meu marido."
+ },
+ {
+  "set": "one",
+  "l": "pt",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "Sou enfermeira."
+  ],
+  "t": "Sou enfermeira."
+ },
+ {
+  "set": "one",
+  "l": "pt",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "Mudei para Komaki em abril."
+  ],
+  "t": "Mudei para Komaki em abril."
+ },
+ {
+  "set": "one",
+  "l": "pt",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "Tenho dois filhos pequenos."
+  ],
+  "t": "Tenho dois filhos pequenos."
+ },
+ {
+  "set": "one",
+  "l": "pt",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "Meu marido trabalha numa fábrica."
+  ],
+  "t": "Meu marido trabalha numa fábrica."
+ },
+ {
+  "set": "one",
+  "l": "pt",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "Fui à reunião na semana passada."
+  ],
+  "t": "Fui à reunião na semana passada."
+ },
+ {
+  "set": "one",
+  "l": "vi",
+  "c": "53002",
+  "g": [
+   "Tôi phải đợi xe buýt một tiếng mỗi tối."
+  ],
+  "me": [],
+  "t": "Tôi phải đợi xe buýt một tiếng mỗi tối."
+ },
+ {
+  "set": "one",
+  "l": "vi",
+  "c": "53002",
+  "g": [
+   "Con trai tôi đi học về là khóc."
+  ],
+  "me": [],
+  "t": "Con trai tôi đi học về là khóc."
+ },
+ {
+  "set": "one",
+  "l": "vi",
+  "c": "53002",
+  "g": [
+   "Tôi tốn nửa tiền lương cho nhà trẻ."
+  ],
+  "me": [],
+  "t": "Tôi tốn nửa tiền lương cho nhà trẻ."
+ },
+ {
+  "set": "one",
+  "l": "vi",
+  "c": "53002",
+  "g": [
+   "Mẹ tôi bị ngã vì vỉa hè vỡ."
+  ],
+  "me": [],
+  "t": "Mẹ tôi bị ngã vì vỉa hè vỡ."
+ },
+ {
+  "set": "one",
+  "l": "vi",
+  "c": "53002",
+  "g": [
+   "Tôi làm hết việc nhà sau ca đêm."
+  ],
+  "me": [],
+  "t": "Tôi làm hết việc nhà sau ca đêm."
+ },
+ {
+  "set": "one",
+  "l": "vi",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "Tôi sống ở Tokadai với chồng."
+  ],
+  "t": "Tôi sống ở Tokadai với chồng."
+ },
+ {
+  "set": "one",
+  "l": "vi",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "Tôi là y tá."
+  ],
+  "t": "Tôi là y tá."
+ },
+ {
+  "set": "one",
+  "l": "vi",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "Tôi chuyển đến Komaki hồi tháng tư."
+  ],
+  "t": "Tôi chuyển đến Komaki hồi tháng tư."
+ },
+ {
+  "set": "one",
+  "l": "vi",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "Tôi có hai con nhỏ."
+  ],
+  "t": "Tôi có hai con nhỏ."
+ },
+ {
+  "set": "one",
+  "l": "vi",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "Chồng tôi làm việc ở nhà máy."
+  ],
+  "t": "Chồng tôi làm việc ở nhà máy."
+ },
+ {
+  "set": "one",
+  "l": "vi",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "Tôi đã tham gia buổi giải thích."
+  ],
+  "t": "Tôi đã tham gia buổi giải thích."
+ },
+ {
+  "set": "one",
+  "l": "tl",
+  "c": "53002",
+  "g": [
+   "Isang oras akong naghihintay ng bus gabi-gabi."
+  ],
+  "me": [],
+  "t": "Isang oras akong naghihintay ng bus gabi-gabi."
+ },
+ {
+  "set": "one",
+  "l": "tl",
+  "c": "53002",
+  "g": [
+   "Umiiyak ang anak ko pag-uwi galing sa eskuwela."
+  ],
+  "me": [],
+  "t": "Umiiyak ang anak ko pag-uwi galing sa eskuwela."
+ },
+ {
+  "set": "one",
+  "l": "tl",
+  "c": "53002",
+  "g": [
+   "Kalahati ng sahod ko napupunta sa daycare."
+  ],
+  "me": [],
+  "t": "Kalahati ng sahod ko napupunta sa daycare."
+ },
+ {
+  "set": "one",
+  "l": "tl",
+  "c": "53002",
+  "g": [
+   "Nadapa ang nanay ko sa sirang bangketa."
+  ],
+  "me": [],
+  "t": "Nadapa ang nanay ko sa sirang bangketa."
+ },
+ {
+  "set": "one",
+  "l": "tl",
+  "c": "53002",
+  "g": [
+   "Ako ang gumagawa ng lahat ng gawaing bahay pagkatapos ng trabaho sa gabi."
+  ],
+  "me": [],
+  "t": "Ako ang gumagawa ng lahat ng gawaing bahay pagkatapos ng trabaho sa gabi."
+ },
+ {
+  "set": "one",
+  "l": "tl",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "Nakatira ako sa Tokadai kasama ang asawa ko."
+  ],
+  "t": "Nakatira ako sa Tokadai kasama ang asawa ko."
+ },
+ {
+  "set": "one",
+  "l": "tl",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "Nars ako."
+  ],
+  "t": "Nars ako."
+ },
+ {
+  "set": "one",
+  "l": "tl",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "Lumipat ako sa Komaki noong Abril."
+  ],
+  "t": "Lumipat ako sa Komaki noong Abril."
+ },
+ {
+  "set": "one",
+  "l": "tl",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "May dalawa akong anak."
+  ],
+  "t": "May dalawa akong anak."
+ },
+ {
+  "set": "one",
+  "l": "tl",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "Ang asawa ko ay nagtatrabaho sa pabrika."
+  ],
+  "t": "Ang asawa ko ay nagtatrabaho sa pabrika."
+ },
+ {
+  "set": "one",
+  "l": "tl",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "Dumalo ako sa pulong noong isang linggo."
+  ],
+  "t": "Dumalo ako sa pulong noong isang linggo."
+ },
+ {
+  "set": "one",
+  "l": "es",
+  "c": "53002",
+  "g": [
+   "Espero el bus una hora todas las noches."
+  ],
+  "me": [],
+  "t": "Espero el bus una hora todas las noches."
+ },
+ {
+  "set": "one",
+  "l": "es",
+  "c": "53002",
+  "g": [
+   "Mi hijo vuelve de la escuela llorando."
+  ],
+  "me": [],
+  "t": "Mi hijo vuelve de la escuela llorando."
+ },
+ {
+  "set": "one",
+  "l": "es",
+  "c": "53002",
+  "g": [
+   "Gasto la mitad del sueldo en la guardería."
+  ],
+  "me": [],
+  "t": "Gasto la mitad del sueldo en la guardería."
+ },
+ {
+  "set": "one",
+  "l": "es",
+  "c": "53002",
+  "g": [
+   "Mi mamá se cayó en la acera rota."
+  ],
+  "me": [],
+  "t": "Mi mamá se cayó en la acera rota."
+ },
+ {
+  "set": "one",
+  "l": "es",
+  "c": "53002",
+  "g": [
+   "Hago todas las tareas de la casa después del turno de noche."
+  ],
+  "me": [],
+  "t": "Hago todas las tareas de la casa después del turno de noche."
+ },
+ {
+  "set": "one",
+  "l": "es",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "Vivo en Tokadai con mi esposo."
+  ],
+  "t": "Vivo en Tokadai con mi esposo."
+ },
+ {
+  "set": "one",
+  "l": "es",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "Soy enfermera."
+  ],
+  "t": "Soy enfermera."
+ },
+ {
+  "set": "one",
+  "l": "es",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "Me mudé a Komaki en abril."
+  ],
+  "t": "Me mudé a Komaki en abril."
+ },
+ {
+  "set": "one",
+  "l": "es",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "Tengo dos hijos pequeños."
+  ],
+  "t": "Tengo dos hijos pequeños."
+ },
+ {
+  "set": "one",
+  "l": "es",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "Mi esposo trabaja en una fábrica."
+  ],
+  "t": "Mi esposo trabaja en una fábrica."
+ },
+ {
+  "set": "one",
+  "l": "es",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "Fui a la reunión la semana pasada."
+  ],
+  "t": "Fui a la reunión la semana pasada."
+ },
+ {
+  "set": "one",
+  "l": "zh",
+  "c": "53002",
+  "g": [
+   "我每天晚上等公交车要等一个小时。"
+  ],
+  "me": [],
+  "t": "我每天晚上等公交车要等一个小时。"
+ },
+ {
+  "set": "one",
+  "l": "zh",
+  "c": "53002",
+  "g": [
+   "我儿子放学回来总在哭。"
+  ],
+  "me": [],
+  "t": "我儿子放学回来总在哭。"
+ },
+ {
+  "set": "one",
+  "l": "zh",
+  "c": "53002",
+  "g": [
+   "我一半的工资都交给了托儿所。"
+  ],
+  "me": [],
+  "t": "我一半的工资都交给了托儿所。"
+ },
+ {
+  "set": "one",
+  "l": "zh",
+  "c": "53002",
+  "g": [
+   "我妈妈在破了的人行道上摔倒了。"
+  ],
+  "me": [],
+  "t": "我妈妈在破了的人行道上摔倒了。"
+ },
+ {
+  "set": "one",
+  "l": "zh",
+  "c": "53002",
+  "g": [
+   "我下了夜班还要做全部家务。"
+  ],
+  "me": [],
+  "t": "我下了夜班还要做全部家务。"
+ },
+ {
+  "set": "one",
+  "l": "zh",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "我和丈夫住在桃花台。"
+  ],
+  "t": "我和丈夫住在桃花台。"
+ },
+ {
+  "set": "one",
+  "l": "zh",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "我是护士。"
+  ],
+  "t": "我是护士。"
+ },
+ {
+  "set": "one",
+  "l": "zh",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "我四月搬到了小牧。"
+  ],
+  "t": "我四月搬到了小牧。"
+ },
+ {
+  "set": "one",
+  "l": "zh",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "我有两个孩子。"
+  ],
+  "t": "我有两个孩子。"
+ },
+ {
+  "set": "one",
+  "l": "zh",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "我丈夫在工厂上班。"
+  ],
+  "t": "我丈夫在工厂上班。"
+ },
+ {
+  "set": "one",
+  "l": "zh",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "我参加了上周的说明会。"
+  ],
+  "t": "我参加了上周的说明会。"
+ },
+ {
+  "set": "one",
+  "l": "id",
+  "c": "53002",
+  "g": [
+   "Saya menunggu bus satu jam setiap malam."
+  ],
+  "me": [],
+  "t": "Saya menunggu bus satu jam setiap malam."
+ },
+ {
+  "set": "one",
+  "l": "id",
+  "c": "53002",
+  "g": [
+   "Anak saya pulang sekolah sambil menangis."
+  ],
+  "me": [],
+  "t": "Anak saya pulang sekolah sambil menangis."
+ },
+ {
+  "set": "one",
+  "l": "id",
+  "c": "53002",
+  "g": [
+   "Setengah gaji saya habis untuk penitipan anak."
+  ],
+  "me": [],
+  "t": "Setengah gaji saya habis untuk penitipan anak."
+ },
+ {
+  "set": "one",
+  "l": "id",
+  "c": "53002",
+  "g": [
+   "Ibu saya jatuh di trotoar yang rusak."
+  ],
+  "me": [],
+  "t": "Ibu saya jatuh di trotoar yang rusak."
+ },
+ {
+  "set": "one",
+  "l": "id",
+  "c": "53002",
+  "g": [
+   "Saya mengerjakan semua pekerjaan rumah setelah kerja malam."
+  ],
+  "me": [],
+  "t": "Saya mengerjakan semua pekerjaan rumah setelah kerja malam."
+ },
+ {
+  "set": "one",
+  "l": "id",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "Saya tinggal di Tokadai bersama suami."
+  ],
+  "t": "Saya tinggal di Tokadai bersama suami."
+ },
+ {
+  "set": "one",
+  "l": "id",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "Saya perawat."
+  ],
+  "t": "Saya perawat."
+ },
+ {
+  "set": "one",
+  "l": "id",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "Saya pindah ke Komaki bulan April."
+  ],
+  "t": "Saya pindah ke Komaki bulan April."
+ },
+ {
+  "set": "one",
+  "l": "id",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "Saya punya dua anak kecil."
+  ],
+  "t": "Saya punya dua anak kecil."
+ },
+ {
+  "set": "one",
+  "l": "id",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "Suami saya bekerja di pabrik."
+  ],
+  "t": "Suami saya bekerja di pabrik."
+ },
+ {
+  "set": "one",
+  "l": "id",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "Saya ikut rapat minggu lalu."
+  ],
+  "t": "Saya ikut rapat minggu lalu."
+ },
+ {
+  "set": "one",
+  "l": "ko",
+  "c": "53002",
+  "g": [
+   "저는 매일 밤 버스를 한 시간씩 기다려요."
+  ],
+  "me": [],
+  "t": "저는 매일 밤 버스를 한 시간씩 기다려요."
+ },
+ {
+  "set": "one",
+  "l": "ko",
+  "c": "53002",
+  "g": [
+   "아들이 학교에서 울면서 돌아옵니다."
+  ],
+  "me": [],
+  "t": "아들이 학교에서 울면서 돌아옵니다."
+ },
+ {
+  "set": "one",
+  "l": "ko",
+  "c": "53002",
+  "g": [
+   "제 월급의 절반이 어린이집 비용으로 나가요."
+  ],
+  "me": [],
+  "t": "제 월급의 절반이 어린이집 비용으로 나가요."
+ },
+ {
+  "set": "one",
+  "l": "ko",
+  "c": "53002",
+  "g": [
+   "어머니가 깨진 인도에서 넘어지셨어요."
+  ],
+  "me": [],
+  "t": "어머니가 깨진 인도에서 넘어지셨어요."
+ },
+ {
+  "set": "one",
+  "l": "ko",
+  "c": "53002",
+  "g": [
+   "저는 야간 근무를 마치고 집안일을 전부 합니다."
+  ],
+  "me": [],
+  "t": "저는 야간 근무를 마치고 집안일을 전부 합니다."
+ },
+ {
+  "set": "one",
+  "l": "ko",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "저는 남편과 도카다이에 살고 있습니다."
+  ],
+  "t": "저는 남편과 도카다이에 살고 있습니다."
+ },
+ {
+  "set": "one",
+  "l": "ko",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "저는 간호사입니다."
+  ],
+  "t": "저는 간호사입니다."
+ },
+ {
+  "set": "one",
+  "l": "ko",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "4월에 고마키로 이사 왔습니다."
+  ],
+  "t": "4월에 고마키로 이사 왔습니다."
+ },
+ {
+  "set": "one",
+  "l": "ko",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "초등학생 아이가 두 명 있습니다."
+  ],
+  "t": "초등학생 아이가 두 명 있습니다."
+ },
+ {
+  "set": "one",
+  "l": "ko",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "남편은 자동차 공장에서 일합니다."
+  ],
+  "t": "남편은 자동차 공장에서 일합니다."
+ },
+ {
+  "set": "one",
+  "l": "ko",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "지난주 설명회에 참석했습니다."
+  ],
+  "t": "지난주 설명회에 참석했습니다."
+ },
+ {
+  "set": "one",
+  "l": "ne",
+  "c": "53002",
+  "g": [
+   "म हरेक साँझ बस एक घण्टा कुर्छु।"
+  ],
+  "me": [],
+  "t": "म हरेक साँझ बस एक घण्टा कुर्छु।"
+ },
+ {
+  "set": "one",
+  "l": "ne",
+  "c": "53002",
+  "g": [
+   "मेरो छोरा स्कुलबाट रुँदै घर आउँछ।"
+  ],
+  "me": [],
+  "t": "मेरो छोरा स्कुलबाट रुँदै घर आउँछ।"
+ },
+ {
+  "set": "one",
+  "l": "ne",
+  "c": "53002",
+  "g": [
+   "मेरो आधा तलब बालगृहमा जान्छ।"
+  ],
+  "me": [],
+  "t": "मेरो आधा तलब बालगृहमा जान्छ।"
+ },
+ {
+  "set": "one",
+  "l": "ne",
+  "c": "53002",
+  "g": [
+   "मेरी आमा भाँचिएको फुटपाथमा लड्नुभयो।"
+  ],
+  "me": [],
+  "t": "मेरी आमा भाँचिएको फुटपाथमा लड्नुभयो।"
+ },
+ {
+  "set": "one",
+  "l": "ne",
+  "c": "53002",
+  "g": [
+   "म रातको काम सकेर घरको सबै काम गर्छु।"
+  ],
+  "me": [],
+  "t": "म रातको काम सकेर घरको सबै काम गर्छु।"
+ },
+ {
+  "set": "one",
+  "l": "ne",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "म श्रीमानसँग तोकादाइमा बस्छु।"
+  ],
+  "t": "म श्रीमानसँग तोकादाइमा बस्छु।"
+ },
+ {
+  "set": "one",
+  "l": "ne",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "म नर्स हुँ।"
+  ],
+  "t": "म नर्स हुँ।"
+ },
+ {
+  "set": "one",
+  "l": "ne",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "म अप्रिलमा कोमाकी आएँ।"
+  ],
+  "t": "म अप्रिलमा कोमाकी आएँ।"
+ },
+ {
+  "set": "one",
+  "l": "ne",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "मेरा दुई छोरा छन्।"
+  ],
+  "t": "मेरा दुई छोरा छन्।"
+ },
+ {
+  "set": "one",
+  "l": "ne",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "मेरो श्रीमान कारखानामा काम गर्नुहुन्छ।"
+  ],
+  "t": "मेरो श्रीमान कारखानामा काम गर्नुहुन्छ।"
+ },
+ {
+  "set": "one",
+  "l": "ne",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "म गत हप्ताको बैठकमा गएँ।"
+  ],
+  "t": "म गत हप्ताको बैठकमा गएँ।"
+ },
+ {
+  "set": "one",
+  "l": "tr",
+  "c": "53002",
+  "g": [
+   "Her akşam otobüsü bir saat bekliyorum."
+  ],
+  "me": [],
+  "t": "Her akşam otobüsü bir saat bekliyorum."
+ },
+ {
+  "set": "one",
+  "l": "tr",
+  "c": "53002",
+  "g": [
+   "Oğlum okuldan ağlayarak geliyor."
+  ],
+  "me": [],
+  "t": "Oğlum okuldan ağlayarak geliyor."
+ },
+ {
+  "set": "one",
+  "l": "tr",
+  "c": "53002",
+  "g": [
+   "Maaşımın yarısını kreşe veriyorum."
+  ],
+  "me": [],
+  "t": "Maaşımın yarısını kreşe veriyorum."
+ },
+ {
+  "set": "one",
+  "l": "tr",
+  "c": "53002",
+  "g": [
+   "Annem kırık kaldırımda düştü."
+  ],
+  "me": [],
+  "t": "Annem kırık kaldırımda düştü."
+ },
+ {
+  "set": "one",
+  "l": "tr",
+  "c": "53002",
+  "g": [
+   "Gece vardiyasından sonra bütün ev işini ben yapıyorum."
+  ],
+  "me": [],
+  "t": "Gece vardiyasından sonra bütün ev işini ben yapıyorum."
+ },
+ {
+  "set": "one",
+  "l": "tr",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "Kocamla Tokadai'de yaşıyorum."
+  ],
+  "t": "Kocamla Tokadai'de yaşıyorum."
+ },
+ {
+  "set": "one",
+  "l": "tr",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "Hemşireyim."
+  ],
+  "t": "Hemşireyim."
+ },
+ {
+  "set": "one",
+  "l": "tr",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "Nisanda Komaki'ye taşındık."
+  ],
+  "t": "Nisanda Komaki'ye taşındık."
+ },
+ {
+  "set": "one",
+  "l": "tr",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "İki çocuğum var."
+  ],
+  "t": "İki çocuğum var."
+ },
+ {
+  "set": "one",
+  "l": "tr",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "Kocam fabrikada çalışıyor."
+  ],
+  "t": "Kocam fabrikada çalışıyor."
+ },
+ {
+  "set": "one",
+  "l": "tr",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "Geçen haftaki toplantıya katıldım."
+  ],
+  "t": "Geçen haftaki toplantıya katıldım."
+ },
+ {
+  "set": "one",
+  "l": "my",
+  "c": "53002",
+  "g": [
+   "ကျွန်မ ညနေတိုင်း ဘတ်စ်ကားကို တစ်နာရီ စောင့်ရတယ်။"
+  ],
+  "me": [],
+  "t": "ကျွန်မ ညနေတိုင်း ဘတ်စ်ကားကို တစ်နာရီ စောင့်ရတယ်။"
+ },
+ {
+  "set": "one",
+  "l": "my",
+  "c": "53002",
+  "g": [
+   "သားက ကျောင်းကနေ ငိုပြီး ပြန်လာတယ်။"
+  ],
+  "me": [],
+  "t": "သားက ကျောင်းကနေ ငိုပြီး ပြန်လာတယ်။"
+ },
+ {
+  "set": "one",
+  "l": "my",
+  "c": "53002",
+  "g": [
+   "လစာတစ်ဝက်က ကလေးထိန်းကျောင်းဖိုး ကုန်တယ်။"
+  ],
+  "me": [],
+  "t": "လစာတစ်ဝက်က ကလေးထိန်းကျောင်းဖိုး ကုန်တယ်။"
+ },
+ {
+  "set": "one",
+  "l": "my",
+  "c": "53002",
+  "g": [
+   "အမေက ပျက်နေတဲ့ လူသွားလမ်းမှာ လဲကျခဲ့တယ်။"
+  ],
+  "me": [],
+  "t": "အမေက ပျက်နေတဲ့ လူသွားလမ်းမှာ လဲကျခဲ့တယ်။"
+ },
+ {
+  "set": "one",
+  "l": "my",
+  "c": "53002",
+  "g": [
+   "ကျွန်မ ညဆိုင်းပြီးတာနဲ့ အိမ်အလုပ်အားလုံး လုပ်ရတယ်။"
+  ],
+  "me": [],
+  "t": "ကျွန်မ ညဆိုင်းပြီးတာနဲ့ အိမ်အလုပ်အားလုံး လုပ်ရတယ်။"
+ },
+ {
+  "set": "one",
+  "l": "my",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "ကျွန်မ ခင်ပွန်းနဲ့ တိုကာဒိုင်မှာ နေတယ်။"
+  ],
+  "t": "ကျွန်မ ခင်ပွန်းနဲ့ တိုကာဒိုင်မှာ နေတယ်။"
+ },
+ {
+  "set": "one",
+  "l": "my",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "ကျွန်မက သူနာပြုပါ။"
+  ],
+  "t": "ကျွန်မက သူနာပြုပါ။"
+ },
+ {
+  "set": "one",
+  "l": "my",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "ကျွန်မ ဧပြီလက ကိုမာကီကို ပြောင်းလာခဲ့တယ်။"
+  ],
+  "t": "ကျွန်မ ဧပြီလက ကိုမာကီကို ပြောင်းလာခဲ့တယ်။"
+ },
+ {
+  "set": "one",
+  "l": "my",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "ကျွန်မမှာ ကလေးနှစ်ယောက် ရှိတယ်။"
+  ],
+  "t": "ကျွန်မမှာ ကလေးနှစ်ယောက် ရှိတယ်။"
+ },
+ {
+  "set": "one",
+  "l": "my",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "ခင်ပွန်းက စက်ရုံမှာ အလုပ်လုပ်တယ်။"
+  ],
+  "t": "ခင်ပွန်းက စက်ရုံမှာ အလုပ်လုပ်တယ်။"
+ },
+ {
+  "set": "one",
+  "l": "my",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "ပြီးခဲ့တဲ့အပတ်က အစည်းအဝေး တက်ရောက်ခဲ့တယ်။"
+  ],
+  "t": "ပြီးခဲ့တဲ့အပတ်က အစည်းအဝေး တက်ရောက်ခဲ့တယ်။"
+ },
+ {
+  "set": "one",
+  "l": "ur",
+  "c": "53002",
+  "g": [
+   "میں ہر شام ایک گھنٹہ بس کا انتظار کرتی ہوں۔"
+  ],
+  "me": [],
+  "t": "میں ہر شام ایک گھنٹہ بس کا انتظار کرتی ہوں۔"
+ },
+ {
+  "set": "one",
+  "l": "ur",
+  "c": "53002",
+  "g": [
+   "میرا بیٹا اسکول سے روتا ہوا آتا ہے۔"
+  ],
+  "me": [],
+  "t": "میرا بیٹا اسکول سے روتا ہوا آتا ہے۔"
+ },
+ {
+  "set": "one",
+  "l": "ur",
+  "c": "53002",
+  "g": [
+   "میری آدھی تنخواہ نرسری میں چلی جاتی ہے۔"
+  ],
+  "me": [],
+  "t": "میری آدھی تنخواہ نرسری میں چلی جاتی ہے۔"
+ },
+ {
+  "set": "one",
+  "l": "ur",
+  "c": "53002",
+  "g": [
+   "میری والدہ ٹوٹے ہوئے فٹ پاتھ پر گر گئیں۔"
+  ],
+  "me": [],
+  "t": "میری والدہ ٹوٹے ہوئے فٹ پاتھ پر گر گئیں۔"
+ },
+ {
+  "set": "one",
+  "l": "ur",
+  "c": "53002",
+  "g": [
+   "میں رات کی ڈیوٹی کے بعد گھر کا سارا کام کرتی ہوں۔"
+  ],
+  "me": [],
+  "t": "میں رات کی ڈیوٹی کے بعد گھر کا سارا کام کرتی ہوں۔"
+ },
+ {
+  "set": "one",
+  "l": "ur",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "میں اپنے شوہر کے ساتھ توکادائی میں رہتی ہوں۔"
+  ],
+  "t": "میں اپنے شوہر کے ساتھ توکادائی میں رہتی ہوں۔"
+ },
+ {
+  "set": "one",
+  "l": "ur",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "میں نرس ہوں۔"
+  ],
+  "t": "میں نرس ہوں۔"
+ },
+ {
+  "set": "one",
+  "l": "ur",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "ہم اپریل میں کوماکی منتقل ہوئے۔"
+  ],
+  "t": "ہم اپریل میں کوماکی منتقل ہوئے۔"
+ },
+ {
+  "set": "one",
+  "l": "ur",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "میرے دو بچے ہیں۔"
+  ],
+  "t": "میرے دو بچے ہیں۔"
+ },
+ {
+  "set": "one",
+  "l": "ur",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "میرے شوہر فیکٹری میں کام کرتے ہیں۔"
+  ],
+  "t": "میرے شوہر فیکٹری میں کام کرتے ہیں۔"
+ },
+ {
+  "set": "one",
+  "l": "ur",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "میں پچھلے ہفتے اجلاس میں شامل ہوئی۔"
+  ],
+  "t": "میں پچھلے ہفتے اجلاس میں شامل ہوئی۔"
+ },
+ {
+  "set": "one",
+  "l": "th",
+  "c": "53002",
+  "g": [
+   "ฉันรอรถเมล์หนึ่งชั่วโมงทุกเย็น"
+  ],
+  "me": [],
+  "t": "ฉันรอรถเมล์หนึ่งชั่วโมงทุกเย็น"
+ },
+ {
+  "set": "one",
+  "l": "th",
+  "c": "53002",
+  "g": [
+   "ลูกชายร้องไห้กลับมาจากโรงเรียน"
+  ],
+  "me": [],
+  "t": "ลูกชายร้องไห้กลับมาจากโรงเรียน"
+ },
+ {
+  "set": "one",
+  "l": "th",
+  "c": "53002",
+  "g": [
+   "เงินเดือนครึ่งหนึ่งของฉันหมดไปกับค่าเนอสเซอรี"
+  ],
+  "me": [],
+  "t": "เงินเดือนครึ่งหนึ่งของฉันหมดไปกับค่าเนอสเซอรี"
+ },
+ {
+  "set": "one",
+  "l": "th",
+  "c": "53002",
+  "g": [
+   "แม่ล้มบนทางเท้าที่แตก"
+  ],
+  "me": [],
+  "t": "แม่ล้มบนทางเท้าที่แตก"
+ },
+ {
+  "set": "one",
+  "l": "th",
+  "c": "53002",
+  "g": [
+   "ฉันทำงานบ้านทั้งหมดหลังเลิกกะดึก"
+  ],
+  "me": [],
+  "t": "ฉันทำงานบ้านทั้งหมดหลังเลิกกะดึก"
+ },
+ {
+  "set": "one",
+  "l": "th",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "ฉันอยู่ที่โทคาไดกับสามี"
+  ],
+  "t": "ฉันอยู่ที่โทคาไดกับสามี"
+ },
+ {
+  "set": "one",
+  "l": "th",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "ฉันเป็นพยาบาล"
+  ],
+  "t": "ฉันเป็นพยาบาล"
+ },
+ {
+  "set": "one",
+  "l": "th",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "ฉันย้ายมาโคมากิเมื่อเดือนเมษายน"
+  ],
+  "t": "ฉันย้ายมาโคมากิเมื่อเดือนเมษายน"
+ },
+ {
+  "set": "one",
+  "l": "th",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "ฉันมีลูกสองคน"
+  ],
+  "t": "ฉันมีลูกสองคน"
+ },
+ {
+  "set": "one",
+  "l": "th",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "สามีทำงานที่โรงงาน"
+  ],
+  "t": "สามีทำงานที่โรงงาน"
+ },
+ {
+  "set": "one",
+  "l": "th",
+  "c": "53002",
+  "g": [],
+  "me": [
+   "ฉันเข้าร่วมประชุมเมื่อสัปดาห์ที่แล้ว"
+  ],
+  "t": "ฉันเข้าร่วมประชุมเมื่อสัปดาห์ที่แล้ว"
  }
 ]

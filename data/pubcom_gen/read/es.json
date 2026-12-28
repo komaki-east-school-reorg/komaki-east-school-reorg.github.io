@@ -130,7 +130,7 @@
   "turn": "^(también|además|otra cosa|por cierto|por último|una cosa más|en cuanto a)",
   "wish": "por favor|quiero|quisiera|me gustaría|nos gustaría|queremos|necesit|deberí|debe(n)? |sería (bueno|mejor|bonito|útil|de ayuda)|podrían|ojalá|espero que|pido|hagan|pongan|hace falta",
   "hard": "preocup|dificil|dificultad|no (hay|tiene|tengo|tenemos|puedo|puede|podemos|pude|se |sab|entiend|alcanza|existe|funciona|recib)|falta|problema|peligro|miedo|cansad|lejos|car[oa]s? |poc[oa]s?|sol[oa]s? |nadie|nunca|sin |triste|demora|tard|viej|cerr(ad|o|ar)|tengo que|tuve que|insegur|oscur|solo yo|unica|rechaz|incomod",
-  "me": "^(yo |nosotros |nosotras )(?!creo|pienso|siento)|^(soy|somos|vivo|vivimos|trabajo|tengo|tenemos|vine|vinimos|llegue|me mude|hago|entre|participo|fui|estoy|vi) |^(mi|mis|nuestr[oa]s?) (marido|espos|hij|madre|padre|mama|papa|famil|niet|abuel)",
+  "me": "^(yo |nosotros |nosotras )?(ya )?(soy|somos|era|vivo|vivimos|vivia|naci|creci|vine|vinimos|llegue|llegamos|me mude|nos mudamos|trabajo|trabajamos|trabaje|estudio|estudie|enseno|doy clases|participo|entre|empece|abri|abrimos|fui|visite|lei|me gusta|me encanta) |^(yo |nosotros )?(tengo|tenemos) (un|una|dos|tres|cuatro|[0-9]+) ([a-z]+ )?(hij|niet|anos|perr|gat|nin|herman)|^(mi|mis|nuestr[oa]s?) (marido|espos|hij|madre|padre|mama|papa|famil|niet|herman)[a-z]* (es|son|era|trabaja|vive|estudia|vino|nacio|entro|tiene [a-z0-9]+ anos) ?",
   "lean": "^(eso|esto|ella|ellos|ellas|ese|esa|alli|ahi|por eso|entonces|asi) ",
   "stance": {
    "agree": "estoy (de acuerdo|a favor)|apoyo (el|la|este|esta)|(buena|excelente) (idea|propuesta)|buen plan",
