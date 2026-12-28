@@ -41,6 +41,29 @@
     try { s = s.normalize('NFKC'); } catch (e) {}
     return s.toLowerCase().replace(/子ども|子供/g, 'こども').replace(/[\s\u200b]+/g, ' ');
   }
+  // 外国語の文字のそろえ方：小文字にし、アクセント記号を外す（付けずに書く人が多いため。声調で別の語になるベトナム語は外さない）
+  function nfo(s, lang) {
+    s = nf(s).replace(/[\u2018\u2019\u02bc]/g, "'");
+    if (/^(en|pt|es|tr|tl|id)$/.test(lang)) { try { s = s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\u0131/g, 'i'); } catch (e) {} }
+    return s;
+  }
+  // 辞書の言葉の当て方：分かち書きの言語は語の頭から（*を頭に付けた言葉は途中からでも、$を終わりに付けた言葉は語の終わりまで）。
+  // 中国語・韓国語・タイ語・ビルマ語は、文のどこにあってもよい。ベトナム語は1語ずつ区切るので、語の頭と終わりの両方で切る
+  var LETTER = '[\\p{L}\\p{M}\\p{N}]';
+  function matcher(words, lang) {
+    var g = {};   // 切り方が同じ言葉をまとめる（1語ずつ文字の種類を調べる式を付けると、準備に1秒近くかかる言語がある）
+    list(words).filter(Boolean).forEach(function (w) {
+      var any = w.charAt(0) === '*', end = w.slice(-1) === '$';
+      w = nfo(w.slice(any ? 1 : 0, end ? -1 : undefined), lang);
+      if (/^(zh|ko|th|my)$/.test(lang)) { any = !/^[a-z0-9]+$/.test(w); end = false; } else if (lang === 'vi' && !any) end = true;
+      var k = (any ? '' : '(?<!' + LETTER + ')') + '|' + (end ? '(?!' + LETTER + ')' : '');
+      (g[k] = g[k] || []).push(w);
+    });
+    var parts = Object.keys(g).map(function (k) { k = [k.slice(0, k.indexOf('|')), k.slice(k.indexOf('|') + 1), g[k]]; return k[0] + '(?:' + k[2].join('|') + ')' + k[1]; });
+    return new RegExp(parts.join('|'), 'u');
+  }
+  // 書いた文が何語か：ひらがな・カタカナがあれば日本語、なければ画面の言語
+  function langOf(text, lang) { return /[\u3041-\u30fa]/.test(text || '') ? 'ja' : lang || 'ja'; }
   function times(hay, w) {
     var n = 0, i = hay.indexOf(w);
     while (i >= 0) { n++; i = hay.indexOf(w, i + w.length); }
@@ -59,6 +82,13 @@
     });
     return out;
   }
+  function longCut(p, lang) {   // 外国語の、区切りの少ない長い文：タイ語は空白、ほかは , や ; で分ける
+    var max = lang === 'th' ? 70 : 170, min = lang === 'th' ? 30 : 60, re = lang === 'th' ? /\s+/g : /[,;\u060c\u061b\u104a]\s*/g;
+    if (p.length <= max) return [p];
+    var out = [], last = 0, m;
+    while ((m = re.exec(p))) { var at = m.index + m[0].length; if (at - last >= min && p.length - at >= 20) { out.push(p.slice(last, at)); last = at; } }
+    return out.concat(p.slice(last));
+  }
   function split(text, lang) {
     var out = [];
     String(text || '').split(/\r?\n/).forEach(function (row) {
@@ -67,6 +97,7 @@
       else if (window.Intl && Intl.Segmenter) {
         parts = Array.from(new Intl.Segmenter(lang, {granularity: 'sentence'}).segment(row), function (x) { return x.segment; });
       } else parts = row.match(/[^.!?。।۔؟]+[.!?。।۔؟]*/g) || [];
+      if (!/^(ja|zh)$/.test(lang || 'ja')) parts = parts.reduce(function (a, p) { return a.concat(longCut(p, lang)); }, []);
       parts.forEach(function (p) {
         // 句点の無い長い文は「〜けど、」「それから」などの切れ目でも分ける
         if ((lang || 'ja') !== 'ja' || p.length <= 60) { out.push(p); return; }
@@ -85,7 +116,9 @@
 
   /* ---------- 箇所ごとの言葉を用意する ---------- */
   // c＝cases/<ID>.json、src＝{箇所の k: 資料の本文}、dict＝辞書（ja）、table＝言葉の近さの表（openTable の返り値。無ければ言葉の一致だけで読む）
-  function prepare(c, src, dict, table) {
+  // own＝外国語の辞書（read/<言語>.json。話題 k ごとの言い方だけを持つ）。外国語の文は、話題を通して日本語の計画案の言葉につなぐ
+  function prepare(c, src, dict, table, own) {
+    if (own) table = null;
     var J = c.lang.ja, general = new RegExp(dict.general);
     var docs = c.base.map(function (b) {
       var t = J[b.k], subs = (b.sub || []).map(function (s) { return {k: s.k, t: nf(t.sub[s.k])}; });
@@ -99,12 +132,14 @@
       };
     });
     var avg = docs.reduce(function (n, d) { return n + d.src.length; }, 0) / Math.max(1, docs.length) || 1;
-    var words = Object.keys(dict.words).map(function (k) {
+    var words = own ? Object.keys(own.words).filter(function (k) { return dict.words[k]; }).map(function (k) {
+      return {k: k, t: dict.words[k].t.split(' ').map(nf), w: [matcher(own.words[k], own.lang)].concat(own.en && own.en.words[k] ? [matcher(own.en.words[k], 'en')] : [])};
+    }) : Object.keys(dict.words).map(function (k) {
       return {k: k, t: dict.words[k].t.split(' ').map(nf), w: list(dict.words[k].w).map(function (w) { return /[\[\](){}?.*+]/.test(w) ? new RegExp(nf(w)) : nf(w); })};
     });
     var stop = {};
     dict.stop.forEach(function (w) { stop[nf(w)] = true; });
-    var M = {docs: docs, avg: avg, words: words, stop: stop, skip: dict.skip.map(nf), cue: compile(dict.cue), memo: {}, seen: {}, keys: docs.map(function (d) { return d.k; })};
+    var M = {docs: docs, avg: avg, words: words, stop: stop, skip: own ? [] : dict.skip.map(nf), lang: own ? own.lang : 'ja', cue: cues(own || dict), memo: {}, seen: {}, keys: docs.map(function (d) { return d.k; })};
     if (table) {
       M.table = table;
       M.pages = c.base.map(function (b) {   // 箇所ごとの見本の文：見出し・説明・問いと、計画案の本文を70字くらいずつ
@@ -196,11 +231,16 @@
     });
     return out;
   }
-  function compile(x) {
-    if (typeof x === 'string') return new RegExp(x);
+  function compile(x, lang) {
+    if (typeof x === 'string') return x ? new RegExp(lang ? nfo(x, lang) : x, lang ? 'u' : '') : /(?!)/;
     var o = {};
-    Object.keys(x).forEach(function (k) { o[k] = compile(x[k]); });
+    Object.keys(x).forEach(function (k) { o[k] = compile(x[k], lang); });
     return o;
+  }
+  function cues(dict) {   // 考え・理由・求めることの手がかり。外国語は文字をそろえてから当てる
+    var x = compile(dict.cue, dict.lang);
+    if (dict.lang) x.lang = dict.lang;
+    return x;
   }
   // 計画の言葉1つが、それぞれの箇所をどれくらい強く指すか（どの箇所にも出る言葉ほど弱い）
   function weigh(M, term) {
@@ -227,11 +267,11 @@
 
   /* ---------- 1文の手がかり ---------- */
   function clues(M, sentence) {
-    var s = nf(sentence);
+    var s = M.lang === 'ja' ? nf(sentence) : nfo(sentence, M.lang);
     M.skip.forEach(function (w) { s = s.split(w).join(' '); });
     var out = [], m;
     RUN.lastIndex = 0;
-    while ((m = RUN.exec(s))) {   // 計画案にそのまま出てくる言葉
+    while (M.lang === 'ja' && (m = RUN.exec(s))) {   // 計画案にそのまま出てくる言葉
       var r = m[0], t = [];
       if (HAN.test(r)) {
         for (var n = 2; n <= 5; n++) for (var i = 0; i + n <= r.length; i++) { var g = r.slice(i, i + n); if (!M.stop[g]) t.push(g); }
@@ -251,6 +291,7 @@
 
   /* ---------- 読み取り ---------- */
   var TURN = /^(あと|それと|それから|また、|そういえば|ちなみに|ほかに|他に|話は変わ|別の話|もう1つ|もう一つ|最後に)/;
+  function turn(M, s) { return M.lang === 'ja' ? TURN.test(s) : !!M.cue.turn && M.cue.turn.test(nfo(s, M.lang)); }
   function top(a) {
     return a.map(function (v, i) { return {i: i, v: v}; }).sort(function (x, y) { return y.v - x.v; });
   }
@@ -259,7 +300,7 @@
     cl.forEach(function (c) { var b = blend(M, c.terms, c.gain), k = P.cap / (P.cap + Math.max.apply(null, b)); b.forEach(function (x, i) { v[i] += x * k; }); });
     return {v: v, n: cl.length, said: cl.some(function (c) { return c.c; }), n2: M.table && s.length > 5 ? nearness(M, s) : null};
   }
-  function hello(M, s) { return s.length <= 32 && !!M.cue.hello && M.cue.hello.test(s); }   // あいさつだけの文は、どの箇所にも入れずに聞く
+  function hello(M, s) { return s.length <= (M.lang === 'ja' ? 32 : 70) && !!M.cue.hello && M.cue.hello.test(M.lang === 'ja' ? s : nfo(s, M.lang)); }   // あいさつだけの文は、どの箇所にも入れずに聞く
   function read(M, sents) {
     var L = M.table ? P : Object.assign({}, P, WORDS);
     var K = M.keys, raw = sents.map(function (s) {
@@ -273,10 +314,10 @@
     var all = K.map(function (k, i) { return raw.reduce(function (n, r) { return n + r.v[i]; }, 0); });
     var allMax = Math.max.apply(null, all.concat(1));
     var sc = raw.map(function (r, j) {
-      var turn = TURN.test(sents[j]);
+      var now = turn(M, sents[j]);
       return r.v.map(function (x, i) {
         if (!r.max) return 0;
-        var a = j && !turn ? raw[j - 1].v[i] / (raw[j - 1].max || 1) : 0, b = raw[j + 1] && !TURN.test(sents[j + 1]) ? raw[j + 1].v[i] / (raw[j + 1].max || 1) : 0;
+        var a = j && !now ? raw[j - 1].v[i] / (raw[j - 1].max || 1) : 0, b = raw[j + 1] && !turn(M, sents[j + 1]) ? raw[j + 1].v[i] / (raw[j + 1].max || 1) : 0;
         return x * (1 + P.all * all[i] / allMax) + r.max * (P.prev * a + P.next * b);
       });
     });
@@ -301,14 +342,14 @@
     // 決まらなかった文：話の続きらしい文は前（無ければ次）と同じ箇所へ入れて、自信が無い印を付ける。そうでなければ候補を出して聞く
     // 続きらしいのは、手がかりがほとんど無い文か、その文だけで見ても上位2つに同じ箇所が入る文だけ
     function follows(j, k) {
-      if (raw[j].hello || raw[j].max >= L.min || TURN.test(sents[j])) return false;
+      if (raw[j].hello || raw[j].max >= L.min || turn(M, sents[j])) return false;
       return raw[j].max < L.faint || top(raw[j].v).slice(0, 2).some(function (x) { return x.i === k; });
     }
     for (var j = 1; j < sents.length; j++) {
       if (!place[j].length && place[j - 1].length && follows(j, place[j - 1][0])) { place[j] = [place[j - 1][0]]; weak[j] = true; }
     }
     for (j = sents.length - 2; j >= 0; j--) {
-      if (!place[j].length && place[j + 1].length && !TURN.test(sents[j + 1]) && follows(j, place[j + 1][0])) { place[j] = [place[j + 1][0]]; weak[j] = true; }
+      if (!place[j].length && place[j + 1].length && !turn(M, sents[j + 1]) && follows(j, place[j + 1][0])) { place[j] = [place[j + 1][0]]; weak[j] = true; }
     }
     sents.forEach(function (s, j) {
       if (!place[j].length) rest.push({n: j, c: best3of(sc[j])});
@@ -339,7 +380,7 @@
   }
   // 1つの箇所に集まった文から、考え・理由・求めることを選ぶ
   function choices(cue, mine, sents) {
-    var T = mine.map(function (j) { return nf(sents[j]).trim(); }), S = cue.stance;
+    var T = mine.map(function (j) { return (cue.lang ? nfo(sents[j], cue.lang) : nf(sents[j])).trim(); }), S = cue.stance;
     var w = mine.filter(function (j, n) { return cue.wish.test(T[n]); });
     var any = function (re) { return T.some(function (t) { return re.test(t); }); };
     var agree = T.some(function (t) { return S.agree.test(t) && !S.not_agree.test(t); });
@@ -383,5 +424,5 @@
     return {ops: ops, rest: rest, cand: Array.apply(null, Array(ctx.n)).map(function (x, i) { return cand[i] || among(all[i], keys).slice(0, 3); })};
   }
 
-  window.KomakiPubcomRead = {P: P, split: split, prepare: prepare, openTable: openTable, read: read, clean: clean, choices: choices, cues: function (dict) { return compile(dict.cue); }};
+  window.KomakiPubcomRead = {P: P, split: split, prepare: prepare, openTable: openTable, read: read, clean: clean, choices: choices, cues: cues, langOf: langOf, nfo: nfo};
 })();

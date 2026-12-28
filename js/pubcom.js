@@ -509,50 +509,63 @@
 
   /* ---------- 書いた文から箇所を選ぶ（2026-12-28 ユーザー指示。読み取りは js/pubcom-read.js） ---------- */
   // st.read＝{text: 書いた文, s: [1文ずつ], at: [文ごとの行き先の箇所。[]＝まだ決まらない、['_skip']＝使わない], c: [文ごとの候補],
-  //           w: [求める文か], weak: [たぶん], pick: {箇所: {sub, stance, reasons, reqs}}, fixed: {文: 手で選んだ行き先}, auto: {意見: 自動で入れたもの}}
+  //           w: [求める文か], l: 読み取ったときの言語, weak: [たぶん], pick: {箇所: {sub, stance, reasons, reqs}}, fixed: {文: 手で選んだ行き先}, auto: {意見: 自動で入れたもの}}
   // 文は一字も変えない。自動で入れたものは auto に覚えておき、手で直したところ（hand）には二度と触らない。
   var READ_DIR = './data/pubcom_gen/read/', TABLE_WAIT = 12000;
-  var readKit = null, readModel = {}, readBack = {}, freeBox = null, freeBusy = false, freeOpen = -1;
+  var readKit = {}, readCue = {}, readModel = {}, readBack = {}, freeBox = null, freeBusy = false, freeOpen = -1;
   function rd() { if (!st.read) st.read = {text: ''}; return st.read; }
   function hasRead() { return !!(st.read && st.read.s); }
-  // 読み取りに使うもの（辞書と、言葉の近さの表）。書きはじめたときに読み込みを始める。表が読めなければ辞書だけで読む
-  function loadKit() {
-    if (!readKit) {
+  // 書いた文の言語。ひらがな・カタカナがあれば日本語、なければ画面の言語。読み取ったあとは、読み取ったときの言語のまま（控えを別の言語で開いたとき）
+  function textLang() {
+    var r = rd();
+    return r.s && r.text === r.src ? r.l || 'ja' : window.KomakiPubcomRead.langOf(r.text, lang);
+  }
+  function sentences() { var l = textLang(), s = window.KomakiPubcomRead.split(rd().text, l); s.l = l; return s; }
+  // 読み取りに使うもの（日本語は辞書と言葉の近さの表、ほかの言語はその言語の辞書）。書きはじめたときに読み込みを始める。表が読めなければ辞書だけで読む
+  var ALSO_EN = /^(ko|zh|tl|ne|ur|my|th)$/;   // 英語の言葉をまぜて書く人が多い言語・文字が違って紛れない言語は、英語の辞書も当てる
+  function loadKit(l) {
+    if (!readKit[l]) {
       var save = navigator.connection && navigator.connection.saveData;
-      var table = save ? null : Promise.race([
+      var table = save || l !== 'ja' ? null : Promise.race([
         fetch(READ_DIR + 'near-ja.bin').then(function (r) { return r.ok ? r.arrayBuffer() : null; }).then(function (b) { return b && window.KomakiPubcomRead.openTable(b); }).catch(function () { return null; }),
         new Promise(function (ok) { setTimeout(ok, TABLE_WAIT, null); })]);
-      readKit = Promise.all([getJSON(READ_DIR + 'ja.json'), table]).then(function (r) { return {dict: r[0], table: r[1]}; });
-      readKit.catch(function () { readKit = null; });
+      readKit[l] = Promise.all([getJSON(READ_DIR + 'ja.json'), table, l === 'ja' ? null : getJSON(READ_DIR + l + '.json'),
+                                ALSO_EN.test(l) ? getJSON(READ_DIR + 'en.json').catch(function () { return null; }) : null]).then(function (r) {
+        var own = r[2] && Object.assign({}, r[2], r[3] ? {en: r[3]} : {});
+        readCue[l] = window.KomakiPubcomRead.cues(own || r[0]);
+        return {dict: r[0], table: r[1], own: own};
+      });
+      readKit[l].catch(function () { delete readKit[l]; });
     }
-    return readKit;
+    return readKit[l];
   }
   function planFile(f) {
     if (!/^[\w.-]+\.txt$/.test(f)) return Promise.resolve('');
     PLAN[f] = PLAN[f] || fetch(PLAN_DIR + f).then(function (r) { return r.ok ? r.text() : ''; }).catch(function () { return ''; });
     return PLAN[f].then(function (t) { return t.split('\n---\n').slice(1).join('\n---\n') || t; });
   }
-  function loadModel(id) {
-    if (!readModel[id]) {
-      readModel[id] = Promise.all([loadKit()].concat(CASE[id].base.map(function (b) {
+  function loadModel(id, l) {
+    var m = id + l;
+    if (!readModel[m]) {
+      readModel[m] = Promise.all([loadKit(l)].concat(CASE[id].base.map(function (b) {
         return b.src ? planFile(b.src.f).then(function (t) { return excerpt(t, b.src.from, b.src.to); }) : '';
       }))).then(function (r) {
         var src = {};
         CASE[id].base.forEach(function (b, i) { src[b.k] = r[i + 1]; });
-        return window.KomakiPubcomRead.prepare(CASE[id], src, r[0].dict, r[0].table);
+        return window.KomakiPubcomRead.prepare(CASE[id], src, r[0].dict, r[0].table, r[0].own);
       });
-      readModel[id].catch(function () { delete readModel[id]; });
+      readModel[m].catch(function () { delete readModel[m]; });
     }
-    return readModel[id];
+    return readModel[m];
   }
   function readHere(target, sents) {   // 端末の中で読み取る。返す形は AI の返事と同じ
     if (!CASE[target.c]) {
-      return loadKit().then(function (kit) {
+      return loadKit(sents.l).then(function () {
         var all = sents.map(function (x, i) { return i; });
-        return {ops: [Object.assign({k: '_all'}, window.KomakiPubcomRead.choices(window.KomakiPubcomRead.cues(kit.dict), all, sents))], rest: []};
+        return {ops: [Object.assign({k: '_all'}, window.KomakiPubcomRead.choices(readCue[sents.l], all, sents))], rest: []};
       });
     }
-    return loadModel(target.c).then(function (m) { return window.KomakiPubcomRead.read(m, sents); });
+    return loadModel(target.c, sents.l).then(function (m) { return window.KomakiPubcomRead.read(m, sents); });
   }
   function readCtx(sents) {
     var keys = function (g) { return C[g].map(function (x) { return x.k; }); };
@@ -562,7 +575,7 @@
   function setRead(sents, raw) {   // 読み取りの結果を st.read に入れて、意見に反映する
     var r = rd(), res = window.KomakiPubcomRead.clean(raw, readCtx(sents)), fixed = r.fixed || {};
     readBack[st.c] = {before: JSON.stringify({order: st.order, t: st.t, read: r})};
-    r.s = sents; r.fixed = fixed; r.auto = r.auto || {}; r.src = r.text; r.pick = {};
+    r.s = sents.slice(); r.l = sents.l; r.fixed = fixed; r.auto = r.auto || {}; r.src = r.text; r.pick = {};
     r.at = sents.map(function () { return []; });
     r.w = r.at.map(function () { return false; }); r.weak = r.w.slice();
     res.ops.forEach(function (o) {
@@ -584,15 +597,14 @@
   function pickFor(k, mine) {
     var r = rd();
     if (!r.pick[k]) {   // 手で動かした箇所は、入っている文から選び直す
-      var x = window.KomakiPubcomRead.choices(readCue, mine, r.s);
+      var cue = readCue[r.l || 'ja'], x = cue ? window.KomakiPubcomRead.choices(cue, mine, r.s) : {stance: '', reasons: [], reqs: []};
       r.pick[k] = {sub: '', stance: x.stance, reasons: x.reasons, reqs: x.reqs};
     }
     return r.pick[k];
   }
-  var readCue = null;
   function joinRead(list) {   // 続いている文は1行に、離れた文は行を分ける（意見文では1行が1つの箇条書きになる）
-    var r = rd(), out = '';
-    list.forEach(function (i, n) { out += (n ? (list[n - 1] === i - 1 ? '' : '\n') : '') + r.s[i]; });
+    var r = rd(), out = '', gap = /^(ja|zh)$/.test(r.l || 'ja') ? '' : ' ';
+    list.forEach(function (i, n) { out += (n ? (list[n - 1] === i - 1 ? gap : '\n') : '') + r.s[i]; });
     return out;
   }
   function syncRead() {
@@ -671,6 +683,12 @@
     Object.keys(r.auto).forEach(function (oid) { if (kOf(oid) === k) delete r.auto[oid]; });
   }
   function redrawRead(from) {
+    var l = rd().l || 'ja';
+    if (readCue[l] === undefined) {   // 控えから開き直した直後：手がかりの辞書を読んでから。読めなければ項目は選ばずに文だけ動かす
+      var target = st, go = function () { if (target === st) redrawRead(from); };
+      loadKit(l).then(go, function () { readCue[l] = null; go(); });
+      return;
+    }
     var pos = freeBox ? freeBox.getBoundingClientRect().top : 0;
     syncRead();
     renderTopics(); renderEach(); update();
@@ -682,17 +700,13 @@
     if (f) f.focus({preventScroll: next < 0});
   }
   function runRead(btn) {
-    var target = st, r = rd(), text = r.text;
-    var sents = window.KomakiPubcomRead.split(text, 'ja');
+    var target = st, sents = sentences();
     if (!sents.length) { freeSay(u('free_empty')); freeBox.querySelector('textarea').focus(); return; }
     if (freeBusy) return;
     freeBusy = true; btn.disabled = true;
     freeSay(u('free_busy'));
     count('read');
-    loadKit().then(function (kit) {
-      readCue = readCue || window.KomakiPubcomRead.cues(kit.dict);
-      return readHere(target, sents);
-    }).then(function (raw) {
+    readHere(target, sents).then(function (raw) {
       freeBusy = false; btn.disabled = false;
       if (target !== st) return;
       setRead(sents, raw);
@@ -796,12 +810,12 @@
     box.appendChild(w);
   }
   function renderFree() {
-    if (!window.KomakiPubcomRead || (lang !== 'ja' && !(st.read && st.read.text))) return null;   // いまは日本語の画面だけ
+    if (!window.KomakiPubcomRead) return null;
     var r = rd(), box = el('div', 'pcg-free');
     freeBox = box;
     var f = field(u('free_h'), r.text, function (v) {
       r = rd(); r.text = v;
-      loadKit().catch(function () {});
+      if (v.trim()) loadKit(textLang()).catch(function () {});
       freeSay(hasRead() && v !== r.src ? u('free_stale') : '');
       saveDraft();
     }, {multi: true, rows: 7, ph: u('free_ph')});
@@ -822,7 +836,7 @@
 
   /* ----- AI で読み取る（選んだ人だけ。返してもらうのは文の番号と選択肢の記号だけで、文は書かせない） ----- */
   // 3通り：①ブラウザに入っている AI（LanguageModel。文は端末の外に出ない）②依頼文を自分の AI に貼り、返事を貼り戻す ③自分の API キー
-  var NANO_OPT = {expectedInputs: [{type: 'text', languages: ['ja']}], expectedOutputs: [{type: 'text', languages: ['ja']}]};
+  var NANO_OPT = {expectedInputs: [{type: 'text', languages: lang === 'ja' ? ['ja'] : ['ja', lang]}], expectedOutputs: [{type: 'text', languages: ['ja']}]};
   var nano = null, readAsk = {}, readAiOpen = false, readAiMsg = '';
   function sortTopics() { return topicDefs().filter(function (d) { return d.k !== '_other'; }); }
   function sortSchema() {
@@ -869,7 +883,7 @@
   }
   function aiSay(t) { readAiMsg = t; var p = freeBox && freeBox.querySelector('.pcg-free-ai-msg'); if (p) p.textContent = t; }
   function readWith(btn, run) {   // run(文の一覧) → 返事（Promise）
-    var target = st, sents = window.KomakiPubcomRead.split(rd().text, 'ja');
+    var target = st, sents = sentences();
     if (!sents.length || freeBusy || aiBusy) { if (!sents.length) freeSay(u('free_empty')); return; }
     freeBusy = true; btn.disabled = true;
     aiSay(u('free_ai_wait'));
@@ -928,7 +942,7 @@
     var ext = el('div', 'pcg-free-way'), row = el('div', 'pcg-bar');
     ext.appendChild(el('p', 'pcg-label', u('free_ai_paste_h')));
     row.appendChild(button('btn btn-outline pcg-free-copy', u('free_ai_copy'), function (b) {
-      var sents = window.KomakiPubcomRead.split(rd().text, 'ja');
+      var sents = sentences();
       if (!sents.length) { freeSay(u('free_empty')); return; }
       readAsk[st.c] = {text: rd().text, s: sents};   // 返事の番号は、このときの文につく
       copyText(prompt('p_sort') + '\n\n' + sortSource(sents), b, u('free_ai_copy'));
@@ -941,7 +955,7 @@
     ext.appendChild(button('btn btn-outline pcg-free-take', u('free_ai_take'), function (b) {
       var q = readAsk[st.c], v = reply.value;
       if (!v.trim()) { reply.focus(); return; }
-      if (!q) q = {text: rd().text, s: window.KomakiPubcomRead.split(rd().text, 'ja')};   // 画面を開き直したあとの貼り付け
+      if (!q) q = {text: rd().text, s: sentences()};   // 画面を開き直したあとの貼り付け
       if (q.text !== rd().text) { aiSay(u('free_ai_old')); return; }
       count('read-paste');
       readWith(b, function () { return Promise.resolve(v); });

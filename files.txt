@@ -207,7 +207,7 @@ data/pubcom_examples.json  パブコメの要約ページとジェネレータ�
 data/official_pages/examples/  実例の出典の控え（根拠に使った部分だけ）
 .github/scripts/check_pubcom_examples.py  実例の一覧の検査（auto_gates check 34）
 data/pubcom_gen/<言語>.json  パブコメジェネレータの質問・選択肢（14言語、手で直す）。o は意見文に入る日本語で ja.json だけが持つ。out は意見文の見出しと文型
-data/pubcom_gen/read/  「書いた文から箇所を選ぶ」の読み取り用（2026-12-28）。ja.json＝暮らしの言葉の辞書（手で直す）、near-ja.bin＝言葉の近さの表（make_near_table.py が作る）、NOTICE.txt＝表の出どころとライセンス
+data/pubcom_gen/read/  「書いた文から箇所を選ぶ」の読み取り用（2026-12-28）。ja.json＝暮らしの言葉の辞書（手で直す）、ほかの13言語の <言語>.json＝同じ話題の外国語の言い方（手で直す）、near-ja.bin＝言葉の近さの表（make_near_table.py が作る）、NOTICE.txt＝表の出どころとライセンス
 data/pubcom_gen/cases/<ID>.json  案件ごとの箇所の中身（案に書いてあること・使える数字・考えるための問い）。1案件1ファイル・14言語。auto_gates.py check 33
 .github/scripts/test_pubcom_read.py  「書いた文から箇所を選ぶ」の当たりを、見本 pubcom_read_samples.json と実ブラウザで測る（手元で使う）
 .github/scripts/make_near_table.py  言葉の近さの表を作り直す（ふだんは回さない）

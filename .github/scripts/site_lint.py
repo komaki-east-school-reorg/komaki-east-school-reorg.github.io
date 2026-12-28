@@ -877,6 +877,26 @@ def pubcom_gen_topics():
         for g, items in ja["common"].items():
             if [x["k"] for x in items] != [x["k"] for x in d.get("common", {}).get(g, [])]:
                 out.append(f"{p} common.{g}: 選択肢が ja とそろっていない")
+    # 「書いた文から箇所を選ぶ」の辞書：話題と手がかりのキーが言語の間でそろっているか（2026-12-28）
+    keys = lambda x: {k: keys(v) for k, v in x.items()} if isinstance(x, dict) else None  # noqa: E731
+    try:
+        base = json.load(open("data/pubcom_gen/read/ja.json", encoding="utf-8"))
+        first = json.load(open("data/pubcom_gen/read/en.json", encoding="utf-8"))
+    except Exception as e:
+        return cap(out + [f"読めない: {e}"])
+    for lang in LANGS[1:]:
+        p = f"data/pubcom_gen/read/{lang}.json"
+        try:
+            d = json.load(open(p, encoding="utf-8"))
+        except Exception as e:
+            out.append(f"{p} が読めない: {e}")
+            continue
+        miss = sorted(set(base["words"]) - set(d["words"]))
+        extra = sorted(set(d["words"]) - set(base["words"]))
+        if miss or extra:
+            out.append(f"{p} words: 足りない {miss[:6]} ／ 余分 {extra[:6]}")
+        if keys(d["cue"]) != keys(first["cue"]):
+            out.append(f"{p} cue: 手がかりの種類が en とそろっていない")
     return cap(out)
 
 

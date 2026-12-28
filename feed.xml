@@ -6,10 +6,18 @@
   <link rel="self" type="application/atom+xml" href="https://komaki-east-school-reorg.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://komaki-east-school-reorg.github.io/"/>
   <id>https://komaki-east-school-reorg.github.io/</id>
-  <updated>2026-12-28T00:00:00+09:00</updated>
+  <updated>2026-12-29T00:00:00+09:00</updated>
   <author><name>「これがまちつくサイトの解。」THE UNIT（住民有志・非公式）</name></author>
   <icon>https://komaki-east-school-reorg.github.io/favicon.svg</icon>
   <rights>このサイトは「これがまちつくサイトの解。」THE UNIT（住民有志）が運営しており、小牧市・教育委員会とは無関係です。</rights>
+  <entry>
+    <title>自由に書いた文から意見の箇所を選ぶ機能を、全14言語に</title>
+    <link rel="alternate" type="text/html" href="https://komaki-east-school-reorg.github.io/pubcom.html"/>
+    <id>tag:komaki-east-school-reorg.github.io,2026:adec7b1eefc8c4ec</id>
+    <updated>2026-12-29T00:00:00+09:00</updated>
+    <category term="サイトの更新履歴"/>
+    <summary>サイトの更新履歴｜自由に書いた文から意見の箇所を選ぶ機能を、全14言語に</summary>
+  </entry>
   <entry>
     <title>今週の東部（12月28日〜1月3日）：東部振興構想 中間見直し（案）の意見募集 ほか2件</title>
     <link rel="alternate" type="text/html" href="https://komaki-east-school-reorg.github.io/schedule.html"/>
@@ -323,13 +331,5 @@
     <updated>2026-12-12T00:00:00+09:00</updated>
     <category term="サイトの更新履歴"/>
     <summary>サイトの更新履歴｜14の言語で読めることを、トップと「このサイトについて」に明示</summary>
-  </entry>
-  <entry>
-    <title>トップからパブコメジェネレータへの入口を追加</title>
-    <link rel="alternate" type="text/html" href="https://komaki-east-school-reorg.github.io/pubcom.html"/>
-    <id>tag:komaki-east-school-reorg.github.io,2026:a96ab931ed97056f</id>
-    <updated>2026-12-10T00:00:00+09:00</updated>
-    <category term="サイトの更新履歴"/>
-    <summary>サイトの更新履歴｜トップからパブコメジェネレータへの入口を追加</summary>
   </entry>
 </feed>

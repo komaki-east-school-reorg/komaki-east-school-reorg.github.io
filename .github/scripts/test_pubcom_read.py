@@ -5,12 +5,13 @@
 見本は .github/scripts/pubcom_read_samples.json。1件＝
   {"set", "c": 案件, "k": [期待する箇所], "ok": [あってもよい箇所], "st": 考え（""＝選ばない。文の中に問いの文があるときは、"" でも ask を選んでよい）,
    "re": [選ばれてもよい理由], "rq": [選ばれてもよい求めること], "t": 文}
+外国語の見本は "l"（言語）が付き、st・re・rq は無い（箇所だけを測る）。set w1＝英語の辞書を直す手がかりに使った文、w2＝13言語に訳した同じ16本。
 set は a＝辞書を直す手がかりに使った文、b 以降＝辞書を固めたあとに書いた文。
 **辞書や点の付け方を直したら、直す前の見本の数字は当てにせず、新しい set を書いて測ること**
 （直すときに見た文は、当たって当然になる）。見本は測るためだけのもので、意見の書き方の例ではない。
 
 使い方:
-  python3 .github/scripts/test_pubcom_read.py [--set=b] [--show] [--words] [--samples=FILE]
+  python3 .github/scripts/test_pubcom_read.py [--set=b] [--lang=pt] [--show] [--words] [--samples=FILE]
       --show は、外れた文と、文ごとの行き先を出す。--words は、言葉の近さの表を使わずに測る
 環境変数 KOMAKI_CHROME（chromium の実体）・KOMAKI_LIBS（足りない共有ライブラリの置き場）。
 """
@@ -27,12 +28,13 @@ os.chdir(ROOT)
 from check_pubcom_gen import excerpt  # noqa: E402
 
 ARGS = {a.split("=")[0]: a.split("=", 1)[-1] for a in sys.argv[1:]}
-JS = """([samples, cases, src, dict, table]) => {
+JS = """([samples, cases, src, dict, table, own]) => {
   const R = window.KomakiPubcomRead, M = {};
   const T = table && R.openTable(Uint8Array.from(atob(table), c => c.charCodeAt(0)).buffer);
   return samples.map(x => {
-    M[x.c] = M[x.c] || R.prepare(cases[x.c], src[x.c], dict, T);
-    const s = R.split(x.t, 'ja'), t0 = performance.now(), r = R.read(M[x.c], s);
+    const l = x.l || 'ja', k = l + x.c;
+    M[k] = M[k] || R.prepare(cases[x.c], src[x.c], dict, x.l ? null : T, own[l]);
+    const s = R.split(x.t, l), t0 = performance.now(), r = R.read(M[k], s);
     return {s, r, ms: performance.now() - t0};
   });
 }"""
@@ -54,7 +56,12 @@ def main():
     samples = json.load(open(ARGS.get("--samples", ".github/scripts/pubcom_read_samples.json"), encoding="utf-8"))
     if "--set" in ARGS:
         samples = [x for x in samples if x["set"] in ARGS["--set"].split(",")]
+    if "--lang" in ARGS:
+        samples = [x for x in samples if x.get("l", "ja") in ARGS["--lang"].split(",")]
     cases, src = load()
+    own = {l: json.load(open(f"data/pubcom_gen/read/{l}.json", encoding="utf-8")) for l in {x["l"] for x in samples if "l" in x} | {"en"}}
+    also = re.search(r"ALSO_EN = /\^\(([a-z|]+)\)", open("js/pubcom.js", encoding="utf-8").read()).group(1).split("|")   # 英語の辞書も当てる言語
+    own = {l: dict(d, en=own["en"]) if l in also else d for l, d in own.items()}
     from playwright.sync_api import sync_playwright
     if os.environ.get("KOMAKI_LIBS"):
         os.environ["LD_LIBRARY_PATH"] = os.environ["KOMAKI_LIBS"]
@@ -64,7 +71,7 @@ def main():
         page = b.new_page()
         page.add_script_tag(path="js/pubcom-read.js")
         res = page.evaluate(JS, [samples, cases, src, json.load(open("data/pubcom_gen/read/ja.json", encoding="utf-8")),
-                                 None if "--words" in ARGS else base64.b64encode(open("data/pubcom_gen/read/near-ja.bin", "rb").read()).decode()])
+                                 None if "--words" in ARGS else base64.b64encode(open("data/pubcom_gen/read/near-ja.bin", "rb").read()).decode(), own])
         b.close()
     tally = {}
     for x, r in zip(samples, res):
@@ -74,8 +81,8 @@ def main():
         st = {o["stance"] for o in ops if o["stance"]}
         asked = any(re.search(r"(でしょうか|ですか|ますか|ましたか|ですかね|んですよね|のか|でしょう|[?？])[。？?]*$", q) for q in r["s"])
         items = [("re", v) for o in ops for v in o["reasons"]] + [("rq", v) for o in ops for v in o["reqs"]] + [("st", v) for v in st]
-        bad = [f"{g}:{v}" for g, v in items if (v != x["st"] and not (v == "ask" and asked and not x["st"]) if g == "st" else v not in x[g])]
-        for key in (x["set"], f"{x['set']} {x['c']}"):
+        bad = [] if "l" in x else [f"{g}:{v}" for g, v in items if (v != x["st"] and not (v == "ask" and asked and not x["st"]) if g == "st" else v not in x[g])]
+        for key in ((f"{x['set']} {x['l']}",) if "l" in x else (x["set"], f"{x['set']} {x['c']}")):
             t = tally.setdefault(key, dict(n=0, want=0, hit=0, near=0, got=0, good=0, items=0, bad=0, rest=0, sents=0, any=0, ms=0))
             t["n"] += 1
             t["want"] += len(want)
