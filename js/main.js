@@ -8523,41 +8523,122 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
   });
 })();
 
-/* ===== LANDING SETTLE（直リンクの着地を合わせ直す。2026-12-28） =====
-   community.html#pubcom のようなリンクで開くと、上にある自動の一覧があとから描かれて、その高さの分だけ行き先がずれる。
-   開いてから6秒のあいだ、ページの高さが変わるたびに行き先へ合わせ直す。読者が自分で動かしたらやめる。
-   「戻る」と再読み込みでは何もしない（ブラウザが前の位置に戻すので）。#at-… のようにページに無い id は対象外。 */
+/* ===== LANDING SETTLE（直リンクの着地と、読み直したときの位置を合わせ直す。2026-12-28） =====
+   上にある自動の一覧などがあとから描かれると、その高さの分だけ見ている所がずれる。開いてから6秒のあいだ、
+   ページの高さが変わるたびに合わせ直す。読者が自分で動かしたらやめる。
+   ・community.html#pubcom のような直リンク：行き先の先頭へ。#at-… のようにページに無い id は対象外。
+   ・再読み込みと「戻る」「進む」：ページを離れるときに画面の上端に近い要素を目印に残し（sessionStorage の
+     komaki_pos。URL ごと、20件まで。送信しない）、同じ要素へ戻す。ブラウザの復元は低いページに縦位置を当てはめて
+     ずれるので、その間だけ止める。言語の切り替えは i18n.js の restoreReadingPos が受け持つ。 */
 (function () {
+  var KEY = 'komaki_pos', settling = false;
+  // 記録の名前。lang・kids は i18n.js があとから URL に書き足すので外す。ほか（町名・ハッシュ）は離れるときの URL で
+  function key() {
+    var q = location.search.replace(/^\?/, '').split('&').filter(function (x) { return x && !/^(lang|kids)=/.test(x); }).join('&');
+    return location.pathname + (q ? '?' + q : '') + location.hash;
+  }
+  function read() { try { return JSON.parse(sessionStorage.getItem(KEY) || '[]') || []; } catch (e) { return []; } }
+  function line() { var h = document.querySelector('header'); return h ? Math.max(0, h.getBoundingClientRect().bottom) : 0; }
+  function shown(el) { return !!el && el.isConnected && el.getClientRects().length > 0; }
+
+  // place() は合わせられたら true を返す
+  function settle(place, end) {
+    var EVENTS = ['wheel', 'touchstart', 'pointerdown', 'keydown'], y = null, h = 0, queued = false, over = false, root = document.documentElement;
+    function stop() {
+      if (over) return;
+      over = true; settling = false;
+      root.style.overflowAnchor = '';
+      ro.disconnect();
+      clearTimeout(timer);
+      clearInterval(tick);
+      EVENTS.forEach(function (t) { window.removeEventListener(t, stop); });
+      window.removeEventListener('scroll', onScroll);
+      window.removeEventListener('hashchange', stop);
+      if (end) end();
+    }
+    function align() {
+      queued = false;
+      if (over || !place()) return;
+      y = window.scrollY; h = document.documentElement.scrollHeight;
+    }
+    // 高さが変わっていないのに位置だけ動いた＝読者が動かした（スクロールバーなど）。
+    // 開いてすぐの1秒は、遅れて来るブラウザの復元のことがあるので、やめずに合わせ直す
+    var t0 = Date.now();
+    function onScroll() {
+      if (y === null || document.documentElement.scrollHeight !== h || Math.abs(window.scrollY - y) <= 4) return;
+      if (Date.now() - t0 > 1000) stop(); else ask();
+    }
+    function ask() { if (!queued) { queued = true; requestAnimationFrame(align); } }
+    settling = true;
+    root.style.overflowAnchor = 'none';   // ブラウザの自動の補正と取り合いにしない
+    var ro = new ResizeObserver(ask);
+    var timer = setTimeout(stop, 6000);
+    var tick = setInterval(ask, 250);   // 上が増えて下が減ると高さが変わらないので、ときどき確かめる
+    EVENTS.forEach(function (t) { window.addEventListener(t, stop, {passive: true}); });
+    window.addEventListener('scroll', onScroll, {passive: true});
+    window.addEventListener('hashchange', stop);
+    ro.observe(document.body);
+  }
+
+  // 目印：id・辞書のキー・自動の一覧の見出しのどれかを持つ要素。同じものが並ぶときは何番目かも残す
+  var ATTRS = ['id', 'data-i18n', 'data-i18n-html', 'data-hl'];
+  function same(attr, val) {
+    return Array.prototype.filter.call(document.querySelectorAll('main [' + attr + ']'), function (e) { return e.getAttribute(attr) === val; });
+  }
+  function mark(el, top) {
+    var a = ATTRS.filter(function (x) { return el.getAttribute(x); })[0], v = el.getAttribute(a);
+    return {a: a, v: v, n: same(a, v).indexOf(el), off: Math.round(el.getBoundingClientRect().top - top)};
+  }
+  function save() {
+    if (settling) return;   // 合わせている途中の位置は残さない（前の目印がそのまま生きる）
+    try {
+      var url = key(), list = read().filter(function (r) { return r.u !== url; });
+      if (window.scrollY >= 40) {
+        var top = line(), near = null, d = Infinity, up = null, upTop = -Infinity;
+        document.querySelectorAll('main [id], main [data-i18n], main [data-i18n-html], main [data-hl]').forEach(function (el) {
+          if (!shown(el)) return;
+          var y = el.getBoundingClientRect().top - top;
+          if (Math.abs(y) < d) { d = Math.abs(y); near = el; }
+          if (el.id && y <= 0 && y > upTop) { upTop = y; up = el; }   // 折りたたみが閉じて near が消えたときの控え
+        });
+        var m = [near, up].filter(Boolean).map(function (el) { return mark(el, top); });
+        if (m.length) list.push({u: url, m: m});
+      }
+      sessionStorage.setItem(KEY, JSON.stringify(list.slice(-20)));
+      // 目印を残せたときだけ、戻って来たときのブラウザの復元を切っておく
+      if (list.length && list[list.length - 1].u === url && window.ResizeObserver) history.scrollRestoration = 'manual';
+    } catch (e) {}
+  }
+  window.addEventListener('pagehide', save);
+  window.addEventListener('pageshow', function (e) { if (e.persisted && !settling) history.scrollRestoration = 'auto'; });
+
+  if (!window.ResizeObserver) return;
+  var nav = window.performance && performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+  if (nav && (nav.type === 'reload' || nav.type === 'back_forward')) {
+    var url = key(), rec = read().filter(function (r) { return r.u === url; })[0];
+    try { if (sessionStorage.getItem('komaki_lang_pos')) rec = null; } catch (e) {}
+    if (!rec) { try { history.scrollRestoration = 'auto'; } catch (e) {} return; }
+    history.scrollRestoration = 'manual';
+    settle(function () {
+      for (var i = 0; i < rec.m.length; i++) {
+        var m = rec.m[i], el = same(m.a, m.v)[m.n];
+        if (!shown(el)) continue;
+        window.scrollTo(0, Math.max(0, window.scrollY + el.getBoundingClientRect().top - line() - m.off));
+        return true;
+      }
+      return false;
+    }, function () { history.scrollRestoration = 'auto'; });
+    return;
+  }
   var id = '';
   try { id = decodeURIComponent((location.hash || '').slice(1)); } catch (e) {}
   var el = id && document.getElementById(id);
-  if (!el || !window.ResizeObserver) return;
-  var nav = window.performance && performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
-  if (nav && nav.type !== 'navigate') return;
-  var EVENTS = ['wheel', 'touchstart', 'pointerdown', 'keydown'], y = null, h = 0, queued = false;
-  function stop() {
-    ro.disconnect();
-    clearTimeout(timer);
-    EVENTS.forEach(function (t) { window.removeEventListener(t, stop); });
-    window.removeEventListener('scroll', onScroll);
-    window.removeEventListener('hashchange', stop);
-  }
-  function align() {
-    queued = false;
-    if (!el.isConnected || !el.getClientRects().length) return;   // まだ出ていない（クイズの欄など）
+  if (!el) return;
+  settle(function () {
+    if (!shown(el)) return false;   // まだ出ていない（クイズの欄など）
     el.scrollIntoView({block: 'start'});
-    y = window.scrollY; h = document.documentElement.scrollHeight;
-  }
-  // 高さが変わっていないのに位置だけ動いた＝読者が動かした（スクロールバーなど）
-  function onScroll() {
-    if (y !== null && document.documentElement.scrollHeight === h && Math.abs(window.scrollY - y) > 4) stop();
-  }
-  var ro = new ResizeObserver(function () { if (!queued) { queued = true; requestAnimationFrame(align); } });
-  var timer = setTimeout(stop, 6000);
-  EVENTS.forEach(function (t) { window.addEventListener(t, stop, {passive: true}); });
-  window.addEventListener('scroll', onScroll, {passive: true});
-  window.addEventListener('hashchange', stop);
-  ro.observe(document.body);
+    return true;
+  });
 })();
 
 /* ===== LANDING（検索・関連リンクから着いた所を示す。2026-11-21、日次アイデア 9/21・11/21） =====
