@@ -4272,6 +4272,7 @@ html:lang(ja) .sn-gist { display: none; }
 .pcg-ex-d { font-size: .88rem; line-height: 1.75; color: var(--text-muted); margin: .3rem 0 .5rem; overflow-wrap: anywhere; }
 .pcg-ex-diff { font-style: normal; border-inline-start: 2px solid var(--accent); padding-inline-start: .45rem; }
 .pcg-op-bar { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; margin-top: .3rem; }
+.pcg-op-bar[hidden] { display: none; }
 .pcg-state { min-height: 0; }
 .pcg-state .pcg-warn, .pcg-state .pcg-note { margin: 0; }
 .pcg-mirror { margin: .3rem 0 1rem; border: 1px solid var(--border); border-radius: var(--radius-sm); padding: .6rem .9rem; background: #fff; }

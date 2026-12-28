@@ -99,10 +99,15 @@
     }
     return list.map(function (t) { return t.trim(); }).filter(function (t) { return plain(core(t)).length >= 8; });
   }
-  // 比べるのは中身だけ。どの意見にも付く見出しの語と、計画の箇所の名前（同じ箇所への別の意見と近く見えるため）は外す
+  // 比べるのは中身だけ。どの意見にも付く見出しの語と、計画の箇所の名前（同じ箇所への別の意見と近く見えるため）は外す。
+  // 【要旨】の行も、ほかに中身があれば外す（理由や求めることと同じ内容で、AI が言い換えたものは近さを下げるため。2026-12-29 に測った）
   function core(t) {
-    return t.split('\n').filter(function (r) { return !/^\s*【(該当|箇所|対象)[^】]*】/.test(r); }).join('\n')
-      .replace(/^\s*■\s*意見\s*[0-9０-９]+/gm, '').replace(/【[^】]{1,12}】/g, '').replace(/（記入してください）/g, '');
+    function trim(rows) {
+      return rows.join('\n').replace(/^\s*■\s*意見\s*[0-9０-９]+/gm, '').replace(/【[^】]{1,12}】/g, '').replace(/（記入してください）/g, '');
+    }
+    var rows = t.split('\n').filter(function (r) { return !/^\s*【(該当|箇所|対象)[^】]*】/.test(r); });
+    var rest = rows.filter(function (r) { return !/^\s*(【要旨】|■\s*意見\s*[0-9０-９]+)/.test(r); });
+    return trim(plain(trim(rest)).length >= 8 ? rest : rows);
   }
 
   /* ---------- 判定 ---------- */

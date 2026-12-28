@@ -129,6 +129,9 @@
   "hello": "^(hola|buenos días|buenas (tardes|noches)|estimad|gracias|muchas gracias|disculp|atentamente|eso es todo|saludos)",
   "turn": "^(también|además|otra cosa|por cierto|por último|una cosa más|en cuanto a)",
   "wish": "por favor|quiero|quisiera|me gustaría|nos gustaría|queremos|necesit|deberí|debe(n)? |sería (bueno|mejor|bonito|útil|de ayuda)|podrían|ojalá|espero que|pido|hagan|pongan|hace falta",
+  "hard": "preocup|dificil|dificultad|no (hay|tiene|tengo|tenemos|puedo|puede|podemos|pude|se |sab|entiend|alcanza|existe|funciona|recib)|falta|problema|peligro|miedo|cansad|lejos|car[oa]s? |poc[oa]s?|sol[oa]s? |nadie|nunca|sin |triste|demora|tard|viej|cerr(ad|o|ar)|tengo que|tuve que|insegur|oscur|solo yo|unica|rechaz|incomod",
+  "me": "^(yo |nosotros |nosotras )(?!creo|pienso|siento)|^(soy|somos|vivo|vivimos|trabajo|tengo|tenemos|vine|vinimos|llegue|me mude|hago|entre|participo|fui|estoy|vi) |^(mi|mis|nuestr[oa]s?) (marido|espos|hij|madre|padre|mama|papa|famil|niet|abuel)",
+  "lean": "^(eso|esto|ella|ellos|ellas|ese|esa|alli|ahi|por eso|entonces|asi) ",
   "stance": {
    "agree": "estoy (de acuerdo|a favor)|apoyo (el|la|este|esta)|(buena|excelente) (idea|propuesta)|buen plan",
    "but": "pero |sin embargo|siempre que|aunque",

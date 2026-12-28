@@ -129,6 +129,9 @@
   "hello": "^(hello|hi$|hi[,. ]|dear|good (morning|afternoon|evening)|nice to meet|thank you|thanks|sorry for|that'?s all|that is all|best regards|sincerely|i look forward|excuse me)",
   "turn": "^(also|and also|another|by the way|next|finally|lastly|one more|besides|in addition|secondly|other than)",
   "wish": "please|i want|i'd like|i would like|we want|we need|i wish|i hope|should|could you|can you|would be (nice|good|great|helpful|better)|it would help|must|needs? to|let us|let's",
+  "hard": "worr|difficult|hard (to|for)|not enough|cannot|can't|can not|couldn't|could not|do(es)?n't|didn't|do(es)? not|did not|isn't|aren't|no (one|place|time|money|way|bus|buses|help|support|information)|nobody|nowhere|problem|trouble|danger|afraid|scared|tired|too (far|few|little|expensive|much|many|small|late|old|long|dark|heavy|early)|lonely|struggl|unsafe|inconvenient|shortage|closed|closing|broken|lack|only one who|without|never|not sure|confus|expensive|sad|anxious|gave up|refused|have to|had to|disappear|empty|always the",
+  "me": "^(i|we)('m|'re|'ve|'d)? (?!think|feel|believe|suppose)|^(my|our) (husband|wife|son|daughter|mother|father|mom|dad|parents|child|children|kids|family|grand[a-z]+) ",
+  "lean": "^(it|that|this|these|those|they|he|she|there|so|then|because)( |')",
   "stance": {
    "agree": "i (strongly |fully )?(agree|support|am in favou?r|welcome)|good (plan|idea|policy|direction)|great (plan|idea)|in favou?r of",
    "but": "but|however|although|except|on the condition",

@@ -129,6 +129,9 @@
   "hello": "^(merhaba|selam|günaydın|iyi (günler|akşamlar)|teşekkür|özür|saygılar|sayın|hepsi bu|kusura)",
   "turn": "^(ayrıca|bir de|başka|bu arada|son olarak|dahası|bunun dışında)",
   "wish": "lütfen|istiyor|isterim|isteriz|rica ed|olmalı|gerek(iyor|li)|lazım|keşke|umarım|iyi olur|güzel olur|yapın|\\w+malı|\\w+meli",
+  "hard": "endise|kayg|zor|gucluk|yok|yetersiz|yetmi|yetmez|eksik|sorun|tehlike|kork|yorgun|yorul|uzak|pahali|az |yalniz|tek bas|kapan|kapal|eski|karanlik|uzgun|uzuc|(e|a)m(iyor|ed|ez)|[a-z]m[iu]yor|degil|mecbur|reddet|kimse|hic |zorunda|cok (az|gec|yogun)",
+  "me": "^(?!.*(dusunuyor|saniyor|inaniyor)).*([iu]yorum|[iu]yoruz|[dt][iu]m|[dt][iu]k|y[iu]m|y[iu]z|l[iu]y[iu]m)[.]?$|(cocugum|oglum|kizim|torunum) var[.]?$|^(kocam|esim|oglum|kizim|annem|babam|torunum) ",
+  "lean": "^(bu |bunu|bunun|o |onu|onun|onlar|cunku|orada|boyle)",
   "stance": {
    "agree": "katılıyorum|destekliyorum|(taraftarım|lehinde)|(iyi|güzel|harika) (bir )?(plan|fikir)|onaylıyorum",
    "but": "ama |fakat|ancak|şartıyla",

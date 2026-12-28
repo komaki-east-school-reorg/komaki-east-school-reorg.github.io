@@ -10,11 +10,12 @@
      控え（下書き）は「この端末に控えを残す」を選んだ人だけ localStorage に残す（住所・氏名は入れない。終わりから1年で消える）。
      募集が終わった翌日から、#mine にその控えを出し、ほかのページにも1行の知らせを出す（main.js の MY COMMENT。2026-12-27）。
    ・箇所を選ばなくても、自由に書いた文から箇所と項目を選べる（2026-12-28）。読み取りは js/pubcom-read.js が端末の中で行い、
-     書いた文は一字も変えずに、理由か「市へ求めること」の欄へ入れる。
+     書いた文は一字も変えずに、理由か「市へ求めること」の欄へ入れる。意見ごとの【要旨】も、書いた文の中から要になる文を
+     抜き出して入れる（2026-12-29 ユーザー指示）。
    ・自由に書いた外国語は、ブラウザ内蔵の翻訳（Translator API）があるときだけ、端末の中で日本語にできる。
    ・オプションの AI（ユーザー決定 2026-12-05・12-12・12-28）：できることは、足りない点を質問する・読者の答えだけで下書きする・
      文を整える・書いた文を箇所に仕分ける、の4つまで。渡すのは読者の答えと、選んだ箇所の計画案の本文（src の範囲。公開されている市の資料）。
-     仕分けで返してもらうのは文の番号と選択肢の記号だけ（文は書かせない）。仕分けだけは、ブラウザに入っている AI も使える。
+     仕分けで返してもらうのは文の番号と選択肢の記号と、意見ごとの短い要旨だけ（要旨のほかの文は書かせない。ユーザー決定 2026-12-29）。仕分けだけは、ブラウザに入っている AI も使える。
      使い方は2通り：①依頼文をコピーして読者が自分の AI に貼る
      ②読者自身の Claude API キーで、この画面から api.anthropic.com を直接呼ぶ（キーは既定 sessionStorage、
      「記憶する」を選んだときだけ localStorage）。どちらも住所・氏名は送らず、意見の本文だけを渡す。
@@ -186,7 +187,7 @@
   // 自由に書いた文：端末内の翻訳があればそれを使う
   function ja(text) { var t = String(text || '').trim(); return st.tr[t] || t; }
   function lines(text) { return String(text || '').split(/\r?\n/).map(function (s) { return s.trim(); }).filter(Boolean); }
-  function dot(s) { return /[。．.!！?？」）)]$/.test(s) ? s : s + '。'; }
+  function dot(s) { return /[。．.!！?？」』）)\u0964\u104b\u06d4\u061f]$/.test(s) ? s : s + '。'; }   // ネパール語・ミャンマー語・ウルドゥー語の文末の記号も
   function plainEnd(s) {   // 箇条書きの「〜ため。」を、文章では「〜考えます。」「〜あります。」に
     return s.replace(/考えるため。$/, '考えます。').replace(/あるため。$/, 'あります。');
   }
@@ -223,12 +224,13 @@
       var about = place;
       d.sub.forEach(function (x) { if (x.k === t.sub) about = x[key]; });
       if (about === place && d.k !== '_other') about = (o ? d.o : d.l).replace(/\s*[（(][^（）()]*[）)]$/, '');
-      var head = f(t.summary).replace(/[。.]$/, '') || fill(T('op_about'), {p: about});
       if (out.length) out.push('');
-      out.push(fill(T('op'), {n: i + 1, h: head}));
+      out.push(fill(T('op'), {n: i + 1, h: fill(T('op_about'), {p: about})}));
       out.push(T('where') + place);
       var s = t.stance ? pick('stance', t.stance) : null;
-      out.push(T('gist') + (s ? s[key] : B));
+      // 要旨：考え（賛成・反対など）と、この意見をひとことで言うと（書いた文から自動で入れたものか、手で書いたもの）
+      var g = f(t.summary).replace(/\s*\n\s*/g, o ? '' : ' ');
+      out.push(T('gist') + ([s ? s[key] : '', g && o ? dot(g) : g].filter(Boolean).join(o ? '' : ' — ') || B));
       var fx = fixText(t, T, f);
       if (fx) out.push(T('fix') + fx);
 
@@ -323,7 +325,7 @@
       var t = op(oid), d = topicDef(oid), n = {n: i + 1};
       if (st.edited != null) return;   // 手で直した文は、答えの欄からは判断しない
       if (d && d.k === '_other' && !t.where.trim()) add('ng', fill(u('ck_where'), n));
-      if (!t.stance) add('ng', fill(u('ck_stance'), n));
+      if (!t.stance) add(t.summary.trim() ? 'warn' : 'ng', fill(u(t.summary.trim() ? 'ck_stance' : 'ck_gist'), n));
       var chosen = Object.keys(t.reasons).some(function (k) { return t.reasons[k]; }) || Object.keys(t.facts).some(function (k) { return t.facts[k]; }) || Object.keys(t.exs).some(function (k) { return t.exs[k]; });
       var eg = Object.keys(t.eg).some(function (k) { return t.reasons[k] && t.eg[k].trim(); });
       if (!chosen && !t.reasonFree.trim() && t.stance !== 'ask') add('ng', fill(u('ck_reason'), n));
@@ -570,7 +572,7 @@
   function readCtx(sents) {
     var keys = function (g) { return C[g].map(function (x) { return x.k; }); };
     return {n: sents.length, topics: topicDefs().map(function (d) { return {k: d.k, sub: d.sub.map(function (s) { return s.k; })}; }),
-            stance: keys('stance'), reasons: keys('reason'), reqs: keys('req')};
+            stance: keys('stance'), reasons: keys('reason'), reqs: keys('req'), sents: sents, lang: sents.l};
   }
   function setRead(sents, raw) {   // 読み取りの結果を st.read に入れて、意見に反映する
     var r = rd(), res = window.KomakiPubcomRead.clean(raw, readCtx(sents)), fixed = r.fixed || {};
@@ -579,7 +581,7 @@
     r.at = sents.map(function () { return []; });
     r.w = r.at.map(function () { return false; }); r.weak = r.w.slice();
     res.ops.forEach(function (o) {
-      r.pick[o.k] = {sub: o.sub, stance: o.stance, reasons: o.reasons, reqs: o.reqs};
+      r.pick[o.k] = {sub: o.sub, stance: o.stance, reasons: o.reasons, reqs: o.reqs, gist: o.gist, by: raw.ai && o.gist ? 'ai' : ''};
       o.s.concat(o.w).forEach(function (i) { r.at[i] = r.at[i].concat(o.k); });
       o.w.forEach(function (i) { r.w[i] = true; });
       o.weak.forEach(function (i) { r.weak[i] = true; });
@@ -597,10 +599,36 @@
   function pickFor(k, mine) {
     var r = rd();
     if (!r.pick[k]) {   // 手で動かした箇所は、入っている文から選び直す
-      var cue = readCue[r.l || 'ja'], x = cue ? window.KomakiPubcomRead.choices(cue, mine, r.s) : {stance: '', reasons: [], reqs: []};
-      r.pick[k] = {sub: '', stance: x.stance, reasons: x.reasons, reqs: x.reqs};
+      var cue = readCue[r.l || 'ja'], x = cue ? window.KomakiPubcomRead.choices(cue, mine, r.s) : {stance: '', reasons: [], reqs: [], gist: ''};
+      r.pick[k] = {sub: '', stance: x.stance, reasons: x.reasons, reqs: x.reqs, gist: x.gist, by: ''};
     }
-    return r.pick[k];
+    var p = r.pick[k];
+    var c = readCue[r.l || 'ja'];
+    if (!p.gist && !p.none && c) {   // 要旨の無い AI の返事や、前の形の控え：書いた文から作る。作れなければ none（もう試さない）
+      p.gist = window.KomakiPubcomRead.gist(c, mine, r.s);
+      p.by = ''; p.none = !p.gist;
+    }
+    return p;
+  }
+  /* ----- 要旨（この意見をひとことで言うと）。t.summary に入れ、自動で入れたものは t.gist に覚える。t.gistBy＝'ai'（AI が書いた） ----- */
+  // 自動で入れたもの（まだ手で直していない）だけを、文が変わったときに作り直す
+  function gistAuto(t) { return typeof t.gist === 'string' && t.summary === t.gist; }
+  function setGist(t, g, by) { t.summary = t.gist = g || ''; t.gistBy = t.gist ? by || '' : ''; }
+  function loadCue(l) {   // 要旨と項目の手がかりだけを読む（言葉の近さの表は要らない）
+    if (readCue[l]) return Promise.resolve(readCue[l]);
+    return getJSON(READ_DIR + l + '.json').then(function (d) { return (readCue[l] = readCue[l] || window.KomakiPubcomRead.cues(d)); });
+  }
+  function opTexts(t) {   // 手順4でその意見に書いてある文（理由の例・理由・求めること）
+    return Object.keys(t.eg).map(function (k) { return t.reasons[k] ? t.eg[k] : ''; }).concat(t.reasonFree, t.reqFree).filter(function (x) { return x.trim(); }).join('\n');
+  }
+  function textGist(t) {   // いま書いてある文から作る。手がかりをまだ読んでいなければ null
+    var R = window.KomakiPubcomRead, text = opTexts(t), l = R.langOf(text, lang), cue = readCue[l];
+    if (!cue) return null;
+    var list = R.split(text, l);
+    return R.gist(cue, list.map(function (x, i) { return i; }), list);
+  }
+  function makeGist(t, done) {   // 手がかりを読んでから作る。読めなければ null
+    loadCue(window.KomakiPubcomRead.langOf(opTexts(t), lang)).then(function () { done(textGist(t) || ''); }, function () { done(null); });
   }
   function joinRead(list) {   // 続いている文は1行に、離れた文は行を分ける（意見文では1行が1つの箇条書きになる）
     var r = rd(), out = '', gap = /^(ja|zh)$/.test(r.l || 'ja') ? '' : ' ';
@@ -615,7 +643,7 @@
       if (!topicDef(k)) return;
       var mine = by[k], oid = Object.keys(r.auto).filter(function (x) { return kOf(x) === k; })[0] || st.order.filter(function (x) { return kOf(x) === k; })[0] || k;
       var a = r.auto[oid] = r.auto[oid] || {had: {reasonFree: [], reqFree: []}, text: {reasonFree: '', reqFree: ''}, sub: '', stance: '', reasons: [], reqs: [], hand: {}};
-      var t = op(oid), p = mine.length ? pickFor(k, mine) : {sub: '', stance: '', reasons: [], reqs: []};
+      var t = op(oid), p = mine.length ? pickFor(k, mine) : {sub: '', stance: '', reasons: [], reqs: [], gist: ''};
       ['reasonFree', 'reqFree'].forEach(function (f) {
         var list = mine.filter(function (i) { return r.w[i] === (f === 'reqFree'); }), want = list.map(function (i) { return r.s[i]; }), text = joinRead(list);
         if (t[f] === a.text[f]) t[f] = a.text[f] = text;   // 手で触っていない
@@ -625,6 +653,10 @@
         }
         a.had[f] = want;
       });
+      if (gistAuto(t) || (t.gist == null && !t.summary.trim())) {   // 要旨：理由や求めることを手で直してあれば、いま書いてある文から作る
+        var edited = t.reasonFree !== a.text.reasonFree || t.reqFree !== a.text.reqFree, g = edited ? textGist(t) : null;
+        if (g == null) setGist(t, mine.length ? p.gist : '', p.by); else if (t.gistBy !== 'ai') setGist(t, g);
+      }
       ['sub', 'stance'].forEach(function (f) {
         if (a.hand[f] || (t[f] && t[f] !== a[f])) return;
         t[f] = a[f] = p[f] || '';
@@ -686,7 +718,7 @@
     var l = rd().l || 'ja';
     if (readCue[l] === undefined) {   // 控えから開き直した直後：手がかりの辞書を読んでから。読めなければ項目は選ばずに文だけ動かす
       var target = st, go = function () { if (target === st) redrawRead(from); };
-      loadKit(l).then(go, function () { readCue[l] = null; go(); });
+      loadCue(l).then(go, function () { readCue[l] = null; go(); });
       return;
     }
     var pos = freeBox ? freeBox.getBoundingClientRect().top : 0;
@@ -834,9 +866,9 @@
     return box;
   }
 
-  /* ----- AI で読み取る（選んだ人だけ。返してもらうのは文の番号と選択肢の記号だけで、文は書かせない） ----- */
+  /* ----- AI で読み取る（選んだ人だけ。返してもらうのは文の番号と選択肢の記号と、意見ごとの短い要旨だけ） ----- */
   // 3通り：①ブラウザに入っている AI（LanguageModel。文は端末の外に出ない）②依頼文を自分の AI に貼り、返事を貼り戻す ③自分の API キー
-  var NANO_OPT = {expectedInputs: [{type: 'text', languages: lang === 'ja' ? ['ja'] : ['ja', lang]}], expectedOutputs: [{type: 'text', languages: ['ja']}]};
+  var NANO_OPT = {expectedInputs: [{type: 'text', languages: lang === 'ja' ? ['ja'] : ['ja', lang]}], expectedOutputs: [{type: 'text', languages: lang === 'ja' ? ['ja'] : ['ja', lang]}]};
   var nano = null, readAsk = {}, readAiOpen = false, readAiMsg = '';
   function sortTopics() { return topicDefs().filter(function (d) { return d.k !== '_other'; }); }
   function sortSchema() {
@@ -845,9 +877,9 @@
     var subs = ['none'];
     sortTopics().forEach(function (d) { d.sub.forEach(function (s) { if (subs.indexOf(s.k) < 0) subs.push(s.k); }); });
     return {type: 'object', additionalProperties: false, required: ['ops', 'rest'], properties: {
-      ops: {type: 'array', items: {type: 'object', additionalProperties: false, required: ['k', 'sub', 'stance', 's', 'w', 'reasons', 'reqs'], properties: {
+      ops: {type: 'array', items: {type: 'object', additionalProperties: false, required: ['k', 'sub', 'stance', 's', 'w', 'reasons', 'reqs', 'gist'], properties: {
         k: {type: 'string', enum: sortTopics().map(function (d) { return d.k; })}, sub: {type: 'string', enum: subs},
-        stance: {type: 'string', enum: ['none'].concat(keys('stance'))}, s: nums, w: nums, reasons: many(keys('reason')), reqs: many(keys('req'))}}},
+        stance: {type: 'string', enum: ['none'].concat(keys('stance'))}, s: nums, w: nums, reasons: many(keys('reason')), reqs: many(keys('req')), gist: {type: 'string'}}}},
       rest: nums}};
   }
   function sortSource(sents, brief) {   // brief＝小さい AI 向けに、箇所の説明を短くする
@@ -868,7 +900,7 @@
     try { j = JSON.parse(t); } catch (e) { j = JSON.parse(t.replace(/[“”„]/g, '"').replace(/\u00a0/g, ' ').replace(/,\s*([\]}])/g, '$1')); }
     if (!j || !Array.isArray(j.ops)) throw new Error('json');
     var back = function (l) { return (Array.isArray(l) ? l : []).map(function (x) { return Number(x) - 1; }); };
-    return {ops: j.ops.filter(function (o) { return o && typeof o === 'object'; }).map(function (o) { return Object.assign({}, o, {s: back(o.s), w: back(o.w)}); }), rest: []};
+    return {ops: j.ops.filter(function (o) { return o && typeof o === 'object'; }).map(function (o) { return Object.assign({}, o, {s: back(o.s), w: back(o.w)}); }), rest: [], ai: true};
   }
   function takeAi(target, sents, raw) {   // 決まらなかった文の候補は、端末の中の読み取りから出す
     return readHere(target, sents).then(function (h) { raw.cand = h.cand; return raw; }, function () { return raw; }).then(function () {
@@ -1075,6 +1107,43 @@
     draw();
     return wrap;
   }
+  function gistField(oid, t) {   // 要旨の欄：自動で入れたものには印を付け、手で直せる。空か AI のものなら、下に書いた文から作れる
+    var target = st, box = field(u('summary_q'), t.summary, function (v) { t.summary = v; mark(); note.textContent = ''; update(); }, {multi: true, rows: 2, ph: u('summary_ph')});
+    var area = box.querySelector('textarea'), label = box.querySelector('label');
+    var bar = el('div', 'pcg-op-bar'), note = el('p', 'pcg-note');
+    note.setAttribute('aria-live', 'polite');
+    function mark() {
+      Array.prototype.forEach.call(label.querySelectorAll('.pcg-auto'), function (m) { m.remove(); });
+      if (t.summary && gistAuto(t)) label.appendChild(el('span', 'pcg-auto', u(t.gistBy === 'ai' ? 'gist_ai' : 'free_mark')));
+      bar.hidden = !!t.summary.trim() && !(gistAuto(t) && t.gistBy === 'ai');
+      fit();
+    }
+    function fit() {   // 文の長さに合わせて欄を伸ばす
+      if (!area.offsetParent) return;
+      area.style.height = '';
+      if (area.scrollHeight > area.clientHeight) area.style.height = area.scrollHeight + 2 + 'px';
+    }
+    function put(g) { setGist(t, g); area.value = t.summary; mark(); }
+    if (window.KomakiPubcomRead) {
+      bar.appendChild(button('pcg-reset', u('gist_make'), function () {
+        makeGist(t, function (g) {
+          if (target !== st || st.t[oid] !== t) return;
+          if (g) { put(g); area.focus(); } else note.textContent = u('gist_none');
+          update();
+        });
+      }));
+      box.appendChild(bar);
+    }
+    box.appendChild(note);
+    mark();
+    requestAnimationFrame(fit);
+    return {box: box, sync: function () {   // 理由や求めることを手で直したら、自動の要旨も合わせる（AI が書いたものは変えない）
+      if (!window.KomakiPubcomRead || !gistAuto(t) || t.gistBy === 'ai') return;
+      var g = textGist(t);
+      if (g != null) put(g);
+      else makeGist(t, function (x) { if (x != null && gistAuto(t) && t.gistBy !== 'ai' && target === st && st.t[oid] === t) { put(x); update(); } });
+    }};
+  }
   function renderEach() {
     if (!eachBox) return;
     eachBox.innerHTML = '';
@@ -1109,7 +1178,8 @@
         return t.stance === x.k ? autoMark(c, oid, 'stance') : c;
       }));
       card.appendChild(stg);
-      card.appendChild(field(u('summary_q'), t.summary, function (v) { t.summary = v; update(); }, {ph: u('summary_ph')}));
+      var gw = gistField(oid, t);
+      card.appendChild(gw.box);
       var facts = d.n.filter(function (x) { return x.show || t.facts[x.k]; });
       if (facts.length) {
         card.appendChild(group(u('facts_q'), facts.map(function (x) {
@@ -1133,7 +1203,7 @@
         card.appendChild(exg);
       }
       function freeText(f, label, rows) {   // 書いた文がそのまま入る欄。長いときは全部見えるように高くする
-        var w = field(label, t[f], function (v) { t[f] = v; if (!isAuto(oid, f)) byHand(oid, f, '', w); update(); },
+        var w = field(label, t[f], function (v) { t[f] = v; if (!isAuto(oid, f)) byHand(oid, f, '', w); gw.sync(); update(); },
                       {multi: true, rows: Math.min(12, Math.max(rows, Math.ceil(t[f].length / 34) + 1))});
         autoMark(w.querySelector('label'), oid, f);
         return w;
@@ -1144,11 +1214,11 @@
         egs.innerHTML = '';
         C.reason.forEach(function (x) {
           if (!t.reasons[x.k]) return;
-          egs.appendChild(field(x.l + ' — ' + u('reason_eg'), t.eg[x.k], function (v) { t.eg[x.k] = v; update(); }));
+          egs.appendChild(field(x.l + ' — ' + u('reason_eg'), t.eg[x.k], function (v) { t.eg[x.k] = v; gw.sync(); update(); }));
         });
       }
       card.appendChild(group(u('reason_q'), C.reason.map(function (x) {
-        var c = choice('checkbox', 'pcg-rs-' + oid, x.l, t.reasons[x.k], function (on) { t.reasons[x.k] = on; byHand(oid, 'reasons', x.k, c); drawEgs(); update(); });
+        var c = choice('checkbox', 'pcg-rs-' + oid, x.l, t.reasons[x.k], function (on) { t.reasons[x.k] = on; byHand(oid, 'reasons', x.k, c); drawEgs(); if (t.eg[x.k]) gw.sync(); update(); });
         return autoMark(c, oid, 'reasons', x.k);
       })));
       card.appendChild(egs);

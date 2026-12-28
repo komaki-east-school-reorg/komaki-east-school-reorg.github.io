@@ -1,10 +1,12 @@
 /* ===== PUBCOM READ（パブコメジェネレータの「書いた文から箇所を選ぶ」。pubcom.html。2026-12-28 ユーザー指示） =====
    自由に書いた長い文を1文ずつに分け、計画案のどの箇所についての文か、どの選択肢にあたるかを選ぶ。
    ・ここは計算だけ。画面と通信は js/pubcom.js が持つ（書いた文は、このファイルのどこからも外に出さない）。
-   ・返すのは「文の番号」と「選択肢の記号」だけで、文は作らない・直さない（意見の中身を機械に考えさせないため）。
-       {ops: [{k, sub, stance, s: [理由の文の番号], w: [求める文の番号], reasons: [], reqs: [], weak: [自信の無い文の番号]}],
+   ・返すのは「文の番号」と「選択肢の記号」と、意見ごとの短い要旨（gist）だけ。理由や求めることに入る文は、作らない・直さない
+     （意見の中身を機械に考えさせないため）。要旨も、書いた文の中から要になる文を抜き出して短く整えるだけ（2026-12-29 ユーザー指示）。
+       {ops: [{k, sub, stance, s: [理由の文の番号], w: [求める文の番号], reasons: [], reqs: [], gist: 要旨, weak: [自信の無い文の番号]}],
         rest: [{n: 文の番号, c: [候補の箇所を3つまで]}]}
      AI に頼んだとき（自分の AI・ブラウザの AI・API）の返事も同じ形で、clean() が一覧に無い記号と番号を捨てる。
+     要旨だけは AI に文を書かせてよい（ユーザー決定 2026-12-29）が、長すぎるもの・書いた文に無い数字の入ったものは使わない。
    ・手がかりは2つ：①計画案の言葉（data/pubcom_gen/cases/<ID>.json の箇所の説明と、資料の本文の src の範囲）
      ②暮らしの言葉を計画の言葉に結ぶ辞書（data/pubcom_gen/read/<言語>.json。どの案件にも共通）。
      だから、箇所の中身がある案件なら、新しい案件でもそのまま動く。
@@ -359,7 +361,8 @@
       var mine = [];
       place.forEach(function (p, j) { if (p.indexOf(i) >= 0) mine.push(j); });
       if (!mine.length) return;
-      ops.push(Object.assign({k: k, sub: pickSub(M, i, mine, sents), weak: mine.filter(function (j) { return weak[j]; })}, choices(M.cue, mine, sents)));
+      ops.push(Object.assign({k: k, sub: pickSub(M, i, mine, sents), weak: mine.filter(function (j) { return weak[j]; })},
+        choices(M.cue, mine, sents, function (j) { return raw[j].v[i] * (weak[j] ? 0.5 : 1); })));
     });
     return {ops: ops, rest: rest, cand: sc.map(function (v) { return best3of(v); })};
   }
@@ -378,8 +381,8 @@
     var o = top(v);
     return o[0].v >= 3 && o[0].v >= 1.6 * o[1].v ? subs[o[0].i].k : '';
   }
-  // 1つの箇所に集まった文から、考え・理由・求めることを選ぶ
-  function choices(cue, mine, sents) {
+  // 1つの箇所に集まった文から、考え・理由・求めること・要旨を選ぶ。rel＝文の番号から、その箇所との関わりの強さを返す（無くてもよい）
+  function choices(cue, mine, sents, rel) {
     var T = mine.map(function (j) { return (cue.lang ? nfo(sents[j], cue.lang) : nf(sents[j])).trim(); }), S = cue.stance;
     var w = mine.filter(function (j, n) { return cue.wish.test(T[n]); });
     var any = function (re) { return T.some(function (t) { return re.test(t); }); };
@@ -391,11 +394,72 @@
     else if (oppose && !agree) stance = 'oppose';
     else if (!agree && !oppose && asks && !w.length) stance = 'ask';
     var pick = function (g) { return Object.keys(cue[g]).filter(function (k) { return any(cue[g][k]); }); };
-    return {stance: stance, s: mine.filter(function (j) { return w.indexOf(j) < 0; }), w: w, reasons: pick('reasons'), reqs: pick('reqs')};
+    return {stance: stance, s: mine.filter(function (j) { return w.indexOf(j) < 0; }), w: w, reasons: pick('reasons'), reqs: pick('reqs'), gist: gist(cue, mine, sents, rel)};
+  }
+
+  /* ---------- 要旨：書いた文の中から、求める文と困りごとの文を1つずつまで抜き出して、短く整える ---------- */
+  // 書いていないことは足さない。自己紹介やあいさつだけなら '' を返す（画面では、ひとことで書いてもらう）
+  var DENSE = /^(ja|zh|ko)$/;   // 1文字の情報が多い言語。ほかの言語は、長さの目安を2.4倍にする
+  function size(lang, n) { return DENSE.test(lang || 'ja') ? n : Math.round(n * 2.4); }
+  function gist(cue, mine, sents, rel) {
+    var l = cue.lang || 'ja', S = cue.stance, max = 1;
+    if (!cue.hard) return '';
+    var all = mine.map(function (j) {
+      var t = (cue.lang ? nfo(sents[j], cue.lang) : nf(sents[j])).trim(), v = rel ? rel(j) : 0;
+      if (v > max) max = v;
+      return {j: j, v: v, n: sents[j].length, ask: cue.wish.test(t) || (S.ask.test(t) && !S.not_ask.test(t)), hard: cue.hard.test(t), me: cue.me.test(t), lean: cue.lean.test(t), hello: t.length <= size(l, 32) && cue.hello.test(t)};
+    }).filter(function (x) { return !x.hello && (x.ask || x.hard || !x.me); });
+    all.forEach(function (x) {
+      x.p = x.v / max + (x.hard ? 0.7 : 0) - (x.lean ? 0.5 : 0) - (x.me ? 0.3 : 0) - (x.n < size(l, 12) ? 0.3 : 0) - (x.n > size(l, 70) ? 0.2 : 0);
+    });
+    var best = function (f) { return all.filter(f).reduce(function (a, x) { return !a || x.p > a.p ? x : a; }, null); };
+    var w = best(function (x) { return x.ask; }), h = best(function (x) { return !x.ask && x.hard; });
+    var one = w || h || best(function () { return true; });
+    if (!one) return '';
+    var g = tidy(sents[one.j], cue);
+    // 困りごとの文が無いときや、「続けてほしい」のように短くて何のことか分からないときは、求める文のすぐ前の文を付ける
+    var before = all.filter(function (x) { return x.j === one.j - 1; })[0];
+    if (before && ((w && !h) || ((one.n < size(l, 16) || one.lean) && !(h && h.p > before.p + 0.5)))) h = before;
+    if (h && h !== one) {   // 困りごとと求めることの両方があれば、書いた順に並べる。長くなるなら求めることだけ
+      var b = tidy(sents[h.j], cue), gap = /^(ja|zh)$/.test(l) ? '' : ' ';
+      if (g.length + b.length <= size(l, 90)) g = h.j < one.j ? b + gap + g : g + gap + b;
+    }
+    return g;
+  }
+  // 頭のつなぎ言葉を外し、日本語は回りくどいお願いの言い方を「〜てほしいです」にそろえる。ほかの言い回しは変えない
+  var LINK = /^(あとは?|それと|それから|また|そういえば|ちなみに|ほかには?|他には?|最後に|できれば|できたら|とにかく|正直|正直に言うと|やっぱり|やはり|ただ|でも|なので|だから|まあ|えっと|ええと|あの|で)[、,\s]+/;
+  var ENDS = new RegExp(LETTER + '$', 'u');   // 終わりの記号が無い文
+  function tidy(s, cue) {
+    var t = s.trim(), old;
+    if (cue.lang) {
+      var m = cue.turn ? cue.turn.exec(nfo(t, cue.lang)) : null;
+      // つなぎ言葉のすぐあとに区切りがあるときだけ外す（文字をそろえる前とあとで長さが変わる文は、そのままにする）
+      if (m && nfo(t, cue.lang).length === t.length && /^[,，、:：\u060c]\s*/.test(t.slice(m[0].length))) {
+        t = t.slice(m[0].length).replace(/^[,，、:：\u060c]\s*/, '');
+        t = t.charAt(0).toLocaleUpperCase(cue.lang) + t.slice(1);
+      }
+      return ENDS.test(t) && cue.lang !== 'th' ? t + ({zh: '。', ne: '।', my: '။', ur: '۔'}[cue.lang] || '.') : t.replace(/[,;\u060c\u061b\u104a]$/, '');
+    }
+    do { old = t; t = t.replace(LINK, '').replace(/^(でも|ただ)(?=[\u4e00-\u9fff])/, ''); } while (t !== old);
+    if (/[、,]$/.test(t)) {   // 「〜けど、」「〜ので、」で分けた文は、言い切りにする
+      t = t.replace(/[、,]+$/, '').replace(/(です|ます|ません)(が|けど|けれども?|し|ので)$/, '$1').replace(/(だけど|だけれども?|だが|だし|なので|なのに)$/, 'です').replace(/([いたる])(けど|けれども?|ので|のに|し)$/, '$1');
+    }
+    t = t.replace(/[。．！!…‥\s]+$/, '');
+    t = t.replace(/て(?:もら|いただ|頂)(?:えたら|えると|えれば|けたら|けると|ければ)(?:、|とても|すごく|本当に)*(?:助か|うれし|嬉し|ありがた|有難|有り難|安心|いい|良い|よい|幸い|と思)[^。]*$/, 'てほしいです')
+      .replace(/て(?:もらいたい|いただきたい|頂きたい|もらえないでしょうか|もらえませんか|いただけませんか|いただけないでしょうか|くれませんか|くれないでしょうか|欲しい|ほしい)(?:です|なあ|な|と思います|と思っています|と思う|と願います)?$/, 'てほしいです');
+    return t + (/[?？」』）)]$/.test(t) ? '' : '。');
   }
 
   /* ---------- 返事の形をそろえる（AI の返事も端末の読み取りも、ここを通す） ---------- */
-  // ctx＝{n: 文の数, topics: [{k, sub: [記号]}], stance: [], reasons: [], reqs: []}
+  // ctx＝{n: 文の数, topics: [{k, sub: [記号]}], stance: [], reasons: [], reqs: [], sents: [書いた文], lang: その言語}
+  function digits(t) { return (nf(t).replace(/(\d),(?=\d{3})/g, '$1').match(/\d+(?:\.\d+)?/g) || []); }
+  function cleanGist(g, mine, ctx) {   // AI が書いた要旨：長すぎるもの・もとの文に無い数字の入ったものは使わない（'' にして、端末の中で作る）
+    if (typeof g !== 'string' || !ctx.sents) return '';
+    g = g.replace(/^\s*(?:【要旨】|要旨\s*[：:])[：:\s]*/, '').replace(/\s*\n\s*/g, /^(ja|zh)$/.test(ctx.lang || 'ja') ? '' : ' ').replace(/\s+/g, ' ').trim();
+    if (g.length < 4 || g.length > size(ctx.lang, 130) || /[{}<>]|https?:/.test(g)) return '';
+    var had = digits(mine.map(function (j) { return ctx.sents[j]; }).join(' '));
+    return digits(g).every(function (x) { return had.indexOf(x) >= 0; }) ? g : '';
+  }
   function clean(raw, ctx) {
     var seen = {}, used = {}, ops = [];
     var nums = function (a) {
@@ -411,7 +475,7 @@
       seen[t.k] = true;
       s.concat(w).forEach(function (x) { used[x] = true; });
       ops.push({k: t.k, sub: (t.sub || []).indexOf(o.sub) >= 0 ? o.sub : '', stance: ctx.stance.indexOf(o.stance) >= 0 ? o.stance : '',
-                s: s, w: w, reasons: among(o.reasons, ctx.reasons), reqs: among(o.reqs, ctx.reqs), weak: nums(o.weak)});
+                s: s, w: w, reasons: among(o.reasons, ctx.reasons), reqs: among(o.reqs, ctx.reqs), gist: cleanGist(o.gist, s.concat(w), ctx), weak: nums(o.weak)});
     });
     // どこにも入らなかった文は、黙って捨てずに必ず rest に出す
     var cand = {}, rest = [];
@@ -424,5 +488,5 @@
     return {ops: ops, rest: rest, cand: Array.apply(null, Array(ctx.n)).map(function (x, i) { return cand[i] || among(all[i], keys).slice(0, 3); })};
   }
 
-  window.KomakiPubcomRead = {P: P, split: split, prepare: prepare, openTable: openTable, read: read, clean: clean, choices: choices, cues: cues, langOf: langOf, nfo: nfo};
+  window.KomakiPubcomRead = {P: P, split: split, prepare: prepare, openTable: openTable, read: read, clean: clean, choices: choices, gist: gist, cues: cues, langOf: langOf, nfo: nfo};
 })();
