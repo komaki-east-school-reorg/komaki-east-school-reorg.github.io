@@ -50,6 +50,8 @@ def main(argv):
         age = (now - parse(checked)).total_seconds() / 3600
         if age > STALE_HOURS:
             problems.append(f"- **{label}**（`{key}`）：{jst(parse(checked))}（日本時間）から確かめられていません（約{int(age)}時間）。毎日の巡回（Fetch Official News）が止まっている可能性があります")
+        elif not s.get("ok") and s.get("pause_until"):
+            print(f"{label}：{jst(parse(s['pause_until']))}（日本時間）まで予定された休止。故障として扱わない")
         elif not s.get("ok"):
             since = f"最後に取れたのは {jst(parse(last_ok))}（日本時間）" if last_ok else "取れた記録がありません"
             problems.append(f"- **{label}**（`{key}`）：{jst(parse(checked))} の巡回で取得できませんでした。{since}")

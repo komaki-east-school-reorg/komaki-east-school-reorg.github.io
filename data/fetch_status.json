@@ -1,5 +1,5 @@
 {
-  "description": "自動取得の確認記録（自動生成・手編集不可）。.github/scripts/record_fetch_status.py が毎日の巡回の最後に書く。checked_at = 最後に取りに行った日時、ok = そのとき取れたか、last_ok_at = 最後に取れた日時（いずれも UTC）。",
+  "description": "自動取得の確認記録（自動生成・手編集不可）。.github/scripts/record_fetch_status.py が毎日の巡回の最後に書く。checked_at = 最後に取りに行った日時、ok = そのとき取れたか、last_ok_at = 最後に取れた日時、pause_until = 予定された休止の終わり（いずれも UTC）。",
   "sources": {
     "city": {
       "label": "小牧市の公式ページ（市のお知らせ・地域協議会のイベント・東部まちづくり・都市計画）",
@@ -11,7 +11,8 @@
       "label": "対象8校のホームページ",
       "checked_at": "2026-12-29T04:25:11Z",
       "ok": false,
-      "last_ok_at": "2026-12-28T02:23:49Z"
+      "last_ok_at": "2026-12-28T02:23:49Z",
+      "pause_until": "2027-01-04T03:00:00Z"
     },
     "kasugai": {
       "label": "春日井市の公式ページ（小中学校の適正規模等について）",

@@ -91,6 +91,7 @@ data/headline_i18n.json     自動取得した見出しの9言語訳（translate
 data/contacts.json          サイトに載せている市・県・国の担当部署の連絡先と出所ページの対応表（手動管理）。check_contacts.pyが毎週これと公表ページを突き合わせる。
 data/term_rules.json        訳語のゆれを止める規則（手動管理）。新校名は Higashi / Nishi（zh・ko・ne は各言語の訳で一定）、英語は -ize。
 data/link_check.json        外部リンクの死活確認の記録（自動生成・手編集不可）。check_links.py が週1回書く。
+data/fetch_pauses.json      相手が告知した休止の期間（手で書く）。その間は取得できなくても故障として知らせない。
 data/fetch_status.json      自動取得の確認記録（自動生成・手編集不可）。各コーナーの下の「最後に確かめた日時」の元。
                             sourceは照合専用のURLで、サイトからはリンクしない。部署名を直したらshown_inの各ページとdata/i18n/*.jsonも直すこと。
 data/i18n/en.json           英語の翻訳テキストを格納する言語ファイル。

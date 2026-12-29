@@ -7065,6 +7065,8 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
     schools: {ja:'各校のホームページ', en:'school websites', pt:'sites das escolas', vi:'trang web của các trường', tl:'website ng mga paaralan', es:'sitios web de las escuelas', zh:'各校网站', id:'situs web sekolah', ko:'각 학교 홈페이지', ne:'विद्यालयका वेबसाइटहरू', tr:'okul web siteleri', my:'ကျောင်းဝဘ်ဆိုက်များ', ur:'اسکولوں کی ویب سائٹس', th:'เว็บไซต์โรงเรียน'},
     ok:      {ja:'{src}を最後に確かめた日時：{t}', en:'Last checked ({src}): {t}', pt:'Última verificação ({src}): {t}', vi:'Kiểm tra lần cuối ({src}): {t}', tl:'Huling sinuri ({src}): {t}', es:'Última verificación ({src}): {t}', zh:'最后确认时间（{src}）：{t}', id:'Terakhir diperiksa ({src}): {t}', ko:'마지막 확인({src}): {t}', ne:'अन्तिम जाँच ({src}): {t}', tr:'Son kontrol ({src}): {t}', my:'နောက်ဆုံး စစ်ဆေးချိန် ({src}): {t}', ur:'آخری جانچ ({src}): {t}', th:'ตรวจสอบล่าสุด ({src}): {t}'},
     fail:    {ja:'{t1}に{src}を確かめに行きましたが、取得できませんでした。この一覧は{t2}に確かめた時点の内容です。', en:'The check at {t1} failed ({src}). This list is as of {t2}.', pt:'A verificação de {t1} falhou ({src}). Esta lista corresponde a {t2}.', vi:'Lần kiểm tra lúc {t1} không thành công ({src}). Danh sách này là nội dung tại {t2}.', tl:'Hindi nagtagumpay ang pagsuri noong {t1} ({src}). Ang listahang ito ay mula sa {t2}.', es:'La verificación de {t1} falló ({src}). Esta lista corresponde a {t2}.', zh:'{t1}的确认未能获取内容（{src}）。此列表为{t2}确认时的内容。', id:'Pemeriksaan pada {t1} gagal ({src}). Daftar ini sesuai keadaan {t2}.', ko:'{t1} 확인에 실패했습니다({src}). 이 목록은 {t2} 기준입니다.', ne:'{t1} को जाँच असफल भयो ({src})। यो सूची {t2} को अवस्थाअनुसार हो।', tr:'{t1} tarihindeki kontrol başarısız oldu ({src}). Bu liste {t2} itibarıyladır.', my:'{t1} တွင် စစ်ဆေးမှု မအောင်မြင်ပါ ({src})။ ဤစာရင်းသည် {t2} အချိန်က အကြောင်းအရာ ဖြစ်သည်။', ur:'{t1} کی جانچ ناکام رہی ({src})۔ یہ فہرست {t2} کے مطابق ہے۔', th:'การตรวจสอบเมื่อ {t1} ล้มเหลว ({src}) รายการนี้เป็นข้อมูล ณ {t2}'},
+    // 相手が前もって知らせた休止（data/fetch_pauses.json）。故障ではないので赤字にしない
+    pause:   {ja:'{src}は、年末年始などの予定された休止のため見られません（{t1}ごろまでの予定）。この一覧は{t2}に確かめた時点の内容です。', en:'The {src} are temporarily offline for a planned pause (expected until around {t1}). This list is as of {t2}.', pt:'Pausa programada: {src} fora do ar (previsão até cerca de {t1}). Esta lista corresponde a {t2}.', vi:'Tạm ngừng theo kế hoạch: {src} (dự kiến đến khoảng {t1}). Danh sách này là nội dung tại {t2}.', tl:'Nakaplanong pansamantalang pagsasara: {src} (inaasahang hanggang bandang {t1}). Ang listahang ito ay mula sa {t2}.', es:'Pausa programada: {src} (prevista hasta alrededor de {t1}). Esta lista corresponde a {t2}.', zh:'{src}因计划内的暂停而无法访问（预计到{t1}左右）。此列表为{t2}确认时的内容。', id:'Jeda terencana: {src} (diperkirakan sampai sekitar {t1}). Daftar ini sesuai keadaan {t2}.', ko:'예정된 일시 중지로 볼 수 없습니다: {src} ({t1}경까지 예정). 이 목록은 {t2} 기준입니다.', ne:'योजनाबद्ध अस्थायी बन्द: {src} (लगभग {t1} सम्म हुने अनुमान)। यो सूची {t2} को अवस्थाअनुसार हो।', tr:'Planlı ara: {src} (yaklaşık {t1} tarihine kadar sürmesi bekleniyor). Bu liste {t2} itibarıyladır.', my:'ကြိုတင်စီစဉ်ထားသော ယာယီရပ်နားမှု- {src} ({t1} ခန့်အထိ ခန့်မှန်း)။ ဤစာရင်းသည် {t2} အချိန်က အကြောင်းအရာ ဖြစ်သည်။', ur:'طے شدہ عارضی بندش: {src} (اندازاً {t1} تک)۔ یہ فہرست {t2} کے مطابق ہے۔', th:'หยุดให้บริการชั่วคราวตามแผน: {src} (คาดว่าถึงประมาณ {t1}) รายการนี้เป็นข้อมูล ณ {t2}'},
     // 一度も取得できていない取得元（last_ok_at が無い）。以前は「最後に確かめた日時」と成功の文を出していた
     failnone:{ja:'{t}に{src}を確かめに行きましたが、取得できませんでした。', en:'The check at {t} failed ({src}).', pt:'A verificação de {t} falhou ({src}).', vi:'Lần kiểm tra lúc {t} không thành công ({src}).', tl:'Hindi nagtagumpay ang pagsuri noong {t} ({src}).', es:'La verificación de {t} falló ({src}).', zh:'{t}的确认未能获取内容（{src}）。', id:'Pemeriksaan pada {t} gagal ({src}).', ko:'{t} 확인에 실패했습니다({src}).', ne:'{t} को जाँच असफल भयो ({src})।', tr:'{t} tarihindeki kontrol başarısız oldu ({src}).', my:'{t} တွင် စစ်ဆေးမှု မအောင်မြင်ပါ ({src})။', ur:'{t} کی جانچ ناکام رہی ({src})۔', th:'การตรวจสอบเมื่อ {t} ล้มเหลว ({src})'},
     stale:   {ja:'{src}を{t}から確かめられていません。この一覧はその時点の内容です。', en:'Not checked since {t} ({src}). This list is as of then.', pt:'Sem verificação desde {t} ({src}). Esta lista corresponde àquele momento.', vi:'Chưa kiểm tra từ {t} ({src}). Danh sách này là nội dung tại thời điểm đó.', tl:'Hindi pa nasusuri mula {t} ({src}). Ang listahang ito ay mula sa panahong iyon.', es:'Sin verificar desde {t} ({src}). Esta lista corresponde a ese momento.', zh:'自{t}起未能确认（{src}）。此列表为当时的内容。', id:'Belum diperiksa sejak {t} ({src}). Daftar ini sesuai keadaan saat itu.', ko:'{t} 이후 확인하지 못했습니다({src}). 이 목록은 그 시점 기준입니다.', ne:'{t} देखि जाँच हुन सकेको छैन ({src})। यो सूची त्यस बेलाको अवस्थाअनुसार हो।', tr:'{t} tarihinden beri kontrol edilemedi ({src}). Bu liste o tarih itibarıyladır.', my:'{t} ကတည်းက မစစ်ဆေးနိုင်ပါ ({src})။ ဤစာရင်းသည် ထိုအချိန်က အကြောင်းအရာ ဖြစ်သည်။', ur:'{t} کے بعد سے جانچ نہیں ہوئی ({src})۔ یہ فہرست اسی وقت کے مطابق ہے۔', th:'ไม่ได้ตรวจสอบตั้งแต่ {t} ({src}) รายการนี้เป็นข้อมูล ณ เวลานั้น'}
@@ -7094,8 +7096,11 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
       boxes.forEach(function (box) {
         var s = sources[MAP[box.id]];
         if (!s || !s.checked_at) return;
-        var text, warn = false;
-        if (!s.ok && s.last_ok_at) {
+        var text, warn = false, pause = false;
+        if (!s.ok && s.last_ok_at && s.pause_until && Date.now() < new Date(s.pause_until).getTime()) {
+          text = ft('pause').replace('{t1}', when(s.pause_until)).replace('{t2}', when(s.last_ok_at));
+          pause = true;
+        } else if (!s.ok && s.last_ok_at) {
           text = ft('fail').replace('{t1}', when(s.checked_at)).replace('{t2}', when(s.last_ok_at));
           warn = true;
         } else if (!s.ok) {
@@ -7109,7 +7114,7 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
         }
         var p = document.createElement('p');
         p.className = 'fetch-checked' + (warn ? ' fetch-checked--warn' : '');
-        p.textContent = (warn ? '⚠️ ' : '') + text.replace('{src}', ft(MAP[box.id]));
+        p.textContent = (warn ? '⚠️ ' : pause ? '⏸ ' : '') + text.replace('{src}', ft(MAP[box.id]));
         box.parentNode.insertBefore(p, box.nextSibling);
       });
     })
