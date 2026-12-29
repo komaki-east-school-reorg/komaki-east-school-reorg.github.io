@@ -3278,5 +3278,9 @@
   "council_link_hyouka": "教育委員会の点検・評価",
   "council_link_sokuhou": "会議録の速報版",
   "council_link_bouchou": "傍聴について",
-  "council_link_seigan": "請願の流れ"
+  "council_link_seigan": "請願の流れ",
+  "gf_vt_h": "定例会ごとの議案と賛否",
+  "gf_vt_s": "議決した議案などの数です。市議会の議決結果のページから数えています。",
+  "gf_vt_1": "全員一致",
+  "gf_vt_2": "賛成多数"
 }

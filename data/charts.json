@@ -1,0 +1,204 @@
+{
+ "description": "全ページのグラフの台帳（2026-12-29）。意味は build_charts.py の冒頭。図を足したら必ずここに登録する。",
+ "whole_pages": [
+  "pubcom-trends.html"
+ ],
+ "figures": {
+  "g-area": {
+   "mode": "watch",
+   "scale": "share",
+   "src": [
+    {
+     "f": "newsletters/saihen-dayori-03-dayori3-higashi.txt",
+     "re": "約([\\d.]+)km2\\(うち、徒歩エリア([\\d.]+)km2、バスエリア([\\d.]+)km2\\)\\(仮\\)篠岡東"
+    },
+    {
+     "f": "newsletters/saihen-dayori-03-dayori3-higashi.txt",
+     "re": "篠岡東地区のバス停数.*?約([\\d.]+)km2\\(うち、徒歩エリア([\\d.]+)km2、バスエリア([\\d.]+)km2"
+    }
+   ],
+   "values": [
+    "6.9",
+    "3.5",
+    "3.4",
+    "20.3",
+    "5.2",
+    "15.1"
+   ],
+   "keys": [
+    "bus_map_caveat",
+    "bus_area_size_source"
+   ]
+  },
+  "g-riders": {
+   "mode": "watch",
+   "scale": "max",
+   "src": [
+    {
+     "f": "newsletters/saihen-dayori-03-dayori3-higashi.txt",
+     "re": "篠岡西地区のバス停数.*?利用者数の想定約(\\d+)[人名]"
+    },
+    {
+     "f": "newsletters/saihen-dayori-03-dayori3-higashi.txt",
+     "re": "篠岡東地区のバス停数.*?利用者数の想定約(\\d+)[人名]"
+    }
+   ],
+   "values": [
+    "100",
+    "160"
+   ],
+   "keys": [
+    "bus_area_west_users",
+    "bus_area_east_users",
+    "rev_f6_v"
+   ]
+  },
+  "g-working": {
+   "mode": "watch",
+   "scale": "pct",
+   "src": [
+    {
+     "f": "pubcom_cases/53096-r8kousou_07.txt",
+     "re": "生産年齢人口割合([\\d.]+)%.{0,30}未確定([\\d.]+)%([\\d.]+)%国勢調査"
+    },
+    {
+     "f": "pubcom_cases/53096-r8kousou_07.txt",
+     "re": "測定方法東部地域の生産年齢人口割合※15歳~64歳([\\d.]+)%([\\d.]+)%\\(R2\\)\\(R7\\)([\\d.]+)%"
+    }
+   ],
+   "values": [
+    "58.4",
+    "54.0",
+    "50.7",
+    "59.3",
+    "55.7",
+    "53.8"
+   ],
+   "keys": [
+    "comm_kz_c1_p"
+   ]
+  },
+  "g-briefings": {
+   "mode": "record",
+   "why": "令和8年6月に終わった説明会"
+  },
+  "g-goals": {
+   "mode": "edition",
+   "src": [
+    "pubcom_cases/53002-danzyokyoudousankakukihonkeikaku5_4gaiyou.txt"
+   ],
+   "seen": {
+    "pubcom_cases/53002-danzyokyoudousankakukihonkeikaku5_4gaiyou.txt": "ff2a6e2c52a6"
+   }
+  },
+  "g-reuse": {
+   "mode": "edition",
+   "src": [
+    "live/mext-haikou.txt"
+   ],
+   "seen": {
+    "live/mext-haikou.txt": "5c0ffd447680"
+   }
+  },
+  "g-closed": {
+   "mode": "edition",
+   "src": [
+    "live/mext-haikou.txt"
+   ],
+   "seen": {
+    "live/mext-haikou.txt": "5c0ffd447680"
+   }
+  },
+  "g-small": {
+   "mode": "edition",
+   "src": [
+    "live/mext-tekisei.txt"
+   ],
+   "seen": {
+    "live/mext-tekisei.txt": "d5ec10c9866a"
+   }
+  },
+  "g-ikkan": {
+   "mode": "edition",
+   "src": [
+    "live/mext-ikkan.txt"
+   ],
+   "seen": {
+    "live/mext-ikkan.txt": "0b6d41294ea8"
+   }
+  },
+  "g-shiroyama": {
+   "mode": "edition",
+   "src": [
+    "303-shinooka_gsaihen-48650.txt"
+   ],
+   "seen": {
+    "303-shinooka_gsaihen-48650.txt": "6df088229b21"
+   }
+  },
+  "g-followup": {
+   "mode": "live",
+   "by": "build_live.py（data/followups.json）"
+  },
+  "g-topics": {
+   "mode": "live",
+   "by": "build_live.py（質問の通告から数える）"
+  },
+  "g-votes": {
+   "mode": "live",
+   "by": "build_charts.py（議決結果のページから数える）"
+  },
+  "g-councils": {
+   "mode": "live",
+   "by": "今日の線と帯の右端は js/main.js の CHART TEXT"
+  },
+  "g-phases": {
+   "mode": "live",
+   "by": "今日の線は js/main.js の CHART TEXT"
+  },
+  "g-survey": {
+   "mode": "record",
+   "why": "令和7年7月に終わったアンケート"
+  },
+  "g-flow": {
+   "mode": "record",
+   "why": "決まった通学区域。変わるときは条例の改正"
+  },
+  "g-size": {
+   "mode": "record",
+   "why": "市の計画と国の標準"
+  },
+  "g-class": {
+   "mode": "record",
+   "why": "計算の例"
+  },
+  "g-jobs": {
+   "mode": "record",
+   "why": "平成21年と平成26年の調査"
+  },
+  "g-events": {
+   "mode": "record",
+   "why": "できごとの年表"
+  },
+  "g-bids": {
+   "mode": "record",
+   "why": "終わった入札"
+  },
+  "g-bills": {
+   "mode": "record",
+   "why": "令和8年9月の議会（終わった議会）"
+  },
+  "g-ways": {
+   "mode": "record",
+   "why": "終わった意見募集"
+  },
+  "g-schools": {
+   "mode": "record",
+   "why": "昔の記録"
+  },
+  "g-1877": {
+   "mode": "record",
+   "why": "昔の記録"
+  }
+ }
+}

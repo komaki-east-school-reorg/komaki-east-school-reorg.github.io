@@ -3,6 +3,13 @@
   "updates": [
     {
       "date": "2026-12-29",
+      "type": "feature",
+      "link": "council.html#g-votes",
+      "ja": "グラフを公式資料に合わせて毎日自動更新、議案の賛否のグラフを追加",
+      "en": "Charts now updated daily from official data; new chart of council votes"
+    },
+    {
+      "date": "2026-12-29",
       "type": "content",
       "link": "council.html#council-after",
       "ja": "議会審議に12月の結果と、質問の「その後」・部署への評価を追加",

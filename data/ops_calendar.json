@@ -9,6 +9,13 @@
       "how": "① GoatCounter の画面の数字（ユーザーから受け取る。週報のメールは 2026-12-29 に廃止）と Search Console から、週の閲覧数・参照元・入口ページ・表示回数が多いのにクリックの少ない検索語を書き出す（目標の数字は決めない） ② その検索語をもとに meta_title_* / meta_desc_*（13辞書）を書き直す（宣伝文にしない）→ build_page_dicts.py・build_manifest.py・build_search_index.py。紙の案内は作らない（2026-11-16 ユーザー決定）。"
     },
     {
+      "id": "site-version-2027-01-01",
+      "due": "2027-01-01",
+      "notice_days": 2,
+      "title": "サイトのバージョンを 2027年1月1日付で上げる（ユーザー決定、2026-12-29）",
+      "how": "番号はユーザーに確かめてから。① site_version（番号と「2027年1月1日から」）② site_hist_13 を足し、Ver.1.2 のあとの節目（「パブコメの傾向」のページの新設など）を書く。site.html の site_hist_12 の次に1行 ③ 更新履歴に1行（理由つき、30〜40字、link は site.html）④ CLAUDE.md の Version とメモリ。1月1日より前には公開しない。済んだらこの項目を消す。"
+    },
+    {
       "id": "reach-tools-review",
       "due": "2027-01-18",
       "notice_days": 7,

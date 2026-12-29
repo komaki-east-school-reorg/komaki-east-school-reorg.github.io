@@ -83,6 +83,14 @@
     <summary>サイトの更新履歴｜サイトの合言葉を「こどもまんなかで、まちつく。」に</summary>
   </entry>
   <entry>
+    <title>グラフを公式資料に合わせて毎日自動更新、議案の賛否のグラフを追加</title>
+    <link rel="alternate" type="text/html" href="https://komaki-east-school-reorg.github.io/council.html#g-votes"/>
+    <id>tag:komaki-east-school-reorg.github.io,2026:88f6feeac8f030a0</id>
+    <updated>2026-12-29T00:00:00+09:00</updated>
+    <category term="サイトの更新履歴"/>
+    <summary>サイトの更新履歴｜グラフを公式資料に合わせて毎日自動更新、議案の賛否のグラフを追加</summary>
+  </entry>
+  <entry>
     <title>これまでの意見募集で、案件ごとの経過と市の回答の内訳が見られるように</title>
     <link rel="alternate" type="text/html" href="https://komaki-east-school-reorg.github.io/pubcom.html#cases"/>
     <id>tag:komaki-east-school-reorg.github.io,2026:8a117440d67eca85</id>
@@ -323,13 +331,5 @@
     <updated>2026-12-16T00:00:00+09:00</updated>
     <category term="サイトの更新履歴"/>
     <summary>サイトの更新履歴｜学校の場所とスケジュールのページにも、共有用の専用画像</summary>
-  </entry>
-  <entry>
-    <title>パブコメジェネレータと東部たんけんクイズに、共有用の専用画像</title>
-    <link rel="alternate" type="text/html" href="https://komaki-east-school-reorg.github.io/pubcom.html#share"/>
-    <id>tag:komaki-east-school-reorg.github.io,2026:e35a8c18fc2dcfdb</id>
-    <updated>2026-12-15T00:00:00+09:00</updated>
-    <category term="サイトの更新履歴"/>
-    <summary>サイトの更新履歴｜パブコメジェネレータと東部たんけんクイズに、共有用の専用画像</summary>
   </entry>
 </feed>

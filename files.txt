@@ -253,3 +253,6 @@ data/official_pages/live/   取り込んだ公式資料の本文（自動。議�
 data/followups.json         議会で取り上げられた話題の「その後」の台帳（根拠の一節・確認日つき）
 .github/scripts/fetch_live.py  出典の取り込み
 .github/scripts/build_live.py  台帳を検査し council.html に書き込む
+data/charts.json            全ページのグラフの台帳（自動更新のしかた）
+.github/scripts/build_charts.py  グラフを公式の数字に合わせて直す
+.github/workflows/live-update.yml  上の2つを毎日 8:45 に動かす

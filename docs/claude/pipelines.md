@@ -212,5 +212,9 @@ The bottom of **`community.html`** lists the city's community-council event anno
 - **出典の登録 `data/watch_sources.json` → `fetch_live.py` → 本文 `data/official_pages/live/`**。公式の資料だけを登録する。取れなかった日は前の本文を残し、3回続くと `site_lint.py`（`live_sources`）が知らせる。質問の通告の議員名は保存の前に省く。
 - **議会の「その後」の台帳 `data/followups.json` → `build_live.py` → `council.html` の `<!-- LIVE:followup -->` の間**（手で直さない）。文は辞書の `council_fu_<id>_t`／`_p`。根拠の一節が保存した本文に無い、文の数字が根拠に無い、議員名らしい言葉や外部リンクがあると書き込まない。状態は `done`／`doing`／`part`／`open`／`wait`。話題が何回の定例会に出たかは、通告の本文から `re` で数える。
 - 新しい定例会の通告が取り込まれたら `sessions` に「ファイル名: 年-月」を足す（`site_lint.py` が知らせる）。「質問がきっかけで決まったとは限りません」の断りは外さない。
-- 毎日・毎週の実行はまだワークフローに入れていない（区切り6で入れる）。
+- 毎日 8:45 に `live-update.yml` が、取り込み→描き直し→生成物→保存まで行う（AI は使わない）。
+
+### グラフの自動更新（2026-12-29 ユーザー指示）
+
+すべての図を `data/charts.json` に登録する（**図を足したら必ず登録**。もれは `site_lint.py` が知らせる）。`build_charts.py` が種類ごとに扱う：`live`（データから毎日描き直す）／`watch`（公式資料の数字を読み直し、変わったら図・棒の長さ・`keys` の文を全言語で直す）／`edition`（新しい版で項目や年も変わるので、資料が変わったら Issue 📈）／`record`（終わった調査・昔の記録・計算の例。`why` に理由）。数字が読めない、前の半分より小さい・2倍より大きいときは直さず Issue 📈 で知らせる。`pubcom-trends.html` は `build_pubcom_trends.py` が毎日作るので登録しない。
 

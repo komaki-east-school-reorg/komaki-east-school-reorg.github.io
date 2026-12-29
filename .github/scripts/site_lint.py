@@ -1002,12 +1002,14 @@ def live_sources():
     for p in glob.glob("data/official_pages/live/gikai-shitsumon--*.txt"):
         if p.split("--")[1][:-4] not in known:
             out.append(f"{p}: data/followups.json の sessions に年月を足す")
-    r = subprocess.run([sys.executable, ".github/scripts/build_live.py", "--check"], capture_output=True, text=True)
-    return out + ([x for x in r.stdout.split("\n") if x.startswith("NG")] if r.returncode else [])
+    for s in ("build_live.py", "build_charts.py"):
+        r = subprocess.run([sys.executable, ".github/scripts/" + s, "--check"], capture_output=True, text=True)
+        out += [x for x in r.stdout.split("\n") if x.startswith("NG")] if r.returncode else []
+    return out
 
 
 CHECKS = [
-    ("公式資料からの自動更新（議会の「その後」と出典の取り込み）", live_sources),
+    ("公式資料からの自動更新（議会の「その後」・グラフ・出典の取り込み）", live_sources),
     ("東部たんけんクイズのデータ", quiz_data),
     ("東部たんけんクイズが3ページで表示されるか", quiz_runs),
     ("地図の喫茶店・飲食店とクイズのつながり", shop_spots),
