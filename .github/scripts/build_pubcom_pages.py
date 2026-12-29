@@ -447,7 +447,10 @@ def frame_parts():
         # これまでの意見募集の枠（2026-12-29）。静的な一覧は毎日変わるので写さず、JS なしのときは pubcom.html へ案内する
         "cases": re.sub(r"[ \t]*<!-- PCH-STATIC.*?-->\n(?:.*?<!-- PCH-STATIC:END -->\n)?",
                         '          <noscript><p><a href="pubcom.html#cases" data-i18n="pch_noscript">これまでの意見募集の一覧を見る →</a></p></noscript>\n',
-                        chunk(text, '  <section class="section section-alt" id="cases">', '  <section class="section" id="about-tool">'), count=1, flags=re.S)
+                        # 傾向の数字（PCT:mini）は毎日変わるので写さず、傾向のページへのリンクだけを残す（2026-12-29）
+                        re.sub(r"[ \t]*<!-- PCT:mini:BEGIN.*?<!-- PCT:mini:END -->\n", "",
+                               chunk(text, '  <section class="section section-alt" id="cases">', '  <section class="section" id="about-tool">'), flags=re.S),
+                        count=1, flags=re.S)
         .replace('class="section section-alt" id="cases"', 'class="section" id="cases"', 1),
         "contact": chunk(text, '  <section class="section section-alt" id="contact">', '  <section class="section related">'),
         "share": chunk(text, '  <!-- ===== このページを共有する', "</main>"),

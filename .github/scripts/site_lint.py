@@ -841,7 +841,11 @@ def tool_static():
     import subprocess
     r = subprocess.run([sys.executable, ".github/scripts/build_tool_static.py", "--check"],
                        capture_output=True, text=True)
-    return [] if r.returncode == 0 else [(r.stdout.strip() or r.stderr.strip()) + "（build_tool_static.py を実行してコミット）"]
+    out = [] if r.returncode == 0 else [(r.stdout.strip() or r.stderr.strip()) + "（build_tool_static.py を実行してコミット）"]
+    # パブコメの傾向のグラフ（pubcom-trends.html。2026-12-29）も、同じ工程が毎朝作り直す
+    r = subprocess.run([sys.executable, ".github/scripts/build_pubcom_trends.py", "--check"],
+                       capture_output=True, text=True)
+    return out + ([] if r.returncode == 0 else [(r.stdout.strip() or r.stderr.strip()) + "（build_pubcom_trends.py を実行してコミット）"])
 
 
 def pubcom_gen_topics():

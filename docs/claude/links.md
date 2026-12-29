@@ -17,6 +17,8 @@
 | `.../kyoiku/bunkazai/52305.html` | こまき歴史発見館 (the city's history museum on Lapio 4F, Cultural Properties Division) — `history.html` (#legacy; moved from community.html on 2026-12-29) and `analysis.html` (#rev-legacy) only, linked from the museum's name in the 大山廃寺 / 古窯 cards and proposal 8 (added 2026-10-31 on the user's instruction; `CITY_PAGE_ONLY`) |
 | `.../shisei/jyohokokai/kaigikoukai/4/53024.html` | 令和8年度第3回 東部まちづくり審議会の会議資料のページ — `community.html` `#tobu-kousou` の出典行 **only** (added 2026-11-15 on the user's instruction; `CITY_PAGE_ONLY`). The PDFs attached to it stay forbidden |
 | `.../soshiki/kyoiku/kyouikusoumu/303/shinooka_gsaihen/51199.html` | 「篠岡地区学校再編計画【こども版】」のページ — `about.html#kids-plan` **only** (added 2026-12-27 with the user's permission; `CITY_PAGE_ONLY`). The two PDFs on it (小学生向け / 中学生向け) are not linked directly |
+| `.../soshiki/shicokoshitsu/kouhou/media/9/2/2881.html` | 市の歩み（2010年代）— `pubcom-trends.html` の「中央図書館のその後」の出典 **only** (added 2026-12-29 with the user's approval of the plan; `CITY_PAGE_ONLY`) |
+| `.../soshiki/soumu/soumu/1/1_1/5369.html` | 住民投票条例の制定請求の経過 — 同上 |
 
 **地域のレガシーのカードの出典（2026-11-22 ユーザー指示、history.html だけ（2026-12-29 に community.html から節ごと移した））：市の4ページ shiteibunkazai/1/9109.html・shiteibunkazai/4/9128.html・sisetuunnei/2_1/3492.html・dragons/51869.html と、komakici.jp・dragons.jp・www.kashiwabara.co.jp・www.blue-style.com・komaki2.jp の各1〜2ページ（`LEGACY_SOURCES`）。PDF へは今までどおり直リンクしない。**
 

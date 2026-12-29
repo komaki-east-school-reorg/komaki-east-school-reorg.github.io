@@ -42,6 +42,7 @@ GitHub の Issue（通知メールが届きます）と、メールで届きま�
 - **パブコメジェネレータの箇所の中身**（`data/pubcom_gen/cases/<ID>.json`）：新しい意見募集が拾われたら、Actions の「Public Comment Summary」の `gen_case` が自動で作ります（書き方は `docs/claude/pubcom-gen-brief.md`）。手で直すときも同じ書き方で、`check_pubcom_gen.py` を通します。無くても共通の質問だけで動きます。
 
 - **これまでの意見募集の一覧**（`data/pubcom_past.json`）：令和7年度からの案件は自動で足されます。年度が終わって市の案件ページが消えても記録は残ります。市が年度ごとの実施状況のページを作ったら、`year_pages` に1行足すとリンクがそこへ向きます。
+- **パブコメの傾向**（`pubcom-trends.html`）：案件の数・人数・結果までの日数・新しい案件の回答の分かれ方は自動で変わります。人の手が要るのは、`data/pubcom_outcomes.json`（話題のまとめ・計画が直った所）と、年1回の `data/pubcom_buzz.json`（新聞・SNSの話題の数。⏰ の Issue で知らせます）です。
 
 ## 4. 直すときの手順
 
@@ -53,6 +54,7 @@ python3 .github/scripts/build_search_index.py    # 辞書や HTML の文を触�
 python3 .github/scripts/build_event_pages.py     # schedule.html の予定を触ったとき
 python3 .github/scripts/build_qa_pages.py        # Q&A（faq_q* / bus_faq_q* と答え）を触ったとき
 python3 .github/scripts/build_pubcom_pages.py    # パブコメの要約（data/pubcom_summary/）や pubcom.html の枠を触ったとき
+python3 .github/scripts/build_pubcom_trends.py   # パブコメの傾向のデータ（pubcom_outcomes / pubcom_buzz）や pct_* の文を触ったとき
 python3 .github/scripts/build_feed.py            # 更新履歴などを触ったとき
 python3 .github/scripts/build_calendar.py        # events.json を触ったとき
 python3 .github/scripts/build_crosslinks.py      # 検索の索引を作り直したあと（関連リンク）

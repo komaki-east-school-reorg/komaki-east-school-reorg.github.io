@@ -147,7 +147,10 @@ PERMITTED_LINKS = ("303/index.html", "sasaeai/3/3_2/index.html",
                    "soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/purattofo-mu/trial/reiwa6nendo/45800.html",
                    "soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/purattofo-mu/trial/reiwa6nendo/45889.html",
                    "soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/purattofo-mu/trial/reiwa6nendo/46053.html",
-                   "soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/purattofo-mu/trial/reiwa6nendo/48386.html")
+                   "soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/purattofo-mu/trial/reiwa6nendo/48386.html",
+                   # 中央図書館の「その後」の出典（2026-12-29 ユーザー承認の計画）。pubcom-trends.html だけ
+                   "soshiki/shicokoshitsu/kouhou/media/9/2/2881.html",
+                   "soshiki/soumu/soumu/1/1_1/5369.html")
 # 6・7つ目＝小牧市議会のトップと「市議会だより」のページ（2026-10-26 ユーザー指示）。
 # council.html の出典欄の下だけに置く。配下の会議録・個別記事・PDF は不可のまま。
 CITY_PAGE_ONLY = {"purattofo-mu/38222.html": ("community.html",),
@@ -170,6 +173,8 @@ CITY_PAGE_ONLY = {"purattofo-mu/38222.html": ("community.html",),
                   "soshiki/kyoiku/bunkazai/1_1/2/bunkazai/shiteibunkazai/4/9146.html": ("history.html",),
                   "soshiki/kyoiku/kyouikusoumu/303/52402.html": ("history.html",),
                   "soshiki/kyoiku/kyouikusoumu/303/shinooka_gsaihen/51199.html": ("about.html",),
+                  "soshiki/shicokoshitsu/kouhou/media/9/2/2881.html": ("pubcom-trends.html",),
+                  "soshiki/soumu/soumu/1/1_1/5369.html": ("pubcom-trends.html",),
                   "soshiki/toshiseisakubu/kouen/1/8/1/35746.html": ("history.html",),
                   "soshiki/toshiseisakubu/kouen/1/8/1/tikukouen/22276.html": ("history.html",),
                   "soshiki/toshiseisakubu/toshikeikaku/1/1_1/toshikeikan/5901.html": ("history.html",),
@@ -195,6 +200,8 @@ CITY_PAGE_ONLY = {"purattofo-mu/38222.html": ("community.html",),
 CITY_PATHS = {
     "/admin/soshiki/kyoiku/kyouikusoumu/303/index.html",
     "/admin/soshiki/kyoiku/kyouikusoumu/303/shinooka_gsaihen/51199.html",
+    "/admin/soshiki/shicokoshitsu/kouhou/media/9/2/2881.html",   # 市の歩み（2010年代）
+    "/admin/soshiki/soumu/soumu/1/1_1/5369.html",                # 住民投票条例の制定請求の経過
     "/admin/soshiki/kenkouikigai/sasaeai/3/3_2/index.html",
     "/admin/soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/index.html",
     "/admin/soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/purattofo-mu/38222.html",
@@ -1233,6 +1240,17 @@ def main():
             fail(f"これまでの意見募集: {line}")
     else:
         ok("これまでの意見募集の一覧は最新")
+
+    # --- 37. パブコメの傾向（pubcom-trends.html）のデータ（サイト全体を検査。2026-12-29 ユーザー指示） ---
+    # 結果のまとめと新聞・SNSの話題のデータに矛盾が無いか。話題のデータに見出し・URL・決めた媒体以外の名前が入っていないか。
+    # 文の中の {n} が全言語でそろっているか。グラフが最新かどうか（日付で変わる）は site_lint.py と毎朝の生成が見る。
+    r = subprocess.run([sys.executable, ".github/scripts/build_pubcom_trends.py", "--verify"],
+                       capture_output=True, text=True)
+    if r.returncode != 0:
+        for line in (r.stdout + r.stderr).strip().splitlines()[-20:]:
+            fail(f"パブコメの傾向: {line}")
+    else:
+        ok("パブコメの傾向のデータは合格")
 
     # --- 34. パブコメの「東部のいま」と「ほかの市の実例」の一覧（サイト全体を検査。2026-12-13 ユーザー指示） ---
     # どの案件でも使い回す確かめ済みの事実。原文の実在・数字・公式ページだけ・14言語・「小牧との違い」を決定的に確かめる。

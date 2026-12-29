@@ -511,7 +511,7 @@ def run_builds():
     from concurrent.futures import ThreadPoolExecutor
     py = lambda s: f".github/scripts/{s}.py"
     always = ["build_page_dicts", "build_search_index", "build_crosslinks", "build_llms"]
-    maybe = ["build_static_seo", "build_pubcom_history", "build_tool_static", "build_qa_pages", "build_pubcom_pages",
+    maybe = ["build_static_seo", "build_pubcom_history", "build_tool_static", "build_pubcom_trends", "build_qa_pages", "build_pubcom_pages",
              "build_event_pages", "build_community_history", "build_feed", "build_calendar",
              "build_nearby_komaki", "build_manifest", "build_shops"]
     maybe = [s for s in maybe if os.path.exists(py(s))]

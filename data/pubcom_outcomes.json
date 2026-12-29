@@ -1,0 +1,46 @@
+{
+ "description": "意見募集の結果のまとめ（手で入力。2026-12-29 ユーザー指示）。市の回答の資料が残っている案件だけを、市の回答を話題ごとに数えて分けた。answers＝市の回答の分かれ方（言い回しと中身から当サイトが分けた目安。fix 計画を直した／in すでに計画にある／later 今後の参考・検討／explain 考えや理由を説明／out 計画の対象の外）、same＝「ほかの番号の回答のとおり」と書かれた回答の数、topics＝意見の話題の束ね方、changes＝計画が直った所（同じ直しは1つに数える。kind は explain 説明を足した／action 取組を書き足した／word 言葉・指標を直した／core 時期・場所・数などの骨組みを変えた。文は辞書の key）。mentions＝ほかの番号を見るように書かれたものを除いた252の回答の文に、そのことがらの言葉が出てくる数。after＝中央図書館のその後。新しく終わった案件の結果は data/pubcom_result/*.json から build_pubcom_trends.py が自動で足す。",
+ "cases": {
+  "46884": {"answers": {"fix": 12, "in": 1, "later": 13, "explain": 16, "out": 1}, "same": 13},
+  "49830": {"answers": {"fix": 23, "in": 9, "later": 17, "explain": 91, "out": 0}, "same": 92},
+  "49969": {"answers": {"fix": 0, "in": 0, "later": 4, "explain": 3, "out": 0}, "same": 1},
+  "50072": {"answers": {"fix": 0, "in": 0, "later": 1, "explain": 0, "out": 0}, "same": 0},
+  "52267": {"answers": {"fix": 1, "in": 0, "later": 11, "explain": 2, "out": 0}, "same": 0},
+  "2024-10": {"answers": {"fix": 0, "in": 2, "later": 2, "explain": 8, "out": 0}, "same": 2},
+  "2024-03": {"answers": {"fix": 0, "in": 5, "later": 0, "explain": 7, "out": 0}, "same": 1},
+  "2024-01": {"answers": {"fix": 5, "in": 3, "later": 36, "explain": 16, "out": 0}, "same": 37},
+  "2023-01": {"answers": {"fix": 5, "in": 7, "later": 2, "explain": 91, "out": 0}, "same": 4}
+ },
+ "topics": {
+  "49830": {"size": 32, "timing": 25, "commute": 23, "explain": 19, "town": 15, "name": 10, "child": 10, "building": 6},
+  "2024-01": {"timing": 16, "commute": 13, "town": 8, "child": 8, "size": 7, "building": 6, "other": 2},
+  "46884": {"shop": 9, "space": 8, "busstop": 7, "road": 5, "bike": 4, "people": 4, "smoke": 3, "safe": 3}
+ },
+ "changes": [
+  {"case": "49830", "kind": "explain", "key": "pct_ch_sch1"},
+  {"case": "49830", "kind": "explain", "key": "pct_ch_sch2"},
+  {"case": "49830", "kind": "action", "key": "pct_ch_sch3"},
+  {"case": "49830", "kind": "action", "key": "pct_ch_sch4"},
+  {"case": "2024-01", "kind": "explain", "key": "pct_ch_new1"},
+  {"case": "46884", "kind": "explain", "key": "pct_ch_sta1"},
+  {"case": "46884", "kind": "explain", "key": "pct_ch_sta2"},
+  {"case": "46884", "kind": "action", "key": "pct_ch_sta3"},
+  {"case": "46884", "kind": "action", "key": "pct_ch_sta4"},
+  {"case": "46884", "kind": "action", "key": "pct_ch_sta5"},
+  {"case": "52267", "kind": "explain", "key": "pct_ch_kid1"},
+  {"case": "2023-01", "kind": "explain", "key": "pct_ch_mac1"},
+  {"case": "2023-01", "kind": "word", "key": "pct_ch_mac2"},
+  {"case": "2023-01", "kind": "word", "key": "pct_ch_mac3"},
+  {"case": "2023-01", "kind": "word", "key": "pct_ch_mac4"},
+  {"case": "2023-01", "kind": "word", "key": "pct_ch_mac5"}
+ ],
+ "mentions": {"of": 252, "plan": 27, "safe": 27, "pop": 24, "law": 17, "other": 17, "cost": 15, "staff": 9},
+ "after": [
+  {"date": "2015-08-17", "key": "pct_af_1"},
+  {"date": "2015-09-10", "key": "pct_af_2"},
+  {"date": "2015-10-04", "key": "pct_af_3"},
+  {"date": "2015-10-20", "key": "pct_af_4"},
+  {"date": "2015-11-27", "key": "pct_af_5"},
+  {"date": "2021-03-27", "key": "pct_af_6"}
+ ]
+}

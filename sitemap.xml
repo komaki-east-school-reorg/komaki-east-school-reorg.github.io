@@ -327,6 +327,24 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://komaki-east-school-reorg.github.io/pubcom.html?lang=th"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://komaki-east-school-reorg.github.io/pubcom.html"/>
   </url>
+  <url>
+    <loc>https://komaki-east-school-reorg.github.io/pubcom-trends.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://komaki-east-school-reorg.github.io/pubcom-trends.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://komaki-east-school-reorg.github.io/pubcom-trends.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://komaki-east-school-reorg.github.io/pubcom-trends.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://komaki-east-school-reorg.github.io/pubcom-trends.html?lang=vi"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://komaki-east-school-reorg.github.io/pubcom-trends.html?lang=tl"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://komaki-east-school-reorg.github.io/pubcom-trends.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://komaki-east-school-reorg.github.io/pubcom-trends.html?lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://komaki-east-school-reorg.github.io/pubcom-trends.html?lang=id"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://komaki-east-school-reorg.github.io/pubcom-trends.html?lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://komaki-east-school-reorg.github.io/pubcom-trends.html?lang=ne"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://komaki-east-school-reorg.github.io/pubcom-trends.html?lang=tr"/>
+    <xhtml:link rel="alternate" hreflang="my" href="https://komaki-east-school-reorg.github.io/pubcom-trends.html?lang=my"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://komaki-east-school-reorg.github.io/pubcom-trends.html?lang=ur"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://komaki-east-school-reorg.github.io/pubcom-trends.html?lang=th"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://komaki-east-school-reorg.github.io/pubcom-trends.html"/>
+  </url>
   <!-- EVENTS:BEGIN 予定ごとの固有ページ。build_event_pages.py が生成する。手編集しないこと -->
   <url>
     <loc>https://komaki-east-school-reorg.github.io/events/2025-05-10-1.html</loc>

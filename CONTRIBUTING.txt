@@ -59,6 +59,10 @@
       https://www.city.komaki.aichi.jp/admin/soshiki/kyoiku/kyouikusoumu/303/shinooka_gsaihen/51199.html
       ※2026-12-27 に追加（ユーザーの許可）。auto_gates.py の CITY_PAGE_ONLY が about.html に限っている。
         ページにある小学生向け・中学生向けの PDF へは直リンクしない。
+  (12) 中央図書館の「その後」の出典2ページ＝pubcom-trends.html でのみ使用
+      https://www.city.komaki.aichi.jp/admin/soshiki/shicokoshitsu/kouhou/media/9/2/2881.html（市の歩み）
+      https://www.city.komaki.aichi.jp/admin/soshiki/soumu/soumu/1/1_1/5369.html（住民投票条例の制定請求の経過）
+      ※2026-12-29 に追加（ユーザー承認の計画）。auto_gates.py の CITY_PAGE_ONLY が限っている。
 
 ■ 別枠：春日井市「小中学校の適正規模等について」の索引（1本だけ）
       https://www.city.kasugai.lg.jp/kosodate/kyouiku/school/1009208/index.html
@@ -94,6 +98,8 @@
   トップページの「報道でみる東部地域」コーナーは 2026-10-10 にユーザーの指示で廃止した。
   取得スクリプト（fetch_chunichi.py）と data/chunichi_news.json も削除済み。復活させないこと。
   報道はもともと一次情報ではなく、サイト本文の事実の根拠には使わない（ルール4）。
+  例外（2026-12-29 ユーザー指示）：pubcom-trends.html の「新聞・SNSでの話題」だけは、取り上げられた「数・日付・媒体の名前」を
+  載せてよい（data/pubcom_buzz.json）。見出し・記事の文・投稿・アカウント名・リンクは載せず、記事の中身を事実の根拠にしない。
 
 ■ 別枠：文部科学省の資料ページ（mext.go.jp）
   nationwide.html（全国の動き）でのみ使用する。全国の統計や国が示す基準は

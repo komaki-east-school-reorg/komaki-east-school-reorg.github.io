@@ -4,6 +4,13 @@
     {
       "date": "2026-12-29",
       "type": "feature",
+      "ja": "パブコメ144件の傾向をグラフ24点でまとめたページを追加",
+      "en": "New page with 24 charts on trends across 144 public comment periods",
+      "link": "pubcom-trends.html"
+    },
+    {
+      "date": "2026-12-29",
+      "type": "feature",
       "ja": "これまでのパブリックコメント144件の一覧をパブコメジェネレータに追加",
       "en": "List of 144 past public comment periods added to the comment generator",
       "link": "pubcom.html#cases"

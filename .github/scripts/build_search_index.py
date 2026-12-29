@@ -33,8 +33,10 @@ SKIP_PAGES = {"voices.html", "404.html"}
 PAGE_LABEL = {"index": "nav_home", "about": "nav_about", "schedule": "nav_schedule", "faq": "nav_faq",
               "council": "nav_council", "community": "nav_community", "map": "nav_map",
               "nationwide": "nav_nationwide", "bus": "nav_bus", "review": "nav_review",
-              "clubs": "nav_clubs", "analysis": "rev_tab2", "naze": "rev_tab3", "site": "footer_site", "quiz": "quiz_h", "shinooka": "sn_h", "history": "hy_h", "pubcom": "pcg_h"}
-SKIP_CLASSES = {"xlinks", "share", "related", "page-toc", "tts-row", "breadcrumb", "share-buttons", "mc-card", "faq-tools", "cal-month-list", "club-filter", "chk-tools", "plan-steps", "ask-tools", "ask-copy-hint", "leg-season-box", "east-quiz", "season-line", "hero-quiz-link", "leg-src", "lang-band", "badge-link", "lang-list", "tool-static", "pch-scroll"}  # mc-card＝窓口で見せる日本語（日本語表示では出さない）
+              "clubs": "nav_clubs", "analysis": "rev_tab2", "naze": "rev_tab3", "site": "footer_site", "quiz": "quiz_h", "shinooka": "sn_h", "history": "hy_h", "pubcom": "pcg_h", "pubcom-trends": "pct_h"}
+SKIP_CLASSES = {"xlinks", "share", "related", "page-toc", "tts-row", "breadcrumb", "share-buttons", "mc-card", "faq-tools", "cal-month-list", "club-filter", "chk-tools", "plan-steps", "ask-tools", "ask-copy-hint", "leg-season-box", "east-quiz", "season-line", "hero-quiz-link", "leg-src", "lang-band", "badge-link", "lang-list", "tool-static", "pch-scroll",
+                # グラフの部品（.gf-*、2026-12-29）は見出し・説明・項目の名前だけを入れる。棒の数字・案件名・日付はデータで変わる
+                "gf-t", "gf-v", "gf-n", "gf-heat", "gf-gantt", "gf-tiles", "gf-case", "gf-d", "gf-src"}  # mc-card＝窓口で見せる日本語（日本語表示では出さない）
 VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"}
 
 
@@ -69,6 +71,7 @@ class Walker(HTMLParser):
         self.stack = []          # (tag, info)
         self.in_main = False
         self.skip = 0            # 入れない要素の深さ
+        self.fig = 0             # グラフ（figure.gf）の中（生の文字＝数・年は拾わない）
         self.keyed = 0           # data-i18n の要素の中（中の生文字は訳で置き換わるので拾わない）
         self.records = []        # {'a': anchor, 'h': [frags], 't': [frags]}
         self.cur = []            # 開いている record の添字のスタック
@@ -83,10 +86,11 @@ class Walker(HTMLParser):
         a = dict(attrs)
         if tag == "main":
             self.in_main = True
-        info = {"rec": None, "skip": False, "keyed": False, "head": False, "sec": False, "faq": False}
+        info = {"rec": None, "skip": False, "keyed": False, "head": False, "sec": False, "faq": False, "fig": tag == "figure"}
+        self.fig += info["fig"]
         cls = set((a.get("class") or "").split())
         if self.in_main:
-            if self.skip or "hidden" in a or (cls & SKIP_CLASSES) or tag in ("nav", "script", "style", "template", "dialog", "select"):
+            if self.skip or "hidden" in a or "data-fill" in a or (cls & SKIP_CLASSES) or tag in ("nav", "script", "style", "template", "dialog", "select"):
                 info["skip"] = True
                 self.skip += 1
             else:
@@ -150,6 +154,7 @@ class Walker(HTMLParser):
         for i in range(len(self.stack) - 1, -1, -1):
             if self.stack[i][0] == tag:
                 for t, info in reversed(self.stack[i:]):
+                    self.fig -= info["fig"]
                     if info["skip"]:
                         self.skip -= 1
                     if info["keyed"]:
@@ -160,7 +165,7 @@ class Walker(HTMLParser):
                 return
 
     def handle_data(self, data):
-        if self.in_main and not self.skip and not self.keyed and self.cur:
+        if self.in_main and not self.skip and not self.keyed and not self.fig and self.cur:
             t = re.sub(r"\s+", " ", data).strip()
             if t and re.search(r"\w", t):
                 self.records[self.cur[-1]]["t"].append(("t", t))

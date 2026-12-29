@@ -6740,6 +6740,50 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
   });
 })();
 
+/* ===== CHART TEXT（グラフの文と案件名。pubcom-trends.html ほか .gf-* のあるページ。2026-12-29）=====
+   グラフの数と日本語の文は build_pubcom_trends.py などが HTML に書いてあり、JavaScript なしでも読める。ここでは言語に合わせて
+   ・data-fill="n=30|p=40"：辞書の文の中の {n} {p} に数を入れる（辞書を流し込むたびに。@2015-10-04 は日付として書く）
+   ・time.gf-d：日付を表示言語の書き方に
+   ・data-ct（日本語の案件名）：訳した案件名に。訳は「これまでの意見募集」の一覧と同じ data/pubcom_history_i18n/<言語>.json。
+     自動で載った案件（data-full＝市の題名）で短い訳が無いものは data/headline_i18n.json。無ければ日本語のまま */
+(function () {
+  var fills = document.querySelectorAll('[data-fill]'), days = document.querySelectorAll('time.gf-d'), names = document.querySelectorAll('[data-ct]');
+  if (!fills.length && !days.length && !names.length) return;
+  var lang = window.KomakiLang(), loc = {ja: 'ja-JP', en: 'en-US', pt: 'pt-BR', es: 'es-419', tl: 'fil', zh: 'zh-CN', th: 'th-TH-u-ca-gregory'}[lang] || lang;
+  function day(iso) {
+    var p = iso.split('-');
+    return new Date(+p[0], +p[1] - 1, +p[2]).toLocaleDateString(loc, {year: 'numeric', month: lang === 'ja' ? 'long' : 'short', day: 'numeric'});
+  }
+  function fill() {
+    fills.forEach(function (el) {
+      var map = {}, w = document.createTreeWalker(el, 4), n;
+      el.getAttribute('data-fill').split('|').forEach(function (x) { var i = x.indexOf('='), v = x.slice(i + 1); map[x.slice(0, i)] = v.charAt(0) === '@' ? day(v.slice(1)) : v; });
+      while ((n = w.nextNode())) {
+        if (n.nodeValue.indexOf('{') !== -1) n.nodeValue = n.nodeValue.replace(/\{(\w+)\}/g, function (m, k) { return k in map ? map[k] : m; });
+      }
+    });
+  }
+  fill();
+  document.addEventListener('komaki:i18n-applied', fill);
+  if (lang === 'ja') return;
+  days.forEach(function (t) { t.textContent = day(t.getAttribute('datetime')); });
+  if (!names.length) return;
+  function json(u) { return fetch(u).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); }
+  json('./data/pubcom_history_i18n/' + lang + '.json').then(function (t) { return [t, lang]; }, function () {
+    return json('./data/pubcom_history_i18n/en.json').then(function (t) { return [t, 'en']; });
+  }).then(function (r) {
+    return window.KomakiHeadline.load().then(function (hl) {
+      names.forEach(function (el) {
+        var ja = el.getAttribute('data-ct'), h = (hl || {})[el.getAttribute('data-full')], own = (r[0].titles || {})[ja], tr, tl = r[1];
+        if (h && h[lang] && !(own && tl === lang)) { tr = h[lang]; tl = lang; } else tr = own;
+        if (!tr) return;
+        el.textContent = tr; el.lang = tl; el.setAttribute('data-hl', ja);
+      });
+      if (window.KomakiOrigHl) window.KomakiOrigHl(document.querySelector('main'));
+    });
+  }).catch(function () {});
+})();
+
 /* ===== NEARBY KOMAKI（about.html#nearby「ほかの地区や、となりのまちでは？」の小牧市のほかの地区の一覧）=====
    2026-11-07 追加（ユーザー指示「随時更新されるように」）。data/nearby_komaki.json は
    .github/scripts/build_nearby_komaki.py が fetch_news.py のスナップショット（303-719-<地区>-*）から

@@ -54,6 +54,14 @@
       "how": "53096（東部振興構想）・53093（教育大綱）・53074（わたまち）・53002（ハーモニー5）。これまでの例では終了から36〜62日で公表される。data/pubcom.json の result が付いていない案件があれば、市の案件ページを開いて確かめる（題名や書き方が変わって build_pubcom.py が見落としていないか）。公表されていれば、全ページの知らせ（main.js の MY COMMENT）が出ることも見る。 東部振興構想（53096）は、結果か構想の決定が公表されたら community.html#tobu-kousou も見直す：意見募集の囲み comm_kz_pc_*（2026-12-29 に「終わりました」へ書き直し済み。消さない）・節の本文・時点（comm_kz_asof）・analysis の rev_e7_* / rev_p8_*・質問集 rev_o41〜43。桃花台の地区計画の変更は 2026年12月 公聴会 → 2027年6月 決定の予定（決まったら「案」を外す）。"
     },
     {
+      "id": "pubcom-buzz-yearly",
+      "due": "12-01",
+      "notice_days": 0,
+      "repeat": "yearly",
+      "title": "パブコメの傾向：新聞・SNSの話題の数を調べ直す",
+      "how": "はてなブックマークの公開の検索（b.hatena.ne.jp/search/text）で data/pubcom_buzz.json の words の言葉を5秒以上あけて調べ、題名を1件ずつ見て関係するものだけ、案件・日付・種類・ブックマークの数・媒体の名前を items に足す（見出し・URL・アカウント名は書かない。朝日・毎日・読売・産経・NHK・中日新聞のサイトは開かない）。新しく人数の多い案件が出たら words にも足す。checked の日付を直し、build_pubcom_trends.py を回す。"
+    },
+    {
       "id": "akiba-taisai",
       "due": "11-01",
       "notice_days": 21,

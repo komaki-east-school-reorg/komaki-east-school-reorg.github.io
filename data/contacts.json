@@ -60,7 +60,8 @@
         "schedule.html",
         "community.html",
         "naze.html",
-        "pubcom.html"
+        "pubcom.html",
+        "pubcom-trends.html"
       ]
     },
     {
@@ -617,6 +618,7 @@
       "shown_in": [
         "faq.html",
         "pubcom.html",
+        "pubcom-trends.html",
         "community.html"
       ]
     },
@@ -633,7 +635,8 @@
       },
       "shown_in": [
         "faq.html",
-        "pubcom.html"
+        "pubcom.html",
+        "pubcom-trends.html"
       ]
     },
     {
@@ -649,7 +652,8 @@
       },
       "shown_in": [
         "faq.html",
-        "pubcom.html"
+        "pubcom.html",
+        "pubcom-trends.html"
       ]
     },
     {
@@ -712,6 +716,7 @@
         "community.html",
         "nationwide.html",
         "pubcom.html",
+        "pubcom-trends.html",
         "history.html"
       ]
     },
@@ -788,7 +793,8 @@
         "shinooka.html",
         "naze.html",
         "history.html",
-        "pubcom.html"
+        "pubcom.html",
+        "pubcom-trends.html"
       ]
     },
     {
@@ -817,7 +823,8 @@
         "shinooka.html",
         "naze.html",
         "history.html",
-        "pubcom.html"
+        "pubcom.html",
+        "pubcom-trends.html"
       ]
     },
     {
@@ -846,7 +853,8 @@
         "shinooka.html",
         "naze.html",
         "history.html",
-        "pubcom.html"
+        "pubcom.html",
+        "pubcom-trends.html"
       ]
     },
     {
@@ -875,7 +883,8 @@
         "shinooka.html",
         "naze.html",
         "history.html",
-        "pubcom.html"
+        "pubcom.html",
+        "pubcom-trends.html"
       ]
     },
     {

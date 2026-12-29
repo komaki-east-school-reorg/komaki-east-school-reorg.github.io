@@ -15,6 +15,7 @@
 このサイトの、JavaScript で動く道具です。どれも無料で、登録はいりません。ジェネレータに入力した内容は、読者が AI を使うと選んだときを除いて端末の外に送らず、クイズの記録も端末の中だけに残ります。
 
 - [パブコメジェネレータ｜小牧市のパブリックコメント意見文づくり](https://komaki-east-school-reorg.github.io/pubcom.html): 小牧市のパブリックコメント（パブコメ・意見募集）に出す意見文を、質問に答えるだけで作れる無料のツール。書き方が分からなくても、該当箇所・要旨・修正案・理由の順に整います。入力は端末の外に出ません。
+- [パブコメの傾向｜小牧市のパブリックコメントをグラフで](https://komaki-east-school-reorg.github.io/pubcom-trends.html): 小牧市のパブリックコメント（意見募集）を、平成19年度からの全案件でグラフにしました。意見を出した人数、募集の時期と日数、市の回答の分かれ方、計画が直った所、結果が出るまでの日数、新聞・SNSでの話題まで。篠岡地区の学校再編計画や中央図書館の案件も。
   - 選択肢は書き方の例で、当サイトは意見の中身を決めません。できた文は、市の案件ページにある方法で本人が提出します。
   - 要約のページがある案件（募集期間。最新の募集状況は市の案件ページで確かめてください）：
     - [第5次小牧市男女共同参画基本計画ハーモニー5（案）に関するパブリックコメント](https://komaki-east-school-reorg.github.io/pubcom/53002.html)（2026年12月1日〜2027年1月5日）
@@ -212,6 +213,36 @@
   - [これまでの意見募集](https://komaki-east-school-reorg.github.io/pubcom.html#cases)
   - [これまでの意見募集](https://komaki-east-school-reorg.github.io/pubcom.html#pch)
   - [このジェネレータについて](https://komaki-east-school-reorg.github.io/pubcom.html#about-tool)
+- [パブコメの傾向｜小牧市のパブリックコメントをグラフで](https://komaki-east-school-reorg.github.io/pubcom-trends.html): 小牧市のパブリックコメント（意見募集）を、平成19年度からの全案件でグラフにしました。意見を出した人数、募集の時期と日数、市の回答の分かれ方、計画が直った所、結果が出るまでの日数、新聞・SNSでの話題まで。篠岡地区の学校再編計画や中央図書館の案件も。
+  - [ひと目でわかる数字](https://komaki-east-school-reorg.github.io/pubcom-trends.html#at-a-glance)
+  - [募集の傾向](https://komaki-east-school-reorg.github.io/pubcom-trends.html#calls)
+  - [年度ごとの案件と人数](https://komaki-east-school-reorg.github.io/pubcom-trends.html#g-fy)
+  - [募集が始まる月](https://komaki-east-school-reorg.github.io/pubcom-trends.html#g-month)
+  - [募集の日数](https://komaki-east-school-reorg.github.io/pubcom-trends.html#g-days)
+  - [同じ時期に重なる募集](https://komaki-east-school-reorg.github.io/pubcom-trends.html#g-over)
+  - [この1年の募集](https://komaki-east-school-reorg.github.io/pubcom-trends.html#g-year)
+  - [意見を出した人数の分布](https://komaki-east-school-reorg.github.io/pubcom-trends.html#g-dist)
+  - [1人あたりの意見の数](https://komaki-east-school-reorg.github.io/pubcom-trends.html#g-per)
+  - [多くの人が意見を出した案件](https://komaki-east-school-reorg.github.io/pubcom-trends.html#g-top)
+  - [分野ごとの案件と人数](https://komaki-east-school-reorg.github.io/pubcom-trends.html#g-field)
+  - [意見の出し方](https://komaki-east-school-reorg.github.io/pubcom-trends.html#g-how)
+  - [学校と東部にかかわる案件](https://komaki-east-school-reorg.github.io/pubcom-trends.html#g-east)
+  - [同じテーマの、回ごとの人数](https://komaki-east-school-reorg.github.io/pubcom-trends.html#g-theme)
+  - [どんな意見が多かったか](https://komaki-east-school-reorg.github.io/pubcom-trends.html#g-topic)
+  - [結果の傾向](https://komaki-east-school-reorg.github.io/pubcom-trends.html#results)
+  - [市の回答の分かれ方](https://komaki-east-school-reorg.github.io/pubcom-trends.html#g-ans)
+  - [計画の直し方の種類](https://komaki-east-school-reorg.github.io/pubcom-trends.html#g-kind)
+  - [市の回答によく出てくることがら](https://komaki-east-school-reorg.github.io/pubcom-trends.html#g-word)
+  - [計画が直った所](https://komaki-east-school-reorg.github.io/pubcom-trends.html#g-chg)
+  - [ほかの意見と同じ回答だった割合](https://komaki-east-school-reorg.github.io/pubcom-trends.html#g-same)
+  - [結果が公表されるまでの日数](https://komaki-east-school-reorg.github.io/pubcom-trends.html#g-wait)
+  - [そのあと、どうなったか：中央図書館](https://komaki-east-school-reorg.github.io/pubcom-trends.html#g-after)
+  - [新聞・SNSでの話題](https://komaki-east-school-reorg.github.io/pubcom-trends.html#buzz)
+  - [案件ごとの話題の大きさ](https://komaki-east-school-reorg.github.io/pubcom-trends.html#g-bz)
+  - [中央図書館の話題の移り変わり](https://komaki-east-school-reorg.github.io/pubcom-trends.html#g-bzl)
+  - [篠岡地区の学校再編の話題の移り変わり](https://komaki-east-school-reorg.github.io/pubcom-trends.html#g-bzs)
+  - [どんな所が取り上げたか](https://komaki-east-school-reorg.github.io/pubcom-trends.html#g-bzt)
+  - [数え方と出どころ](https://komaki-east-school-reorg.github.io/pubcom-trends.html#sources)
 
 ## Optional
 

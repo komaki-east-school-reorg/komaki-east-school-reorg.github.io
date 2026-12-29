@@ -51,6 +51,7 @@ PAGES = {
     "shinooka": "shinooka.html",
     "history": "history.html",
     "pubcom": "pubcom.html",
+    "pubcom-trends": "pubcom-trends.html",
 }
 
 # 紙に印刷して読むので、誤り訂正は高め（H）にしておく。折り目や汚れに強い。
