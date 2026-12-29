@@ -1,22 +1,22 @@
-# community.html の決まり（地域の取組・レガシー・クイズ・東部振興構想）
+# community.html の決まり（地域の取組・東部振興構想）と、地域のレガシー・クイズ（history.html）
 
 > `CLAUDE.md` から移した詳細（2026-11-28）。この作業をするときに読む。要点と禁止事項は `CLAUDE.md` にある。
 
 ## ページの並びと、置き場所の決め方（2026-12-28 ユーザー決定「目的ごとにまとめ直す」）
 
-ページは4つのまとまりの順に並べる。**節やコーナーを足すときは、どのまとまりに当たるかで置き場所を決める**（足した順に下へ積まない）。
+ページは3つのまとまりの順に並べる（4つ目だった「地域のレガシー」は 2026-12-29 にユーザー決定で `history.html`「東部の記録を読む」の先頭へまるごと移した）。**節やコーナーを足すときは、どのまとまりに当たるかで置き場所を決める**（足した順に下へ積まない）。
 
 | まとまり | 節（この順） |
 |---|---|
 | ① 地域協議会 | `#what` / `#schools` / `#changes` / `#qa` / 一般に言われていること |
 | ② 参加できる催し | `#council-events`（協議会のイベント）→ `#community-actions`（地域の取組、`#past-events`） |
 | ③ まちの計画と意見募集 | `#pubcom`（パブリックコメント）→ `#toshikeikaku`（都市計画の動き）→ `#tobu-machi`（東部まちづくりの動き、`#tobu-cases`、`#platform`）→ `#tobu-kousou` |
-| ④ 地域のレガシー | `#legacy`（季節めぐり・カード・クイズ） |
 
-- **理由**：直す前はスマートフォンで約58画面分あり、22画面分のレガシーが中ほどにあったため、「地域の取組」は35画面目、「都市計画の動き」は49画面目だった。日付のある動き（②③）を先に、いつ読んでもよいもの（④）を後ろに置く。トップの帯の3つのジャンル（学校再編／地域の催し／まちの計画・意見募集）の行き先ともそろう。
+- **理由**：直す前はスマートフォンで約58画面分あり、22画面分のレガシーが中ほどにあったため、「地域の取組」は35画面目、「都市計画の動き」は49画面目だった。日付のある動きを先に、いつ読んでもよいものを後ろに置く（12/28）。それでも文字の約4割がレガシーで、同じ話題のページが別にあったので、翌日にページごと移した（12/29）。トップの帯の3つのジャンル（学校再編／地域の催し／まちの計画・意見募集）の行き先ともそろう。
 - **パブリックコメントの一覧は `council.html` から移した**（募集しているのは議会ではなく市）。`council.html#council-voice` に案内の1行（`council_pc_moved`）があり、古い `council.html#pubcom` は MOVED ANCHORS の `RENAMED` が送る。
 - **「東部まちづくりの動き」は「地域の取組」の下半分から独立した節（`#tobu-machi`、h2）にした。** `index.html` では今までどおり「地域の取組」の下に出る。`#tobu-actions-container` の id は変えていない。
 - **「地域の取組」に自動で足すのは、協議会の催し（`council`）と桃花台を考える会の催し（`tokadai`）だけ**（COMMUNITY ACTIONS が種類を名指しで選ぶ）。市の日程（都市計画・意見募集・東部まちづくり）は入れない — 12/27 に東部まちづくりの日程を予定へ足したとき、市の委員公募などが「住民有志」として混ざったため、「外す種類」ではなく「出す種類」で選ぶ形に直した（2026-12-28）。
+- **移した先への案内**：ページ冒頭の説明文の最後の一文（`community_p`）と2つのボタン（`.page-hero-quiz`：`rel_quiz_legacy`・`idx_quiz_jump`）、目次の下のカードの最後の1枚。外さない。
 - 節の背景（`section-alt`）は1つおきに付ける。並べ替えたら付け直す。目次の下のカード（`.ill-steps`）もこの順。
 
 ## `data/community_actions.json` (地域の取組)
@@ -41,14 +41,16 @@ The **地域の取組 section on `community.html`**, directly below the 地域�
 - `source_url` may only point at an account listed in `PERMITTED_INSTAGRAM` in `auto_gates.py`. That map is **account → the pages it may appear on**: `arigato.ohshirosho`, `tokadaidancefestival`, `bamboo_installation_ookusa`, `shinookajidoukan`, `warabekan`, `2525marche.komaki` and `clown_canon` (the 参考 line of 「ありがとう篠岡小」 only) are confined to `community.html` and `index.html` (the two pages that render this corner), while an account whose value is `None` may appear anywhere — that is what the footer links use. Adding an account, or another page that renders the corner, requires updating this file, `CONTRIBUTING.txt` rule 1, `README.md` and that gate together.
 - Do not guess at Instagram handles — an account that turns out to be someone else's would be presented here as if it spoke for the school community.
 
-## `community.html#legacy`（地域のレガシー）
+## `history.html#legacy`（地域のレガシー。2026-12-29 に community.html から移した）
+
+**id（`legacy-*`・`east-quiz`・`east-quiz-h`・`season-line`）は移したときのまま変えない。** 古いリンク `community.html#legacy-…` は `js/main.js` の MOVED ANCHORS（`MOVES.community`）が `?lang=` を保って送る。カードを足したら、その id は history.html だけにあればよい（送り先の表には足さない）。カードへ直接飛んだとき頭がヘッダに隠れないよう `.leg-cards > .card[id]` に `scroll-margin-top` がある。
 
 2026-10-31 追加（ユーザー指示）。東部で学校とは別に受け継がれてきたものを、**事実だけ**で21枚のカードにして7つのまとまりで並べる：東部の歴史（大山廃寺跡と児神社・古窯と陶業の歴史・ピーチライナー〈2026-11-02 追加。出典は愛知県「旧桃花台線について」、市の年表・こまき検定・ピーチバスと旧車両基地用地のページ〉）／桃花台ニュータウン（桃花台中央公園・丘の上の給水塔・スカイステージ33・緑道と各地区の公園・音楽のまち。2026-11-02 ユーザー指示。出典は市の公園ページ・県の景観資源「桃花台ニュータウンのまちなみ」・『東部まちづくりニュース』・意見提出シートへの市の回答。**藤棚・桜はユーザーから伝えられた現地の様子で、公表資料では確かめていない。スカイステージ33（民間の集合住宅。見学できる施設ではないと書く）の竣工年・階数・高さ・戸数は、2026-11-22 にユーザーが示した改修会社の施工事例と建物情報サイトで一致を確かめたものだけを書く（竣工月は資料で6月と7月に分かれるので書かない。番地・「市内で最も高い」は書かない。リンクは張らない）** — 名前と存在だけを書き、**出典の行（`comm_leg_src`）の1文でだけ**そう断る（新篠岡音頭の由来も同じ1文。2026-11-05 にカードごとの断りを外してまとめた）。由来・本数・場所を推測で補わない）／祭りと芸能（棒の手・桃花台まつり・東部各地の祭り・新篠岡音頭〈挿絵は盆踊り〉・音楽のまち〈桃花台音楽まつり。出演者の個人名は書かない。2026-11-02 ユーザー指示で桃花台ニュータウンから移した〉）／特産物（桃・ぶどう・名古屋コーチン・小牧ワイナリー〈2026-11-02 追加。出典はワイナリー自身の公表＝社会福祉法人AJU自立の家が2015年4月に開設、と市の東部まちづくりのイベント情報・トライアル活動のページ。こどもむけでは「ワインは大人の飲み物」と添える〉）／自然（大山川のホタル・マメナシ）／公園とスポーツ（市民四季の森・市民球場〈総合運動場〉。2026-11-02 追加。出典は市の施設ページ・景観資源の指定ページ・市制70周年「小牧市のあゆみ」〈野球場の完成＝昭和63年〉。四季の森の開園年は公表ページで確かめられなかったので書いていない）／郷土カルタ（篠岡カルタ）。連絡先は community.html#contact に みどり公園課 花と緑推進係（四季の森）と総合運動場（市民球場）を足してある（`ct_w_midori` / `ct_w_stadium`）。キーは `comm_leg_*`、カードの id は `legacy-<キー>`。まとまりの見出しは `h3.leg-group-h`、カードの見出しは `h4`（`section-title` にしない — 目次と読み上げの単位を増やさないため）。
 
 - **出典は市の公表**（文化財課・『こまき検定 問題一覧と解説文』・歴史民俗資料展示施設（仮称）の展示設計説明書・「美しい愛知づくり景観資源」の指定ページ・『東部まちづくりニュース』と東部地域トライアル活動）と、**学校自身の公表**（篠岡小HPの「篠岡カルタ」、各校の学校日記）。本文の最後に文字で書き、リンクは張らない。
 - **新篠岡音頭**は公表資料に無く、動画投稿サイトに個人が上げたレコードの音源で「名前とレコードになったこと」だけを確かめた。出典としてその音源1本にリンクし（2026-11-22 ユーザー指示）、このカードには作詞・作曲者の個人名を書かない。由来と踊られている場は「確かめられていない」と書く。**歌詞は `shinooka.html#ondo` にだけ、解説に必要な数行を引用する**（下の shinooka.html の節）。カードからそこへ `comm_leg_ondo_more` でリンクする。
 - 当サイトの考え（提案）は書かず、`comm_leg_more` で `analysis.html#rev-legacy` へ送る（事実のページに提案を混ぜない）。
-- 中身を足したら `ql_community_p`（13辞書＋index.html）も直す。
+- 中身を足したら `ql_history_p`（全辞書＋index.html）も直す。
 
 ### 季節めぐりと東部たんけんクイズ（2026-11-22）
 
@@ -56,7 +58,7 @@ The **地域の取組 section on `community.html`**, directly below the 地域�
 
 ### クイズの専用ページと、答えで変わる出題（`quiz.html`・`js/quiz.js`、2026-11-22）
 
-ユーザー指示。トップと community.html の枠はそのままで、専用ページ `quiz.html`（テーマの制覇マップ・テーマ別の挑戦・記録を消すボタン）を足した。ヘッダのナビには足さず、導線はフッタと、トップ・community.html のクイズ枠の説明文の下のリンク（`ui.page`、集計 `quiz/page`）。3か所とも同じ `js/quiz.js` で、**先に5問を決めず1問ごとに次を選ぶ**。
+ユーザー指示。トップと history.html（当時は community.html）の枠はそのままで、専用ページ `quiz.html`（テーマの制覇マップ・テーマ別の挑戦・記録を消すボタン）を足した。ヘッダのナビには足さず、導線はフッタと、トップ・history.html のクイズ枠の説明文の下のリンク（`ui.page`、集計 `quiz/page`）。3か所とも同じ `js/quiz.js` で、**先に5問を決めず1問ごとに次を選ぶ**。
 
 - **つながりは `data/quiz_meta.json`（手で直す）**。`d`＝難しさ1〜5（`lv: easy` は1〜3、`hard` は3〜5）、`routes`＝同じ場所・話題の問いを**かんたん→むずかしいの順**に並べた道（`_` 始まりは名前を画面に出さない）、`hide`＝名前を出すと答えが分かる道。**問いを足すときは `data/quiz/` の15枚と、ここの `d`・`routes` にも足す**（`site_lint.py` の `quiz_data` が確かめる）。
 - 正解すると同じ道を一段上へ、まちがえると一段下へ。正解率がおよそ7割になる難しさを狙い、同じテーマを続けず、1回3テーマ以上、4問目に未開拓のテーマ、前の回でまちがえた問いを1問までリベンジ。難易度ボタンは候補の範囲をしぼる。
@@ -80,7 +82,7 @@ The **地域の取組 section on `community.html`**, directly below the 地域�
 
 ### 福厳寺・大久佐八幡宮・ちごりんの里山・ファーム誘致（2026-11-22 ユーザー指示）
 
-`community.html#legacy` に独立カード `legacy-fukugonji` / `legacy-okusa` / `legacy-chigorin` / `legacy-farm`（出典の行 `comm_leg_src2`）。福厳寺の火渡りは市のページで日付が分かれる（12月16日頃／第2日曜）ので「12月」とだけ書く。ちごりんの里山の出どころは小牧市市民活動センターで、代表者名と個人の電話番号は書かない。**ファーム誘致の事実は市の「中日ドラゴンズファーム本拠地移転に関する取組」と球団の公募の発表だけ**（リンクは張らない。報道は使わない。要望書を出した会派・議員の名前は書かない）。問題点は当サイトの考えなので `analysis.html#rev-l-f14`・`rev_l_v2`・`rev-l-p12`、問いは `rev_o44`〜`46` に置く。**優先交渉権者が決まったら（令和9年5月ごろ）これらと `council_r3_site_p` を直す。**
+`history.html#legacy` に独立カード `legacy-fukugonji` / `legacy-okusa` / `legacy-chigorin` / `legacy-farm`（出典の行 `comm_leg_src2`）。福厳寺の火渡りは市のページで日付が分かれる（12月16日頃／第2日曜）ので「12月」とだけ書く。ちごりんの里山の出どころは小牧市市民活動センターで、代表者名と個人の電話番号は書かない。**ファーム誘致の事実は市の「中日ドラゴンズファーム本拠地移転に関する取組」と球団の公募の発表だけ**（リンクは張らない。報道は使わない。要望書を出した会派・議員の名前は書かない）。問題点は当サイトの考えなので `analysis.html#rev-l-f14`・`rev_l_v2`・`rev-l-p12`、問いは `rev_o44`〜`46` に置く。**優先交渉権者が決まったら（令和9年5月ごろ）これらと `council_r3_site_p` を直す。**
 
 ## `community.html#tobu-kousou`（東部振興構想の見直しと桃花台の土地利用）
 
@@ -94,10 +96,10 @@ The **地域の取組 section on `community.html`**, directly below the 地域�
 
 ### かんたん＝地域のレガシーだけ・古い話の削除・記録の消去（2026-12-02 ユーザー指示）
 
-- **「かんたん」は「地域のレガシー」（community.html#legacy の `legacy-*` カード）で答えを確かめられる問いだけ。** ほかのページのカード（history.html・clubs.html）で確かめられる問いは `lv: "normal"`（「ふつう」でだけ出る、難しさ 2〜4）。組み立てる問題も同じ（QUIZ GEN の `make()`：使った事実の `more` が全部 `legacy-` → easy、全部カードあり → normal、それ以外 → hard）。`site_lint.py` の `quiz_data` が確かめる。
+- **「かんたん」は「地域のレガシー」（history.html#legacy の `legacy-*` カード）で答えを確かめられる問いだけ。** ほかのページのカード（history.html・clubs.html）で確かめられる問いは `lv: "normal"`（「ふつう」でだけ出る、難しさ 2〜4）。組み立てる問題も同じ（QUIZ GEN の `make()`：使った事実の `more` が全部 `legacy-` → easy、全部カードあり → normal、それ以外 → hard）。`site_lint.py` の `quiz_data` が確かめる。
 - **大山峰正福寺（q06〜q08）と馬の塔（r04〜r09）の問いは出題しない**（古すぎるため。history.html の記述は残す）。年表の事実「1152 大山峰正福寺が焼ける」も外した。そのため郡誌2（q）は7問・郡誌3（r、名前を「山の産物」に）は4問で、テーマの数をそろえる検査から外してある。戻さないこと。
-- **記録を消すボタンは専用ページのマップの下に加えて、トップと community.html の枠の難易度の行の右端にも小さく出す**（記録があるときだけ。`js/quiz.js` の `resetRecord()`、文言 `quiz_reset`）。
-- community.html の `#legacy` の末尾に「東部の記録を読む」（history.html）への控えめな1行リンク（`.leg-more-link`、キー `hy_rel`）。
+- **記録を消すボタンは専用ページのマップの下に加えて、トップと history.html の枠の難易度の行の右端にも小さく出す**（記録があるときだけ。`js/quiz.js` の `resetRecord()`、文言 `quiz_reset`）。
+- `#legacy` の末尾に、同じページの郡誌の節（`#gunshi`）への控えめな1行リンク（`.leg-more-link`、キー `hy_rel`）。
 
 ### 学校の歩み・大学の歩み（2026-12-19 ユーザー指示）
 
@@ -112,7 +114,7 @@ The **地域の取組 section on `community.html`**, directly below the 地域�
 
 お店と歴史にかたよっていたので、m 地域クラブと活動／n 会社とものづくり／o 催しと地域の取組／p・q・r 郡誌1〜3／s・t 飛行船1・2／u 医療と健康 の9テーマ各10問を足した（お店4つは合わせて40問。2026-12-19 のユーザー指示でソラミミPAN の3問と事実1件を外し、37問になった。戻さないこと。`quiz-candidates.yml` の指示にも書いてある）。
 
-- **飛び先 `more` は「id」なら community.html、「ページ#id」ならそのページ**（`history.html#hy-fair`、`clubs.html#wide` など。`site_lint.py` の `quiz_more_ok` が実在を確かめる）。`history.html` のカードの id を変えない。
+- **飛び先 `more` は「id」なら history.html（地域のレガシーのカード。2026-12-29 までは community.html）、「ページ#id」ならそのページ**（`history.html#hy-fair`、`clubs.html#wide` など。`site_lint.py` の `quiz_more_ok` が実在を確かめる）。`history.html` のカードの id を変えない。
 - 会社・医院は**その会社・医院自身の公表**（または市・商工会議所・医師会の公表）で確かめたものだけ。推薦に見える書き方をしない。診療時間や従業員数のように変わりやすいことは問わない。個人の名前・住まいは書かない（日本特殊陶業は社員寮の所在だけ）。
 - **中日新聞・中部経済新聞は手がかりだけ**（どちらも robots.txt で AI の読み取りを断っている。記事を読みに行かない）。確かめるのは会社や団体の公表で。
 - 情報誌「飛行船」（tokadai-center.jp、100〜139号と30周年記念誌）は読んで書き直す。人物紹介の記事の個人名は使わない。

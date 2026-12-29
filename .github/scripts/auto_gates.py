@@ -156,7 +156,7 @@ CITY_PAGE_ONLY = {"purattofo-mu/38222.html": ("community.html",),
                   "jp/shigikai/index.html": ("council.html",),
                   "jp/shigikai/houkoku/43556.html": ("council.html",),
                   # 8つ目＝こまき歴史発見館（文化財課、ラピオ4階。2026-10-31 ユーザー指示）。
-                  # 地域のレガシー（community.html）と既存校のレガシー（analysis.html）の本文でだけ使う
+                  # 地域のレガシー（history.html）と既存校のレガシー（analysis.html）の本文でだけ使う
                   "kyoiku/bunkazai/52305.html": ("history.html", "analysis.html"),
                   # 9つ目＝令和8年度第3回 東部まちづくり審議会の会議資料のページ（2026-11-15 ユーザー指示）。
                   # community.html#tobu-kousou（東部振興構想の見直しと桃花台の土地利用）の出典行だけに使う。
