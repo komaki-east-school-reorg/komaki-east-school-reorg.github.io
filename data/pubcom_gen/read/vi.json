@@ -129,8 +129,8 @@
   "hello": "^(xin chào|chào|cảm ơn|cám ơn|xin lỗi|kính gửi|kính thư|trân trọng|hết|rất mong được giúp đỡ)",
   "turn": "^(ngoài ra|thêm nữa|nhân tiện|cuối cùng|một điều nữa|còn về|với lại|bên cạnh đó)",
   "wish": "xin hãy|hãy |mong|muốn|đề nghị|yêu cầu|nên |cần (phải )?|làm ơn|giá mà|giá như|ước gì|có thể.{0,40}được không|thì tốt|xin ",
-  "hard": "lo |lo lắng|khó|không (có|thể|biết|hiểu|đủ|được|ai|dám|còn|đọc)|thiếu|nguy hiểm|sợ|mệt|xa |xa\\.|đắt|ít |vất vả|một mình|chưa|chẳng|buồn|bất tiện|đóng cửa|cũ |tối |phải nghỉ|từ chối|quá |vấn đề|chỉ có",
-  "me": "^(tôi|chúng tôi|gia đình tôi|nhà tôi|em|mình)( (đang|đã|cũng|hiện|vẫn))* (sống|ở |là |làm (việc|nghề|ở|cho)|đến từ|sinh ra|lớn lên|chuyển (đến|về|tới)|đến nhật|học|dạy|có (một|hai|ba|bốn|[0-9]+) (con|đứa|cháu)|thích|tham gia|mở|đọc|đi dự)|^(chồng|vợ|con trai|con gái|mẹ|bố|cha|cháu|con)( tôi| em)? (là |làm (việc|ở)|sống|học lớp|học ở|năm nay)",
+  "hard": "lo |lo lắng|khó|không (có|thể|biết|hiểu|đủ|được|ai|dám|còn|đọc)|thiếu|nguy hiểm|sợ|mệt|xa |xa\\.|đắt|ít |vất vả|một mình|chưa|chẳng|buồn|bất tiện|đóng cửa|cũ |tối |phải nghỉ|từ chối|quá |vấn đề|chỉ có|không (thích|bao giờ)|ghét|trễ|muộn|chật|hẹp|(^| )ồn|duy nhất",
+  "me": "^(?!.*(nhưng)).*?(?:^(tôi|chúng tôi|gia đình tôi|nhà tôi|em|mình)( (đang|đã|cũng|hiện|vẫn))* (sống|ở |là |làm (việc|nghề|ở|cho)|đến từ|sinh ra|lớn lên|chuyển (đến|về|tới)|đến nhật|học|dạy|có (một|hai|ba|bốn|[0-9]+) (con|đứa|cháu)|thích|tham gia|mở|đọc|đi dự)|^(chồng|vợ|con trai|con gái|mẹ|bố|cha|cháu|con)( tôi| em)? (là |làm (việc|ở)|sống|học lớp|học ở|năm nay))",
   "lean": "^(đó|điều đó|điều này|việc đó|việc này|nó|họ|vì vậy|vì thế|nên|thế) ",
   "stance": {
    "agree": "(tôi )?(đồng ý|tán thành|ủng hộ)|(kế hoạch|ý tưởng) (rất )?(tốt|hay)",

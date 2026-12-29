@@ -404,10 +404,11 @@
   function gist(cue, mine, sents, rel) {
     var l = cue.lang || 'ja', S = cue.stance, max = 1;
     if (!cue.hard) return '';
+    // 賛成・反対を述べた文は、自己紹介と同じ形（「反対です」など）でも自己紹介と見ない
     var all = mine.map(function (j) {
       var t = (cue.lang ? nfo(sents[j], cue.lang) : nf(sents[j])).trim(), v = rel ? rel(j) : 0;
       if (v > max) max = v;
-      return {j: j, v: v, n: sents[j].length, ask: cue.wish.test(t) || (S.ask.test(t) && !S.not_ask.test(t)), hard: cue.hard.test(t), me: cue.me.test(t), lean: cue.lean.test(t), hello: t.length <= size(l, 32) && cue.hello.test(t)};
+      return {j: j, v: v, n: sents[j].length, ask: cue.wish.test(t) || (S.ask.test(t) && !S.not_ask.test(t)), hard: cue.hard.test(t), me: cue.me.test(t) && !S.agree.test(t) && !S.oppose.test(t) && !S.not_agree.test(t), lean: cue.lean.test(t), hello: t.length <= size(l, 32) && cue.hello.test(t)};
     }).filter(function (x) { return !x.hello && (x.ask || x.hard || !x.me); });
     all.forEach(function (x) {
       x.p = x.v / max + (x.hard ? 0.7 : 0) - (x.lean ? 0.5 : 0) - (x.me ? 0.3 : 0) - (x.n < size(l, 12) ? 0.3 : 0) - (x.n > size(l, 70) ? 0.2 : 0);
