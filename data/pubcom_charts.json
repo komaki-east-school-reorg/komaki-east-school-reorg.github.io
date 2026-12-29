@@ -1,0 +1,10 @@
+{
+  "description": "パブコメの要約ページ（pubcom/<ID>.html）に足すグラフ（手で書く。2026-12-29）。数字は、その案件の案の資料にあるものだけ。kind=pair は「いまの数字と目標」の2本の棒で、rows は [辞書のキー, いま, 目標]（％）。kind=include は、ほかのページの図（id）をそのまま載せる。HTML は build_pubcom_pages.py が作る。",
+  "53002": [
+    {"kind": "pair", "id": "g-goals", "h": "gf_go_h", "s": "gf_go_s", "cols": ["gf_go_a", "gf_go_b"],
+     "rows": [["gf_go_1", 36.5, 50.0], ["gf_go_2", 92.0, 100.0], ["gf_go_3", 80.4, 85.0], ["gf_go_4", 24.1, 25.0]]}
+  ],
+  "53096": [
+    {"kind": "include", "from": "community.html", "id": "g-working"}
+  ]
+}

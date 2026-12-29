@@ -86,6 +86,11 @@
       font-size: .72rem;
       top: .5rem;
     }
+    /* 図（.gf）の中は、図の部品の見た目のまま */
+    .comm-card .gf ul { margin: 0; }
+    .comm-card .gf ul li { padding: 0; border: 0; color: inherit; }
+    .comm-card .gf ul li::before { content: none; }
+    .comm-card .gf .gf-sub { margin: 0 0 .8rem; font-size: .8rem; }
 
     .change-table {
       width: 100%;
@@ -408,6 +413,19 @@
             </tbody>
           </table>
         </div>
+        <figure class="gf gf-in" id="g-councils">
+          <figcaption><h3 data-i18n="gf_es_h">5つの協議会が活動してきた期間</h3><p class="gf-sub" data-i18n="gf_es_s">帯は、設立の日から今日までです。</p></figcaption>
+          <div class="gf-gantt" style="--n:14" data-gantt="2014-01-01|2028-01-01">
+            <p class="gf-ticks" aria-hidden="true"><span></span><span class="gf-tk"><span>2014</span><span class="gf-tk-m">2015</span><span class="gf-tk-m">2016</span><span class="gf-tk-m">2017</span><span>2018</span><span class="gf-tk-m">2019</span><span class="gf-tk-m">2020</span><span class="gf-tk-m">2021</span><span>2022</span><span class="gf-tk-m">2023</span><span class="gf-tk-m">2024</span><span class="gf-tk-m">2025</span><span>2026</span><span class="gf-tk-m">2027</span></span></p>
+            <ul>
+              <li class="gf-upto"><span class="gf-l"><span data-i18n="comm_cl1_name">陶小学校区地域協議会</span><small data-i18n="comm_cl1_date">平成26年3月2日</small></span><span class="gf-g" aria-hidden="true"><i style="--a:1.2"></i></span></li>
+              <li class="gf-upto"><span class="gf-l"><span data-i18n="comm_cl2_name">篠岡学区地域協議会</span><small data-i18n="comm_cl2_date">平成27年4月5日</small></span><span class="gf-g" aria-hidden="true"><i style="--a:9"></i></span></li>
+              <li class="gf-upto"><span class="gf-l"><span data-i18n="comm_cl3_name">大城小学校区地域協議会</span><small data-i18n="comm_cl3_date">平成29年6月25日</small></span><span class="gf-g" aria-hidden="true"><i style="--a:24.9"></i></span></li>
+              <li class="gf-upto"><span class="gf-l"><span data-i18n="comm_cl4_name">光ヶ丘小学校区地域協議会</span><small data-i18n="comm_cl4_date">平成30年11月10日</small></span><span class="gf-g" aria-hidden="true"><i style="--a:34.7"></i></span></li>
+              <li class="gf-upto"><span class="gf-l"><span data-i18n="comm_cl5_name">桃ヶ丘小学校区地域協議会</span><small data-i18n="comm_cl5_date">令和元年6月23日</small></span><span class="gf-g" aria-hidden="true"><i style="--a:39.1"></i></span></li>
+            </ul>
+          </div>
+        </figure>
         <p class="comm-note" data-i18n-html="comm_list_note">※ 各協議会は、毎年度の事業計画書と予算書を市公式サイトで公開しています（令和8年度分を掲載中）。出典：小牧市「地域協議会の設立・活動状況」（令和8年〈2026年〉6月4日更新）。代表者名は載せていません。<br>最新の情報と各協議会のくわしい内容は<a href="https://www.city.komaki.aichi.jp/admin/soshiki/kenkouikigai/sasaeai/3/3_2/index.html" target="_blank" rel="noopener">小牧市の地域協議会ページ</a>でご確認ください。</p>
       </div>
 
@@ -717,6 +735,23 @@
       <div class="kz-card" id="kz-vision">
         <h3 class="kz-h" data-i18n="comm_kz_c1_h">東部振興構想の中間見直しとは</h3>
         <p data-i18n="comm_kz_c1_p">東部振興構想は2022年3月につくられた10年間の方針で、今年度がちょうど中間の年にあたります。案は、これまでの取組を振り返り、取組の方針と参考にする指標の一部を見直すものです。成果の指標は東部地域の生産年齢人口（15〜64歳）の割合で、国勢調査の数では2020年の58.4%に対し、目標は2026年度54.0%、2031年度50.7%です。2025年の国勢調査の結果はまだ出ていないため、案は住民基本台帳で数えた割合（2020年59.3%、2025年55.7%、2026年度の目標53.8%）を参考として示しています。</p>
+        <figure class="gf gf-in" id="g-working">
+          <figcaption><h3 data-i18n="gf_wk_h">働く世代（15〜64歳）の割合の実績と目標</h3><p class="gf-sub" data-i18n="gf_wk_s">東部地域の人口のうちの割合（％）です。国勢調査と住民基本台帳は数え方がちがうので、分けて見ます。</p></figcaption>
+          <div class="gf-ps gf-ps--chg">
+            <div class="gf-p"><h4><span data-i18n="gf_wk_c">国勢調査</span></h4>
+            <ol class="gf-h">
+              <li><span class="gf-l">2020 <small data-i18n="gf_act">実績</small></span><span class="gf-t"><i style="--v:58.4" aria-hidden="true"></i><b>58.4</b></span></li>
+              <li class="gf-goal"><span class="gf-l">2026 <small data-i18n="gf_tgt">目標</small></span><span class="gf-t"><i style="--v:54.0" aria-hidden="true"></i><b>54.0</b></span></li>
+              <li class="gf-goal"><span class="gf-l">2031 <small data-i18n="gf_tgt">目標</small></span><span class="gf-t"><i style="--v:50.7" aria-hidden="true"></i><b>50.7</b></span></li>
+            </ol></div>
+            <div class="gf-p"><h4><span data-i18n="gf_wk_r">住民基本台帳</span></h4>
+            <ol class="gf-h">
+              <li><span class="gf-l">2020 <small data-i18n="gf_act">実績</small></span><span class="gf-t"><i style="--v:59.3" aria-hidden="true"></i><b>59.3</b></span></li>
+              <li><span class="gf-l">2025 <small data-i18n="gf_act">実績</small></span><span class="gf-t"><i style="--v:55.7" aria-hidden="true"></i><b>55.7</b></span></li>
+              <li class="gf-goal"><span class="gf-l">2026 <small data-i18n="gf_tgt">目標</small></span><span class="gf-t"><i style="--v:53.8" aria-hidden="true"></i><b>53.8</b></span></li>
+            </ol></div>
+          </div>
+        </figure>
       </div>
 
       <div class="kz-card" id="kz-housing">

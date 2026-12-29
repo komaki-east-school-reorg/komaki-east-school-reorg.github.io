@@ -64,7 +64,7 @@ def missing_keys():
     """HTML の data-i18n* が指すキーで、ja.json に無いもの。"""
     ja = json.loads(read("data/i18n/ja.json"))
     bad = []
-    for page in sorted(glob.glob("*.html")) + sorted(glob.glob("events/*.html")) + sorted(glob.glob("qa/*.html")):
+    for page in sorted(glob.glob("*.html")) + sorted(glob.glob("events/*.html")) + sorted(glob.glob("qa/*.html")) + sorted(glob.glob("pubcom/*.html")):
         seen = set()
         for key in I18N_ATTR.findall(read(page)):
             if key not in ja and key not in seen:
@@ -181,7 +181,7 @@ def unused_keys():
     ja = json.loads(read("data/i18n/ja.json"))
     used = set(bpd.RUNTIME_KEYS)
     blob = ""
-    for p in sorted(glob.glob("*.html")) + sorted(glob.glob("events/*.html")) + sorted(glob.glob("qa/*.html")):
+    for p in sorted(glob.glob("*.html")) + sorted(glob.glob("events/*.html")) + sorted(glob.glob("qa/*.html")) + sorted(glob.glob("pubcom/*.html")):
         t = read(p)
         used |= set(I18N_ATTR.findall(t))
         blob += t
@@ -291,7 +291,7 @@ def meta_desc_length():
 
 def blank_without_noopener():
     out = []
-    for page in sorted(glob.glob("*.html")) + sorted(glob.glob("events/*.html")) + sorted(glob.glob("qa/*.html")):
+    for page in sorted(glob.glob("*.html")) + sorted(glob.glob("events/*.html")) + sorted(glob.glob("qa/*.html")) + sorted(glob.glob("pubcom/*.html")):
         for tag in re.findall(r"<a\b[^>]*target=\"_blank\"[^>]*>", read(page)):
             if "noopener" not in tag:
                 out.append(f"{page}: {tag[:90]}")
@@ -379,8 +379,8 @@ def day_flag():
     return out
 
 
-def page_dict_size(limit=50000):
-    """ページ別辞書の重さ（gzip）。"""
+def page_dict_size(limit=52000):
+    """ページ別辞書の重さ（gzip）。目安は 2026-12-29 に、図の文を足した分だけ 50,000 から上げた。"""
     out = []
     for p in sorted(glob.glob("data/i18n/pages/*.json")):
         with open(p, "rb") as f:

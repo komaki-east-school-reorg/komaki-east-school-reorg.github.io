@@ -4307,6 +4307,7 @@ a.pch-name { color: var(--primary); }
 .gf-a3 { background: var(--gf-3); }
 .gf-a4 { background: var(--gf-4); }
 .gf-a0 { background: var(--gf-0); }
+.gf-lg i.gf-ln-key { background: color-mix(in srgb, var(--gf-1) 40%, var(--white)); }
 /* 濃さの表 */
 .gf-heat { inline-size: 100%; table-layout: fixed; border-collapse: separate; border-spacing: 2px; font-size: .74rem; text-align: center; }
 .gf-heat th { font-weight: 400; color: var(--text-muted); }
@@ -4330,6 +4331,33 @@ a.pch-name { color: var(--primary); }
 .gf-tbd .gf-g { background: none; border: 1px dashed var(--gf-0); border-radius: 4px; }
 .gf-gantt.has-now .gf-g::after { content: ""; position: absolute; inset-block: -.25rem; inset-inline-start: calc(var(--now) * 1%); inline-size: 2px; background: var(--gf-4); }
 .gf-gantt.has-now .gf-tbd .gf-g::after { content: none; }
+.gf-upto .gf-g i { inline-size: calc((var(--now, 100) - var(--a)) * 1%); }  /* 今日まで続いている帯 */
+.gf-g .gf-dot { inline-size: .62rem; block-size: .62rem; inset-block-start: calc(50% - .31rem); margin-inline-start: -.31rem; border-radius: 50%; box-shadow: 0 0 0 2px var(--white); }
+/* 目標の棒は斜めの線（実績の塗りと形で見分ける） */
+.gf .gf-goal i, .gf .gf-goal.gf-t i { background: repeating-linear-gradient(135deg, var(--primary) 0 2px, var(--white) 2px 6px); border: 1px solid var(--primary); }
+/* 折れ線。点と文字は HTML、線だけ SVG（右から左の言語では左右を返す）。--x --y は 0〜100 */
+.gf-ln { display: grid; grid-template-columns: 1.6rem minmax(0, 1fr); gap: .35rem .4rem; max-inline-size: 46rem; padding-block-start: .6rem; padding-inline-end: 1rem; font-size: .76rem; color: var(--text-muted); }
+.gf-ln-y, .gf-ln-x, .gf-ln-p { position: relative; }
+.gf-ln-x { grid-column: 2; block-size: 1.2rem; }
+.gf-ln-y span { position: absolute; inset-inline-end: 0; inset-block-end: calc(var(--y) * 1%); transform: translateY(50%); }
+.gf-ln-x span { position: absolute; inset-inline-start: calc(var(--x) * 1%); inline-size: 2rem; margin-inline-start: -1rem; text-align: center; }
+.gf-ln-p { block-size: 14rem; border-inline-start: 1px solid var(--text-muted); border-block-end: 1px solid var(--text-muted); background: repeating-linear-gradient(to bottom, var(--border) 0 1px, transparent 1px 25%); }
+.gf-ln-p svg { position: absolute; inset: 0; inline-size: 100%; block-size: 100%; }
+.gf-ln-p path { fill: none; stroke: var(--primary); stroke-width: 2.5; vector-effect: non-scaling-stroke; }
+.gf-ln-p path.gf-ln-0 { stroke: var(--gf-0); stroke-width: 1.5; stroke-dasharray: 3 4; }
+[dir="rtl"] .gf-ln-p svg { transform: scaleX(-1); }
+.gf-ln-band { position: absolute; inset-inline: 0; inset-block-end: calc(var(--a) * 1%); block-size: calc(var(--v) * 1%); background: color-mix(in srgb, var(--gf-1) 24%, transparent); }
+.gf-pt { position: absolute; inset-inline-start: calc(var(--x) * 1%); inset-block-end: calc(var(--y) * 1%); }
+.gf-pt::before { content: ""; position: absolute; inset-inline-start: -.32rem; inset-block-end: -.32rem; inline-size: .64rem; block-size: .64rem; border-radius: 50%; background: var(--primary); box-shadow: 0 0 0 2px var(--white); }
+.gf-pt b { position: absolute; inset-inline-end: .35rem; inset-block-end: .35rem; white-space: nowrap; font-size: .82rem; color: var(--text); }
+.gf-pt--dn b { inset-inline: .35rem auto; inset-block: .35rem auto; }
+/* 年ごとの名前の列（学校の移り変わり） */
+.gf-yrs { display: grid; gap: .5rem; }
+.gf-yrs li { display: grid; grid-template-columns: 2.8rem minmax(0, 1fr) 1.6rem; gap: .6rem; align-items: center; }
+.gf-yrs li > :first-child { font-weight: 700; font-size: .84rem; color: var(--text-muted); }
+.gf-yrs li > b { font-size: 1.2rem; text-align: end; color: var(--primary-dark); }
+.gf-chips { display: flex; flex-wrap: wrap; gap: .3rem; }
+.gf-chips span { flex: 1 1 4.6rem; padding: .3rem .5rem; background: var(--primary-light); border: 1px solid var(--primary); border-radius: var(--radius-sm); font-size: .82rem; line-height: 1.45; text-align: center; overflow-wrap: anywhere; }
 /* 学校の行き先（左の学校 → 右の学校）。左右の行の高さをそろえ、線の端が行の真ん中に来る */
 .gf-flow { display: grid; grid-template-columns: minmax(0, 12rem) minmax(2rem, 9rem) minmax(0, 1fr); }
 .gf-flow + .gf-flow { margin-block-start: 1.4rem; }
@@ -4353,6 +4381,7 @@ a.pch-name { color: var(--primary); }
 .gf-ps { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(14rem, 100%), 1fr)); gap: 1.4rem 1.8rem; }
 .gf-ps--3 { grid-template-columns: repeat(auto-fit, minmax(min(17rem, 100%), 1fr)); }
 .gf-ps--chg { grid-template-columns: repeat(auto-fit, minmax(min(19rem, 100%), 1fr)); }
+.gf-ps--2 { grid-template-columns: repeat(auto-fit, minmax(min(max(14rem, 40%), 100%), 1fr)); }
 .gf-p { min-width: 0; }
 .gf-p .gf-h { gap: .3rem; }
 .gf-ch { display: grid; gap: .5rem; font-size: .88rem; line-height: 1.7; }
@@ -4383,7 +4412,7 @@ a.pch-name { color: var(--primary); }
   .gf-v li { font-size: .68rem; }
 }
 @media (forced-colors: active) {
-  .gf-t i, .gf-v i, .gf-g i, .gf-s i, .gf-n i, .gf-lg i { forced-color-adjust: none; border: 1px solid CanvasText; }
+  .gf-t i, .gf-v i, .gf-g i, .gf-s i, .gf-n i, .gf-lg i, .gf-ln-p, .gf-flow svg, .gf-pt::before { forced-color-adjust: none; border: 1px solid CanvasText; }
   .gf-heat td[style] { border: 1px solid CanvasText; background: Canvas; color: CanvasText; }
 }
 @media print {

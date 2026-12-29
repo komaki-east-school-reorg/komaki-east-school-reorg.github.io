@@ -269,6 +269,41 @@ def tie_cards(cid, key, r, ties, lib, case, k):
     return "\n".join(out)
 
 
+def charts(cid, k):
+    """案の数字のグラフ（data/pubcom_charts.json、手で書く）。部品は .gf-*（docs/claude/ui.md「グラフの部品」）。"""
+    p = "data/pubcom_charts.json"
+    if not os.path.exists(p):
+        return ""
+    with open(p, encoding="utf-8") as fh:
+        figs = json.load(fh).get(cid, [])
+    out = []
+    for g in figs:
+        if g["kind"] == "include":
+            with open(g["from"], encoding="utf-8") as fh:
+                m = re.search(r'^([ \t]*)<figure class="[^"]*" id="' + g["id"] + r'">.*?</figure>\n', fh.read(), re.S | re.M)
+            if not m:
+                print(f'注意: {g["from"]} に図 {g["id"]} がないので載せません（data/pubcom_charts.json）', file=sys.stderr)
+                continue
+            out.append(re.sub("^" + m.group(1), "      ", m.group(0), flags=re.M))
+            continue
+        def t(key, tag="span"):
+            return f'<{tag} data-i18n="{key}">{k(key)}</{tag}>'
+
+        def num(v):
+            return "100" if v == 100 else f"{v:.1f}"
+        rows = "".join(
+            f'          <li><span class="gf-l">{t(key)}</span><span class="gf-t"><i style="--v:{a:g}" aria-hidden="true"></i><b>{num(a)}</b></span>'
+            f'<span class="gf-t gf-goal"><i style="--v:{b:g}" aria-hidden="true"></i><b>{num(b)}</b></span></li>\n' for key, a, b in g["rows"])
+        out.append(f'''      <figure class="gf gf-in" id="{g["id"]}">
+        <figcaption>{t(g["h"], "h3")}<p class="gf-sub" data-i18n="{g["s"]}">{k(g["s"])}</p></figcaption>
+        <div class="gf-h2"><p class="gf-h2h"><span></span>{t(g["cols"][0])}{t(g["cols"][1])}</p>
+        <ul>
+{rows}        </ul></div>
+      </figure>
+''')
+    return "".join(out)
+
+
 def page(cid, s, case, ja, frame, lib, res=None):
     url = f"{SITE}{OUT_DIR}/{cid}.html"
     j = s["lang"]["ja"]
@@ -401,7 +436,7 @@ def page(cid, s, case, ja, frame, lib, res=None):
       <div class="pcs-points">
 {points}
       </div>
-    </div>
+{charts(cid, k)}    </div>
   </section>
 
   <section class="section" id="relations">

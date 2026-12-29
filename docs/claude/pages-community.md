@@ -19,6 +19,8 @@
 - **移した先への案内**：ページ冒頭の説明文の最後の一文（`community_p`）と2つのボタン（`.page-hero-quiz`：`rel_quiz_legacy`・`idx_quiz_jump`）、目次の下のカードの最後の1枚。外さない。
 - 節の背景（`section-alt`）は1つおきに付ける。並べ替えたら付け直す。目次の下のカード（`.ill-steps`）もこの順。
 
+**図（2026-12-29）**：`#g-working`（働く世代の割合の実績と目標。`#kz-vision`。53096 の要約ページにも同じ図が出る＝`data/pubcom_charts.json`）と `#g-councils`（5つの協議会の設立から今日まで。帯の右端は今日の線まで自動で伸びる）。協議会の設立日や見直しの数字を直したら、図も直す（部品の使い方は `ui.md`「グラフの部品」）。
+
 ## `data/community_actions.json` (地域の取組)
 
 The **地域の取組 section on `community.html`**, directly below the 地域協議会のイベント案内 corner, lists things done in the district — resident-run events, council events, children's centres, temples and so on. Closing-school events are where it started, but it is not limited to them. A private organiser's personal details (e.g. where the head lives) are never written, even when they were the reason for the badge. An event not tied to one school district shows 「ALL」 on its 学校区 line. Hand-maintained; rendered by the COMMUNITY ACTIONS block in `js/main.js`. Past events drop off the list automatically (`date` compared with today).

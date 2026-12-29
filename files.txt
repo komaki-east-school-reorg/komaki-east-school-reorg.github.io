@@ -228,6 +228,7 @@ data/pubcom_past.json  これまでの意見募集のうち平成19〜令和6年
 data/pubcom_history.json これまでの意見募集の全案件（自動生成・手編集不可）。build_pubcom_history.py が pubcom_past.json と pubcom.json から作る。pubcom.html#cases と要約ページの一覧が読む
 .github/scripts/build_pubcom_trends.py pubcom-trends.html のグラフと pubcom.html の数字を書く（毎朝 fetch-news.yml が実行。--check＝最新か、--verify＝データの矛盾）
 data/pubcom_outcomes.json 意見募集の結果のまとめ（手で入力、2026-12-29）。市の回答の分かれ方・話題・計画が直った所・中央図書館のその後
+data/pubcom_charts.json パブコメの要約ページに足すグラフ（手で入力、2026-12-29）。いまの数字と目標の棒、ほかのページの図の取り込み
 data/pubcom_buzz.json  新聞・SNSの話題（手で入力、年1回）。案件・日付・種類・はてなブックマークの数・媒体の名前だけ。見出し・URL は書かない
 data/pubcom_history_i18n/<言語>.json 上の案件名の訳（短い名前がキー）
 data/official_pages/pubcom_cases/  意見募集の案件の添付PDF（計画案）の本文（自動生成・手編集不可）。fetch_pdf_docs.py の pubcom_cases 群。pubcom-summary.yml だけが取り込む
