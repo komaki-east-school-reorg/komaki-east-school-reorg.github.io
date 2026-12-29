@@ -34,6 +34,8 @@
 | `.../admin/soshiki/kenkouikigai/sasaeai/3/3/terrace/29297.html` | places to practice / how to spread the word — `clubs.html` only (added 2026-12-29, approved plan) |
 | `.../admin/soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/51854.html` | local groups / partnership program — `community.html` only (added 2026-12-29, user's instruction) |
 | `.../admin/soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubutiikimatidukuripa-tona-shippuseido/45556.html` | local groups / partnership program — `community.html` only (added 2026-12-29, user's instruction) |
+| `.../admin/soshiki/kenkouikigai/sasaeai/3/3/1/52805.html` | citizens' deliberation meeting — `faq.html#listen` only (added 2026-12-29) |
+| `.../admin/soshiki/shicokoshitsu/kouhou/2/kouchou/31673.html` | how to send opinions to the city — `faq.html#kids-voice` only (added 2026-12-29) |
 | `.../kyoiku/bunkazai/52305.html` | こまき歴史発見館 (the city's history museum on Lapio 4F, Cultural Properties Division) — `history.html` (#legacy; moved from community.html on 2026-12-29) and `analysis.html` (#rev-legacy) only, linked from the museum's name in the 大山廃寺 / 古窯 cards and proposal 8 (added 2026-10-31 on the user's instruction; `CITY_PAGE_ONLY`) |
 | `.../shisei/jyohokokai/kaigikoukai/4/53024.html` | 令和8年度第3回 東部まちづくり審議会の会議資料のページ — `community.html` `#tobu-kousou` の出典行 **only** (added 2026-11-15 on the user's instruction; `CITY_PAGE_ONLY`). The PDFs attached to it stay forbidden |
 | `.../soshiki/kyoiku/kyouikusoumu/303/shinooka_gsaihen/51199.html` | 「篠岡地区学校再編計画【こども版】」のページ — `about.html#kids-plan` **only** (added 2026-12-27 with the user's permission; `CITY_PAGE_ONLY`). The two PDFs on it (小学生向け / 中学生向け) are not linked directly |
@@ -112,3 +114,4 @@ grep -rn "mext\.go\.jp" *.html js/*.js data/i18n/*.json \
 
 - **ワクティブこまきの団体紹介**（`https://komakici.jp/2023/07/20/rapo-rureport/`、2026-12-29）：NPO「ラポール」の紹介の出典。`bus.html#rapport` だけ（`KOMAKICI_PATHS`）。
 - **地図の出典**（`https://maps.gsi.go.jp/development/ichiran.html`、`https://www.gsi.go.jp/kibanjoho/mapinfo3D.html`、`https://www.mlit.go.jp/plateau/`、`https://www.city.kasugai.lg.jp/shisei/machi/toshikeikaku/1038352.html`、2026-12-29）：国土地理院の空中写真・3次元の地図、PLATEAU、春日井市の3D都市モデル。`map.html` だけ（`MAP_SOURCES`）。
+- **声の集め方の実例と子どもの窓口**（`https://www.cfa.go.jp/policies/iken-plus`、`https://www.city.kakogawa.lg.jp/soshikikarasagasu/kikakubu/jouhouseisakuka/ict_1/29446.html`、`https://www.seisakukikaku.metro.tokyo.lg.jp/basic-plan/choki-plan/ikenbosyu`、`https://dd2030.org/kouchou-ai/`、2026-12-29）：こども家庭庁・加古川市・東京都・デジタル民主主義2030（「広聴AI」の開発元）。`faq.html` だけ（`VOICE_SOURCES`）。渋谷区と田川市の例は、公式ページで確かめられなかったので載せていない。

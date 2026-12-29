@@ -4883,3 +4883,13 @@ html[dir="rtl"] .nz-ladder li:not(:last-child)::after { content: "←"; right: a
 .mh-f figcaption { margin-top: .6rem; line-height: 1.8; }
 @media print { .mh-f { display: block; break-inside: avoid; } .mh label { display: none; } }
 @media (forced-colors: active) { .mh input:checked + label { outline: 3px solid Highlight; } }
+
+/* ===== 質問・賛否の声：届いた声と、声の集め方（2026-12-29） ===== */
+.fv-l ul { margin: 0; padding-inline-start: 1.2em; }
+.fv-l li { margin-bottom: .55rem; line-height: 1.75; }
+.lsn { margin: 0; }
+.lsn dt { font-size: .8rem; font-weight: 700; color: var(--primary); margin-top: .7rem; }
+.lsn dd { margin: .1rem 0 0; line-height: 1.75; }
+.fv-more { margin: 1.4rem 0 .6rem; }
+#g-form .gf-h + .gf-sub { margin-top: .8rem; }
+@media (min-width: 769px) { .cards-2x2 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

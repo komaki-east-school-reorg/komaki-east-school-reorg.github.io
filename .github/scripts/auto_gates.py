@@ -138,6 +138,7 @@ PERMITTED_LINKS = ("303/index.html", "sasaeai/3/3_2/index.html",
                    # しのおかてらす・パートナーシップ制度（2026-12-29 ユーザー指示）。community.html だけ
                    "soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/51854.html",
                    "soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubutiikimatidukuripa-tona-shippuseido/45556.html",
+                   "soshiki/kenkouikigai/sasaeai/3/3/1/52805.html", "soshiki/shicokoshitsu/kouhou/2/kouchou/31673.html",   # 質問・賛否の声（faq.html だけ、2026-12-29）
                    "kyoiku/bunkazai/52305.html",
                    "kaigikoukai/4/53024.html",
                    # 10〜14本目＝地域のレガシーのカードの出典（2026-11-22 ユーザー指示。history.html だけ — 2026-12-29 に community.html から節ごと移した）
@@ -201,6 +202,8 @@ CITY_PAGE_ONLY = {"purattofo-mu/38222.html": ("community.html",),
                   "soshiki/kenkouikigai/sasaeai/3/3/terrace/29297.html": ("clubs.html",),
                   "soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/51854.html": ("community.html",),
                   "soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubutiikimatidukuripa-tona-shippuseido/45556.html": ("community.html",),
+                  "soshiki/kenkouikigai/sasaeai/3/3/1/52805.html": ("faq.html",),
+                  "soshiki/shicokoshitsu/kouhou/2/kouchou/31673.html": ("faq.html",),
                   # 8つ目＝こまき歴史発見館（文化財課、ラピオ4階。2026-10-31 ユーザー指示）。
                   # 地域のレガシー（history.html）と既存校のレガシー（analysis.html）の本文でだけ使う
                   "kyoiku/bunkazai/52305.html": ("history.html", "analysis.html"),
@@ -272,6 +275,8 @@ CITY_PATHS = {
     "/admin/soshiki/kenkouikigai/sasaeai/3/3/2/9201.html",
     "/admin/soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/51854.html",
     "/admin/soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubutiikimatidukuripa-tona-shippuseido/45556.html",
+    "/admin/soshiki/kenkouikigai/sasaeai/3/3/1/52805.html",
+    "/admin/soshiki/shicokoshitsu/kouhou/2/kouchou/31673.html",
     "/admin/soshiki/tobu/kouminnkan/2/1/10295.html",
     "/admin/soshiki/kenkouikigai/sasaeai/3/3/terrace/29297.html",
     "/admin/soshiki/kyoiku/bunkazai/52305.html",
@@ -338,6 +343,8 @@ KASUGAI_PATHS = {"/kosodate/kyouiku/school/1009208/index.html"}
 # 地図のページの出典（2026-12-29 ユーザー承認の計画）。map.html だけ
 MAP_SOURCES = {("maps.gsi.go.jp", "/development/ichiran.html"), ("www.gsi.go.jp", "/kibanjoho/mapinfo3D.html"),
                ("www.mlit.go.jp", "/plateau/"), ("www.city.kasugai.lg.jp", "/shisei/machi/toshikeikaku/1038352.html")}
+# 声の集め方の実例と、子どもが意見を届ける窓口の出典（2026-12-29、faq.html だけ）
+VOICE_SOURCES = {("www.cfa.go.jp", "/policies/iken-plus"), ("www.city.kakogawa.lg.jp", "/soshikikarasagasu/kikakubu/jouhouseisakuka/ict_1/29446.html"), ("www.seisakukikaku.metro.tokyo.lg.jp", "/basic-plan/choki-plan/ikenbosyu"), ("dd2030.org", "/kouchou-ai/")}
 KASUGAI_PAGES = ("about.html", "js/main.js")
 # 自動取得の一覧の見出しから元の公式ページへ張る直リンク（2026-11-27 ユーザー指示）。
 # 自動生成の JSON の "url" だけで、ファイルごとに決まった配下の .html に限る（PDF は不可）。範囲は official_links.py の1か所。
@@ -352,6 +359,7 @@ except (OSError, ValueError, KeyError):
 # どのページで使ってよいか・どのパスまでよいかは、下の各 PERMITTED_* と 6 が見る。
 # 新しいドメインを足すときは、CLAUDE.md・CONTRIBUTING.txt 規則1・README.md と一緒にここにも足す。
 PERMITTED_HOSTS = {
+    "www.cfa.go.jp", "www.city.kakogawa.lg.jp", "www.seisakukikaku.metro.tokyo.lg.jp", "dd2030.org",   # 声の集め方・子どもの窓口（パスは VOICE_SOURCES、faq.html だけ）
     "maps.gsi.go.jp", "www.gsi.go.jp", "www.mlit.go.jp",   # 国土地理院・PLATEAU（パスは MAP_SOURCES、map.html だけ）
     "komaki-east-school-reorg.github.io",          # このサイト自身（canonical・hreflang など）
     "www.city.komaki.aichi.jp",                    # 市（パスは CITY_PATHS）
@@ -874,6 +882,9 @@ def main():
                 # 新篠岡音頭のレコード音源の1本だけ（2026-11-22 ユーザー指示。history.html と、2026-11-24 から歌詞を引用した shinooka.html だけ）
                 if m.group(2) != YOUTUBE_LEGACY or p not in ("history.html", "shinooka.html"):
                     host_violations.append(f"{p}: 許可外の YouTube のURL {m.group(2)[:60]}")
+            elif host in {h for h, _ in VOICE_SOURCES}:
+                if (host, re.split(r"[?#]", m.group(2), 1)[0]) not in VOICE_SOURCES or not (p == "faq.html" or p.startswith("data/")):
+                    host_violations.append(f"{p}: 声の集め方の出典 {host} は faq.html の決まったページだけ")
             elif (host, re.split(r"[?#]", m.group(2), 1)[0]) in MAP_SOURCES:
                 if not (p == "map.html" or p.startswith("data/")):
                     host_violations.append(f"{p}: 地図の出典 {host} は map.html だけ")

@@ -34,6 +34,9 @@
   {"id": "lobby", "url": "https://www.city.komaki.aichi.jp/admin/soshiki/tobu/kouminnkan/2/1/10295.html", "every": "monthly", "pages": ["clubs"]},
   {"id": "wactive", "url": "https://www.city.komaki.aichi.jp/admin/soshiki/kenkouikigai/sasaeai/3/3/terrace/29297.html", "every": "monthly", "pages": ["clubs"]},
   {"id": "shinooka-terasu", "url": "https://www.city.komaki.aichi.jp/admin/soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/51854.html", "every": "monthly", "pages": ["community", "bus", "clubs"]},
-  {"id": "partnership", "url": "https://www.city.komaki.aichi.jp/admin/soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubutiikimatidukuripa-tona-shippuseido/45556.html", "every": "monthly", "pages": ["community"]}
+  {"id": "partnership", "url": "https://www.city.komaki.aichi.jp/admin/soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubutiikimatidukuripa-tona-shippuseido/45556.html", "every": "monthly", "pages": ["community"]},
+  {"id": "iken-form", "kind": "pdfs", "url": "https://www.city.komaki.aichi.jp/admin/soshiki/kyoiku/kyouikusoumu/303/shinooka_gsaihen/49521.html", "title_re": "月受付分", "max": 15, "every": "monthly", "pages": ["faq"]},
+  {"id": "tougikai", "url": "https://www.city.komaki.aichi.jp/admin/soshiki/kenkouikigai/sasaeai/3/3/1/52805.html", "every": "monthly", "pages": ["faq"]},
+  {"id": "shimin-no-koe", "url": "https://www.city.komaki.aichi.jp/admin/soshiki/shicokoshitsu/kouhou/2/kouchou/31673.html", "every": "monthly", "pages": ["faq"]}
  ]
 }
