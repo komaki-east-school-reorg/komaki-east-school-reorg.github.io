@@ -6,10 +6,26 @@
   <link rel="self" type="application/atom+xml" href="https://komaki-east-school-reorg.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://komaki-east-school-reorg.github.io/"/>
   <id>https://komaki-east-school-reorg.github.io/</id>
-  <updated>2026-12-29T00:00:00+09:00</updated>
+  <updated>2026-12-30T00:00:00+09:00</updated>
   <author><name>「これがまちつくサイトの解。」THE UNIT（住民有志・非公式）</name></author>
   <icon>https://komaki-east-school-reorg.github.io/favicon.svg</icon>
   <rights>このサイトは「これがまちつくサイトの解。」THE UNIT（住民有志）が運営しており、小牧市・教育委員会とは無関係です。</rights>
+  <entry>
+    <title>近くの地区・高校・催しの会場・実例の市が分かる略図を追加</title>
+    <link rel="alternate" type="text/html" href="https://komaki-east-school-reorg.github.io/about.html#nearby"/>
+    <id>tag:komaki-east-school-reorg.github.io,2026:4c8d813b345b5bdb</id>
+    <updated>2026-12-30T00:00:00+09:00</updated>
+    <category term="サイトの更新履歴"/>
+    <summary>サイトの更新履歴｜近くの地区・高校・催しの会場・実例の市が分かる略図を追加</summary>
+  </entry>
+  <entry>
+    <title>「活動・練習に使える場所」に、各区の会館・集会場12か所を追加</title>
+    <link rel="alternate" type="text/html" href="https://komaki-east-school-reorg.github.io/clubs.html#places"/>
+    <id>tag:komaki-east-school-reorg.github.io,2026:00a4325b5ebd5a54</id>
+    <updated>2026-12-30T00:00:00+09:00</updated>
+    <category term="サイトの更新履歴"/>
+    <summary>サイトの更新履歴｜「活動・練習に使える場所」に、各区の会館・集会場12か所を追加</summary>
+  </entry>
   <entry>
     <title>議会審議に12月の結果と、質問の「その後」・部署への評価を追加</title>
     <link rel="alternate" type="text/html" href="https://komaki-east-school-reorg.github.io/council.html#council-after"/>
@@ -315,21 +331,5 @@
     <updated>2026-12-27T00:00:00+09:00</updated>
     <category term="サイトの更新履歴"/>
     <summary>サイトの更新履歴｜春日井市の学校再編の説明を、決まった方針と12月の計画案に合わせて更新</summary>
-  </entry>
-  <entry>
-    <title>意見募集の結果が公表されたら、要約ページに結果も掲載</title>
-    <link rel="alternate" type="text/html" href="https://komaki-east-school-reorg.github.io/community.html#pubcom"/>
-    <id>tag:komaki-east-school-reorg.github.io,2026:930093fa2639e698</id>
-    <updated>2026-12-27T00:00:00+09:00</updated>
-    <category term="サイトの更新履歴"/>
-    <summary>サイトの更新履歴｜意見募集の結果が公表されたら、要約ページに結果も掲載</summary>
-  </entry>
-  <entry>
-    <title>市の「こども版」の再編計画への案内を追加</title>
-    <link rel="alternate" type="text/html" href="https://komaki-east-school-reorg.github.io/about.html#kids-plan"/>
-    <id>tag:komaki-east-school-reorg.github.io,2026:80e01d8f2cf2046b</id>
-    <updated>2026-12-27T00:00:00+09:00</updated>
-    <category term="サイトの更新履歴"/>
-    <summary>サイトの更新履歴｜市の「こども版」の再編計画への案内を追加</summary>
   </entry>
 </feed>

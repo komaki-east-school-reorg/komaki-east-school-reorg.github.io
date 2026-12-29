@@ -7,10 +7,12 @@
 土台の種類（views の base）
   east   小牧市東部。道路は data/bus_map.geojson の線（OpenStreetMap）、色の面は再編後の通学区域（国土数値情報・e-Stat）
          ⚠️ 読むだけ。対象エリアの地図（ベースは凍結）は変えない
+  city   小牧市と春日井市（data/town_geo.json。国勢調査の町丁目の境界、e-Stat）
   jp     日本（data/nation_geo.json の都道府県の形）
-  world  世界（data/nation_geo.json の陸の形）
+  world  世界（data/nation_geo.json の langs。黄色は site.html の言語の国・地域）
 印の位置は、data/map_points.json にある場所なら "ref"（名前）で引く — 台帳を直せばこの図も動く。無い場所は "at" と "src" を書く。
 番号は書いてある順。印どうしが重なるときは、自動でずらして元の場所と線で結ぶ。文字は一覧（HTML）だけに置き、辞書から流す。
+"by" のある図は、そのページを作るスクリプトが figure() を呼んで入れる（events＝予定ページの会場、pubcom＝要約ページの実例の市）。
 
 使い方: python3 .github/scripts/build_site_maps.py [--check]    終了コード 0=よい / 1=だめ・古い
 """
@@ -24,10 +26,12 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import build_nation_map as nation  # noqa: E402  日本・世界の投影は「全国の動き」の地図と同じにする
 
-BOOK, POINTS, ROADS, GEO, DIR = "data/site_maps.json", "data/map_points.json", "data/bus_map.geojson", "data/nation_geo.json", "img/maps"
+BOOK, POINTS, DIR = "data/site_maps.json", "data/map_points.json", "img/maps"
+ROADS, GEO, TOWN = "data/bus_map.geojson", "data/nation_geo.json", "data/town_geo.json"
 W, R = 400, 11.5            # 東部の図の幅（単位）と、印の半径
 KLON = math.cos(math.radians(35.3)) * 111.32   # 経度1度の長さ（km）
 KLAT = 110.95
+CREDIT = {"east": "sm_credit", "city": "sm_credit2"}      # 出どころの表示。外さない
 
 
 def read(p):
@@ -52,27 +56,25 @@ def thin(ps, tol=0.35):
 
 def frame(view):
     """(投影, viewBox の幅, 高さ, 左上x, 左上y, 印の半径)"""
-    if view["base"] == "east":
+    if view["base"] in ("east", "city"):
         x0, y0, x1, y1 = view["box"]
         s = W / ((x1 - x0) * KLON)
         return (lambda p: ((p[0] - x0) * KLON * s, (y1 - p[1]) * KLAT * s)), W, round((y1 - y0) * KLAT * s, 1), 0, 0, R, s
     x, y, w, h = view["box"]
     f = nation.jp if view["base"] == "jp" else nation.world
-    return (lambda p: f(p[0], p[1])), w, h, x, y, w * R / W, None
+    return (lambda p: f(p[0], p[1])), w, h, x, y, w * R / W * view.get("r", 1), None
 
 
-def base_svg(view, geo, roads):
+def base_svg(view, geo, roads, town):
     pos, w, h, x, y, _, _ = frame(view)
     o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{x:g} {y:g} {w:g} {h:g}">']
-    if view["base"] != "east":
+    if view["base"] in ("jp", "world"):
         o.append(f'<path fill="#e4eef5" d="M{x:g} {y:g}h{w:g}v{h:g}h{-w:g}z"/>')
         if view["base"] == "jp":
-            o.append('<g fill="#cfdccb" stroke="#fff" stroke-width=".8">' + "".join(f'<path d="{d}"/>' for d in geo["jp"].values()) + "</g>")
+            o.append('<g fill="#cfdccb" stroke="#fff" stroke-width=".8">' + "".join(f'<path d="{d}"/>' for c, d in geo["jp"].items() if c not in ("01", "47")) + "</g>")
             o.append(f'<path fill="#e9d08a" stroke="#8a6d1a" stroke-width=".8" d="{geo["jp"]["23"]}"/>')
-            if view.get("inset"):
-                o.append('<path fill="none" stroke="#7f94a3" stroke-width="1.2" stroke-dasharray="5 4" d="M28,160 H118 L150,128 V-4"/>')
         else:
-            o.append(f'<path fill="#cfdccb" d="{geo["world"]["land"]}"/><path fill="#e9d08a" stroke="#8a6d1a" stroke-width=".5" d="{geo["world"]["jp"]}"/>')
+            o.append(f'<path fill="#cfdccb" stroke="#cfdccb" stroke-width=".4" d="{geo["langs"]["land"]}"/><path fill="#ecd591" stroke="#fff" stroke-width=".4" d="{geo["langs"]["hi"]}"/>')
         return "".join(o) + "</svg>\n"
     o.append(f'<path fill="#eef0e4" d="M0 0h{w}v{h}h-{w}z"/>')
 
@@ -88,11 +90,17 @@ def base_svg(view, geo, roads):
         g = f["geometry"]
         return [r for poly in ([g["coordinates"]] if g["type"] == "Polygon" else g["coordinates"]) for r in poly]
 
+    if view["base"] == "city":
+        for n, c in (("kasugai", "#dfe3ea"), ("komaki", "#f6eccb")):
+            o.append(f'<path fill="{c}" stroke="#9aa08c" stroke-width="1.2" fill-rule="evenodd" d="{"".join(d(r, True) for r in town["city"][n])}"/>')
     fill = {"east": "#f3dfb8", "west": "#cfe2ea"} if view.get("tint") == 2 else {"east": "#dbe9cd", "west": "#dbe9cd"}
     for f in roads:
         if f["properties"].get("layer") == "district":
             c = fill[f["properties"]["key"]]
             o.append(f'<path fill="{c}" stroke="{c}" fill-rule="evenodd" d="{"".join(d(r, True) for r in rings(f))}"/>')
+    if view["base"] == "city":
+        o.append(f'<path fill="none" stroke="#fff" stroke-width=".8" d="{"".join(d(ln) for ln in town["lines"])}"/>')
+        return "".join(o) + "</svg>\n"
     kinds = [("local", "#fff", 1.3), ("secondary", "#fff", 2.2), ("trunk", "#fff", 3), ("motorway", "#e8a951", 3)]
     path = {k: "".join(d(ln) for f in roads if f["properties"].get("layer") == "road" and f["properties"].get("cls") == k for ln in lines(f)) for k, _, _ in kinds}
     o.append('<g fill="none" stroke-linecap="round" stroke-linejoin="round">')
@@ -141,11 +149,13 @@ def figure(m, view, ja, points, name=None):
             no += 1
             at = [points[p["ref"]]] if isinstance(p.get("ref"), str) else [points[n] for n in p.get("ref", [])] or p["at"]
             marks += [(no, g["m"], a) for a in at]
-            label = name(p) if name else text(ja, p["k"])
+            label = name(p, no) if name else f'<span lang="{p["raw"][0]}" translate="no">{p["raw"][1]}</span>' if p.get("raw") else text(ja, p["k"])
             if p.get("go"):
                 label = f'<a href="{p["go"]}">{label}</a>'
+            if p.get("map"):                 # 会館など、道順を調べたい所だけ（Google マップの検索。about.html の学校と同じ形）
+                label = f'<a href="https://maps.google.co.jp/maps?q={p["map"]}" target="_blank" rel="noopener">{label}</a>'
             to = "".join(f'<small>→ {text(ja, t["k"])} <span dir="ltr">{km(at[0], points[t["ref"]]):.1f} km</span></small>' for t in p.get("to", []))
-            sub = f'<small>{text(ja, p["s"])}</small>' if p.get("s") else ""
+            sub = f'<small>{text(ja, p["s"])}</small>' if p.get("s") else f'<small lang="ja" translate="no">{p["addr"]}</small>' if p.get("addr") else ""
             rows.append(f'                <li data-sm="{no}"><b class="sm-no sm-{g["m"]}">{no}</b><span class="sm-t">{label}{to}{sub}</span></li>')
         rows += ['              </ol>', '            </div>']
     true = [pos(a) for _, _, a in marks]
@@ -153,8 +163,7 @@ def figure(m, view, ja, points, name=None):
     if out:
         raise ValueError(f"{m['id']}: {out} 番の印が図の外")
     draw = spread(true, r, (x, y, w, h))
-    svg = [f'          <svg class="sm-svg" viewBox="{x:g} {y:g} {w:g} {h:g}" role="img" aria-label="{html.escape(ja[m["aria"]])}" data-i18n-aria="{m["aria"]}">'
-           f'<image href="{DIR}/{m["view"]}.svg" x="{x:g}" y="{y:g}" width="{w:g}" height="{h:g}"/>']
+    svg = [f'          <div class="sm-pic"><img src="{DIR}/{m["view"]}.svg" alt="" width="{w * 2:.0f}" height="{h * 2:.0f}" loading="lazy" decoding="async"><svg class="sm-svg" viewBox="{x:g} {y:g} {w:g} {h:g}" role="img" aria-label="{html.escape(ja[m["aria"]])}" data-i18n-aria="{m["aria"]}">']
     byname = {n: d for (n, _, _), d in zip(marks, draw)}
     for a, b, *bend in m.get("lines", []):   # 印から印への矢印（閉じる学校 → 新しい学校）。bend は、間の印をよけるためのふくらみ
         (ax, ay), (bx, by) = byname[a], byname[b]
@@ -173,15 +182,15 @@ def figure(m, view, ja, points, name=None):
                  "c": f'<path d="M{p:.1f} {q - r * 1.2:.1f}L{p + r * 1.2:.1f} {q:.1f} {p:.1f} {q + r * 1.2:.1f} {p - r * 1.2:.1f} {q:.1f}z"/>'}[c]
         svg.append(f'<g class="sm-pin sm-{c}" data-sm="{n}">{shape}<text x="{p:.1f}" y="{q + r * .37:.1f}" font-size="{r * (1.12 if n < 10 else .98):.1f}">{n}</text></g>')
     if s:                                   # 縮尺（東部の図だけ）と北
-        svg.append(f'<g class="sm-scale"><path d="M12 {h - 10:g}v-4v4h{s:.1f}v-4"/><text x="{12 + s / 2:.1f}" y="{h - 16:g}">1 km</text>'
+        n = 1 if s > 35 else 2
+        svg.append(f'<g class="sm-scale"><path d="M12 {h - 10:g}v-4v4h{s * n:.1f}v-4"/><text x="{12 + s * n / 2:.1f}" y="{h - 16:g}">{n} km</text>'
                    f'<path class="sm-north" d="M{w - 14:g} 24l5 11-5-3-5 3z"/><text x="{w - 14:g}" y="20">N</text></g>')
-    svg.append("</svg>")
+    svg.append("</svg></div>")
     tag = m.get("tag", "h3")
-    o = [f'      <figure class="sm{" sm--wide" if m.get("wide") else ""}" id="sm-{m["id"]}">',
+    o = [f'      <figure class="sm{" sm--wide" if m.get("wide") else ""}{" sm--one" if m.get("one") else ""}" id="sm-{m["id"]}">',
          f'        <figcaption>{text(ja, m["h"], tag)}' + (text(ja, m["s"], "p", ' class="sm-sub"') if m.get("s") else "") + "</figcaption>",
          '        <div class="sm-body">', "".join(svg), '          <div class="sm-list">', *rows, "          </div>", "        </div>",
-         "        " + text(ja, m["note"], "p", ' class="sm-note"'),
-         *(["        " + text(ja, "sm_credit", "p", ' class="sm-note"')] if s else []), "      </figure>"]
+         *("        " + text(ja, k, "p", ' class="sm-note"') for k in (m.get("note"), CREDIT.get(view["base"])) if k), "      </figure>"]
     return o
 
 
@@ -193,10 +202,18 @@ def load():
     return book, points
 
 
+def by(kind):
+    """別の生成スクリプト用：(図の決まり, 土台, 位置の台帳)"""
+    book, points = load()
+    m = next(m for m in book["maps"] if m.get("by") == kind)
+    return m, book["views"][m["view"]], points
+
+
 def main():
     book, points = load()
     geo, roads, ja = json.loads(read(GEO)), json.loads(read(ROADS))["features"], json.loads(read("data/i18n/ja.json"))
-    files = {f"{DIR}/{n}.svg": base_svg(v, geo, roads) for n, v in book["views"].items()}
+    town = json.loads(read(TOWN))
+    files = {f"{DIR}/{n}.svg": base_svg(v, geo, roads, town) for n, v in book["views"].items()}
     for m in book["maps"]:
         if m.get("by"):                      # 別の生成スクリプトが書くページ（予定・パブコメの要約）
             continue

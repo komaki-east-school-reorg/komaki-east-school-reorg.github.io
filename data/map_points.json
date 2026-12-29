@@ -132,6 +132,18 @@
     {"cat": "use", "name": "市民四季の森", "pos": [137.00497, 35.31131], "src": "osm", "checked": "2026-12-29"},
     {"cat": "use", "name": "ピアーレ広場", "pos": [136.98288, 35.30089], "src": "osm", "checked": "2026-12-29"},
     {"cat": "use", "name": "小牧勤労センター", "pos": [136.952942, 35.2938], "src": "gsi", "checked": "2026-12-29"},
-    {"cat": "use", "name": "陶運動場（総合運動場内）", "pos": [136.96655, 35.29174], "src": "osm", "checked": "2026-12-29"}
+    {"cat": "use", "name": "陶運動場（総合運動場内）", "pos": [136.96655, 35.29174], "src": "osm", "checked": "2026-12-29"},
+    {"cat": "use", "name": "大山会館", "name_en": "Oyama Hall", "pos": [137.00539, 35.31647], "src": "gsi", "checked": "2026-12-30"},
+    {"cat": "use", "name": "野口会館", "name_en": "Noguchi Hall", "pos": [136.99075, 35.31332], "src": "gsi", "checked": "2026-12-30"},
+    {"cat": "use", "name": "林会館", "name_en": "Hayashi Hall", "pos": [136.9818, 35.31611], "src": "gsi", "checked": "2026-12-30"},
+    {"cat": "use", "name": "池之内会館", "name_en": "Ikenouchi Hall", "pos": [136.97461, 35.31212], "src": "gsi", "checked": "2026-12-30"},
+    {"cat": "use", "name": "池之内川南集会場", "name_en": "Ikenouchi Kawaminami Assembly Hall", "pos": [136.97734, 35.30595], "src": "gsi", "checked": "2026-12-30"},
+    {"cat": "use", "name": "上末会館", "name_en": "Kamisue Hall", "pos": [136.96318, 35.29541], "src": "gsi", "checked": "2026-12-30"},
+    {"cat": "use", "name": "大草会館", "name_en": "Okusa Hall", "pos": [136.99289, 35.28965], "src": "gsi", "checked": "2026-12-30"},
+    {"cat": "use", "name": "高根会館", "name_en": "Takane Hall", "pos": [136.97456, 35.28798], "src": "gsi", "checked": "2026-12-30"},
+    {"cat": "use", "name": "桃ヶ丘会館", "name_en": "Momogaoka Hall", "pos": [136.97829, 35.29875], "src": "gsi", "checked": "2026-12-30"},
+    {"cat": "use", "name": "篠岡会館", "name_en": "Shinooka Hall", "pos": [136.98488, 35.30471], "src": "gsi", "checked": "2026-12-30"},
+    {"cat": "use", "name": "光ヶ丘会館", "name_en": "Hikarigaoka Hall", "pos": [136.99129, 35.30036], "src": "gsi", "checked": "2026-12-30"},
+    {"cat": "use", "name": "城山会館", "name_en": "Shiroyama Hall", "pos": [136.98383, 35.29556], "src": "gsi", "checked": "2026-12-30"}
   ]
 }

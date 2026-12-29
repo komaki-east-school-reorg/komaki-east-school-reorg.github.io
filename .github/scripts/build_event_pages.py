@@ -37,8 +37,13 @@ import re
 import sitemap_txt
 import sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import build_site_maps as site_maps  # noqa: E402
+
 SITE = "https://komaki-east-school-reorg.github.io/"
 OUT_DIR = "events"
+VENUES = site_maps.by("events")
+JA = json.loads(site_maps.read("data/i18n/ja.json"))
 SITE_NAME = "小牧市東部（篠岡地区）学校再編ナビ"
 HREFLANG = [("ja", ""), ("en", "en"), ("pt-BR", "pt"), ("vi", "vi"), ("tl", "tl"), ("es", "es"),
             ("zh-Hans", "zh"), ("id", "id"), ("ko", "ko"), ("ne", "ne"), ("tr", "tr"), ("my", "my"),
@@ -137,6 +142,23 @@ def venue(it):
         return ""
     m = re.match(r"\s*（([^（）]+)）", h[k + 9:])
     return plain(m.group(1)).split("、")[0].strip() if m else ""
+
+
+def venue_map(it):
+    """会場の略図（2026-12-29 ユーザー指示「地図が使えるところに地図を」）。会場は data/site_maps.json の venues にある所だけ。
+    題名の直後の（会場）か、地域の催しの説明の「〇〇で…」で決める。どれにも当たらなければ図を出さない（推測で印を付けない）。"""
+    m, view, points = VENUES
+    v, t = venue(it), it["desc_plain"][len(it["title"]):]
+    hit = None
+    if v:
+        hit = next((x for x in m["venues"] if v.startswith(x["has"])), None)
+    elif it["community"]:
+        c = [(r.start(), i) for i, x in enumerate(m["venues"]) for r in re.finditer(re.escape(x["has"]) + r"[^。]{0,40}?(?:で|です)", t)]
+        hit = m["venues"][min(c)[1]] if c else None
+    if not hit:
+        return ""
+    fig = dict(m, groups=[dict(m["groups"][0], pts=[hit])])
+    return "\n".join(site_maps.figure(fig, view, JA, points)) + "\n"
 
 
 def event_ld(it, url):
@@ -251,7 +273,7 @@ def page(it, prev, nxt, header, share, footer):
           <div class="event-desc" data-i18n-html="sched_desc{it['n']}">{it['desc_html']}</div>
         </div>
       </div>
-      <p class="event-page-note" data-i18n="event_page_note">日時や内容は変わることがあります。最新の情報はスケジュールのページと小牧市の公式情報でご確認ください。</p>
+{venue_map(it)}      <p class="event-page-note" data-i18n="event_page_note">日時や内容は変わることがあります。最新の情報はスケジュールのページと小牧市の公式情報でご確認ください。</p>
       <p class="event-back"><a class="card-link" href="schedule.html#ev-{it['id']}" data-i18n="event_page_back">スケジュールの一覧で見る →</a></p>
 {back}      <div class="event-nav">
 {nav(prev, "prev", "前の予定")}{nav(nxt, "next", "次の予定")}      </div>

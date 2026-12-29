@@ -32,6 +32,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from build_qa_pages import HREFLANG, SITE, SITE_NAME, chunk  # noqa: E402
+import build_site_maps as site_maps  # noqa: E402
 
 OUT_DIR = "pubcom"
 DATA_DIR = "data/pubcom_summary"
@@ -40,6 +41,7 @@ SRC_DIR = "data/official_pages/pubcom_cases"
 PUBCOM_JSON = "data/pubcom.json"
 SITE_UPDATES = "data/site-updates.json"
 INDEX_JSON = "data/pubcom_summary_index.json"   # 要約のある案件の一覧（community.html#pubcom と pubcom.html が読む）
+SEEN = []   # いま作っているページに書いた実例の id
 EXAMPLES = "data/pubcom_examples.json"   # 東部のいま・ほかの市の実例（確かめ済みの一覧。2026-12-13）
 GEN_CASES = "data/pubcom_gen/cases"      # パブコメジェネレータの箇所の中身（「この点で意見を書く」の飛び先）
 FRAME_PAGE = "pubcom.html"
@@ -248,13 +250,14 @@ def tie_cards(cid, key, r, ties, lib, case, k):
             x = lib["ex"][eid]
             j = x["lang"]["ja"]
             src = "、".join(f'<a href="{E(u["url"])}" target="_blank" rel="noopener" lang="ja" translate="no">{E(u["t"])}</a>' for u in x["src"])
-            rows.append(f'''            <div class="pcs-ex">
+            rows.append(f'''            <div class="pcs-ex"{"" if eid in SEEN else f' id="ex-{eid}"'}>
               <p class="pcs-ex-h"><strong data-i18n="pcs_ex_label">{k("pcs_ex_label")}</strong><span data-pcx="ex.{eid}.h">{E(j["h"])}</span></p>
               <p data-pcx="ex.{eid}.t">{E(j["t"])}</p>
               <p class="pcs-ex-like"><strong data-i18n="pcs_like_label">{k("pcs_like_label")}</strong><span data-pcx="ex.{eid}.like">{E(j["like"])}</span></p>
               <p class="pcs-ex-diff"><strong data-i18n="pcs_diff_label">{k("pcs_diff_label")}</strong><span data-pcx="ex.{eid}.diff">{E(j["diff"])}</span></p>
               <p class="pcs-where"><span data-i18n="pcs_ex_src">{k("pcs_ex_src")}</span>{src}</p>
             </div>''')
+            SEEN.append(eid)
         rows.append(f'''            <p class="rev-view"><strong data-i18n="pcs_hint_label">{k("pcs_hint_label")}</strong><span data-pcs="rel.{key}.ties.{i}.v">{E(w["v"])}</span></p>''')
         q = f"&amp;t={t['k']}" if t.get("k") in topics else ""
         rows.append(f'''            <p class="pcs-gen pcs-tie-go" data-until="{case["end"]}"><a class="card-link" href="pubcom.html?id={cid}{q}" data-i18n="pcs_tie_go">{k("pcs_tie_go")}</a></p>''')
@@ -267,6 +270,28 @@ def tie_cards(cid, key, r, ties, lib, case, k):
             <summary data-i18n="pcs_more_facts">{k("pcs_more_facts")}</summary>
 ''' + "\n".join(fact(n) for n in rest) + "\n          </details>")
     return "\n".join(out)
+
+
+def example_map(lib):
+    """このページで挙げた実例の市の略図（2026-12-29 ユーザー指示）。SEEN は tie_cards が書いた実例の id（出てくる順）。
+    市の位置は data/site_maps.json の cities（id の先頭の語で引く）。位置の無い実例があれば、その行だけ出さない。"""
+    m, view, points = site_maps.by("pubcom")
+    by_city = {}
+    for e in dict.fromkeys(SEEN):
+        if e.split("-")[0] in m["cities"]:
+            by_city.setdefault(e.split("-")[0], []).append(e)
+    if len(by_city) < 2:
+        return ""
+    ja = json.loads(site_maps.read("data/i18n/ja.json"))
+    pts = [{"ids": v, "at": [m["cities"][c]]} for c, v in by_city.items()]
+    wide = json.loads(site_maps.read(site_maps.BOOK))["views"]
+    zoom = wide[m["zoom"]]                      # 全部が中部・近畿・関東に収まれば、そこだけを大きく見せる
+    pos, w, h, x, y, _, _ = site_maps.frame(zoom)
+    if all(x < pos(p["at"][0])[0] < x + w and y < pos(p["at"][0])[1] < y + h for p in pts):
+        m, view = dict(m, view=m["zoom"]), zoom
+    fig = dict(m, groups=[dict(m["groups"][0], pts=pts)])
+    return "\n".join(site_maps.figure(fig, view, ja, points, lambda p, n: "".join(
+        f'<a href="#ex-{e}" data-pcx="ex.{e}.h">{E(lib["ex"][e]["lang"]["ja"]["h"])}</a>' for e in p["ids"]))) + "\n"
 
 
 def charts(cid, k):
@@ -323,6 +348,7 @@ def page(cid, s, case, ja, frame, lib, res=None):
           <p class="pcs-where"><span data-i18n="pcs_where">{k("pcs_where")}</span><span data-pcs="points.{i}.where">{E(p["where"])}</span></p>
         </div>''' for i, p in enumerate(j["points"]))
 
+    SEEN.clear()
     rels = []
     for key, hkey, _, ill in RELS:
         r = j["rel"][key]
@@ -347,6 +373,7 @@ def page(cid, s, case, ja, frame, lib, res=None):
 {views}
         </div>''')
     rels = "\n".join(rels)
+    ex_map = example_map(lib)
 
     res_wait, res_html = result_section(res, case, k, kh)
     how = (case.get("submit") or {}).get("how", "")
@@ -443,7 +470,7 @@ def page(cid, s, case, ja, frame, lib, res=None):
     <div class="container pcs-wrap">
       <h2 class="section-title" data-i18n-html="pcs_rel_h">{kh("pcs_rel_h")}</h2>
       <p class="pcs-stance" data-i18n-html="pcs_stance">{kh("pcs_stance")}</p>
-      <div class="pcs-rels">
+{ex_map}      <div class="pcs-rels">
 {rels}
       </div>
     </div>

@@ -5689,7 +5689,8 @@ window.KomakiPeriodBar = function (start, end, past) {
           g.appendChild(t);
         }
         if (cat !== 'park' && cat !== 'conveni') {
-          g.appendChild(label(x, y - m.r - 5, f.properties.name, cat === 'school' ? 17 : 14, 700,
+          // 会館は名前を印の下に（公園の野球場などと名前が重なるため。2026-12-30）
+          g.appendChild(label(x, cat === 'use' && /会館$|集会場$/.test(f.properties.name) ? y + m.r + 15 : y - m.r - 5, f.properties.name, cat === 'school' ? 17 : 14, 700,
             cat === 'school' ? 'var(--primary)' : 'var(--text)'));
         }
       });
@@ -5712,6 +5713,7 @@ window.KomakiPeriodBar = function (start, end, past) {
         var c = f.geometry.coordinates;
         gPlace.appendChild(scalable(label(px(c[0]), py(c[1]), f.properties.name, 24, 700, '#3b4a55'), px(c[0]), py(c[1])));
       });
+      if (layers.use) svg.appendChild(layers.use);   // 選ぶと出る「活動・練習に使える場所」は、地区名の文字に隠れないよう上に
       // 通学区域の名前
       districts.forEach(function (f) {
         var p = f.properties;
