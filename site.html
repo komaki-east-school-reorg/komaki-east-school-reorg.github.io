@@ -216,7 +216,25 @@
     </div>
   </section>
 
-  <section class="section" id="site-intro">
+  <!-- このサイトの考え方と「子どもにとって」の欄の説明（2026-12-29 ユーザー指示） -->
+  <section class="section" id="idea">
+    <div class="container">
+      <h2 class="section-title ill-h ill-h--kids" data-i18n-html="site_idea_h">このサイトの考え方<small>What This Site Stands For</small></h2>
+      <p class="section-lead" data-i18n="site_idea_p">まちの「解」は、だれかが一つに決めるものではなく、住民が事実を知り、考え、声にし、その後を確かめることをくり返してつくっていくものだと考えています。そのまんなかに、いつも子どもを置きます。このサイトは、その道具です。</p>
+      <h3 class="section-title sub" id="for-children" data-i18n="site_kd_h">「子どもにとって」の欄を置いている理由</h3>
+      <p data-i18n="site_kd_p">各ページの節のはじめにある「子どもにとって」は、その話題が子どもの毎日にどうかかわるかを、1〜2文で伝える欄です。</p>
+      <ul class="clubs-list">
+        <li data-i18n-html="site_kd_1"><strong>子どもの側から見直すため：</strong>学校再編の説明は、数や費用、手続きなど、大人の言葉が中心になりがちです。けれども、その学校に毎日通うのは子どもです。</li>
+        <li data-i18n-html="site_kd_2"><strong>家や地域で話すきっかけに：</strong>大人と子どもが同じ話題を話し、大人が子どもの気持ちや考えを聴くきっかけになればと考えています。</li>
+        <li data-i18n-html="site_kd_3"><strong>子ども自身が読めるように：</strong>ページの上の「こどもむけ」を押すと、この欄は「きみにとって」に変わり、やさしい日本語で読めます。</li>
+        <li data-i18n-html="site_kd_4"><strong>もとにしている考え方：</strong>こども基本法は、子どもが自分に関係することに意見を言う機会を守り、子どもにとっていちばんよいことを優先して考えることを、基本の考え方に入れています。この欄も、それにならっています。</li>
+        <li data-i18n-html="site_kd_5"><strong>読むときに：</strong>書いているのは、公表された資料から言えることと、使うときの手がかりです。🔎 と 💡 が付いたものは当サイトの考えです。感じ方は一人ひとり違うので、子どもの気持ちを代わりに決めるものではありません。関係の深い節だけに置いています。</li>
+      </ul>
+      <p><a href="faq.html#kids-voice" data-i18n="site_kd_more">子どもが自分で意見を届けるには →</a></p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="site-intro">
     <div class="container">
       <h2 class="section-title ill-h ill-h--town" data-i18n-html="intro_h">このサイトを紹介する<small>Introduce This Site</small></h2>
       <figure class="site-intro-fig">
@@ -230,7 +248,7 @@
        タグを変えるときは js/main.js の HASHTAGS（TAGS）も直す。
        使い方の例は既存の機能への案内だけで、新しい事実は書かない。SNS の投稿をこのサイトに
        転載・埋め込みはしない（spread_ask_p に明記）。 -->
-  <section class="section section-alt" id="spread">
+  <section class="section" id="spread">
     <div class="container">
       <h2 class="section-title ill-h ill-h--handshake" data-i18n-html="spread_h">使い方を広める・応援する<small>Spread the Word</small></h2>
       <p class="section-lead" data-i18n="spread_lead">このサイトの使い方や感想を SNS で伝えるときは、次のハッシュタグを付けてください。同じタグが集まると、地域の人が情報を見つけやすくなります。</p>
@@ -263,10 +281,11 @@
 
   <!-- 対応している言語（2026-12-12 ユーザー指示：14言語に対応したことを、各方面に知らせられるよう明示する）。
        人に送るときの URL は site.html#languages。言語を増やすときの直し方は index.html の .lang-band の注記。 -->
-  <section class="section" id="languages">
+  <section class="section section-alt" id="languages">
     <div class="container">
       <h2 class="section-title ill-h ill-h--talk" data-i18n-html="langs_h">14の言語で読めます<small>Read in 14 Languages</small></h2>
       <p class="section-lead" data-i18n="langs_lead">小牧市東部（篠岡地区）の学校再編の情報を、次の14の言語で読めます。言語を押すと、その言語でトップページが開きます。</p>
+      <div class="info-box kd" data-i18n-html="langs_kids"><strong>子どもにとって：</strong>「こどもむけ」のボタンを押すと、小学3年生くらいから読めるやさしい日本語に切り替わります。</div>
       <ul class="nf-links nf-langs lang-list">
         <li><a href="index.html?lang=ja" lang="ja" hreflang="ja" data-lang-go="ja">日本語</a></li>
         <li><a href="index.html?lang=en" lang="en" hreflang="en" data-lang-go="en">English</a></li>
@@ -297,7 +316,7 @@
   <!-- 翻訳を確かめてくださる方へ（2026-11-08 ユーザー指示）。外国語版はAIで訳したもので、母語の方の確認を受けていない。
        翻訳の修正提案は GitHub の Issue フォーム（translation.yml、ラベル translation）で受ける。外国語表示のときは
        全ページのフッタに js/main.js（TRANSLATION HELP）がここへの一行（tr_footer）を足す。 -->
-  <section class="section section-alt" id="translation">
+  <section class="section" id="translation">
     <div class="container">
       <h2 class="section-title ill-h ill-h--talk" data-i18n-html="tr_h">翻訳を確かめてくださる方へ<small>Help Check Translations</small></h2>
       <p class="section-lead" data-i18n="tr_lead">このサイトの外国語版は、当サイトの日本語をもとにAIを使って訳したもので、それぞれの言語を母語とする方の確認をまだ受けていません。分かりにくい訳や、日本語と意味の違う訳に気づいたら、よりよい訳を教えてください。</p>
@@ -311,7 +330,7 @@
 
   <!-- アプリとして使う（ウェブアプリ化。2026-10-17 ユーザー指示）。ボタンの動きは js/main.js の INSTALL APP。
        ボタンは JS が無効だと動かないので hidden で置き、INSTALL APP が出す（アプリで開いているときは出さない）。 -->
-  <section class="section" id="app">
+  <section class="section section-alt" id="app">
     <div class="container">
       <h2 class="section-title ill-h ill-h--smartphone" data-i18n-html="app_h">アプリとして使う<small>Use as an App</small></h2>
       <p class="section-lead" data-i18n="app_lead">このサイトはスマートフォンやパソコンのホーム画面に置いて、アプリのように使えます。📲 のボタン（ヘッダの言語切替の横と、ページ下の共有欄）を押してください。</p>
@@ -326,7 +345,7 @@
 
   <!-- フィード（RSS）の説明（2026-10-30 ユーザー指示でトップから移し、くわしく書き直した）。
        feed.xml の中身は .github/scripts/build_feed.py が作る。届くものを変えたら feed_li1 も直すこと。 -->
-  <section class="section section-alt" id="feed">
+  <section class="section" id="feed">
     <div class="container">
       <h2 class="section-title ill-h ill-h--smartphone" data-i18n-html="feed_h">フィード（RSS）で受け取る<small>Follow by Feed</small></h2>
       <p class="section-lead" data-i18n="feed_lead">このサイトは新しい動きをフィードで配信しています。フィードリーダーに登録しておけば、サイトを開かなくても新しい項目が届きます。</p>
@@ -344,10 +363,11 @@
 
   <!-- ご意見・誤りの報告（2026-10-24 ユーザー指示）。窓口は GitHub の Issue フォームだけ。
        リンク先は auto_gates.py の PERMITTED_GITHUB でこのページ限定。公開されること・アカウントが要ることを必ず書く。 -->
-  <section class="section" id="feedback">
+  <section class="section section-alt" id="feedback">
     <div class="container">
       <h2 class="section-title ill-h ill-h--mailbox" data-i18n-html="fb_h">ご意見の送り先<small>Feedback</small></h2>
       <p class="section-lead" data-i18n="fb_lead">このサイトの使い方や感想などのご意見を、このサイトの運営者に送れます。</p>
+      <div class="info-box kd" data-i18n-html="fb_kids"><strong>子どもにとって：</strong>意見を送るときは、自分の名前や住所、学校の名前を書かないでください。家の人と一緒に送ると安心です。</div>
       <ul class="app-points">
         <li data-i18n="fb_li1">メールの内容は公開されません。GitHub で送った内容はインターネット上に公開され、GitHub（無料）のアカウントが要ります。</li>
         <li data-i18n="fb_li2">お名前・ご住所・お子さんの名前や学校など、個人が分かることは書かないでください。</li>
@@ -361,7 +381,7 @@
 
   <!-- 更新履歴の一覧（2026-11-10 ユーザー指示）。data/site-updates.json の全件を月ごとに並べる。
        描くのは js/main.js の SITE UPDATE LOG（トップの #site-updates と共通）。トップの更新履歴の下からリンクしている。 -->
-  <section class="section section-alt" id="changelog">
+  <section class="section" id="changelog">
     <div class="container">
       <h2 class="section-title ill-h ill-h--archive" data-i18n-html="changelog_h">更新履歴の一覧<small>All Site Updates</small></h2>
       <p class="section-lead" data-i18n="changelog_lead">このサイトに加えた変更を、はじめから月ごとにすべて並べています。</p>
@@ -373,7 +393,7 @@
 
   <!-- 閲覧数の集計について（2026-10-24 ユーザー指示）。js/main.js の COUNTER と同じ中身を書く。
        数え方を変えたらここ（privacy_*）も直すこと。 -->
-  <section class="section" id="privacy">
+  <section class="section section-alt" id="privacy">
     <div class="container">
       <h2 class="section-title ill-h ill-h--data" data-i18n-html="privacy_h">閲覧数の集計について<small>About Visit Counts</small></h2>
       <p class="section-lead" data-i18n="privacy_lead">このサイトがどう読まれているかを確かめ、より使いやすくするために、Cookie を使わない方法で閲覧数を数えています。</p>

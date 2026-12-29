@@ -4,6 +4,13 @@
     {
       "date": "2026-12-29",
       "type": "content",
+      "link": "site.html#for-children",
+      "ja": "各ページの節に「子どもにとって」の欄と、その意味の解説を追加",
+      "en": "“For children” boxes across the site, with a note on why they are there"
+    },
+    {
+      "date": "2026-12-29",
+      "type": "content",
       "link": "faq.html#form-voices",
       "ja": "市の意見フォームに届いた143件の声を話題ごとに要約",
       "en": "143 opinions sent to the city's online form, summarized by topic"

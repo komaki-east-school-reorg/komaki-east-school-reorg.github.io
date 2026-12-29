@@ -91,6 +91,14 @@
     <summary>サイトの更新履歴｜地域クラブに、練習場所と仲間の集め方の手引き、移行の最新状況を追加</summary>
   </entry>
   <entry>
+    <title>各ページの節に「子どもにとって」の欄と、その意味の解説を追加</title>
+    <link rel="alternate" type="text/html" href="https://komaki-east-school-reorg.github.io/site.html#for-children"/>
+    <id>tag:komaki-east-school-reorg.github.io,2026:40a3ef19ce93c502</id>
+    <updated>2026-12-29T00:00:00+09:00</updated>
+    <category term="サイトの更新履歴"/>
+    <summary>サイトの更新履歴｜各ページの節に「子どもにとって」の欄と、その意味の解説を追加</summary>
+  </entry>
+  <entry>
     <title>募集中のパブコメがいま何日目かを示す帯と、前回までの人数の棒グラフを追加</title>
     <link rel="alternate" type="text/html" href="https://komaki-east-school-reorg.github.io/community.html#pubcom"/>
     <id>tag:komaki-east-school-reorg.github.io,2026:13f3ed4316953f0d</id>
@@ -323,13 +331,5 @@
     <updated>2026-12-19T00:00:00+09:00</updated>
     <category term="サイトの更新履歴"/>
     <summary>サイトの更新履歴｜通学路が分かる時期・給食費など、入学前の疑問4問をQ&amp;Aに追加</summary>
-  </entry>
-  <entry>
-    <title>町名早見の結果を開くリンクと、アイコンの長押しで各ページへ</title>
-    <link rel="alternate" type="text/html" href="https://komaki-east-school-reorg.github.io/map.html#town-lookup"/>
-    <id>tag:komaki-east-school-reorg.github.io,2026:19fe9768d91197e6</id>
-    <updated>2026-12-19T00:00:00+09:00</updated>
-    <category term="サイトの更新履歴"/>
-    <summary>サイトの更新履歴｜町名早見の結果を開くリンクと、アイコンの長押しで各ページへ</summary>
   </entry>
 </feed>

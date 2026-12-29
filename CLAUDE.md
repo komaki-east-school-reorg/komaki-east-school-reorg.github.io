@@ -255,6 +255,7 @@ A manually maintained human-readable index of all site files with descriptions. 
 | `docs/claude/contacts.md` | 担当部署の連絡先・週次照合 | ページを更新したとき（問い合わせ先も見直す） | トップ・site 以外の全ページに市・県・国と「図書館で調べる」（check 15）。番号は公表ページで確かめ `contacts.json` に登録。部署名は日本語のまま |
 | `docs/claude/bus-map.md` | 対象エリアの地図の由来、喫茶店・飲食店とコンビニの点（2026-12-19） | 地図に触れる前に。お店の問い・事実を足す・消すとき | ⛔ **ベース（枠・縮尺・地形・道路の描き方・色・線・操作）は凍結、載せる情報と位置（学校名・施設・店の点）は根拠と日付つきで新しくしてよい**（2026-12-29 ユーザー指示）。停留所の印は防犯のため付けない。店の表 `data/shops.json` はクイズと共通で、直したら `build_shops.py` |
 | `docs/claude/seo.md` | SEO の表・直リンク・予定ページ・Q&A ページ・404・QR・フィード・AI クローラ・ウェブアプリ・計測・ハッシュタグ | ページを足す・予定や Q&A を直す | 予定を直したら `build_event_pages.py`、Q&A なら `build_qa_pages.py`、更新履歴なら `build_feed.py`、文を変えたら `build_search_index.py`→`build_crosslinks.py`→`build_llms.py`。トラッキング・第三者スクリプトを増やさない |
+| `docs/claude/principles.md` | サイトの思想（こどもまんなか・5つの輪）と照らす問い、「子どもにとって」の欄の決まり | 節やページを足す・見直すとき | 「子どもにとって」は必要な節だけに1〜2文（`.info-box.kd`・`<節>_kids`）。ページにある事実から言えることだけ。検証と提案のページでは 🔎／💡 を付ける |
 | `docs/claude/gates.md` | `auto_gates.py` の各 check の意味 | ゲートが落ちたとき・検査を足すとき | 検査を足すならまず `site_lint.py`（止めない点検）に |
 | `docs/claude/pubcom-gen-brief.md` | パブコメジェネレータの「箇所の中身」の書き方 | `data/pubcom_gen/cases/` を足す・直すとき | ふだんは `gen_case` が自動で作る。原文の写し・数字・問いの中立は検査と監査で確かめる |
 | `docs/claude/pr-card.md` | 地域の団体のお知らせ（PR カード）のひな形・載せ方・消し方 | 団体の仲間募集などを載せるよう頼まれたとき | いま載せているカードは無い。「PR」の印と断り書きを外さない。更新履歴には載せない |

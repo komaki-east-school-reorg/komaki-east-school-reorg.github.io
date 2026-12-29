@@ -144,7 +144,31 @@ jobs:
           fi
           git commit -m "chore: translate pending site text [skip ci]"
           for i in 1 2 3; do
-            git pull --rebase origin main && git push origin HEAD:main && echo "pushed=true" >> "$GITHUB_OUTPUT" && exit 0
+            if git pull --rebase origin main; then
+              git push origin HEAD:main && echo "pushed=true" >> "$GITHUB_OUTPUT" && exit 0
+            else
+              # 訳している間に別の公開が入って生成物が競合したら、最新の版に同じ訳を入れ直す（2026-12-29）。
+              # その間に日本語が変わったキーは、古い文の訳なので入れない（pending に残り、次の回で訳す）
+              git rebase --abort || true
+              git reset --hard origin/main
+              python3 - <<'EOF'
+          import json
+          job = json.load(open("auto_i18n/job.json", encoding="utf-8"))["items"]
+          out = json.load(open("auto_i18n/out.json", encoding="utf-8"))
+          ja = json.load(open("data/i18n/ja.json", encoding="utf-8"))
+          for k in list(out["items"]):
+              was = (job.get(k, {}).get("context") or {}).get("ja")
+              if k in job and k in ja and was != ja[k]:
+                  del out["items"][k], job[k]
+          json.dump(out, open("auto_i18n/out.json", "w", encoding="utf-8"), ensure_ascii=False)
+          json.dump({"items": job}, open("auto_i18n/job.json", "w", encoding="utf-8"), ensure_ascii=False)
+          EOF
+              python3 .github/scripts/i18n_job.py apply auto_i18n/out.json --partial || true
+              git add -A
+              git diff --staged --quiet && { echo "Nothing to commit"; exit 0; }
+              git commit -m "chore: translate pending site text [skip ci]"
+              git push origin HEAD:main && echo "pushed=true" >> "$GITHUB_OUTPUT" && exit 0
+            fi
             sleep 10
           done
           echo "::error::push に失敗しました"

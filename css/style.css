@@ -4893,3 +4893,6 @@ html[dir="rtl"] .nz-ladder li:not(:last-child)::after { content: "←"; right: a
 .fv-more { margin: 1.4rem 0 .6rem; }
 #g-form .gf-h + .gf-sub { margin-top: .8rem; }
 @media (min-width: 769px) { .cards-2x2 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+/* 「子どもにとって」の欄（2026-12-29 ユーザー指示）。節の題と前置きの下に置く1〜2文。意味の説明は site.html#for-children */
+.kd { margin-block: 1rem 1.4rem; max-width: 760px; }
+#idea .clubs-list { margin-block: .8rem; }
