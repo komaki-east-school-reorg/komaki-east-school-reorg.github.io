@@ -865,7 +865,7 @@ nav a:hover, nav a.active { background: rgba(255,255,255,.22); color: #fff; text
   font-size: .78rem;
   font-family: var(--heading-font);
   font-weight: 700;
-  white-space: nowrap;
+  overflow-wrap: anywhere;   /* 長い訳（ネパール語など）が幅360pxではみ出さないように（2026-12-29） */
 }
 .school-empty { font-size: .84rem; color: var(--text-muted); }
 .school-note { font-size: .78rem; color: var(--text-muted); margin-top: 1.2rem; line-height: 1.6; }
@@ -1788,7 +1788,7 @@ html.faq-filtering .faq-item:not(.is-filtered):last-of-type { border-bottom: non
 .data-table td { padding: .7rem 1rem; border-bottom: 1px solid var(--border); }
 .data-table tr:last-child td { border-bottom: none; }
 /* 学級の分かれ方の計算例（analysis.html #rev-k4、2026-11-04）。数字だけの小さな表なので横スクロールの枠に入れない。 */
-.rev-classfig { margin: 1rem 0; }
+.rev-classfig { margin: 1rem 0; overflow-x: auto; }
 .rev-classfig figcaption { font-size: .85rem; color: var(--text-muted); margin-bottom: .4rem; }
 .rev-classtable { max-width: 30rem; }
 .rev-classtable th, .rev-classtable td { text-align: center; padding: .5rem .6rem; }
@@ -2050,6 +2050,11 @@ footer {
   border-bottom: 1px solid var(--border);
   font-size: .9rem;
 }
+/* 長い部署名・リンクの訳が幅360pxではみ出さないように（2026-12-29） */
+.contact-row { flex-wrap: wrap; row-gap: .15rem; }
+.contact-row > .contact-label { max-width: 100%; }
+.contact-row > :not(.contact-label) { flex: 1 1 10rem; min-width: 0; overflow-wrap: anywhere; }
+.stat-box .num { overflow-wrap: anywhere; }
 .contact-row:last-child { border-bottom: none; }
 .contact-label {
   min-width: 72px;

@@ -22,6 +22,8 @@
    - LoGoフォーム（市の登録フォーム）：機械の取得には「安全な接続の確認中」の画面と 403 を
      返すので、生きていても毎回失敗に見える（2026-11-08）。フォームを案内している市の
      ページ（purattofo-mu/38222.html）は毎日の巡回で見ているので、変わればそちらで気づく。
+   - api.anthropic.com：パブコメジェネレータの AI の接続先で、読者が開くリンクではない。GET には
+     405 を返すので、毎回失敗に見える（2026-12-29）。
 
 ■ 切れたと判断するまで
    一時的な不調で騒がないよう、2週続けて失敗した URL だけを「切れている」とする。
@@ -53,6 +55,7 @@ SKIP_HOSTS = (
     "maps.google.co.jp", "google.com",
     "schema.org", "w3.org", "ogp.me",
     "logoform.jp",       # ボット確認の画面で 403 を返す（上の説明を参照）
+    "api.anthropic.com", # パブコメジェネレータの AI の接続先（リンクではない。GET には 405 を返す。js/pubcom.js）
     "goatcounter.com",   # 閲覧数の集計の送り先（リンクではない。js/main.js の COUNTER）
 )
 JST = timezone(timedelta(hours=9))
