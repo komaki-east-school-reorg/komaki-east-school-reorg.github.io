@@ -1,7 +1,9 @@
 {
  "description": "鮮度の台帳（2026-12-29）。節ごとに、何をもとに・だれが・何日ごとに確かめるかを書く。使い方は .github/scripts/freshness.py の冒頭。節を足したら必ず1件足す（site_lint.py が知らせる）。人が公式資料と照らして確かめたら checked に日付、who に「人」を書く。checked が null は、台帳に載せただけでまだ照らしていないという意味で、start から数える。",
  "start": "2026-12-29",
- "reviewed": {},
+ "reviewed": {
+  "community": "2026-12-29"
+ },
  "pages": {
   "about": {
    "about_why_h2": {
@@ -286,7 +288,8 @@
     "by": "hand",
     "days": 180,
     "basis": "市の地域協議会のページ",
-    "checked": null
+    "checked": "2026-12-29",
+    "who": "AI"
    },
    "comm_sec2_h2": {
     "by": "hand",
@@ -338,7 +341,8 @@
     "by": "hand",
     "days": 60,
     "basis": "東部まちづくり審議会の資料",
-    "checked": null
+    "checked": "2026-12-29",
+    "who": "AI"
    },
    "lgrp_h": {
     "by": "hand",
