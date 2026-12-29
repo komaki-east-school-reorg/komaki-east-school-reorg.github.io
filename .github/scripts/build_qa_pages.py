@@ -68,7 +68,9 @@ def items_of(text, src):
         ak = qk.replace("_q", "_a")
         if f'data-i18n-html="{ak}"' not in m.group("body"):
             continue
-        out.append({"m": m, "q": qk, "a": ak, "slug": qk.replace("_", "-"), "src": src})
+        # 答えの下に添えた図（figure.faq-fig、2026-12-29）は、1問のページにもそのまま載せる
+        fig = re.search(r'^[ \t]*<figure class="gf faq-fig".*?</figure>\n', m.group("body"), re.S | re.M)
+        out.append({"m": m, "q": qk, "a": ak, "slug": qk.replace("_", "-"), "src": src, "fig": fig.group(0) if fig else ""})
     return out
 
 
@@ -153,7 +155,7 @@ def page(it, prev, nxt, ja, header, share, footer):
     <div class="container" style="max-width:760px;">
       <div class="qa-single" id="{it["slug"]}">
         <div class="qa-single-a" data-i18n-html="{it["a"]}">{a_html}</div>
-      </div>
+{it["fig"]}      </div>
       <p class="event-page-note" data-i18n="recomposed_note">{htmlmod.escape(plain(ja["recomposed_note"]))}</p>
       <p><a class="card-link" href="{src["page"]}#{it["slug"]}" data-i18n="qa_page_back">ほかの質問といっしょに見る →</a></p>
       <div class="event-nav">

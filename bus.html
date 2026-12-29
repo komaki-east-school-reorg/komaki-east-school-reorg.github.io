@@ -298,6 +298,23 @@
         </table>
       </div>
       <p style="font-size:.82rem; color:var(--text-muted); margin-bottom:1.5rem;" data-i18n="bus_area_size_source">出典：『篠岡地区 学校再編だより』vol.3。桃花台東のほうが面積・利用者数とも大きく、バスエリアだけで15.1km²あります。</p>
+      <div class="gf-grid">
+      <figure class="gf" id="g-area">
+        <figcaption><h3 data-i18n="gf_ba_h">徒歩エリアとバスエリアの広さ</h3><p class="gf-sub" data-i18n="gf_ba_s">通学区域の面積（km²）です。</p></figcaption>
+        <ul class="gf-lg"><li><i class="gf-a1" aria-hidden="true"></i><span data-i18n="gf_ba_w">徒歩エリア</span></li><li><i class="gf-a2" aria-hidden="true"></i><span data-i18n="gf_ba_b">バスエリア</span></li></ul>
+        <ul class="gf-sl gf-sl--case">
+          <li><span class="gf-l"><span data-i18n="bus_area_west_label">桃花台西</span> <small dir="ltr">6.9</small></span><span class="gf-s" aria-hidden="true" style="--w:34"><i class="gf-a1" style="--v:3.5"></i><i class="gf-a2" style="--v:3.4"></i></span><span class="gf-n"><span><i class="gf-a1" aria-hidden="true"></i><span class="visually-hidden" data-i18n="gf_ba_w">徒歩エリア</span> 3.5</span><span><i class="gf-a2" aria-hidden="true"></i><span class="visually-hidden" data-i18n="gf_ba_b">バスエリア</span> 3.4</span></span></li>
+          <li><span class="gf-l"><span data-i18n="bus_area_east_label">桃花台東</span> <small dir="ltr">20.3</small></span><span class="gf-s" aria-hidden="true" style="--w:100"><i class="gf-a1" style="--v:5.2"></i><i class="gf-a2" style="--v:15.1"></i></span><span class="gf-n"><span><i class="gf-a1" aria-hidden="true"></i><span class="visually-hidden" data-i18n="gf_ba_w">徒歩エリア</span> 5.2</span><span><i class="gf-a2" aria-hidden="true"></i><span class="visually-hidden" data-i18n="gf_ba_b">バスエリア</span> 15.1</span></span></li>
+        </ul>
+      </figure>
+      <figure class="gf" id="g-riders">
+        <figcaption><h3 data-i18n="gf_bu_h">バスを使う見込みの児童</h3><p class="gf-sub" data-i18n="gf_bu_s">およその人数です。</p></figcaption>
+        <ul class="gf-h gf-r5">
+          <li><span class="gf-l"><span data-i18n="bus_area_west_label">桃花台西</span></span><span class="gf-t"><i style="--v:62.5" aria-hidden="true"></i><b><span data-i18n="bus_area_west_users">約100名</span></b></span></li>
+          <li><span class="gf-l"><span data-i18n="bus_area_east_label">桃花台東</span></span><span class="gf-t"><i style="--v:100" aria-hidden="true"></i><b><span data-i18n="bus_area_east_users">約160名</span></b></span></li>
+        </ul>
+      </figure>
+      </div>
 
       <!-- ===== 対象エリアの地図 =====
            形状は data/bus_map.geojson。出典が2系統あり、精度が違う:
@@ -620,6 +637,14 @@
           </tbody>
         </table>
       </div>
+      <figure class="gf gf-in" id="g-bids">
+        <figcaption><h3 data-i18n="gf_bid_h">金額を出した3社の入札額</h3><p class="gf-sub" data-i18n="gf_bid_s">円・税抜きです。指名した7社のうち、ほかの4社は辞退か未受領でした。</p></figcaption>
+        <ul class="gf-h gf-h--case gf-r5">
+          <li><span class="gf-l"><span lang="ja">あおい交通株式会社</span> <span class="badge-win" data-i18n="bus_operator_win">落札</span></span><span class="gf-t"><i style="--v:31.8" aria-hidden="true"></i><b>111,750,000</b></span></li>
+          <li><span class="gf-l"><span lang="ja">ゼットスタッフ株式会社</span></span><span class="gf-t"><i style="--v:92.1" aria-hidden="true"></i><b>323,800,000</b></span></li>
+          <li><span class="gf-l"><span lang="ja">姫観光バス株式会社</span></span><span class="gf-t"><i style="--v:100" aria-hidden="true"></i><b>351,540,000</b></span></li>
+        </ul>
+      </figure>
       <p style="font-size:.85rem; color:var(--text-muted); margin-top:1rem;" data-i18n="bus_operator_source">出典：あいち電子調達共同システム（物品等）入札結果詳細情報（案件番号 2605122321900712170）。『篠岡地区 学校再編だより』vol.4 にも「令和8年6月 スクールバス事業者との契約締結」と書かれています。</p>
     </div>
   </section>

@@ -6804,6 +6804,11 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
    ・data-ct（日本語の案件名）：訳した案件名に。訳は「これまでの意見募集」の一覧と同じ data/pubcom_history_i18n/<言語>.json。
      自動で載った案件（data-full＝市の題名）で短い訳が無いものは data/headline_i18n.json。無ければ日本語のまま */
 (function () {
+  // data-gantt="始まり|終わり"：期間の図に今日の線を引く（範囲の外なら引かない）
+  document.querySelectorAll('[data-gantt]').forEach(function (el) {
+    var r = el.getAttribute('data-gantt').split('|').map(Date.parse), v = (Date.now() - r[0]) / (r[1] - r[0]) * 100;
+    if (v >= 0 && v <= 100) { el.style.setProperty('--now', v.toFixed(1)); el.classList.add('has-now'); }
+  });
   var fills = document.querySelectorAll('[data-fill]'), days = document.querySelectorAll('time.gf-d'), names = document.querySelectorAll('[data-ct]');
   if (!fills.length && !days.length && !names.length) return;
   var lang = window.KomakiLang(), loc = {ja: 'ja-JP', en: 'en-US', pt: 'pt-BR', es: 'es-419', tl: 'fil', zh: 'zh-CN', th: 'th-TH-u-ca-gregory'}[lang] || [lang, 'en-US'];

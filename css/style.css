@@ -4243,8 +4243,10 @@ a.pch-name { color: var(--primary); }
 .gf .gf-h--yr li { grid-template-columns: 2.6rem minmax(0, 1fr); }
 .gf-h--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem 2rem; }
 .gf-t { display: flex; align-items: center; gap: .45rem; min-width: 0; border-inline-start: 1px solid var(--text-muted); }
-.gf-t i { flex: 0 0 auto; block-size: .85rem; inline-size: calc((100% - 3.2rem) * var(--v) / 100); background: var(--primary); border-start-end-radius: 4px; border-end-end-radius: 4px; }
+.gf-t i { flex: 0 0 auto; block-size: .85rem; inline-size: calc((100% - var(--gf-r, 3.2rem)) * var(--v) / 100); background: var(--primary); border-start-end-radius: 4px; border-end-end-radius: 4px; }
 .gf-t b { font-size: .84rem; line-height: 1.3; }
+.gf-r5 { --gf-r: 6.2rem; }  /* 棒の先の数字が長いとき（およその人数・金額）は、数字の場所を広く取る */
+.gf-r5 .gf-t b { white-space: nowrap; }
 .gf .gf-t--none { border-inline-start: 1px solid var(--border); padding-inline-start: .5rem; font-size: .78rem; color: var(--text-muted); }
 .gf i.gf-c0 { background: var(--primary); }
 .gf i.gf-c1 { background: var(--gf-1); }
@@ -4286,7 +4288,7 @@ a.pch-name { color: var(--primary); }
 .gf-sl { display: grid; gap: .8rem; }
 .gf-sl li { display: grid; grid-template-columns: 4.2rem minmax(0, 1fr); gap: .15rem .8rem; align-items: center; }
 .gf .gf-sl--case li { grid-template-columns: minmax(0, 1fr); }
-.gf-s { display: flex; gap: 2px; block-size: 1rem; }
+.gf-s { display: flex; gap: 2px; block-size: 1rem; inline-size: calc(var(--w, 100) * 1%); }  /* --w：全体の量も比べるときの長さ */
 .gf-s i { flex: var(--v) 0 0; min-inline-size: 3px; }
 .gf-s i:last-child { border-start-end-radius: 4px; border-end-end-radius: 4px; }
 .gf-n { display: flex; flex-wrap: wrap; gap: 0 .9rem; font-size: .8rem; }
@@ -4300,6 +4302,11 @@ a.pch-name { color: var(--primary); }
 .gf-w-mail, .gf-k-later { background: var(--gf-3); }
 .gf-w-hand, .gf-k-out { background: var(--gf-4); }
 .gf-k-explain { background: var(--gf-0); }
+.gf-a1 { background: var(--gf-1); }
+.gf-a2 { background: var(--gf-2); }
+.gf-a3 { background: var(--gf-3); }
+.gf-a4 { background: var(--gf-4); }
+.gf-a0 { background: var(--gf-0); }
 /* 濃さの表 */
 .gf-heat { inline-size: 100%; table-layout: fixed; border-collapse: separate; border-spacing: 2px; font-size: .74rem; text-align: center; }
 .gf-heat th { font-weight: 400; color: var(--text-muted); }
@@ -4311,12 +4318,37 @@ a.pch-name { color: var(--primary); }
 /* 期間の帯 */
 .gf-gantt ul { display: grid; gap: .5rem; }
 .gf-gantt li, .gf .gf-ticks { display: grid; grid-template-columns: minmax(8rem, 21rem) minmax(0, 1fr); gap: .1rem .9rem; align-items: center; margin: 0; }
-.gf-gantt .gf-l small { display: block; margin: 0; }
+.gf-gantt .gf-l small { display: block; inline-size: fit-content; margin: 0; }
 .gf-tk { display: flex; font-size: .74rem; color: var(--text-muted); }
-.gf-tk span { flex: 1 1 0; }
+.gf-tk span { flex: 1 1 0; min-width: 0; white-space: nowrap; }
 .gf-g { position: relative; align-self: stretch; min-block-size: 1.4rem; background: repeating-linear-gradient(to right, var(--border) 0 1px, transparent 1px calc(100% / var(--n))); }
 .gf-g i { position: absolute; inset-inline-start: calc(var(--a) * 1%); inline-size: calc(var(--v) * 1%); min-inline-size: 4px; block-size: .85rem; inset-block-start: calc(50% - .425rem); background: var(--primary); border-radius: 4px; }
 .gf-now .gf-g i { background: var(--gf-1); }
+/* 終わりの月が資料に無い期間は先を薄く、時期が未定の行は点線の枠だけ。--now は js/main.js の CHART TEXT が入れる今日の位置 */
+.gf-open .gf-g i { background: linear-gradient(to right, var(--primary) 35%, transparent); }
+[dir="rtl"] .gf-open .gf-g i { background: linear-gradient(to left, var(--primary) 35%, transparent); }
+.gf-tbd .gf-g { background: none; border: 1px dashed var(--gf-0); border-radius: 4px; }
+.gf-gantt.has-now .gf-g::after { content: ""; position: absolute; inset-block: -.25rem; inset-inline-start: calc(var(--now) * 1%); inline-size: 2px; background: var(--gf-4); }
+.gf-gantt.has-now .gf-tbd .gf-g::after { content: none; }
+/* 学校の行き先（左の学校 → 右の学校）。左右の行の高さをそろえ、線の端が行の真ん中に来る */
+.gf-flow { display: grid; grid-template-columns: minmax(0, 12rem) minmax(2rem, 9rem) minmax(0, 1fr); }
+.gf-flow + .gf-flow { margin-block-start: 1.4rem; }
+.gf .gf-flow ul { display: grid; grid-auto-rows: 1fr; }
+.gf-flow li { display: flex; flex-direction: column; justify-content: center; min-width: 0; margin-block: .25rem; padding: .45rem .7rem; border: 1px solid var(--border); border-radius: var(--radius-sm); font-size: .84rem; line-height: 1.5; overflow-wrap: anywhere; }
+.gf-flow li[class] { background: none; border-inline-start-width: 5px; }
+.gf-flow li.gf-a1 { border-color: var(--gf-1); }
+.gf-flow li.gf-a2 { border-color: var(--gf-2); }
+.gf-flow li b { font-size: .95rem; color: var(--primary-dark); }
+.gf-flow li small { color: var(--text-muted); }
+.gf-flow svg { inline-size: 100%; block-size: 100%; min-block-size: 0; }
+.gf-flow path { fill: none; stroke: var(--gf-1); stroke-width: 2.5; vector-effect: non-scaling-stroke; }
+.gf-flow path.gf-a2 { stroke: var(--gf-2); }
+[dir="rtl"] .gf-flow svg { transform: scaleX(-1); }
+/* 文の間に置く図と、Q&A の答えの下の図（答えを開いたときだけ出す） */
+.gf-in { margin-block: 1.4rem; }
+.faq-fig { display: none; margin: 0 1.3rem 1.1rem; }
+.faq-a.open ~ .faq-fig { display: block; }
+.qa-single .faq-fig { display: block; margin: 1.4rem 0 0; }
 /* 小さな図の並び */
 .gf-ps { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(14rem, 100%), 1fr)); gap: 1.4rem 1.8rem; }
 .gf-ps--3 { grid-template-columns: repeat(auto-fit, minmax(min(17rem, 100%), 1fr)); }
@@ -4343,6 +4375,9 @@ a.pch-name { color: var(--primary); }
   .gf-h2h > span:first-child:empty { display: none; }
   .gf-gantt li, .gf .gf-ticks { grid-template-columns: minmax(0, 1fr); }
   .gf-ticks > span:empty { display: none; }
+  .gf-tk .gf-tk-m { visibility: hidden; }
+  .gf-flow { grid-template-columns: minmax(0, 6.4rem) 2rem minmax(0, 1fr); }
+  .gf-flow li { padding: .4rem .5rem; font-size: .78rem; }
   .gf-heat { border-spacing: 1px; font-size: .68rem; }
   .gf-heat tr > :first-child { inline-size: 2.3rem; }
   .gf-v li { font-size: .68rem; }
@@ -4352,6 +4387,7 @@ a.pch-name { color: var(--primary); }
   .gf-heat td[style] { border: 1px solid CanvasText; background: Canvas; color: CanvasText; }
 }
 @media print {
+  .faq-fig { display: block; }
   .gf { break-inside: avoid; }
   .gf i, .gf-heat td, .gf-tl li::before { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
 }
