@@ -14,11 +14,11 @@
 | `.../shisei/shisei/2/index.html` | public comments (パブリックコメント) — the 出典 line of the パブリックコメント（意見募集） corner on `community.html#pubcom` (moved from `council.html` on 2026-12-28), built in `js/main.js` PUBCOM (added 2026-12-02 on the user's instruction; confined to `community.html` / `js/main.js` by `CITY_PAGE_ONLY`). The year indexes and case pages under it are reached only by the auto-list title links in `data/pubcom.json` (`official_links.py`) |
 | `.../shigikai/index.html` | Komaki City Council top page — `council.html` only, in the 市議会の公式ページ line under the 出典 box (added 2026-10-26 on the user's instruction; `CITY_PAGE_ONLY`). The pages under it (会議録, PDFs) stay forbidden |
 | `.../shigikai/houkoku/43556.html` | 市議会だより (the council newsletter page) — `council.html` only, same line (added 2026-10-26 on the user's instruction; `CITY_PAGE_ONLY`). The newsletter PDFs it lists stay forbidden |
-| `.../kyoiku/bunkazai/52305.html` | こまき歴史発見館 (the city's history museum on Lapio 4F, Cultural Properties Division) — `community.html` (#legacy) and `analysis.html` (#rev-legacy) only, linked from the museum's name in the 大山廃寺 / 古窯 cards and proposal 8 (added 2026-10-31 on the user's instruction; `CITY_PAGE_ONLY`) |
+| `.../kyoiku/bunkazai/52305.html` | こまき歴史発見館 (the city's history museum on Lapio 4F, Cultural Properties Division) — `history.html` (#legacy; moved from community.html on 2026-12-29) and `analysis.html` (#rev-legacy) only, linked from the museum's name in the 大山廃寺 / 古窯 cards and proposal 8 (added 2026-10-31 on the user's instruction; `CITY_PAGE_ONLY`) |
 | `.../shisei/jyohokokai/kaigikoukai/4/53024.html` | 令和8年度第3回 東部まちづくり審議会の会議資料のページ — `community.html` `#tobu-kousou` の出典行 **only** (added 2026-11-15 on the user's instruction; `CITY_PAGE_ONLY`). The PDFs attached to it stay forbidden |
 | `.../soshiki/kyoiku/kyouikusoumu/303/shinooka_gsaihen/51199.html` | 「篠岡地区学校再編計画【こども版】」のページ — `about.html#kids-plan` **only** (added 2026-12-27 with the user's permission; `CITY_PAGE_ONLY`). The two PDFs on it (小学生向け / 中学生向け) are not linked directly |
 
-**地域のレガシーのカードの出典（2026-11-22 ユーザー指示、community.html だけ）：市の4ページ shiteibunkazai/1/9109.html・shiteibunkazai/4/9128.html・sisetuunnei/2_1/3492.html・dragons/51869.html と、komakici.jp・dragons.jp・www.kashiwabara.co.jp・www.blue-style.com・komaki2.jp の各1〜2ページ（`LEGACY_SOURCES`）。PDF へは今までどおり直リンクしない。**
+**地域のレガシーのカードの出典（2026-11-22 ユーザー指示、history.html だけ（2026-12-29 に community.html から節ごと移した））：市の4ページ shiteibunkazai/1/9109.html・shiteibunkazai/4/9128.html・sisetuunnei/2_1/3492.html・dragons/51869.html と、komakici.jp・dragons.jp・www.kashiwabara.co.jp・www.blue-style.com・komaki2.jp の各1〜2ページ（`LEGACY_SOURCES`）。PDF へは今までどおり直リンクしない。**
 
 ```bash
 grep -rn "city\.komaki\.aichi\.jp" *.html js/*.js \
@@ -51,7 +51,7 @@ grep -rn "mext\.go\.jp" *.html js/*.js data/i18n/*.json \
 `PERMITTED_MEXT_LINKS` and `MEXT_PAGES` in `auto_gates.py` enforce both halves of that rule, and the link check now also scans `data/i18n/*.json` — for non-Japanese readers the link that actually renders comes from the dictionary, not from the HTML.
 
 
-**地域のレガシーの各カードの出典（2026-11-22 ユーザー指示。community.html だけ）で追加した市のページ：**
+**地域のレガシーの各カードの出典（2026-11-22 ユーザー指示。history.html だけ（2026-12-29 に community.html から節ごと移した））で追加した市のページ：**
 - `event_1/midokoro/shiminshikinomori/16376.html`
 - `event_1/midokoro/shiminshikinomori/16809.html`
 - `soshiki/kyoiku/bunkazai/1_1/2/bunkazai/shiteibunkazai/2/9116.html`
@@ -75,6 +75,6 @@ grep -rn "mext\.go\.jp" *.html js/*.js data/i18n/*.json \
 - `soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/purattofo-mu/trial/reiwa6nendo/45889.html`
 - `soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/purattofo-mu/trial/reiwa6nendo/46053.html`
 - `soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/purattofo-mu/trial/reiwa6nendo/48386.html`
-ほかに愛知県2ページ（旧桃花台線・風景群リスト）と葵エンジニアリング「地名の由来」9ページ（`LEGACY_SOURCES`）。PDF へは直リンクしない。新篠岡音頭の出典は YouTube の音源1本だけ（`https://www.youtube.com/watch?v=h_WC-X5YbuE`、2026-11-22 ユーザー指示。`YOUTUBE_LEGACY`、community.html だけ）。作詞・作曲者や歌い手の名前は書かない。
+ほかに愛知県2ページ（旧桃花台線・風景群リスト）と葵エンジニアリング「地名の由来」9ページ（`LEGACY_SOURCES`）。PDF へは直リンクしない。新篠岡音頭の出典は YouTube の音源1本だけ（`https://www.youtube.com/watch?v=h_WC-X5YbuE`、2026-11-22 ユーザー指示。`YOUTUBE_LEGACY`、history.html と shinooka.html だけ）。作詞・作曲者や歌い手の名前は書かない。
 
-- `kyoiku/bunkazai/1_1/2/bunkazai/shiteibunkazai/1/9103.html`（`shiteibunkazai/1/9103.html`、篠岡古窯跡群）と、国立国会図書館サーチの1件 `ndlsearch.ndl.go.jp/books/R100000001-I23111100253640`（『篠岡古窯址群』、昭和46〜47年。古窯のカードの出典、community.html だけ）。
+- `kyoiku/bunkazai/1_1/2/bunkazai/shiteibunkazai/1/9103.html`（`shiteibunkazai/1/9103.html`、篠岡古窯跡群）と、国立国会図書館サーチの1件 `ndlsearch.ndl.go.jp/books/R100000001-I23111100253640`（『篠岡古窯址群』、昭和46〜47年。古窯のカードの出典、history.html だけ（2026-12-29 に community.html から節ごと移した））。

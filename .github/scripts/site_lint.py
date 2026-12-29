@@ -192,7 +192,7 @@ def unused_keys():
     out = []
     for k in ja:
         base = k[:-len("__after")] if k.endswith("__after") else k
-        if base in used or re.match(r"meta_(title|desc)_", k):
+        if base in used or re.match(r"(meta_(title|desc)|og_image_alt)_", k):
             continue
         # js やスクリプトが名前で（または接頭辞＋番号で）参照しているキー
         if re.search(r"['\"]%s['\"]" % re.escape(base), blob):
@@ -625,7 +625,7 @@ def quiz_more_ok(more, page):
 def quiz_data():
     """東部たんけんクイズ：全言語で同じ問い、3択、飛び先が実在、テーマが均等、学校再編・行政の語が無い。"""
     out = []
-    page = open("community.html", encoding="utf-8").read()
+    page = open("history.html", encoding="utf-8").read()
     base = None
     for f in sorted(glob.glob("data/quiz/*.json")):
         name = os.path.basename(f)
@@ -759,7 +759,7 @@ def quiz_gen_check(page=None):
     正解がちょうど1つになる条件を確かめ、組み立てられる問題の数（問いの数・選択肢の組み合わせの数）を返す。"""
     from itertools import combinations
     from math import comb
-    page = page or open("community.html", encoding="utf-8").read()
+    page = page or open("history.html", encoding="utf-8").read()
     out = []
     F = json.load(open("data/quiz_facts.json", encoding="utf-8"))
     langs = [os.path.basename(f)[:-5] for f in glob.glob("data/quiz/*.json")]

@@ -543,7 +543,7 @@ nav a:hover, nav a.active { background: rgba(255,255,255,.22); color: #fff; text
 .hero .hero-site-link.hero-quiz-link, .hero .hero-site-link.hero-pcg-link { background: var(--accent); border-color: var(--accent); color: var(--primary-dark); box-shadow: 0 2px 6px rgba(0,0,0,.28); }
 .hero .hero-site-link.hero-quiz-link:hover, .hero .hero-site-link.hero-pcg-link:hover { background: #e6c04a; border-color: #e6c04a; }
 .hero .hero-site-link.hero-quiz-link:focus-visible, .hero .hero-site-link.hero-pcg-link:focus-visible { background: #e6c04a; outline: 2px solid #fff; outline-offset: 2px; }
-.page-hero p.page-hero-quiz { margin-top: .85rem; opacity: 1; }
+.page-hero p.page-hero-quiz { margin-top: .85rem; opacity: 1; display: flex; flex-wrap: wrap; gap: .55rem; }
 .page-quiz-link { display: inline-block; max-width: 100%; padding: .45rem 1.15rem; border: 1.5px solid var(--accent); border-radius: var(--radius-pill); background: var(--accent); color: var(--primary-dark); font-weight: 700; font-size: .88rem; line-height: 1.35; text-decoration: none; box-shadow: 0 2px 6px rgba(0,0,0,.28); }
 .page-quiz-link:hover { background: #e6c04a; border-color: #e6c04a; color: var(--primary-dark); }
 .page-quiz-link:focus-visible { background: #e6c04a; outline: 2px solid #fff; outline-offset: 2px; }
@@ -721,7 +721,9 @@ nav a:hover, nav a.active { background: rgba(255,255,255,.22); color: #fff; text
   .hero .hero-count-meta { font-size: .76rem; line-height: 1.45; }
 }
 
-#legacy-temples { scroll-margin-top: calc(var(--header-h, 72px) + 12px); }
+#legacy-temples,
+/* 地域のレガシーと東部の記録のカード（クイズ・季節のリンク・ほかのページから直接開かれる）も、頭がヘッダに隠れないように（2026-12-29） */
+.leg-cards > .card[id] { scroll-margin-top: calc(var(--header-h, 72px) + 12px); }
 .town-lookup { margin-top: 2rem; scroll-margin-top: calc(var(--header-h, 72px) + 12px); }
 .tl-head { display: grid; grid-template-columns: minmax(0, 1fr) 8rem; gap: 1rem; align-items: center; }
 .tl-head-text { min-width: 0; }

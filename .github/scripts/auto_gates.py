@@ -117,12 +117,12 @@ PERMITTED_LINKS = ("303/index.html", "sasaeai/3/3_2/index.html",
                    "jp/shigikai/houkoku/43556.html",
                    "kyoiku/bunkazai/52305.html",
                    "kaigikoukai/4/53024.html",
-                   # 10〜14本目＝地域のレガシーのカードの出典（2026-11-22 ユーザー指示。community.html だけ）
+                   # 10〜14本目＝地域のレガシーのカードの出典（2026-11-22 ユーザー指示。history.html だけ — 2026-12-29 に community.html から節ごと移した）
                    "shiteibunkazai/1/9109.html",
                    "shiteibunkazai/4/9128.html", "sisetuunnei/2_1/3492.html",
                    "dragons/51869.html",
                    "shiteibunkazai/1/9103.html",
-                   # 地域のレガシーの各カードの出典（2026-11-22 ユーザー指示。community.html だけ）
+                   # 地域のレガシーの各カードの出典（2026-11-22 ユーザー指示。history.html だけ — 2026-12-29 に community.html から節ごと移した）
                    "event_1/midokoro/shiminshikinomori/16376.html",
                    "event_1/midokoro/shiminshikinomori/16809.html",
                    "soshiki/kyoiku/bunkazai/1_1/2/bunkazai/shiteibunkazai/2/9116.html",
@@ -157,40 +157,40 @@ CITY_PAGE_ONLY = {"purattofo-mu/38222.html": ("community.html",),
                   "jp/shigikai/houkoku/43556.html": ("council.html",),
                   # 8つ目＝こまき歴史発見館（文化財課、ラピオ4階。2026-10-31 ユーザー指示）。
                   # 地域のレガシー（community.html）と既存校のレガシー（analysis.html）の本文でだけ使う
-                  "kyoiku/bunkazai/52305.html": ("community.html", "analysis.html"),
+                  "kyoiku/bunkazai/52305.html": ("history.html", "analysis.html"),
                   # 9つ目＝令和8年度第3回 東部まちづくり審議会の会議資料のページ（2026-11-15 ユーザー指示）。
                   # community.html#tobu-kousou（東部振興構想の見直しと桃花台の土地利用）の出典行だけに使う。
                   # 個別記事だがユーザーが明示して許可した。添付の PDF へは今までどおり直リンクしない
                   "kaigikoukai/4/53024.html": ("community.html",),
-                  "event_1/midokoro/shiminshikinomori/16376.html": ("community.html",),
-                  "event_1/midokoro/shiminshikinomori/16809.html": ("community.html",),
-                  "soshiki/kyoiku/bunkazai/1_1/2/bunkazai/shiteibunkazai/2/9116.html": ("community.html",),
-                  "soshiki/kyoiku/bunkazai/1_1/2/bunkazai/shiteibunkazai/3/9118.html": ("community.html",),
-                  "soshiki/kyoiku/bunkazai/1_1/2/bunkazai/shiteibunkazai/4/9137.html": ("community.html",),
-                  "soshiki/kyoiku/bunkazai/1_1/2/bunkazai/shiteibunkazai/4/9146.html": ("community.html",),
-                  "soshiki/kyoiku/kyouikusoumu/303/52402.html": ("community.html",),
+                  "event_1/midokoro/shiminshikinomori/16376.html": ("history.html",),
+                  "event_1/midokoro/shiminshikinomori/16809.html": ("history.html",),
+                  "soshiki/kyoiku/bunkazai/1_1/2/bunkazai/shiteibunkazai/2/9116.html": ("history.html",),
+                  "soshiki/kyoiku/bunkazai/1_1/2/bunkazai/shiteibunkazai/3/9118.html": ("history.html",),
+                  "soshiki/kyoiku/bunkazai/1_1/2/bunkazai/shiteibunkazai/4/9137.html": ("history.html",),
+                  "soshiki/kyoiku/bunkazai/1_1/2/bunkazai/shiteibunkazai/4/9146.html": ("history.html",),
+                  "soshiki/kyoiku/kyouikusoumu/303/52402.html": ("history.html",),
                   "soshiki/kyoiku/kyouikusoumu/303/shinooka_gsaihen/51199.html": ("about.html",),
-                  "soshiki/toshiseisakubu/kouen/1/8/1/35746.html": ("community.html",),
-                  "soshiki/toshiseisakubu/kouen/1/8/1/tikukouen/22276.html": ("community.html",),
-                  "soshiki/toshiseisakubu/toshikeikaku/1/1_1/toshikeikan/5901.html": ("community.html",),
-                  "soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/46417.html": ("community.html",),
-                  "soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/35668.html": ("community.html",),
-                  "soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/45200.html": ("community.html",),
-                  "soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/51859.html": ("community.html",),
-                  "soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/kyoudouteianjigyou/index.html": ("community.html",),
-                  "soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/purattofo-mu/machidukurisemina/46283.html": ("community.html",),
-                  "soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/purattofo-mu/trial/reiwa4nendo/39361.html": ("community.html",),
-                  "soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/purattofo-mu/trial/reiwa4nendo/39418.html": ("community.html",),
-                  "soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/purattofo-mu/trial/reiwa5nendo/43097.html": ("community.html",),
-                  "soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/purattofo-mu/trial/reiwa6nendo/45800.html": ("community.html",),
-                  "soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/purattofo-mu/trial/reiwa6nendo/45889.html": ("community.html",),
-                  "soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/purattofo-mu/trial/reiwa6nendo/46053.html": ("community.html",),
-                  "soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/purattofo-mu/trial/reiwa6nendo/48386.html": ("community.html",),
-                  "shiteibunkazai/1/9103.html": ("community.html",),
-                  "shiteibunkazai/1/9109.html": ("community.html",),
-                  "shiteibunkazai/4/9128.html": ("community.html",),
-                  "sisetuunnei/2_1/3492.html": ("community.html",),
-                  "dragons/51869.html": ("community.html",)}
+                  "soshiki/toshiseisakubu/kouen/1/8/1/35746.html": ("history.html",),
+                  "soshiki/toshiseisakubu/kouen/1/8/1/tikukouen/22276.html": ("history.html",),
+                  "soshiki/toshiseisakubu/toshikeikaku/1/1_1/toshikeikan/5901.html": ("history.html",),
+                  "soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/46417.html": ("history.html",),
+                  "soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/35668.html": ("history.html",),
+                  "soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/45200.html": ("history.html",),
+                  "soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/51859.html": ("history.html",),
+                  "soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/kyoudouteianjigyou/index.html": ("history.html",),
+                  "soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/purattofo-mu/machidukurisemina/46283.html": ("history.html",),
+                  "soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/purattofo-mu/trial/reiwa4nendo/39361.html": ("history.html",),
+                  "soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/purattofo-mu/trial/reiwa4nendo/39418.html": ("history.html",),
+                  "soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/purattofo-mu/trial/reiwa5nendo/43097.html": ("history.html",),
+                  "soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/purattofo-mu/trial/reiwa6nendo/45800.html": ("history.html",),
+                  "soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/purattofo-mu/trial/reiwa6nendo/45889.html": ("history.html",),
+                  "soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/purattofo-mu/trial/reiwa6nendo/46053.html": ("history.html",),
+                  "soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/purattofo-mu/trial/reiwa6nendo/48386.html": ("history.html",),
+                  "shiteibunkazai/1/9103.html": ("history.html",),
+                  "shiteibunkazai/1/9109.html": ("history.html",),
+                  "shiteibunkazai/4/9128.html": ("history.html",),
+                  "sisetuunnei/2_1/3492.html": ("history.html",),
+                  "dragons/51869.html": ("history.html",)}
 # 6b で使う：市のページの完全なパス（上の PERMITTED_LINKS と同じ9本。増やすときは両方に足す）
 CITY_PATHS = {
     "/admin/soshiki/kyoiku/kyouikusoumu/303/index.html",
@@ -233,7 +233,7 @@ CITY_PATHS = {
     "/admin/soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/purattofo-mu/trial/reiwa6nendo/46053.html",
     "/admin/soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/purattofo-mu/trial/reiwa6nendo/48386.html",
 }
-# 地域のレガシーのカードの出典（2026-11-22 ユーザー指示）。市以外のページ。community.html だけ、このパスだけ
+# 地域のレガシーのカードの出典（2026-11-22 ユーザー指示）。市以外のページ。history.html だけ、このパスだけ
 LEGACY_SOURCES = {
     "komakici.jp": {"/dantaijouhou/ちごりんの里山/", "/2024/03/31/20240331/"},
     "dragons.jp": {"/news/2026/26052701.php"},
@@ -278,7 +278,7 @@ PERMITTED_HOSTS = {
     "logoform.jp",                                 # 東部まちづくりプラットフォームの登録フォーム
     "peare-toukadai.jp",                           # 地域の取組「会場の案内」
     "komakici.jp", "dragons.jp", "www.kashiwabara.co.jp", "www.blue-style.com", "komaki2.jp", "www.pref.aichi.jp", "www.aoi-eng.co.jp", "www.youtube.com", "ndlsearch.ndl.go.jp",   # 地域のレガシーの出典（LEGACY_SOURCES、community.html だけ）
-    "syouunji.net",                                # 祥雲寺の公式サイト（SHOUNJI_PATHS、community.html だけ）
+    "syouunji.net",                                # 祥雲寺の公式サイト（SHOUNJI_PATHS、history.html だけ）
     "akiba.busshin.or.jp",                         # 福厳寺 あきば大祭（AKIBA_PATHS、data/community_actions.json だけ）
     "www.komaki-bunka.or.jp",                      # 地域の取組の発信元（パスは BUNKA_PATHS、data/community_actions.json だけ）
     "maps.google.co.jp",                           # 地図の検索語リンク
@@ -759,13 +759,13 @@ def main():
             if host not in PERMITTED_HOSTS:
                 host_violations.append(f"{p}: 許可リストにないホスト {host}")
             elif host == "www.youtube.com":
-                # 新篠岡音頭のレコード音源の1本だけ（2026-11-22 ユーザー指示。community.html と、2026-11-24 から歌詞を引用した shinooka.html だけ）
-                if m.group(2) != YOUTUBE_LEGACY or p not in ("community.html", "shinooka.html"):
+                # 新篠岡音頭のレコード音源の1本だけ（2026-11-22 ユーザー指示。history.html と、2026-11-24 から歌詞を引用した shinooka.html だけ）
+                if m.group(2) != YOUTUBE_LEGACY or p not in ("history.html", "shinooka.html"):
                     host_violations.append(f"{p}: 許可外の YouTube のURL {m.group(2)[:60]}")
             elif host in LEGACY_SOURCES:
                 from urllib.parse import unquote
                 path = unquote(re.split(r"[?#]", m.group(2), 1)[0])
-                if path not in LEGACY_SOURCES[host] or p != "community.html":
+                if path not in LEGACY_SOURCES[host] or p != "history.html":
                     host_violations.append(f"{p}: 地域のレガシーの出典以外のURL {host}{path[:60]}")
             elif host == "www.city.kasugai.lg.jp":
                 path = re.split(r"[?#]", m.group(2), 1)[0]
@@ -779,7 +779,7 @@ def main():
                     host_violations.append(f"{p}: 許可外の福厳寺 あきば大祭のURL {path[:80]}")
             elif host == "syouunji.net":
                 path = re.split(r"[?#]", m.group(2), 1)[0] or "/"
-                if path not in SHOUNJI_PATHS or p != "community.html":
+                if path not in SHOUNJI_PATHS or p != "history.html":
                     host_violations.append(f"{p}: 許可外の福厳寺 あきば大祭のURL {path[:80]}")
             elif host == "api.anthropic.com":
                 path = re.split(r"[?#]", m.group(2), 1)[0]

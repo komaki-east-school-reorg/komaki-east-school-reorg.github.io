@@ -43,8 +43,7 @@ AFTER_SUFFIX = "__after"
 #   share_*            … 全ページ共通の共有ボタン（main.js が組み立てる）
 RUNTIME_KEYS = [
     "og_image_alt",       # 共有カードの画像の代替テキスト（i18n.js の applyPageMeta、2026-11-11）
-    "og_image_alt_pubcom", "og_image_alt_quiz", "og_image_alt_map", "og_image_alt_schedule",
-    "og_image_alt_bus", "og_image_alt_faq", "og_image_alt_community", "og_image_alt_history",   # 専用のカード画像の代替テキスト（2026-12-15）
+    # og_image_alt_<ページID>（専用のカード画像の代替テキスト）は keys_for_page() がそのページの分だけ足す（2026-12-29）
     "tr_footer",          # TRANSLATION HELP（外国語表示のフッタの一行、main.js。2026-11-08）
     "table_scroll_hint",  # TABLE SCROLL HINT（横長の表の合図、main.js。2026-11-07）
     "search_h",           # SITE SEARCH（全ページ、main.js。2026-11-05）
@@ -135,7 +134,7 @@ def keys_for_page(path, all_keys):
     pid = page_id(path)
     with open(path, encoding="utf-8") as f:
         used = set(KEY_RE.findall(f.read()))
-    used |= {f"meta_title_{pid}", f"meta_desc_{pid}"}
+    used |= {f"meta_title_{pid}", f"meta_desc_{pid}", f"og_image_alt_{pid}"}
     used |= set(RUNTIME_KEYS)
     used |= {k + AFTER_SUFFIX for k in list(used)}
     return {k for k in used if k in all_keys}

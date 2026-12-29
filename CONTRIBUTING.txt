@@ -40,7 +40,7 @@
       https://www.city.komaki.aichi.jp/shigikai/houkoku/43556.html
       ※(6)(7) は 2026-10-26 に追加（ユーザー指示）。配下の会議録・だよりの PDF は不可のまま。
         auto_gates.py の CITY_PAGE_ONLY が council.html に限っている。
-  (8) こまき歴史発見館（文化財課、ラピオ4階）＝community.html の「地域のレガシー」と
+  (8) こまき歴史発見館（文化財課、ラピオ4階）＝history.html の「地域のレガシー」と
       analysis.html の「既存校のレガシーを引き継ぐ」の本文でのみ使用
       https://www.city.komaki.aichi.jp/admin/soshiki/kyoiku/bunkazai/52305.html
       ※2026-10-31 に追加（ユーザー指示）。auto_gates.py の CITY_PAGE_ONLY が2ページに限っている。
@@ -235,7 +235,7 @@
     共有ボタンの送り先は「出典」ではないので、本文から引用してはいけない。
     増やすときは auto_gates.py・CLAUDE.md・README.md も同時に更新すること。
 
-■ 地域のレガシーのカードの出典（2026-11-22 ユーザー指示、community.html だけ）：市の4ページ shiteibunkazai/1/9109.html・shiteibunkazai/4/9128.html・sisetuunnei/2_1/3492.html・dragons/51869.html と、komakici.jp・dragons.jp・www.kashiwabara.co.jp・www.blue-style.com・komaki2.jp の各1〜2ページ（`LEGACY_SOURCES`）。PDF へは今までどおり直リンクしない。
+■ 地域のレガシーのカードの出典（2026-11-22 ユーザー指示、history.html だけ（2026-12-29 に community.html から節ごと移した））：市の4ページ shiteibunkazai/1/9109.html・shiteibunkazai/4/9128.html・sisetuunnei/2_1/3492.html・dragons/51869.html と、komakici.jp・dragons.jp・www.kashiwabara.co.jp・www.blue-style.com・komaki2.jp の各1〜2ページ（`LEGACY_SOURCES`）。PDF へは今までどおり直リンクしない。
 
 ■ 許可URLを増やすとき
   次の4か所を必ず同時に更新する（片方だけ直すと検証が誤検知する）：
@@ -571,7 +571,7 @@
       AUTO DATE STATUS への並べ替え処理の復活のいずれか。
 
 
-**地域のレガシーの各カードの出典（2026-11-22 ユーザー指示。community.html だけ）で追加した市のページ：**
+**地域のレガシーの各カードの出典（2026-11-22 ユーザー指示。history.html だけ（2026-12-29 に community.html から節ごと移した））で追加した市のページ：**
 - `event_1/midokoro/shiminshikinomori/16376.html`
 - `event_1/midokoro/shiminshikinomori/16809.html`
 - `soshiki/kyoiku/bunkazai/1_1/2/bunkazai/shiteibunkazai/2/9116.html`
@@ -595,9 +595,9 @@
 - `soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/purattofo-mu/trial/reiwa6nendo/45889.html`
 - `soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/purattofo-mu/trial/reiwa6nendo/46053.html`
 - `soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/purattofo-mu/trial/reiwa6nendo/48386.html`
-ほかに愛知県2ページ（旧桃花台線・風景群リスト）と葵エンジニアリング「地名の由来」9ページ（`LEGACY_SOURCES`）。PDF へは直リンクしない。新篠岡音頭の出典は YouTube の音源1本だけ（`https://www.youtube.com/watch?v=h_WC-X5YbuE`、2026-11-22 ユーザー指示。`YOUTUBE_LEGACY`、community.html だけ）。作詞・作曲者や歌い手の名前は書かない。
+ほかに愛知県2ページ（旧桃花台線・風景群リスト）と葵エンジニアリング「地名の由来」9ページ（`LEGACY_SOURCES`）。PDF へは直リンクしない。新篠岡音頭の出典は YouTube の音源1本だけ（`https://www.youtube.com/watch?v=h_WC-X5YbuE`、2026-11-22 ユーザー指示。`YOUTUBE_LEGACY`、history.html と shinooka.html だけ）。作詞・作曲者や歌い手の名前は書かない。
 
-- `kyoiku/bunkazai/1_1/2/bunkazai/shiteibunkazai/1/9103.html`（`shiteibunkazai/1/9103.html`、篠岡古窯跡群）と、国立国会図書館サーチの1件 `ndlsearch.ndl.go.jp/books/R100000001-I23111100253640`（『篠岡古窯址群』、昭和46〜47年。古窯のカードの出典、community.html だけ）。
+- `kyoiku/bunkazai/1_1/2/bunkazai/shiteibunkazai/1/9103.html`（`shiteibunkazai/1/9103.html`、篠岡古窯跡群）と、国立国会図書館サーチの1件 `ndlsearch.ndl.go.jp/books/R100000001-I23111100253640`（『篠岡古窯址群』、昭和46〜47年。古窯のカードの出典、history.html だけ（2026-12-29 に community.html から節ごと移した））。
 
 - `akiba.busshin.or.jp/`（福厳寺 あきば大祭の公式サイトのトップだけ。`data/community_actions.json` の発信元に限る。`AKIBA_PATHS`、2026-11-22 ユーザー指示）
-- `syouunji.net/about/`（祥雲寺の公式サイトの1ページ。`community.html` の `#legacy-shoun` の出典に限る。`SHOUNJI_PATHS`、2026-11-23 ユーザー指示）
+- `syouunji.net/about/`（祥雲寺の公式サイトの1ページ。`history.html` の `#legacy-shoun` の出典に限る。`SHOUNJI_PATHS`、2026-11-23 ユーザー指示）

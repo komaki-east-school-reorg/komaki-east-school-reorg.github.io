@@ -1,4 +1,4 @@
-/* ===== QUIZ（東部たんけんクイズ。index.html・community.html・quiz.html。2026-11-22） =====
+/* ===== QUIZ（東部たんけんクイズ。index.html・history.html・quiz.html。2026-11-22） =====
    問題は data/quiz/<言語>.json（o の先頭が正解、ui は画面の文言）。つながりは data/quiz_meta.json。
    先に5問を決めず、1問答えるごとに次の1問を選ぶ。
    ・難しさは1〜5。問いは場所・話題ごとの「道」に、かんたん→むずかしいの順で並ぶ。
@@ -391,9 +391,9 @@
     return b;
   }
   function moreHref(id) {
-    var p = String(id).split('#');   // 「ページ#id」なら そのページ、「id」だけなら community.html
+    var p = String(id).split('#');   // 「ページ#id」なら そのページ、「id」だけなら history.html（地域のレガシー）
     if (p.length === 2) return pageUrl(p[0], '#' + p[1]);
-    return document.getElementById(id) ? '#' + id : pageUrl('community.html', '#' + id);
+    return document.getElementById(id) ? '#' + id : pageUrl('history.html', '#' + id);
   }
   /* お店の問題なら、その店の id（地図の data/shops.json と同じ）。手書きの問いは quiz_meta.json の spots、組み立てた問題は正解の事実 */
   function spotOf(q) {
@@ -522,7 +522,7 @@
     });
     return b;
   }
-  /* トップと community.html の枠から専用ページへ（説明文のすぐ下） */
+  /* トップと history.html の枠から専用ページへ（説明文のすぐ下） */
   function drawPageLink() {
     if (isPage || !ui.page) return;
     if (!pageLink) {
@@ -626,7 +626,7 @@
       if (!q.gen && ui.ask) stage.appendChild(askButton(q));   // 組み立てた問題は同じ問いを作り直せないので出さない
     }
   }
-  /* 記録を消す（専用ページのマップの下と、トップ・community.html の枠の難易度の行。2026-12-02 ユーザー指示） */
+  /* 記録を消す（専用ページのマップの下と、トップ・history.html の枠の難易度の行。2026-12-02 ユーザー指示） */
   function hasRecord() {
     return state.rounds > 0 || Object.keys(state.seen).length > 0;
   }
@@ -719,7 +719,7 @@
       draw();
       drawMap();
     }).catch(function (e) {
-      // 黙って捨てない。2026-12-15〜19、ここで例外が隠れてトップと community.html の枠が出ないことに気づけなかった
+      // 黙って捨てない。2026-12-15〜19、ここで例外が隠れてトップと history.html の枠が出ないことに気づけなかった
       if (window.console && console.error) console.error('quiz:', e);
       if (!byId) box.hidden = true;
     });

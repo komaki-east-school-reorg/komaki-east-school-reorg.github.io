@@ -711,7 +711,8 @@
       "shown_in": [
         "community.html",
         "nationwide.html",
-        "pubcom.html"
+        "pubcom.html",
+        "history.html"
       ]
     },
     {
@@ -956,7 +957,8 @@
         "kind": "article_contact"
       },
       "shown_in": [
-        "community.html"
+        "community.html",
+        "history.html"
       ]
     },
     {
@@ -971,7 +973,8 @@
         "match": "総合運動場（市民球場）"
       },
       "shown_in": [
-        "community.html"
+        "community.html",
+        "history.html"
       ]
     },
     {

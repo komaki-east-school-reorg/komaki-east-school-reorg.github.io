@@ -7,7 +7,14 @@
     review: ['analysis.html', ['rev-gaps', 'rev-power', 'rev-quality', 'rev-skills', 'rev-history',
                                'rev-nation', 'rev-should', 'rev-ideas', 'rev-highschool']],
     analysis: ['review.html', ['rev-open']],   // 質問集は 2026-11-09 に review.html へ移した
-    index: ['site.html', ['site-intro', 'app', 'spread', 'feedback', 'privacy']]
+    index: ['site.html', ['site-intro', 'app', 'spread', 'feedback', 'privacy']],
+    // 2026-12-29：地域のレガシー（季節・カード・クイズの枠）を community.html から history.html へまるごと移した
+    community: ['history.html', ['legacy', 'legacy-shinooka', 'legacy-hist', 'legacy-kama', 'legacy-peach', 'legacy-tkpark',
+                'legacy-tower', 'legacy-sky', 'legacy-ryokudo', 'legacy-temples', 'legacy-bonote', 'legacy-matsuri',
+                'legacy-fest', 'legacy-fukugonji', 'legacy-okusa', 'legacy-shoun', 'legacy-ondo', 'legacy-music',
+                'legacy-momo', 'legacy-budou', 'legacy-cochin', 'legacy-winery', 'legacy-hotaru', 'legacy-mame',
+                'legacy-chigorin', 'legacy-shiki', 'legacy-stadium', 'legacy-farm', 'legacy-karuta', 'east-quiz',
+                'east-quiz-h', 'season-line']]
   };
   // 移り先で id が変わったもの：「ページ#古いid」→「新しいページ#新しいid」
   // （2026-11-07：都市計画の動き（東部地域）を analysis.html から community.html へ移した）

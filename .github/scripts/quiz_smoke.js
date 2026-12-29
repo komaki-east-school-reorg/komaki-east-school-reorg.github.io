@@ -1,6 +1,6 @@
 /* 東部たんけんクイズが3ページで表示されるかの点検（2026-12-19）。site_lint.py の quiz_runs が呼ぶ。
    ブラウザの代わりに最小限の仮の画面を用意して js/quiz.js をそのまま動かし、
-     トップ・community.html（#quiz-map が無い）／quiz.html（#quiz-map がある）
+     トップ・history.html（#quiz-map が無い）／quiz.html（#quiz-map がある）
    のどちらでも #east-quiz の hidden が外れ、問題と選択肢3つが出るかを見る。外部にはアクセスしない。
    あわせて、今日の1問（全員同じ・次の日は別のテーマ）、?quiz= のリンク、まちがえた問題だけの回も見る（2026-12-19）。
    2026-12-15〜19、quiz.html にしか無い #quiz-map を全ページで読みにいき、2ページの枠が消えていた。
@@ -55,7 +55,7 @@ const text = (stage, cls) => (part(stage, cls) || { text: '' }).text;
 async function run(lang, isQuizPage) {
   const { box, stage, errors } = await open(lang, isQuizPage);
   const opts = part(stage, 'east-quiz-opts');
-  const where = (isQuizPage ? 'quiz.html' : 'index.html・community.html') + '（' + lang + '）';
+  const where = (isQuizPage ? 'quiz.html' : 'index.html・history.html') + '（' + lang + '）';
   if (errors.length) return where + ': エラー — ' + errors[0];
   if (box.hidden) return where + ': クイズの枠が表示されない';
   if (!opts || opts.kids.length !== 3 || opts.kids.some((b) => !b.text)) return where + ': 問題か選択肢3つが出ていない';

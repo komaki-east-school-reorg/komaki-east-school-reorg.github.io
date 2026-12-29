@@ -55,10 +55,10 @@ def jdate(d):
 
 
 def more_href(more):
-    """js/quiz.js の moreHref と同じ：「ページ#id」ならそのページ、「id」だけなら community.html。"""
+    """js/quiz.js の moreHref と同じ：「ページ#id」ならそのページ、「id」だけなら history.html。"""
     if "#" in more:
         return more
-    return "community.html#" + more
+    return "history.html#" + more
 
 
 def today():
