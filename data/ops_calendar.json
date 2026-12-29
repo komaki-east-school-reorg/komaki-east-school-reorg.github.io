@@ -6,14 +6,14 @@
       "due": "2026-12-01",
       "notice_days": 7,
       "title": "閲覧数を増やす計画：題名と説明文を検索語に合わせる",
-      "how": "① 週次の利用状況（📈）と Search Console から、週の閲覧数・参照元・入口ページ・表示回数が多いのにクリックの少ない検索語を書き出す（目標の数字は決めない） ② その検索語をもとに meta_title_* / meta_desc_*（13辞書）を書き直す（宣伝文にしない）→ build_page_dicts.py・build_manifest.py・build_search_index.py。紙の案内は作らない（2026-11-16 ユーザー決定）。"
+      "how": "① GoatCounter の画面の数字（ユーザーから受け取る。週報のメールは 2026-12-29 に廃止）と Search Console から、週の閲覧数・参照元・入口ページ・表示回数が多いのにクリックの少ない検索語を書き出す（目標の数字は決めない） ② その検索語をもとに meta_title_* / meta_desc_*（13辞書）を書き直す（宣伝文にしない）→ build_page_dicts.py・build_manifest.py・build_search_index.py。紙の案内は作らない（2026-11-16 ユーザー決定）。"
     },
     {
       "id": "reach-tools-review",
       "due": "2027-01-18",
       "notice_days": 7,
       "title": "ツール2ページ（パブコメジェネレータ・クイズ）と map・schedule の検索・AI対策の効き目を見て、ほかのページに広げるか決める",
-      "how": "2026-12-15 に題名・説明文・構造化データ（WebApplication／Quiz）・JS なしで読む本文（build_tool_static.py）・llms.txt の「ツール」の節・専用のカード画像を入れた。（同日 map.html・schedule.html にも題名・説明文・構造化データ・llms・専用画像を広げた）① Search Console で pubcom.html・quiz.html・map.html・schedule.html が登録され、「パブコメ」「クイズ」「桃花台」「桃花台東小学校」「学校再編 いつ」などを含む語で表示が出ているか（数字はユーザーから受け取る。目標の数字は決めない） ② 週報（📈）の参照元に検索・AI（chatgpt.com・perplexity.ai など）が出ているか ③ 主な AI に「小牧市 パブコメ 書き方」などを尋ねて引用されるか。効いていれば docs/claude/seo.md「ツールのページを単独で見つけてもらう」の候補（題名＝about・schedule・map・clubs／JS なしの本文＝map・schedule・index・community／構造化データ＝schedule・map・history・shinooka／カード画像＝faq・schedule・map・review）から順番を決めてユーザーに計画を出す。 ※クイズの利用の数字（quiz/finish・quiz/page など）は 2026-12-15〜12-19 の分を使わない（トップと community.html で枠が出ない不具合があり、遊んでいなくても quiz/finish が数えられることがあった）。"
+      "how": "2026-12-15 に題名・説明文・構造化データ（WebApplication／Quiz）・JS なしで読む本文（build_tool_static.py）・llms.txt の「ツール」の節・専用のカード画像を入れた。（同日 map.html・schedule.html にも題名・説明文・構造化データ・llms・専用画像を広げた）① Search Console で pubcom.html・quiz.html・map.html・schedule.html が登録され、「パブコメ」「クイズ」「桃花台」「桃花台東小学校」「学校再編 いつ」などを含む語で表示が出ているか（数字はユーザーから受け取る。目標の数字は決めない） ② GoatCounter の画面の参照元（ユーザーから受け取る。週報は 2026-12-29 に廃止）に検索・AI（chatgpt.com・perplexity.ai など）が出ているか ③ 主な AI に「小牧市 パブコメ 書き方」などを尋ねて引用されるか。効いていれば docs/claude/seo.md「ツールのページを単独で見つけてもらう」の候補（題名＝about・schedule・map・clubs／JS なしの本文＝map・schedule・index・community／構造化データ＝schedule・map・history・shinooka／カード画像＝faq・schedule・map・review）から順番を決めてユーザーに計画を出す。 ※クイズの利用の数字（quiz/finish・quiz/page など）は 2026-12-15〜12-19 の分を使わない（トップと community.html で枠が出ない不具合があり、遊んでいなくても quiz/finish が数えられることがあった）。"
     },
     {
       "id": "first-reorg-opening",
@@ -44,22 +44,14 @@
       "repeat": "monthly",
       "notice_days": 0,
       "title": "月初の点検",
-      "how": "① Search Console を見る（API は使っていない）② 週次の「利用状況」報告（📈）に目を通す ③ 地域の取組の Instagram を人が見て、新しい催しがあれば反映する（機械では読まない）④ about.html#nearby の時点表記（about_nearby_asof）と now_asof を今月に合わせる必要がないか ⑤ 開いたままの Issue を片付ける。"
-    },
-    {
-      "id": "tobu-pubcom-close",
-      "due": "2026-12-28",
-      "notice_days": 3,
-      "covers": "auto-expires-2026-12-28",
-      "title": "東部振興構想中間見直し（案）の意見募集の囲みが自動で隠れる・結果と決定を待って書き直す",
-      "how": "community.html#tobu-kousou の .kz-pubcom と index.html の .kz-line（data-expires=2026-12-28）が隠れる。HTML から消し、キー comm_kz_pc_* / idx_kz_line を13辞書から外す。意見と市の考え方・構想の決定が公表されたら、節の本文・時点（comm_kz_asof）・analysis の rev_e7_* / rev_p8_*・質問集 rev_o41〜43 を見直す。桃花台地区計画の変更は 2026年12月 公聴会 → 2027年6月 決定の予定（決まったら「案」を外す）。年度の切り替えは fetch_news.py が「令和N年度」の索引を自動で選ぶので手作業は要らない（2026-12-02）。"
+      "how": "① Search Console を見る（API は使っていない）② GoatCounter の画面で閲覧数を見る（週報のメールは 2026-12-29 に廃止） ③ 地域の取組の Instagram を人が見て、新しい催しがあれば反映する（機械では読まない）④ about.html#nearby の時点表記（about_nearby_asof）と now_asof を今月に合わせる必要がないか ⑤ 開いたままの Issue を片付ける。"
     },
     {
       "id": "pubcom-result-2027",
       "due": "2027-03-08",
       "notice_days": 0,
       "title": "12月〜1月に終わった意見募集4件の結果が公表されたか確かめる",
-      "how": "53096（東部振興構想）・53093（教育大綱）・53074（わたまち）・53002（ハーモニー5）。これまでの例では終了から36〜62日で公表される。data/pubcom.json の result が付いていない案件があれば、市の案件ページを開いて確かめる（題名や書き方が変わって build_pubcom.py が見落としていないか）。公表されていれば、全ページの知らせ（main.js の MY COMMENT）が出ることも見る。"
+      "how": "53096（東部振興構想）・53093（教育大綱）・53074（わたまち）・53002（ハーモニー5）。これまでの例では終了から36〜62日で公表される。data/pubcom.json の result が付いていない案件があれば、市の案件ページを開いて確かめる（題名や書き方が変わって build_pubcom.py が見落としていないか）。公表されていれば、全ページの知らせ（main.js の MY COMMENT）が出ることも見る。 東部振興構想（53096）は、結果か構想の決定が公表されたら community.html#tobu-kousou も見直す：意見募集の囲み comm_kz_pc_*（2026-12-29 に「終わりました」へ書き直し済み。消さない）・節の本文・時点（comm_kz_asof）・analysis の rev_e7_* / rev_p8_*・質問集 rev_o41〜43。桃花台の地区計画の変更は 2026年12月 公聴会 → 2027年6月 決定の予定（決まったら「案」を外す）。"
     },
     {
       "id": "akiba-taisai",

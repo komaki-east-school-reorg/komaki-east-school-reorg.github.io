@@ -153,7 +153,7 @@ sitemap.xml                 全11ページのサイトマップ。各URLに14言
 .github/scripts/build_nearby_komaki.py 小牧市の篠岡地区以外の地区の学校再編の掲載（nearby_komaki.json）をスナップショットから組み立てる。市サーバへのアクセスなし。--check あり（auto_gates.py check 14b）。
 .github/scripts/fetch_kasugai.py 春日井市「小中学校の適正規模等について」の索引と配下を毎日取得し、スナップショットと kasugai_reorg.json を書く。3〜5秒あける。
 .github/scripts/check_contacts.py   data/contacts.jsonの連絡先を市・県・国の公表ページと突き合わせるスクリプト。--fixで電話・FAX番号だけ自動修正（部署名は翻訳があるので手で直す）。exit 0=一致/3=食い違い/1=エラー。
-.github/scripts/check_reach.py      週1回の利用状況レポート（GoatCounter の閲覧数・はてなブックマーク数・Bluesky の公開検索）。X・Instagram 等は取りに行かずリンクだけ載せる。数字はコミットしない。
+.github/scripts/check_reach.py      利用状況のレポート（手で動かしたときだけ。GoatCounter の閲覧数・はてなブックマーク数・Bluesky の公開検索）。X・Instagram 等は取りに行かずリンクだけ載せる。数字はコミットしない。
 .github/scripts/check_links.py      外部リンクの死活確認。Instagram・Facebook・共有ボタンの送り先・Googleマップは見ない。記録は data/link_check.json。exit 0=問題なし/3=切れあり/1=エラー。
 .github/scripts/check_fetch_health.py    data/fetch_status.json を読み、36時間以上確かめていない／取れなかった取得元を報告する（check-fetch.yml が使う）。exit 0=正常・3=問題あり。
 .github/scripts/check_ai_auth.py         AI（Claude）の手順が続けて失敗していないかを、GitHub の実行の記録から確かめる（check-fetch.yml が使う）。AI は呼ばない
@@ -171,7 +171,7 @@ sitemap.xml                 全11ページのサイトマップ。各URLに14言
 .github/scripts/auto_gates.py       自動更新のガードレール検証（編集範囲・スキーマ・ja/enキー一致・こどもモード1行の長さ・ページ別辞書の鮮度・外部リンク規則・出典実在チェック）。exit 0=合格/3=変更なし/1=不合格。
 .github/scripts/auto_report.py      自動更新のPR本文・事後報告コメントをevidence.json/verdict.jsonから生成するスクリプト。
 .github/workflows/check-contacts.yml 毎週1回、担当部署の連絡先を公表ページと照合するワークフロー定義。番号の変更は自動コミット、部署名の変更はIssueで知らせる。
-.github/workflows/check-reach.yml    毎週月曜 7:10 JST に check_reach.py を回し、メール（だめなら Issue）で届けるワークフロー定義。Secret GOATCOUNTER_TOKEN が無ければ閲覧数は省く。
+.github/workflows/check-reach.yml    手で動かしたときだけ check_reach.py を回し、報告をアーティファクトに残すワークフロー定義（毎週のメールは 2026-12-29 に廃止。閲覧数は GoatCounter の画面で見る）。
 .github/ISSUE_TEMPLATE/feedback.yml  読者の声の窓口（index.html#feedback）の Issue フォーム。公開されること・個人情報を書かないことを冒頭に明記。
 .github/ISSUE_TEMPLATE/translation.yml  翻訳の修正提案の窓口（site.html#translation）の Issue フォーム（ラベル translation）。公開されること・個人情報を書かないことを冒頭に明記。
 .github/scripts/site_lint.py            サイトの点検（止めない検査）。使われていない辞書のキー・訳の抜け・言語一覧・meta description・画像の属性・版の表記・文中の数・day:true・古い「時点」・「市民」の表記・HANDOVER.md との食い違いを一覧にする（check-site.yml が週1回使う）。辞書に無いキーとサイト内リンク切れの2つは auto_gates.py check 28・29 からも呼ばれる。exit 0=なし・3=あり。

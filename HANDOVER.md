@@ -29,7 +29,6 @@ GitHub の Issue（通知メールが届きます）と、メールで届きま�
 | ☎️ 担当部署の連絡先に変化 | 月曜 | 番号は自動で直っています。部署名・所在地の変化は、公表ページで確かめてから `data/contacts.json`・掲載ページ・13辞書を手で直します。**取得の一時的な失敗のこともある**ので、まず出所ページを開いて確かめます |
 | 🔗 外部リンク切れ | 月曜（2週続けて開けないとき） | リンク先を開いて確かめます。移転先が発信元の公表で分かれば差し替え、分からなければリンクを外します（推測で URL を作らない） |
 | 🧹 サイトの点検 | 月曜（気になる所があるとき） | 急ぎません。書いてある所を手の空いたときに直し、直したら閉じます（使われていない辞書のキー、訳の抜け、古い「時点」表記、文中の数と実数の食い違いなど）。手元では `python3 .github/scripts/site_lint.py` |
-| 📈 利用状況（メール） | 月曜 | 目を通すだけ。使われていない機能を見直す材料にします |
 | 🧩 クイズの問題の候補 | 木曜（候補があるとき） | 出どころを開いて確かめ、採用するものだけ日本語・こどもむけ・英語（`data/quiz/` の ja・ja-kids・en）と `data/quiz_meta.json`（難しさとつながり）に足し、残りの言語は `python3 .github/scripts/i18n_job.py collect` → 訳 → `apply` で `data/quiz/` の15枚にそろえます。お店を足す・消すときは、地図と共通の `data/shops.json` も直して `python3 .github/scripts/build_shops.py` を回します。不要なら閉じます。自動では公開されません |
 | 💡 新機能アイデア（メール） | 毎朝 | 採用するものだけ実装します。採用しなければ何もしなくてよい |
 | 【ご意見】【翻訳】 | 読者が送ったとき | ご意見は読んで閉じます。翻訳の修正提案は、その言語のそのキーを直し、**同じキーを英語でも確かめます**（誤りは英語から広がるため）。表記の決まりなら `data/term_rules.json` に1行足します。 |
@@ -77,11 +76,11 @@ python3 .github/scripts/auto_gates.py            # 全体の検査（「許可�
 | 名前 | 何に使うか | 無いとき |
 |---|---|---|
 | `CLAUDE_CODE_OAUTH_TOKEN` | 自動更新・見出しの翻訳・先に公開した文の翻訳・新機能アイデア・パブコメの要約の AI | AI の手順だけ飛ばされます（検知 Issue は立つ）。毎日の点検が Issue「🔑 AI の処理が止まっています」で知らせます。**切れたら `claude setup-token` で作り直し、Secrets に入れ直す**（直ると、翌日の点検で Issue は閉じます） |
-| `SMTP_HOST` / `SMTP_USER` / `SMTP_PASS`（任意 `SMTP_PORT` / `MAIL_TO` / `MAIL_FROM`） | アイデアと利用状況のメール | Issue で届きます |
-| `GOATCOUNTER_TOKEN` | 利用状況の報告の閲覧数 | 閲覧数を省いて報告します |
+| `SMTP_HOST` / `SMTP_USER` / `SMTP_PASS`（任意 `SMTP_PORT` / `MAIL_TO` / `MAIL_FROM`） | 毎朝の新機能アイデアのメール | Issue で届きます |
+| `GOATCOUNTER_TOKEN` | 手で動かす利用状況の報告（`check-reach.yml`）の閲覧数 | 閲覧数を省いて報告します |
 | 変数 `AUTO_MERGE` | `false` で自動マージを止める | 未設定＝マージする |
 
-ほか：GitHub Pages（公開）、GoatCounter（`komaki-saihen`、閲覧数）、はてなスター。
+ほか：GitHub Pages（公開）、GoatCounter（`komaki-saihen`、閲覧数。週報のメールは 2026-12-29 に廃止し、数字は GoatCounter の画面で見ます）、はてなスター。
 
 ## 7. 困ったとき
 
