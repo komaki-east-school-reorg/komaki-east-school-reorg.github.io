@@ -97,6 +97,14 @@
       "notice_days": 7,
       "title": "地域クラブ：部活動の移行の最新の資料を確かめる",
       "how": "市の部活動検討委員会（毎年1〜2月ごろ）の資料・会議録と、スポーツ庁の取組状況の調査を見て、clubs.html の clubs_kmk_*・clubs_nat_*・図 g-tenkai・g-bukatsu を直す。令和9年9月の開始が決まったら clubs_s1_p2 も。"
+    },
+    {
+      "id": "bus-level4",
+      "due": "06-15",
+      "repeat": "yearly",
+      "notice_days": 7,
+      "title": "スクールバス：自動運転と運転手確保の最新の数を確かめる",
+      "how": "bus.html#autonomous の図 g-level4（レベル4の実装の数、国の目標）、小牧市の実証の表、「登下校の実例は見つかっていない」の時点（bus_at_can3）と、bus.html#drivers（NPO「ラポール」の図 g-rapport と人数を含む）を、国土交通省・小牧市・文部科学省の新しい資料で直す。"
     }
   ]
 }

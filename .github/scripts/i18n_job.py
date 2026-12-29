@@ -4,7 +4,7 @@
 14の辞書（data/i18n/*.json、各約45万字）を開いて1つずつ直すのをやめ、
 「訳が要る文だけを抜き出す → まとめて訳す → 検査して一度に流し込む」にする。
 
-  python3 .github/scripts/i18n_job.py collect [--since REF] [--keys k1,k2] [--pending-only]
+  python3 .github/scripts/i18n_job.py collect [--since REF] [--keys k1,k2] [--pending-only] [--limit N]
       訳が要るものを auto_i18n/job.json に書く。対象は
         ・ja.json で REF（既定 HEAD）から足された・変わったキー（その言語の値も同時に変えてあれば除く）
         ・data/i18n_pending.json に残っているキー（日本語・英語で先に公開した分）
@@ -400,6 +400,12 @@ def cmd_collect(args):
         out_items[eid] = {**it, "context": ctx, "pages": ["schedule.html（予定の名前・1行）"]}
     out_items.update(qz_items)
     out_items.update(up_items)
+    # 一度に訳す件数の上限（GitHub の自動翻訳は多すぎると AI の手数の上限で落ちる。残りは次の回が拾う）
+    if "--limit" in args:
+        limit = int(args[args.index("--limit") + 1])
+        if len(out_items) > limit:
+            print(f"{len(out_items)} 件のうち {limit} 件だけを今回の分にします（残りは次の回）。")
+            out_items = dict(list(out_items.items())[:limit])
 
     os.makedirs(os.path.dirname(out_path) or ".", exist_ok=True)
     job = {"rules": RULES + (QUIZ_RULES if qz_items else ""),

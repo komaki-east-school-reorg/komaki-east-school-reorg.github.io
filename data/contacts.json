@@ -1059,7 +1059,8 @@
         "match": "ワクティブこまき"
       },
       "shown_in": [
-        "clubs.html"
+        "clubs.html",
+        "community.html"
       ]
     },
     {
@@ -1075,6 +1076,36 @@
       },
       "shown_in": [
         "clubs.html"
+      ]
+    },
+    {
+      "id": "city-kotsu",
+      "level": "city",
+      "name": "都市政策部　都市整備課　交通政策係",
+      "location": "小牧市役所　東庁舎2階",
+      "tel": "0568-76-1138",
+      "fax": "0568-71-1481",
+      "source": "https://www.city.komaki.aichi.jp/admin/soshiki/toshiseisakubu/toshiseibi/2/6/50134.html",
+      "probe": {
+        "kind": "article_contact"
+      },
+      "shown_in": [
+        "bus.html"
+      ]
+    },
+    {
+      "id": "shakyo-vc",
+      "level": "city",
+      "name": "小牧市社会福祉協議会　ボランティアセンター",
+      "tel": "0568-77-0636",
+      "source": "https://komaki-shakyo.or.jp/fac-center-volanteer/index.html",
+      "probe": {
+        "kind": "text",
+        "check_tel": true,
+        "match": "ボランティアセンター"
+      },
+      "shown_in": [
+        "community.html"
       ]
     }
   ]

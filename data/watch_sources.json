@@ -32,6 +32,8 @@
   {"id": "kinrou", "url": "https://www.city.komaki.aichi.jp/admin/soshiki/fumei/2/4901.html", "every": "monthly", "pages": ["clubs"]},
   {"id": "shimin-dantai", "url": "https://www.city.komaki.aichi.jp/admin/soshiki/kenkouikigai/sasaeai/3/3/2/9201.html", "every": "monthly", "pages": ["clubs"]},
   {"id": "lobby", "url": "https://www.city.komaki.aichi.jp/admin/soshiki/tobu/kouminnkan/2/1/10295.html", "every": "monthly", "pages": ["clubs"]},
-  {"id": "wactive", "url": "https://www.city.komaki.aichi.jp/admin/soshiki/kenkouikigai/sasaeai/3/3/terrace/29297.html", "every": "monthly", "pages": ["clubs"]}
+  {"id": "wactive", "url": "https://www.city.komaki.aichi.jp/admin/soshiki/kenkouikigai/sasaeai/3/3/terrace/29297.html", "every": "monthly", "pages": ["clubs"]},
+  {"id": "shinooka-terasu", "url": "https://www.city.komaki.aichi.jp/admin/soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/51854.html", "every": "monthly", "pages": ["community", "bus", "clubs"]},
+  {"id": "partnership", "url": "https://www.city.komaki.aichi.jp/admin/soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubutiikimatidukuripa-tona-shippuseido/45556.html", "every": "monthly", "pages": ["community"]}
  ]
 }

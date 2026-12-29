@@ -135,6 +135,9 @@ PERMITTED_LINKS = ("303/index.html", "sasaeai/3/3_2/index.html",
                    "soshiki/kenkouikigai/sasaeai/3/3/2/9201.html",
                    "soshiki/tobu/kouminnkan/2/1/10295.html",
                    "soshiki/kenkouikigai/sasaeai/3/3/terrace/29297.html",
+                   # しのおかてらす・パートナーシップ制度（2026-12-29 ユーザー指示）。community.html だけ
+                   "soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/51854.html",
+                   "soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubutiikimatidukuripa-tona-shippuseido/45556.html",
                    "kyoiku/bunkazai/52305.html",
                    "kaigikoukai/4/53024.html",
                    # 10〜14本目＝地域のレガシーのカードの出典（2026-11-22 ユーザー指示。history.html だけ — 2026-12-29 に community.html から節ごと移した）
@@ -196,6 +199,8 @@ CITY_PAGE_ONLY = {"purattofo-mu/38222.html": ("community.html",),
                   "soshiki/kenkouikigai/sasaeai/3/3/2/9201.html": ("clubs.html",),
                   "soshiki/tobu/kouminnkan/2/1/10295.html": ("clubs.html",),
                   "soshiki/kenkouikigai/sasaeai/3/3/terrace/29297.html": ("clubs.html",),
+                  "soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/51854.html": ("community.html",),
+                  "soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubutiikimatidukuripa-tona-shippuseido/45556.html": ("community.html",),
                   # 8つ目＝こまき歴史発見館（文化財課、ラピオ4階。2026-10-31 ユーザー指示）。
                   # 地域のレガシー（history.html）と既存校のレガシー（analysis.html）の本文でだけ使う
                   "kyoiku/bunkazai/52305.html": ("history.html", "analysis.html"),
@@ -235,6 +240,8 @@ CITY_PAGE_ONLY = {"purattofo-mu/38222.html": ("community.html",),
                   "sisetuunnei/2_1/3492.html": ("history.html",),
                   "dragons/51869.html": ("history.html",)}
 # 6b で使う：市のページの完全なパス（上の PERMITTED_LINKS と同じ9本。増やすときは両方に足す）
+# ワクティブこまき（市の施設）の団体紹介。NPO「ラポール」の記事1つを bus.html だけに（2026-12-29 ユーザー指示）
+KOMAKICI_PATHS = {"/2023/07/20/rapo-rureport/": "bus.html"}
 CITY_PATHS = {
     "/admin/soshiki/kyoiku/kyouikusoumu/303/index.html",
     "/admin/soshiki/kyoiku/kyouikusoumu/303/shinooka_gsaihen/51199.html",
@@ -263,6 +270,8 @@ CITY_PATHS = {
     "/admin/soshiki/toshiseisakubu/kouen/1/2/1/8699.html",
     "/admin/soshiki/fumei/2/4901.html",
     "/admin/soshiki/kenkouikigai/sasaeai/3/3/2/9201.html",
+    "/admin/soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubumatidukurinyu-su/51854.html",
+    "/admin/soshiki/toshiseisakubu/toubumachidukuri/tobumachidukurisingikai/toubutiikimatidukuripa-tona-shippuseido/45556.html",
     "/admin/soshiki/tobu/kouminnkan/2/1/10295.html",
     "/admin/soshiki/kenkouikigai/sasaeai/3/3/terrace/29297.html",
     "/admin/soshiki/kyoiku/bunkazai/52305.html",
@@ -861,6 +870,9 @@ def main():
                 # 新篠岡音頭のレコード音源の1本だけ（2026-11-22 ユーザー指示。history.html と、2026-11-24 から歌詞を引用した shinooka.html だけ）
                 if m.group(2) != YOUTUBE_LEGACY or p not in ("history.html", "shinooka.html"):
                     host_violations.append(f"{p}: 許可外の YouTube のURL {m.group(2)[:60]}")
+            elif host == "komakici.jp" and re.split(r"[?#]", m.group(2), 1)[0] in KOMAKICI_PATHS:
+                if not (p == KOMAKICI_PATHS[re.split(r"[?#]", m.group(2), 1)[0]] or p.startswith("data/")):
+                    host_violations.append(f"{p}: ワクティブこまきの団体紹介は bus.html だけ")
             elif host in LEGACY_SOURCES:
                 from urllib.parse import unquote
                 path = unquote(re.split(r"[?#]", m.group(2), 1)[0])

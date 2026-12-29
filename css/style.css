@@ -1223,6 +1223,9 @@ nav a:hover, nav a.active { background: rgba(255,255,255,.22); color: #fff; text
 .clubs-open-h { font-weight: 700; font-size: .92rem; color: var(--primary); margin-bottom: .5rem; }
 .clubs-list { margin: 0; padding-inline-start: 1.2rem; }
 .clubs-list li { font-size: .92rem; line-height: 1.85; margin-bottom: .3rem; color: var(--text-muted); }
+/* 列が少なく、スマホの幅に収まる表 */
+.table-wrap .data-table.data-table--fit { min-width: 0; width: 100%; }
+.table-wrap .data-table.data-table--fit :is(th, td) { white-space: normal; min-width: 0; padding-inline: .7rem; }
 .clubs-src { font-size: .82rem; color: var(--text-muted); margin-top: 1rem; }
 
 /* ことばメモ（about.html #glossary）。こどもむけ表示にしても残る言葉を、

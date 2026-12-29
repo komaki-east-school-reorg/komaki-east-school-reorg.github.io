@@ -31,7 +31,7 @@ python3 -m http.server 8000
 
 ## Validation checks (run before every commit)
 
-**1. External links** — the authoritative lists are `PERMITTED_LINKS` / `CITY_PATHS` / `PERMITTED_HOSTS` and the other `PERMITTED_*` tables in `.github/scripts/auto_gates.py` (check 6 / 6b). In short: only the 59 permitted city pages (6 index pages + article pages the user allowed), **never a PDF**, MEXT only on `nationwide.html`, each Instagram account / club site / other domain only on its listed pages, share endpoints built only in `js/main.js` and never cited as sources. **Adding a URL or domain means updating `auto_gates.py`, `docs/claude/links.md`, `CONTRIBUTING.txt` rule 1 and `README.md` together** (`site_lint.py` `permitted_sync` checks that the city URLs appear in the docs). The full table, the grep commands and the per-page details are in `docs/claude/links.md`.
+**1. External links** — the authoritative lists are `PERMITTED_LINKS` / `CITY_PATHS` / `PERMITTED_HOSTS` and the other `PERMITTED_*` tables in `.github/scripts/auto_gates.py` (check 6 / 6b). In short: only the 61 permitted city pages (6 index pages + article pages the user allowed), **never a PDF**, MEXT only on `nationwide.html`, each Instagram account / club site / other domain only on its listed pages, share endpoints built only in `js/main.js` and never cited as sources. **Adding a URL or domain means updating `auto_gates.py`, `docs/claude/links.md`, `CONTRIBUTING.txt` rule 1 and `README.md` together** (`site_lint.py` `permitted_sync` checks that the city URLs appear in the docs). The full table, the grep commands and the per-page details are in `docs/claude/links.md`.
 
 **2. i18n JSON syntax** — parse every translation file, not just the ones you edited.
 

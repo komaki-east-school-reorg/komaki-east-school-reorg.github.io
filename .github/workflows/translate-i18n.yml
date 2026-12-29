@@ -63,7 +63,8 @@ jobs:
         id: job
         run: |
           set +e
-          python3 .github/scripts/i18n_job.py collect --pending-only
+          python3 -c "import json; print(sum(map(len,json.load(open('data/i18n_pending.json')).get('keys',{}).values())))" > "$RUNNER_TEMP/pending.before"
+          python3 .github/scripts/i18n_job.py collect --pending-only --limit 40
           code=$?
           set -e
           if [ "$code" -eq 0 ]; then echo "todo=true" >> "$GITHUB_OUTPUT"; else echo "todo=false" >> "$GITHUB_OUTPUT"; fi
@@ -80,7 +81,7 @@ jobs:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           github_token: ${{ github.token }}
           allowed_bots: 'github-actions'   # push のあと自分で起動し直すと、起動した人が github-actions になるため（2026-12-29）
-          claude_args: '--model sonnet --max-turns 20 --allowedTools "Read,Write"'
+          claude_args: '--model sonnet --max-turns 60 --allowedTools "Read,Write"'
           prompt: |
             あなたは、小牧市東部（篠岡地区）の学校再編を伝える住民向け非公式サイトの翻訳担当です。
 
@@ -131,6 +132,7 @@ jobs:
           if [ "$code" -eq 0 ]; then echo "ok=true" >> "$GITHUB_OUTPUT"; else echo "ok=false" >> "$GITHUB_OUTPUT"; fi
 
       - name: Commit translations
+        id: commit
         if: ${{ !cancelled() && steps.apply.outputs.ok == 'true' }}
         run: |
           git config user.name  "github-actions[bot]"
@@ -142,11 +144,25 @@ jobs:
           fi
           git commit -m "chore: translate pending site text [skip ci]"
           for i in 1 2 3; do
-            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            git pull --rebase origin main && git push origin HEAD:main && echo "pushed=true" >> "$GITHUB_OUTPUT" && exit 0
             sleep 10
           done
           echo "::error::push に失敗しました"
           exit 1
+
+      # 一度に訳すのは40件まで（多いと AI の手数の上限で落ちる。2026-12-29）。残りがあれば自分を起動し直す。
+      # 今回1件も取り込めなかったとき（commit が無いとき）は続けないので、終わらなくなることはない。
+      - name: Continue with the rest
+        if: ${{ !cancelled() && steps.commit.outputs.pushed == 'true' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          before=$(cat "$RUNNER_TEMP/pending.before" 2>/dev/null || echo 0)
+          after=$(python3 -c "import json; print(sum(map(len,json.load(open('data/i18n_pending.json')).get('keys',{}).values())))")
+          echo "訳の残り：$before → $after"
+          if [ "$after" -gt 0 ] && [ "$after" -lt "$before" ]; then
+            gh workflow run translate-i18n.yml --repo "$GITHUB_REPOSITORY" --ref main
+          fi
 
       - name: Open an issue when the translations were rejected
         if: ${{ !cancelled() && steps.token.outputs.available == 'true' && steps.job.outputs.todo == 'true' && steps.apply.outputs.ok != 'true' }}

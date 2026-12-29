@@ -31,27 +31,8 @@
    ]
   },
   "g-riders": {
-   "mode": "watch",
-   "scale": "max",
-   "src": [
-    {
-     "f": "newsletters/saihen-dayori-03-dayori3-higashi.txt",
-     "re": "篠岡西地区のバス停数.*?利用者数の想定約(\\d+)[人名]"
-    },
-    {
-     "f": "newsletters/saihen-dayori-03-dayori3-higashi.txt",
-     "re": "篠岡東地区のバス停数.*?利用者数の想定約(\\d+)[人名]"
-    }
-   ],
-   "values": [
-    "100",
-    "160"
-   ],
-   "keys": [
-    "bus_area_west_users",
-    "bus_area_east_users",
-    "rev_f6_v"
-   ]
+   "mode": "record",
+   "why": "令和8年8月の保護者説明会の資料（桃花台東 約180人・桃花台西 約100人）。申込みの結果や新しい資料が出たら直す"
   },
   "g-working": {
    "mode": "watch",
@@ -211,6 +192,18 @@
   "g-bukatsu": {
    "mode": "record",
    "why": "市の部活動検討委員会の資料（令和6年6月の人数）。新しい年の資料が出たら直す（運用カレンダー bukatsu-yearly）"
+  },
+  "g-driver": {
+   "mode": "record",
+   "why": "文部科学省の調査の発表資料（令和7年12月1日、217校）。一度きりの調査"
+  },
+  "g-level4": {
+   "mode": "record",
+   "why": "国土交通省の資料（2025年11月・2026年6月）。運用カレンダー bus-level4 で半年ごとに確かめる"
+  },
+  "g-rapport": {
+   "mode": "record",
+   "why": "「しのおかてらす」創刊号（2026年春夏）の数。次の号などで新しい数が出たら直す（運用カレンダー bus-level4）"
   }
  },
  "texts": {
