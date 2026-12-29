@@ -19,6 +19,14 @@
     <summary>サイトの更新履歴｜近くの地区・高校・催しの会場・実例の市が分かる略図を追加</summary>
   </entry>
   <entry>
+    <title>掲載の要望を、案内のURLが無くても送れる形に変更</title>
+    <link rel="alternate" type="text/html" href="https://komaki-east-school-reorg.github.io/clubs.html#request"/>
+    <id>tag:komaki-east-school-reorg.github.io,2026:c00d8303e9c23f10</id>
+    <updated>2026-12-30T00:00:00+09:00</updated>
+    <category term="サイトの更新履歴"/>
+    <summary>サイトの更新履歴｜掲載の要望を、案内のURLが無くても送れる形に変更</summary>
+  </entry>
+  <entry>
     <title>地図や昔の空中写真を押すと、その場所の町名・学校・施設を表示</title>
     <link rel="alternate" type="text/html" href="https://komaki-east-school-reorg.github.io/map.html#bus-area"/>
     <id>tag:komaki-east-school-reorg.github.io,2026:ae2df1f7f6f8a1e7</id>
@@ -323,13 +331,5 @@
     <updated>2026-12-27T00:00:00+09:00</updated>
     <category term="サイトの更新履歴"/>
     <summary>サイトの更新履歴｜点線の言葉にふれると意味が出る表示（日本語・英語）</summary>
-  </entry>
-  <entry>
-    <title>東部まちづくりの動きの決まった日程を、予定に自動で掲載</title>
-    <link rel="alternate" type="text/html" href="https://komaki-east-school-reorg.github.io/schedule.html"/>
-    <id>tag:komaki-east-school-reorg.github.io,2026:373ac9deec1c97da</id>
-    <updated>2026-12-27T00:00:00+09:00</updated>
-    <category term="サイトの更新履歴"/>
-    <summary>サイトの更新履歴｜東部まちづくりの動きの決まった日程を、予定に自動で掲載</summary>
   </entry>
 </feed>

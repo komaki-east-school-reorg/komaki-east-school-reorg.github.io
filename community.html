@@ -872,10 +872,10 @@
       <p class="section-lead" data-i18n="req_lead">クラブや団体をこのサイトに載せたい、内容を変えたい、載せるのをやめたいときに使えます。下の欄を埋めると文ができ、メールか GitHub で送れます。送るまで、書いた内容は端末の外に出ません。</p>
       <div class="info-box kd" data-i18n-html="req_kids"><strong>子どもにとって：</strong>子どもが使うときは、家の人と一緒に送ってください。自分や友だちの名前、住所、電話番号は書かないでください。</div>
       <ul class="app-points">
-        <li data-i18n="req_c1">自分たちで公開している案内（ホームページやSNS）があること</li>
         <li data-i18n="req_c2">東部で活動しているか、東部から通えること</li>
         <li data-i18n="req_c3">営利だけの宣伝、政治や宗教への勧誘は載せません</li>
         <li data-i18n="req_c4">載せるのは紹介で、推薦ではありません。載せるかどうかは運営者が確かめて決めます</li>
+        <li data-i18n="req_c1">ホームページやSNSなどの案内があれば、そのURLも書いてください（無くても送れます）。無いときは、対象・曜日・費用を一覧に載せます</li>
         <li data-i18n="req_c5">個人の住所・電話番号、子どもの名前は書かないでください。GitHub に送った内容は公開されます</li>
       </ul>
       <form class="req" id="req-form" novalidate hidden>
@@ -887,7 +887,7 @@
         <label class="req-f"><span><span data-i18n="req_f_place">活動の場所</span></span><input type="text" name="place" maxlength="80" autocomplete="off"></label>
         <label class="req-f"><span><span data-i18n="req_f_day">曜日・時間</span></span><input type="text" name="day" maxlength="80" autocomplete="off"></label>
         <label class="req-f"><span><span data-i18n="req_f_fee">費用</span></span><input type="text" name="fee" maxlength="80" autocomplete="off"></label>
-        <label class="req-f"><span><span data-i18n="req_f_url">公開している案内のURL</span> <em data-i18n="req_must">必須</em></span><input type="url" name="url" maxlength="300" autocomplete="off" placeholder="https://" dir="ltr"></label>
+        <label class="req-f"><span><span data-i18n="req_f_url">公開している案内のURL（あれば）</span></span><input type="url" name="url" maxlength="300" autocomplete="off" placeholder="https://" dir="ltr"></label>
         <label class="req-f"><span data-i18n="req_f_role">あなたは</span><select name="role"><option value="rep" data-i18n="req_role_rep">代表者・関係者</option><option value="other" data-i18n="req_role_other">それ以外（利用者など）</option></select></label>
         <label class="req-f req-wide"><span data-i18n="req_f_note">伝えたいこと</span><textarea name="note" rows="3" maxlength="600"></textarea></label>
         <div class="req-wide">
@@ -900,7 +900,7 @@
             <button type="button" class="req-btn" data-copy="req-out"><span data-i18n="req_copy">文をコピー</span></button>
           </p>
         </div>
-        <span hidden data-msg="copied" data-i18n="req_copied">コピーしました</span><span hidden data-msg="need" data-i18n="req_need">名前とURLを入れてください。</span><span hidden data-msg="bad" data-i18n="req_badurl">URLは https:// か http:// で始めてください。</span>
+        <span hidden data-msg="copied" data-i18n="req_copied">コピーしました</span><span hidden data-msg="need" data-i18n="req_need">名前を入れてください。</span><span hidden data-i18n="grp_nourl">案内のページはありません（要望で届いた内容を載せています）</span><span hidden data-msg="bad" data-i18n="req_badurl">URLは https:// か http:// で始めてください。</span>
       </form>
       <p class="clubs-src"><span data-i18n="req_mail_note">メールの画面が開きます。本文が空のときは、コピーしてある文を貼りつけてください。宛先：</span> <a href="mailto:saihennavi@gmail.com" dir="ltr">saihennavi@gmail.com</a></p>
       <h3 class="section-title sub" data-i18n="grp_h">要望を受けて載せた団体</h3>

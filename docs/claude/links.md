@@ -123,7 +123,7 @@ grep -rn "mext\.go\.jp" *.html js/*.js data/i18n/*.json \
 ## 掲載の要望の窓口（2026-12-29 ユーザー指示）
 
 - `clubs.html#request` と `community.html#request`（同じ部品、`js/main.js` の LISTING REQUEST）。宛先は `saihennavi@gmail.com`（ユーザーが公開してよいと決めた1つだけ。`site.html#feedback` にも出す）と GitHub の `club.yml`。送るまで入力は端末の外に出ない。
-- 届いた Issue は `club-request.yml` が `club_request.py check` で確かめて返事をする。**運営者がラベル「掲載OK」を付けたときだけ** `data/listed_groups.json` に入り、`build_groups.py` が一覧に書く（名前・場所・URL と、辞書にある種類だけ。訳は要らない）。変更・取りやめも同じ印で行う。
+- 届いた Issue は `club-request.yml` が `club_request.py check` で確かめて返事をする。**運営者がラベル「掲載OK」を付けたときだけ** `data/listed_groups.json` に入り、`build_groups.py` が一覧に書く（名前・場所・URL と、辞書にある種類だけ。訳は要らない。**案内のURLは必須ではない** — 2026-12-30 ユーザー指示。無いときは、代わりに対象・曜日・費用を出す）。変更・取りやめも同じ印で行う。
 - メールで届いたものは、運営者が窓口の欄に入れ直して GitHub で送る（**連絡先は書かない**）。もとから手で載せているクラブの変更は手で直す。
 - `listed_groups.json` の URL は `auto_gates.py` の `LISTED_URLS` が、そのページにだけ許す。
 

@@ -3370,7 +3370,7 @@
   "req_copied": "Kopyalandı",
   "req_h": "Listelenme Talebi<small>Request a Listing</small>",
   "req_lead": "Kulübünüzü veya grubunuzu listeletmek, listedeki bilgiyi değiştirmek ya da kaldırtmak için bunu kullanın. Aşağıdaki alanları doldurarak bir mesaj oluşturun, ardından e-posta veya GitHub ile gönderin. Siz gönderene kadar yazdığınız hiçbir şey cihazınızdan çıkmaz.",
-  "req_c1": "Kendi herkese açık sayfanız (web sitesi veya sosyal medya) var",
+  "req_c1": "Herkese açık bir sayfanız (web sitesi veya sosyal medya) varsa adresini de yazın. Zorunlu değildir; yoksa listede kimler için olduğunu, günleri ve ücreti yazarız",
   "req_c2": "Doğu bölgesinde faaliyet gösteriyorsunuz veya oraya ulaşabiliyorsunuz",
   "req_c3": "Salt ticari reklamlar ile siyasi veya dinî çağrılar listelenmez",
   "req_c4": "Listelenmek bir tanıtımdır, onay değildir. İşletici her talebi inceler ve karar verir",
@@ -3388,7 +3388,7 @@
   "req_f_place": "Etkinlik yeri",
   "req_f_day": "Gün ve saatler",
   "req_f_fee": "Ücret",
-  "req_f_url": "Herkese açık sayfanızın adresi (URL)",
+  "req_f_url": "Herkese açık sayfanın adresi (URL) (varsa)",
   "req_f_role": "Siz",
   "req_role_rep": "Temsilci veya üye",
   "req_role_other": "Başka biri (katılımcı vb.)",
@@ -3397,7 +3397,7 @@
   "req_out": "Gönderilecek mesaj",
   "req_mail": "E-postayla gönder",
   "req_gh": "GitHub ile gönder",
-  "req_need": "Lütfen adı ve URL’yi girin.",
+  "req_need": "Adı yazın.",
   "req_badurl": "URL https:// veya http:// ile başlamalıdır.",
   "req_mail_note": "E-posta uygulamanız açılacak. Mesaj boşsa kopyalanan metni yapıştırın. Alıcı adresi:",
   "grp_h": "Talep üzerine eklenen gruplar",
@@ -4057,5 +4057,6 @@
   "spot_to_photo": "Bu noktayı hava fotoğraflarında gör",
   "spot_to_area": "Bu noktayı okul bölgesi haritasında gör",
   "spot_note": "Yalnızca mahalle adı gösterilir, kapı numarası gösterilmez. Sorgulama yalnızca cihazınızda çalışır ve seçtiğiniz nokta hiçbir yere gönderilmez.",
-  "spot_src": "Mahalle adları: 2020 nüfus sayımı sınır verilerinden (e-Stat, Japonya İstatistik Bürosu) işlenmiştir. Posta kodları: Japan Post."
+  "spot_src": "Mahalle adları: 2020 nüfus sayımı sınır verilerinden (e-Stat, Japonya İstatistik Bürosu) işlenmiştir. Posta kodları: Japan Post.",
+  "grp_nourl": "Herkese açık sayfası yok (bilgiler gönderilen talepten)"
 }

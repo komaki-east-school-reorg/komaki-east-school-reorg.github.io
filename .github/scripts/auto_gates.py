@@ -546,7 +546,7 @@ try:
     with open("data/listed_groups.json", encoding="utf-8") as _f:
         LISTED_URLS = {}
         for _x in json.load(_f).get("items", []):
-            LISTED_URLS.setdefault({"club": "clubs.html", "group": "community.html"}[_x["kind"]], set()).add(_x["url"])
+            LISTED_URLS.setdefault({"club": "clubs.html", "group": "community.html"}[_x["kind"]], set()).update([_x["url"]] if _x["url"] else [])
 except (OSError, ValueError, KeyError):
     LISTED_URLS = {}
 MIN_QUOTE_LEN = 10

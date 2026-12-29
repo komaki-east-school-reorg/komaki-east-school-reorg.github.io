@@ -3370,7 +3370,7 @@
   "req_copied": "Copiado",
   "req_h": "Solicitar la inclusión<small>Request a Listing</small>",
   "req_lead": "Use este formulario para que su club o grupo sea incluido, para cambiar lo publicado o para pedir que se retire. Complete los campos de abajo para crear un mensaje y envíelo por correo electrónico o GitHub. Nada de lo que escriba sale de su dispositivo hasta que lo envíe.",
-  "req_c1": "Tiene su propia página pública (sitio web o redes sociales)",
+  "req_c1": "Si tienen una página pública (sitio web o redes sociales), escriban también la dirección. Es opcional; si no la hay, publicamos a quién va dirigido, los días y el costo",
   "req_c2": "Actúa en el distrito oriental o puede llegar a él",
   "req_c3": "No se incluyen anuncios puramente comerciales ni captación política o religiosa",
   "req_c4": "Figurar en la lista es una presentación, no un aval. El operador revisa cada solicitud y decide",
@@ -3388,7 +3388,7 @@
   "req_f_place": "Lugar de la actividad",
   "req_f_day": "Días y horarios",
   "req_f_fee": "Costos",
-  "req_f_url": "Dirección (URL) de su página pública",
+  "req_f_url": "Dirección (URL) de la página pública (si la hay)",
   "req_f_role": "Usted es",
   "req_role_rep": "Representante o miembro",
   "req_role_other": "Otra persona (como participante)",
@@ -3397,7 +3397,7 @@
   "req_out": "Mensaje a enviar",
   "req_mail": "Enviar por correo electrónico",
   "req_gh": "Enviar por GitHub",
-  "req_need": "Ingrese el nombre y la URL.",
+  "req_need": "Escriba el nombre.",
   "req_badurl": "La URL debe comenzar con https:// o http://.",
   "req_mail_note": "Se abrirá su aplicación de correo. Si el mensaje está vacío, pegue el texto copiado. Destinatario:",
   "grp_h": "Grupos incluidos por solicitud",
@@ -4057,5 +4057,6 @@
   "spot_to_photo": "Ver este punto en las fotos aéreas",
   "spot_to_area": "Ver este punto en el mapa de distritos escolares",
   "spot_note": "Solo se muestra el nombre del barrio, no el número de la calle. La búsqueda se hace en tu dispositivo y el punto que seleccionas no se envía a ningún lado.",
-  "spot_src": "Nombres de barrios: adaptados de los datos de límites del censo de 2020 (e-Stat, Oficina de Estadística de Japón). Códigos postales: Japan Post."
+  "spot_src": "Nombres de barrios: adaptados de los datos de límites del censo de 2020 (e-Stat, Oficina de Estadística de Japón). Códigos postales: Japan Post.",
+  "grp_nourl": "No hay página pública (datos enviados en la solicitud)"
 }

@@ -3370,7 +3370,7 @@
   "req_copied": "Đã sao chép",
   "req_h": "Đề nghị được đăng<small>Request a Listing</small>",
   "req_lead": "Dùng mục này để đề nghị đăng câu lạc bộ hoặc nhóm của bạn, sửa nội dung đã đăng hoặc gỡ bỏ. Điền vào các ô bên dưới để tạo tin nhắn, rồi gửi qua email hoặc GitHub. Nội dung bạn nhập không rời khỏi thiết bị cho đến khi bạn gửi.",
-  "req_c1": "Bạn có trang thông tin công khai của riêng mình (trang web hoặc mạng xã hội)",
+  "req_c1": "Nếu có trang công khai (trang web hoặc mạng xã hội), hãy ghi thêm địa chỉ. Không bắt buộc; nếu không có, chúng tôi đăng đối tượng, ngày giờ và chi phí",
   "req_c2": "Bạn hoạt động ở khu vực phía đông hoặc có thể đi lại đến đó",
   "req_c3": "Không đăng quảng cáo thuần túy thương mại hay vận động chính trị, tôn giáo",
   "req_c4": "Việc đăng chỉ là giới thiệu, không phải bảo chứng. Người vận hành kiểm tra từng đề nghị và quyết định",
@@ -3388,7 +3388,7 @@
   "req_f_place": "Địa điểm hoạt động",
   "req_f_day": "Ngày và giờ",
   "req_f_fee": "Chi phí",
-  "req_f_url": "Địa chỉ (URL) trang giới thiệu công khai",
+  "req_f_url": "Địa chỉ (URL) trang công khai (nếu có)",
   "req_f_role": "Bạn là",
   "req_role_rep": "Người đại diện hoặc thành viên",
   "req_role_other": "Người khác (như người tham gia)",
@@ -3397,7 +3397,7 @@
   "req_out": "Nội dung sẽ gửi",
   "req_mail": "Gửi bằng email",
   "req_gh": "Gửi qua GitHub",
-  "req_need": "Vui lòng nhập tên và URL.",
+  "req_need": "Hãy nhập tên.",
   "req_badurl": "URL phải bắt đầu bằng https:// hoặc http://.",
   "req_mail_note": "Ứng dụng email sẽ mở ra. Nếu nội dung trống, hãy dán đoạn văn đã sao chép. Địa chỉ nhận:",
   "grp_h": "Các nhóm được đăng theo yêu cầu",
@@ -4057,5 +4057,6 @@
   "spot_to_photo": "Xem điểm này trong ảnh chụp từ trên không",
   "spot_to_area": "Xem điểm này trên bản đồ khu vực tuyển sinh",
   "spot_note": "Chỉ hiển thị tên khu phố, không có số nhà. Việc tra cứu chạy ngay trên thiết bị của bạn và điểm bạn chọn không được gửi đi đâu cả.",
-  "spot_src": "Tên khu phố: xử lý từ dữ liệu ranh giới điều tra dân số năm 2020 (e-Stat, Cục Thống kê Nhật Bản). Mã bưu chính: Japan Post."
+  "spot_src": "Tên khu phố: xử lý từ dữ liệu ranh giới điều tra dân số năm 2020 (e-Stat, Cục Thống kê Nhật Bản). Mã bưu chính: Japan Post.",
+  "grp_nourl": "Không có trang công khai (nội dung theo yêu cầu gửi đến)"
 }

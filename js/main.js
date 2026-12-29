@@ -9330,9 +9330,10 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
     gh.href = GH + '&title=' + encodeURIComponent(title) + '&request=' + encodeURIComponent(t);
   }
   function check(e) {
-    var bad = !val('name') || !val('url') ? 'need' : !/^https?:\/\/[^\s.]+\.\S+$/i.test(val('url')) ? 'bad' : '';
+    // 案内のURLは任意（2026-12-30 ユーザー指示）。書いてあるときだけ形を確かめる
+    var bad = !val('name') ? 'need' : val('url') && !/^https?:\/\/[^\s.]+\.\S+$/i.test(val('url')) ? 'bad' : '';
     say(bad);
-    if (bad) { e.preventDefault(); form.elements[val('name') ? 'url' : 'name'].focus(); return false; }
+    if (bad) { e.preventDefault(); form.elements[bad === 'bad' ? 'url' : 'name'].focus(); return false; }
     return true;
   }
   form.addEventListener('input', function () { say(''); update(); });

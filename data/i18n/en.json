@@ -3370,7 +3370,7 @@
   "req_copied": "Copied",
   "req_h": "Request a Listing<small>掲載を要望する</small>",
   "req_lead": "Use this to have your club or group listed, change what is listed, or have it removed. Fill in the form to create a message, then send it by email or GitHub. Nothing you type leaves your device until you send it.",
-  "req_c1": "You have your own public page (website or social media)",
+  "req_c1": "If you have a public page (website or social media), add its address. This is optional; without one, we list who it is for, the days and the fees",
   "req_c2": "You are active in the eastern district, or reachable from it",
   "req_c3": "Purely commercial ads and political or religious recruitment are not listed",
   "req_c4": "A listing is an introduction, not an endorsement. The operator checks each request and decides",
@@ -3388,7 +3388,7 @@
   "req_f_place": "Where you meet",
   "req_f_day": "Days and times",
   "req_f_fee": "Fees",
-  "req_f_url": "Address (URL) of your public page",
+  "req_f_url": "Address (URL) of your public page (if any)",
   "req_f_role": "You are",
   "req_role_rep": "A representative or member",
   "req_role_other": "Someone else (such as a participant)",
@@ -3397,7 +3397,7 @@
   "req_out": "Message to send",
   "req_mail": "Send by email",
   "req_gh": "Send on GitHub",
-  "req_need": "Please enter the name and URL.",
+  "req_need": "Please enter the name.",
   "req_badurl": "The URL must start with https:// or http://.",
   "req_mail_note": "Your email app will open. If the message is empty, paste the text, which has been copied. Address:",
   "grp_h": "Groups listed on request",
@@ -4057,5 +4057,6 @@
   "spot_to_photo": "See this point in the aerial photos",
   "spot_to_area": "See this point on the school district map",
   "spot_note": "Only the town name is shown, not the street number. The lookup runs on your device, and the point you select is not sent anywhere.",
-  "spot_src": "Town names: adapted from 2020 census boundary data (e-Stat, Statistics Bureau of Japan). Postal codes: Japan Post."
+  "spot_src": "Town names: adapted from 2020 census boundary data (e-Stat, Statistics Bureau of Japan). Postal codes: Japan Post.",
+  "grp_nourl": "No public page (details as sent to us in the request)"
 }

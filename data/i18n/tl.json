@@ -3370,7 +3370,7 @@
   "req_copied": "Nakopya na",
   "req_h": "Humiling ng Pagkakalista<small>Request a Listing</small>",
   "req_lead": "Gamitin ito para ilista ang inyong club o grupo, baguhin ang nakalista, o ipatanggal ito. Punan ang form sa ibaba para makabuo ng mensahe, saka ipadala sa email o GitHub. Walang lalabas sa inyong device hangga’t hindi ninyo ipinapadala.",
-  "req_c1": "May sarili kayong pampublikong pahina (website o social media)",
+  "req_c1": "Kung may pampublikong page (website o social media), ilagay din ang address nito. Hindi ito kailangan; kung wala, ililista namin kung para kanino, ang mga araw at ang bayad",
   "req_c2": "Aktibo kayo sa silangang distrito, o madali itong marating mula sa inyo",
   "req_c3": "Hindi inilalista ang purong pang-komersiyong ad at ang panghihikayat sa politika o relihiyon",
   "req_c4": "Ang pagkakalista ay pagpapakilala, hindi pag-endorso. Sinusuri ng operator ang bawat kahilingan at siya ang nagpapasya",
@@ -3388,7 +3388,7 @@
   "req_f_place": "Lugar ng aktibidad",
   "req_f_day": "Mga araw at oras",
   "req_f_fee": "Bayad",
-  "req_f_url": "Address (URL) ng iyong pampublikong pahina",
+  "req_f_url": "Address (URL) ng pampublikong page (kung mayroon)",
   "req_f_role": "Ikaw ay",
   "req_role_rep": "Kinatawan o miyembro",
   "req_role_other": "Iba pa (gaya ng kalahok)",
@@ -3397,7 +3397,7 @@
   "req_out": "Mensaheng ipapadala",
   "req_mail": "Ipadala sa email",
   "req_gh": "Ipadala sa GitHub",
-  "req_need": "Ilagay ang pangalan at URL.",
+  "req_need": "Ilagay ang pangalan.",
   "req_badurl": "Dapat magsimula ang URL sa https:// o http://.",
   "req_mail_note": "Magbubukas ang email app mo. Kung walang laman ang mensahe, i-paste ang tekstong nakopya na. Address:",
   "grp_h": "Mga grupong inilista ayon sa kahilingan",
@@ -4057,5 +4057,6 @@
   "spot_to_photo": "Tingnan ang puntong ito sa mga aerial photo",
   "spot_to_area": "Tingnan ang puntong ito sa mapa ng school district",
   "spot_note": "Pangalan lang ng bayan ang ipinapakita, hindi ang numero ng kalye. Sa iyong device lang tumatakbo ang paghahanap, at hindi ipinapadala saanman ang napili mong punto.",
-  "spot_src": "Mga pangalan ng bayan: hango sa datos ng hangganan ng 2020 census (e-Stat, Statistics Bureau of Japan). Mga postal code: Japan Post."
+  "spot_src": "Mga pangalan ng bayan: hango sa datos ng hangganan ng 2020 census (e-Stat, Statistics Bureau of Japan). Mga postal code: Japan Post.",
+  "grp_nourl": "Walang pampublikong page (ayon sa ipinadalang kahilingan)"
 }

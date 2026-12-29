@@ -4,6 +4,13 @@
     {
       "date": "2026-12-30",
       "type": "feature",
+      "ja": "掲載の要望を、案内のURLが無くても送れる形に変更",
+      "en": "Listing requests can now be sent without a public page",
+      "link": "clubs.html#request"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "feature",
       "ja": "地図や昔の空中写真を押すと、その場所の町名・学校・施設を表示",
       "en": "Select a point on the map or old aerial photos to see its town and schools",
       "pt": "Toque no mapa ou em fotos aéreas antigas para ver bairro e escolas",

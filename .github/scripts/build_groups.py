@@ -14,11 +14,18 @@ def item(x, ja):
     ig = "instagram.com/" in x["url"]
     place = f'\n          <span class="club-place" lang="ja" translate="no">{e(x["place"])}</span>' if x.get("place") else ""
     k = "clubs_link_ig" if ig else "clubs_link_site"
+    if x["url"]:
+        link = f'<a href="{e(x["url"])}" target="_blank" rel="noopener nofollow" data-i18n="{k}">{ja[k]}</a>'
+    else:                                # 案内のURLは任意（2026-12-30）。無いときは対象・曜日・費用を出す
+        link = f'<span class="club-more" data-i18n="grp_nourl">{ja["grp_nourl"]}</span>'
+        for f in ("who", "day", "fee"):
+            if x.get(f):
+                place += f'\n          <span class="club-more"><span data-i18n="req_f_{f}">{ja["req_f_" + f]}</span>：<span lang="ja" translate="no">{e(x[f])}</span></span>'
     return f'''        <div class="club-item">
           <span class="club-sport" data-i18n="{x["type"]}">{e(ja[x["type"]])}</span>
           <span class="club-name" translate="no">{e(x["name"])}</span>{place}
           <span class="club-links">
-            <a href="{e(x["url"])}" target="_blank" rel="noopener nofollow" data-i18n="{k}">{ja[k]}</a>
+            {link}
           </span>
         </div>'''
 

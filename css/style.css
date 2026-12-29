@@ -1160,7 +1160,7 @@ nav a:hover, nav a.active { background: rgba(255,255,255,.22); color: #fff; text
   border-radius: 999px; padding: .12rem .6rem; white-space: nowrap;
 }
 .club-name { font-weight: 700; font-size: .95rem; color: var(--text); }
-.club-target, .club-place { font-size: .8rem; color: var(--text-muted); }
+.club-target, .club-place, .club-more { font-size: .8rem; color: var(--text-muted); }
 .club-place::before { content: "📍 "; }
 .club-links { margin-inline-start: auto; display: flex; flex-wrap: wrap; gap: .1rem .7rem; }
 .club-links a { font-size: .82rem; }
