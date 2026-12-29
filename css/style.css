@@ -2935,6 +2935,51 @@ html.has-share-sticky body {
   #bus-map-food-info { position: absolute; top: .55rem; left: 3.9rem; z-index: 2; max-width: 30rem; margin: 0; background: var(--white); border-radius: var(--radius-sm); box-shadow: 0 2px 8px rgba(0,0,0,.22); }
 }
 @media print { #bus-map-food-info { display: none; } }
+/* 地図を押した場所の案内（2026-12-30、js/main.js の MAP SPOT）。スマートフォンでは地図・写真の下、PC では重ねて出す。
+   地図と写真は右から左の言語でも向きを変えないので、重ねる側の左右は物理指定 */
+.spot { position: relative; margin: .7rem 0 .4rem; padding: .7rem .9rem; border: 1px solid var(--border); border-inline-start: 4px solid var(--accent); border-radius: var(--radius-sm); background: var(--white); font-size: .88rem; line-height: 1.55; overflow-wrap: anywhere; }
+.spot[hidden], .spot [hidden] { display: none !important; }
+.spot p { margin: 0; }
+.spot-h { padding-inline-end: 2.4rem; font-size: .78rem; font-weight: 700; color: var(--text-muted); }
+.spot-town b { display: block; font-size: 1.2rem; line-height: 1.35; color: var(--primary); }
+.spot-town small { font-size: .85rem; color: var(--text-muted); }
+.spot-x { position: absolute; inset-block-start: .3rem; inset-inline-end: .3rem; inline-size: 2.4rem; block-size: 2.4rem; border: 0; border-radius: 50%; background: none; color: var(--text); font-size: 1.3rem; line-height: 1; cursor: pointer; }
+.spot-x:hover { background: var(--bg); }
+.spot dl { margin: .5rem 0 0; }
+.spot dl > div { padding: .35rem 0; border-top: 1px solid var(--border); }
+.spot dt { font-size: .78rem; font-weight: 700; color: var(--text-muted); }
+.spot dd { margin: 0; }
+.spot ul { margin: 0; padding: 0; list-style: none; }
+.spot li { display: flex; justify-content: space-between; gap: .8rem; }
+.spot li > span { min-width: 0; }
+.spot li small { color: var(--text-muted); }
+.spot li b { flex: none; font-variant-numeric: tabular-nums; }
+.spot-ln { display: block; }
+.spot-ln a { display: inline-block; margin-inline-end: .8rem; font-weight: 700; color: var(--primary); }
+.spot-edge { margin-top: .3rem !important; padding: .4rem .6rem; border-inline-start: 3px solid var(--accent); background: var(--bg); }
+.spot-go button { margin-top: .5rem; min-height: 2.5rem; padding: .35rem .9rem; border: 1.5px solid var(--primary); border-radius: var(--radius-pill); background: var(--white); color: var(--primary); font: inherit; font-weight: 700; cursor: pointer; }
+.spot-go button:hover { background: var(--bg); }
+.spot .spot-note { margin-top: .5rem; font-size: .74rem; line-height: 1.5; color: var(--text-muted); }
+.spot-hint { margin: 0 0 .6rem; font-size: .88rem; color: var(--text-muted); }
+.spot-hint::before { content: ""; display: inline-block; inline-size: .8em; block-size: .8em; margin-inline-end: .4em; border: 3px solid #1b3826; border-radius: 50%; background: var(--accent); vertical-align: -.1em; }
+.spot-line { fill: none; stroke: #1b3826; stroke-width: 4; stroke-linejoin: round; stroke-dasharray: 10 6; }
+.spot-ov .spot-line { fill: rgba(255, 214, 64, .18); stroke: #ffd640; stroke-width: 3; }
+.spot-pin { fill: var(--accent); fill-opacity: .55; stroke: #1b3826; stroke-width: 5; }
+.spot-ov { position: absolute; inset: 0; inline-size: 100%; block-size: 100%; pointer-events: none; border-radius: var(--radius); }
+.spot-ov .spot-pin { stroke: #fff; fill: #1b3826; fill-opacity: 1; }
+.mh-img { cursor: pointer; }
+.mh-f { position: relative; }
+.bus-area-map:focus-visible, .mh-img:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+@media (max-width: 768px) { .spot li small { display: block; } }
+@media (hover: none) { .spot-key { display: none; } }
+@media (min-width: 769px) {
+  .bus-map-figure .spot, .mh-f .spot { position: absolute; top: .55rem; left: 3.9rem; z-index: 3; inline-size: 21rem; margin: 0; box-shadow: 0 2px 8px rgba(0,0,0,.22); }
+  .mh-f .spot { left: .6rem; }
+  .bus-map-figure .spot--end { left: auto; right: 3.6rem; }
+  .mh-f .spot--end { left: auto; right: .6rem; }
+}
+@media (forced-colors: active) { .spot-hint::before { border-color: CanvasText; } .spot-edge { border-inline-start: 3px double CanvasText; } }
+@media print { .spot, .spot-hint { display: none; } }
 .bmf-card { display: flex; flex-wrap: wrap; align-items: baseline; gap: .15rem .8rem; min-width: 0; overflow-wrap: anywhere; }
 .bmf-town { color: var(--text-muted); font-size: .88rem; }
 .bmf-card a { font-size: .9rem; font-weight: 700; }

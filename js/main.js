@@ -5466,6 +5466,221 @@ window.KomakiPeriodBar = function (start, end, past) {
   });
 })();
 
+/* ===== MAP SPOT（地図を押した場所の案内。map.html・bus.html、2026-12-30 ユーザー指示） =====
+   対象エリアの地図と「空から見た移り変わり」の写真を押すと、その場所の町名・通学区域・学校までの直線の長さ・
+   近くの施設・緯度経度を #map-spot に出す。文は HTML の data-i18n で流し、ここでは名前と数字だけを入れる。
+   ・調べるのは端末の中だけ。押した場所は外へ送らない（計測も「使われたか」だけ）。番地は出ない。
+     データは data/map_towns.json（町の境界・読み・郵便番号）と data/bus_map.geojson。最初に押したときだけ読む。
+   ・押すまでは図に何も足さない（対象エリアの地図の、開いたときの描画はこれまでと同じ）。
+   ・ドラッグ・2本指・ダブルクリックの操作とぶつからないよう、動かさずに離したときだけ「押した」とみなす。 */
+window.KomakiSpot = (function () {
+  var card = document.getElementById('map-spot');
+  if (!card) return null;
+  var KX = 90954, KY = 110946;   // 北緯35.3度での、経度・緯度1度の長さ（m）
+  var NEAR = 50;                 // 境からこの長さ（m）より近ければ「境のすぐ近く」と出す
+  // 2027年4月からの校舎の位置（小学校・中学校）。校舎は動かないので、地図の点の名前が変わっても使える
+  var SCHOOLS = {east: [[136.99248, 35.30317], [136.99394, 35.30182]], west: [[136.97746, 35.29784], [136.97911, 35.29678]]};
+  // 空中写真（1002×800、ウェブメルカトル）の範囲
+  var PHOTO = {n: 35.3165, s: 35.2885, w: 136.9565, e: 136.9995, W: 1002, H: 800};
+  var painters = [], now = null, geo = null, towns = null, seq = 0, kb = false, counted = false;
+  var home = card.nextElementSibling, mh = document.querySelector('.mh');
+  function f(k) { return card.querySelector('[data-f="' + k + '"]'); }
+  function merc(lat) { return Math.log(Math.tan(Math.PI / 4 + lat * Math.PI / 360)); }
+  function inPhoto(lon, lat) { return !!mh && lon > PHOTO.w && lon < PHOTO.e && lat > PHOTO.s && lat < PHOTO.n; }
+  function photoXY(lon, lat) {
+    return [(lon - PHOTO.w) / (PHOTO.e - PHOTO.w) * PHOTO.W, (merc(PHOTO.n) - merc(lat)) / (merc(PHOTO.n) - merc(PHOTO.s)) * PHOTO.H];
+  }
+  function dist(a, b) { return Math.hypot((a[0] - b[0]) * KX, (a[1] - b[1]) * KY); }
+  function inRing(p, r) {
+    var c = false;
+    for (var i = 0, j = r.length - 1; i < r.length; j = i++) {
+      if ((r[i][1] > p[1]) !== (r[j][1] > p[1]) && p[0] < (r[j][0] - r[i][0]) * (p[1] - r[i][1]) / (r[j][1] - r[i][1]) + r[i][0]) c = !c;
+    }
+    return c;
+  }
+  function len(m) { return m < 995 ? Math.max(10, Math.round(m / 10) * 10) + ' m' : (m / 1000).toFixed(1) + ' km'; }
+  // 輪の線までの、いちばん短い長さ（m）。box を渡すと、図の枠で切れた所の線は数えない
+  function edge(p, r, box) {
+    var m = Infinity;
+    for (var i = 1; i < r.length; i++) {
+      var a = r[i - 1], b = r[i];
+      if (box && [0, 1, 2, 3].some(function (k) { return Math.abs(a[k % 2] - box[k]) < 1e-4 && Math.abs(b[k % 2] - box[k]) < 1e-4; })) continue;
+      var x = (b[0] - a[0]) * KX, y = (b[1] - a[1]) * KY, u = (p[0] - a[0]) * KX, v = (p[1] - a[1]) * KY;
+      var t = Math.max(0, Math.min(1, (u * x + v * y) / (x * x + y * y || 1)));
+      m = Math.min(m, Math.hypot(u - t * x, v - t * y));
+    }
+    return m;
+  }
+  function json(u) { return fetch(u).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); }
+  function load() {
+    geo = geo || json('./data/bus_map.geojson').then(function (g) {
+      var o = {dist: {}, bus: [], fac: [], box: g.view_bbox};
+      g.features.forEach(function (x) {
+        var q = x.properties, c = x.geometry.coordinates;
+        if (q.layer === 'district') o.dist[q.key] = c[0];
+        else if (q.layer === 'facility') o.fac.push({ja: q.name, en: q.name_en, pos: c});
+        else if (x.geometry.type === 'Polygon') o.bus.push(c);
+      });
+      return o;
+    });
+    towns = towns || json('./data/map_towns.json').then(function (d) {
+      d.towns.forEach(function (t) {
+        t.r = t.r.map(function (a) { var o = []; for (var i = 0; i < a.length; i += 2) o.push([a[i], a[i + 1]]); return o; });
+      });
+      return d.towns;
+    });
+    return Promise.all([geo, towns]).catch(function (e) { geo = towns = null; throw e; });
+  }
+  function look(p, g, ts) {
+    var o = {lon: p[0], lat: p[1], on: {}, near: []};
+    o.town = ts.filter(function (t) { return t.r.some(function (r) { return inRing(p, r); }); })[0] || null;
+    o.side = inRing(p, g.dist.east) ? 'east' : inRing(p, g.dist.west) ? 'west' : '';
+    var bus = g.bus.some(function (poly) { return inRing(p, poly[0]) && !poly.slice(1).some(function (h) { return inRing(p, h); }); });
+    var e = Math.min(edge(p, g.dist.east), edge(p, g.dist.west));
+    if (o.side) g.bus.forEach(function (poly) { poly.forEach(function (r) { e = Math.min(e, edge(p, r, g.box)); }); });
+    g.fac.forEach(function (x) { var m = dist(p, x.pos); if (m < 700) o.near.push({ja: x.ja, en: x.en, m: m}); });
+    o.near.sort(function (a, b) { return a.m - b.m; });
+    o.near = o.near.filter(function (x, i, l) { return l.findIndex(function (y) { return y.ja === x.ja; }) === i; }).slice(0, 3);
+    o.on[o.town ? 'town' : 'none'] = o.on[o.side || 'out'] = 1;
+    if (o.side) o.on['in'] = o.on[bus ? 'busin' : 'busout'] = 1;
+    if (e < NEAR) o.on.edge = 1;
+    if (o.near.length) o.on.fac = 1;
+    return o;
+  }
+  function fill() {
+    if (!now) return;
+    var l = window.KomakiLang(), kids = false, t = now.town, on = now.on;
+    try { kids = l === 'ja' && localStorage.getItem('komaki_kids') === '1'; } catch (e) {}
+    on.photo = now.from !== 'photo' && inPhoto(now.lon, now.lat) ? 1 : 0;
+    on.area = now.from === 'photo' ? 1 : 0;
+    card.querySelectorAll('[data-on]').forEach(function (x) {
+      x.hidden = !x.getAttribute('data-on').split(' ').some(function (k) { return on[k]; });
+    });
+    if (t) {
+      var han = l === 'ja' || l === 'zh', b = f('town');
+      b.textContent = kids ? t.k : han ? t.n : t.e + ', ' + (t.c ? 'Kasugai' : 'Komaki');
+      b.lang = han ? 'ja' : 'en';
+      b.setAttribute('translate', 'no');
+      f('addr').textContent = '〒' + t.z + ' 愛知県' + (t.c ? '春日井市' : '小牧市') + t.n;
+    }
+    if (now.side) card.querySelectorAll('[data-on="' + now.side + '"]').forEach(function (li, i) {
+      li.querySelector('b').textContent = len(dist([now.lon, now.lat], SCHOOLS[now.side][i]));
+    });
+    var ul = f('fac');
+    ul.textContent = '';
+    now.near.forEach(function (x) {
+      var li = document.createElement('li'), n = document.createElement('span'), m = document.createElement('b');
+      n.textContent = l !== 'ja' && x.en ? x.en : x.ja;
+      n.lang = l !== 'ja' && x.en ? 'en' : 'ja';
+      m.textContent = len(x.m);
+      m.dir = 'ltr';
+      li.appendChild(n); li.appendChild(document.createTextNode(' ')); li.appendChild(m); ul.appendChild(li);
+    });
+    var at = now.lat.toFixed(5) + ',' + now.lon.toFixed(5);
+    f('pos').textContent = at.replace(',', ', ');
+    f('gsi').href = 'https://maps.gsi.go.jp/#17/' + at.replace(',', '/') + '/';
+    f('gmap').href = 'https://maps.google.co.jp/maps?q=' + at;
+  }
+  // 案内を置く場所：対象エリアの地図の下か、いま見えている年代の写真の下（PC では地図・写真に重ねる）
+  function place() {
+    var fig = now && now.from === 'photo' && mh ? [].filter.call(mh.querySelectorAll('.mh-f'), function (x) { return x.offsetParent; })[0] : null;
+    if (fig) fig.insertBefore(card, fig.querySelector('.mh-img').nextSibling); else home.parentNode.insertBefore(card, home);
+  }
+  function paintPhoto(s) {
+    if (!mh) return;
+    mh.querySelectorAll('.spot-ov').forEach(function (x) { x.parentNode.removeChild(x); });
+    if (!s || !inPhoto(s.lon, s.lat)) return;
+    var NS = 'http://www.w3.org/2000/svg';
+    function el(n, a) { var e = document.createElementNS(NS, n); for (var k in a) e.setAttribute(k, a[k]); return e; }
+    mh.querySelectorAll('.mh-img').forEach(function (box) {
+      var v = el('svg', {'class': 'spot-ov', viewBox: '0 0 ' + PHOTO.W + ' ' + PHOTO.H, 'aria-hidden': 'true'}), c = photoXY(s.lon, s.lat);
+      if (s.town) v.appendChild(el('path', {'class': 'spot-line', d: s.town.r.map(function (r) {
+        return 'M' + r.map(function (q) { return photoXY(q[0], q[1]).map(function (n) { return n.toFixed(1); }).join(' '); }).join('L') + 'Z'; }).join('')}));
+      v.appendChild(el('circle', {'class': 'spot-pin', cx: c[0], cy: c[1], r: 12}));
+      box.appendChild(v);
+    });
+  }
+  function open(lon, lat, from) {
+    var id = ++seq;
+    return load().then(function (d) {
+      if (id !== seq) return;
+      now = look([lon, lat], d[0], d[1]);
+      now.from = from;
+      var a = from === 'photo' ? [PHOTO.w, PHOTO.e] : [d[0].box[0], d[0].box[2]];
+      card.classList.toggle('spot--end', (lon - a[0]) / (a[1] - a[0]) < .5);   // 押した所にかぶらない側へ
+      fill(); place();
+      card.hidden = false;
+      painters.forEach(function (fn) { fn(now); });
+      if (getComputedStyle(card).position === 'static' && card.getBoundingClientRect().bottom > window.innerHeight) card.scrollIntoView({block: 'nearest'});
+      if (!counted) { counted = true; if (window.KomakiCount) window.KomakiCount('map/spot'); }
+    }).catch(function () {});
+  }
+  function close() {
+    seq++;
+    if (!now) return;
+    now = null; card.hidden = true;
+    painters.forEach(function (fn) { fn(null); });
+  }
+  // node の上で、動かさずに押して離したときだけ at(x, y, 押した要素) → {lon, lat} の場所を開く
+  function tap(node, at, from) {
+    var d = null, wait = 0;
+    node.addEventListener('pointerdown', function (e) {
+      kb = false;
+      d = e.isPrimary && !e.button ? {id: e.pointerId, x: e.clientX, y: e.clientY, t: e.timeStamp, el: e.target} : null;
+    });
+    node.addEventListener('pointercancel', function () { d = null; });
+    node.addEventListener('pointerup', function (e) {
+      var q = d;
+      d = null;
+      if (!q || q.id !== e.pointerId || Math.hypot(e.clientX - q.x, e.clientY - q.y) > 8 || e.timeStamp - q.t > 700) return;
+      var p = at(q.x, q.y, q.el);
+      clearTimeout(wait);
+      if (p) wait = setTimeout(function () { open(p.lon, p.lat, from); }, 250);   // ダブルクリック（拡大）なら開かない
+    });
+    node.addEventListener('dblclick', function () { clearTimeout(wait); });
+  }
+  // キーボード：Enter でまん中（または前に選んだ所）を開き、矢印で動かす。矢印は Enter のあとだけ使い、ふだんはページのスクロールに残す
+  function keys(node, mid, from, hint) {
+    node.tabIndex = 0;
+    node.setAttribute('role', 'group');
+    if (hint) node.setAttribute(node.hasAttribute('aria-label') ? 'aria-describedby' : 'aria-labelledby', hint);
+    node.addEventListener('keydown', function (e) {
+      var mv = {ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, 1], ArrowDown: [0, -1]}[e.key];
+      if (e.target !== node) return;
+      if (e.key === 'Enter' || e.key === ' ') {
+        var p = now || mid();
+        kb = true; e.preventDefault(); open(p.lon, p.lat, from);
+      } else if (mv && kb && now) {
+        e.preventDefault(); open(now.lon + mv[0] * 60 / KX, now.lat + mv[1] * 60 / KY, from);
+      }
+    });
+  }
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && now) close(); });
+  card.querySelector('.spot-x').addEventListener('click', close);
+  card.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-go]');
+    if (!b || !now) return;
+    var to = b.getAttribute('data-go');
+    open(now.lon, now.lat, to).then(function () {
+      (to === 'photo' ? mh : document.getElementById('bus-area-map')).scrollIntoView({block: 'start'});
+    });
+  });
+  document.addEventListener('komaki:i18n-applied', fill);
+  document.querySelectorAll('.spot-hint').forEach(function (x) { x.hidden = false; });
+  if (mh) {
+    painters.push(paintPhoto);
+    mh.addEventListener('change', function () { if (now && now.from === 'photo') place(); });
+    mh.querySelectorAll('.mh-img').forEach(function (box) {
+      tap(box, function (x, y) {
+        var r = box.getBoundingClientRect(), m = merc(PHOTO.n) - (y - r.top) / r.height * (merc(PHOTO.n) - merc(PHOTO.s));
+        return {lon: PHOTO.w + (x - r.left) / r.width * (PHOTO.e - PHOTO.w), lat: Math.atan(Math.exp(m)) * 360 / Math.PI - 90};
+      }, 'photo');
+      keys(box, function () { return {lon: (PHOTO.w + PHOTO.e) / 2, lat: (PHOTO.s + PHOTO.n) / 2}; }, 'photo', 'spot-hint2');
+    });
+  }
+  return {open: open, close: close, tap: tap, keys: keys, paint: function (fn) { painters.push(fn); }};
+})();
+
 /* ===== BUS SERVICE AREA MAP（bus.html）=====
    data/bus_map.geojson を読んで、スクールバスの対象エリアと周辺の地図を SVG で描く。
 
@@ -5502,6 +5717,7 @@ window.KomakiPeriodBar = function (start, end, past) {
    ・操作: ＋／−／元に戻すボタン、Ctrl（Mac は ⌘）＋ホイール（トラックパッドのピンチを含む）、
      ダブルクリック、拡大中のドラッグ。スマートフォンは2本指で拡大縮小し、拡大中は1本指で動かす。
      倍率1のあいだは1本指の操作をページのスクロールに残す（地図が画面を塞いでも先へ読めるように）。
+   ・動かさずに押すと、その場所の案内（上の MAP SPOT）。押すまでは図に何も足さない。
 
    【喫茶店・飲食店（2026-12-19 ユーザー指示で追加）】
    ・データは data/shops_map.json（build_shops.py が data/shops.json とクイズのデータから作る）。
@@ -5897,6 +6113,38 @@ window.KomakiPeriodBar = function (start, end, past) {
       host.addEventListener('touchcancel', function () { touch = null; });
       render();
 
+      // --- 押した場所の案内（MAP SPOT。2026-12-30 ユーザー指示）。押すまでは図に何も足さない
+      var spot = window.KomakiSpot, spotG = null;
+      if (spot) {
+        spot.paint(function (s) {
+          if (spotG) {
+            SCALE_ITEMS = SCALE_ITEMS.filter(function (it) { return !spotG.contains(it[0]); });
+            STROKES = STROKES.filter(function (it) { return !spotG.contains(it[0]); });
+            svg.removeChild(spotG);
+            spotG = null;
+          }
+          if (s && inView(s.lon, s.lat)) {
+            var x = px(s.lon), y = py(s.lat), fi = document.getElementById('bus-map-food-info');
+            spotG = el('g', {'class': 'spot-g'});
+            if (s.town) spotG.appendChild(stroked(el('path', {'class': 'spot-line', 'stroke-width': 4,
+              d: s.town.r.map(function (r) { return path(r) + ' Z'; }).join(' ')}), 4));
+            spotG.appendChild(scalable(el('circle', {'class': 'spot-pin', cx: x, cy: y, r: 15}), x, y));
+            svg.insertBefore(spotG, gUi);
+            if (fi) fi.hidden = true;
+          }
+          schedule();
+        });
+        var lonLat = function (p) { return {lon: lo0 + p.x / (MPD_LON * S), lat: la1 - p.y / (MPD_LAT * S)}; };
+        spot.tap(host, function (cx, cy, node) {
+          var mark = node.closest && node.closest('.bmf-mark');
+          if (!mark) return lonLat(toMap(cx, cy));
+          // 店の印は店の案内を出す。拡大中はドラッグの用意で click が印に届かないので、ここで渡す
+          if (zoomOf() > 1.0001) mark.dispatchEvent(new MouseEvent('click'));
+          return null;
+        }, 'bus');
+        spot.keys(host, function () { return lonLat({x: view.x + view.w / 2, y: view.y + view.h / 2}); }, 'bus', 'spot-hint');
+      }
+
       // --- 層の表示切り替え
       var box = document.getElementById('bus-map-layers');
       if (box) {
@@ -6026,6 +6274,7 @@ window.KomakiPeriodBar = function (start, end, past) {
           var s = data.shops.filter(function (x) { return x.id === id; })[0];
           if (!s) return;
           chosen = id;
+          if (window.KomakiSpot) window.KomakiSpot.close();
           var x = px(s.pos[0]), y = py(s.pos[1]);
           if (ring) {
             SCALE_ITEMS.splice(SCALE_ITEMS.map(function (it) { return it[0]; }).indexOf(ring), 1);

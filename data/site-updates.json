@@ -3,6 +3,13 @@
   "updates": [
     {
       "date": "2026-12-30",
+      "type": "feature",
+      "ja": "地図や昔の空中写真を押すと、その場所の町名・学校・施設を表示",
+      "en": "Select a point on the map or old aerial photos to see its town and schools",
+      "link": "map.html#bus-area"
+    },
+    {
+      "date": "2026-12-30",
       "type": "content",
       "ja": "「活動・練習に使える場所」に、各区の会館・集会場12か所を追加",
       "en": "12 neighborhood halls added to the places to practice and meet",

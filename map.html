@@ -443,6 +443,7 @@
         <label><input type="checkbox" data-layer="use"><span class="bus-map-sym" style="--c:#a8376a" aria-hidden="true">動</span><span data-i18n="bus_map_lyr_use">活動・練習に使える場所</span></label> <a class="bus-map-how" href="clubs.html#places" data-i18n="bus_map_use_how">使い方</a>
       </div>
 
+      <p class="spot-hint" id="spot-hint" hidden><span data-i18n="spot_hint">地図の上を押すと、その場所の町名・通学区域・近くの施設が出ます。</span> <span class="spot-key" data-i18n="spot_key">キーボードでは、地図を選んで Enter を押すと出て、矢印で動かせます。</span></p>
       <figure class="bus-map-figure">
         <div id="bus-area-map" class="bus-area-map" role="img" data-i18n-aria="bus_map_alt"
              aria-label="篠岡地区のスクールバス通学対象エリアを示した地図。赤い線が新しい通学区域の境、紫がスクールバスの対象エリア。"></div>
@@ -454,6 +455,21 @@
         </div>
         <!-- 選んだ店の案内（喫茶店・飲食店。js/main.js の setupFood） -->
         <div class="bmf-info" id="bus-map-food-info" aria-live="polite" hidden></div>
+        <!-- 押した場所の案内（js/main.js の MAP SPOT。2026-12-30 ユーザー指示）。map.html と bus.html で同じものを置く。data-on は出す条件、data-f は値を入れる所 -->
+        <div class="spot" id="map-spot" role="region" aria-live="polite" data-i18n-aria="spot_h" aria-label="押した場所" hidden>
+          <button type="button" class="spot-x" data-i18n-aria="spot_close" aria-label="閉じる">×</button>
+          <p class="spot-h" data-i18n="spot_h">押した場所</p>
+          <p class="spot-town"><b data-f="town" data-on="town"></b><b data-on="none" data-i18n="spot_none">町名のデータの範囲の外です</b><small data-f="addr" data-on="town" lang="ja" translate="no"></small></p>
+          <dl>
+            <div><dt data-i18n="spot_sch">令和9年度からの学校（右は直線の長さ）</dt><dd><ul><li data-on="east"><span><span data-i18n="school_tokadai_east_elem">桃花台東小学校</span> <small data-i18n="map_tl_ef">いまの光ヶ丘小学校の校舎</small></span> <b data-f="d0" dir="ltr"></b></li><li data-on="east"><span><span data-i18n="school_tokadai_east_jhs">桃花台東中学校</span> <small data-i18n="map_tl_ejf">いまの光ヶ丘中学校の校舎</small></span> <b data-f="d1" dir="ltr"></b></li><li data-on="west"><span><span data-i18n="school_tokadai_west_elem">桃花台西小学校</span> <small data-i18n="map_tl_wf">いまの桃ヶ丘小学校の校舎</small></span> <b data-f="d0" dir="ltr"></b></li><li data-on="west"><span><span data-i18n="school_tokadai_west_jhs">桃花台西中学校</span> <small data-i18n="map_tl_wjf">いまの桃陵中学校の校舎</small></span> <b data-f="d1" dir="ltr"></b></li></ul><span data-on="out" data-i18n="spot_out">新しい4校の通学区域の外です。</span></dd></div>
+            <div data-on="in"><dt data-i18n="spot_bus">スクールバスの対象エリア</dt><dd><span data-on="busin" data-i18n="spot_bus_in">エリアの中</span><span data-on="busout" data-i18n="spot_bus_out">エリアの外</span></dd></div>
+            <div data-on="fac"><dt data-i18n="spot_fac">近くの施設</dt><dd><ul data-f="fac"></ul></dd></div>
+            <div><dt data-i18n="spot_pos">緯度・経度</dt><dd><span data-f="pos" dir="ltr"></span> <span class="spot-ln"><a data-f="gsi" href="#" target="_blank" rel="noopener" data-i18n="spot_gsi">地理院地図で開く</a> <a data-f="gmap" href="#" target="_blank" rel="noopener" data-i18n="spot_gmap">Googleマップで開く</a></span></dd></div>
+          </dl>
+          <p class="spot-edge" data-on="edge" data-i18n="spot_edge">区域の境のすぐ近くです。どちらになるかは、市から届く書類か教育総務課で確かめてください。</p>
+          <p class="spot-go"><button type="button" data-go="photo" data-on="photo" data-i18n="spot_to_photo">空から見た写真で、この場所を見る</button><button type="button" data-go="bus" data-on="area" data-i18n="spot_to_area">通学区域の地図で、この場所を見る</button></p>
+          <p class="spot-note"><span data-i18n="spot_note">分かるのは町名までで、番地は出ません。端末の中だけで調べていて、押した場所はどこにも送りません。</span> <span data-i18n="spot_src">町名：令和2年国勢調査の境界データ（e-Stat、総務省統計局）を加工。郵便番号：日本郵便。</span></p>
+        </div>
         <figcaption class="bus-map-caption">
           <p class="bus-map-zoom-hint" data-i18n="bus_map_zoom_hint">地図は拡大できます：＋／−のボタン、スマートフォンは2本指、パソコンは Ctrl（Mac は ⌘）＋ホイールかダブルクリック。拡大中はドラッグで動かせます。</p>
           <ul class="bus-map-legend">
@@ -602,6 +618,7 @@
       <h2 class="section-title ill-h ill-h--mappin" data-i18n-html="mh_h">空から見た移り変わり<small>The Area from Above, 1960s to 2020</small></h2>
       <p class="section-lead" data-i18n="mh_lead">同じ場所を写した6つの時期の空中写真です。年代を選ぶと切り替わります。2つの印は、2027年4月に開校する学校の場所です。</p>
       <div class="info-box kd" data-i18n-html="mh_kids"><strong>子どもにとって：</strong>いまの学校や公園の場所が、60年ほど前は林や田畑でした。家の人が子どものころのまちも探せます。</div>
+      <p class="spot-hint" id="spot-hint2" hidden><span data-i18n="spot_hint">地図の上を押すと、その場所の町名・通学区域・近くの施設が出ます。</span> <span class="spot-key" data-i18n="spot_key">キーボードでは、地図を選んで Enter を押すと出て、矢印で動かせます。</span></p>
       <fieldset class="mh">
         <legend data-i18n="mh_pick">写真の年代</legend>
         <input type="radio" name="mh" id="mh-1" checked><label for="mh-1" data-i18n="mh_y1">1961〜69年</label>
