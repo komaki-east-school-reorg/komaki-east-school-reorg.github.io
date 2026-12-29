@@ -1,0 +1,212 @@
+{
+ "description": "「その後」の台帳（2026-12-29）。議会で取り上げられた話題の今の状態。文は辞書の council_fu_<id>_t / _p。src の q は data/official_pages/live/<f>.txt に実在する一節（空白と全角半角の違いは無視）。status は done/doing/part/open/wait。直したら build_live.py。議員名・会派名は書かない。",
+ "sessions": {
+  "R04-dai4kaiteireikaishitsumonn": "2022-12",
+  "R5-1-ippannshitumonn": "2023-03",
+  "202306ippansitumon": "2023-06",
+  "202309kozinsitumon": "2023-09",
+  "201312kozin5": "2023-12",
+  "202403hatugentuukoku": "2024-03",
+  "R6-dai2kaiteireikai-0605": "2024-06",
+  "202409hatugenntuukoku": "2024-09",
+  "kojinnsitumonn": "2024-12",
+  "R701ippannsitumonhatugenn": "2025-03",
+  "R706kojinshitumon": "2025-06",
+  "R709kojinippanshitumon": "2025-09",
+  "R712kojinippanshitumon": "2025-12",
+  "R803daihyoukojinippanshitumon": "2026-03",
+  "R806kojinippanshiitumon": "2026-06",
+  "R08-dai3kaiteireikai-ipannshitsumonn": "2026-09",
+  "R812kojinippanshitumon": "2026-12"
+ },
+ "items": [
+  {
+   "id": "saihen",
+   "status": "doing",
+   "checked": "2026-12-29",
+   "re": "学校再編|学校統合|小中学校の再編|統廃合|適正規模",
+   "src": [
+    {
+     "f": "kyoiku-hyouka--R7hyouka",
+     "q": "を令和8年2月に策定し、公表しました"
+    },
+    {
+     "f": "kyoiku-hyouka--R7hyouka",
+     "q": "令和9年度第1期の学校再編に向けて準備を進める"
+    }
+   ]
+  },
+  {
+   "id": "bus",
+   "status": "doing",
+   "checked": "2026-12-29",
+   "re": "スクールバス",
+   "src": [
+    {
+     "f": "gikai-r8-4-gaiyou--r8nenndai4kaiteireikaigiannnogaiyou",
+     "q": "スクールバス添乗業務委託"
+    },
+    {
+     "f": "kyoiku-hyouka--R7hyouka",
+     "q": "スクールバス運行開始に向け"
+    }
+   ]
+  },
+  {
+   "id": "taisho",
+   "status": "wait",
+   "checked": "2026-12-29",
+   "re": "スクールバス利用対象者",
+   "src": [
+    {
+     "f": "gikai-shitsumon--R812kojinippanshitumon",
+     "q": "児童の体力差による合理的配慮"
+    }
+   ]
+  },
+  {
+   "id": "tsugaku",
+   "status": "wait",
+   "checked": "2026-12-29",
+   "re": "通学路",
+   "src": [
+    {
+     "f": "gikai-shitsumon--R812kojinippanshitumon",
+     "q": "緊急点検で確認された危険箇所の対策状況について公表する"
+    }
+   ]
+  },
+  {
+   "id": "kuchou",
+   "status": "done",
+   "checked": "2026-12-29",
+   "re": "体育館.{0,14}(?:空調|エアコン)|空調設備の整備",
+   "src": [
+    {
+     "f": "kyoiku-kaigi-r80625",
+     "q": "米野小学校を除く全ての小中学校の体育館へ空調機を設置"
+    }
+   ]
+  },
+  {
+   "id": "kyushoku",
+   "status": "part",
+   "checked": "2026-12-29",
+   "re": "給食費",
+   "src": [
+    {
+     "f": "kyushoku-r8",
+     "q": "小中学校児童・生徒全員が給食費無償化"
+    },
+    {
+     "f": "kyushoku-r8",
+     "q": "令和8年度に限り"
+    }
+   ]
+  },
+  {
+   "id": "futoukou",
+   "status": "open",
+   "checked": "2026-12-29",
+   "re": "不登校",
+   "src": [
+    {
+     "f": "gikai-shitsumon--R812kojinippanshitumon",
+     "q": "小学校が319人4.4%、中学校が416人10.5%"
+    },
+    {
+     "f": "gikai-shitsumon--R08-dai3kaiteireikai-ipannshitsumonn",
+     "q": "不登校児童生徒数は増え続けて"
+    }
+   ]
+  },
+  {
+   "id": "jidou",
+   "status": "doing",
+   "checked": "2026-12-29",
+   "re": "児童クラブ",
+   "src": [
+    {
+     "f": "jidou-club",
+     "q": "(現光ヶ丘小学校内)142"
+    },
+    {
+     "f": "jidou-club",
+     "q": "(現桃ヶ丘小学校内)111"
+    },
+    {
+     "f": "gikai-shitsumon--R806kojinippanshiitumon",
+     "q": "5か所から2か所に再編"
+    }
+   ]
+  },
+  {
+   "id": "bukatsu",
+   "status": "doing",
+   "checked": "2026-12-29",
+   "re": "部活動の地域|拠点校部活動",
+   "src": [
+    {
+     "f": "bukatsu-r7-kaigi",
+     "q": "令和9年9月からを目標に"
+    },
+    {
+     "f": "gikai-shitsumon--R812kojinippanshitumon",
+     "q": "参加費用の補助の考えはあるか"
+    }
+   ]
+  },
+  {
+   "id": "kenri",
+   "status": "done",
+   "checked": "2026-12-29",
+   "re": "こどもの権利を守る",
+   "src": [
+    {
+     "f": "gikai-r8-4-gaiyou--r8nenndai4kaiteireikaigiannnogaiyou",
+     "q": "こどもの権利侵害への救済及び意見表明の機会の確保"
+    }
+   ]
+  },
+  {
+   "id": "komakuru",
+   "status": "done",
+   "checked": "2026-12-29",
+   "re": "こまくる|巡回バス",
+   "src": [
+    {
+     "f": "komakuru-r8",
+     "q": "小牧駅及び小牧市民病院の双方を経由するルート"
+    },
+    {
+     "f": "komakuru-r8",
+     "q": "7桃花台線"
+    }
+   ]
+  },
+  {
+   "id": "jidou_unten",
+   "status": "wait",
+   "checked": "2026-12-29",
+   "re": "自動運転",
+   "src": [
+    {
+     "f": "jidou-unten-r8",
+     "q": "令和8年1月22日(木曜日)から2月6日(金曜日)まで"
+    }
+   ]
+  },
+  {
+   "id": "atochi",
+   "status": "open",
+   "checked": "2026-12-29",
+   "re": "廃校|学校跡地",
+   "src": [
+    {
+     "f": "kyoiku-hyouka--R7hyouka",
+     "q": "有効活用に向けた計画づくりを進めていただきたい"
+    }
+   ]
+  }
+ ]
+}

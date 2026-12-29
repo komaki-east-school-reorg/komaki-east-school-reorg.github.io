@@ -21,6 +21,7 @@ import gzip
 import json
 import os
 import re
+import subprocess
 import sys
 import unicodedata
 
@@ -991,7 +992,22 @@ def toshi_unread_dates():
                 for slug, title, d, line in build_toshikeikaku.unread_dates()])
 
 
+def live_sources():
+    """自動更新する出典（data/watch_sources.json）で続けて取れないもの、「その後」の古さ、台帳に無い定例会の通告。"""
+    out = []
+    with open("data/live/_fetched.json", encoding="utf-8") as f:
+        out += [f"{k}: {v['fail']}回続けて取り込めていない" for k, v in json.load(f).items() if v.get("fail", 0) >= 3]
+    with open("data/followups.json", encoding="utf-8") as f:
+        known = json.load(f)["sessions"]
+    for p in glob.glob("data/official_pages/live/gikai-shitsumon--*.txt"):
+        if p.split("--")[1][:-4] not in known:
+            out.append(f"{p}: data/followups.json の sessions に年月を足す")
+    r = subprocess.run([sys.executable, ".github/scripts/build_live.py", "--check"], capture_output=True, text=True)
+    return out + ([x for x in r.stdout.split("\n") if x.startswith("NG")] if r.returncode else [])
+
+
 CHECKS = [
+    ("公式資料からの自動更新（議会の「その後」と出典の取り込み）", live_sources),
     ("東部たんけんクイズのデータ", quiz_data),
     ("東部たんけんクイズが3ページで表示されるか", quiz_runs),
     ("地図の喫茶店・飲食店とクイズのつながり", shop_spots),

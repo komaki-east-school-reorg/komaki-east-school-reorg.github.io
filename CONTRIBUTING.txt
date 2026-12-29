@@ -1,5 +1,5 @@
 ========================================================
-  小牧市東部（篠岡地区）学校再編ナビ｜子どもまんなかで、まちつく。桃花台エリアの非公式・地域情報メディア
+  小牧市東部（篠岡地区）学校再編ナビ｜こどもまんなかで、まちつく。桃花台エリアの非公式・地域情報メディア
   コンテンツ管理チェックリスト
 ========================================================
 ファイルを追加・更新する際は、以下の項目を確認してください。
@@ -38,6 +38,12 @@
       https://www.city.komaki.aichi.jp/shigikai/index.html
   (7) 市議会だより＝同じ場所でのみ使用
       https://www.city.komaki.aichi.jp/shigikai/houkoku/43556.html
+      https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html
+      https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/9/1/30463.html
+      https://www.city.komaki.aichi.jp/admin/soshiki/kyoiku/kyouikusoumu/1/4/1_1/17640.html
+      https://www.city.komaki.aichi.jp/shigikai/kaigiroku/11619.html
+      https://www.city.komaki.aichi.jp/shigikai/bouchou/index.html
+      https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/6/4530.html
       ※(6)(7) は 2026-10-26 に追加（ユーザー指示）。配下の会議録・だよりの PDF は不可のまま。
         auto_gates.py の CITY_PAGE_ONLY が council.html に限っている。
   (8) こまき歴史発見館（文化財課、ラピオ4階）＝history.html の「地域のレガシー」と

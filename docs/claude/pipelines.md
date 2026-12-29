@@ -206,3 +206,11 @@ The bottom of **`community.html`** lists the city's community-council event anno
 - **訳がまだ無い見出しだけは原文で出る**（取得直後で翻訳ジョブがまだ走っていない数分〜、または訳が検証に落ちた日）。見出しごと隠すと新着があったこと自体が伝わらないため。
 - 読者向けの注記（`news_note` / `school_news_note` / `tobu_actions_lead` / `tobu_actions_note`）には「日本語以外の表示では自動翻訳」と書いてある。訳す範囲を変えたらここも直す。
 - 自動取得の日時（「9月23日 13時30分～16時00分」「令和8年11月15日(日曜日)14時から（開場13時）」）は `window.KomakiJaWhen()` が日付と時刻だけを読み取り、表示言語の書式に組み直す。読めない書き方のときは原文が出る。
+
+## 公式資料からの自動更新の土台（2026-12-29 ユーザー指示「常に自動更新」）
+
+- **出典の登録 `data/watch_sources.json` → `fetch_live.py` → 本文 `data/official_pages/live/`**。公式の資料だけを登録する。取れなかった日は前の本文を残し、3回続くと `site_lint.py`（`live_sources`）が知らせる。質問の通告の議員名は保存の前に省く。
+- **議会の「その後」の台帳 `data/followups.json` → `build_live.py` → `council.html` の `<!-- LIVE:followup -->` の間**（手で直さない）。文は辞書の `council_fu_<id>_t`／`_p`。根拠の一節が保存した本文に無い、文の数字が根拠に無い、議員名らしい言葉や外部リンクがあると書き込まない。状態は `done`／`doing`／`part`／`open`／`wait`。話題が何回の定例会に出たかは、通告の本文から `re` で数える。
+- 新しい定例会の通告が取り込まれたら `sessions` に「ファイル名: 年-月」を足す（`site_lint.py` が知らせる）。「質問がきっかけで決まったとは限りません」の断りは外さない。
+- 毎日・毎週の実行はまだワークフローに入れていない（区切り6で入れる）。
+

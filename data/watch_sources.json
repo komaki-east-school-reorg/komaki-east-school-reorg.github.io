@@ -1,0 +1,22 @@
+{
+ "description": "自動更新する5つのページなどの出典の登録（2026-12-29 ユーザー指示）。fetch_live.py が every の間隔で取り込み、本文を data/official_pages/live/<id>.txt に残す。pages＝その出典を使うページ。kind・every の意味は fetch_live.py の冒頭。公式の資料（市・国・県・実施した団体・開発元）だけを登録する。新聞・まとめサイト・個人のブログは登録しない。新しい出典は、月1回の候補さがし（Issue）から人が選んで足す。",
+ "sources": [
+  {"id": "gikai-teian", "kind": "follow", "url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/index.html", "title_re": "提出議案$", "max": 3, "every": "daily", "pages": ["council"]},
+  {"id": "gikai-shitsumon", "kind": "pdfs", "url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/9/1/30463.html", "title_re": "個人質問", "max": 17, "every": "daily", "pages": ["council"]},
+  {"id": "gikai-r8-4-gaiyou", "kind": "pdfs", "url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/3/53112.html", "title_re": "の概要", "max": 3, "every": "once", "pages": ["council"]},
+  {"id": "gikai-nittei", "kind": "pdfs", "url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/5/50800.html", "title_re": "議会日程", "max": 1, "every": "weekly", "pages": ["council"]},
+  {"id": "gikai-seigan-nagare", "url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/6/4530.html", "every": "monthly", "pages": ["council"]},
+  {"id": "gikai-bouchou", "url": "https://www.city.komaki.aichi.jp/shigikai/bouchou/30493.html", "every": "monthly", "pages": ["council"]},
+  {"id": "gikai-sokuhou", "url": "https://www.city.komaki.aichi.jp/shigikai/kaigiroku/11619.html", "every": "daily", "pages": ["council"]},
+  {"id": "gikai-seigan", "kind": "html", "url": "https://www.city.komaki.aichi.jp/shigikai/tangan/1/index.html", "every": "weekly", "pages": ["council"]},
+  {"id": "kyoiku-hyouka", "kind": "pdfs", "url": "https://www.city.komaki.aichi.jp/admin/soshiki/kyoiku/kyouikusoumu/1/4/1_1/17640.html", "title_re": "報告書", "max": 6, "every": "weekly", "pages": ["council"]},
+  {"id": "jidou-club", "url": "https://www.city.komaki.aichi.jp/admin/soshiki/kodomomirai/kodomoseisaku/2/4/2/21319.html", "every": "weekly", "pages": ["council"]},
+  {"id": "komakuru-r8", "url": "https://www.city.komaki.aichi.jp/admin/soshiki/toshiseisakubu/toshiseibi/2/4/2/A/47290.html", "every": "weekly", "pages": ["council", "bus"]},
+  {"id": "kyushoku-r8", "url": "https://www.city.komaki.aichi.jp/admin/shimin/kosodatekyoiku/shokuiku/1/50670.html", "every": "monthly", "pages": ["council"]},
+  {"id": "yosan-r8", "kind": "pdf", "url": "https://www.city.komaki.aichi.jp/material/files/group/1/R8jikkeiyosangaiyou.pdf", "title": "小牧市まちづくり推進計画第2次基本計画 実施計画（令和8〜10年度）・令和8年度当初予算の概要", "every": "once", "pages": ["council"]},
+  {"id": "kyoiku-kaigi-r80625", "kind": "pdf", "url": "https://www.city.komaki.aichi.jp/material/files/group/47/R080625kaigiroku.pdf", "title": "令和8年度第1回小牧市教育振興基本計画推進会議及び評価委員会会議録", "every": "once", "pages": ["council"]},
+  {"id": "kyoiku-iinkai-r80302", "kind": "pdf", "url": "https://www.city.komaki.aichi.jp/material/files/group/47/R80302kaigiroku.pdf", "title": "令和8年第1回臨時教育委員会会議録", "every": "once", "pages": ["council", "clubs"]},
+  {"id": "bukatsu-r7-kaigi", "kind": "pdf", "url": "https://www.city.komaki.aichi.jp/material/files/group/52/R7bukatugiziroku.pdf", "title": "令和7年度 小牧市の部活動のあり方検討委員会 会議録", "every": "once", "pages": ["clubs", "council"]},
+  {"id": "jidou-unten-r8", "url": "https://www.city.komaki.aichi.jp/admin/soshiki/toshiseisakubu/toshiseibi/2/6/50134.html", "every": "weekly", "pages": ["bus", "council"]}
+ ]
+}

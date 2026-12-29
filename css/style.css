@@ -165,6 +165,8 @@ html:not(:lang(ja)):not(:lang(zh)):not(:lang(ko)) .logo-bd { grid-template-colum
 .logo-mn { grid-column: 3; }
 .logo-l1, .logo-mn { min-width: 0; }
 .logo-sb { grid-column: 1 / -1; }
+.logo-sb b { display: block; font-weight: 800; font-size: 1.4em; line-height: 1.25; }   /* 合言葉は共有画像と同じく、下の行より大きく（2026-12-29 ユーザー指示）。b は ja と ja-kids だけ */
+.kids-mode .logo-sb b { font-size: 1.12em; }
 .logo-ru { grid-column: 2 / 4; width: 94%; justify-self: center; opacity: .72; }   /* 下線は上の段（地域名＋メインタイトル）の幅より気持ち短く、中央に。色は「ナビ」の黄より少し薄く（2026-10-17 ユーザー指示） */
 .logo-sb { width: 0; min-width: 100%; }   /* 副題の長さで上の段の列幅を決めさせない（全幅にはなる） */
 .logo-dots i { position: absolute; border-radius: 50%; background: var(--accent); }

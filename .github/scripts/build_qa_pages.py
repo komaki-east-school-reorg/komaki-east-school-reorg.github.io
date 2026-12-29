@@ -114,11 +114,11 @@ def page(it, prev, nxt, ja, header, share, footer):
   <meta name="description" content="{htmlmod.escape(d)}">
   <meta name="robots" content="max-snippet:-1, max-image-preview:large">
   <meta property="og:type" content="article">
-  <meta property="og:site_name" content="{SITE_NAME}｜子どもまんなかで、まちつく。桃花台エリアの非公式・地域情報メディア">
+  <meta property="og:site_name" content="{SITE_NAME}｜こどもまんなかで、まちつく。桃花台エリアの非公式・地域情報メディア">
   <meta property="og:title" content="{htmlmod.escape(t)}">
   <meta property="og:description" content="{htmlmod.escape(d)}">
   <meta property="og:url" content="{url}">
-  <meta property="og:image" content="{SITE}img/og-image.png?v=20261229">
+  <meta property="og:image" content="{SITE}img/og-image.png?v=20261230">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="黒板のデザインに「小牧市東部（篠岡地区）学校再編ナビ」と書かれたタイトル画像">
@@ -126,7 +126,7 @@ def page(it, prev, nxt, ja, header, share, footer):
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{htmlmod.escape(t)}">
   <meta name="twitter:description" content="{htmlmod.escape(d)}">
-  <meta name="twitter:image" content="{SITE}img/og-image.png?v=20261229">
+  <meta name="twitter:image" content="{SITE}img/og-image.png?v=20261230">
   <meta name="twitter:image:alt" content="黒板のデザインに「小牧市東部（篠岡地区）学校再編ナビ」と書かれたタイトル画像">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="manifest" href="manifest.ja.webmanifest">

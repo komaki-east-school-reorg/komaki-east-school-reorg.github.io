@@ -1,5 +1,5 @@
 【サイトファイル一覧】
-小牧市東部（篠岡地区）学校再編ナビ｜子どもまんなかで、まちつく。桃花台エリアの非公式・地域情報メディア
+小牧市東部（篠岡地区）学校再編ナビ｜こどもまんなかで、まちつく。桃花台エリアの非公式・地域情報メディア
 生成日：2026-05-24
 ======================================================
 
@@ -247,3 +247,9 @@ data/pubcom_match/<ID>.json    照らし合わせ用のファイル（自動生�
 .github/scripts/pubcom_result.py  結果の PDF から意見と「市の考え方」の表を取り出し、市の言い回しで分ける（計画を直した／すでにある／今後の参考／説明／対象の外）。案件ページの人数・件数も読む。AI は使わない
 .github/scripts/pubcom_result_take.py AI の工程のあとに、作業範囲を確かめて data/pubcom_result/<ID>.json に写す（数は機械で入れる）
 .github/scripts/check_pubcom_result.py 結果の要約の検査（引用の実在・数・原文の写し・「計画を直した」の言い回し・14言語）。auto_gates.py check 35
+data/watch_sources.json     自動更新する出典（公式資料）の登録。fetch_live.py が読む
+data/live/_fetched.json     出典ごとの最後に取り込んだ日（自動）
+data/official_pages/live/   取り込んだ公式資料の本文（自動。議員名は省く）
+data/followups.json         議会で取り上げられた話題の「その後」の台帳（根拠の一節・確認日つき）
+.github/scripts/fetch_live.py  出典の取り込み
+.github/scripts/build_live.py  台帳を検査し council.html に書き込む

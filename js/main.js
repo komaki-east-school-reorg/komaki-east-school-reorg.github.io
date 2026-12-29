@@ -4609,7 +4609,7 @@ window.KomakiMine = (function () {
     var img = document.createElement('img');
     // 専用のカード画像を持つページ（pubcom・quiz、2026-12-15）もあるので、そのページの og:image を読む
     var ogImg = document.querySelector('meta[property="og:image"]');
-    img.src = (ogImg && ogImg.getAttribute('content') || '').replace(/^https?:\/\/[^\/]+\//, '') || 'img/og-image.png?v=20261229';
+    img.src = (ogImg && ogImg.getAttribute('content') || '').replace(/^https?:\/\/[^\/]+\//, '') || 'img/og-image.png?v=20261230';
     img.width = 1200; img.height = 630;
     img.alt = '';
     img.loading = 'lazy';
@@ -6851,7 +6851,9 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
   var lang = window.KomakiLang(), loc = {ja: 'ja-JP', en: 'en-US', pt: 'pt-BR', es: 'es-419', tl: 'fil', zh: 'zh-CN', th: 'th-TH-u-ca-gregory'}[lang] || [lang, 'en-US'];
   function day(iso) {
     var p = iso.split('-');
-    return new Date(+p[0], +p[1] - 1, +p[2]).toLocaleDateString(loc, {year: 'numeric', month: lang === 'ja' ? 'long' : 'short', day: 'numeric'});
+    var o = {year: 'numeric', month: lang === 'ja' ? 'long' : 'short'};
+    if (p[2]) o.day = 'numeric';
+    return new Date(+p[0], +p[1] - 1, +(p[2] || 1)).toLocaleDateString(loc, o);
   }
   function fill() {
     fills.forEach(function (el) {
