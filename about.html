@@ -376,6 +376,34 @@
   <section class="section section-alt">
     <div class="container">
       <h2 class="section-title" data-i18n-html="about_schools_h2">学校の場所<small>School Locations</small></h2>
+      <!-- LIVE:sm-schools:BEGIN（build_site_maps.py が書く。元は data/site_maps.json） -->
+      <figure class="sm" id="sm-schools">
+        <figcaption><h3 data-i18n="sm_sch_h">使い続ける校舎と、閉じる学校</h3><p class="sm-sub" data-i18n="sm_sch_s">矢印は、閉じる学校から次に通う学校へのつながりです。大城小は、住んでいる町で東と西に分かれます。数字は、校舎から校舎までの直線の長さです。</p></figcaption>
+        <div class="sm-body">
+          <svg class="sm-svg" viewBox="0 0 400 281.8" role="img" aria-label="桃花台の略図。使い続ける4校の校舎と、閉じる4校の場所、次に通う学校への矢印" data-i18n-aria="sm_sch_aria"><image href="img/maps/core.svg" x="0" y="0" width="400" height="281.8"/><path class="sm-way" d="M235.5 85.5Q272.1 85.1 291.3 84.9"/><path class="sm-head" d="M295.3 84.8L288.3 88.9L288.2 80.9z"/><path class="sm-way" d="M288.0 179.4Q298.4 132.1 305.0 101.8"/><path class="sm-head" d="M305.9 97.9L308.3 105.6L300.5 103.9z"/><path class="sm-way" d="M288.0 179.4Q192.2 193.2 192.4 152.5"/><path class="sm-head" d="M192.4 148.5L196.3 155.6L188.3 155.5z"/><path class="sm-way" d="M98.8 175.9Q145.6 155.5 176.4 142.0"/><path class="sm-head" d="M180.0 140.4L175.2 146.9L172.0 139.6z"/><path class="sm-way" d="M233.4 60.8Q338.3 35.0 328.5 86.1"/><path class="sm-head" d="M327.8 90.0L325.2 82.4L333.0 83.9z"/><path class="sm-ln" d="M195.8 137.7L192.4 135.0"/><circle class="sm-dot" cx="195.8" cy="137.7" r="2.8"/><path class="sm-ln" d="M208.5 147.7L212.0 150.4"/><circle class="sm-dot" cx="208.5" cy="147.7" r="2.8"/><path class="sm-ln" d="M235.1 80.4L235.5 85.5"/><circle class="sm-dot" cx="235.1" cy="80.4" r="2.8"/><path class="sm-ln" d="M233.8 65.9L233.4 60.8"/><circle class="sm-dot" cx="233.8" cy="65.9" r="2.8"/><g class="sm-pin sm-a" data-sm="1"><circle cx="308.8" cy="84.7" r="11.5"/><text x="308.8" y="88.9" font-size="12.9">1</text></g><g class="sm-pin sm-a" data-sm="2"><circle cx="192.4" cy="135.0" r="11.5"/><text x="192.4" y="139.3" font-size="12.9">2</text></g><g class="sm-pin sm-a" data-sm="3"><circle cx="325.2" cy="103.3" r="11.5"/><text x="325.2" y="107.5" font-size="12.9">3</text></g><g class="sm-pin sm-a" data-sm="4"><circle cx="212.0" cy="150.4" r="11.5"/><text x="212.0" y="154.6" font-size="12.9">4</text></g><g class="sm-pin sm-b" data-sm="5"><rect x="224.9" y="75.0" width="21.2" height="21.2" rx="3.2"/><text x="235.5" y="89.8" font-size="12.9">5</text></g><g class="sm-pin sm-b" data-sm="6"><rect x="277.4" y="168.8" width="21.2" height="21.2" rx="3.2"/><text x="288.0" y="183.7" font-size="12.9">6</text></g><g class="sm-pin sm-b" data-sm="7"><rect x="88.3" y="165.3" width="21.2" height="21.2" rx="3.2"/><text x="98.8" y="180.1" font-size="12.9">7</text></g><g class="sm-pin sm-b" data-sm="8"><rect x="222.8" y="50.2" width="21.2" height="21.2" rx="3.2"/><text x="233.4" y="65.1" font-size="12.9">8</text></g><g class="sm-scale"><path d="M12 271.8v-4v4h84.7v-4"/><text x="54.3" y="265.8">1 km</text><path class="sm-north" d="M386 24l5 11-5-3-5 3z"/><text x="386" y="20">N</text></g></svg>
+          <div class="sm-list">
+            <div class="sm-g sm-g--a"><h4 data-i18n="sm_sch_g1">使い続ける校舎（新しい学校名）</h4>
+              <ol>
+                <li data-sm="1"><b class="sm-no sm-a">1</b><span class="sm-t"><span data-i18n="school_tokadai_east_elem">桃花台東小学校</span></span></li>
+                <li data-sm="2"><b class="sm-no sm-a">2</b><span class="sm-t"><span data-i18n="school_tokadai_west_elem">桃花台西小学校</span></span></li>
+                <li data-sm="3"><b class="sm-no sm-a">3</b><span class="sm-t"><span data-i18n="school_tokadai_east_jhs">桃花台東中学校</span></span></li>
+                <li data-sm="4"><b class="sm-no sm-a">4</b><span class="sm-t"><span data-i18n="school_tokadai_west_jhs">桃花台西中学校</span></span></li>
+              </ol>
+            </div>
+            <div class="sm-g sm-g--b"><h4 data-i18n="sm_sch_g2">閉じる学校 → 次に通う学校</h4>
+              <ol>
+                <li data-sm="5"><b class="sm-no sm-b">5</b><span class="sm-t"><span data-i18n="school_shinooka_elem">篠岡小学校</span><small>→ <span data-i18n="school_tokadai_east_elem">桃花台東小学校</span> <span dir="ltr">0.9 km</span></small></span></li>
+                <li data-sm="6"><b class="sm-no sm-b">6</b><span class="sm-t"><span data-i18n="school_oshiro_elem">大城小学校</span><small>→ <span data-i18n="school_tokadai_east_elem">桃花台東小学校</span> <span dir="ltr">1.1 km</span></small><small>→ <span data-i18n="school_tokadai_west_elem">桃花台西小学校</span> <span dir="ltr">1.2 km</span></small></span></li>
+                <li data-sm="7"><b class="sm-no sm-b">7</b><span class="sm-t"><span data-i18n="school_suzu_elem">陶小学校</span><small>→ <span data-i18n="school_tokadai_west_elem">桃花台西小学校</span> <span dir="ltr">1.2 km</span></small></span></li>
+                <li data-sm="8"><b class="sm-no sm-b">8</b><span class="sm-t"><span data-i18n="school_shinooka_jhs">篠岡中学校</span><small>→ <span data-i18n="school_tokadai_east_jhs">桃花台東中学校</span> <span dir="ltr">1.1 km</span></small></span></li>
+              </ol>
+            </div>
+          </div>
+        </div>
+        <p class="sm-note" data-i18n="sm_sch_n">およその位置を示す略図です。黄色の所は東グループ、青い所は西グループの通学区域です。</p>
+        <p class="sm-note" data-i18n="sm_credit">道路：© OpenStreetMap contributors。通学区域：国土数値情報（国土交通省）とe-Stat（総務省統計局）をもとに作成。</p>
+      </figure>
+      <!-- LIVE:sm-schools:END -->
       <p style="font-size:.9rem; color:var(--text-muted); margin-bottom:1.2rem;" data-i18n="about_mapnote_p">下の地図は篠岡地区とその周辺です。学校名をクリックすると、Googleマップで場所を確かめられます。</p>
 
       <div class="school-map-wrap">

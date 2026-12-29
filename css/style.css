@@ -4246,6 +4246,38 @@ a.pch-name { color: var(--primary); }
 @media (forced-colors: active) { .pch-tl li::before { border: 2px solid CanvasText; } .pch-bar { border: 1px solid CanvasText; } .pch-bar i { background: Highlight; forced-color-adjust: none; } .pch-fy { background: Canvas; } }
 @media print { .pch-tools { display: none; } .pch-fy { position: static; } }
 
+/* ===== 各ページの略図（.sm-*。data/site_maps.json → build_site_maps.py。2026-12-29 ユーザー指示）=====
+   番号つきの印（丸・四角・ひし形。色だけで分けない）と、同じ番号の一覧。片方に触れると、もう片方も光る（js/main.js の SITE MAPS） */
+.sm { margin: 1.2rem 0 1.6rem; min-width: 0; padding: 1.1rem 1.2rem 1rem; background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); }
+.sm figcaption h3, .sm figcaption h4 { margin: 0 0 .2rem; font-size: 1.05rem; color: var(--primary-dark); }
+.sm-sub { margin: 0 0 .8rem; font-size: .84rem; line-height: 1.7; color: var(--text-muted); }
+.sm-body { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(13rem, 1fr); gap: 1rem 1.3rem; align-items: start; }
+.sm--wide .sm-body { grid-template-columns: minmax(0, 1fr); }
+.sm-svg { display: block; width: 100%; height: auto; direction: ltr; border: 1px solid var(--border); border-radius: var(--radius-sm); }
+.sm-a { --sm: #1b3826; } .sm-b { --sm: #a8376a; } .sm-c { --sm: #1f5f8b; }
+.sm-pin { cursor: pointer; }
+.sm-pin circle, .sm-pin rect, .sm-pin path { fill: var(--sm); stroke: #fff; stroke-width: 1.6; }
+.sm-pin text { fill: #fff; font-weight: 700; text-anchor: middle; font-family: Arial, sans-serif; }
+.sm-pin.is-on circle, .sm-pin.is-on rect, .sm-pin.is-on path { stroke: #f2c230; stroke-width: 4; }
+.sm-ln { fill: none; stroke: #1b3826; stroke-width: 1; } .sm-dot { fill: #1b3826; stroke: #fff; stroke-width: .8; }
+.sm-way { fill: none; stroke: #a8376a; stroke-width: 2.6; stroke-dasharray: 6 4; } .sm-head { fill: #a8376a; }
+.sm-scale path { fill: none; stroke: #1b3826; stroke-width: 1.4; } .sm-scale .sm-north { fill: #1b3826; stroke: none; }
+.sm-scale text { font: 700 9px Arial, sans-serif; fill: #1b3826; text-anchor: middle; }
+.sm-list { display: grid; gap: .9rem; }
+.sm--wide .sm-list { grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
+.sm-g h4 { margin: 0 0 .35rem; font-size: .9rem; line-height: 1.5; color: var(--text); }
+.sm-g ol { list-style: none; margin: 0; padding: 0; display: grid; gap: .15rem; }
+.sm-g li { display: flex; gap: .55rem; align-items: flex-start; padding: .25rem .35rem; border-radius: 6px; font-size: .9rem; line-height: 1.5; }
+.sm-g li.is-on { background: #fff3c9; }
+.sm-no { flex: none; display: inline-grid; place-items: center; inline-size: 1.45rem; block-size: 1.45rem; border-radius: 50%; background: var(--sm); color: #fff; font: 700 .82rem Arial, sans-serif; }
+.sm-no.sm-b { border-radius: 5px; }
+.sm-no.sm-c { border-radius: 0; clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%); inline-size: 1.7rem; block-size: 1.7rem; margin-inline: -.12rem; }
+.sm-t { min-width: 0; } .sm-t small { display: block; font-size: .8rem; color: var(--text-muted); }
+.sm-t a { color: var(--primary); font-weight: 700; }
+.sm-note { margin: .8rem 0 0; font-size: .78rem; line-height: 1.6; color: var(--text-muted); } .sm-note + .sm-note { margin-top: .1rem; }
+@media (max-width: 720px) { .sm { padding: .9rem .8rem; } .sm-body { grid-template-columns: minmax(0, 1fr); } }
+@media (forced-colors: active) { .sm-svg, .sm-no { forced-color-adjust: none; } .sm-g li.is-on { outline: 2px solid Highlight; } }
+
 /* ===== グラフの部品（.gf-*。2026-12-29。使い方は docs/claude/ui.md「グラフの部品」）=====
    HTML と CSS だけで描く。数字を必ず添え、棒そのものは読み上げない（aria-hidden）。
    ・.gf-h 横棒／.gf-h2 横棒を2〜3列並べる／.gf-v 縦棒／.gf-sl 積み上げ（割合）／.gf-heat 濃さの表／.gf-gantt 期間の帯／.gf-tl 年表

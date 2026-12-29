@@ -696,7 +696,38 @@
       <h2 class="section-title ill-h ill-h--mappin" data-i18n-html="clubs_pl_h">練習・活動に使える場所<small>Places to Practice and Meet</small></h2>
       <p class="section-lead" data-i18n="clubs_pl_lead">桃花台を中心に、東部でクラブや団体が使える場所と、使うまでの手順です。料金や時間は変わることがあるので、申し込む前に窓口で確かめてください。</p>
       <div class="info-box kd" data-i18n-html="clubs_pl_kids"><strong>子どもにとって：</strong>友だちと公園で遊ぶのに、申し込みはいりません。クラブや団体で場所をとるときは、大人が申し込みます。</div>
-      <p style="margin:0 0 1.2rem;"><a class="btn btn-outline" href="map.html?show=use#bus-area" data-i18n="clubs_pl_map">場所を地図で見る</a></p>
+      <!-- LIVE:sm-places:BEGIN（build_site_maps.py が書く。元は data/site_maps.json） -->
+      <figure class="sm" id="sm-places">
+        <figcaption><h3 data-i18n="sm_pl_h">使える場所の地図</h3><p class="sm-sub" data-i18n="sm_pl_s">桃花台の緑道と各区の会館・集会所には、印を付けていません。</p></figcaption>
+        <div class="sm-body">
+          <svg class="sm-svg" viewBox="0 0 400 305.3" role="img" aria-label="東部の略図。クラブや団体が使える7種類の場所" data-i18n-aria="sm_pl_aria"><image href="img/maps/east.svg" x="0" y="0" width="400" height="305.3"/><path class="sm-ln" d="M201.4 169.1L193.1 161.9"/><circle class="sm-dot" cx="201.4" cy="169.1" r="2.8"/><path class="sm-ln" d="M220.4 194.1L225.5 198.8"/><circle class="sm-dot" cx="220.4" cy="194.1" r="2.8"/><path class="sm-ln" d="M203.7 178.7L206.5 182.8"/><circle class="sm-dot" cx="203.7" cy="178.7" r="2.8"/><g class="sm-pin sm-a" data-sm="1"><circle cx="193.1" cy="161.9" r="11.5"/><text x="193.1" y="166.2" font-size="12.9">1</text></g><g class="sm-pin sm-a" data-sm="2"><circle cx="215.2" cy="221.6" r="11.5"/><text x="215.2" y="225.9" font-size="12.9">2</text></g><g class="sm-pin sm-a" data-sm="2"><circle cx="182.1" cy="187.4" r="11.5"/><text x="182.1" y="191.6" font-size="12.9">2</text></g><g class="sm-pin sm-a" data-sm="2"><circle cx="219.5" cy="157.3" r="11.5"/><text x="219.5" y="161.5" font-size="12.9">2</text></g><g class="sm-pin sm-a" data-sm="2"><circle cx="245.4" cy="183.8" r="11.5"/><text x="245.4" y="188.1" font-size="12.9">2</text></g><g class="sm-pin sm-a" data-sm="3"><circle cx="135.6" cy="225.2" r="11.5"/><text x="135.6" y="229.5" font-size="12.9">3</text></g><g class="sm-pin sm-a" data-sm="4"><circle cx="78.9" cy="214.7" r="11.5"/><text x="78.9" y="219.0" font-size="12.9">4</text></g><g class="sm-pin sm-b" data-sm="5"><rect x="215.0" y="188.2" width="21.2" height="21.2" rx="3.2"/><text x="225.5" y="203.0" font-size="12.9">5</text></g><g class="sm-pin sm-b" data-sm="6"><rect x="285.1" y="115.1" width="21.2" height="21.2" rx="3.2"/><text x="295.7" y="129.9" font-size="12.9">6</text></g><g class="sm-pin sm-c" data-sm="7"><path d="M206.5 169.0L220.3 182.8 206.5 196.6 192.7 182.8z"/><text x="206.5" y="187.0" font-size="12.9">7</text></g><g class="sm-scale"><path d="M12 295.3v-4v4h45.9v-4"/><text x="34.9" y="289.3">1 km</text><path class="sm-north" d="M386 24l5 11-5-3-5 3z"/><text x="386" y="20">N</text></g></svg>
+          <div class="sm-list">
+            <div class="sm-g sm-g--a"><h4 data-i18n="clubs_pl_m1">予約して使える</h4>
+              <ol>
+                <li data-sm="1"><b class="sm-no sm-a">1</b><span class="sm-t"><span data-i18n="clubs_pl_c1_h">東部市民センター</span></span></li>
+                <li data-sm="2"><b class="sm-no sm-a">2</b><span class="sm-t"><span data-i18n="clubs_pl_c3_h">桃花台第1〜4公園の野球場</span></span></li>
+                <li data-sm="3"><b class="sm-no sm-a">3</b><span class="sm-t"><span data-i18n="clubs_pl_c4_h">陶運動場</span></span></li>
+                <li data-sm="4"><b class="sm-no sm-a">4</b><span class="sm-t"><span data-i18n="clubs_pl_c5_h">小牧勤労センター</span></span></li>
+              </ol>
+            </div>
+            <div class="sm-g sm-g--b"><h4 data-i18n="clubs_pl_m2">許可がいる</h4>
+              <ol>
+                <li data-sm="5"><b class="sm-no sm-b">5</b><span class="sm-t"><span data-i18n="comm_leg_tkpark_h">桃花台中央公園</span></span></li>
+                <li data-sm="6"><b class="sm-no sm-b">6</b><span class="sm-t"><span data-i18n="comm_leg_shiki_h">市民四季の森</span></span></li>
+              </ol>
+            </div>
+            <div class="sm-g sm-g--c"><h4 data-i18n="clubs_pl_m3">まず聞く</h4>
+              <ol>
+                <li data-sm="7"><b class="sm-no sm-c">7</b><span class="sm-t"><span data-i18n="clubs_pl_c8_h">ピアーレ広場（桃花台ピアーレ2階）</span></span></li>
+              </ol>
+            </div>
+          </div>
+        </div>
+        <p class="sm-note" data-i18n="sm_note_east">およその位置を示す略図です。緑の所は、再編後の4校の通学区域です。</p>
+        <p class="sm-note" data-i18n="sm_credit">道路：© OpenStreetMap contributors。通学区域：国土数値情報（国土交通省）とe-Stat（総務省統計局）をもとに作成。</p>
+      </figure>
+      <!-- LIVE:sm-places:END -->
+      <p style="margin:0 0 1.2rem;"><a class="btn btn-outline" href="map.html?show=use#bus-area" data-i18n="clubs_pl_map">大きな地図でくわしく見る</a></p>
       <div class="pl-grid">
         <div class="pl-card pl-m1">
           <span class="pl-mark" data-i18n="clubs_pl_m1">予約して使える</span>

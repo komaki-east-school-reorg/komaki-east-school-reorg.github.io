@@ -4,6 +4,13 @@
     {
       "date": "2026-12-29",
       "type": "feature",
+      "ja": "学校・レガシー・使える場所など、5つのページに番号つきの地図を追加",
+      "en": "Numbered maps on five pages: schools, heritage, places to practice and more",
+      "link": "about.html#sm-schools"
+    },
+    {
+      "date": "2026-12-29",
+      "type": "feature",
       "ja": "対象エリアの地図に「活動・練習に使える場所」の表示を追加",
       "en": "Places to practice and meet can now be shown on the area map",
       "pt": "Exibição de “locais para atividades e prática” no mapa da área",

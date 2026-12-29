@@ -27,7 +27,7 @@
       "due": "2027-04-01",
       "notice_days": 60,
       "title": "第1期再編の開校（しのおか学園）",
-      "how": "map.html の空中写真と年表（mh_lead・mh_c6・mh_tl の「開校する」「（予定）」）、トップの帯の手書き項目（upcoming_date8 / upcoming_name8、data-expires=2027-04-30）、いまの状況（now_text ほか13辞書）、about.html の対象校・新校名、対象エリアの地図の学校の点（data/map_points.json の school と new → build_map_points.py）、map.html の学校と各校ホームページの一覧、fetch_schools.py の SCHOOLS、status_digest の件数、bus.html#checklist の「乗り始めるまで」の項目（bus_chk_1〜4・bus_chk_goal）を見直す。開校後も実際の学校の状況を見守る（CLAUDE.md「運営の方針」）。"
+      "how": "map.html の空中写真と年表（mh_lead・mh_c6・mh_tl の「開校する」「（予定）」）、トップの帯の手書き項目（upcoming_date8 / upcoming_name8、data-expires=2027-04-30）、いまの状況（now_text ほか13辞書）、about.html の対象校・新校名、対象エリアの地図の学校の点（data/map_points.json の school と new → build_map_points.py）、about.html の略図「使い続ける校舎と、閉じる学校」（data/site_maps.json の schools。「閉じる」を「閉じた」に）、map.html の学校と各校ホームページの一覧、fetch_schools.py の SCHOOLS、status_digest の件数、bus.html#checklist の「乗り始めるまで」の項目（bus_chk_1〜4・bus_chk_goal）を見直す。開校後も実際の学校の状況を見守る（CLAUDE.md「運営の方針」）。"
     },
     {
       "id": "base-fy",

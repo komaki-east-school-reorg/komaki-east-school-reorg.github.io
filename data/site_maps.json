@@ -1,0 +1,418 @@
+{
+ "description": "各ページの略図（番号つきの印と一覧）。build_site_maps.py が img/maps/*.svg と各ページの LIVE:sm-<id> に書く。印の場所は data/map_points.json の名前（ref）か、at（経度・緯度）と src（gsi=国土地理院の住所検索、area=地区のまんなか）。個人の住所、希少な生きものの場所、スクールバスの停留所は置かない。",
+ "views": {
+  "core": {
+   "base": "east",
+   "box": [
+    136.952,
+    35.2825,
+    137.004,
+    35.3125
+   ],
+   "tint": 2
+  },
+  "east": {
+   "base": "east",
+   "box": [
+    136.934,
+    35.276,
+    137.03,
+    35.336
+   ]
+  }
+ },
+ "maps": [
+  {
+   "id": "schools",
+   "page": "about.html",
+   "view": "core",
+   "h": "sm_sch_h",
+   "s": "sm_sch_s",
+   "aria": "sm_sch_aria",
+   "note": "sm_sch_n",
+   "groups": [
+    {
+     "m": "a",
+     "h": "sm_sch_g1",
+     "pts": [
+      {
+       "k": "school_tokadai_east_elem",
+       "ref": "光ヶ丘小学校"
+      },
+      {
+       "k": "school_tokadai_west_elem",
+       "ref": "桃ヶ丘小学校"
+      },
+      {
+       "k": "school_tokadai_east_jhs",
+       "ref": "光ヶ丘中学校"
+      },
+      {
+       "k": "school_tokadai_west_jhs",
+       "ref": "桃陵中学校"
+      }
+     ]
+    },
+    {
+     "m": "b",
+     "h": "sm_sch_g2",
+     "pts": [
+      {
+       "k": "school_shinooka_elem",
+       "ref": "篠岡小学校",
+       "to": [
+        {
+         "k": "school_tokadai_east_elem",
+         "ref": "光ヶ丘小学校"
+        }
+       ]
+      },
+      {
+       "k": "school_oshiro_elem",
+       "ref": "大城小学校",
+       "to": [
+        {
+         "k": "school_tokadai_east_elem",
+         "ref": "光ヶ丘小学校"
+        },
+        {
+         "k": "school_tokadai_west_elem",
+         "ref": "桃ヶ丘小学校"
+        }
+       ]
+      },
+      {
+       "k": "school_suzu_elem",
+       "ref": "陶小学校",
+       "to": [
+        {
+         "k": "school_tokadai_west_elem",
+         "ref": "桃ヶ丘小学校"
+        }
+       ]
+      },
+      {
+       "k": "school_shinooka_jhs",
+       "ref": "篠岡中学校",
+       "to": [
+        {
+         "k": "school_tokadai_east_jhs",
+         "ref": "光ヶ丘中学校"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "lines": [
+    [
+     5,
+     1
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     2,
+     -48,
+     36
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     8,
+     3,
+     59,
+     -47
+    ]
+   ]
+  },
+  {
+   "id": "legacy",
+   "page": "history.html",
+   "view": "east",
+   "h": "sm_leg_h",
+   "s": "sm_leg_s",
+   "aria": "sm_leg_aria",
+   "note": "sm_note_east",
+   "groups": [
+    {
+     "m": "b",
+     "h": "sm_leg_g1",
+     "pts": [
+      {
+       "k": "comm_leg_hist_h",
+       "at": [
+        [
+         137.005753,
+         35.323027
+        ]
+       ],
+       "src": "gsi",
+       "go": "#legacy-hist"
+      },
+      {
+       "k": "comm_leg_fuku_h",
+       "at": [
+        [
+         136.9848,
+         35.28762
+        ]
+       ],
+       "src": "gsi 大草5229",
+       "go": "#legacy-fukugonji"
+      },
+      {
+       "k": "comm_leg_okusa_h",
+       "ref": "大久佐八幡宮",
+       "go": "#legacy-okusa"
+      },
+      {
+       "k": "hy_takane_h",
+       "at": [
+        [
+         136.97418,
+         35.29024
+        ]
+       ],
+       "src": "area 高根二丁目",
+       "go": "#hy-takane"
+      }
+     ]
+    },
+    {
+     "m": "a",
+     "h": "sm_leg_g2",
+     "pts": [
+      {
+       "k": "comm_leg_tkpark_h",
+       "ref": "桃花台中央公園",
+       "go": "#legacy-tkpark"
+      },
+      {
+       "k": "comm_leg_sky_h",
+       "at": [
+        [
+         136.985779,
+         35.303192
+        ]
+       ],
+       "src": "area 篠岡一丁目",
+       "go": "#legacy-sky"
+      },
+      {
+       "k": "comm_leg_shiki_h",
+       "ref": "市民四季の森",
+       "go": "#legacy-shiki"
+      },
+      {
+       "k": "comm_leg_stadium_h",
+       "ref": "陶運動場（総合運動場内）",
+       "go": "#legacy-stadium"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "estates",
+   "page": "shinooka.html",
+   "view": "east",
+   "h": "sm_est_h",
+   "s": "sm_est_s",
+   "aria": "sm_est_aria",
+   "note": "sm_note_east",
+   "groups": [
+    {
+     "m": "b",
+     "h": "sn_e1",
+     "pts": [
+      {
+       "k": "gf_sc_n4",
+       "at": [
+        [
+         137.00278,
+         35.30103
+        ]
+       ],
+       "src": "area"
+      },
+      {
+       "k": "sm_n_oyama",
+       "at": [
+        [
+         137.01381,
+         35.32462
+        ]
+       ],
+       "src": "area"
+      },
+      {
+       "k": "sm_n_noguchi",
+       "at": [
+        [
+         136.993,
+         35.32229
+        ]
+       ],
+       "src": "area"
+      }
+     ]
+    },
+    {
+     "m": "a",
+     "h": "sn_e2",
+     "pts": [
+      {
+       "k": "gf_sc_n10",
+       "at": [
+        [
+         136.9696,
+         35.31955
+        ]
+       ],
+       "src": "area"
+      },
+      {
+       "k": "gf_sc_n5",
+       "at": [
+        [
+         136.96904,
+         35.31257
+        ]
+       ],
+       "src": "area"
+      },
+      {
+       "k": "sm_n_kamisue",
+       "at": [
+        [
+         136.96628,
+         35.29716
+        ]
+       ],
+       "src": "area"
+      },
+      {
+       "k": "sm_n_shimosue",
+       "at": [
+        [
+         136.95657,
+         35.28625
+        ]
+       ],
+       "src": "area"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "places",
+   "page": "clubs.html",
+   "view": "east",
+   "h": "sm_pl_h",
+   "s": "sm_pl_s",
+   "aria": "sm_pl_aria",
+   "note": "sm_note_east",
+   "groups": [
+    {
+     "m": "a",
+     "h": "clubs_pl_m1",
+     "pts": [
+      {
+       "k": "clubs_pl_c1_h",
+       "ref": "東部市民センター"
+      },
+      {
+       "k": "clubs_pl_c3_h",
+       "ref": [
+        "桃花台第1公園 野球場",
+        "桃花台第2公園 野球場",
+        "桃花台第3公園 野球場",
+        "桃花台第4公園 野球場"
+       ]
+      },
+      {
+       "k": "clubs_pl_c4_h",
+       "ref": "陶運動場（総合運動場内）"
+      },
+      {
+       "k": "clubs_pl_c5_h",
+       "ref": "小牧勤労センター"
+      }
+     ]
+    },
+    {
+     "m": "b",
+     "h": "clubs_pl_m2",
+     "pts": [
+      {
+       "k": "comm_leg_tkpark_h",
+       "ref": "桃花台中央公園"
+      },
+      {
+       "k": "comm_leg_shiki_h",
+       "ref": "市民四季の森"
+      }
+     ]
+    },
+    {
+     "m": "c",
+     "h": "clubs_pl_m3",
+     "pts": [
+      {
+       "k": "clubs_pl_c8_h",
+       "ref": "ピアーレ広場"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "councils",
+   "page": "community.html",
+   "view": "core",
+   "h": "sm_cou_h",
+   "s": "sm_cou_s",
+   "aria": "sm_cou_aria",
+   "note": "sm_sch_n",
+   "groups": [
+    {
+     "m": "a",
+     "pts": [
+      {
+       "k": "comm_cl1_name",
+       "ref": "陶小学校",
+       "s": "comm_cl1_base"
+      },
+      {
+       "k": "comm_cl2_name",
+       "ref": "篠岡小学校",
+       "s": "comm_cl2_base"
+      },
+      {
+       "k": "comm_cl3_name",
+       "ref": "大城小学校",
+       "s": "comm_cl3_base"
+      },
+      {
+       "k": "comm_cl4_name",
+       "ref": "光ヶ丘小学校",
+       "s": "comm_cl4_base"
+      },
+      {
+       "k": "comm_cl5_name",
+       "ref": "桃ヶ丘小学校",
+       "s": "comm_cl5_base"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

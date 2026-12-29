@@ -259,6 +259,8 @@ data/official_pages/live/   取り込んだ公式資料の本文（自動。議�
 data/nation_map.json        「全国の動き」の地図3枚の数と場所（手で直す。出典の一節つき）
 data/nation_geo.json        同じ地図の形（Natural Earth から作成。直さない）
 .github/scripts/build_nation_map.py  上の2つから nationwide.html の地図と表を描く。--check あり
+data/site_maps.json         各ページの略図（番号つきの印と一覧）の元。手で直す。場所は data/map_points.json の名前で引く
+.github/scripts/build_site_maps.py  上から各ページの LIVE:sm-* と img/maps/*.svg（文字の無い土台の絵）を書く。--check あり
 data/followups.json         議会で取り上げられた話題の「その後」の台帳（根拠の一節・確認日つき）
 .github/scripts/fetch_live.py  出典の取り込み
 .github/scripts/build_live.py  台帳を検査し council.html・faq.html・review.html・nationwide.html に書き込む

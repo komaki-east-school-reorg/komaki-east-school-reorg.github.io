@@ -9117,3 +9117,20 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
     });
   });
 })();
+
+
+/* ===== SITE MAPS（各ページの略図 .sm。印と一覧の行を、触れた・選んだときに両方光らせる。2026-12-29 ユーザー指示） =====
+   図は data/site_maps.json → build_site_maps.py が書く。一覧だけで同じ中身が読めるので、印は読み上げの対象にしない */
+(function () {
+  document.querySelectorAll('.sm').forEach(function (fig) {
+    var stay = null;
+    function show(n) {
+      fig.querySelectorAll('[data-sm]').forEach(function (e) { e.classList.toggle('is-on', !!n && e.getAttribute('data-sm') === n); });
+    }
+    function at(ev) { var e = ev.target.closest && ev.target.closest('[data-sm]'); return e ? e.getAttribute('data-sm') : null; }
+    fig.addEventListener('pointerover', function (ev) { if (ev.pointerType !== 'touch') show(at(ev) || stay); });
+    fig.addEventListener('pointerleave', function () { show(stay); });
+    fig.addEventListener('focusin', function (ev) { show(at(ev)); });
+    fig.addEventListener('click', function (ev) { var n = at(ev); if (n) { stay = stay === n ? null : n; show(stay); } });
+  });
+})();
