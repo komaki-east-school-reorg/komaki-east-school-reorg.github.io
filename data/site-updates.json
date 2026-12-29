@@ -6,6 +6,18 @@
       "type": "feature",
       "ja": "地図や昔の空中写真を押すと、その場所の町名・学校・施設を表示",
       "en": "Select a point on the map or old aerial photos to see its town and schools",
+      "pt": "Toque no mapa ou em fotos aéreas antigas para ver bairro e escolas",
+      "vi": "Chọn điểm trên bản đồ hoặc ảnh chụp trên không cũ để xem khu phố và trường học",
+      "tl": "Pumili ng punto sa mapa o lumang aerial photo para makita ang bayan at mga paaralan",
+      "es": "Selecciona un punto del mapa o de fotos aéreas antiguas para ver el barrio y las escuelas",
+      "zh": "点击地图或旧航拍照片上的位置，即可查看町名和学校",
+      "id": "Pilih titik di peta atau foto udara lama untuk melihat kelurahan dan sekolah",
+      "ko": "지도나 옛 항공사진을 누르면 그 장소의 동네와 학교를 표시",
+      "ne": "नक्सा वा पुराना हवाई फोटोमा बिन्दु छान्दा टोल र विद्यालय देखिने",
+      "tr": "Haritada veya eski hava fotoğraflarında bir noktayı seçince mahalle ve okullar görüntülenir",
+      "my": "မြေပုံ သို့မဟုတ် အဟောင်းလေကြောင်းဓာတ်ပုံပေါ်တွင် နေရာရွေးပါက ရပ်ကွက်နှင့် ကျောင်းများကို ပြသခြင်း",
+      "ur": "نقشے یا پرانی فضائی تصاویر پر نقطہ منتخب کرنے سے علاقہ اور اسکول نظر آنا",
+      "th": "แตะจุดบนแผนที่หรือภาพถ่ายทางอากาศเก่าเพื่อดูย่านและโรงเรียน",
       "link": "map.html#bus-area"
     },
     {
