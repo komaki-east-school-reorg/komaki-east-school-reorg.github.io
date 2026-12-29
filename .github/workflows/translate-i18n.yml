@@ -123,7 +123,7 @@ jobs:
             echo "訳のファイルがありません" > /tmp/apply.log
             code=1
           else
-            python3 .github/scripts/i18n_job.py apply auto_i18n/out.json > /tmp/apply.log 2>&1
+            python3 .github/scripts/i18n_job.py apply auto_i18n/out.json --partial > /tmp/apply.log 2>&1
             code=$?
           fi
           set -e

@@ -11,10 +11,11 @@
         ・data/events.json で14言語のそろっていない予定
       exit 0 = 訳すものがある / 2 = 何も無い
 
-  python3 .github/scripts/i18n_job.py apply FILE [FILE...] [--no-build]
+  python3 .github/scripts/i18n_job.py apply FILE [FILE...] [--no-build] [--partial]
       訳のファイル（下の形。言語を分けた複数のファイルでよい）を検査し、合格なら
       14辞書・ja-kids・events.json に流し込み、生成物を作り直して auto_gates.py まで回す。
-      1件でも不合格なら何も書かない。exit 0 = 取り込んだ / 1 = 不合格 / 2 = 取り込むものが無い
+      1件でも不合格なら何も書かない（--partial は、不合格の訳だけ外して残りを取り込む。外した分は
+      pending に残り、次の回でまた訳す。GitHub の自動翻訳が使う）。exit 0 = 取り込んだ / 1 = 不合格 / 2 = 取り込むものが無い
 
   python3 .github/scripts/i18n_job.py pending k1,k2 [--langs pt,vi,...]
       日本語・英語で先に公開するとき。まだの言語には英語（ja-kids には日本語）を仮に入れ、
@@ -71,6 +72,7 @@ RULES = """訳の決まり（このサイト共通。必ず守る）
   th：โคมากิ / ชิโนโอกะ / โทกาได / ชิโนโอกะกาคุเอ็น / การปรับโครงสร้างโรงเรียน、新校名 โทกาไดตะวันออก / โทกาไดตะวันตก。
   ne・ur・th の数字は算用数字（0-9）。
 - ja-kids の needs があるキーは、ja をやさしく言いかえた日本語を書く（訳ではない）。
+- ja-kids は1文を40字以内に。「。」か <br> で切れるまでが65字を超えると機械検査に落ちる。長い文は2つ3つに分けて「。」で切る。タグの中の文も同じ。
 """
 
 
@@ -463,6 +465,15 @@ def check_value(key, lang, v, src, is_event, rules):
     if lang == "ja-kids":
         if not JA_CHARS.search(v):
             errs.append(f"{key} ja-kids: 日本語になっていない")
+        # 1行の長さ（auto_gates.py check 4 と同じ数え方。直すときは両方）
+        if not is_event and not re.match(r"meta_|footer_langs$", key):
+            t = re.sub(r"<[^>]+>", "", re.sub(r"<br\s*/?>|</li>|</p>|</h\d>", "\n", v))
+            for x in re.split(r"[。！？：|\n]", t):
+                x = re.sub(r"\s", "", x)
+                m = len(x) + 0.9 * sum("\u4e00" <= c <= "\u9fff" for c in x)
+                if m > 65:
+                    errs.append(f"{key} ja-kids: 1行が長すぎる（{m:.0f} / 上限65）")
+                    break
     else:
         body = SMALL.sub("", v) if lang == "en" else v
         if KANA.search(body):
@@ -618,6 +629,18 @@ def cmd_apply(args):
                 warns += w
     for w in warns:
         print("⚠ " + w)
+    if errs and "--partial" in args:
+        for k in list(merged):
+            whole = any(e.startswith(f"{k}:") for e in errs)
+            merged[k] = {l: v for l, v in merged[k].items() if not whole and not any(e.startswith(f"{k} {l}:") for e in errs)}
+            if not merged[k]:
+                del merged[k]
+        print(f"⚠ 不合格の {len(errs)} 件を外して取り込みます（外した分は pending に残ります）。")
+        for e in errs[:60]:
+            print("  - " + e)
+        if not merged:
+            return 1
+        errs = []
     if errs:
         print(f"✗ 不合格（{len(errs)}件）。何も書いていません。")
         for e in errs[:60]:
