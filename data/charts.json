@@ -208,6 +208,48 @@
   "g-form": {
    "mode": "record",
    "why": "市の意見提出フォームに届いた意見の件数（令和7年9月〜令和8年9月）。新しい月の分が公開されたら足す（運用カレンダー faq-form-voices）"
+  },
+  "g-pref": {
+   "mode": "edition",
+   "src": [
+    "live/mext-haikou.txt"
+   ],
+   "seen": {
+    "live/mext-haikou.txt": "5c0ffd447680"
+   }
+  },
+  "g-yk1": {
+   "mode": "record",
+   "why": "横浜市が令和7年1月に行った1回のアンケート（資料：令和7年2月）"
+  },
+  "g-yk2": {
+   "mode": "record",
+   "why": "同じアンケートの、楽しみなこと・不安なこと"
+  },
+  "g-span": {
+   "mode": "record",
+   "why": "文部科学省 令和5年度の実態調査。次の調査が出たら直す（運用カレンダー nation-kihon）"
+  },
+  "g-form2": {
+   "mode": "record",
+   "why": "同じ実態調査の、統合の形"
+  },
+  "g-ask": {
+   "mode": "record",
+   "why": "同じ実態調査の、市区町村の要望"
+  },
+  "g-fi": {
+   "mode": "edition",
+   "src": [
+    "live/fi-schools.txt"
+   ],
+   "seen": {
+    "live/fi-schools.txt": "f15ccec82607"
+   }
+  },
+  "g-busways": {
+   "mode": "record",
+   "why": "文部科学省の通学の調査研究（令和7年12月1日の発表資料）"
   }
  },
  "texts": {
@@ -239,6 +281,54 @@
     "live/shimin-dantai.txt": "d02296e768f9",
     "live/lobby.txt": "1c5d65b9e99b",
     "live/wactive.txt": "ccef0b8a7a3d"
+   }
+  },
+  "nationwide.html#nw-figures・#nw-scale・#nw-ikkan": {
+   "src": [
+    "live/mext-kihon.txt",
+    "live/mext-haikou.txt"
+   ],
+   "seen": {
+    "live/mext-kihon.txt": "964a108caaca",
+    "live/mext-haikou.txt": "5c0ffd447680"
+   }
+  },
+  "nationwide.html#nw-cities": {
+   "src": [
+    "live/yokohama-himagiri.txt",
+    "live/nagoya-miyako.txt",
+    "live/kyoto-rakusai.txt"
+   ],
+   "seen": {
+    "live/yokohama-himagiri.txt": "c8df206efa6f",
+    "live/nagoya-miyako.txt": "75415fe5c3aa",
+    "live/kyoto-rakusai.txt": "b89d322e9ccf"
+   }
+  },
+  "nationwide.html#nw-guide・#nw-support": {
+   "src": [
+    "live/mext-tekisei.txt",
+    "live/mext-hojo.txt"
+   ],
+   "seen": {
+    "live/mext-tekisei.txt": "d5ec10c9866a",
+    "live/mext-hojo.txt": "cddbb315f6c2"
+   }
+  },
+  "nationwide.html#nw-world": {
+   "src": [
+    "live/uk-school-org.txt",
+    "live/scot-guide.txt",
+    "live/scot-guide-2.txt",
+    "live/fi-schools.txt",
+    "live/ontario-review.txt"
+   ],
+   "seen": {
+    "live/uk-school-org.txt": "682579509c8d",
+    "live/scot-guide.txt": "fbbd33dfb1a9",
+    "live/scot-guide-2.txt": "980fac4034e4",
+    "live/fi-schools.txt": "f15ccec82607",
+    "live/ontario-review.txt": "7a40373c2893"
    }
   }
  }

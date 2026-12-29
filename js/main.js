@@ -9090,3 +9090,25 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
   gh.addEventListener('click', function (e) { if (check(e) && window.KomakiCount) window.KomakiCount('request/github'); });
   update();
 })();
+
+/* ===== NATION MAP（nationwide.html #g-pref。都道府県を押すと、その数を横の欄に出す。2026-12-29 ユーザー指示） =====
+   数と都道府県名は下の表（#nm-table、build_nation_map.py が書く）から読む。キーボードと読み上げでは表が同じ中身を伝える */
+(function () {
+  var out = document.getElementById('nm-out'), table = document.getElementById('nm-table');
+  if (!out || !table) return;
+  var on = null;
+  document.querySelectorAll('.nm-jp path[data-pref]').forEach(function (p) {
+    p.addEventListener('click', function () {
+      var th = document.getElementById('pref-' + p.getAttribute('data-pref'));
+      if (!th) return;
+      if (on) on.classList.remove('is-on');
+      (on = p).classList.add('is-on');
+      p.parentNode.appendChild(p);   // 選んだ県の線が、となりの県に隠れないように前へ
+      p.parentNode.appendChild(p.parentNode.querySelector('.nm-home'));
+      var name = out.querySelector('[data-nm="name"]'), cells = th.parentNode.querySelectorAll('td');
+      name.setAttribute('data-i18n', th.getAttribute('data-i18n'));   // 言語を切り替えても選んだ県の名前のまま
+      name.textContent = th.textContent;
+      cells.forEach(function (td, i) { out.querySelector('[data-nm="' + i + '"]').textContent = td.textContent; });
+    });
+  });
+})();

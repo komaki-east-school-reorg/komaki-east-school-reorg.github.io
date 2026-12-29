@@ -22,7 +22,7 @@ BOOK = "data/followups.json"
 LIVE = "data/official_pages/live"
 # 組の名前: (ページ, 印の名前, 辞書のキーの頭)
 GROUPS = {"items": ("council.html", "followup", "council_fu_"), "answers": ("faq.html", "answers", "faq_fu_"),
-          "ideas": ("review.html", "ideas", "rev_fu_")}
+          "ideas": ("review.html", "ideas", "rev_fu_"), "nation": ("nationwide.html", "nation", "nw_fu_")}
 ORDER = ["done", "doing", "part", "open", "wait"]
 CLS = {"done": "pass", "doing": "majority", "part": "majority", "open": "fail", "wait": "wait"}
 
@@ -74,7 +74,7 @@ def problems(book, ja, texts, group="items"):
                 except OSError:
                     raw = ""
                 texts[s["f"]] = (norm(raw), nums(raw))
-            whole |= texts[s["f"]][1]
+            whole |= texts[s["f"]][1] | set(re.findall(r"\d+", norm(s["q"])))   # 「2 719」のように空白で区切る国の数も読む
             if norm(s["q"]) not in texts[s["f"]][0]:
                 bad.append(f"{i}: 根拠の一節が {s['f']} に無い：{s['q'][:40]}")
         # 西暦と令和の言いかえ、「09」と「9」のちがいは同じ数とみなす
@@ -124,12 +124,13 @@ def render(book, ja):
 
 
 def render_list(items, pre, ja):
-    """answers・ideas の形：1件1枚のカード（状態の印・題・1〜3文・確かめた日）"""
+    """answers・ideas・nation の形：1件1枚のカード（状態の印・題・1〜3文・確かめた日）"""
     e = lambda k: f'data-i18n="{k}">{html.escape(ja[k], quote=False)}'
+    label = lambda s: pre + "s_" + s if pre + "s_" + s in ja else "council_fu_s_" + s   # 全国の動きの done は「決まった・公表された」
     o = ['      <ul class="fu-list">']
     for x in sorted(items, key=lambda x: ORDER.index(x["status"])) if pre == "faq_fu_" else items:
         o += [f'        <li id="{pre.replace("_", "-")}{x["id"].replace("_", "-")}">',
-              f'          <p class="fu-h"><span class="fu-s fu-s--{x["status"]}" {e("council_fu_s_" + x["status"])}</span> <span {e(pre + x["id"] + "_t")}</span></p>',
+              f'          <p class="fu-h"><span class="fu-s fu-s--{x["status"]}" {e(label(x["status"]))}</span> <span {e(pre + x["id"] + "_t")}</span></p>',
               f'          <p class="fu-p" {e(pre + x["id"] + "_p")}</p>',
               f'          <p class="gf-foot" {fill("council_fu_chk", ja, c=x["checked"])}</p>', '        </li>']
     return "\n".join(o + ["      </ul>"])

@@ -221,7 +221,7 @@ The bottom of **`community.html`** lists the city's community-council event anno
 
 ## 「その後」の台帳と自動更新（2026-12-29 ユーザー承認の計画）
 
-`data/followups.json` に3つの組：`items`（議会の質問 → `council.html`、辞書 `council_fu_*`）、`answers`（市が「これから」と答えたこと → `faq.html#after`、`faq_fu_*`）、`ideas`（当サイトの提案と同じ方向の市の動き → `review.html#rev-after`、`rev_fu_*`）。`build_live.py` が印の間（`LIVE:followup`／`LIVE:answers`／`LIVE:ideas`）に書く。
+`data/followups.json` に4つの組（2026-12-29 に `nation`＝全国の動き → `nationwide.html#nw-now`、`nw_fu_*` を足した）：`items`（議会の質問 → `council.html`、辞書 `council_fu_*`）、`answers`（市が「これから」と答えたこと → `faq.html#after`、`faq_fu_*`）、`ideas`（当サイトの提案と同じ方向の市の動き → `review.html#rev-after`、`rev_fu_*`）。`build_live.py` が印の間（`LIVE:followup`／`LIVE:answers`／`LIVE:ideas`）に書く。
 - 1件ごとに `src`（資料と、その中の一節 `q`）を持つ。**一節が資料に実在すること、文の数字が資料か一節にあること**を `build_live.py` が確かめ、無ければ止まる。
 - `followup-update.yml`：毎日の `live-update.yml` のあと、`followup_job.py changed` が前に見たときから変わった資料を見つけた日だけ AI が動く。起案（書けるのは `auto_followup/out.json` だけ）→ `take`（検査して台帳と辞書へ。訳は pending）→ `auto_gates.py --followup`（変わってよいファイルを絞る）→ 監査 → 自動マージ。**AI は話題を足せない**（人が足す）。`trial` を付けて手動で動かすと、公開せずに試せる。
 - 「当サイトの提案のおかげ」「質問のおかげ」とは書かない。通告に載っただけのことを `done` にしない。

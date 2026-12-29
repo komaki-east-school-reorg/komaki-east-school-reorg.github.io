@@ -22,7 +22,9 @@ import freshness  # noqa: E402
 
 KINDS = {"stale": "古い・違っている", "lack": "足りない", "kids": "こどもまんなかの問いから"}
 # 候補として知らせてよい出どころ（公的機関）。民間は人が探して足す
-OFFICIAL = re.compile(r"(^|\.)(go\.jp|lg\.jp|ed\.jp|komaki-aic\.ed\.jp)$|(^|\.)(city|pref|town)\.[a-z0-9.-]+\.jp$|^komaki\.gijiroku\.com$")
+OFFICIAL = re.compile(r"(^|\.)(go\.jp|lg\.jp|ed\.jp|komaki-aic\.ed\.jp)$|(^|\.)(city|pref|town)\.[a-z0-9.-]+\.jp$|^komaki\.gijiroku\.com$"
+                      # 海外の政府・公的機関（全国の動き。2026-12-29）
+                      r"|(^|\.)(gov\.uk|gov\.scot|korea\.kr|go\.kr|stat\.fi|oph\.fi|ontario\.ca|oecd\.org|unesco\.org)$")
 
 
 def norm(t):

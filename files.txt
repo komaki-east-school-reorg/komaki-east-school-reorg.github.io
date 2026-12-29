@@ -14,7 +14,7 @@ faq.html            よくある質問と賛否の声。Q&A（アコーディオ
 bus.html            スクールバスの運行予定・対象校・費用負担などを解説するスクールバス情報ページ。
 clubs.html          校区内の地域クラブ・課外活動と各校の部活動を学校ごとに紹介するページ。部活動の地域移行の説明つき。
 map.html            再編対象の各学校の位置を地図で確認できる学校マップページ。
-nationwide.html     全国の廃校数・国が示す学校規模と通学の基準・2026年8月の手引改訂を整理した「全国の動き」ページ。
+nationwide.html     全国の廃校数（都道府県の地図）・いまの動き・ほかの市と海外の進め方・国が示す学校規模と通学の基準・手引の改訂・国の支援を整理した「全国の動き」ページ。
 review.html         計画の検証と提案のページ（要点）。検証の核心10項目と提案の核心10項目（教育の質5・東部の子どもを増やす5）、確認できなかったこと（要点側）。各項目は analysis.html の根拠へリンク。当サイトの見解を含む。
 analysis.html       深掘り検証のページ（2026-10-30 に review.html から分割）。3部構成：計画そのもの（読み取れないこと・だれが決めるか・都市計画の動き）、教育の質、子どもの数（施策の年表・県と国・本来どうすべきだったか・子どもを増やす提案・高校段階）と、確認できなかったこと24項目。根拠のカードから要点へ戻る札は js/main.js の REVIEW LINKS。当サイトの見解を含む。
 naze.html                      なぜなぜ分析（2026-11-28）。計画そのものの5つの問題点から「なぜ？」を2つの道（起きた／防げなかった）で掘り、真因・課題・解決策を示す当サイトの考察。検証と提案の3枚目のタブ。
@@ -252,9 +252,12 @@ data/pubcom_match/<ID>.json    照らし合わせ用のファイル（自動生�
 data/watch_sources.json     自動更新する出典（公式資料）の登録。fetch_live.py が読む
 data/live/_fetched.json     出典ごとの最後に取り込んだ日（自動）
 data/official_pages/live/   取り込んだ公式資料の本文（自動。議員名は省く）
+data/nation_map.json        「全国の動き」の地図3枚の数と場所（手で直す。出典の一節つき）
+data/nation_geo.json        同じ地図の形（Natural Earth から作成。直さない）
+.github/scripts/build_nation_map.py  上の2つから nationwide.html の地図と表を描く。--check あり
 data/followups.json         議会で取り上げられた話題の「その後」の台帳（根拠の一節・確認日つき）
 .github/scripts/fetch_live.py  出典の取り込み
-.github/scripts/build_live.py  台帳を検査し council.html・faq.html・review.html に書き込む
+.github/scripts/build_live.py  台帳を検査し council.html・faq.html・review.html・nationwide.html に書き込む
 data/charts.json            全ページのグラフの台帳（自動更新のしかた）
 .github/scripts/build_charts.py  グラフを公式の数字に合わせて直す
 .github/workflows/live-update.yml  上の2つを毎日 8:45 に動かす

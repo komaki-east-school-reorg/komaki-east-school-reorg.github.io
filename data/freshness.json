@@ -577,13 +577,13 @@
     "by": "hand",
     "days": 365,
     "basis": "文部科学省 廃校施設等活用状況実態調査",
-    "checked": null
+    "checked": "2026-12-29"
    },
    "nationwide_s4_h": {
     "by": "hand",
     "days": 365,
     "basis": "文部科学省 学校基本調査（毎年12月ごろ）",
-    "checked": null
+    "checked": "2026-12-29"
    },
    "nationwide_s2_h": {
     "by": "hand",
@@ -601,7 +601,7 @@
     "by": "hand",
     "days": 365,
     "basis": "文部科学省の小中一貫教育の調査",
-    "checked": null
+    "checked": "2026-12-29"
    },
    "nationwide_s5b_h": {
     "by": "hand",
@@ -614,6 +614,36 @@
     "days": 120,
     "basis": "data/contacts.json と各課の公表ページ（番号は毎週、機械が照合）",
     "checked": null
+   },
+   "nw_now_h": {
+    "by": "auto",
+    "days": 60,
+    "basis": "data/followups.json の nation（毎週・毎月、出典を取り込み、変わった日だけ AI が起案）",
+    "checked": "2026-12-29"
+   },
+   "nw_ct_h": {
+    "by": "hand",
+    "days": 180,
+    "basis": "7つの市の公式ページ（data/watch_sources.json）",
+    "checked": "2026-12-29"
+   },
+   "nw_hw_h": {
+    "by": "hand",
+    "days": 365,
+    "basis": "文部科学省の実態調査（令和5年度）・コミュニティ・スクールの調査（毎年秋）",
+    "checked": "2026-12-29"
+   },
+   "nw_sp_h": {
+    "by": "hand",
+    "days": 365,
+    "basis": "文部科学省の補助の概要と予算案（毎年1〜2月）",
+    "checked": "2026-12-29"
+   },
+   "nw_wd_h": {
+    "by": "hand",
+    "days": 180,
+    "basis": "外国の政府・公的機関のページ（data/watch_sources.json）",
+    "checked": "2026-12-29"
    }
   },
   "naze": {

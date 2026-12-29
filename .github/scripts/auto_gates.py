@@ -85,10 +85,10 @@ PUBCOM_ALLOWED = re.compile(r"^(pubcom/\d+\.html|data/pubcom_summary/\d+\.json|d
 
 
 # 「その後」の台帳の更新（followup-update.yml が --followup で呼ぶ。2026-12-29）。変わってよいのは台帳と辞書、
-# build_live.py が書く3ページ、その生成物だけ。出典は build_live.py --check（根拠の一節・数字が資料に実在するか）で確かめる。
+# build_live.py が書く4ページ、その生成物だけ。出典は build_live.py --check（根拠の一節・数字が資料に実在するか）で確かめる。
 FOLLOWUP_MODE = "--followup" in sys.argv
 FOLLOWUP_ALLOWED = re.compile(r"^(data/followups\.json|data/live/_followup_seen\.json|data/i18n/[A-Za-z-]+\.json|data/i18n_pending\.json"
-                              r"|council\.html|faq\.html|review\.html|data/site-updates\.json|qa/[a-z]+(?:-[a-z]+)*\d+\.html"
+                              r"|council\.html|faq\.html|review\.html|nationwide\.html|data/site-updates\.json|qa/[a-z]+(?:-[a-z]+)*\d+\.html"
                               r"|data/i18n/pages/[A-Za-z0-9-]+\.[A-Za-z-]+\.json|sitemap\.(?:xml|txt)|feed\.xml"
                               r"|data/search/[A-Za-z-]+\.json|data/crosslinks/[a-z0-9-]+\.json|llms\.txt|llms-full\.txt)$")
 
@@ -356,6 +356,22 @@ MAP_SOURCES = {("maps.gsi.go.jp", "/development/ichiran.html"), ("www.gsi.go.jp"
                ("www.mlit.go.jp", "/plateau/"), ("www.city.kasugai.lg.jp", "/shisei/machi/toshikeikaku/1038352.html")}
 # 声の集め方の実例と、子どもが意見を届ける窓口の出典（2026-12-29、faq.html だけ）
 VOICE_SOURCES = {("www.cfa.go.jp", "/policies/iken-plus"), ("www.city.kakogawa.lg.jp", "/soshikikarasagasu/kikakubu/jouhouseisakuka/ict_1/29446.html"), ("www.seisakukikaku.metro.tokyo.lg.jp", "/basic-plan/choki-plan/ikenbosyu"), ("dd2030.org", "/kouchou-ai/")}
+# 「全国の動き」の、ほかの市と海外の進め方の出典（2026-12-29 ユーザー指示「外部情報を徹底的に調べて」）。nationwide.html だけ。
+# 国・自治体・外国の政府・公的機関の HTML のページに限り、PDF は不可。小牧の計画の根拠には使わない。
+# 増やすときは docs/claude/links.md・CONTRIBUTING.txt 規則1・README.md も直す（自動で取り込む側は data/watch_sources.json）
+NATION_SOURCES = {
+    ("www.city.kasugai.lg.jp", "/kosodate/kyouiku/school/1009208/1039815.html"),
+    ("www.city.kakamigahara.lg.jp", "/shisei/shisaku/1008113/1008141/index.html"),
+    ("www.city.nagoya.jp", "/kodomo/schools/1027693/1016995/1016810/1016833/1016852/1016854.html"),
+    ("www.city.kyoto.lg.jp", "/kyoiku/page/0000254091.html"), ("www.city.osaka.lg.jp", "/kyoiku/page/0000619254.html"),
+    ("www.city.yokohama.lg.jp", "/kosodate-kyoiku/kyoiku/sesaku/tekiseika/shokibo/kounantotsuka.html"),
+    ("www.city.hitachi.lg.jp", "/kyouiku/gakkosaihen/1009854/1019269/index.html"),
+    ("www.gov.scot", "/publications/schools-consultation-scotland-act-2010-statutory-guidance/pages/1/"),
+    ("www.gov.uk", "/government/publications/school-organisation-maintained-schools"),
+    ("www.korea.kr", "/news/policyNewsView.do"), ("stat.fi", "/en/publication/cmfqsoz6r1jdy08ulhvf63kc4"),
+    ("www.ontario.ca", "/page/capital-resources-school-boards"),
+}
+NATION_HOSTS = {h for h, _ in NATION_SOURCES} - {"www.city.kasugai.lg.jp"}
 KASUGAI_PAGES = ("about.html", "js/main.js")
 # 自動取得の一覧の見出しから元の公式ページへ張る直リンク（2026-11-27 ユーザー指示）。
 # 自動生成の JSON の "url" だけで、ファイルごとに決まった配下の .html に限る（PDF は不可）。範囲は official_links.py の1か所。
@@ -369,7 +385,7 @@ except (OSError, ValueError, KeyError):
 # 6b で使う：サイトに書いてよい外部ホストのすべて（2026-10-26 にいまの全ファイルから洗い出した）。
 # どのページで使ってよいか・どのパスまでよいかは、下の各 PERMITTED_* と 6 が見る。
 # 新しいドメインを足すときは、CLAUDE.md・CONTRIBUTING.txt 規則1・README.md と一緒にここにも足す。
-PERMITTED_HOSTS = {
+PERMITTED_HOSTS = NATION_HOSTS | {                     # 全国の動きの出典（パスは NATION_SOURCES、nationwide.html だけ）
     "www.cfa.go.jp", "www.city.kakogawa.lg.jp", "www.seisakukikaku.metro.tokyo.lg.jp", "dd2030.org",   # 声の集め方・子どもの窓口（パスは VOICE_SOURCES、faq.html だけ）
     "maps.gsi.go.jp", "www.gsi.go.jp", "www.mlit.go.jp",   # 国土地理院・PLATEAU（パスは MAP_SOURCES、map.html だけ）
     "komaki-east-school-reorg.github.io",          # このサイト自身（canonical・hreflang など）
@@ -893,6 +909,9 @@ def main():
                 # 新篠岡音頭のレコード音源の1本だけ（2026-11-22 ユーザー指示。history.html と、2026-11-24 から歌詞を引用した shinooka.html だけ）
                 if m.group(2) != YOUTUBE_LEGACY or p not in ("history.html", "shinooka.html"):
                     host_violations.append(f"{p}: 許可外の YouTube のURL {m.group(2)[:60]}")
+            elif host in NATION_HOSTS or (host, re.split(r"[?#]", m.group(2), 1)[0]) in NATION_SOURCES:
+                if (host, re.split(r"[?#]", m.group(2), 1)[0]) not in NATION_SOURCES or not (p == "nationwide.html" or p.startswith("data/")):
+                    host_violations.append(f"{p}: 全国の動きの出典 {host} は nationwide.html の決まったページだけ")
             elif host in {h for h, _ in VOICE_SOURCES}:
                 if (host, re.split(r"[?#]", m.group(2), 1)[0]) not in VOICE_SOURCES or not (p == "faq.html" or p.startswith("data/")):
                     host_violations.append(f"{p}: 声の集め方の出典 {host} は faq.html の決まったページだけ")

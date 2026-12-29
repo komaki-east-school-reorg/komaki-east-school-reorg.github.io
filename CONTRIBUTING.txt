@@ -10,7 +10,7 @@
 ──────────────────────────────────────────────────────
 
 ※ 例外として、対象8校のHP（komaki-aic.ed.jp）、
-   nationwide.html の文科省4URL、「地域の取組」（community.html と index.html）の
+   nationwide.html の文科省5URLと、ほかの市・海外の進め方の出典12ページ（下の別枠）、「地域の取組」（community.html と index.html）の
    Instagram 許可アカウントのみ、別途認めている。いずれも下のチェックで機械検査している。
 
 ■ 許可するURL（7種類のみ。(1)〜(3)・(5)・(6) は「インデックスページ」、(4)・(7) は個別記事）
@@ -136,6 +136,22 @@
   報道はもともと一次情報ではなく、サイト本文の事実の根拠には使わない（ルール4）。
   例外（2026-12-29 ユーザー指示）：pubcom-trends.html の「新聞・SNSでの話題」だけは、取り上げられた「数・日付・媒体の名前」を
   載せてよい（data/pubcom_buzz.json）。見出し・記事の文・投稿・アカウント名・リンクは載せず、記事の中身を事実の根拠にしない。
+
+■ 別枠：ほかの市と海外の進め方（nationwide.html だけ。2026-12-29 ユーザー指示）
+  国・自治体・外国の政府・公的機関の HTML のページだけ。PDF・報道・企業・個人は不可。
+  小牧市の計画の根拠には使わない。機械の検査は auto_gates.py の NATION_SOURCES。
+      https://www.city.kasugai.lg.jp/kosodate/kyouiku/school/1009208/1039815.html
+      https://www.city.kakamigahara.lg.jp/shisei/shisaku/1008113/1008141/index.html
+      https://www.city.nagoya.jp/kodomo/schools/1027693/1016995/1016810/1016833/1016852/1016854.html
+      https://www.city.kyoto.lg.jp/kyoiku/page/0000254091.html
+      https://www.city.osaka.lg.jp/kyoiku/page/0000619254.html
+      https://www.city.yokohama.lg.jp/kosodate-kyoiku/kyoiku/sesaku/tekiseika/shokibo/kounantotsuka.html
+      https://www.city.hitachi.lg.jp/kyouiku/gakkosaihen/1009854/1019269/index.html
+      https://www.gov.scot/publications/schools-consultation-scotland-act-2010-statutory-guidance/pages/1/
+      https://www.gov.uk/government/publications/school-organisation-maintained-schools
+      https://www.korea.kr/news/policyNewsView.do
+      https://stat.fi/en/publication/cmfqsoz6r1jdy08ulhvf63kc4
+      https://www.ontario.ca/page/capital-resources-school-boards
 
 ■ 別枠：文部科学省の資料ページ（mext.go.jp）
   nationwide.html（全国の動き）でのみ使用する。全国の統計や国が示す基準は

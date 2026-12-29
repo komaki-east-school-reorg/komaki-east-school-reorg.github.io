@@ -4,6 +4,20 @@
     {
       "date": "2026-12-29",
       "type": "content",
+      "ja": "「全国の動き」に都道府県の地図と、7つの市・海外5つの進め方を追加",
+      "en": "Prefecture map, 7 cities and 5 examples abroad on the nationwide page",
+      "link": "nationwide.html#nw-cities"
+    },
+    {
+      "date": "2026-12-29",
+      "type": "feature",
+      "ja": "学校再編をめぐる国・市・海外の「いま動いていること」を追加",
+      "en": "What is moving now in Japan and abroad, updated automatically",
+      "link": "nationwide.html#nw-now"
+    },
+    {
+      "date": "2026-12-29",
+      "type": "content",
       "ja": "市が「これから」と答えた10のことの、その後を追加",
       "en": "Follow-ups on ten points the city said were still to come",
       "link": "faq.html#after"

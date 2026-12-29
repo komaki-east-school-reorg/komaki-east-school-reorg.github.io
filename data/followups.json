@@ -1,5 +1,5 @@
 {
- "description": "「その後」の台帳（2026-12-29）。公表された資料で確かめられた、今の状態。items＝議会で取り上げられた話題（council.html、辞書 council_fu_<id>_t/_p）、answers＝市が「これから」と答えたこと（faq.html#after、faq_fu_*）、ideas＝当サイトの提案と同じ方向の市の動き（review.html#rev-after、rev_fu_*）。src の q は data/official_pages/ の本文に実在する一節（空白と全角半角の違いは無視。f に / があれば official_pages から、無ければ live/ から）。status は done/doing/part/open/wait。直したら build_live.py。人の名前・会派名は書かない。変化の起案は followup-update.yml の AI が行い、検査と監査を通す。",
+ "description": "「その後」の台帳（2026-12-29）。公表された資料で確かめられた、今の状態。items＝議会で取り上げられた話題（council.html、辞書 council_fu_<id>_t/_p）、answers＝市が「これから」と答えたこと（faq.html#after、faq_fu_*）、ideas＝当サイトの提案と同じ方向の市の動き（review.html#rev-after、rev_fu_*）。nation＝国・ほかの市・海外の動き（nationwide.html#nw-now、nw_fu_*。done は「決まった・公表された」）。src の q は data/official_pages/ の本文に実在する一節（空白と全角半角の違いは無視。f に / があれば official_pages から、無ければ live/ から）。status は done/doing/part/open/wait。直したら build_live.py。人の名前・会派名は書かない。変化の起案は followup-update.yml の AI が行い、検査と監査を通す。",
  "sessions": {
   "R04-dai4kaiteireikaishitsumonn": "2022-12",
   "R5-1-ippannshitumonn": "2023-03",
@@ -407,6 +407,136 @@
     {
      "f": "tobu_shingikai/shingikai-r0803shiryou4",
      "q": "学校跡地など未利用地・未利用施設の交流・活動拠点としての活用検討"
+    }
+   ]
+  }
+ ],
+ "nation": [
+  {
+   "id": "kasugai",
+   "status": "doing",
+   "checked": "2026-12-29",
+   "src": [
+    {
+     "f": "kasugai-sakashita",
+     "q": "懇談会は令和8年6月から令和8年12月まで月1回開催する予定で、令和8年12月をめどに意見の集約を行っていきます"
+    }
+   ]
+  },
+  {
+   "id": "kakami",
+   "status": "doing",
+   "checked": "2026-12-29",
+   "src": [
+    {
+     "f": "kakamigahara-saihen",
+     "q": "各務原市学校適正規模・適正配置等検討委員会が各務原市教育委員会へ答申しました"
+    },
+    {
+     "f": "kakamigahara-saihen",
+     "q": "令和8年12月18日"
+    },
+    {
+     "f": "kakamigahara-jisshi",
+     "q": "令和8年10月30日(金曜日)～令和8年11月20日(金曜日)"
+    }
+   ]
+  },
+  {
+   "id": "hitachi",
+   "status": "done",
+   "checked": "2026-12-29",
+   "src": [
+    {
+     "f": "hitachi-saihen",
+     "q": "大沼小学校の分割統合は行わずに、当面、河原子小学校・水木小学校・大沼小学校は現在地で存続する"
+    },
+    {
+     "f": "hitachi-saihen",
+     "q": "大沼小学校の児童数は、計画策定時の令和7年推計値と比較して多い状況となっている"
+    },
+    {
+     "f": "hitachi-saihen",
+     "q": "令和8年3月改定"
+    }
+   ]
+  },
+  {
+   "id": "osaka",
+   "status": "done",
+   "checked": "2026-12-29",
+   "src": [
+    {
+     "f": "osaka-tekisei",
+     "q": "配置の適正化に関する検証報告書」を作成しました"
+    },
+    {
+     "f": "osaka-tekisei",
+     "q": "住之江区で「新北島中学校区 学校再編整備計画」が策定されました"
+    }
+   ]
+  },
+  {
+   "id": "kotsu",
+   "status": "done",
+   "checked": "2026-12-29",
+   "src": [
+    {
+     "f": "mlit-kotsuho",
+     "q": "本日施行されました"
+    },
+    {
+     "f": "mlit-kotsuho",
+     "q": "市教育委員会が管理するスクールバス車両の空き時間を活用して、有償で地域住民を運送する"
+    }
+   ]
+  },
+  {
+   "id": "cs",
+   "status": "doing",
+   "checked": "2026-12-29",
+   "src": [
+    {
+     "f": "mext-cs-r8",
+     "q": "20,579校（76.4％）"
+    },
+    {
+     "f": "mext-cs-r8",
+     "q": "前年度から1,091校増、4.8ポイント増"
+    }
+   ]
+  },
+  {
+   "id": "kr",
+   "status": "doing",
+   "checked": "2026-12-29",
+   "src": [
+    {
+     "f": "kr-policy",
+     "q": "'적정규모학교 육성 및 분교장 개편 권고기준'을 폐지한다"
+    },
+    {
+     "f": "kr-policy",
+     "q": "학교 규모 기준과 학교 통합 절차를 자체 마련하고"
+    }
+   ]
+  },
+  {
+   "id": "fi",
+   "status": "doing",
+   "checked": "2026-12-29",
+   "src": [
+    {
+     "f": "fi-schools-2025",
+     "q": "There were 1,922 active comprehensive schools"
+    },
+    {
+     "f": "fi-oph",
+     "q": "då antalet skolor år 2011 var 2 719"
+    },
+    {
+     "f": "fi-oph",
+     "q": "minska med över 16 procent"
     }
    ]
   }
