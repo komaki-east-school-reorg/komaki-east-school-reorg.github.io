@@ -69,7 +69,7 @@
     return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
   }
   function locale() {
-    return lang === 'ja' ? 'ja-JP' : lang === 'es' ? 'es-419' : lang === 'th' ? 'th-TH-u-ca-gregory' : lang;
+    return lang === 'ja' ? 'ja-JP' : lang === 'es' ? 'es-419' : lang === 'th' ? 'th-TH-u-ca-gregory' : [lang, 'en-US'];
   }
   function fmtDate(iso, withDay) {
     var d = new Date(iso + 'T00:00:00');

@@ -3085,5 +3085,7 @@
   "pct_more": "See public comment trends in charts →",
   "rel_pct_gen": "Write a comment (Public Comment Generator)",
   "rel_pct_faq": "Read the comments on the school reorganization plan",
-  "rel_pct_community": "See the calls open now"
+  "rel_pct_community": "See the calls open now",
+  "pch_s_prev_h": "Earlier calls for the same plan",
+  "pch_s_prev_s": "People commenting. The small numbers are the year the call opened and the number of comments."
 }

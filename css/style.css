@@ -4188,6 +4188,7 @@ html:lang(ja) .sn-gist { display: none; }
 .pch-item { display: grid; grid-template-columns: minmax(0, 1fr) 13rem; gap: .2rem 1.2rem; align-items: center; padding: .6rem .2rem; border-top: 1px solid var(--border); font-size: .92rem; }
 .pch-list > .pch-item:first-child { border-top: 0; }
 .pch-name { font-weight: 700; color: var(--text); word-break: normal; overflow-wrap: anywhere; }
+.pc-item .tobu-title, .pc-item .tobu-title a, .pc-item a[data-hl] { word-break: normal; overflow-wrap: anywhere; }
 a.pch-name { color: var(--primary); }
 .pch-meta { display: block; margin-top: .15rem; font-size: .8rem; color: var(--text-muted); }
 .pch-sum { display: inline-block; margin-top: .2rem; font-size: .84rem; font-weight: 700; color: var(--primary); }
@@ -4273,6 +4274,15 @@ a.pch-name { color: var(--primary); }
 .gf-mk li::before { content: counter(gfmk); }
 .gf-d { font-size: .8rem; color: var(--text-muted); white-space: nowrap; }
 /* 積み上げ */
+#pch-prev { margin-block-end: 1.2rem; }
+/* 期間の進み具合（main.js の PERIOD BAR）。塗った所の先の丸が今日 */
+.gf-pg { max-inline-size: 34rem; margin: .5rem 0 .8rem; }
+.gf-pg-t { display: block; margin-bottom: .4rem; font-size: .84rem; line-height: 1.7; }
+.gf-pg-b { display: block; block-size: .55rem; background: var(--primary-light); border: 1px solid var(--border); border-radius: var(--radius-pill); }
+.gf-pg-b i { position: relative; display: block; block-size: 100%; inline-size: calc(var(--v) * 1%); background: var(--primary); border-radius: inherit; }
+.gf-pg-b i::after { content: ""; position: absolute; inset-inline-end: -.4rem; inset-block-start: 50%; inline-size: .85rem; block-size: .85rem; transform: translateY(-50%); background: var(--accent); border: 2px solid var(--white); border-radius: 50%; box-shadow: 0 0 0 1px var(--primary); }
+.gf-pg--wait .gf-pg-b i { background: var(--gf-0); }
+.gf-pg-d { display: flex; justify-content: space-between; margin-top: .3rem; font-size: .76rem; color: var(--text-muted); }
 .gf-sl { display: grid; gap: .8rem; }
 .gf-sl li { display: grid; grid-template-columns: 4.2rem minmax(0, 1fr); gap: .15rem .8rem; align-items: center; }
 .gf .gf-sl--case li { grid-template-columns: minmax(0, 1fr); }
@@ -4284,6 +4294,7 @@ a.pch-name { color: var(--primary); }
 .gf-n span { white-space: nowrap; }
 .gf .gf-lg { display: flex; flex-wrap: wrap; gap: .2rem 1rem; margin: 0 0 .9rem; font-size: .8rem; }
 .gf-n i, .gf-lg i { display: inline-block; inline-size: .7rem; block-size: .7rem; margin-inline-end: .35rem; border-radius: 2px; }
+.gf-w-form { background: var(--gf-0); }
 .gf-w-post, .gf-k-fix { background: var(--gf-1); }
 .gf-w-fax, .gf-k-in { background: var(--gf-2); }
 .gf-w-mail, .gf-k-later { background: var(--gf-3); }
@@ -4307,9 +4318,9 @@ a.pch-name { color: var(--primary); }
 .gf-g i { position: absolute; inset-inline-start: calc(var(--a) * 1%); inline-size: calc(var(--v) * 1%); min-inline-size: 4px; block-size: .85rem; inset-block-start: calc(50% - .425rem); background: var(--primary); border-radius: 4px; }
 .gf-now .gf-g i { background: var(--gf-1); }
 /* 小さな図の並び */
-.gf-ps { display: grid; grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); gap: 1.4rem 1.8rem; }
-.gf-ps--3 { grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); }
-.gf-ps--chg { grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); }
+.gf-ps { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(14rem, 100%), 1fr)); gap: 1.4rem 1.8rem; }
+.gf-ps--3 { grid-template-columns: repeat(auto-fit, minmax(min(17rem, 100%), 1fr)); }
+.gf-ps--chg { grid-template-columns: repeat(auto-fit, minmax(min(19rem, 100%), 1fr)); }
 .gf-p { min-width: 0; }
 .gf-p .gf-h { gap: .3rem; }
 .gf-ch { display: grid; gap: .5rem; font-size: .88rem; line-height: 1.7; }
@@ -4626,6 +4637,9 @@ a.pch-name { color: var(--primary); }
 .pcs-res-n { display: flex; flex-wrap: wrap; gap: .8rem 2.2rem; margin: .4rem 0 1rem; }
 .pcs-res-n dt { font-size: .82rem; color: var(--text-muted); }
 .pcs-res-n dd { margin: 0; font-family: var(--heading-font); font-weight: 800; font-size: 1.5rem; color: var(--primary-dark); }
+.pcs-res-by { flex: 1 1 16rem; }
+.pcs-res-ways .gf-s { flex: 1 0 100%; margin-top: .5rem; }
+.pcs-res-ways .gf-n { font-size: .92rem; }
 .pcs-res-n .pcs-res-ways { font-size: 1rem; display: flex; flex-wrap: wrap; gap: .2rem 1rem; line-height: 2.2; }
 .pcs-res-h { font-family: var(--heading-font); font-size: 1.05rem; color: var(--primary-dark); margin: 1.4rem 0 .6rem; }
 .pcs-res-fix { margin: 0; padding: 0; list-style: none; display: grid; gap: .7rem; }

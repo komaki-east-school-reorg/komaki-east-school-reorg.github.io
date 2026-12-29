@@ -116,8 +116,10 @@ def result_section(res, case, k, kh):
             dl.append(f"<div><dt>{lab(name)}</dt><dd>{c[key]}</dd></div>")
     ways = [w for w in WAY_KEYS if (c.get("by") or {}).get(w)]
     if ways:
-        dl.append(f"<div><dt>{lab('pcs_res_by')}</dt><dd class=\"pcs-res-ways\">"
-                  + "".join(f"<span>{lab(WAY_KEYS[w])} {c['by'][w]}</span>" for w in ways) + "</dd></div>")
+        tot = sum(c["by"][w] for w in ways)     # 出し方の割合の積み上げ棒（2026-12-29。部品は css の .gf-s）
+        dl.append(f"<div class=\"pcs-res-by\"><dt>{lab('pcs_res_by')}</dt><dd class=\"pcs-res-ways\"><span class=\"gf-s\" aria-hidden=\"true\">"
+                  + "".join(f'<i class="gf-w-{w}" style="--v:{round(c["by"][w] / tot * 100, 1)}"></i>' for w in ways) + "</span>"
+                  + "".join(f'<span class="gf-n"><span><i class="gf-w-{w}" aria-hidden="true"></i>{lab(WAY_KEYS[w])} {c["by"][w]}</span></span>' for w in ways) + "</dd></div>")
     out = [f'        <dl class="pcs-res-n">{"".join(dl)}</dl>'] if dl else []
     nos = lambda x: (f'<p class="pcs-where">{lab("pcs_res_no")}{", ".join(str(n) for n in x["nos"])}</p>'     # noqa: E731
                      if x.get("nos") else "")

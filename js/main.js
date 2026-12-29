@@ -460,7 +460,7 @@ window.KomakiIcs = (function () {
     if (lang === 'ja' || lang === 'zh') {   // zh も「2026年11月〜12月」（Intl だと「2026/12」になる）
       return pa[0] + '年' + (+pa[1]) + '月' + (sameM ? '' : '〜' + (sameY ? '' : pb[0] + '年') + (+pb[1]) + '月');
     }
-    var loc = {es: 'es-419', tl: 'fil', th: 'th-TH-u-ca-gregory'}[lang] || lang;
+    var loc = {es: 'es-419', tl: 'fil', th: 'th-TH-u-ca-gregory'}[lang] || [lang, 'en-US'];
     function f(p, y) {
       // ko は long で「2026년 12월」（numeric だと「2026. 12.」になる）
       var o = {month: lang === 'ko' ? 'long' : 'short'};
@@ -1325,7 +1325,7 @@ window.KomakiGrade = (function () {
   var hasList = !!document.querySelector('.event-list');
   var digest = document.querySelector('[data-i18n-html="status_digest"]');
   if (!hasList && !digest) return;
-  var LOCALE = {ja:'ja-JP', en:'en-US', pt:'pt-BR', vi:'vi-VN', tl:'fil-PH', es:'es-419', zh:'zh-Hans-CN', id:'id-ID', ko:'ko-KR', ne:'ne-NP', tr:'tr-TR', my:'my-MM', ur:'ur-PK', th:'th-TH-u-ca-gregory'};
+  var LOCALE = {ja:'ja-JP', en:'en-US', pt:'pt-BR', vi:'vi-VN', tl:'fil-PH', es:'es-419', zh:'zh-Hans-CN', id:'id-ID', ko:'ko-KR', ne: ['ne-NP', 'en-US'], tr:'tr-TR', my: ['my-MM', 'en-US'], ur:'ur-PK', th:'th-TH-u-ca-gregory'};
   var BODY = {
     ja:'桃花台を考える会（市民活動団体）が、市の東部まちづくり推進室との協働提案事業として開く催しです。詳しくは{a}地域の取組{/a}をご覧ください。',
     en:'Run by 桃花台を考える会, a citizens’ group, as a joint proposal project with the city’s Eastern District Development Office. See {a}community efforts{/a}.',
@@ -1674,7 +1674,7 @@ window.KomakiGrade = (function () {
   // 帯を UPCOMING BAR が予定データから描くときは、いちばん近い予定が必ず帯に入るので、この行は出さない
   if (document.querySelector('.upcoming-auto')) return;
   var bar = row.closest('.upcoming-bar');
-  var LOCALE_MAP = { ja: 'ja-JP', en: 'en-US', pt: 'pt-BR', vi: 'vi-VN', tl: 'fil-PH', es: 'es-419', zh: 'zh-Hans-CN', id: 'id-ID', ko: 'ko-KR', ne: 'ne-NP', tr: 'tr-TR', my: 'my-MM', ur: 'ur-PK', th: 'th-TH-u-ca-gregory' };
+  var LOCALE_MAP = { ja: 'ja-JP', en: 'en-US', pt: 'pt-BR', vi: 'vi-VN', tl: 'fil-PH', es: 'es-419', zh: 'zh-Hans-CN', id: 'id-ID', ko: 'ko-KR', ne: ['ne-NP', 'en-US'], tr: 'tr-TR', my: ['my-MM', 'en-US'], ur: 'ur-PK', th: 'th-TH-u-ca-gregory' };
   var next = null;   // { key: 'YYYY-MM-DD', days: n, list: [ev, …] }
 
   function str(k) {
@@ -1771,7 +1771,7 @@ window.KomakiGrade = (function () {
   }
   // 2026-12-02 ユーザー指示：最大20件。帯の枠の高さは固定で、中身（.upcoming-list）だけがスクロールする（css/style.css）
   var MAX = 20;
-  var LOCALE = {ja:'ja-JP', en:'en-US', pt:'pt-BR', vi:'vi-VN', tl:'fil-PH', es:'es-419', zh:'zh-Hans-CN', id:'id-ID', ko:'ko-KR', ne:'ne-NP', tr:'tr-TR', my:'my-MM', ur:'ur-PK', th:'th-TH-u-ca-gregory'};
+  var LOCALE = {ja:'ja-JP', en:'en-US', pt:'pt-BR', vi:'vi-VN', tl:'fil-PH', es:'es-419', zh:'zh-Hans-CN', id:'id-ID', ko:'ko-KR', ne: ['ne-NP', 'en-US'], tr:'tr-TR', my: ['my-MM', 'en-US'], ur:'ur-PK', th:'th-TH-u-ca-gregory'};
   var WD = '日月火水木金土';
   var skip = {};
   document.querySelectorAll('.upcoming-item[data-event-key]').forEach(function (n) { skip[n.getAttribute('data-event-key')] = true; });
@@ -2078,7 +2078,7 @@ window.KomakiGrade = (function () {
 (function () {
   var box = document.getElementById('child-estimate');
   if (!box) return;
-  var LOCALE = {ja:'ja-JP', en:'en-US', pt:'pt-BR', vi:'vi-VN', tl:'fil-PH', es:'es-419', zh:'zh-Hans-CN', id:'id-ID', ko:'ko-KR', ne:'ne-NP', tr:'tr-TR', my:'my-MM', ur:'ur-PK', th:'th-TH-u-ca-gregory'};
+  var LOCALE = {ja:'ja-JP', en:'en-US', pt:'pt-BR', vi:'vi-VN', tl:'fil-PH', es:'es-419', zh:'zh-Hans-CN', id:'id-ID', ko:'ko-KR', ne: ['ne-NP', 'en-US'], tr:'tr-TR', my: ['my-MM', 'en-US'], ur:'ur-PK', th:'th-TH-u-ca-gregory'};
   var data = null;
   function tpl(k) {
     var n = box.querySelector('[data-ce="' + k + '"]');
@@ -2299,7 +2299,7 @@ window.KomakiGrade = (function () {
     return;
   }
 
-  var LOCALE_MAP = { ja: 'ja-JP', en: 'en-US', pt: 'pt-BR', vi: 'vi-VN', tl: 'fil-PH', es: 'es-419', zh: 'zh-Hans-CN', id: 'id-ID', ko: 'ko-KR', ne: 'ne-NP', tr: 'tr-TR', my: 'my-MM', ur: 'ur-PK', th: 'th-TH-u-ca-gregory' };
+  var LOCALE_MAP = { ja: 'ja-JP', en: 'en-US', pt: 'pt-BR', vi: 'vi-VN', tl: 'fil-PH', es: 'es-419', zh: 'zh-Hans-CN', id: 'id-ID', ko: 'ko-KR', ne: ['ne-NP', 'en-US'], tr: 'tr-TR', my: ['my-MM', 'en-US'], ur: 'ur-PK', th: 'th-TH-u-ca-gregory' };
   // 「最終更新: {date}」のラベル（main.js 内で言語管理：既存カレンダーと同じ方式）
   var LABEL = {
     ja: '最終更新: {d}', en: 'Last updated: {d}', pt: 'Última atualização: {d}', vi: 'Cập nhật lần cuối: {d}',
@@ -2820,7 +2820,7 @@ window.KomakiGrade = (function () {
     if (!iso) return nEsc(t || '');
     var d = new Date(iso + 'T00:00:00');
     if (isNaN(d)) return nEsc(t || '');
-    return d.toLocaleDateString(_nl === 'ja' ? 'ja-JP' : _nl === 'th' ? 'th-TH-u-ca-gregory' : _nl,
+    return d.toLocaleDateString(_nl === 'ja' ? 'ja-JP' : _nl === 'th' ? 'th-TH-u-ca-gregory' : [_nl, 'en-US'],
       {year: 'numeric', month: _nl === 'ja' ? 'long' : 'short', day: 'numeric'});
   }
 
@@ -2909,7 +2909,7 @@ window.KomakiGrade = (function () {
     if (!p) return iso || '';
     var d = new Date(+p[1], +p[2] - 1, +p[3]);
     try {
-      return d.toLocaleDateString(_sl === 'ja' ? 'ja-JP' : _sl === 'th' ? 'th-TH-u-ca-gregory' : _sl, {year: 'numeric', month: 'short', day: 'numeric'});
+      return d.toLocaleDateString(_sl === 'ja' ? 'ja-JP' : _sl === 'th' ? 'th-TH-u-ca-gregory' : [_sl, 'en-US'], {year: 'numeric', month: 'short', day: 'numeric'});
     } catch (e) { return iso; }
   }
 
@@ -2984,7 +2984,7 @@ window.KomakiGrade = (function () {
   var MAX_ITEMS = 6;   // トップの表示件数。data/site-updates.json 側は全履歴を保持する
 
   var _ul = window.KomakiLang();
-  var _loc = _ul === 'ja' ? 'ja-JP' : (_ul === 'es' ? 'es-419' : _ul === 'th' ? 'th-TH-u-ca-gregory' : _ul);
+  var _loc = _ul === 'ja' ? 'ja-JP' : (_ul === 'es' ? 'es-419' : _ul === 'th' ? 'th-TH-u-ca-gregory' : [_ul, 'en-US']);
 
   var _ut = {
     open_all:  {ja:'すべての月を開く', en:'Expand all months', pt:'Abrir todos os meses', vi:'Mở tất cả các tháng', tl:'Buksan ang lahat ng buwan', es:'Abrir todos los meses', zh:'展开全部月份', id:'Buka semua bulan', ko:'모든 달 펼치기', ne:'सबै महिना खोल्नुहोस्', tr:'Tüm ayları aç', my:'လအားလုံး ဖွင့်ရန်', ur:'تمام مہینے کھولیں', th:'เปิดทุกเดือน'},
@@ -3280,7 +3280,7 @@ window.KomakiGrade = (function () {
       }).filter(Boolean);
     }
 
-    const CAL_LOCALE_MAP = {ja:'ja-JP', en:'en-US', pt:'pt-BR', vi:'vi-VN', tl:'fil-PH', es:'es-419', zh:'zh-Hans-CN', id:'id-ID', ko:'ko-KR', ne:'ne-NP', tr:'tr-TR', my:'my-MM', ur:'ur-PK', th:'th-TH-u-ca-gregory'};
+    const CAL_LOCALE_MAP = {ja:'ja-JP', en:'en-US', pt:'pt-BR', vi:'vi-VN', tl:'fil-PH', es:'es-419', zh:'zh-Hans-CN', id:'id-ID', ko:'ko-KR', ne: ['ne-NP', 'en-US'], tr:'tr-TR', my: ['my-MM', 'en-US'], ur:'ur-PK', th:'th-TH-u-ca-gregory'};
     // 未知の言語は英語に落とす。ja に落としてはいけない
     // （サイト全体が「日本語より英語のほうが読める閲覧者が多い」前提で作られている）。
     function getCalLocale() {
@@ -5279,6 +5279,37 @@ window.KomakiMine = (function () {
   document.addEventListener('komaki:i18n-applied', apply);
 })();
 
+/* ===== PERIOD BAR（意見募集の期間の進み具合の帯。2026-12-29 ユーザー指示「グラフ化」）=====
+   要約ページの冒頭（PUBCOM SUMMARY）と community.html#pubcom の募集中の案件（PUBCOM）で使う。今日の日付で変わるので、
+   HTML には書かず、ここで組み立てる。帯は読み上げず（aria-hidden）、同じことを上の1行に文で書く。
+   ・募集中：何日間のうちの何日目か　・これから：始まるまでの日数
+   ・終わって結果待ち（要約ページだけ。past を渡したとき）：終わってからの日数と、これまでの案件でかかった日数 */
+window.KomakiPeriodBar = function (start, end, past) {
+  var lang = window.KomakiLang(), loc = {ja: 'ja-JP', en: 'en-US', pt: 'pt-BR', es: 'es-419', tl: 'fil', zh: 'zh-CN', th: 'th-TH-u-ca-gregory'}[lang] || [lang, 'en-US'];
+  var T = {
+    open: {ja:'{n}日間の募集の{d}日目', en:'Day {d} of {n}', pt:'Dia {d} de {n}', vi:'Ngày thứ {d} trong {n} ngày', tl:'Ika-{d} araw sa {n} araw', es:'Día {d} de {n}', zh:'共{n}天，第{d}天', id:'Hari ke-{d} dari {n} hari', ko:'{n}일 중 {d}일째', ne:'{n} दिनमध्ये {d}औँ दिन', tr:'{n} günün {d}. günü', my:'{n} ရက်အနက် {d} ရက်မြောက်', ur:'{n} دنوں میں سے دن {d}', th:'วันที่ {d} จาก {n} วัน'},
+    soon: {ja:'募集が始まるまで、あと{d}日', en:'Opens in {d} days', pt:'Começa em {d} dias', vi:'Còn {d} ngày nữa sẽ bắt đầu', tl:'Magsisimula sa loob ng {d} araw', es:'Empieza en {d} días', zh:'距离开始还有{d}天', id:'Dimulai {d} hari lagi', ko:'모집 시작까지 {d}일', ne:'सुरु हुन {d} दिन बाँकी', tr:'Başlamasına {d} gün var', my:'စတင်ရန် {d} ရက် လိုသည်', ur:'شروع ہونے میں {d} دن باقی', th:'อีก {d} วันจะเริ่ม'},
+    wait: {ja:'募集が終わってから{d}日。結果の公表を待っています。', en:'{d} days since it closed. Waiting for the results.', pt:'{d} dias desde o encerramento. Aguardando o resultado.', vi:'Đã {d} ngày kể từ khi kết thúc. Đang chờ công bố kết quả.', tl:'{d} araw na mula nang magsara. Hinihintay ang resulta.', es:'{d} días desde el cierre. A la espera de los resultados.', zh:'征集结束已{d}天，正在等待公布结果。', id:'Sudah {d} hari sejak ditutup. Menunggu hasil.', ko:'모집이 끝난 지 {d}일. 결과 공표를 기다리고 있습니다.', ne:'सकिएको {d} दिन भयो। नतिजाको प्रतीक्षा गर्दै।', tr:'Kapanalı {d} gün oldu. Sonuçlar bekleniyor.', my:'ပိတ်ပြီး {d} ရက် ရှိပြီ။ ရလဒ်ကို စောင့်ဆိုင်းနေသည်။', ur:'بند ہوئے {d} دن ہو گئے۔ نتائج کا انتظار ہے۔', th:'ปิดรับมาแล้ว {d} วัน กำลังรอประกาศผล'},
+    past: {ja:'これまでの{n}件では、終わってから{a}〜{b}日（真ん中の値は{m}日）で公表されました。', en:'In the {n} earlier cases with a known date, results came out {a} to {b} days after closing (median {m} days).', pt:'Nas {n} consultas anteriores, o resultado saiu de {a} a {b} dias após o encerramento (mediana: {m} dias).', vi:'Ở {n} đợt trước, kết quả được công bố sau {a} đến {b} ngày kể từ khi kết thúc (trung vị {m} ngày).', tl:'Sa {n} naunang kaso, lumabas ang resulta {a} hanggang {b} araw matapos magsara (median: {m} araw).', es:'En las {n} consultas anteriores, los resultados salieron entre {a} y {b} días después del cierre (mediana: {m} días).', zh:'以往{n}项在结束后{a}至{b}天公布结果（中位数为{m}天）。', id:'Pada {n} kasus sebelumnya, hasil diumumkan {a} sampai {b} hari setelah ditutup (median {m} hari).', ko:'지금까지 {n}건은 끝난 뒤 {a}~{b}일(중앙값 {m}일) 만에 공표되었습니다.', ne:'अघिल्ला {n} वटामा सकिएको {a} देखि {b} दिनमा (मध्यिका {m} दिन) नतिजा सार्वजनिक भयो।', tr:'Önceki {n} konuda sonuçlar kapanıştan {a} ila {b} gün sonra açıklandı (ortanca {m} gün).', my:'ယခင် {n} ခုတွင် ပိတ်ပြီး {a} ရက်မှ {b} ရက်အတွင်း (အလယ်ကိန်း {m} ရက်) ရလဒ် ထုတ်ပြန်ခဲ့သည်။', ur:'پچھلی {n} مہمات میں نتائج بند ہونے کے {a} سے {b} دن بعد آئے (وسطانیہ {m} دن)۔', th:'ใน {n} เรื่องที่ผ่านมา ประกาศผลหลังปิดรับ {a} ถึง {b} วัน (ค่ามัธยฐาน {m} วัน)'}
+  };
+  function t(k, m) { return (T[k][lang] || T[k].en).replace(/\{(\w)\}/g, function (_, x) { return m[x]; }); }
+  function at(iso) { var p = iso.split('-'); return Date.UTC(+p[0], +p[1] - 1, +p[2]) / 864e5; }
+  function md(iso) { var p = iso.split('-'); return new Date(+p[0], +p[1] - 1, +p[2]).toLocaleDateString(loc, {month: lang === 'ja' ? 'long' : 'short', day: 'numeric'}); }
+  function bar(v, text, a, b, cls) {
+    return '<div class="gf-pg' + (cls || '') + '"><span class="gf-pg-t">' + text + '</span>' +
+      '<span class="gf-pg-b" aria-hidden="true"><i style="--v:' + Math.max(0, Math.min(100, v)).toFixed(1) + '"></i></span>' +
+      '<span class="gf-pg-d" aria-hidden="true"><span>' + a + '</span><span>' + b + '</span></span></div>';
+  }
+  if (!/^\d{4}-\d\d-\d\d$/.test(start || '') || !/^\d{4}-\d\d-\d\d$/.test(end || '')) return '';
+  var s = at(start), e = at(end), now = at(new Date().toLocaleDateString('sv-SE'));
+  if (now < s) return bar(0, t('soon', {d: s - now}), md(start), md(end));
+  if (now <= e) return bar((now - s + 1) / (e - s + 1) * 100, t('open', {n: e - s + 1, d: now - s + 1}), md(start), md(end));
+  if (!past || !past.length) return '';
+  var w = past.slice().sort(function (x, y) { return x - y; }), h = w.length >> 1, last = w[w.length - 1];
+  return bar((now - e) / last * 100, t('wait', {d: now - e}) + (lang === 'ja' || lang === 'zh' ? '' : ' ') +
+    t('past', {n: w.length, a: w[0], b: last, m: w.length % 2 ? w[h] : (w[h - 1] + w[h]) / 2}), md(end), new Intl.NumberFormat(loc, {style: 'unit', unit: 'day', unitDisplay: 'long'}).format(last), ' gf-pg--wait');
+};
+
 /* ===== PUBCOM SUMMARY（パブリックコメント案件の要約ページ、pubcom/<ID>.html）=====
    2026-12-06 ユーザー指示。ページは .github/scripts/build_pubcom_pages.py が data/pubcom_summary/<ID>.json から
    作り、静的な本文は日本語。日本語以外では同じ JSON の表示言語の文で [data-pcs] を描き直す
@@ -5298,7 +5329,7 @@ window.KomakiMine = (function () {
   function fmtDate(iso) {
     var d = new Date(iso + 'T00:00:00');
     if (!/^\d{4}-\d{2}-\d{2}$/.test(iso || '') || isNaN(d)) return iso || '';
-    var loc = lang === 'ja' ? 'ja-JP' : lang === 'es' ? 'es-419' : lang === 'th' ? 'th-TH-u-ca-gregory' : lang === 'pt' ? 'pt-BR' : lang === 'zh' ? 'zh-Hans' : lang;
+    var loc = lang === 'ja' ? 'ja-JP' : lang === 'es' ? 'es-419' : lang === 'th' ? 'th-TH-u-ca-gregory' : lang === 'pt' ? 'pt-BR' : lang === 'zh' ? 'zh-Hans' : [lang, 'en-US'];
     return d.toLocaleDateString(loc, {year: 'numeric', month: 'long', day: 'numeric'});
   }
   function get(obj, path) {
@@ -5315,6 +5346,15 @@ window.KomakiMine = (function () {
     document.querySelectorAll('.pcs-send-closed').forEach(function (p) { p.hidden = state !== 'closed'; });
     if (lang !== 'ja') {
       per.textContent = fmtDate(st) + (lang === 'zh' ? '〜' : ' – ') + fmtDate(en);
+    }
+    // 期間の進み具合の帯（2026-12-29）。結果待ちの間は、これまでの案件が何日で公表されたかも添える
+    var meta = document.querySelector('.pcs-meta'), res = document.querySelector('section#result');
+    var put = function (past) { var h = window.KomakiPeriodBar(st, en, past); if (h && meta) meta.insertAdjacentHTML('afterend', h); };
+    if (state !== 'closed') put();
+    else if (!res) {
+      fetch('./data/pubcom_history.json').then(function (r) { return r.json(); }).then(function (d) {
+        put((d.items || []).filter(function (x) { return x.result_date && x.end; }).map(function (x) { return Math.round((Date.parse(x.result_date) - Date.parse(x.end)) / 864e5); }));
+      }).catch(function () {});
     }
   }
 
@@ -6246,7 +6286,7 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
     var q = iso.split('-'), d = new Date(+q[0], +q[1] - 1, +q[2]);
     if (_al === 'ja') return +q[0] + '年' + +q[1] + '月' + +q[2] + '日（' + '日月火水木金土'.charAt(d.getDay()) + '）';
     try {
-      return new Intl.DateTimeFormat({en: 'en-US', pt: 'pt-BR', es: 'es-419', tl: 'fil', zh: 'zh-CN', th: 'th-TH-u-ca-gregory'}[_al] || _al,
+      return new Intl.DateTimeFormat({en: 'en-US', pt: 'pt-BR', es: 'es-419', tl: 'fil', zh: 'zh-CN', th: 'th-TH-u-ca-gregory'}[_al] || [_al, 'en-US'],
         {year: 'numeric', month: 'short', day: 'numeric', weekday: 'short'}).format(d);
     } catch (e) { return iso; }
   }
@@ -6365,7 +6405,7 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
     if (!/^\d{4}-\d{2}-\d{2}$/.test(iso || '')) return iso || '';
     var d = new Date(iso + 'T00:00:00');
     if (isNaN(d)) return iso;
-    return d.toLocaleDateString(_tl === 'ja' ? 'ja-JP' : _tl === 'th' ? 'th-TH-u-ca-gregory' : _tl,
+    return d.toLocaleDateString(_tl === 'ja' ? 'ja-JP' : _tl === 'th' ? 'th-TH-u-ca-gregory' : [_tl, 'en-US'],
       {year: 'numeric', month: _tl === 'ja' ? 'long' : 'short', day: 'numeric'});
   }
   function todayIso() {
@@ -6496,7 +6536,7 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
   function fmtDate(iso) {
     var d = new Date(iso + 'T00:00:00');
     if (!/^\d{4}-\d{2}-\d{2}$/.test(iso || '') || isNaN(d)) return iso || '';
-    return d.toLocaleDateString(_tl === 'ja' ? 'ja-JP' : (_tl === 'es' ? 'es-419' : _tl === 'th' ? 'th-TH-u-ca-gregory' : _tl),
+    return d.toLocaleDateString(_tl === 'ja' ? 'ja-JP' : (_tl === 'es' ? 'es-419' : _tl === 'th' ? 'th-TH-u-ca-gregory' : [_tl, 'en-US']),
       {year: 'numeric', month: _tl === 'ja' ? 'long' : 'short', day: 'numeric'});
   }
   function isFresh(iso) {
@@ -6580,7 +6620,7 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
   function fmtDate(iso) {
     var d = new Date(iso + 'T00:00:00');
     if (!/^\d{4}-\d{2}-\d{2}$/.test(iso || '') || isNaN(d)) return iso || '';
-    return d.toLocaleDateString(_l === 'ja' ? 'ja-JP' : (_l === 'es' ? 'es-419' : _l === 'th' ? 'th-TH-u-ca-gregory' : _l),
+    return d.toLocaleDateString(_l === 'ja' ? 'ja-JP' : (_l === 'es' ? 'es-419' : _l === 'th' ? 'th-TH-u-ca-gregory' : [_l, 'en-US']),
       {year: 'numeric', month: _l === 'ja' ? 'long' : 'short', day: 'numeric'});
   }
   function today() {
@@ -6605,6 +6645,7 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
                (it.result ? '<span class="school-badge">' + esc(tt('result')) + '</span>' : '') +
              '</div>' +
              '<span class="tobu-from"><span class="tobu-label">' + esc(tt('period')) + '</span>' + esc(fmtDate(it.start) + dash + fmtDate(it.end)) + '</span>' +
+             (st !== 'closed' ? window.KomakiPeriodBar(it.start, it.end) : '') +   // 期間の進み具合の帯（2026-12-29）
              (it.dept ? '<span class="tobu-from"><span class="tobu-label">' + esc(tt('dept')) + '</span><span lang="ja" translate="no">' + esc(it.dept) + '</span></span>' : '') +
              (marks ? '<span class="pc-tags">' + marks + '</span>' : '') +
              // 募集中の案件だけ、パブコメジェネレータ（pubcom.html、2026-12-05）へ
@@ -6659,7 +6700,7 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
   if (!box) return;
   var list = document.getElementById('pch-scroll'), q = document.getElementById('pch-q');
   var cur = document.documentElement.getAttribute('data-pcs-id') || '';
-  var lang = window.KomakiLang(), loc = {ja: 'ja-JP', en: 'en-US', pt: 'pt-BR', es: 'es-419', tl: 'fil', zh: 'zh-CN', th: 'th-TH-u-ca-gregory'}[lang] || lang;
+  var lang = window.KomakiLang(), loc = {ja: 'ja-JP', en: 'en-US', pt: 'pt-BR', es: 'es-419', tl: 'fil', zh: 'zh-CN', th: 'th-TH-u-ca-gregory'}[lang] || [lang, 'en-US'];
   function s(k) { var e = box.querySelector('[data-p="' + k + '"]'); return e ? e.textContent.trim() : ''; }
   function esc(t) { return String(t == null ? '' : t).replace(/[&<>"]/g, function (c) { return {'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]; }); }
   function norm(t) { t = String(t || ''); return (t.normalize ? t.normalize('NFKC') : t).toLowerCase().replace(/\s+/g, ''); }
@@ -6711,6 +6752,21 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
     list.scrollTop = 0;
     if (window.KomakiOrigHl) window.KomakiOrigHl(list);
   }
+  // 要約ページだけ：同じ計画の、前回までの意見募集を横棒で（2026-12-29）。同じ計画かどうかは一覧の theme で決まる
+  function prev() {
+    var me = items.filter(function (x) { return x.id === cur; })[0];
+    if (!me || !me.theme) return;
+    var old = items.filter(function (x) { return x.theme === me.theme && x.start < me.start && x.people != null; }).reverse();
+    if (!old.length) return;
+    var top = Math.max.apply(null, old.map(function (x) { return x.people; })) || 1;
+    box.insertAdjacentHTML('beforebegin', '<figure class="gf" id="pch-prev"><figcaption><h3>' + esc(s('prevh')) + '</h3><p class="gf-sub">' + esc(s('prevs')) + '</p></figcaption><ul class="gf-h gf-h--case">' +
+      old.map(function (x) {
+        return '<li><span class="gf-l"><span' + (x.tr ? ' lang="' + x.trLang + '" data-hl="' + esc(x.title) + '"' : ' lang="ja"') + ' dir="auto">' + esc(x.tr || x.title) + '</span> <small>' + esc(x.start.slice(0, 4)) +
+          (x.opinions ? '・' + esc(s('o').replace('{o}', num.format(x.opinions))) : '') + '</small></span>' +
+          '<span class="gf-t">' + (x.people ? '<i style="--v:' + (x.people / top * 100).toFixed(1) + '" aria-hidden="true"></i>' : '') + '<b>' + num.format(x.people) + '</b></span></li>';
+      }).join('') + '</ul></figure>');
+    if (window.KomakiOrigHl) window.KomakiOrigHl(document.getElementById('pch-prev'));
+  }
   Promise.all([
     json('./data/pubcom_history.json'),
     json('./data/pubcom_summary_index.json').catch(function () { return {}; }),
@@ -6733,6 +6789,7 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
       q.addEventListener('input', draw);
       var me = list.querySelector('.pch-item--now');
       if (me) list.scrollTop = Math.max(0, me.offsetTop - list.offsetTop - 60);
+      if (cur) prev();
     });
   }).catch(function () {
     // 読めなければ、JS なしの日本語の一覧（pubcom.html）をそのまま残す
@@ -6749,7 +6806,7 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
 (function () {
   var fills = document.querySelectorAll('[data-fill]'), days = document.querySelectorAll('time.gf-d'), names = document.querySelectorAll('[data-ct]');
   if (!fills.length && !days.length && !names.length) return;
-  var lang = window.KomakiLang(), loc = {ja: 'ja-JP', en: 'en-US', pt: 'pt-BR', es: 'es-419', tl: 'fil', zh: 'zh-CN', th: 'th-TH-u-ca-gregory'}[lang] || lang;
+  var lang = window.KomakiLang(), loc = {ja: 'ja-JP', en: 'en-US', pt: 'pt-BR', es: 'es-419', tl: 'fil', zh: 'zh-CN', th: 'th-TH-u-ca-gregory'}[lang] || [lang, 'en-US'];
   function day(iso) {
     var p = iso.split('-');
     return new Date(+p[0], +p[1] - 1, +p[2]).toLocaleDateString(loc, {year: 'numeric', month: lang === 'ja' ? 'long' : 'short', day: 'numeric'});
@@ -6814,7 +6871,7 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
   function fmtDate(iso) {
     var d = new Date(iso + 'T00:00:00');
     if (!/^\d{4}-\d{2}-\d{2}$/.test(iso || '') || isNaN(d)) return '';
-    return d.toLocaleDateString(_l === 'ja' ? 'ja-JP' : (_l === 'es' ? 'es-419' : _l === 'th' ? 'th-TH-u-ca-gregory' : _l), {year: 'numeric', month: _l === 'ja' ? 'long' : 'short', day: 'numeric'});
+    return d.toLocaleDateString(_l === 'ja' ? 'ja-JP' : (_l === 'es' ? 'es-419' : _l === 'th' ? 'th-TH-u-ca-gregory' : [_l, 'en-US']), {year: 'numeric', month: _l === 'ja' ? 'long' : 'short', day: 'numeric'});
   }
   function isFresh(iso) { var d = new Date(iso + 'T00:00:00'); return !isNaN(d) && (Date.now() - d.getTime()) / 864e5 <= NEW_DAYS; }
   function row(it) {
@@ -6902,7 +6959,7 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
   function fmtDate(iso) {
     var d = new Date(iso + 'T00:00:00');
     if (!/^\d{4}-\d{2}-\d{2}$/.test(iso || '') || isNaN(d)) return '';
-    return d.toLocaleDateString(_l === 'ja' ? 'ja-JP' : (_l === 'es' ? 'es-419' : _l === 'th' ? 'th-TH-u-ca-gregory' : _l),
+    return d.toLocaleDateString(_l === 'ja' ? 'ja-JP' : (_l === 'es' ? 'es-419' : _l === 'th' ? 'th-TH-u-ca-gregory' : [_l, 'en-US']),
       {year: 'numeric', month: _l === 'ja' ? 'long' : 'short', day: 'numeric'});
   }
   function isFresh(iso) {
@@ -8460,7 +8517,7 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
   function when(iso) {
     var l = lang(), p = iso.split('-');
     try {
-      return new Intl.DateTimeFormat(l === 'ja' ? 'ja-JP' : l === 'es' ? 'es-419' : l === 'tl' ? 'fil-PH' : l === 'th' ? 'th-TH-u-ca-gregory' : l,
+      return new Intl.DateTimeFormat(l === 'ja' ? 'ja-JP' : l === 'es' ? 'es-419' : l === 'tl' ? 'fil-PH' : l === 'th' ? 'th-TH-u-ca-gregory' : [l, 'en-US'],
         { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' }).format(new Date(Date.UTC(+p[0], +p[1] - 1, +p[2])));
     } catch (e) { return iso; }
   }

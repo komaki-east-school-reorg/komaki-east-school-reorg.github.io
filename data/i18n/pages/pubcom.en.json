@@ -107,6 +107,8 @@
   "pch_s_opinions": "Comments: {o}",
   "pch_s_people": "Commenters: {p}",
   "pch_s_ph": "e.g. library",
+  "pch_s_prev_h": "Earlier calls for the same plan",
+  "pch_s_prev_s": "People commenting. The small numbers are the year the call opened and the number of comments.",
   "pch_s_sum": "Read the summary →",
   "pch_s_wait": "Waiting for the results",
   "pch_src": "Sources: ",

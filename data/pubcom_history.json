@@ -1,7 +1,19 @@
 {
  "description": "これまでのパブリックコメントの全案件（自動生成・手編集不可）。.github/scripts/build_pubcom_history.py が data/pubcom_past.json（手で入力した平成19〜令和6年度）と data/pubcom.json の gen（令和7年度から、自動）から作る。一度載せたものは消さない（2026-12-29 ユーザー指示）。people は意見を出した人数、opinions は意見の件数（無いものは市の公表が見つかっていない）。start が年月・年度だけの案件は日付が確かめられていない。by は出し方の内訳で、by_unit が opinions の案件は件数で書かれている。full は自動で載った案件の市の題名（訳は headline_i18n.json）。ほかの題名の訳は data/pubcom_history_i18n/<言語>.json。",
  "langs": [
-  "en"
+  "en",
+  "pt",
+  "vi",
+  "tl",
+  "es",
+  "zh",
+  "id",
+  "ko",
+  "ne",
+  "tr",
+  "my",
+  "ur",
+  "th"
  ],
  "items": [
   {"id": "53002", "title": "第5次小牧市男女共同参画基本計画ハーモニー5（案）", "full": "第5次小牧市男女共同参画基本計画ハーモニー5（案）に関するパブリックコメント", "start": "2026-12-01", "end": "2027-01-05", "dept": "多世代交流プラザ", "field": "city", "theme": "gender", "url": "https://www.city.komaki.aichi.jp/admin/shisei/shisei/2/R8zyoukyou/53002.html"},

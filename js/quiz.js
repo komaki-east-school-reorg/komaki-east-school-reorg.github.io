@@ -375,7 +375,7 @@
     if (!m) return s;
     var l = lang() === 'ja-kids' ? 'ja' : lang();
     if (m[1] === 'y') return m[2] + (l === 'ja' || l === 'zh' ? '年' : l === 'ko' ? '년' : '');
-    try { return new Intl.DateTimeFormat(l === 'es' ? 'es-419' : l, { month: 'long', timeZone: 'UTC' }).format(new Date(Date.UTC(2026, +m[2] - 1, 1))); }
+    try { return new Intl.DateTimeFormat(l === 'es' ? 'es-419' : [l, 'en-US'], { month: 'long', timeZone: 'UTC' }).format(new Date(Date.UTC(2026, +m[2] - 1, 1))); }
     catch (e) { return m[2]; }
   }
   function el(tag, cls, text) {
