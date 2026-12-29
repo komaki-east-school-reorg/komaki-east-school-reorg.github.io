@@ -1,5 +1,5 @@
 {
- "description": "「その後」の台帳（2026-12-29）。議会で取り上げられた話題の今の状態。文は辞書の council_fu_<id>_t / _p。src の q は data/official_pages/live/<f>.txt に実在する一節（空白と全角半角の違いは無視）。status は done/doing/part/open/wait。直したら build_live.py。議員名・会派名は書かない。",
+ "description": "「その後」の台帳（2026-12-29）。公表された資料で確かめられた、今の状態。items＝議会で取り上げられた話題（council.html、辞書 council_fu_<id>_t/_p）、answers＝市が「これから」と答えたこと（faq.html#after、faq_fu_*）、ideas＝当サイトの提案と同じ方向の市の動き（review.html#rev-after、rev_fu_*）。src の q は data/official_pages/ の本文に実在する一節（空白と全角半角の違いは無視。f に / があれば official_pages から、無ければ live/ から）。status は done/doing/part/open/wait。直したら build_live.py。人の名前・会派名は書かない。変化の起案は followup-update.yml の AI が行い、検査と監査を通す。",
  "sessions": {
   "R04-dai4kaiteireikaishitsumonn": "2022-12",
   "R5-1-ippannshitumonn": "2023-03",
@@ -205,6 +205,208 @@
     {
      "f": "kyoiku-hyouka--R7hyouka",
      "q": "有効活用に向けた計画づくりを進めていただきたい"
+    }
+   ]
+  }
+ ],
+ "answers": [
+  {
+   "id": "koushou",
+   "status": "done",
+   "checked": "2026-12-29",
+   "src": [
+    {
+     "f": "303-718-52576",
+     "q": "212作品の中から、児童生徒の投票などを通して以下のデザインに決定しました"
+    }
+   ]
+  },
+  {
+   "id": "kouryuu",
+   "status": "doing",
+   "checked": "2026-12-29",
+   "src": [
+    {
+     "f": "setsumeikai/setsumeikai-R806-1",
+     "q": "再編前から環境に慣れることをねらいとした学校間の交流や再編先の学校との合同活動を計画的に進めております"
+    },
+    {
+     "f": "303-52402",
+     "q": "篠岡中学校と光ヶ丘中学校の2校合同での「芸術鑑賞会」を実施しました"
+    },
+    {
+     "f": "303-52402",
+     "q": "令和8年10月29日（木曜日）9時～"
+    }
+   ]
+  },
+  {
+   "id": "teiryuu",
+   "status": "done",
+   "checked": "2026-12-29",
+   "src": [
+    {
+     "f": "setsumeikai/setsumeikai-R806-1",
+     "q": "児童の通学の利便性とともに、安全を第一に考慮し、現在も精査を進めている段階でございます"
+    },
+    {
+     "f": "303-shinooka_gsaihen-48603",
+     "q": "令和8年8月29日及び8月30日開催"
+    },
+    {
+     "f": "newsletters/saihen-dayori-06-dayori6",
+     "q": "説明会ではスクールバスの乗降場所、運行ダイヤに加え"
+    }
+   ]
+  },
+  {
+   "id": "renshuu",
+   "status": "doing",
+   "checked": "2026-12-29",
+   "src": [
+    {
+     "f": "303-52402",
+     "q": "乗降⽅法の体験やシートベルト着⽤の練習等をしていただきました"
+    },
+    {
+     "f": "live/kyoiku-hyouka--R7hyouka",
+     "q": "体験乗車会やプレ登下校などを実施する"
+    }
+   ]
+  },
+  {
+   "id": "jidouclub",
+   "status": "doing",
+   "checked": "2026-12-29",
+   "src": [
+    {
+     "f": "setsumeikai/setsumeikai-R806-1",
+     "q": "桃花台東小学校、桃花台西小学校内にそれぞれ設置される予定です"
+    },
+    {
+     "f": "live/jidou-club",
+     "q": "桃花台東小牧市光ヶ丘三丁目50番地（現光ヶ丘小学校内）142"
+    },
+    {
+     "f": "live/jidou-club",
+     "q": "桃花台西小牧市桃ケ丘二丁目3番地（現桃ヶ丘小学校内）111"
+    }
+   ]
+  },
+  {
+   "id": "tsuugakuro",
+   "status": "wait",
+   "checked": "2026-12-29",
+   "src": [
+    {
+     "f": "setsumeikai/setsumeikai-R806-1",
+     "q": "今年度の秋頃に、保護者（R9年度の新入生含む）に対し通学路をお知らせする予定です"
+    }
+   ]
+  },
+  {
+   "id": "sensei",
+   "status": "wait",
+   "checked": "2026-12-29",
+   "src": [
+    {
+     "f": "setsumeikai/setsumeikai-R806-1",
+     "q": "各小学校の教員についてもバランスよく配置されるよう配慮してまいります"
+    }
+   ]
+  },
+  {
+   "id": "shien",
+   "status": "wait",
+   "checked": "2026-12-29",
+   "src": [
+    {
+     "f": "setsumeikai/setsumeikai-R806-1",
+     "q": "これまで同様、特別支援学級の設置や通級による指導など、現在実施している個別の支援体制は維持・継続してまいります"
+    }
+   ]
+  },
+  {
+   "id": "atochi",
+   "status": "open",
+   "checked": "2026-12-29",
+   "src": [
+    {
+     "f": "setsumeikai/setsumeikai-R806-1",
+     "q": "現在、市の関係部署において、学校跡地の利活用について検討しているところです"
+    },
+    {
+     "f": "live/kyoiku-hyouka--R7hyouka",
+     "q": "有効活用に向けた計画づくりを進めていただきたい"
+    }
+   ]
+  },
+  {
+   "id": "mon",
+   "status": "wait",
+   "checked": "2026-12-29",
+   "src": [
+    {
+     "f": "setsumeikai/setsumeikai-R806-1",
+     "q": "光ヶ丘小学校のグラウンド南東側に、来校者用の駐車場と乗り入れ口を増設する予定です"
+    }
+   ]
+  }
+ ],
+ "ideas": [
+  {
+   "id": "bus",
+   "status": "doing",
+   "checked": "2026-12-29",
+   "src": [
+    {
+     "f": "303-52402",
+     "q": "乗降⽅法の体験やシートベルト着⽤の練習等をしていただきました"
+    },
+    {
+     "f": "live/kyoiku-hyouka--R7hyouka",
+     "q": "体験乗車会やプレ登下校などを実施する"
+    }
+   ]
+  },
+  {
+   "id": "mokuhyou",
+   "status": "open",
+   "checked": "2026-12-29",
+   "src": [
+    {
+     "f": "tobu_shingikai/shingikai-r0803shiryou4",
+     "q": "東部地域の生産年齢人口割合"
+    },
+    {
+     "f": "tobu_shingikai/shingikai-r0803shiryou4",
+     "q": "※15 歳～64 歳"
+    }
+   ]
+  },
+  {
+   "id": "sumai",
+   "status": "part",
+   "checked": "2026-12-29",
+   "src": [
+    {
+     "f": "tobu_shingikai/shingikai-r0803shiryou4",
+     "q": "空き家や集合住宅の空き部屋などの既存住宅を有効活用し"
+    },
+    {
+     "f": "tobu_shingikai/shingikai-r0803shiryou4",
+     "q": "県営住宅の空き住戸の多世代交流・地域活動拠点への活用に向けて、愛知県と連携・協力を進めます"
+    }
+   ]
+  },
+  {
+   "id": "kouchi",
+   "status": "part",
+   "checked": "2026-12-29",
+   "src": [
+    {
+     "f": "tobu_shingikai/shingikai-r0803shiryou4",
+     "q": "学校跡地など未利用地・未利用施設の交流・活動拠点としての活用検討"
     }
    ]
   }

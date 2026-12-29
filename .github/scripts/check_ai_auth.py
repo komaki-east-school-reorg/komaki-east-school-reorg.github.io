@@ -21,7 +21,8 @@ import subprocess
 import sys
 
 WORKFLOWS = ("feature-ideas.yml", "translate-headlines.yml", "translate-i18n.yml", "fetch-news.yml",
-             "pubcom-summary.yml", "pubcom-result.yml", "quiz-candidates.yml")
+             "pubcom-summary.yml", "pubcom-result.yml", "quiz-candidates.yml",
+             "site-review.yml", "followup-update.yml")
 DAYS = 3
 MARK = "claude"     # AI の手順の名前に必ず入れている語（Post … は後片づけなので数えない）
 

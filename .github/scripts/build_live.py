@@ -2,7 +2,7 @@
 """公式資料をもとに更新し続ける部分を、ページの <!-- LIVE:名前:BEGIN/END --> の間に書き込む。2026-12-29。
 
 AI にも人にも HTML を直接書かせず、中身（data/followups.json と辞書のキー）だけを直させるための仕組み。
-いまは council.html の「取り上げられた質問と、その後」だけ（区切りごとにほかのページにも広げる）。
+data/followups.json の3つの組：items → council.html、answers → faq.html#after、ideas → review.html#rev-after。
 
 書く前に、次を確かめる（1つでもだめなら何も書かない）
 ・根拠の一節 q が data/official_pages/live/<f>.txt に実在する（空白・全角半角の違いは無視）
@@ -13,12 +13,16 @@ AI にも人にも HTML を直接書かせず、中身（data/followups.json と
 """
 import html
 import json
+import os
 import re
 import sys
 import unicodedata
 
-BOOK, PAGE = "data/followups.json", "council.html"
+BOOK = "data/followups.json"
 LIVE = "data/official_pages/live"
+# 組の名前: (ページ, 印の名前, 辞書のキーの頭)
+GROUPS = {"items": ("council.html", "followup", "council_fu_"), "answers": ("faq.html", "answers", "faq_fu_"),
+          "ideas": ("review.html", "ideas", "rev_fu_")}
 ORDER = ["done", "doing", "part", "open", "wait"]
 CLS = {"done": "pass", "doing": "majority", "part": "majority", "open": "fail", "wait": "wait"}
 
@@ -45,27 +49,36 @@ def day(d):
     return month(d) + f"{int(d[8:])}日"
 
 
-def problems(book, ja, texts):
-    bad = []
-    for it in book["items"]:
-        i, body = it["id"], ja.get(f"council_fu_{it['id']}_p", "")
+def source(f):
+    """根拠の本文。f に / があれば official_pages から、無ければ live/ から。"""
+    if ".." in f or f.startswith("/"):
+        raise OSError(f)
+    return read(f"data/official_pages/{f}.txt" if "/" in f or not os.path.exists(f"{LIVE}/{f}.txt") else f"{LIVE}/{f}.txt")
+
+
+def problems(book, ja, texts, group="items"):
+    bad, pre = [], GROUPS[group][2]
+    for it in book[group]:
+        i, body = it["id"], ja.get(f"{pre}{it['id']}_p", "")
         if it["status"] not in ORDER or not re.fullmatch(r"\d{4}-\d\d-\d\d", it["checked"]):
             bad.append(f"{i}: 状態か日付の形がおかしい")
-        if not body or not ja.get(f"council_fu_{i}_t") or not it["src"]:
+        if not body or not ja.get(f"{pre}{i}_t") or not it["src"]:
             bad.append(f"{i}: 文か根拠が無い")
-        if not it["at"]:
+        if group == "items" and not it["at"]:
             bad.append(f"{i}: 話題が通告のどれにも出てこない（re を確かめる）")
-        whole = nums(it["checked"] + " " + " ".join(it["at"]).replace("-0", "-"))
+        whole = nums(it["checked"] + " " + " ".join(it.get("at", [])).replace("-0", "-"))
         for s in it["src"]:
             if s["f"] not in texts:
                 try:
-                    raw = read(f"{LIVE}/{s['f']}.txt")
+                    raw = source(s["f"])
                 except OSError:
                     raw = ""
                 texts[s["f"]] = (norm(raw), nums(raw))
             whole |= texts[s["f"]][1]
             if norm(s["q"]) not in texts[s["f"]][0]:
                 bad.append(f"{i}: 根拠の一節が {s['f']} に無い：{s['q'][:40]}")
+        # 西暦と令和の言いかえ、「09」と「9」のちがいは同じ数とみなす
+        whole |= {str(int(n)) for n in whole} | {str(int(n) - 2018) for n in whole if re.fullmatch(r"20[2-4]\d", n)}
         for n in re.findall(r"\d+", norm(body)):
             if n not in whole:
                 bad.append(f"{i}: 数字 {n} が根拠の資料に無い")
@@ -110,28 +123,45 @@ def render(book, ja):
     return "\n".join(o)
 
 
+def render_list(items, pre, ja):
+    """answers・ideas の形：1件1枚のカード（状態の印・題・1〜3文・確かめた日）"""
+    e = lambda k: f'data-i18n="{k}">{html.escape(ja[k], quote=False)}'
+    o = ['      <ul class="fu-list">']
+    for x in sorted(items, key=lambda x: ORDER.index(x["status"])) if pre == "faq_fu_" else items:
+        o += [f'        <li id="{pre.replace("_", "-")}{x["id"].replace("_", "-")}">',
+              f'          <p class="fu-h"><span class="fu-s fu-s--{x["status"]}" {e("council_fu_s_" + x["status"])}</span> <span {e(pre + x["id"] + "_t")}</span></p>',
+              f'          <p class="fu-p" {e(pre + x["id"] + "_p")}</p>',
+              f'          <p class="gf-foot" {fill("council_fu_chk", ja, c=x["checked"])}</p>', '        </li>']
+    return "\n".join(o + ["      </ul>"])
+
+
 def main():
     book, ja = json.loads(read(BOOK)), json.loads(read("data/i18n/ja.json"))
     notes = {d: norm(read(f"{LIVE}/gikai-shitsumon--{f}.txt")) for f, d in book["sessions"].items()}
     for it in book["items"]:
         it["at"] = sorted(d for d, t in notes.items() if re.search(it["re"], t))
-    bad = problems(book, ja, {})
+    texts = {}
+    bad = [b for g in GROUPS for b in problems(book, ja, texts, g)]
     if bad:
         print("\n".join("NG: " + b for b in bad))
         return 1
-    page = read(PAGE)
-    new, n = re.subn(r"(<!-- LIVE:followup:BEGIN[^>]*-->\n).*?(\n *<!-- LIVE:followup:END -->)", lambda m: m[1] + render(book, ja) + m[2], page, flags=re.S)
-    if n != 1:
-        print(f"NG: {PAGE} に LIVE:followup の印が無い")
-        return 1
-    if "--check" in sys.argv:
-        print("OK" if new == page else f"NG: {PAGE} の「その後」が古い（build_live.py を実行）")
-        return int(new != page)
-    if new != page:
-        with open(PAGE, "w", encoding="utf-8") as f:
-            f.write(new)
-    print(f"「その後」: {len(book['items'])} 件（{', '.join('%s %d' % (i['id'], len(i['at'])) for i in book['items'])}）")
-    return 0
+    code = 0
+    for g, (path, mark, pre) in GROUPS.items():
+        page = read(path)
+        body = render(book, ja) if g == "items" else render_list(book[g], pre, ja)
+        new, n = re.subn(rf"(<!-- LIVE:{mark}:BEGIN[^>]*-->\n).*?( *<!-- LIVE:{mark}:END -->)", lambda m: m[1] + body + "\n" + m[2], page, flags=re.S)
+        if n != 1:
+            print(f"NG: {path} に LIVE:{mark} の印が無い")
+            return 1
+        if "--check" in sys.argv:
+            print("OK" if new == page else f"NG: {path} の「その後」が古い（build_live.py を実行）")
+            code |= int(new != page)
+        elif new != page:
+            with open(path, "w", encoding="utf-8") as f:
+                f.write(new)
+        if "--check" not in sys.argv:
+            print(f"「その後」{path}: {len(book[g])} 件")
+    return code
 
 
 if __name__ == "__main__":

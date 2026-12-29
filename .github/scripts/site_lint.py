@@ -1008,7 +1008,30 @@ def live_sources():
     return out
 
 
+def freshness_ledger():
+    """鮮度の台帳（data/freshness.json）に登録の無い節・消えた節・期限を過ぎた節"""
+    import freshness
+    return freshness.problems()
+
+
+def needs_targets():
+    """時代の要請の台帳（data/needs.json）の形と、飛び先の実在"""
+    bad = []
+    with open("data/needs.json", encoding="utf-8") as f:
+        items = json.load(f)["items"]
+    for x in items:
+        if x["status"] not in ("answered", "partial", "none") or (x["status"] == "none") != (not x["pages"]):
+            bad.append(f"{x['id']}: status と pages が合わない")
+        for p in x["pages"]:
+            page, _, anchor = p.partition("#")
+            if not os.path.exists(page) or (anchor and f'id="{anchor}"' not in open(page, encoding="utf-8").read()):
+                bad.append(f"{x['id']}: 飛び先 {p} が無い")
+    return bad
+
+
 CHECKS = [
+    ("鮮度の台帳（登録の無い節・確かめる期限を過ぎた節）", freshness_ledger),
+    ("時代の要請の台帳の飛び先", needs_targets),
     ("公式資料からの自動更新（議会の「その後」・グラフ・出典の取り込み）", live_sources),
     ("東部たんけんクイズのデータ", quiz_data),
     ("東部たんけんクイズが3ページで表示されるか", quiz_runs),

@@ -254,10 +254,18 @@ data/live/_fetched.json     出典ごとの最後に取り込んだ日（自動�
 data/official_pages/live/   取り込んだ公式資料の本文（自動。議員名は省く）
 data/followups.json         議会で取り上げられた話題の「その後」の台帳（根拠の一節・確認日つき）
 .github/scripts/fetch_live.py  出典の取り込み
-.github/scripts/build_live.py  台帳を検査し council.html に書き込む
+.github/scripts/build_live.py  台帳を検査し council.html・faq.html・review.html に書き込む
 data/charts.json            全ページのグラフの台帳（自動更新のしかた）
 .github/scripts/build_charts.py  グラフを公式の数字に合わせて直す
 .github/workflows/live-update.yml  上の2つを毎日 8:45 に動かす
+.github/scripts/followup_job.py  「その後」の台帳を AI の起案で直すときの検査と取り込み
+.github/workflows/followup-update.yml  公式資料が変わった日に「その後」を起案・検査・監査して更新する
+data/live/_followup_seen.json  前に見た公式資料の印（自動生成）
+data/freshness.json         鮮度の台帳（どの節を、何をもとに、何日ごとに確かめるか）
+.github/scripts/freshness.py  鮮度の台帳の点検
+data/needs.json             時代の要請の台帳（求められていることと、応えているページ）
+.github/scripts/site_review.py  総点検・候補さがし・ふりかえりの検査とまとめ
+.github/workflows/site-review.yml  毎週の総点検・毎月の候補さがし・3か月ごとのふりかえり（Issue で知らせる）
 data/listed_groups.json     掲載の要望を受けて載せたクラブ・団体（club-request.yml が書く）
 .github/scripts/club_request.py  掲載の要望を読み、確かめ、認められたものを上のファイルに入れる
 .github/scripts/build_groups.py  上のファイルを clubs.html・community.html の一覧に書く

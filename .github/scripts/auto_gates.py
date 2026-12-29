@@ -84,14 +84,25 @@ PUBCOM_ALLOWED = re.compile(r"^(pubcom/\d+\.html|data/pubcom_summary/\d+\.json|d
                             r"|data/search/[A-Za-z-]+\.json|data/crosslinks/[a-z0-9-]+\.json|llms\.txt|llms-full\.txt)$")
 
 
+# 「その後」の台帳の更新（followup-update.yml が --followup で呼ぶ。2026-12-29）。変わってよいのは台帳と辞書、
+# build_live.py が書く3ページ、その生成物だけ。出典は build_live.py --check（根拠の一節・数字が資料に実在するか）で確かめる。
+FOLLOWUP_MODE = "--followup" in sys.argv
+FOLLOWUP_ALLOWED = re.compile(r"^(data/followups\.json|data/live/_followup_seen\.json|data/i18n/[A-Za-z-]+\.json|data/i18n_pending\.json"
+                              r"|council\.html|faq\.html|review\.html|data/site-updates\.json|qa/[a-z]+(?:-[a-z]+)*\d+\.html"
+                              r"|data/i18n/pages/[A-Za-z0-9-]+\.[A-Za-z-]+\.json|sitemap\.(?:xml|txt)|feed\.xml"
+                              r"|data/search/[A-Za-z-]+\.json|data/crosslinks/[a-z0-9-]+\.json|llms\.txt|llms-full\.txt)$")
+
+
 def is_allowed_path(p):
+    if FOLLOWUP_MODE:
+        return bool(FOLLOWUP_ALLOWED.match(p))
     if PUBCOM_GEN_MODE:
         return bool(PUBCOM_GEN_ALLOWED.match(p))
     if PUBCOM_MODE:
         return bool(PUBCOM_ALLOWED.match(p))
     return p in ALLOWED or bool(ALLOWED_GENERATED.match(p))
 # 自動化の作業ファイル置き場（検査対象外）
-IGNORE_PREFIXES = ("auto_update/", "report/", "auto_pubcom/")
+IGNORE_PREFIXES = ("auto_update/", "report/", "auto_pubcom/", "auto_followup/", "auto_review/")
 EVIDENCE = "auto_update/evidence.json"
 # 市サイトへのリンクを張ってよいページ（下の7つのみ。PDF直リンク・
 # 個別記事ページは不可）。1つ目＝学校再編（教育総務課）、2つ目＝地域協議会（支え合い
@@ -1711,6 +1722,14 @@ def main():
             fail("箇所の中身の作成なのに data/pubcom_gen/cases/<ID>.json の変更が無い")
         else:
             ok(f"出典は check 33 で確認済み（{', '.join(cases)}）")
+    elif FOLLOWUP_MODE:
+        if "data/followups.json" not in changed:
+            fail("「その後」の更新なのに data/followups.json の変更が無い")
+        r7 = subprocess.run([sys.executable, ".github/scripts/build_live.py", "--check"], capture_output=True, text=True)
+        if r7.returncode:
+            fail("「その後」の根拠・数字・ページの一致: " + (r7.stdout + r7.stderr)[-600:])
+        else:
+            ok("「その後」の根拠の一節と数字が、公式資料の本文にある")
     elif not os.path.exists(EVIDENCE):
         fail(f"{EVIDENCE} がない（変更には出典が必須）")
     else:

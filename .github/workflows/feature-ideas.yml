@@ -81,7 +81,9 @@ jobs:
                `rejected` の付いた案は運営者が不採用にしたもの。**同じ案だけでなく、`reason` が当てはまる似た案も出さない**
             4. data/site-updates.json … 最近ここで何を作ってきたか（読者向けの更新履歴）
             5. auto_ideas/recent_commits.txt … 直近の作業（git log --oneline -30 の結果）
-            6. 気になったページの HTML と js/main.js の該当ブロック
+            6. data/needs.json … 時代の要請の台帳。status が partial / none のものに応える案を、毎回1つは考える（事実の条件は下のとおり）
+            7. docs/claude/principles.md … このサイトの考え方と照らす問い（こどもまんなか）。案はこの問いで選ぶ
+            8. 気になったページの HTML と js/main.js の該当ブロック
 
             ## [内容]（掲載コンテンツ）の提案を出すときの追加条件
             - **事実の出どころが既にあるものだけ**を提案する。使ってよいのは

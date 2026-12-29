@@ -4,6 +4,20 @@
     {
       "date": "2026-12-29",
       "type": "content",
+      "ja": "市が「これから」と答えた10のことの、その後を追加",
+      "en": "Follow-ups on ten points the city said were still to come",
+      "link": "faq.html#after"
+    },
+    {
+      "date": "2026-12-29",
+      "type": "content",
+      "ja": "提案と同じ方向の市の動きを「検証と提案」に追加",
+      "en": "City moves in line with our proposals added to the review page",
+      "link": "review.html#rev-after"
+    },
+    {
+      "date": "2026-12-29",
+      "type": "content",
       "link": "site.html#for-children",
       "ja": "各ページの節に「子どもにとって」の欄と、その意味の解説を追加",
       "en": "“For children” boxes across the site, with a note on why they are there"

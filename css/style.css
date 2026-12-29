@@ -4896,3 +4896,13 @@ html[dir="rtl"] .nz-ladder li:not(:last-child)::after { content: "←"; right: a
 /* 「子どもにとって」の欄（2026-12-29 ユーザー指示）。節の題と前置きの下に置く1〜2文。意味の説明は site.html#for-children */
 .kd { margin-block: 1rem 1.4rem; max-width: 760px; }
 #idea .clubs-list { margin-block: .8rem; }
+/* 「その後」の一覧（faq.html#after・review.html#rev-after。2026-12-29、build_live.py が書く）。状態は色だけでなく文字でも示す */
+.fu-list { list-style: none; margin: 1rem 0; padding: 0; display: grid; gap: .9rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); }
+.fu-list li { background: var(--white, #fff); border: 1.5px solid var(--border); border-radius: var(--radius); padding: .9rem 1.1rem; }
+.fu-h { font-weight: 700; color: var(--primary); margin: 0 0 .4rem; line-height: 1.6; }
+.fu-p { font-size: .92rem; line-height: 1.8; margin: 0; }
+.fu-s { display: inline-block; font-size: .76rem; padding: .1rem .65rem; border-radius: 999px; margin-inline-end: .3rem; background: #e8ecef; color: #37474f; }
+.fu-s--done { background: #d4f0da; color: #1a5c2a; }
+.fu-s--doing, .fu-s--part { background: #fff3cd; color: #7a5800; }
+.fu-s--open { background: #fde8e6; color: #8b1e18; }
+@media (forced-colors: active) { .fu-s { border: 1px solid; } }

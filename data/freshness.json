@@ -1,0 +1,883 @@
+{
+ "description": "鮮度の台帳（2026-12-29）。節ごとに、何をもとに・だれが・何日ごとに確かめるかを書く。使い方は .github/scripts/freshness.py の冒頭。節を足したら必ず1件足す（site_lint.py が知らせる）。人が公式資料と照らして確かめたら checked に日付、who に「人」を書く。checked が null は、台帳に載せただけでまだ照らしていないという意味で、start から数える。",
+ "start": "2026-12-29",
+ "reviewed": {},
+ "pages": {
+  "about": {
+   "about_why_h2": {
+    "by": "hand",
+    "days": 365,
+    "basis": "篠岡地区学校再編計画・学校再編だより・説明会の質疑応答",
+    "checked": null
+   },
+   "about_plan_h2": {
+    "by": "hand",
+    "days": 90,
+    "basis": "篠岡地区学校再編計画・学校再編だより・説明会の質疑応答",
+    "checked": null
+   },
+   "about_schools_h2": {
+    "by": "hand",
+    "days": 180,
+    "basis": "学校の所在地（公表）と再編計画",
+    "checked": null
+   },
+   "about_commute_h2": {
+    "by": "hand",
+    "days": 90,
+    "basis": "篠岡地区学校再編計画・学校再編だより・説明会の質疑応答",
+    "checked": null
+   },
+   "about_merits_h2": {
+    "by": "hand",
+    "days": 365,
+    "basis": "篠岡地区学校再編計画・学校再編だより・説明会の質疑応答・保護者アンケート",
+    "checked": null
+   },
+   "about_learn_h2": {
+    "by": "hand",
+    "days": 120,
+    "basis": "篠岡地区学校再編計画・学校再編だより・説明会の質疑応答・市議会の答弁",
+    "checked": null
+   },
+   "about_phase2_h2": {
+    "by": "hand",
+    "days": 120,
+    "basis": "篠岡地区学校再編計画・学校再編だより・説明会の質疑応答・市議会の答弁",
+    "checked": null
+   },
+   "about_buildings_h2": {
+    "by": "hand",
+    "days": 90,
+    "basis": "篠岡地区学校再編計画・学校再編だより・説明会の質疑応答・教育委員会の点検評価",
+    "checked": null
+   },
+   "about_process_h2": {
+    "by": "hand",
+    "days": 120,
+    "basis": "篠岡地区学校再編計画・学校再編だより・説明会の質疑応答",
+    "checked": null
+   },
+   "gloss_h": {
+    "by": "hand",
+    "days": 365,
+    "basis": "国の手引・市の計画の用語",
+    "checked": null
+   },
+   "about_nearby_h2": {
+    "by": "auto",
+    "basis": "fetch_kasugai.py・build_nearby_komaki.py が見張り、説明は Issue で人が直す"
+   },
+   "about_contact_h2": {
+    "by": "hand",
+    "days": 120,
+    "basis": "data/contacts.json と各課の公表ページ（番号は毎週、機械が照合）",
+    "checked": null
+   }
+  },
+  "analysis": {
+   "rev_s2_h": {
+    "by": "hand",
+    "days": 180,
+    "basis": "篠岡地区学校再編計画・学校再編だより・説明会の質疑応答",
+    "checked": null
+   },
+   "rev_s6_h": {
+    "by": "hand",
+    "days": 180,
+    "basis": "市の組織と都市計画の公表資料",
+    "checked": null
+   },
+   "rev_s12_h": {
+    "by": "hand",
+    "days": 180,
+    "basis": "学校づくり推進計画・国の基準・説明会の質疑",
+    "checked": null
+   },
+   "rev_s13_h": {
+    "by": "hand",
+    "days": 180,
+    "basis": "学習指導要領・市の教育振興基本計画",
+    "checked": null
+   },
+   "rev_s14_h": {
+    "by": "hand",
+    "days": 180,
+    "basis": "各校のページ・市の公表資料",
+    "checked": null
+   },
+   "rev_s5_h": {
+    "by": "hand",
+    "days": 180,
+    "basis": "東部振興構想・産業と人口の統計",
+    "checked": null
+   },
+   "rev_s8_h": {
+    "by": "hand",
+    "days": 180,
+    "basis": "国・県の公表資料",
+    "checked": null
+   },
+   "rev_s7_h": {
+    "by": "hand",
+    "days": 180,
+    "basis": "都市計画・東部振興構想",
+    "checked": null
+   },
+   "rev_s3_h": {
+    "by": "hand",
+    "days": 180,
+    "basis": "再編計画・東部振興構想の見直し",
+    "checked": null
+   },
+   "rev_s10_h": {
+    "by": "hand",
+    "days": 180,
+    "basis": "県の高校の計画・市の施設案内",
+    "checked": null
+   },
+   "rev_s9_h": {
+    "by": "hand",
+    "days": 120,
+    "basis": "data/contacts.json と各課の公表ページ（番号は毎週、機械が照合）",
+    "checked": null
+   }
+  },
+  "bus": {
+   "bus_stats_h2": {
+    "by": "hand",
+    "days": 90,
+    "basis": "篠岡地区学校再編計画・学校再編だより・説明会の質疑応答",
+    "checked": null
+   },
+   "bus_overview_h2": {
+    "by": "hand",
+    "days": 90,
+    "basis": "スクールバス利用ガイドライン",
+    "checked": null
+   },
+   "bus_mt_h": {
+    "by": "hand",
+    "days": 180,
+    "basis": "8月の説明会の資料と質疑",
+    "checked": "2026-12-29",
+    "who": "人"
+   },
+   "bus_area_h2": {
+    "by": "hand",
+    "days": 120,
+    "basis": "再編だより・利用ガイドライン",
+    "checked": null
+   },
+   "bus_stops_h2": {
+    "by": "hand",
+    "days": 90,
+    "basis": "利用ガイドライン",
+    "checked": null
+   },
+   "bus_chk_h2": {
+    "by": "hand",
+    "days": 60,
+    "basis": "再編だより・説明会",
+    "checked": null
+   },
+   "bus_timeline_h2": {
+    "by": "hand",
+    "days": 60,
+    "basis": "再編だより",
+    "checked": null
+   },
+   "bus_safety_h2": {
+    "by": "hand",
+    "days": 120,
+    "basis": "再編だより・説明会",
+    "checked": null
+   },
+   "bus_apply_h2": {
+    "by": "hand",
+    "days": 120,
+    "basis": "再編だより",
+    "checked": null
+   },
+   "bus_operator_h2": {
+    "by": "hand",
+    "days": 180,
+    "basis": "市の入札結果",
+    "checked": null
+   },
+   "bus_dr_h": {
+    "by": "hand",
+    "days": 200,
+    "basis": "文部科学省・国土交通省の調査と各市の公表",
+    "checked": "2026-12-29",
+    "who": "人"
+   },
+   "bus_at_h": {
+    "by": "hand",
+    "days": 200,
+    "basis": "市の自動運転のページ・国土交通省",
+    "checked": "2026-12-29",
+    "who": "人"
+   },
+   "bus_faq_h2": {
+    "by": "hand",
+    "days": 90,
+    "basis": "篠岡地区学校再編計画・学校再編だより・説明会の質疑応答",
+    "checked": null
+   },
+   "bus_contact_h": {
+    "by": "hand",
+    "days": 120,
+    "basis": "data/contacts.json と各課の公表ページ（番号は毎週、機械が照合）",
+    "checked": null
+   }
+  },
+  "clubs": {
+   "clubs_s1_h": {
+    "by": "hand",
+    "days": 120,
+    "basis": "国のガイドライン・部活動のあり方検討委員会",
+    "checked": "2026-12-29",
+    "who": "人"
+   },
+   "clubs_s3_h": {
+    "by": "hand",
+    "days": 180,
+    "basis": "各クラブが公開している案内",
+    "checked": null
+   },
+   "clubs_s2_h": {
+    "by": "hand",
+    "days": 120,
+    "basis": "各校のページと学校日記・各クラブの案内",
+    "checked": null
+   },
+   "clubs_pl_h": {
+    "by": "hand",
+    "days": 180,
+    "basis": "市の施設と公園の案内（watch_sources.json）",
+    "checked": "2026-12-29",
+    "who": "人"
+   },
+   "clubs_ad_h": {
+    "by": "hand",
+    "days": 180,
+    "basis": "市の団体登録・東部市民センター・ワクティブこまき",
+    "checked": "2026-12-29",
+    "who": "人"
+   },
+   "req_h": {
+    "by": "record",
+    "basis": "このサイトの窓口の使い方"
+   },
+   "clubs_s4_h": {
+    "by": "record",
+    "basis": "載せ方の説明"
+   },
+   "contact_rel_h": {
+    "by": "hand",
+    "days": 120,
+    "basis": "data/contacts.json と各課の公表ページ（番号は毎週、機械が照合）",
+    "checked": null
+   }
+  },
+  "community": {
+   "comm_sec1_h2": {
+    "by": "hand",
+    "days": 180,
+    "basis": "市の地域協議会のページ",
+    "checked": null
+   },
+   "comm_sec2_h2": {
+    "by": "hand",
+    "days": 365,
+    "basis": "市の学校運営協議会・地域協議会のページ",
+    "checked": null
+   },
+   "comm_sec3_h2": {
+    "by": "hand",
+    "days": 120,
+    "basis": "篠岡地区学校再編計画・学校再編だより・説明会の質疑応答・地域協議会のページ",
+    "checked": null
+   },
+   "comm_sec4_h2": {
+    "by": "hand",
+    "days": 180,
+    "basis": "市の地域協議会のページ・再編計画",
+    "checked": null
+   },
+   "comm_sec5_h2": {
+    "by": "hand",
+    "days": 365,
+    "basis": "一般に挙げられる点の整理",
+    "checked": null
+   },
+   "comm_events_h2": {
+    "by": "auto",
+    "basis": "build_community_events.py（毎日）"
+   },
+   "section_actions": {
+    "by": "hand",
+    "days": 30,
+    "basis": "各団体の案内（Instagram は人が見る）・児童館だより",
+    "checked": null
+   },
+   "council_pc_h": {
+    "by": "auto",
+    "basis": "build_pubcom.py（毎日）"
+   },
+   "rev_s11_h": {
+    "by": "auto",
+    "basis": "build_toshikeikaku.py（毎日）"
+   },
+   "tobu_actions_h": {
+    "by": "auto",
+    "basis": "build_tobu_actions.py（毎日）"
+   },
+   "comm_kz_h2": {
+    "by": "hand",
+    "days": 60,
+    "basis": "東部まちづくり審議会の資料",
+    "checked": null
+   },
+   "lgrp_h": {
+    "by": "hand",
+    "days": 180,
+    "basis": "各団体の公開の案内・市の団体情報",
+    "checked": "2026-12-29",
+    "who": "人"
+   },
+   "req_h": {
+    "by": "record",
+    "basis": "このサイトの窓口の使い方"
+   },
+   "comm_contact_h2": {
+    "by": "hand",
+    "days": 120,
+    "basis": "data/contacts.json と各課の公表ページ（番号は毎週、機械が照合）",
+    "checked": null
+   }
+  },
+  "council": {
+   "council_r4_h": {
+    "by": "record",
+    "basis": "令和8年第4回定例会の記録"
+   },
+   "council_fu_h": {
+    "by": "auto",
+    "basis": "followups.json と build_live.py（毎日）"
+   },
+   "council_hy_h": {
+    "by": "hand",
+    "days": 365,
+    "basis": "教育委員会の点検・評価（毎年9月ごろ公表）",
+    "checked": "2026-12-29",
+    "who": "人"
+   },
+   "council_r3_h": {
+    "by": "record",
+    "basis": "令和8年第3回定例会の記録"
+   },
+   "council_s6_h": {
+    "by": "record",
+    "basis": "令和8年第2回定例会の記録"
+   },
+   "council_s0_h": {
+    "by": "record",
+    "basis": "令和8年第1回定例会の記録"
+   },
+   "council_quality_h": {
+    "by": "hand",
+    "days": 180,
+    "basis": "市議会だより・会議録",
+    "checked": null
+   },
+   "council_s7_h": {
+    "by": "hand",
+    "days": 180,
+    "basis": "議会事務局の傍聴・請願の案内",
+    "checked": "2026-12-29",
+    "who": "人"
+   },
+   "council_contact_h": {
+    "by": "hand",
+    "days": 120,
+    "basis": "data/contacts.json と各課の公表ページ（番号は毎週、機械が照合）",
+    "checked": null
+   }
+  },
+  "faq": {
+   "faq_qa_h": {
+    "by": "hand",
+    "days": 90,
+    "basis": "篠岡地区学校再編計画・学校再編だより・説明会の質疑応答・パブリックコメントの回答",
+    "checked": null
+   },
+   "voices_cols_h": {
+    "by": "record",
+    "basis": "説明会・意見募集の声のまとめ"
+   },
+   "fv_h": {
+    "by": "hand",
+    "days": 45,
+    "basis": "市の意見フォームの月ごとの公表",
+    "checked": "2026-12-29",
+    "who": "人"
+   },
+   "voices_pc_h": {
+    "by": "record",
+    "basis": "令和7年11〜12月の意見募集の記録"
+   },
+   "kvo_h": {
+    "by": "hand",
+    "days": 180,
+    "basis": "こども家庭庁・市の「市民の声」",
+    "checked": "2026-12-29",
+    "who": "人"
+   },
+   "lsn_h": {
+    "by": "hand",
+    "days": 365,
+    "basis": "実施した自治体・開発元の公表",
+    "checked": "2026-12-29",
+    "who": "人"
+   },
+   "faq_contact_h": {
+    "by": "hand",
+    "days": 120,
+    "basis": "data/contacts.json と各課の公表ページ（番号は毎週、機械が照合）",
+    "checked": null
+   },
+   "faq_fu_h": {
+    "by": "auto",
+    "basis": "followups.json と build_live.py・followup-update.yml"
+   }
+  },
+  "history": {
+   "comm_leg_h2": {
+    "by": "hand",
+    "days": 180,
+    "basis": "主催者・施設の案内（開催時期）",
+    "checked": null
+   },
+   "hy_s1_h": {
+    "by": "record",
+    "basis": "郡誌の記録"
+   },
+   "hy_s2_h": {
+    "by": "record",
+    "basis": "情報誌の記録"
+   },
+   "hy_s3_h": {
+    "by": "record",
+    "basis": "発掘の記録"
+   },
+   "hy_s4_h": {
+    "by": "record",
+    "basis": "情報誌の記録"
+   },
+   "hy_s5_h": {
+    "by": "record",
+    "basis": "資料の比べ読み"
+   },
+   "contact_rel_sub": {
+    "by": "hand",
+    "days": 120,
+    "basis": "data/contacts.json と各課の公表ページ（番号は毎週、機械が照合）",
+    "checked": null
+   }
+  },
+  "index": {
+   "section_whatis": {
+    "by": "hand",
+    "days": 90,
+    "basis": "篠岡地区学校再編計画・学校再編だより・説明会の質疑応答",
+    "checked": null
+   },
+   "section_points": {
+    "by": "hand",
+    "days": 90,
+    "basis": "篠岡地区学校再編計画・学校再編だより・説明会の質疑応答",
+    "checked": null
+   },
+   "section_links": {
+    "by": "hand",
+    "days": 120,
+    "basis": "各ページの中身（ql_*）",
+    "checked": null
+   },
+   "section_latest": {
+    "by": "auto",
+    "basis": "毎日の自動取得"
+   },
+   "section_status": {
+    "by": "hand",
+    "days": 30,
+    "basis": "スケジュールの節目",
+    "checked": null
+   },
+   "section_site_updates": {
+    "by": "auto",
+    "basis": "site-updates.json"
+   }
+  },
+  "map": {
+   "map_after_h2": {
+    "by": "hand",
+    "days": 180,
+    "basis": "篠岡地区学校再編計画・学校再編だより・説明会の質疑応答",
+    "checked": null
+   },
+   "map_busmap_h2": {
+    "by": "hand",
+    "days": 180,
+    "basis": "再編だよりの図・data/shops.json・施設の公表",
+    "checked": "2026-12-29",
+    "who": "人"
+   },
+   "map_overview_h2": {
+    "by": "hand",
+    "days": 365,
+    "basis": "学校の所在地",
+    "checked": null
+   },
+   "map_before_h2": {
+    "by": "hand",
+    "days": 180,
+    "basis": "各校のホームページ",
+    "checked": null
+   },
+   "mh_h": {
+    "by": "hand",
+    "days": 365,
+    "basis": "国土地理院の空中写真",
+    "checked": "2026-12-29",
+    "who": "人"
+   },
+   "mt_h": {
+    "by": "hand",
+    "days": 200,
+    "basis": "国土地理院・PLATEAU",
+    "checked": "2026-12-29",
+    "who": "人"
+   },
+   "contact_rel_h": {
+    "by": "hand",
+    "days": 120,
+    "basis": "data/contacts.json と各課の公表ページ（番号は毎週、機械が照合）",
+    "checked": null
+   }
+  },
+  "nationwide": {
+   "nationwide_s1_h": {
+    "by": "hand",
+    "days": 365,
+    "basis": "文部科学省 廃校施設等活用状況実態調査",
+    "checked": null
+   },
+   "nationwide_s4_h": {
+    "by": "hand",
+    "days": 365,
+    "basis": "文部科学省 学校基本調査（毎年12月ごろ）",
+    "checked": null
+   },
+   "nationwide_s2_h": {
+    "by": "hand",
+    "days": 365,
+    "basis": "学校教育法施行規則・国の手引",
+    "checked": null
+   },
+   "nationwide_s3_h": {
+    "by": "hand",
+    "days": 365,
+    "basis": "文部科学省の手引",
+    "checked": null
+   },
+   "nationwide_s5_h": {
+    "by": "hand",
+    "days": 365,
+    "basis": "文部科学省の小中一貫教育の調査",
+    "checked": null
+   },
+   "nationwide_s5b_h": {
+    "by": "hand",
+    "days": 365,
+    "basis": "文部科学省の中高一貫教育の調査",
+    "checked": null
+   },
+   "nationwide_s6_h": {
+    "by": "hand",
+    "days": 120,
+    "basis": "data/contacts.json と各課の公表ページ（番号は毎週、機械が照合）",
+    "checked": null
+   }
+  },
+  "naze": {
+   "naze_m_h": {
+    "by": "record",
+    "basis": "方法の説明"
+   },
+   "naze_a1_h": {
+    "by": "hand",
+    "days": 180,
+    "basis": "篠岡地区学校再編計画・学校再編だより・説明会の質疑応答",
+    "checked": null
+   },
+   "naze_a2_h": {
+    "by": "hand",
+    "days": 180,
+    "basis": "篠岡地区学校再編計画・学校再編だより・説明会の質疑応答",
+    "checked": null
+   },
+   "naze_a3_h": {
+    "by": "hand",
+    "days": 180,
+    "basis": "篠岡地区学校再編計画・学校再編だより・説明会の質疑応答",
+    "checked": null
+   },
+   "naze_a4_h": {
+    "by": "hand",
+    "days": 180,
+    "basis": "篠岡地区学校再編計画・学校再編だより・説明会の質疑応答",
+    "checked": null
+   },
+   "naze_a5_h": {
+    "by": "hand",
+    "days": 180,
+    "basis": "パブリックコメントへの市の考え方",
+    "checked": null
+   },
+   "naze_root_h": {
+    "by": "hand",
+    "days": 180,
+    "basis": "5つの分析",
+    "checked": null
+   },
+   "naze_iss_h": {
+    "by": "hand",
+    "days": 180,
+    "basis": "5つの分析",
+    "checked": null
+   },
+   "naze_sol_h": {
+    "by": "hand",
+    "days": 180,
+    "basis": "5つの分析",
+    "checked": null
+   },
+   "naze_yt_h": {
+    "by": "hand",
+    "days": 180,
+    "basis": "北里地区の学校を考える会の資料",
+    "checked": null
+   },
+   "rev_s9_h": {
+    "by": "hand",
+    "days": 120,
+    "basis": "data/contacts.json と各課の公表ページ（番号は毎週、機械が照合）",
+    "checked": null
+   }
+  },
+  "pubcom-trends": {
+   "pct_now_h": {
+    "by": "auto",
+    "basis": "build_pubcom_trends.py"
+   },
+   "pct_calls_h": {
+    "by": "auto",
+    "basis": "build_pubcom_trends.py"
+   },
+   "pct_res_h": {
+    "by": "auto",
+    "basis": "build_pubcom_trends.py と pubcom_outcomes.json"
+   },
+   "pct_buzz_h": {
+    "by": "hand",
+    "days": 370,
+    "basis": "はてなブックマークなど（年1回）",
+    "checked": "2026-12-29",
+    "who": "人"
+   },
+   "pct_src_h": {
+    "by": "record",
+    "basis": "数え方の説明"
+   },
+   "pcg_contact_h": {
+    "by": "hand",
+    "days": 120,
+    "basis": "data/contacts.json と各課の公表ページ（番号は毎週、機械が照合）",
+    "checked": null
+   }
+  },
+  "pubcom": {
+   "pcg_gen_h": {
+    "by": "auto",
+    "basis": "build_pubcom.py・pubcom-summary.yml"
+   },
+   "pch_h": {
+    "by": "auto",
+    "basis": "build_pubcom_history.py"
+   },
+   "pcg_about_h": {
+    "by": "record",
+    "basis": "使い方の説明"
+   },
+   "pcg_contact_h": {
+    "by": "hand",
+    "days": 120,
+    "basis": "data/contacts.json と各課の公表ページ（番号は毎週、機械が照合）",
+    "checked": null
+   }
+  },
+  "quiz": {
+   "quiz_map_h": {
+    "by": "auto",
+    "basis": "data/quiz/（候補は毎週 Issue）"
+   }
+  },
+  "review": {
+   "rev_s1_h": {
+    "by": "hand",
+    "days": 120,
+    "basis": "篠岡地区学校再編計画・学校再編だより・説明会の質疑応答・文部科学省の統計",
+    "checked": null
+   },
+   "rev_cv_h": {
+    "by": "hand",
+    "days": 120,
+    "basis": "analysis.html の根拠",
+    "checked": null
+   },
+   "rev_cp_h": {
+    "by": "hand",
+    "days": 120,
+    "basis": "analysis.html の根拠",
+    "checked": null
+   },
+   "rev_s4_h": {
+    "by": "hand",
+    "days": 60,
+    "basis": "新しい公表で答えが出た問いが無いか",
+    "checked": null
+   },
+   "rev_deep_h": {
+    "by": "record",
+    "basis": "ページの案内"
+   },
+   "rev_s9_h": {
+    "by": "hand",
+    "days": 120,
+    "basis": "data/contacts.json と各課の公表ページ（番号は毎週、機械が照合）",
+    "checked": null
+   }
+  },
+  "schedule": {
+   "schedule_phase_h2": {
+    "by": "hand",
+    "days": 60,
+    "basis": "篠岡地区学校再編計画・学校再編だより・説明会の質疑応答",
+    "checked": null
+   },
+   "schedule_cal_h2": {
+    "by": "auto",
+    "basis": "data/events.json"
+   },
+   "schedule_events_h2": {
+    "by": "hand",
+    "days": 30,
+    "basis": "再編だより・市のお知らせ・地域の案内",
+    "checked": null
+   },
+   "section_news": {
+    "by": "auto",
+    "basis": "fetch_news.py（毎日）"
+   },
+   "contact_rel_h": {
+    "by": "hand",
+    "days": 120,
+    "basis": "data/contacts.json と各課の公表ページ（番号は毎週、機械が照合）",
+    "checked": null
+   }
+  },
+  "shinooka": {
+   "sn_s1_h": {
+    "by": "record",
+    "basis": "村誌の記録"
+   },
+   "sn_s2_h": {
+    "by": "record",
+    "basis": "荘園の記録"
+   },
+   "sn_e_h": {
+    "by": "record",
+    "basis": "学校の沿革"
+   },
+   "sn_s3_h": {
+    "by": "record",
+    "basis": "当サイトの仮説"
+   },
+   "sn_o_h": {
+    "by": "record",
+    "basis": "歌の記録"
+   },
+   "sn_g_h": {
+    "by": "hand",
+    "days": 365,
+    "basis": "再編だより・パブリックコメントの回答",
+    "checked": null
+   },
+   "contact_rel_sub": {
+    "by": "hand",
+    "days": 120,
+    "basis": "data/contacts.json と各課の公表ページ（番号は毎週、機械が照合）",
+    "checked": null
+   }
+  },
+  "site": {
+   "site_op_h": {
+    "by": "record",
+    "basis": "このサイトの説明"
+   },
+   "site_idea_h": {
+    "by": "record",
+    "basis": "このサイトの説明"
+   },
+   "intro_h": {
+    "by": "record",
+    "basis": "このサイトの説明"
+   },
+   "spread_h": {
+    "by": "record",
+    "basis": "このサイトの説明"
+   },
+   "langs_h": {
+    "by": "record",
+    "basis": "このサイトの説明"
+   },
+   "tr_h": {
+    "by": "record",
+    "basis": "このサイトの説明"
+   },
+   "app_h": {
+    "by": "record",
+    "basis": "このサイトの説明"
+   },
+   "feed_h": {
+    "by": "record",
+    "basis": "このサイトの説明"
+   },
+   "fb_h": {
+    "by": "record",
+    "basis": "このサイトの説明"
+   },
+   "changelog_h": {
+    "by": "auto",
+    "basis": "site-updates.json"
+   },
+   "privacy_h": {
+    "by": "record",
+    "basis": "このサイトの説明"
+   }
+  }
+ }
+}

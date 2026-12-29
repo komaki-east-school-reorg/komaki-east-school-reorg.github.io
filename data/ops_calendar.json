@@ -113,6 +113,36 @@
       "notice_days": 0,
       "title": "質問・賛否の声：市の意見フォームに届いた新しい月の分を確かめる",
       "how": "市の「学校再編だより」のページに新しい月の受付分があれば、faq.html#form-voices の図 g-form（棒・合計の件数 gf_fv_s・fv_lead の期間・fv_src）を直し、新しい話題があれば fv_1〜fv_8 に当サイトの言葉で足す（特定の人・会社・国籍を責める内容は載せない）。2026年1月分は12月分と同じ資料だったので、差し替えられたら数に入れて gf_fv_n を消す。"
+    },
+    {
+      "id": "kyoiku-hyouka-yearly",
+      "due": "09-15",
+      "repeat": "yearly",
+      "notice_days": 7,
+      "title": "教育委員会の点検・評価の新しい年度版を反映する",
+      "how": "市の「点検・評価」のページに新しい年度の報告書が出ているか確かめる。出ていたら data/watch_sources.json に足し、council.html#council-hyouka（年度ごとの部署の評価）と data/followups.json の根拠を新しくする。"
+    },
+    {
+      "id": "after-opening-2027",
+      "due": "2027-04-10",
+      "notice_days": 7,
+      "title": "開校後の切り替え：準備から見守りへ",
+      "how": "第1期の開校（first-reorg-opening）のあとに、① data/followups.json の先生の配置・特別支援・通学路・車の入口・プレ登下校の状態を、公表された資料で確かめて直す ② トップの now_text、schedule.html の「入学・進級までにやること」、bus.html の「これから」の書き方を、始まったあとの書き方に直す ③ 対象エリアの地図の学校名を新しい校名にする（ベースは変えない） ④ ページの節の順を「今の学校のようす」が先に来るように見直す（中身は消さない）"
+    },
+    {
+      "id": "bukatsu-tenkai-2027-09",
+      "due": "2027-09-01",
+      "notice_days": 14,
+      "title": "部活動の地域展開（市の目標は令和9年9月）の実際を反映する",
+      "how": "市の部活動検討委員会とスポーツ・文化の担当課のページで、始まったか・延びたかを確かめ、clubs.html と data/followups.json を直す。"
+    },
+    {
+      "id": "second-phase-yearly",
+      "due": "10-01",
+      "repeat": "yearly",
+      "notice_days": 7,
+      "title": "第2期再編の判断に関わる公表がないか確かめる",
+      "how": "学校再編の市のページ・議会の答弁・点検評価で、第2期の時期や判断の基準についての新しい公表を探す。あれば about.html・review.html・data/followups.json に反映する。無ければ何もしない。"
     }
   ]
 }

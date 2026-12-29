@@ -498,6 +498,7 @@
           <li><a href="#voices"><img class="ill-step-pic" src="img/illust/voices.svg" alt="" width="160" height="120" loading="lazy" decoding="async"><span data-i18n-html="voices_cols_h">賛成・反対・中立の声<small>Voices For, Against and Neutral</small></span></a></li>
           <li><a href="#form-voices"><img class="ill-step-pic" src="img/illust/laptop.svg" alt="" width="160" height="120" loading="lazy" decoding="async"><span data-i18n-html="fv_h">市の意見フォームに届いた声<small>Voices Sent to the City</small></span></a></li>
           <li><a href="#pubcom"><img class="ill-step-pic" src="img/illust/mailbox.svg" alt="" width="160" height="120" loading="lazy" decoding="async"><span data-i18n-html="voices_pc_h">パブリックコメントで実際に言われたこと<small>What the Comments Said</small></span></a></li>
+          <li><a href="#after"><img class="ill-step-pic" src="img/illust/magnifier.svg" alt="" width="160" height="120" loading="lazy" decoding="async"><span data-i18n-html="faq_fu_h">市が「これから」と答えたことの、その後<small>What Became of “We Will Decide Later”</small></span></a></li>
           <li><a href="#kids-voice"><img class="ill-step-pic" src="img/illust/kids.svg" alt="" width="160" height="120" loading="lazy" decoding="async"><span data-i18n-html="kvo_h">子どもが自分で意見を届けるには<small>For Children: How to Be Heard</small></span></a></li>
           <li><a href="#listen"><img class="ill-step-pic" src="img/illust/talk.svg" alt="" width="160" height="120" loading="lazy" decoding="async"><span data-i18n-html="lsn_h">住民の声を集める方法<small>Ways to Gather Residents' Voices</small></span></a></li>
           <li><a href="#contact"><img class="ill-step-pic" src="img/illust/phone.svg" alt="" width="160" height="120" loading="lazy" decoding="async"><span data-i18n-html="faq_contact_h">市へのお問い合わせ<small>Who to Contact</small></span></a></li>
@@ -1245,8 +1246,71 @@
     </div>
   </section>
 
+  <!-- 市が「これから」と答えたことの、その後（2026-12-29）。中身は data/followups.json の answers と辞書 faq_fu_*。build_live.py が書く -->
+  <section class="section section-alt" id="after">
+    <div class="container">
+      <h2 class="section-title ill-h ill-h--magnifier" data-i18n-html="faq_fu_h">市が「これから」と答えたことの、その後<small>What Became of “We Will Decide Later”</small></h2>
+      <p class="section-lead" data-i18n="faq_fu_lead">令和8年6月の保護者説明会などで、市が「これから決める」「進めている」と答えたことを、公表された資料で確かめました。</p>
+      <div class="info-box kd" data-i18n-html="faq_fu_kids"><strong>子どもにとって：</strong>校章のように、子どもの投票が形になったものもあります。まだ決まっていないことは、いまからでも聞いたり、意見を伝えたりできます。</div>
+<!-- LIVE:answers:BEGIN（build_live.py が書く。手で直さない） -->
+      <ul class="fu-list">
+        <li id="faq-fu-koushou">
+          <p class="fu-h"><span class="fu-s fu-s--done" data-i18n="council_fu_s_done">実現した</span> <span data-i18n="faq_fu_koushou_t">4つの学校の校章</span></p>
+          <p class="fu-p" data-i18n="faq_fu_koushou_p">令和8年9月4日に発表されました。応募のあった212作品から、児童生徒の投票などで決まり、4校で同じ校章を使います。</p>
+          <p class="gf-foot" data-i18n="council_fu_chk" data-fill="c=@2026-12-29">2026年12月29日 に確認</p>
+        </li>
+        <li id="faq-fu-teiryuu">
+          <p class="fu-h"><span class="fu-s fu-s--done" data-i18n="council_fu_s_done">実現した</span> <span data-i18n="faq_fu_teiryuu_t">スクールバスの乗る場所と時刻</span></p>
+          <p class="fu-p" data-i18n="faq_fu_teiryuu_p">6月の説明会では、まだ選んでいる途中と答えていました。8月29日・30日の保護者説明会で、乗降場所と運行ダイヤ、利用のきまりが示されました。</p>
+          <p class="gf-foot" data-i18n="council_fu_chk" data-fill="c=@2026-12-29">2026年12月29日 に確認</p>
+        </li>
+        <li id="faq-fu-kouryuu">
+          <p class="fu-h"><span class="fu-s fu-s--doing" data-i18n="council_fu_s_doing">進んでいる</span> <span data-i18n="faq_fu_kouryuu_t">再編前の学校どうしの交流</span></p>
+          <p class="fu-p" data-i18n="faq_fu_kouryuu_p">市は、再編の前から計画的に進めると答えていました。令和8年7月に小学4・5年生の交流会、10月に小学校の全学年の交流会と、中学校2校の芸術鑑賞会が開かれました。</p>
+          <p class="gf-foot" data-i18n="council_fu_chk" data-fill="c=@2026-12-29">2026年12月29日 に確認</p>
+        </li>
+        <li id="faq-fu-renshuu">
+          <p class="fu-h"><span class="fu-s fu-s--doing" data-i18n="council_fu_s_doing">進んでいる</span> <span data-i18n="faq_fu_renshuu_t">バスに乗る練習</span></p>
+          <p class="fu-p" data-i18n="faq_fu_renshuu_p">令和8年10月4日に体験乗車会が開かれ、乗り降りやシートベルトの着け方を練習しました。新しい学校まで通う「プレ登下校」は、これからです。</p>
+          <p class="gf-foot" data-i18n="council_fu_chk" data-fill="c=@2026-12-29">2026年12月29日 に確認</p>
+        </li>
+        <li id="faq-fu-jidouclub">
+          <p class="fu-h"><span class="fu-s fu-s--doing" data-i18n="council_fu_s_doing">進んでいる</span> <span data-i18n="faq_fu_jidouclub_t">再編後の児童クラブ</span></p>
+          <p class="fu-p" data-i18n="faq_fu_jidouclub_p">桃花台東小学校と桃花台西小学校の中に置かれることが、市の一覧に載りました。定員は東が142人、西が111人です。</p>
+          <p class="gf-foot" data-i18n="council_fu_chk" data-fill="c=@2026-12-29">2026年12月29日 に確認</p>
+        </li>
+        <li id="faq-fu-atochi">
+          <p class="fu-h"><span class="fu-s fu-s--open" data-i18n="council_fu_s_open">課題が続いている</span> <span data-i18n="faq_fu_atochi_t">閉校したあとの学校</span></p>
+          <p class="fu-p" data-i18n="faq_fu_atochi_p">市の中で使い道を検討していると答えています。体育館とグラウンドは残す考えですが、校舎の使い道の計画はまだ公表されていません。</p>
+          <p class="gf-foot" data-i18n="council_fu_chk" data-fill="c=@2026-12-29">2026年12月29日 に確認</p>
+        </li>
+        <li id="faq-fu-tsuugakuro">
+          <p class="fu-h"><span class="fu-s fu-s--wait" data-i18n="council_fu_s_wait">まだ確かめられない</span> <span data-i18n="faq_fu_tsuugakuro_t">新しい通学路</span></p>
+          <p class="fu-p" data-i18n="faq_fu_tsuugakuro_p">令和8年の秋ごろに、保護者へ知らせる予定と答えていました。だれでも見られるページでは、まだ確かめられていません。</p>
+          <p class="gf-foot" data-i18n="council_fu_chk" data-fill="c=@2026-12-29">2026年12月29日 に確認</p>
+        </li>
+        <li id="faq-fu-sensei">
+          <p class="fu-h"><span class="fu-s fu-s--wait" data-i18n="council_fu_s_wait">まだ確かめられない</span> <span data-i18n="faq_fu_sensei_t">先生の配置</span></p>
+          <p class="fu-p" data-i18n="faq_fu_sensei_p">各小学校の先生がバランスよく配置されるよう配慮すると答えています。どの先生がどの学校に行くかは、まだ公表されていません。</p>
+          <p class="gf-foot" data-i18n="council_fu_chk" data-fill="c=@2026-12-29">2026年12月29日 に確認</p>
+        </li>
+        <li id="faq-fu-shien">
+          <p class="fu-h"><span class="fu-s fu-s--wait" data-i18n="council_fu_s_wait">まだ確かめられない</span> <span data-i18n="faq_fu_shien_t">特別支援学級と通級</span></p>
+          <p class="fu-p" data-i18n="faq_fu_shien_p">これまでと同じように続けると答えています。新しい学校ごとの体制は、公表された資料ではまだ確かめられていません。</p>
+          <p class="gf-foot" data-i18n="council_fu_chk" data-fill="c=@2026-12-29">2026年12月29日 に確認</p>
+        </li>
+        <li id="faq-fu-mon">
+          <p class="fu-h"><span class="fu-s fu-s--wait" data-i18n="council_fu_s_wait">まだ確かめられない</span> <span data-i18n="faq_fu_mon_t">光ヶ丘小学校の車の入口</span></p>
+          <p class="fu-p" data-i18n="faq_fu_mon_p">人と車の入口を分けるため、グラウンドの南東側に、来校者用の駐車場と車の入口を増やす予定と答えていました。できたかどうかは、公表資料では確かめられていません。</p>
+          <p class="gf-foot" data-i18n="council_fu_chk" data-fill="c=@2026-12-29">2026年12月29日 に確認</p>
+        </li>
+      </ul>
+<!-- LIVE:answers:END -->
+    </div>
+  </section>
+
   <!-- 子どもの声の道しるべ（2026-12-29）。公式の窓口だけ。当サイトは子どもの名前や声を集めない -->
-  <section class="section section-alt" id="kids-voice">
+  <section class="section" id="kids-voice">
     <div class="container">
       <h2 class="section-title ill-h ill-h--kids" data-i18n-html="kvo_h">子どもが自分で意見を届けるには<small>For Children: How to Be Heard</small></h2>
       <p class="section-lead" data-i18n-html="kvo_lead">子どもには、自分に関係することについて意見を言う権利があります。こども基本法は、その機会が守られることを基本の考え方の一つにしています。</p>
@@ -1278,7 +1342,7 @@
   </section>
 
   <!-- 住民の声を集める方法（2026-12-29）。例は実施した自治体と開発元の公式資料だけ。道具や会社はすすめない -->
-  <section class="section" id="listen">
+  <section class="section section-alt" id="listen">
     <div class="container">
       <h2 class="section-title ill-h ill-h--talk" data-i18n-html="lsn_h">住民の声を集める方法<small>Ways to Gather Residents' Voices</small></h2>
       <p class="section-lead" data-i18n-html="lsn_lead">声の集め方は一つではありません。実際に行われた例から、向いている場面と弱い所をまとめました。</p>
@@ -1328,7 +1392,7 @@
 
   <!-- 問い合わせ先：他ページ（about.html / bus.html / community.html など）と同じく
        id="contact" を振ってある。data/contacts.json の週次照合もこの並びを見る。 -->
-  <section class="section section-alt" id="contact">
+  <section class="section" id="contact">
     <div class="container" style="max-width:800px;">
       <h2 class="section-title ill-h ill-h--phone" data-i18n-html="faq_contact_h">市へのお問い合わせ<small>Who to Contact</small></h2>
 

@@ -1,0 +1,91 @@
+{
+ "description": "時代の要請の台帳（2026-12-29）。国・県・市・届いた声が、子どもと学校とまちに何を求めているかを、当サイトの言葉で1件ずつ書き、どのページが応えているかと結びつける。status は answered（応えている）/ partial（一部だけ）/ none（応えるページが無い）。partial と none は、毎朝の新機能アイデアの起案AIが読んで案を出す。from は確かめた公式の出どころ。新しい要請は月1回の候補さがし（Issue 🧭）から人が選んで足す。pages の飛び先は site_lint.py が確かめる。",
+ "items": [
+  {
+   "id": "kodomo-iken",
+   "ask": "子どもが、自分に関係する計画に意見を言える機会をつくる",
+   "from": "こども基本法／市の教育委員会の点検・評価（令和7年度の仕事への外部委員の意見）",
+   "pages": [
+    "faq.html#kids-voice",
+    "council.html#council-hyouka"
+   ],
+   "status": "partial",
+   "gap": "子どもの意見で市の計画がどう変わったかを、案件をまたいで見られる所がまだ無い",
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "sonogo",
+   "ask": "意見や質問のあと、何が変わったかを住民が確かめられるようにする",
+   "from": "学校を考える会・意見募集に届いた声",
+   "pages": [
+    "council.html#council-after",
+    "pubcom.html#cases",
+    "faq.html#after"
+   ],
+   "status": "answered",
+   "gap": "",
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "bukatsu",
+   "ask": "休日の部活動を地域で支え、費用や移動で参加をあきらめる子を出さない",
+   "from": "スポーツ庁・文部科学省の総合的なガイドライン（令和7年12月）",
+   "pages": [
+    "clubs.html#transition",
+    "clubs.html#places",
+    "clubs.html#request"
+   ],
+   "status": "partial",
+   "gap": "市の参加費と移動の支えは、公表を待っている",
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "kouiki-sougou",
+   "ask": "学校の配置を、通学やまちづくりと一緒に、市長部局も入って考える",
+   "from": "文部科学省の手引の改訂（令和8年8月）",
+   "pages": [
+    "nationwide.html#nw-guide",
+    "analysis.html#rev-power"
+   ],
+   "status": "answered",
+   "gap": "",
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "untenshu",
+   "ask": "通学の足を担う運転手を確保し続ける",
+   "from": "文部科学省・国土交通省の公表資料",
+   "pages": [
+    "bus.html#drivers",
+    "bus.html#autonomous"
+   ],
+   "status": "answered",
+   "gap": "",
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "tagengo",
+   "ask": "外国につながる家庭にも、同じ情報が同じ時期に届く",
+   "from": "学校再編だよりの多言語版（市）",
+   "pages": [
+    "site.html#languages",
+    "community.html#groups"
+   ],
+   "status": "answered",
+   "gap": "",
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "atochi",
+   "ask": "閉校する校舎と土地を、子どもと地域のために早く決める",
+   "from": "市の教育委員会の点検・評価／意見募集に届いた声",
+   "pages": [
+    "about.html",
+    "analysis.html#rev-gaps"
+   ],
+   "status": "partial",
+   "gap": "活用計画はまだ公表されていない",
+   "checked": "2026-12-29"
+  }
+ ]
+}
