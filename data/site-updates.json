@@ -3,6 +3,25 @@
   "updates": [
     {
       "date": "2026-12-30",
+      "type": "content",
+      "ja": "地名「上末」「下末」の、もう一つの読み方を追記",
+      "en": "Note on the other readings of the place names 上末 and 下末",
+      "pt": "Nota sobre as outras leituras dos nomes de lugar 上末 e 下末",
+      "vi": "Ghi chú về cách đọc khác của địa danh 上末 và 下末",
+      "tl": "Tala tungkol sa ibang basa ng mga pangalan ng lugar na 上末 at 下末",
+      "es": "Nota sobre las otras lecturas de los topónimos 上末 y 下末",
+      "zh": "补充说明地名“上末”“下末”的另一种读法",
+      "id": "Catatan tentang cara baca lain nama tempat 上末 dan 下末",
+      "ko": "지명 ‘上末’, ‘下末’의 또 다른 읽는 법을 추가",
+      "ne": "स्थाननाम 上末 र 下末 को अर्को पढाइबारे टिपोट",
+      "tr": "上末 ve 下末 yer adlarının diğer okunuşlarına dair not",
+      "my": "နေရာအမည် 上末 နှင့် 下末 ၏ အခြားဖတ်ပုံ မှတ်ချက်",
+      "ur": "مقامات کے نام 上末 اور 下末 کی دوسری قرأت پر نوٹ",
+      "th": "หมายเหตุเรื่องคำอ่านอีกแบบของชื่อสถานที่ 上末 และ 下末",
+      "link": "shinooka.html"
+    },
+    {
+      "date": "2026-12-30",
       "type": "feature",
       "ja": "掲載の要望を、案内のURLが無くても送れる形に変更",
       "en": "Listing requests can now be sent without a public page",

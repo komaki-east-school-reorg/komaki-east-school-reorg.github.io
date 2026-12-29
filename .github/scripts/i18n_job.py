@@ -484,7 +484,7 @@ def check_value(key, lang, v, src, is_event, rules):
         body = SMALL.sub("", v) if lang == "en" else v
         if KANA.search(body):
             warns.append(f"{key} {lang}: かなが残っている（意図したものか確かめる）")
-        for r, hit in term_rules.violations(lang, v, rules):
+        for r, hit in ([] if key in term_rules.EXEMPT else term_rules.violations(lang, v, rules)):
             errs.append(f"{key} {lang}: 「{hit}」は使わない表記（{r['use']}）")
         if len(v) > max(200, len(src) * 6):
             warns.append(f"{key} {lang}: 長い（{len(v)}字）")

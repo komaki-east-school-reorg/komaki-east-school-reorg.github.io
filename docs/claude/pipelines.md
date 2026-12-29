@@ -235,3 +235,9 @@ The bottom of **`community.html`** lists the city's community-council event anno
 ## 地図の点の見くらべ（`map-info.yml`、2026-12-29）
 
 毎月5日に `map_candidates.py` が OpenStreetMap を1回だけ取りに行き、前回との差を候補として Issue 🗺 で届ける。反映は運営者の「掲載OK」の印のあと、`map_candidates.py apply` → `build_map_points.py`。くわしくは `bus-map.md`。取れた数が前回の7割を下回ったら取り込まない（相手側の不調やいたずらの対策）。
+
+## サイトのバージョンの自動更新（`release-version.yml`、2026-12-30 ユーザー指示）
+
+- **次の番号と日付はユーザーが決める。** 決まったら `.github/version_next.json` に、番号・日付・`site_version`／`site_hist_N`（15辞書）・更新履歴の1行（14言語、理由つき）を先に全部書いておく。`hist_key` は前の番号の次。`ops_id` は運用カレンダーの対の項目（`notice_days` は 0 — 届いたら「まだ上がっていない」の意味）。
+- `apply_version.py` が日本時間でその日になったときだけ、辞書・`site.html`・`data/site-updates.json`・`CLAUDE.md` の Version の行・運用カレンダーを直し、`i18n_job.run_builds()` で生成物と `auto_gates.py` を回す。日付の前と済んだあとは終了コード 2 で何もしない。AI も外部への通信も使わない。
+- 試し：手元なら `--now 2027-01-01`、GitHub なら手動実行の `try_date`（検査まで。公開しない）。落ちたら公開せず Issue 🔖。

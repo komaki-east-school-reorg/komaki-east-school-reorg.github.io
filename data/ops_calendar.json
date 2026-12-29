@@ -11,9 +11,9 @@
     {
       "id": "site-version-2027-01-01",
       "due": "2027-01-01",
-      "notice_days": 2,
-      "title": "サイトのバージョンを 2027年1月1日付で Ver.1.3 に上げる（ユーザー決定、2026-12-29）",
-      "how": "番号は Ver.1.3（ユーザー決定）。① site_version（番号と「2027年1月1日から」）② site_hist_13 を足し、Ver.1.2 のあとの節目（「パブコメの傾向」のページの新設など）を書く。site.html の site_hist_12 の次に1行 ③ 更新履歴に1行（理由つき、30〜40字、link は site.html）④ CLAUDE.md の Version とメモリ。1月1日より前には公開しない。済んだらこの項目を消す。"
+      "notice_days": 0,
+      "title": "サイトのバージョンが自動で Ver.1.3 に上がっているか確かめる（届いたら、まだ上がっていない）",
+      "how": "2027年1月1日の0時すぎに release-version.yml が自動で上げ、この項目も消す（2026-12-30 ユーザー指示）。この知らせが届いたのは、まだ上がっていないため。Actions の Release Site Version の記録と 🔖 の Issue を見て、手元で python3 .github/scripts/apply_version.py を動かして直す。中身は .github/version_next.json。"
     },
     {
       "id": "reach-tools-review",

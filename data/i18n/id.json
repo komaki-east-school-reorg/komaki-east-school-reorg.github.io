@@ -803,7 +803,7 @@
   "bus_area_east_h": "Distrik SD Tokadai Higashi",
   "bus_area_east_p": "Distrik Ikenouchi, Hayashi, Noguchi, Oyama, Okusa",
   "bus_area_west_h": "Distrik SD Tokadai Nishi",
-  "bus_area_west_p": "Distrik Kamitsue, Shitasue, Takane",
+  "bus_area_west_p": "Distrik Kamisue, Shimozue, Takane",
   "bus_area_outside": "※ Siswa di luar area layanan mungkin menerima rekomendasi penggunaan bus dari Dewan Pendidikan jika perjalanan kelompok sangat sulit.",
   "bus_area_pending": "Aturan penggunaan ada dalam Pedoman Bus Sekolah kota (per September 2026). Jadwal terperinci akan diumumkan mulai Maret 2027 bersama jadwal sekolah. Lihat <a href=\"https://www.city.komaki.aichi.jp/admin/soshiki/kyoiku/kyouikusoumu/303/index.html\" target=\"_blank\" rel=\"noopener\">halaman resmi kota</a> untuk informasi terbaru.",
   "bus_safety_h2": "Langkah-langkah Keselamatan<small>Safety Measures</small>",
@@ -4058,5 +4058,6 @@
   "spot_to_area": "Lihat titik ini di peta wilayah zonasi sekolah",
   "spot_note": "Yang ditampilkan hanya nama kelurahan, tanpa nomor alamat. Pencarian berjalan di perangkat Anda saja, dan titik yang dipilih tidak dikirim ke mana pun.",
   "spot_src": "Nama kelurahan: diolah dari data batas sensus 2020 (e-Stat, Biro Statistik Jepang). Kode pos: Japan Post.",
-  "grp_nourl": "Tidak ada halaman publik (data dari permintaan yang dikirim)"
+  "grp_nourl": "Tidak ada halaman publik (data dari permintaan yang dikirim)",
+  "sn_yomi": "上末 dibaca “Kamisue” dan 下末 “Shimozue”. Ada juga orang yang menyebutnya “Kamizue” dan “Shimosue”."
 }

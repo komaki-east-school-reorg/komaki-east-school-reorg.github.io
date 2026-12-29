@@ -28,6 +28,7 @@ GitHub の Issue（通知メールが届きます）と、メールで届きま�
 | 🔑 AI の処理が止まっています | AI の手順が2回続けて失敗したとき、または3日間一度も成功しないとき（毎日10:20確認） | 多くは `CLAUDE_CODE_OAUTH_TOKEN` の期限切れです。Issue に書いた手順で `claude setup-token` の値を Secrets に入れ直します。直ると、翌日の点検で自動的に閉じます |
 | 📚 パブコメの実例を足したい主題 | 新しい案件の要約で、合う「ほかの市の実例」が一覧に無かったとき | 急ぎません。まずニュータウンの例を探し、無ければ人口10万人以上の都市から選びます（過疎の市町村は使わない）。国・県・その市の公式ページで例を確かめ、`data/pubcom_examples.json` に足して、その案件の `ties` に id を入れます（書き方は `docs/claude/pages-other.md` の「場面のカード」）。 |
 | 🌐 訳の取り込みに失敗 | 日本語・英語で先に公開した文や、更新履歴の新しい行（毎日の取得のあとに自動で訳す）の訳が検査に落ちた日 | サイトは止まっていません（その言語には英語が出ています）。Issue のログの不合格の行を見て、手元で `python3 .github/scripts/i18n_job.py collect --pending-only` → 訳を書く → `python3 .github/scripts/i18n_job.py apply <訳のファイル>` で入れます。直したら閉じます |
+| 🔖 バージョンの自動更新に失敗 | 予定の日（`.github/version_next.json` の `date`）になったのに、検査に落ちてサイトのバージョンを上げられなかった日 | サイトは止まっていません（前のバージョンのままです）。手元で `python3 .github/scripts/apply_version.py` を動かし、出た指摘を直してコミットします |
 | 🏫 春日井市 学校再編ページ更新検知 | 春日井市のページが変わった日 | `about.html#nearby` の説明と時点表記（`about_nearby_asof`）を13辞書で直します（自動では直りません） |
 | ⚠️ 自動取得の停止 | 取得が止まった日（毎日10:20確認） | Actions の「Fetch Official News」の結果を見ます。相手のサーバの不調なら翌日に直ることもあります |
 | ⏰ 運用作業の期限 | 期限の数日前（毎日10:20確認） | 書いてある作業をします。一覧は `python3 .github/scripts/check_ops_calendar.py --list`。一度きりの作業は済んだら `data/ops_calendar.json` から消します |

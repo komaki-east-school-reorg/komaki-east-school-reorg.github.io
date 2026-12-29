@@ -803,7 +803,7 @@
   "bus_area_east_h": "Distrito da Escola Primária Tokadai Higashi",
   "bus_area_east_p": "Distritos de Ikenouchi, Hayashi, Noguchi, Oyama e Okusa",
   "bus_area_west_h": "Distrito da Escola Primária Tokadai Nishi",
-  "bus_area_west_p": "Distritos de Kamitsue, Shitasue e Takane",
+  "bus_area_west_p": "Distritos de Kamisue, Shimozue e Takane",
   "bus_area_outside": "※ Alunos fora da área de atendimento podem receber recomendação de uso do ônibus pelo Conselho de Educação se o trajeto coletivo for extremamente difícil.",
   "bus_area_pending": "As regras de uso estão nas Diretrizes do Ônibus Escolar da prefeitura (em setembro de 2026). Os horários detalhados serão divulgados a partir de março de 2027, junto com o cronograma escolar. Consulte a <a href=\"https://www.city.komaki.aichi.jp/admin/soshiki/kyoiku/kyouikusoumu/303/index.html\" target=\"_blank\" rel=\"noopener\">página oficial da prefeitura</a> para as informações mais recentes.",
   "bus_safety_h2": "Medidas de Segurança<small>Safety Measures</small>",
@@ -4058,5 +4058,6 @@
   "spot_to_area": "Ver este ponto no mapa das áreas de matrícula",
   "spot_note": "Só o nome do bairro é mostrado, não o número do endereço. A consulta é feita no seu dispositivo, e o ponto selecionado não é enviado a lugar nenhum.",
   "spot_src": "Nomes de bairros: adaptados dos dados de limites do censo de 2020 (e-Stat, Secretaria de Estatística do Japão). Códigos postais: Japan Post.",
-  "grp_nourl": "Não há página pública (dados enviados no pedido)"
+  "grp_nourl": "Não há página pública (dados enviados no pedido)",
+  "sn_yomi": "上末 se lê “Kamisue” e 下末, “Shimozue”. Algumas pessoas dizem “Kamizue” e “Shimosue”."
 }

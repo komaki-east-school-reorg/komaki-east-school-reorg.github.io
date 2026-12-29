@@ -803,7 +803,7 @@
   "bus_area_east_h": "Khu vực Tiểu học Tokadai Higashi",
   "bus_area_east_p": "Các khu Ikenouchi, Hayashi, Noguchi, Oyama, Okusa",
   "bus_area_west_h": "Khu vực Tiểu học Tokadai Nishi",
-  "bus_area_west_p": "Các khu Kamitsue, Shitasue, Takane",
+  "bus_area_west_p": "Các khu Kamisue, Shimozue, Takane",
   "bus_area_outside": "※ Học sinh ngoài khu vực phục vụ có thể được Hội đồng Giáo dục khuyến nghị sử dụng xe buýt nếu việc đi học theo nhóm cực kỳ khó khăn.",
   "bus_area_pending": "Quy định sử dụng nằm trong Hướng dẫn sử dụng xe buýt trường học của thành phố (tính đến tháng 9/2026). Giờ chạy chi tiết sẽ được thông báo từ tháng 3/2027 cùng với thời khóa biểu của trường. Xem thông tin mới nhất tại <a href=\"https://www.city.komaki.aichi.jp/admin/soshiki/kyoiku/kyouikusoumu/303/index.html\" target=\"_blank\" rel=\"noopener\">trang chính thức của thành phố</a>.",
   "bus_safety_h2": "Biện pháp An toàn<small>Safety Measures</small>",
@@ -4058,5 +4058,6 @@
   "spot_to_area": "Xem điểm này trên bản đồ khu vực tuyển sinh",
   "spot_note": "Chỉ hiển thị tên khu phố, không có số nhà. Việc tra cứu chạy ngay trên thiết bị của bạn và điểm bạn chọn không được gửi đi đâu cả.",
   "spot_src": "Tên khu phố: xử lý từ dữ liệu ranh giới điều tra dân số năm 2020 (e-Stat, Cục Thống kê Nhật Bản). Mã bưu chính: Japan Post.",
-  "grp_nourl": "Không có trang công khai (nội dung theo yêu cầu gửi đến)"
+  "grp_nourl": "Không có trang công khai (nội dung theo yêu cầu gửi đến)",
+  "sn_yomi": "上末 đọc là “Kamisue”, 下末 đọc là “Shimozue”. Cũng có người gọi là “Kamizue” và “Shimosue”."
 }

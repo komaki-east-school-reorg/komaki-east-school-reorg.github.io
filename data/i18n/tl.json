@@ -803,7 +803,7 @@
   "bus_area_east_h": "Distrito ng Tokadai Higashi Elementary School",
   "bus_area_east_p": "Mga distrito ng Ikenouchi, Hayashi, Noguchi, Oyama, Okusa",
   "bus_area_west_h": "Distrito ng Tokadai Nishi Elementary School",
-  "bus_area_west_p": "Mga distrito ng Kamitsue, Shitasue, Takane",
+  "bus_area_west_p": "Mga distrito ng Kamisue, Shimozue, Takane",
   "bus_area_outside": "※ Ang mga mag-aaral sa labas ng lugar ng serbisyo ay maaaring makatanggap ng rekomendasyon sa paggamit ng bus mula sa Lupon ng Edukasyon kung ang pagbiyahe sa grupo ay lubhang mahirap.",
   "bus_area_pending": "Nasa School Bus Guidelines ng lungsod ang mga patakaran (noong Setyembre 2026). Ipapaalam ang detalyadong oras mula Marso 2027 kasabay ng iskedyul ng paaralan. Tingnan ang <a href=\"https://www.city.komaki.aichi.jp/admin/soshiki/kyoiku/kyouikusoumu/303/index.html\" target=\"_blank\" rel=\"noopener\">opisyal na pahina ng lungsod</a> para sa pinakabago.",
   "bus_safety_h2": "Mga Hakbang sa Kaligtasan<small>Safety Measures</small>",
@@ -4058,5 +4058,6 @@
   "spot_to_area": "Tingnan ang puntong ito sa mapa ng school district",
   "spot_note": "Pangalan lang ng bayan ang ipinapakita, hindi ang numero ng kalye. Sa iyong device lang tumatakbo ang paghahanap, at hindi ipinapadala saanman ang napili mong punto.",
   "spot_src": "Mga pangalan ng bayan: hango sa datos ng hangganan ng 2020 census (e-Stat, Statistics Bureau of Japan). Mga postal code: Japan Post.",
-  "grp_nourl": "Walang pampublikong page (ayon sa ipinadalang kahilingan)"
+  "grp_nourl": "Walang pampublikong page (ayon sa ipinadalang kahilingan)",
+  "sn_yomi": "Ang 上末 ay binabasang “Kamisue” at ang 下末 ay “Shimozue”. May mga tumatawag din sa mga ito na “Kamizue” at “Shimosue”."
 }

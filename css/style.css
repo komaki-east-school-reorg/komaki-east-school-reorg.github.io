@@ -4882,6 +4882,8 @@ html[dir="rtl"] .official-news-item a::after,
 html[dir="rtl"] .ce-head a::after { content: '↖'; }
 /* 凍結した地図（bus.html）は左右を反転しない */
 html[dir="rtl"] .bus-map-figure { direction: ltr; }
+html[dir="rtl"] .spot { direction: rtl; }   /* 地図の向きは変えず、押した場所の案内の文だけ右から左に */
+html[dir="rtl"] .spot li b, html[dir="rtl"] .spot-town small { direction: ltr; unicode-bidi: isolate; }
 html[lang="ur"] {
   --heading-font: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", "Urdu Typesetting", "Noto Naskh Arabic", "Segoe UI", "Noto Sans JP", sans-serif;
 }

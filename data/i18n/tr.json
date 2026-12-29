@@ -508,7 +508,7 @@
   "bus_area_east_h": "Tokadai Higashi İlkokulu bölgesi",
   "bus_area_east_p": "Ikenouchi, Hayashi, Noguchi, Oyama ve Okusa mahalleleri",
   "bus_area_west_h": "Tokadai Nishi İlkokulu bölgesi",
-  "bus_area_west_p": "Kamitsue, Shitasue ve Takane mahalleleri",
+  "bus_area_west_p": "Kamisue, Shimozue ve Takane mahalleleri",
   "bus_safety_h2": "Güvenlik önlemleri<small>Safety Measures</small>",
   "bus_safety_left_p": "Çocukların otobüste unutulmasını önleyecek bir sistem kurulacak, böylece binişten sonra da güvenlik sağlanacaktır.",
   "bus_tl1_title": "Haziran 2026",
@@ -4058,5 +4058,6 @@
   "spot_to_area": "Bu noktayı okul bölgesi haritasında gör",
   "spot_note": "Yalnızca mahalle adı gösterilir, kapı numarası gösterilmez. Sorgulama yalnızca cihazınızda çalışır ve seçtiğiniz nokta hiçbir yere gönderilmez.",
   "spot_src": "Mahalle adları: 2020 nüfus sayımı sınır verilerinden (e-Stat, Japonya İstatistik Bürosu) işlenmiştir. Posta kodları: Japan Post.",
-  "grp_nourl": "Herkese açık sayfası yok (bilgiler gönderilen talepten)"
+  "grp_nourl": "Herkese açık sayfası yok (bilgiler gönderilen talepten)",
+  "sn_yomi": "上末 “Kamisue”, 下末 “Shimozue” diye okunur. “Kamizue” ve “Shimosue” diyenler de vardır."
 }

@@ -823,7 +823,7 @@
   "bus_area_east_h": "Tokadai Higashi Elementary School District",
   "bus_area_east_p": "Ikenouchi, Hayashi, Noguchi, Oyama, and Okusa districts",
   "bus_area_west_h": "Tokadai Nishi Elementary School District",
-  "bus_area_west_p": "Kamitsue, Shitasue, and Takane districts",
+  "bus_area_west_p": "Kamisue, Shimozue, and Takane districts",
   "bus_area_outside": "※ Children outside the service area may be recommended by the Board of Education to use the bus if they are significantly far from the nearest school walking group and group commuting is extremely difficult.",
   "bus_area_pending": "The rules are in the city’s School Bus Guidelines (as of September 2026). Detailed times will be announced from March 2027 together with the school timetable. See the <a href=\"https://www.city.komaki.aichi.jp/admin/soshiki/kyoiku/kyouikusoumu/303/index.html\" target=\"_blank\" rel=\"noopener\">official city page</a> for the latest.",
   "bus_timeline_h2": "Introduction Timeline<small>導入スケジュール</small>",
@@ -4058,5 +4058,6 @@
   "spot_to_area": "See this point on the school district map",
   "spot_note": "Only the town name is shown, not the street number. The lookup runs on your device, and the point you select is not sent anywhere.",
   "spot_src": "Town names: adapted from 2020 census boundary data (e-Stat, Statistics Bureau of Japan). Postal codes: Japan Post.",
-  "grp_nourl": "No public page (details as sent to us in the request)"
+  "grp_nourl": "No public page (details as sent to us in the request)",
+  "sn_yomi": "上末 is read “Kamisue” and 下末 “Shimozue”. Some people call them “Kamizue” and “Shimosue”."
 }

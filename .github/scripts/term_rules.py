@@ -13,6 +13,8 @@ import re
 import sys
 
 RULES_PATH = "data/term_rules.json"
+# 別の読みもあることを説明する文なので、使わない表記をわざと書く（上末・下末の読み、2026-12-30）
+EXEMPT = {"sn_yomi"}
 
 
 def load_rules(path=RULES_PATH):
@@ -41,7 +43,7 @@ def site_texts():
             continue
         with open(path, encoding="utf-8") as f:
             for k, v in json.load(f).items():
-                if isinstance(v, str):
+                if isinstance(v, str) and k not in EXEMPT:
                     yield lang, f"{path} {k}", v
     with open("data/headline_i18n.json", encoding="utf-8") as f:
         for src, entry in json.load(f).get("items", {}).items():

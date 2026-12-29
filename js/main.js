@@ -5553,6 +5553,7 @@ window.KomakiSpot = (function () {
     try { kids = l === 'ja' && localStorage.getItem('komaki_kids') === '1'; } catch (e) {}
     on.photo = now.from !== 'photo' && inPhoto(now.lon, now.lat) ? 1 : 0;
     on.area = now.from === 'photo' ? 1 : 0;
+    on.yomi = t && /^[上下]末$/.test(t.n) ? 1 : 0;   // 読みが二通りある町（sn_yomi、2026-12-30 ユーザー指示）
     card.querySelectorAll('[data-on]').forEach(function (x) {
       x.hidden = !x.getAttribute('data-on').split(' ').some(function (k) { return on[k]; });
     });
