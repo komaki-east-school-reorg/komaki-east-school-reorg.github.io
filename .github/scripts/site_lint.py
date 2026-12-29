@@ -1002,7 +1002,7 @@ def live_sources():
     for p in glob.glob("data/official_pages/live/gikai-shitsumon--*.txt"):
         if p.split("--")[1][:-4] not in known:
             out.append(f"{p}: data/followups.json の sessions に年月を足す")
-    for s in ("build_live.py", "build_charts.py", "build_nation_map.py"):
+    for s in ("build_live.py", "build_charts.py", "build_nation_map.py", "build_map_points.py"):
         r = subprocess.run([sys.executable, ".github/scripts/" + s, "--check"], capture_output=True, text=True)
         out += [x for x in r.stdout.split("\n") if x.startswith("NG")] if r.returncode else []
     return out

@@ -231,3 +231,7 @@ The bottom of **`community.html`** lists the city's community-council event anno
 - `data/freshness.json`：全ページの `h2.section-title` を1件ずつ、何をもとに・だれが（`auto`／`hand`／`record`）・何日ごとに確かめるかを登録する。**節を足したら1件足す**（無いと `site_lint.py` が知らせる）。直して確かめたら `checked` を今日にする。
 - `data/needs.json`：国・県・市・届いた声が求めていることと、応えているページ。`partial`・`none` には毎朝のアイデア（`feature-ideas.yml`）が案を出す。
 - `site-review.yml`：毎週水曜に期限の近い1ページを AI が読む（Issue 🔎）、毎月2日に公的機関の新しい情報源を探す（🧭）、3か月ごとに台帳をまとめる（📋、AI なし）。**どれもサイトの中身は変えない**。AI の報告は `site_review.py` が、根拠の一節の実在と公的機関のドメインで絞る。
+
+## 地図の点の見くらべ（`map-info.yml`、2026-12-29）
+
+毎月5日に `map_candidates.py` が OpenStreetMap を1回だけ取りに行き、前回との差を候補として Issue 🗺 で届ける。反映は運営者の「掲載OK」の印のあと、`map_candidates.py apply` → `build_map_points.py`。くわしくは `bus-map.md`。取れた数が前回の7割を下回ったら取り込まない（相手側の不調やいたずらの対策）。

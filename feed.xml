@@ -91,6 +91,14 @@
     <summary>サイトの更新履歴｜市が「これから」と答えた10のことの、その後を追加</summary>
   </entry>
   <entry>
+    <title>対象エリアの地図に「活動・練習に使える場所」の表示を追加</title>
+    <link rel="alternate" type="text/html" href="https://komaki-east-school-reorg.github.io/map.html#bus-area"/>
+    <id>tag:komaki-east-school-reorg.github.io,2026:7ee243f170bf4a9c</id>
+    <updated>2026-12-29T00:00:00+09:00</updated>
+    <category term="サイトの更新履歴"/>
+    <summary>サイトの更新履歴｜対象エリアの地図に「活動・練習に使える場所」の表示を追加</summary>
+  </entry>
+  <entry>
     <title>学校再編をめぐる国・市・海外の「いま動いていること」を追加</title>
     <link rel="alternate" type="text/html" href="https://komaki-east-school-reorg.github.io/nationwide.html#nw-now"/>
     <id>tag:komaki-east-school-reorg.github.io,2026:3ff10dfa2fb3bec2</id>
@@ -323,13 +331,5 @@
     <updated>2026-12-27T00:00:00+09:00</updated>
     <category term="サイトの更新履歴"/>
     <summary>サイトの更新履歴｜出した意見の扱われ方を、市の結果の資料と照らし合わせる機能を追加</summary>
-  </entry>
-  <entry>
-    <title>パブコメジェネレータ：募集が終わった翌日に、意見の控えをお知らせ</title>
-    <link rel="alternate" type="text/html" href="https://komaki-east-school-reorg.github.io/pubcom.html#generator"/>
-    <id>tag:komaki-east-school-reorg.github.io,2026:42223c184db267a9</id>
-    <updated>2026-12-27T00:00:00+09:00</updated>
-    <category term="サイトの更新履歴"/>
-    <summary>サイトの更新履歴｜パブコメジェネレータ：募集が終わった翌日に、意見の控えをお知らせ</summary>
   </entry>
 </feed>

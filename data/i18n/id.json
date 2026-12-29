@@ -3953,5 +3953,9 @@
   "bus_nat_law": "<strong>A new law:</strong> the revised local transport law took effect on October 16, 2026. It simplifies procedures so that school buses and shuttle vehicles can also serve local transport. Under the first certified plan, in Sagamihara, school buses carry residents early in the morning and at other times. Komaki has announced no such plan so far.",
   "bus_nat_link": "See how other cities and countries proceed (Nationwide)",
   "kvo_ex": "<strong>An example from another city:</strong> before merging two elementary schools, Yokohama explained it to the children in a video and asked how they felt on their tablets. 573 replied. <a href=\"nationwide.html#nw-kids\">See the results</a>",
-  "about_nb_more": "Seven cities across Japan and examples from abroad are on <a href=\"nationwide.html#nw-cities\">Nationwide</a>."
+  "about_nb_more": "Seven cities across Japan and examples from abroad are on <a href=\"nationwide.html#nw-cities\">Nationwide</a>.",
+  "bus_map_lyr_use": "Tempat untuk berlatih dan berkegiatan",
+  "bus_map_use_how": "Cara menggunakan",
+  "bus_map_info_asof": "Titik sekolah, fasilitas, taman, dan minimarket telah dicocokkan dengan OpenStreetMap pada {d}. Kami memeriksanya sebulan sekali.",
+  "clubs_pl_map": "Lihat tempatnya di peta"
 }

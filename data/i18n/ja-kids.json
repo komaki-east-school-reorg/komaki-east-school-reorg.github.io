@@ -3953,5 +3953,9 @@
   "bus_nat_law": "<strong>新しい きまり：</strong>2026年10月16日から、スクールバスを まちの 人の のりものにも しやすく なりました。相模原市が さいしょに はじめました。こまき市では、まだ その 話は 出て いません。",
   "bus_nat_link": "ほかの まちや 外国の ことを 見る（全国の うごき）",
   "kvo_ex": "<strong>ほかの まちの れい：</strong>横浜市は、2つの 小学校を いっしょに する 前に、子どもに どうがで せつめいして、気もちを ききました。573人が こたえました。<a href=\"nationwide.html#nw-kids\">けっかの 図を 見る</a>",
-  "about_nb_more": "ほかの 7つの まちと 外国の ことは <a href=\"nationwide.html#nw-cities\">全国の うごき</a>に あります。"
+  "about_nb_more": "ほかの 7つの まちと 外国の ことは <a href=\"nationwide.html#nw-cities\">全国の うごき</a>に あります。",
+  "bus_map_lyr_use": "クラブで つかえる ばしょ",
+  "bus_map_use_how": "つかいかた",
+  "bus_map_info_asof": "学校や 公園、コンビニの しるしは、{d}に たしかめました。月に 1回 たしかめて います。",
+  "clubs_pl_map": "ばしょを 地図で 見る"
 }

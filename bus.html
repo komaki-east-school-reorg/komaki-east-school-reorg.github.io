@@ -394,6 +394,7 @@
         <label><input type="checkbox" data-layer="food"><span class="bus-map-sym" style="--c:#7a4f2a" aria-hidden="true">喫</span><span class="bus-map-sym" style="--c:#b0413e" aria-hidden="true">食</span><span data-i18n="bus_map_lyr_food">喫茶店・飲食店</span></label>
         <label><input type="checkbox" data-layer="worship"><span class="bus-map-sym" style="--c:#8a5a8a" aria-hidden="true">神</span><span data-i18n="bus_map_lyr_worship">神社・寺</span></label>
         <label><input type="checkbox" data-layer="park"><span class="bus-map-sym bus-map-sym--dot" style="--c:#4a8a4a" aria-hidden="true"></span><span data-i18n="bus_map_lyr_park">公園・児童遊園</span></label>
+        <label><input type="checkbox" data-layer="use"><span class="bus-map-sym" style="--c:#a8376a" aria-hidden="true">動</span><span data-i18n="bus_map_lyr_use">活動・練習に使える場所</span></label> <a class="bus-map-how" href="clubs.html#places" data-i18n="bus_map_use_how">使い方</a>
       </div>
 
       <figure class="bus-map-figure">
@@ -418,6 +419,8 @@
             <li><span class="bus-map-key bus-map-key--school" aria-hidden="true"></span><span data-i18n="bus_map_legend_school">新設される2つの小学校</span></li>
           </ul>
           <p class="bus-map-osm" data-i18n="bus_map_osm">道路・地区名・施設の位置は OpenStreetMap（&copy; OpenStreetMap contributors, ODbL）、通学区域は国土数値情報「小学校区」（国土交通省）と国勢調査 小地域境界（e-Stat・総務省統計局）によります。</p>
+          <!-- 日付は build_map_points.py が data/map_points.json の asof から書く -->
+          <p class="bus-map-osm"><span data-i18n="bus_map_info_asof" data-fill="d=@2026-12-29">学校・施設・公園・コンビニの点は、2026年12月29日に OpenStreetMap と見くらべました。月に1回確かめています。</span></p>
         </figcaption>
       </figure>
       <!-- 喫茶店・飲食店の一覧（2026-12-19 ユーザー指示）。「喫茶店・飲食店」を選んだときだけ js/main.js（BUS SERVICE AREA MAP の setupFood）が出す。

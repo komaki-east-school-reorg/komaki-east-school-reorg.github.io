@@ -2951,6 +2951,8 @@ html.has-share-sticky body {
 .bus-map-sym-road { display: inline-block; flex: none; width: 1.2rem; height: .32rem; border-radius: 2px; background: #9aa7ad; }
 .bus-map-sym-road--local { height: .2rem; background: #dde1e4; box-shadow: 0 0 0 1px #c3c9cc; }
 .bus-map-osm { font-size: .75rem; color: var(--text-muted); margin-top: .5rem; }
+.bus-map-osm + .bus-map-osm { margin-top: .2rem; }
+.bus-map-how { font-size: .85em; font-weight: 700; align-self: center; margin-inline-start: -.5rem; }
 
 /* ===== 地域の取組（index.html）=====
    市の事業ではなく市民有志の発信であることが一目で分かるよう、

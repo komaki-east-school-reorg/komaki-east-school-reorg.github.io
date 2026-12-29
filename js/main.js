@@ -5551,7 +5551,8 @@ window.KomakiPeriodBar = function (start, end, past) {
     shop:     {r: 6.5, fill: '#b8722a',         icon: '\u5e97'},
     conveni:  {r: 5,   fill: '#8a7f2a',         icon: 'C'},
     worship:  {r: 5.5, fill: '#8a5a8a',         icon: '\u795e'},
-    park:     {r: 4.5, fill: '#4a8a4a',         icon: ''}
+    park:     {r: 4.5, fill: '#4a8a4a',         icon: ''},
+    use:      {r: 7,   fill: '#a8376a',         icon: '\u52d5'}   // 活動・練習に使える場所（2026-12-29。初めは消してある）
   };
 
   fetch('./data/bus_map.geojson')
@@ -5898,6 +5899,10 @@ window.KomakiPeriodBar = function (start, end, past) {
       var box = document.getElementById('bus-map-layers');
       if (box) {
         var inputs = box.querySelectorAll('input[data-layer]');
+        // 地域クラブの「場所を地図で見る」から（map.html?show=use#bus-area）
+        var show = null;
+        try { show = new URLSearchParams(location.search).get('show'); } catch (e) {}
+        if (show && show !== 'food') inputs.forEach(function (inp) { if (inp.dataset.layer === show) inp.checked = true; });
         function sync() {
           inputs.forEach(function (inp) {
             var g = layers[inp.dataset.layer];

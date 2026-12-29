@@ -219,6 +219,10 @@ data/pubcom_gen/cases/<ID>.json  案件ごとの箇所の中身（案に書い�
 .github/scripts/make_near_table.py  言葉の近さの表を作り直す（ふだんは回さない）
 .github/scripts/check_pubcom_gen.py  上の中身を決定的に検査（原文・数字・資料の範囲の実在、言語のそろい、誘う言い方）
 data/shops.json       東部の喫茶店・飲食店の表（手で直す）。対象エリアの地図とクイズの共通の元。住所・位置・営業を確かめた根拠と日付。
+data/map_points.json  対象エリアの地図に載せる点（学校・施設・公園・コンビニ・活動できる場所）の台帳。手で直す。
+.github/scripts/build_map_points.py  上の台帳を data/bus_map.geojson に書き込む（ベースは変えない）。--check あり。
+.github/scripts/map_candidates.py  月1回 OpenStreetMap と見くらべ、足す・消す候補を作る（map-info.yml）。
+data/live/_map_osm_seen.json  前回見くらべたときの OpenStreetMap の控え（自動生成）。
 data/shops_map.json   地図が読む形（build_shops.py が自動生成。手で直さない）。
 .github/scripts/build_shops.py  data/shops.json とクイズのデータから data/shops_map.json を作る。--check あり。
 data/quiz_meta.json  クイズの問題の難しさ（1〜5）と、かんたん→むずかしいに並べたつながり（手で直す）

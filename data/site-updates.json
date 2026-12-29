@@ -3,6 +3,13 @@
   "updates": [
     {
       "date": "2026-12-29",
+      "type": "feature",
+      "ja": "対象エリアの地図に「活動・練習に使える場所」の表示を追加",
+      "en": "Places to practice and meet can now be shown on the area map",
+      "link": "map.html#bus-area"
+    },
+    {
+      "date": "2026-12-29",
       "type": "content",
       "ja": "「全国の動き」に都道府県の地図と、7つの市・海外5つの進め方を追加",
       "en": "Prefecture map, 7 cities and 5 examples abroad on the nationwide page",

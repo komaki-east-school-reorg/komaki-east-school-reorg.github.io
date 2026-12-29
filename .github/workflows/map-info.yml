@@ -1,0 +1,84 @@
+name: Map Info
+
+# 対象エリアの地図に載せる点（店・施設・公園など）を、月1回 OpenStreetMap と見くらべる。2026-12-29 ユーザー指示。
+# ベース（枠・道路・対象エリア・学区の線）には触れない。変化は候補として Issue（🗺）で届け、
+# 運営者がチェックを入れて「掲載OK」の印を付けたものだけを反映する。AI は使わない。
+# Issue の文は信用しない：コマンドに直接入れず、ファイルにして map_candidates.py に読ませる。
+on:
+  schedule:
+    - cron: "17 0 5 * *"   # 毎月5日 9:17 JST
+  workflow_dispatch:
+  issues:
+    types: [labeled]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: map-info
+  cancel-in-progress: false
+
+env:
+  GH_TOKEN: ${{ github.token }}
+
+jobs:
+  compare:
+    if: github.event_name != 'issues'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - name: Compare with OpenStreetMap
+        run: python3 .github/scripts/map_candidates.py find --out=/tmp/body.md
+      - name: Update the date on the map pages
+        run: |
+          python3 .github/scripts/build_map_points.py
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/map_points.json data/live/_map_osm_seen.json data/bus_map.geojson map.html bus.html
+          git diff --staged --quiet || git commit -m "chore: compare map points with OpenStreetMap [skip ci]"
+          git pull --rebase
+          git push
+      - name: Open issue with candidates
+        run: |
+          [ -s /tmp/body.md ] || { echo "候補なし"; exit 0; }
+          gh label create map-info --color A8376A --description "地図に載せる点の候補" --force
+          gh label create "掲載OK" --color 0E8A16 --description "運営者が確かめて、載せてよい" 2>/dev/null || true
+          gh issue create --title "🗺 地図の点の候補（$(TZ=Asia/Tokyo date +%Y年%-m月)）" --label map-info --body-file /tmp/body.md
+
+  publish:
+    if: >-
+      github.event_name == 'issues' && github.event.label.name == '掲載OK' && contains(github.event.issue.labels.*.name, 'map-info')
+      && github.event.issue.user.login == 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      NUM: ${{ github.event.issue.number }}
+    steps:
+      - name: Make sure the label was added by a maintainer
+        env:
+          WHO: ${{ github.event.sender.login }}
+        run: |
+          p=$(gh api "repos/$GITHUB_REPOSITORY/collaborators/$WHO/permission" --jq .permission)
+          case "$p" in admin|write) ;; *) echo "::error::「掲載OK」を付けられるのは運営者だけです"; exit 1;; esac
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - name: Apply and publish
+        env:
+          BODY: ${{ github.event.issue.body }}
+        run: |
+          printf '%s' "$BODY" | tr -d '\r' > /tmp/body.txt
+          if ! python3 .github/scripts/map_candidates.py apply /tmp/body.txt > /tmp/log.txt || ! python3 .github/scripts/build_map_points.py >> /tmp/log.txt; then
+            { echo "地図には反映していません。"; cat /tmp/log.txt; } | gh issue comment "$NUM" -R "$GITHUB_REPOSITORY" --body-file -
+            exit 1
+          fi
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/map_points.json data/bus_map.geojson map.html bus.html
+          git diff --staged --quiet || git commit -m "chore: update map points from request #$NUM [skip ci]"
+          git pull --rebase
+          git push
+          { echo "地図に反映しました（数分で表示されます）。"; cat /tmp/log.txt; } | gh issue comment "$NUM" -R "$GITHUB_REPOSITORY" --body-file -
+          gh issue close "$NUM" -R "$GITHUB_REPOSITORY"
