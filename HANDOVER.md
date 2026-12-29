@@ -70,7 +70,7 @@ python3 .github/scripts/auto_gates.py            # 全体の検査（「許可�
 
 ## 5. 触ってはいけないもの
 
-- `bus.html` / `map.html` の**対象エリアの地図**（完成・凍結）。
+- `bus.html` / `map.html` の**対象エリアの地図のベース**（枠・縮尺・色・線。店や施設の点は新しくしてよい）。
 - **自動生成のファイル**（`data/news.json`・`data/school_news.json`・`data/official_pages/`・`data/pubcom.json`（パブリックコメント、2026-12-02）・`data/i18n/pages/`・`data/search/`・`events/`・`qa/`・`pubcom/`・`data/pubcom_summary/`（要約は AI が書き、機械検査と監査を通ったもの。誤りに気づいたら JSON を直して `build_pubcom_pages.py` と `check_pubcom_summary.py`）・`feed.xml`・`calendar.*.ics`・`qr/`・`llms.txt`・`llms-full.txt`・各ページの `SEO:BEGIN〜END` など）。手で直さず、生成スクリプトを回します。
 - **外部リンク**は許可されたものだけ（`CLAUDE.md` の表と `auto_gates.py`）。市の個別記事や PDF へ直接リンクしません。
 - 非公式の旨の表示（ページ上部の帯・`rev_stance` など）。

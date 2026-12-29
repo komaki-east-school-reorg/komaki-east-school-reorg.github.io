@@ -111,3 +111,4 @@ grep -rn "mext\.go\.jp" *.html js/*.js data/i18n/*.json \
 - `listed_groups.json` の URL は `auto_gates.py` の `LISTED_URLS` が、そのページにだけ許す。
 
 - **ワクティブこまきの団体紹介**（`https://komakici.jp/2023/07/20/rapo-rureport/`、2026-12-29）：NPO「ラポール」の紹介の出典。`bus.html#rapport` だけ（`KOMAKICI_PATHS`）。
+- **地図の出典**（`https://maps.gsi.go.jp/development/ichiran.html`、`https://www.gsi.go.jp/kibanjoho/mapinfo3D.html`、`https://www.mlit.go.jp/plateau/`、`https://www.city.kasugai.lg.jp/shisei/machi/toshikeikaku/1038352.html`、2026-12-29）：国土地理院の空中写真・3次元の地図、PLATEAU、春日井市の3D都市モデル。`map.html` だけ（`MAP_SOURCES`）。

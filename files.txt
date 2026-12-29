@@ -109,6 +109,7 @@ data/i18n/ja-kids.json      「こどもむけ」モード用の上書き辞書�
 
 ■ 画像・アイコン
 favicon.svg                 ブラウザタブに表示されるサイトアイコン（SVG形式）。
+img/map-history/*.webp      map.html「空から見た移り変わり」の空中写真6時期（国土地理院の空中写真を同じ範囲で切り出し、2026-12-29）。
 img/og-image.png            SNSシェア時に表示されるOGP用サムネイル画像。
 img/og-pubcom.png           パブコメジェネレータ専用の共有カード画像（1200×630、2026-12-15）。pubcom.html の og:image。
 img/og-quiz.png             東部たんけんクイズ専用の共有カード画像（1200×630、2026-12-15）。quiz.html の og:image。

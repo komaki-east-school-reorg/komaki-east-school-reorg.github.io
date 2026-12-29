@@ -335,6 +335,9 @@ YOUTUBE_LEGACY = "/watch?v=h_WC-X5YbuE"   # 地域のレガシー「新篠岡音
 # about.html の「ほかの地区や、となりのまちでは？」の出典行だけに使う（URL は js/main.js の KASUGAI WATCH）。
 # 配下の個別ページ・PDF は不可。増やすときは CLAUDE.md・CONTRIBUTING.txt 規則1・README.md も直す。
 KASUGAI_PATHS = {"/kosodate/kyouiku/school/1009208/index.html"}
+# 地図のページの出典（2026-12-29 ユーザー承認の計画）。map.html だけ
+MAP_SOURCES = {("maps.gsi.go.jp", "/development/ichiran.html"), ("www.gsi.go.jp", "/kibanjoho/mapinfo3D.html"),
+               ("www.mlit.go.jp", "/plateau/"), ("www.city.kasugai.lg.jp", "/shisei/machi/toshikeikaku/1038352.html")}
 KASUGAI_PAGES = ("about.html", "js/main.js")
 # 自動取得の一覧の見出しから元の公式ページへ張る直リンク（2026-11-27 ユーザー指示）。
 # 自動生成の JSON の "url" だけで、ファイルごとに決まった配下の .html に限る（PDF は不可）。範囲は official_links.py の1か所。
@@ -349,6 +352,7 @@ except (OSError, ValueError, KeyError):
 # どのページで使ってよいか・どのパスまでよいかは、下の各 PERMITTED_* と 6 が見る。
 # 新しいドメインを足すときは、CLAUDE.md・CONTRIBUTING.txt 規則1・README.md と一緒にここにも足す。
 PERMITTED_HOSTS = {
+    "maps.gsi.go.jp", "www.gsi.go.jp", "www.mlit.go.jp",   # 国土地理院・PLATEAU（パスは MAP_SOURCES、map.html だけ）
     "komaki-east-school-reorg.github.io",          # このサイト自身（canonical・hreflang など）
     "www.city.komaki.aichi.jp",                    # 市（パスは CITY_PATHS）
     "www.mext.go.jp",                              # 文部科学省（nationwide.html）
@@ -870,6 +874,9 @@ def main():
                 # 新篠岡音頭のレコード音源の1本だけ（2026-11-22 ユーザー指示。history.html と、2026-11-24 から歌詞を引用した shinooka.html だけ）
                 if m.group(2) != YOUTUBE_LEGACY or p not in ("history.html", "shinooka.html"):
                     host_violations.append(f"{p}: 許可外の YouTube のURL {m.group(2)[:60]}")
+            elif (host, re.split(r"[?#]", m.group(2), 1)[0]) in MAP_SOURCES:
+                if not (p == "map.html" or p.startswith("data/")):
+                    host_violations.append(f"{p}: 地図の出典 {host} は map.html だけ")
             elif host == "komakici.jp" and re.split(r"[?#]", m.group(2), 1)[0] in KOMAKICI_PATHS:
                 if not (p == KOMAKICI_PATHS[re.split(r"[?#]", m.group(2), 1)[0]] or p.startswith("data/")):
                     host_violations.append(f"{p}: ワクティブこまきの団体紹介は bus.html だけ")

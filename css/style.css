@@ -4861,3 +4861,25 @@ html[dir="rtl"] .nz-ladder li:not(:last-child)::after { content: "←"; right: a
 .pcm-bar { margin-block: .8rem; }
 @media print { .pcm { display: none; } }
 @media (forced-colors: active) { .pcm-tab[aria-pressed="true"] { border-color: Highlight; } }
+
+/* ===== 空から見た移り変わり（map.html#then-now、2026-12-29）=====
+   ラジオボタンで写真を切り替える。印の位置は写真に対する割合なので left / top のまま（右から左の言語でも写真は反転しない）。 */
+.mh { border: 0; padding: 0; margin: 1.2rem 0 0; min-width: 0; }
+.mh legend { font-weight: 700; margin-bottom: .4rem; }
+.mh input { position: absolute; opacity: 0; pointer-events: none; }
+.mh label { display: inline-block; unicode-bidi: plaintext; margin-inline-end: .35rem; margin-block-end: .5rem; padding: .45rem .8rem; border: 1px solid var(--primary); border-radius: 999px; background: #fff; color: var(--primary); font-size: .9rem; cursor: pointer; }
+.mh input:checked + label { background: var(--primary); color: #fff; font-weight: 700; }
+.mh input:focus-visible + label { outline: 3px solid var(--accent); outline-offset: 2px; }
+.mh-f { display: none; margin: .3rem 0 0; }
+#mh-1:checked ~ .mh-f1,#mh-2:checked ~ .mh-f2,#mh-3:checked ~ .mh-f3,#mh-4:checked ~ .mh-f4,#mh-5:checked ~ .mh-f5,#mh-6:checked ~ .mh-f6 { display: block; }
+.mh-img { position: relative; direction: ltr; }
+.mh-img img { display: block; width: 100%; height: auto; border-radius: var(--radius); }
+.mh-pin { position: absolute; width: 14px; height: 14px; margin: -7px 0 0 -7px; border: 3px solid #fff; border-radius: 50%; background: #c0392b; box-shadow: 0 0 0 1px #0008; }
+.mh-pin--w { background: #1f5fa8; }
+.mh-pin b { position: absolute; top: 14px; inset-inline-end: -24px; white-space: nowrap; padding: .05rem .4rem; border-radius: 4px; background: #fffffff0; color: #1b3826; font-size: .72rem; line-height: 1.5; }
+.mh-pin--w b { inset-inline: 50% auto; transform: translateX(-60%); }
+.mh-tl li { flex-wrap: nowrap; }
+.mh-tl b { flex: none; min-width: 5.2em; }
+.mh-f figcaption { margin-top: .6rem; line-height: 1.8; }
+@media print { .mh-f { display: block; break-inside: avoid; } .mh label { display: none; } }
+@media (forced-colors: active) { .mh input:checked + label { outline: 3px solid Highlight; } }
