@@ -122,6 +122,19 @@ PERMITTED_LINKS = ("303/index.html", "sasaeai/3/3_2/index.html",
                    "jp/shigikai/kaigiroku/11619.html",
                    "jp/shigikai/bouchou/index.html",
                    "gikai/giji/2/6/4530.html",
+                   # 練習・活動の場所と知らせ方の手引き（2026-12-29 ユーザー承認の計画）。clubs.html だけ
+                   "soshiki/kenkouikigai/bunkasports/sisetuunnei/39306.html",
+                   "soshiki/kenkouikigai/bunkasports/sisetuunnei/41792.html",
+                   "soshiki/tobu/kouminnkan/2/1/9575.html",
+                   "soshiki/kenkouikigai/bunkasports/sisetuunnei/2_1/3/19963.html",
+                   "soshiki/toshiseisakubu/kouen/1/8/1/32711.html",
+                   "soshiki/kenkouikigai/bunkasports/sisetuunnei/2_1/3/3495.html",
+                   "soshiki/toshiseisakubu/kouen/1/8/1/34249.html",
+                   "soshiki/toshiseisakubu/kouen/1/2/1/8699.html",
+                   "soshiki/fumei/2/4901.html",
+                   "soshiki/kenkouikigai/sasaeai/3/3/2/9201.html",
+                   "soshiki/tobu/kouminnkan/2/1/10295.html",
+                   "soshiki/kenkouikigai/sasaeai/3/3/terrace/29297.html",
                    "kyoiku/bunkazai/52305.html",
                    "kaigikoukai/4/53024.html",
                    # 10〜14本目＝地域のレガシーのカードの出典（2026-11-22 ユーザー指示。history.html だけ — 2026-12-29 に community.html から節ごと移した）
@@ -171,6 +184,18 @@ CITY_PAGE_ONLY = {"purattofo-mu/38222.html": ("community.html",),
                   "jp/shigikai/kaigiroku/11619.html": ("council.html",),
                   "jp/shigikai/bouchou/index.html": ("council.html",),
                   "gikai/giji/2/6/4530.html": ("council.html",),
+                  "soshiki/kenkouikigai/bunkasports/sisetuunnei/39306.html": ("clubs.html",),
+                  "soshiki/kenkouikigai/bunkasports/sisetuunnei/41792.html": ("clubs.html",),
+                  "soshiki/tobu/kouminnkan/2/1/9575.html": ("clubs.html",),
+                  "soshiki/kenkouikigai/bunkasports/sisetuunnei/2_1/3/19963.html": ("clubs.html",),
+                  "soshiki/toshiseisakubu/kouen/1/8/1/32711.html": ("clubs.html",),
+                  "soshiki/kenkouikigai/bunkasports/sisetuunnei/2_1/3/3495.html": ("clubs.html",),
+                  "soshiki/toshiseisakubu/kouen/1/8/1/34249.html": ("clubs.html",),
+                  "soshiki/toshiseisakubu/kouen/1/2/1/8699.html": ("clubs.html",),
+                  "soshiki/fumei/2/4901.html": ("clubs.html",),
+                  "soshiki/kenkouikigai/sasaeai/3/3/2/9201.html": ("clubs.html",),
+                  "soshiki/tobu/kouminnkan/2/1/10295.html": ("clubs.html",),
+                  "soshiki/kenkouikigai/sasaeai/3/3/terrace/29297.html": ("clubs.html",),
                   # 8つ目＝こまき歴史発見館（文化財課、ラピオ4階。2026-10-31 ユーザー指示）。
                   # 地域のレガシー（history.html）と既存校のレガシー（analysis.html）の本文でだけ使う
                   "kyoiku/bunkazai/52305.html": ("history.html", "analysis.html"),
@@ -228,6 +253,18 @@ CITY_PATHS = {
     "/shigikai/kaigiroku/11619.html",
     "/shigikai/bouchou/index.html",
     "/admin/soshiki/gikai/giji/2/6/4530.html",
+    "/admin/soshiki/kenkouikigai/bunkasports/sisetuunnei/39306.html",
+    "/admin/soshiki/kenkouikigai/bunkasports/sisetuunnei/41792.html",
+    "/admin/soshiki/tobu/kouminnkan/2/1/9575.html",
+    "/admin/soshiki/kenkouikigai/bunkasports/sisetuunnei/2_1/3/19963.html",
+    "/admin/soshiki/toshiseisakubu/kouen/1/8/1/32711.html",
+    "/admin/soshiki/kenkouikigai/bunkasports/sisetuunnei/2_1/3/3495.html",
+    "/admin/soshiki/toshiseisakubu/kouen/1/8/1/34249.html",
+    "/admin/soshiki/toshiseisakubu/kouen/1/2/1/8699.html",
+    "/admin/soshiki/fumei/2/4901.html",
+    "/admin/soshiki/kenkouikigai/sasaeai/3/3/2/9201.html",
+    "/admin/soshiki/tobu/kouminnkan/2/1/10295.html",
+    "/admin/soshiki/kenkouikigai/sasaeai/3/3/terrace/29297.html",
     "/admin/soshiki/kyoiku/bunkazai/52305.html",
     "/admin/shisei/jyohokokai/kaigikoukai/4/53024.html",
     "/admin/soshiki/kyoiku/bunkazai/1_1/2/bunkazai/shiteibunkazai/1/9109.html",
@@ -451,8 +488,19 @@ PERMITTED_GITHUB = (
     "github.com/komaki-east-school-reorg/komaki-east-school-reorg.github.io/issues/new?template=feedback.yml",
     # 翻訳の修正提案（site.html#translation、2026-11-08 ユーザー指示）
     "github.com/komaki-east-school-reorg/komaki-east-school-reorg.github.io/issues/new?template=translation.yml",
+    # 掲載の要望（2026-12-29 ユーザー指示）。clubs.html#request と community.html#request
+    "github.com/komaki-east-school-reorg/komaki-east-school-reorg.github.io/issues/new?template=club.yml",
 )
-GITHUB_PAGES = ("site.html",)
+GITHUB_PAGES = ("site.html", "clubs.html", "community.html")
+# 掲載の要望を受け、運営者が「掲載OK」の印を付けて載せたクラブ・団体の案内（data/listed_groups.json、2026-12-29）。
+# その URL だけ、その種類のページの一覧（build_groups.py が書く所）にだけ張ってよい
+try:
+    with open("data/listed_groups.json", encoding="utf-8") as _f:
+        LISTED_URLS = {}
+        for _x in json.load(_f).get("items", []):
+            LISTED_URLS.setdefault({"club": "clubs.html", "group": "community.html"}[_x["kind"]], set()).add(_x["url"])
+except (OSError, ValueError, KeyError):
+    LISTED_URLS = {}
 MIN_QUOTE_LEN = 10
 
 fails = []
@@ -690,6 +738,7 @@ def main():
         fail(f"build_static_seo.py が実行できない: {e}")
 
     # --- 6. 外部リンク規則（サイト全体を検査） ---
+    import html as _html0
     link_violations = []
     # 翻訳辞書も見る：非日本語ではリンクの実体が data/i18n/*.json 側の文面なので、
     # HTML だけを検査してもすり抜ける。
@@ -697,6 +746,7 @@ def main():
         is_dict = p.startswith("data/i18n/")
         with open(p, encoding="utf-8") as f:
             for i, line in enumerate(f, 1):
+                line = re.sub(r'href="([^"]+)"', lambda m: "" if _html0.unescape(m.group(1)) in LISTED_URLS.get(p, ()) else m.group(0), line)
                 for u in ARCHIVE_URLS:                  # 写しの URL の中には市の URL が入っている（場所は 6b が見る）
                     line = line.replace(u, "")
                 if p in ARCHIVE_PAGES:                  # これまでの意見募集の一覧の、市の案件のページ
@@ -779,6 +829,8 @@ def main():
             except Exception:
                 pass
         text = _html.unescape(raw)
+        for _u in LISTED_URLS.get(p, ()):
+            text = text.replace(f'href="{_u}"', "")
         text = text + "\n" + _up.unquote(text)
         if bad_scheme.search(text):
             host_violations.append(f"{p}: javascript: / data: / vbscript: の URL がある")

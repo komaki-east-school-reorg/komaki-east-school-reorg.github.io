@@ -82,6 +82,21 @@
       "notice_days": 14,
       "title": "対象エリアの地図：池之内交差点のセブン-イレブンを足す",
       "how": "2027年2〜3月ごろ開店の見込み（小牧つーしん 2026年12月16日）。開店を確かめてから data/bus_map.geojson の conveni の点を1つ足す（池之内交差点の角。変えるのはコンビニの点だけで、ほかは凍結）。docs/claude/bus-map.md の「コンビニ」に日付を書き、この項目を消す。"
+    },
+    {
+      "id": "club-fees-2027",
+      "due": "2027-10-01",
+      "notice_days": 30,
+      "title": "地域クラブ：市の施設の使用料の改定（令和9年10月1日）を場所の手引きに反映する",
+      "how": "clubs.html#places の clubs_pl_c1（学習室の料金など）を、東部市民センターの利用案内の新しい額に直し、clubs_pl_fee を「変わりました」に書き直す（14言語）。"
+    },
+    {
+      "id": "bukatsu-yearly",
+      "due": "03-01",
+      "repeat": "yearly",
+      "notice_days": 7,
+      "title": "地域クラブ：部活動の移行の最新の資料を確かめる",
+      "how": "市の部活動検討委員会（毎年1〜2月ごろ）の資料・会議録と、スポーツ庁の取組状況の調査を見て、clubs.html の clubs_kmk_*・clubs_nat_*・図 g-tenkai・g-bukatsu を直す。令和9年9月の開始が決まったら clubs_s1_p2 も。"
     }
   ]
 }

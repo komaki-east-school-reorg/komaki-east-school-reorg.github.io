@@ -1,0 +1,73 @@
+name: Listing Requests
+
+# 掲載の要望（Issue フォーム club.yml）。届いたら内容を確かめて返事をし、運営者が「掲載OK」の印を付けたら載せる。
+# 2026-12-29 ユーザー指示。印は、リポジトリに書き込める人だけが付けられる（念のため、付けた人の権限も確かめる）。
+# Issue の文は信用しない：コマンドに直接入れず、ファイルにして club_request.py に読ませる。AI は使わない。
+on:
+  issues:
+    types: [opened, edited, labeled]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: club-request
+  cancel-in-progress: false
+
+env:
+  GH_TOKEN: ${{ github.token }}
+  NUM: ${{ github.event.issue.number }}
+
+jobs:
+  check:
+    if: github.event.action != 'labeled' && contains(github.event.issue.labels.*.name, 'club-request')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Check and reply
+        env:
+          BODY: ${{ github.event.issue.body }}
+          ACTION: ${{ github.event.action }}
+        run: |
+          printf '%s' "$BODY" > /tmp/body.txt
+          python3 .github/scripts/club_request.py check /tmp/body.txt --out=/tmp/reply.md || true
+          if [ "$ACTION" = opened ]; then
+            gh issue comment "$NUM" -R "$GITHUB_REPOSITORY" --body-file /tmp/reply.md
+          else   # 直したときは、前の返事を書きかえる
+            gh issue comment "$NUM" -R "$GITHUB_REPOSITORY" --edit-last --create-if-none --body-file /tmp/reply.md
+          fi
+
+  publish:
+    if: github.event.action == 'labeled' && github.event.label.name == '掲載OK' && contains(github.event.issue.labels.*.name, 'club-request')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Make sure the label was added by a maintainer
+        env:
+          WHO: ${{ github.event.sender.login }}
+        run: |
+          p=$(gh api "repos/$GITHUB_REPOSITORY/collaborators/$WHO/permission" --jq .permission)
+          case "$p" in admin|write) ;; *) echo "::error::「掲載OK」を付けられるのは運営者だけです"; exit 1;; esac
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - name: Apply and publish
+        env:
+          BODY: ${{ github.event.issue.body }}
+        run: |
+          printf '%s' "$BODY" > /tmp/body.txt
+          if ! python3 .github/scripts/club_request.py apply /tmp/body.txt --issue="$NUM" > /tmp/log.txt; then
+            { echo "自動では載せられませんでした。"; cat /tmp/log.txt; } | gh issue comment "$NUM" -R "$GITHUB_REPOSITORY" --body-file -
+            exit 1
+          fi
+          python3 .github/scripts/build_groups.py
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/listed_groups.json clubs.html community.html
+          git diff --staged --quiet || git commit -m "chore: update listed groups from request #$NUM [skip ci]"
+          git pull --rebase
+          git push
+          echo "サイトに反映しました（数分で表示されます）。 / Your request has been applied to the site." | gh issue comment "$NUM" -R "$GITHUB_REPOSITORY" --body-file -
+          gh issue close "$NUM" -R "$GITHUB_REPOSITORY"

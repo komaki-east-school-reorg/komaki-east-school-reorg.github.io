@@ -199,6 +199,50 @@
   "g-1877": {
    "mode": "record",
    "why": "昔の記録"
+  },
+  "g-kaikaku": {
+   "mode": "live",
+   "by": "今日の線は js/main.js の CHART TEXT"
+  },
+  "g-tenkai": {
+   "mode": "record",
+   "why": "スポーツ庁の会議資料（令和8年3月26日）。次の調査の数は新しい資料で足す（運用カレンダー bukatsu-yearly）"
+  },
+  "g-bukatsu": {
+   "mode": "record",
+   "why": "市の部活動検討委員会の資料（令和6年6月の人数）。新しい年の資料が出たら直す（運用カレンダー bukatsu-yearly）"
+  }
+ },
+ "texts": {
+  "clubs.html#places・#spread": {
+   "src": [
+    "live/yoyaku.txt",
+    "live/riyou-touroku.txt",
+    "live/toubu-center.txt",
+    "live/gakkou-taiiku.txt",
+    "live/kouen-yakyu.txt",
+    "live/sports-hiroba.txt",
+    "live/kouen-kinshi.txt",
+    "live/kouen-shinsei.txt",
+    "live/kinrou.txt",
+    "live/shimin-dantai.txt",
+    "live/lobby.txt",
+    "live/wactive.txt"
+   ],
+   "seen": {
+    "live/yoyaku.txt": "7c31bdb1a21c",
+    "live/riyou-touroku.txt": "a4af20775252",
+    "live/toubu-center.txt": "3538a5c37b05",
+    "live/gakkou-taiiku.txt": "9011e294ab0b",
+    "live/kouen-yakyu.txt": "6eeba044b7f1",
+    "live/sports-hiroba.txt": "70025e99252b",
+    "live/kouen-kinshi.txt": "371a95884d53",
+    "live/kouen-shinsei.txt": "85502ecd232e",
+    "live/kinrou.txt": "be9157e4e515",
+    "live/shimin-dantai.txt": "d02296e768f9",
+    "live/lobby.txt": "1c5d65b9e99b",
+    "live/wactive.txt": "ccef0b8a7a3d"
+   }
   }
  }
 }

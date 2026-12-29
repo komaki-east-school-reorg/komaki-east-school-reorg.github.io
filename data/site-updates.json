@@ -3,6 +3,20 @@
   "updates": [
     {
       "date": "2026-12-29",
+      "type": "content",
+      "link": "clubs.html#places",
+      "ja": "地域クラブに、練習場所と仲間の集め方の手引き、移行の最新状況を追加",
+      "en": "Guide to practice places and finding members, plus the latest on club reform"
+    },
+    {
+      "date": "2026-12-29",
+      "type": "feature",
+      "link": "clubs.html#request",
+      "ja": "クラブや団体の掲載をメールかGitHubで要望できる窓口を追加",
+      "en": "Form to request a listing for a club or group by email or GitHub"
+    },
+    {
+      "date": "2026-12-29",
       "type": "feature",
       "ja": "グラフを公式資料に合わせて毎日自動更新、議案の賛否のグラフを追加",
       "en": "Charts now updated daily from official data; new chart of council votes",

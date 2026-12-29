@@ -1165,6 +1165,23 @@ nav a:hover, nav a.active { background: rgba(255,255,255,.22); color: #fff; text
 .club-links { margin-inline-start: auto; display: flex; flex-wrap: wrap; gap: .1rem .7rem; }
 .club-links a { font-size: .82rem; }
 .club-note { font-size: .85rem; color: var(--text-muted); margin: 0 0 .4rem; }
+/* 掲載を要望する（LISTING REQUEST in js/main.js、2026-12-29。clubs.html と community.html） */
+.req { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: .9rem 1.1rem; margin: 1.2rem 0; padding: 1.1rem; background: var(--white); border: 1.5px solid var(--border); border-radius: var(--radius); }
+.req[hidden], .req [hidden], .req-btn[hidden] { display: none; }
+.req-f { display: flex; flex-direction: column; gap: .25rem; font-weight: 700; font-size: .88rem; min-width: 0; }
+.req-f em { font-style: normal; font-size: .72rem; color: var(--against-color); border: 1px solid currentColor; border-radius: 4px; padding: 0 .3rem; }
+.req-f input, .req-f select, .req-f textarea { font: inherit; font-weight: 400; font-size: 1rem; padding: .5rem .6rem; border: 1px solid var(--text-muted); border-radius: var(--radius-sm); background: #fff; color: var(--text); width: 100%; min-width: 0; }
+.req-wide { grid-column: 1 / -1; min-width: 0; }
+.req-out-h { font-weight: 700; font-size: .88rem; margin: 0 0 .25rem; }
+.req-out, .req-tpl { background: var(--bg); border: 1px dashed var(--text-muted); border-radius: var(--radius-sm); padding: .8rem .9rem; font-family: inherit; font-size: .88rem; line-height: 1.7; margin: 0; }
+.req-out { white-space: pre-wrap; overflow-wrap: anywhere; }
+.req-tpl p { margin: 0 0 .7rem; }
+.req-msg { color: var(--against-color); font-weight: 700; font-size: .9rem; min-height: 1.4em; margin: .4rem 0; }
+.req-btns { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; margin: 0; }
+.req-btns a { text-decoration: none; }
+.req-btn { padding: .5rem 1.1rem; border: 1.5px solid var(--primary); border-radius: 999px; background: #fff; color: var(--primary-dark); font: inherit; font-weight: 700; font-size: .92rem; cursor: pointer; }
+.req-btn:hover, .req-btn:focus-visible { background: var(--primary); color: #fff; }
+@media print { .req, .req-btn { display: none; } }
 /* 種目でしぼる（CLUB FILTER in js/main.js、2026-11-13）。ボタンは JS が .club-sport から作る。
    隠すのは .is-filtered（display:none）。hidden は使わない（読み上げの SKIP と混ぜない）。 */
 .club-filter { margin: 0 0 1.4rem; padding: .8rem 1rem .9rem; background: var(--white); border: 1.5px solid var(--border); border-radius: var(--radius); }

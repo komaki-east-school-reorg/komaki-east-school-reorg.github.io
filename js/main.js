@@ -195,6 +195,7 @@ window.KomakiCount = (function () {
     ['.upcoming-link', 'upcoming/go'],   // 2026-11-27 今後のスケジュールの各予定 → スケジュールのその予定
     ['.footer-feed a, .feed-box-link, .feed-section-link', 'feed/open'],
     ['.fb-open', 'feedback/open'],
+    ['[data-fb="mail"]', 'feedback/mail'],
     ['.tr-open', 'translation/open'],      // 2026-11-08 翻訳の修正提案（site.html#translation）
     ['.footer-tr a', 'translation/footer'],
     // 2026-10-31 追加：10/24 以降に足した機能と、ページ内の案内・外部リンクの使われ方
@@ -9005,4 +9006,87 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
     if (was) all.forEach(function (d, i) { d.open = was[i]; });
     was = null;
   });
+})();
+
+/* ===== LISTING REQUEST（clubs.html・community.html の #request「掲載を要望する」。2026-12-29 ユーザー指示） =====
+   ・入力から文を組み立てるだけ。送るのは読者自身で、メール（宛先は運営者が公開した1つ）か GitHub の Issue フォーム。
+     送るまで入力は端末の外に出ない（保存もしない）。
+   ・文の見出し（「名前 / Name」など）はどの言語でも同じ。.github/scripts/club_request.py が読み取る形なので、変えるときは両方。
+   ・メールの本文が長いと開けない Windows のソフトがあるため、文はいつもコピーもする。
+   ・[data-copy="id"] のコピーボタンは #spread のひな形でも使う。集計は request/mail・request/github（内容は送らない）。 */
+(function () {
+  function copy(text, done) {
+    function old() {
+      var a = document.createElement('textarea');
+      a.value = text; a.style.position = 'fixed'; a.style.opacity = '0';
+      document.body.appendChild(a); a.select();
+      try { if (document.execCommand('copy') && done) done(); } catch (e) {}
+      a.remove();
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done || function () {}, old);
+    else old();
+  }
+  document.querySelectorAll('[data-copy]').forEach(function (b) {
+    b.hidden = false;
+    b.addEventListener('click', function () {
+      var src = document.getElementById(b.getAttribute('data-copy'));
+      var label = b.querySelector('[data-i18n]');
+      var c = src.cloneNode(true);
+      c.querySelectorAll('.orig-ja').forEach(function (n) { n.remove(); });
+      c.querySelectorAll('br').forEach(function (n) { n.replaceWith('\n'); });
+      copy(c.textContent.trim(), function () {
+        if (label.getAttribute('data-was')) return;
+        var ok = document.querySelector('[data-msg="copied"]');
+        label.setAttribute('data-was', label.textContent);
+        label.textContent = '✓ ' + (ok ? ok.textContent : '');
+        setTimeout(function () { label.textContent = label.getAttribute('data-was'); label.removeAttribute('data-was'); }, 1800);
+      });
+    });
+  });
+
+  var form = document.getElementById('req-form');
+  if (!form) return;
+  form.hidden = false;
+  var out = document.getElementById('req-out'), msg = form.querySelector('.req-msg');
+  var mail = form.querySelector('[data-req="mail"]'), gh = form.querySelector('[data-req="gh"]');
+  var MAIL = mail.getAttribute('href'), GH = gh.getAttribute('href');
+  function say(k) { msg.textContent = k ? form.querySelector('[data-msg="' + k + '"]').textContent : ''; }
+  function val(n) { return (form.elements[n].value || '').replace(/[\r\n]+/g, ' ').trim(); }
+  function build() {
+    var kind = val('kind');
+    form.elements.club.hidden = kind !== 'club';
+    form.elements.group.hidden = kind === 'club';
+    var L = [
+      ['要望 / Request', {'new': '新しく載せる', change: '内容を変える', stop: '載せるのをやめる'}[val('do')] + ' [' + val('do') + ']'],
+      ['種類 / Type', {club: 'クラブ・習い事', group: 'まちづくりの団体'}[kind] + ' [' + kind + ']'],
+      ['名前 / Name', val('name')], ['活動 / Activity', form.elements[kind].selectedOptions[0].textContent.trim() + ' [' + val(kind) + ']'], ['対象 / For', val('who')],
+      ['場所 / Place', val('place')], ['曜日・時間 / When', val('day')], ['費用 / Fees', val('fee')], ['案内のURL / URL', val('url')],
+      ['送る人 / Sender', {rep: '代表者・関係者', other: 'それ以外'}[val('role')]], ['伝えたいこと / Note', val('note')]
+    ];
+    return L.filter(function (x) { return x[1]; }).map(function (x) { return x[0] + ': ' + x[1]; }).join('\n');
+  }
+  function update() {
+    var t = build(), title = '【掲載の要望】' + val('name');
+    out.textContent = t;
+    var full = MAIL + '?subject=' + encodeURIComponent(title) + '&body=' + encodeURIComponent(t.replace(/\n/g, '\r\n'));
+    var win = /Windows/.test(navigator.userAgent) && full.length > 1900;
+    mail.href = win ? MAIL + '?subject=' + encodeURIComponent(title) : full;
+    gh.href = GH + '&title=' + encodeURIComponent(title) + '&request=' + encodeURIComponent(t);
+  }
+  function check(e) {
+    var bad = !val('name') || !val('url') ? 'need' : !/^https?:\/\/[^\s.]+\.\S+$/i.test(val('url')) ? 'bad' : '';
+    say(bad);
+    if (bad) { e.preventDefault(); form.elements[val('name') ? 'url' : 'name'].focus(); return false; }
+    return true;
+  }
+  form.addEventListener('input', function () { say(''); update(); });
+  form.addEventListener('change', update);
+  form.addEventListener('submit', function (e) { e.preventDefault(); });
+  mail.addEventListener('click', function (e) {
+    if (!check(e)) return;
+    copy(out.textContent);
+    if (window.KomakiCount) window.KomakiCount('request/mail');
+  });
+  gh.addEventListener('click', function (e) { if (check(e) && window.KomakiCount) window.KomakiCount('request/github'); });
+  update();
 })();

@@ -8,6 +8,8 @@
   edition … 資料に新しい版が出たら、年や項目も変わる図。資料（src の f）が変わったら Issue で知らせ、人が直す
   record  … 終わった調査・昔の記録・計算の例。もう変わらない（why に理由）
 
+texts … 図ではなく文の節。src の資料が変わったら知らせ、人が直す（自動では直さない）
+
 あやしいときは直さない（資料に数字が見つからない・前の値の半分より小さい／2倍より大きい）。その図は NOTE に出して知らせる。
 
 使い方: python3 .github/scripts/build_charts.py [--check] [--notes=ファイル]
@@ -121,16 +123,21 @@ def main():
     for i, ps in seen.items():
         if not all(p in skip for p in ps) and i not in book["figures"]:
             bad.append(f"{'・'.join(sorted(ps))} の図 #{i} が {BOOK} に登録されていない")
+    def moved(c, what):   # もとの資料が前と変わったか（更新日の行は見ない）
+        for f in c["src"]:
+            h = hashlib.sha256(re.sub(r"更新日.{0,12}日", "", norm(f)).encode()).hexdigest()[:12]
+            if c.setdefault("seen", {}).get(f, h) != h:
+                notes.append(f"{what}：もとの資料 {f} が変わった。書いてあることが今も正しいか確かめる")
+            c["seen"][f] = h
+
+    for i, c in book.get("texts", {}).items():
+        moved(c, i)
     for i, c in book["figures"].items():
         if i not in seen:
             bad.append(f"{BOOK} の #{i} がどのページにも無い")
             continue
         if c["mode"] == "edition":
-            for f in c["src"]:
-                h = hashlib.sha256(re.sub(r"更新日.{0,12}日", "", norm(f)).encode()).hexdigest()[:12]
-                if c.setdefault("seen", {}).get(f, h) != h:
-                    notes.append(f"#{i}（{'・'.join(sorted(seen[i]))}）：もとの資料 {f} が変わった。新しい版の数字が出ていないか確かめる")
-                c["seen"][f] = h
+            moved(c, f"#{i}（{'・'.join(sorted(seen[i]))}）")
         if c["mode"] != "watch":
             continue
         new = []

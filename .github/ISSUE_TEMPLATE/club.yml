@@ -1,0 +1,20 @@
+name: 掲載を要望する / Request a listing
+description: 地域クラブ・まちづくりの団体の掲載・変更・取りやめ / List, change or remove a club or community group
+title: "【掲載の要望】"
+labels: ["club-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        サイトの「掲載を要望する」の欄でつくった文が、下に入っています。そのまま送ってください。
+        **送った内容はインターネット上に公開されます。** 個人の住所・電話番号、子どもの名前は書かないでください。公開したくないときは saihennavi@gmail.com へメールで送れます。
+        載せるかどうかは、運営者が確かめて決めます。載せるのは紹介で、推薦ではありません。
+
+        The message you created on our site is filled in below. **This will be public on the internet.** Please do not include home addresses, personal phone numbers or children's names. To keep it private, email saihennavi@gmail.com instead.
+  - type: textarea
+    id: request
+    attributes:
+      label: 要望の内容 / Your request
+      description: サイトの欄（地域クラブのページの「掲載を要望する」）でつくった文 / The text created on our site
+    validations:
+      required: true

@@ -257,3 +257,8 @@ data/followups.json         議会で取り上げられた話題の「その後�
 data/charts.json            全ページのグラフの台帳（自動更新のしかた）
 .github/scripts/build_charts.py  グラフを公式の数字に合わせて直す
 .github/workflows/live-update.yml  上の2つを毎日 8:45 に動かす
+data/listed_groups.json     掲載の要望を受けて載せたクラブ・団体（club-request.yml が書く）
+.github/scripts/club_request.py  掲載の要望を読み、確かめ、認められたものを上のファイルに入れる
+.github/scripts/build_groups.py  上のファイルを clubs.html・community.html の一覧に書く
+.github/workflows/club-request.yml  掲載の要望への返事と、「掲載OK」の印での掲載
+.github/ISSUE_TEMPLATE/club.yml  掲載の要望のフォーム

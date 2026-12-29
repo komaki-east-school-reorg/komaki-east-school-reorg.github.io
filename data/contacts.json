@@ -901,7 +901,8 @@
       },
       "shown_in": [
         "community.html",
-        "schedule.html"
+        "schedule.html",
+        "clubs.html"
       ]
     },
     {
@@ -967,7 +968,8 @@
       },
       "shown_in": [
         "community.html",
-        "history.html"
+        "history.html",
+        "clubs.html"
       ]
     },
     {
@@ -1028,6 +1030,51 @@
       },
       "shown_in": [
         "history.html"
+      ]
+    },
+    {
+      "id": "kinrou",
+      "level": "city",
+      "name": "小牧勤労センター",
+      "tel": "0568-79-7711",
+      "source": "https://www.city.komaki.aichi.jp/admin/soshiki/fumei/2/4901.html",
+      "probe": {
+        "kind": "text",
+        "check_tel": true,
+        "match": "小牧勤労センター"
+      },
+      "shown_in": [
+        "clubs.html"
+      ]
+    },
+    {
+      "id": "wactive",
+      "level": "city",
+      "name": "ワクティブこまき",
+      "tel": "0568-48-6555",
+      "source": "https://www.city.komaki.aichi.jp/admin/soshiki/kenkouikigai/sasaeai/3/3/terrace/29297.html",
+      "probe": {
+        "kind": "text",
+        "check_tel": true,
+        "match": "ワクティブこまき"
+      },
+      "shown_in": [
+        "clubs.html"
+      ]
+    },
+    {
+      "id": "piare",
+      "level": "company",
+      "name": "ピアーレ桃花台　管理事務所",
+      "tel": "0568-79-1330",
+      "source": "https://tokadai-center.jp/station/",
+      "probe": {
+        "kind": "text",
+        "check_tel": true,
+        "match": "ピアーレ"
+      },
+      "shown_in": [
+        "clubs.html"
       ]
     }
   ]

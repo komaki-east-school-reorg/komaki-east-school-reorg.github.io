@@ -20,6 +20,18 @@
   {"id": "jidou-unten-r8", "url": "https://www.city.komaki.aichi.jp/admin/soshiki/toshiseisakubu/toshiseibi/2/6/50134.html", "every": "weekly", "pages": ["bus", "council"]},
   {"id": "mext-haikou", "url": "https://www.mext.go.jp/a_menu/shotou/zyosei/yoyuu_00002.htm", "every": "monthly", "pages": ["nationwide"]},
   {"id": "mext-tekisei", "url": "https://www.mext.go.jp/a_menu/shotou/tekisei/index.htm", "every": "monthly", "pages": ["nationwide"]},
-  {"id": "mext-ikkan", "url": "https://www.mext.go.jp/a_menu/shotou/ikkan/2/1316125.htm", "every": "monthly", "pages": ["nationwide"]}
+  {"id": "mext-ikkan", "url": "https://www.mext.go.jp/a_menu/shotou/ikkan/2/1316125.htm", "every": "monthly", "pages": ["nationwide"]},
+  {"id": "yoyaku", "url": "https://www.city.komaki.aichi.jp/admin/soshiki/kenkouikigai/bunkasports/sisetuunnei/39306.html", "every": "monthly", "pages": ["clubs"]},
+  {"id": "riyou-touroku", "url": "https://www.city.komaki.aichi.jp/admin/soshiki/kenkouikigai/bunkasports/sisetuunnei/41792.html", "every": "monthly", "pages": ["clubs"]},
+  {"id": "toubu-center", "url": "https://www.city.komaki.aichi.jp/admin/soshiki/tobu/kouminnkan/2/1/9575.html", "every": "monthly", "pages": ["clubs"]},
+  {"id": "gakkou-taiiku", "url": "https://www.city.komaki.aichi.jp/admin/soshiki/kenkouikigai/bunkasports/sisetuunnei/2_1/3/19963.html", "every": "monthly", "pages": ["clubs"]},
+  {"id": "kouen-yakyu", "url": "https://www.city.komaki.aichi.jp/admin/soshiki/toshiseisakubu/kouen/1/8/1/32711.html", "every": "monthly", "pages": ["clubs"]},
+  {"id": "sports-hiroba", "url": "https://www.city.komaki.aichi.jp/admin/soshiki/kenkouikigai/bunkasports/sisetuunnei/2_1/3/3495.html", "every": "monthly", "pages": ["clubs"]},
+  {"id": "kouen-kinshi", "url": "https://www.city.komaki.aichi.jp/admin/soshiki/toshiseisakubu/kouen/1/8/1/34249.html", "every": "monthly", "pages": ["clubs"]},
+  {"id": "kouen-shinsei", "url": "https://www.city.komaki.aichi.jp/admin/soshiki/toshiseisakubu/kouen/1/2/1/8699.html", "every": "monthly", "pages": ["clubs"]},
+  {"id": "kinrou", "url": "https://www.city.komaki.aichi.jp/admin/soshiki/fumei/2/4901.html", "every": "monthly", "pages": ["clubs"]},
+  {"id": "shimin-dantai", "url": "https://www.city.komaki.aichi.jp/admin/soshiki/kenkouikigai/sasaeai/3/3/2/9201.html", "every": "monthly", "pages": ["clubs"]},
+  {"id": "lobby", "url": "https://www.city.komaki.aichi.jp/admin/soshiki/tobu/kouminnkan/2/1/10295.html", "every": "monthly", "pages": ["clubs"]},
+  {"id": "wactive", "url": "https://www.city.komaki.aichi.jp/admin/soshiki/kenkouikigai/sasaeai/3/3/terrace/29297.html", "every": "monthly", "pages": ["clubs"]}
  ]
 }
