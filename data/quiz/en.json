@@ -126,7 +126,7 @@
    "more": "legacy-shinooka",
    "q": "Which two villages merged in 1889 to form Sue Village?",
    "o": [
-    "Kamisue and Shimosue",
+    "Kamisue and Shimozue",
     "Okusa and Noguchi",
     "Ikenouchi and Hayashi"
    ],
@@ -980,7 +980,7 @@
    "o": [
     "Ikenouchi + Hayashi",
     "Oyama + Noguchi",
-    "Kamisue + Shimosue"
+    "Kamisue + Shimozue"
    ],
    "src": "葵エンジニアリング「地名の由来」",
    "lv": "hard"
@@ -993,7 +993,7 @@
    "o": [
     "Oyama + Noguchi",
     "Ikenouchi + Hayashi",
-    "Kamisue + Shimosue"
+    "Kamisue + Shimozue"
    ],
    "src": "葵エンジニアリング「地名の由来」",
    "lv": "hard"
@@ -1119,7 +1119,7 @@
    "id": "i06",
    "theme": "i",
    "more": null,
-   "q": "A 1499 document naming Kamisue and Shimosue is linked to which great shrine?",
+   "q": "A 1499 document naming Kamisue and Shimozue is linked to which great shrine?",
    "o": [
     "Kumano",
     "Ise",
@@ -1132,7 +1132,7 @@
    "id": "i07",
    "theme": "i",
    "more": null,
-   "q": "Which domain ruled Kamisue, Shimosue and Okusa in the Edo period?",
+   "q": "Which domain ruled Kamisue, Shimozue and Okusa in the Edo period?",
    "o": [
     "Owari",
     "Kaga",
@@ -1925,7 +1925,7 @@
    "id": "p01",
    "theme": "p",
    "more": "history.html#hy-view",
-   "q": "According to the county history, what was the old name of the Kamisue–Shimosue area?",
+   "q": "According to the county history, what was the old name of the Kamisue–Shimozue area?",
    "o": [
     "Sue-go",
     "Toka-go",
@@ -2614,7 +2614,7 @@
    "more": null,
    "q": "Which areas did Momogaoka Elementary School serve when it opened in 1976?",
    "o": [
-    "Shimosue, Kamisue and Takane",
+    "Shimozue, Kamisue and Takane",
     "Okusa, Oyama and Noguchi",
     "Hayashi and Ikenouchi"
    ],
