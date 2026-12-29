@@ -79,6 +79,7 @@ jobs:
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           github_token: ${{ github.token }}
+          allowed_bots: 'github-actions'   # push のあと自分で起動し直すと、起動した人が github-actions になるため（2026-12-29）
           claude_args: '--model sonnet --max-turns 20 --allowedTools "Read,Write"'
           prompt: |
             あなたは、小牧市東部（篠岡地区）の学校再編を伝える住民向け非公式サイトの翻訳担当です。
