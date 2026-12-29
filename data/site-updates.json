@@ -3,6 +3,24 @@
   "updates": [
     {
       "date": "2026-12-29",
+      "type": "content",
+      "ja": "知りたい内容を先に読めるよう、各ページとメニューの順を見直し",
+      "en": "Pages and menu reordered so the most-needed information comes first",
+      "pt": "Páginas e menu reorganizados para mostrar primeiro o que mais importa",
+      "vi": "Sắp xếp lại các trang và menu để nội dung cần nhất ở phía trước",
+      "tl": "Inayos ang mga pahina at menu para mauna ang pinakakailangang impormasyon",
+      "es": "Páginas y menú reordenados para mostrar primero lo más necesario",
+      "zh": "调整各页面和菜单的顺序，把最需要的内容放在前面",
+      "id": "Urutan halaman dan menu ditata ulang agar informasi terpenting tampil lebih dulu",
+      "ko": "필요한 내용을 먼저 읽을 수 있도록 각 페이지와 메뉴의 순서를 정리",
+      "ne": "सबैभन्दा चाहिने जानकारी पहिले देखिने गरी पृष्ठ र मेनुको क्रम मिलाइयो",
+      "tr": "En çok aranan bilgiler önce gelecek şekilde sayfa ve menü sırası düzenlendi",
+      "my": "အလိုအပ်ဆုံး အချက်အလက်များ အရင်တွေ့ရအောင် စာမျက်နှာများနှင့် မီနူး အစဉ်ကို ပြန်စီထားသည်",
+      "ur": "صفحات اور مینو کی ترتیب درست کی گئی تاکہ ضروری معلومات پہلے آئیں",
+      "th": "จัดลำดับหน้าและเมนูใหม่ให้ข้อมูลที่จำเป็นที่สุดมาก่อน"
+    },
+    {
+      "date": "2026-12-29",
       "type": "feature",
       "ja": "パブコメジェネレータに、書いた文から意見の要旨も入れる機能",
       "en": "Comment generator now fills in the main point of each comment from your text",

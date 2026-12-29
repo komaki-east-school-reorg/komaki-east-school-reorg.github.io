@@ -3918,6 +3918,15 @@ html.has-share-sticky .to-top { bottom: calc(var(--share-sticky-h, 3.4rem) + .8r
 .gloss-pop strong { display: block; margin-bottom: .15rem; color: var(--primary); font-size: .92rem; }
 @media print { .gloss-w { text-decoration: none; } .gloss-pop { display: none; } }
 .gloss-pointer { margin: -.3rem 0 1rem; font-size: .88rem; color: var(--text-muted); }
+/* 節の終わりに置く、ほかのページの節への案内（2026-12-29）。文は行き先の見出しのキーを使い回すので、副題と Q&A の印は隠す */
+.more-links { list-style: none; margin: 1.1rem 0 0; padding: 0; display: grid; gap: .45rem; font-size: .92rem; }
+.more-links a { display: inline-block; line-height: 1.6; }
+.more-links a small, .more-links a .faq-tag { display: none; }
+.more-links a::after { content: " →"; }
+html[dir="rtl"] .more-links a::after { content: " ←"; }
+.more-page { display: inline-block; margin-inline-end: .35rem; padding: 0 .55rem; border: 1px solid var(--border); border-radius: 999px; background: var(--white); color: var(--text-muted); font-size: .8rem; }
+.langs-link { margin: -.8rem 0 1.5rem; font-size: .9rem; }
+@media print { .more-links, .langs-link { display: none; } }
 @media print { .gloss-pointer { display: none; } }
 
 /* 質問集を宛先ごとにコピー（review.html、2026-11-21） */
