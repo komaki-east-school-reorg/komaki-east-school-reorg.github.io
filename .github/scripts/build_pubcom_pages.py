@@ -27,6 +27,7 @@ import html as htmlmod
 import json
 import os
 import re
+import sitemap_txt
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -591,6 +592,7 @@ def main():
     for p, t in pages.items():
         put(p, t)
     put("sitemap.xml", sm)
+    put(sitemap_txt.OUT, sitemap_txt.render(sm))
     put(INDEX_JSON, index)
     # 消すのは、要約の JSON を人が消した案件のページだけ（募集が終わっただけでは消さない）
     have = {f"{OUT_DIR}/{c}.html" for c in summaries()}

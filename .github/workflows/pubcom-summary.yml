@@ -322,7 +322,7 @@ jobs:
         if: steps.pick.outputs.id != ''
         run: |
           git add pubcom data/pubcom_summary data/pubcom_summary_index.json data/official_pages/pubcom_cases \
-                  data/site-updates.json sitemap.xml feed.xml data/i18n/pages data/search data/crosslinks llms.txt llms-full.txt
+                  data/site-updates.json sitemap.xml sitemap.txt feed.xml data/i18n/pages data/search data/crosslinks llms.txt llms-full.txt
           git commit -m "auto: パブリックコメント案件の要約ページ $ID"
           git diff origin/main..HEAD -- . ':(exclude)data/official_pages' > auto_pubcom/proposed.diff
           rm -f auto_pubcom/verdict.json

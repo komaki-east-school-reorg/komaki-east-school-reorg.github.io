@@ -34,6 +34,7 @@ import html as htmlmod
 import json
 import os
 import re
+import sitemap_txt
 import sys
 
 SITE = "https://komaki-east-school-reorg.github.io/"
@@ -343,6 +344,7 @@ def main():
     for p, t in pages.items():
         put(p, t)
     put("sitemap.xml", sm)
+    put(sitemap_txt.OUT, sitemap_txt.render(sm))
     stale = sorted(set(glob.glob(f"{OUT_DIR}/*.html")) - set(pages))
     for p in stale:
         changed.append(p + "（削除）")

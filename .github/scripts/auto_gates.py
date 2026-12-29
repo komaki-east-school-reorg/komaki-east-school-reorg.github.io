@@ -46,7 +46,7 @@ ALLOWED = {"data/events.json", "data/site-updates.json", "index.html", "schedule
 ALLOWED_PREFIXES = ("data/i18n/pages/",
                     # 予定ごとの固有ページと sitemap の EVENTS ブロックは build_event_pages.py が
                     # schedule.html から決定的に生成する（2026-10-11）。ワークフローが作り直す。
-                    "events/", "sitemap.xml",
+                    "events/", "sitemap.xml", "sitemap.txt",
                     # これまでの地域の催しの記録は build_community_history.py の生成物（2026-12-14）
                     "data/community_history.json",
                     # Q&A の1問ずつのページは build_qa_pages.py が辞書から決定的に生成する（2026-11-14）
@@ -62,7 +62,7 @@ ALLOWED_PREFIXES = ("data/i18n/pages/",
 # 上の接頭辞の下で許すファイルの形（2026-10-26）。接頭辞だけだと events/x/phish.html や
 # data/i18n/pages/a.html、sitemap.xml.bak まで通っていた。
 ALLOWED_GENERATED = re.compile(r"^(data/i18n/pages/[A-Za-z0-9-]+\.[A-Za-z-]+\.json"
-                               r"|events/\d{4}-\d{2}-\d{2}-\d+\.html|qa/[a-z]+(?:-[a-z]+)*\d+\.html|sitemap\.xml|feed\.xml"
+                               r"|events/\d{4}-\d{2}-\d{2}-\d+\.html|qa/[a-z]+(?:-[a-z]+)*\d+\.html|sitemap\.(?:xml|txt)|feed\.xml"
                                r"|data/search/[A-Za-z-]+\.json|data/crosslinks/[a-z0-9-]+\.json|calendar\.[a-z]{2}\.ics"
                                r"|data/community_history\.json"
                                # 生成AI向けの案内と全文は build_llms.py の生成物（2026-11-24）
@@ -80,7 +80,7 @@ PUBCOM_GEN_MODE = "--pubcom-gen" in sys.argv
 PUBCOM_GEN_ALLOWED = re.compile(r"^(data/pubcom_gen/cases/\d+\.json|data/official_pages/pubcom_cases/\d+-[A-Za-z0-9_-]+\.txt)$")
 PUBCOM_ALLOWED = re.compile(r"^(pubcom/\d+\.html|data/pubcom_summary/\d+\.json|data/pubcom_summary_index\.json"
                             r"|data/pubcom_(?:result|match)/\d+\.json|data/official_pages/pubcom_cases/\d+-[A-Za-z0-9_-]+\.(?:txt|table\.json)|data/site-updates\.json"
-                            r"|data/i18n/pages/[A-Za-z0-9-]+\.[A-Za-z-]+\.json|sitemap\.xml|feed\.xml"
+                            r"|data/i18n/pages/[A-Za-z0-9-]+\.[A-Za-z-]+\.json|sitemap\.(?:xml|txt)|feed\.xml"
                             r"|data/search/[A-Za-z-]+\.json|data/crosslinks/[a-z0-9-]+\.json|llms\.txt|llms-full\.txt)$")
 
 
@@ -1131,6 +1131,10 @@ def main():
         sm_problems.append(f"sitemap.xml にあるが存在しないページ: {p_}")
     for p_ in sorted(in_sitemap & SITEMAP_EXCLUDE):
         sm_problems.append(f"sitemap.xml に載せないページが載っている: {p_}")
+    # 軽いサイトマップ sitemap.txt（URL だけ）は sitemap_txt.py が sitemap.xml から作る（2026-12-29）
+    r = subprocess.run([sys.executable, ".github/scripts/sitemap_txt.py", "--check"], capture_output=True, text=True)
+    if r.returncode != 0:
+        sm_problems.append((r.stdout + r.stderr).strip())
     if sm_problems:
         for v in sm_problems:
             fail(f"sitemap / files.txt: {v}")

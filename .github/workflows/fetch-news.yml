@@ -693,7 +693,7 @@ jobs:
           # （community.html が長らくそうなっていた）。
           # events/ と sitemap.xml は build_event_pages.py の生成物（schedule.html の予定から作る）
           # qa/ は build_qa_pages.py の生成物（辞書の Q&A から作る）
-          git add data/events.json data/site-updates.json data/community_history.json data/i18n index.html schedule.html community.html events qa sitemap.xml feed.xml data/search data/crosslinks calendar.*.ics llms.txt llms-full.txt
+          git add data/events.json data/site-updates.json data/community_history.json data/i18n index.html schedule.html community.html events qa sitemap.xml sitemap.txt feed.xml data/search data/crosslinks calendar.*.ics llms.txt llms-full.txt
           git commit -m "auto: 公式ページ更新の自動反映 ${TODAY}"
           git diff origin/main..HEAD > auto_update/proposed.diff
           echo "--- proposed diff ---"

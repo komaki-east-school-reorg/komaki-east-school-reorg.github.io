@@ -133,6 +133,8 @@ robots.txt                  クローラ向けの許可設定とサイトマッ�
 llms.txt                    生成AI向けのサイト案内（非公式・運営者・事実と見解の書き分け・ページと主な節の一覧）。.github/scripts/build_llms.py が生成。手編集不可。
 llms-full.txt               生成AI向けの本文の全文（日本語、検索の索引から）。build_llms.py が生成。手編集不可。
 sitemap.xml                 全11ページのサイトマップ。各URLに14言語＋x-defaultのhreflang相互参照を付与。
+sitemap.txt                 URL だけを1行に1つ並べた軽いサイトマップ（自動生成・手編集不可。sitemap.xml から作る）
+.github/scripts/sitemap_txt.py sitemap.txt を sitemap.xml から作る。予定・Q&A・パブコメのページの生成と一緒に書き出される。--check は auto_gates.py check 12
                             手動管理のため、ページを追加・削除したらここも更新すること。
 
 ■ GitHub Actions
