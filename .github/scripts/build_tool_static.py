@@ -183,6 +183,10 @@ def history_block():
         if c["start"] <= now <= c.get("end", ""):
             n = "・募集中"
         when = f'{jdate(c["start"])}〜{jdate(c["end"])}' if c.get("end") else "募集の日付は未確認"
+        if c.get("result_date"):
+            n += f"・結果の公表 {jdate(c['result_date'])}"
+        if re.match(r"\d", c.get("final", "")):
+            n += ("・市議会で可決 " if c.get("final_by") == "council" else "・計画が決まった時期 ") + (jdate(c["final"]) if len(c["final"]) == 10 else f"{int(c['final'][:4])}年{int(c['final'][5:])}月")
         tail = f'　<a href="pubcom/{c["id"]}.html">要約を読む →</a>' if c["id"] in ids else ""
         lines.append(f'<li class="pch-item"><span class="pch-name">{name}</span>（{when}・{esc(c.get("dept", ""))}{n}）{tail}</li>')
     return lines + ["</ul>"]

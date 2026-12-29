@@ -219,6 +219,31 @@ def pubcom_case_sources():
     return out
 
 
+def pubcom_archive_sources():
+    """要約ページを作る前の案件（募集の終わりが SUMMARY_SINCE より前）と、年度ごとの実施状況のページ。
+    市のページは年ごとに消えていくので、消える前に資料の本文を手元に残す（2026-12-29 ユーザー指示
+    「これまでの意見募集は案件が更新されるごとに内容を更新して保存しておく」）。
+    key は pubcom_archive-<ID>。日曜の深い巡回のときだけ --only=pubcom_archive で回す。"""
+    def load(path):
+        try:
+            with open(path, encoding="utf-8") as f:
+                return json.load(f)
+        except (OSError, ValueError):
+            return {}
+    pages = {it["id"]: it["url"] for it in load(PUBCOM_JSON).get("gen", [])
+             if it.get("url") and (it.get("end") or "") < SUMMARY_SINCE}
+    for url in load(os.path.join("data", "pubcom_past.json")).get("year_pages", {}).values():
+        pages.setdefault(re.sub(r"\D", "", url.rsplit("/", 1)[-1]), url)
+    return [{
+        "key": "pubcom_archive-" + cid,
+        "pages": [url],
+        "title_re": re.compile(r"^(?!.*(?:提出用紙|様式|記入例)).+"),
+        "out_dir": "pubcom_archive",
+        "prefix": cid + "-",
+        "result_prefix": cid + "-result-",
+    } for cid, url in pages.items()]
+
+
 # これ未満の文字数しか取れなかった PDF は「本文が取れなかった」として扱う
 MIN_TEXT_CHARS = 40
 
@@ -363,7 +388,8 @@ def main():
     # 小牧市の「公式ページ更新検知」の差分と自動更新ジョブに混ぜないため（2026-11-07）。
     only = [a.split("=", 1)[1] for a in sys.argv[1:] if a.startswith("--only=")]
     skip = [a.split("=", 1)[1] for a in sys.argv[1:] if a.startswith("--skip=")]
-    sources = [s for s in SOURCES + pubcom_case_sources()
+    archive = pubcom_archive_sources() if any(o.startswith("pubcom_archive") for o in only) else []
+    sources = [s for s in SOURCES + pubcom_case_sources() + archive
                if (not only or s["key"].startswith(tuple(only)))
                and not (skip and s["key"].startswith(tuple(skip)))]
 

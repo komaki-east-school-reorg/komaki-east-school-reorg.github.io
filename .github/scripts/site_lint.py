@@ -947,6 +947,24 @@ def pubcom_pending():
     return out
 
 
+def pubcom_history_waiting(days=100):
+    """これまでの意見募集：締め切りから days 日を過ぎても結果が見つからない案件と、年度のまとめのページが未登録の年度。
+    市のページは年ごとに消えるので、消える前に data/pubcom_past.json（year_pages・auto）に書き足す（2026-12-29 ユーザー指示）。"""
+    now, out = datetime.date.today(), []
+    items = json.loads(read("data/pubcom_history.json"))["items"]
+    for x in items:
+        if x.get("full") and x.get("end") and "people" not in x:
+            n = (now - datetime.date.fromisoformat(x["end"])).days
+            if n > days:
+                out.append(f"「{x['title']}」は締め切りから {n} 日たっても、結果が市のページから読めていない（{x.get('url', '')}）")
+    pages = json.loads(read("data/pubcom_past.json"))["year_pages"]
+    this = now.year if now.month >= 4 else now.year - 1
+    for y in sorted({int(x["start"][:4]) - (int(x["start"][5:7]) < 4) for x in items if x.get("full")}):
+        if y < this and str(y) not in pages and now >= datetime.date(y + 1, 7, 1):
+            out.append(f"{y}年度の「パブリックコメント手続実施状況」のページが data/pubcom_past.json の year_pages に無い（案件のページが消えたあとのリンク先）")
+    return out
+
+
 def pubcom_summary_missing():
     """一覧（community.html#pubcom）に載る募集中の案件で、要約ページ（pubcom/<ID>.html）が無いもの（2026-12-06）。
     ふつうは pubcom-summary.yml が翌日までに作る。残っていれば、失敗の Issue（📝）か、資料の取り込みを見る。"""
@@ -1005,6 +1023,7 @@ CHECKS = [
     ("ツールのページの静的な本文の古さ", tool_static),
     ("パブコメジェネレータの箇所の中身・画面の文", pubcom_gen_topics),
     ("パブコメの要約ページが無い募集中の案件", pubcom_summary_missing),
+    ("これまでの意見募集で、結果や年度のページが見つからないもの", pubcom_history_waiting),
     ("1年以上確かめていないパブコメの実例", pubcom_examples_old),
     ("パブコメの実例・場面のカード・箇所の中身の訳がまだの言語", pubcom_pending),
     ("先に公開した文の訳がまだの言語（data/i18n_pending.json）", i18n_pending),

@@ -4609,7 +4609,7 @@ window.KomakiMine = (function () {
     var img = document.createElement('img');
     // 専用のカード画像を持つページ（pubcom・quiz、2026-12-15）もあるので、そのページの og:image を読む
     var ogImg = document.querySelector('meta[property="og:image"]');
-    img.src = (ogImg && ogImg.getAttribute('content') || '').replace(/^https?:\/\/[^\/]+\//, '') || 'img/og-image.png?v=20261011';
+    img.src = (ogImg && ogImg.getAttribute('content') || '').replace(/^https?:\/\/[^\/]+\//, '') || 'img/og-image.png?v=20261229';
     img.width = 1200; img.height = 630;
     img.alt = '';
     img.loading = 'lazy';
@@ -6694,7 +6694,8 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
    ・案件名：日本語以外は data/pubcom_history_i18n/<言語>.json（短い案件名の訳）、無ければ data/headline_i18n.json（自動で載った案件の見出しの訳）。
      訳のファイルがまだ無い言語は英語。担当課は日本語のまま
    ・人数の棒は、一覧でいちばん多い案件を 100% とした長さ。数字を必ず添え、棒は読み上げない（aria-hidden）
-   ・要約ページでは、いま読んでいる案件に印を付け、枠の中でそこまで送る（ページは動かさない） */
+   ・要約ページでは、いま読んでいる案件に印を付け、枠の中でそこまで送る（ページは動かさない）
+   ・「経過とくわしく」を開くと、募集・期間の変更・締め切り・結果・決まった時期を日付の順に、出し方と市の回答の分かれ方も添えて出す */
 (function () {
   var box = document.getElementById('pch');
   if (!box) return;
@@ -6712,8 +6713,36 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
   function fy(iso) { var y = +iso.slice(0, 4); return iso.length === 4 || +iso.slice(5, 7) >= 4 ? y : y - 1; }
   function era(y) { return y < 2019 ? '平成' + (y - 1988) : '令和' + (y === 2019 ? '元' : y - 2018); }
   function fyLabel(y) { var t = s('fy').replace('{y}', y); return lang === 'ja' ? era(y) + '年度（' + t + '）' : t; }
-  var num = new Intl.NumberFormat(loc), items = [], sums = {}, max = 1, today = new Date().toLocaleDateString('sv-SE');
+  var num = new Intl.NumberFormat(loc), items = [], sums = {}, res = {}, max = 1, today = new Date().toLocaleDateString('sv-SE');
 
+  function when(iso) {           // 日まで・月まで・年度まで、わかっている細かさで
+    if (iso.length === 10) return day(iso);
+    var p = iso.split('-');
+    return p.length === 2 ? new Date(+p[0], +p[1] - 1, 1).toLocaleDateString(loc, {year: 'numeric', month: lang === 'ja' ? 'long' : 'short'}) : fyLabel(+iso);
+  }
+  function more(it) {
+    var tl = [], x = '', a = it.answers || {}, sum = 0;
+    function step(d, t, c) { tl.push('<li' + (c ? ' class="' + c + '"' : '') + '><time' + (d.length === 10 ? ' datetime="' + d + '"' : '') + '>' + esc(d ? when(d) : '') + '</time><span>' + esc(t) + '</span></li>'); }
+    step(it.start, s('l_start'));
+    (it.chg || []).forEach(function (c) {
+      var f = c.k === 'start' || c.k === 'end' ? day : function (v) { return num.format(v); };
+      step(c.on || '', s('c_' + c.k).replace('{from}', f(c.from)).replace('{to}', f(c.to)));
+    });
+    if (it.end) step(it.end, s(today > it.end ? 'l_end' : 'l_until'), today > it.end ? '' : 'pch-yet');
+    if (it.result_date) step(it.result_date, s('l_res'));
+    else if (it.full && it.end && today > it.end && it.people == null) step('', s('l_wait').replace('{n}', num.format(Math.round((Date.parse(today) - Date.parse(it.end)) / 864e5))), 'pch-yet');
+    if (it.final) step(it.final === 'yes' ? '' : it.final, s(it.final_by === 'council' ? 'l_council' : it.final === 'yes' ? 'l_final0' : 'l_final'));
+    if (it.by && it.people) {
+      x += '<p class="pch-by"><b>' + esc(s('by')) + '</b> ' + ['mail', 'fax', 'post', 'hand'].filter(function (k) { return it.by[k]; }).map(function (k) { return '<span>' + esc(s('w_' + k)) + ' ' + num.format(it.by[k]) + '</span>'; }).join('') + '</p>';
+    }
+    var ks = ['fix', 'in', 'later', 'explain', 'out'].filter(function (k) { sum += a[k] || 0; return a[k]; });
+    if (ks.length) {
+      x += '<p class="pch-by"><b>' + esc(s('ans')) + '</b></p><span class="gf-s" aria-hidden="true">' + ks.map(function (k) { return '<i class="gf-k-' + k + '" style="--v:' + (a[k] / sum * 100).toFixed(1) + '"></i>'; }).join('') + '</span>' +
+        '<p class="gf-n">' + ks.map(function (k) { return '<span><i class="gf-k-' + k + '" aria-hidden="true"></i>' + esc(s('k_' + k)) + ' ' + num.format(a[k]) + '</span>'; }).join('') + '</p>';
+    }
+    if (it.changed) x += '<p class="pch-by"><a href="' + (res[it.id] ? 'pubcom/' + esc(it.id) + '.html#result' : 'pubcom-trends.html#g-chg') + '">' + esc(s('chg').replace('{n}', num.format(it.changed))) + '</a></p>';
+    return '<details class="pch-more"><summary>' + esc(s('more')) + '</summary><ol class="pch-tl">' + tl.join('') + '</ol>' + x + '</details>';
+  }
   function row(it) {
     var open = !!it.end && it.start <= today && today <= it.end, wait = !open && it.people == null && it.full && it.start <= today;
     var name = it.url && /^https:\/\/www\.city\.komaki\.aichi\.jp\/admin\/shisei\/shisei\/2\/[\w\/]+\.html$/.test(it.url)
@@ -6732,7 +6761,7 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
                '<span class="pch-meta">' + esc(it.end ? day(it.start) + (lang === 'ja' || lang === 'zh' ? '〜' : ' – ') + day(it.end) : s('nodate')) +
                  (it.dept ? ' ・ <span lang="ja" translate="no">' + esc(it.dept) + '</span>' : '') + '</span>' +
                (sums[it.id] && it.id !== cur ? '<a class="pch-sum" href="pubcom/' + esc(it.id) + '.html">' + esc(s('sum')) + '</a>' : '') +
-             '</div><div class="pch-num">' + n + '</div></li>';
+             '</div><div class="pch-num">' + n + '</div>' + more(it) + '</li>';
   }
   function draw() {
     var w = norm(q.value), last = null, n = 0, html = '';
@@ -6774,6 +6803,7 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
   ]).then(function (r) {
     var tl = (r[0].langs || []).indexOf(lang) !== -1 ? lang : 'en';
     (r[1].ids || []).forEach(function (x) { sums[x] = true; });
+    (r[1].results || []).forEach(function (x) { res[x] = true; });
     return (lang === 'ja' ? Promise.resolve({}) : json('./data/pubcom_history_i18n/' + tl + '.json').catch(function () { return {}; })).then(function (t) {
       items = (r[0].items || []).filter(function (x) { return x.title && x.start; });
       items.forEach(function (it) {
@@ -6787,6 +6817,13 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
       draw();
       document.getElementById('pch-tools').hidden = false;
       q.addEventListener('input', draw);
+      // こどもむけの文はあとから流し込まれるので、そのときに書き直す（開いてあるものは開いたまま）
+      document.addEventListener('komaki:i18n-applied', function () {
+        var y = list.scrollTop, on = [].map.call(list.querySelectorAll('.pch-more'), function (d) { return d.open; });
+        q.placeholder = s('ph'); draw();
+        list.querySelectorAll('.pch-more').forEach(function (d, i) { d.open = !!on[i]; });
+        list.scrollTop = y;
+      });
       var me = list.querySelector('.pch-item--now');
       if (me) list.scrollTop = Math.max(0, me.offsetTop - list.offsetTop - 60);
       if (cur) prev();

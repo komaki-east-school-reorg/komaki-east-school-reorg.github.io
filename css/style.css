@@ -4203,9 +4203,23 @@ a.pch-name { color: var(--primary); }
 .pch-gap { margin: .5rem .2rem .9rem; font-size: .82rem; color: var(--text-muted); }
 .pch-now { display: inline-block; padding: 0 .5rem; border: 1px solid var(--primary); border-radius: var(--radius-pill); font-size: .74rem; font-weight: 700; color: var(--primary); }
 .pch-item--now { background: var(--accent-light); border-inline-start: 4px solid var(--accent); padding-inline-start: .6rem; }
+.pch-more { grid-column: 1 / -1; font-size: .84rem; }
+.pch-more > summary { inline-size: fit-content; padding: .15rem 0; font-size: .82rem; color: var(--primary); cursor: pointer; }
+.pch-more[open] { padding-block-end: .4rem; }
+.pch-tl { list-style: none; margin: .3rem 0 .6rem; padding: 0; }
+.pch-tl li { position: relative; display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); gap: 0 .8rem; padding: .2rem 0 .2rem 0; padding-inline-start: 1.1rem; line-height: 1.6; }
+.pch-tl li::before { content: ""; position: absolute; inset-inline-start: 0; inset-block-start: .7rem; inline-size: .55rem; block-size: .55rem; border-radius: 50%; background: var(--primary); }
+.pch-tl li:not(:last-child)::after { content: ""; position: absolute; inset-inline-start: .22rem; inset-block: 1.3rem -.65rem; inline-size: 2px; background: var(--border); }
+.pch-tl .pch-yet::before { background: var(--white); border: 2px solid var(--primary); }
+.pch-tl time { color: var(--text-muted); }
+.pch-by { margin: .5rem 0 .2rem; }
+.pch-by span { display: inline-block; margin-inline-end: .9rem; }
+.pch-more .gf-s { max-inline-size: 28rem; }
+.pch-more .gf-n span { white-space: normal; overflow-wrap: anywhere; }
 .pch-src { margin: .6rem 1rem .4rem; font-size: .78rem; color: var(--text-muted); line-height: 1.8; }
-@media (max-width: 640px) { .pch-item { grid-template-columns: 1fr; } .pch-num { display: flex; flex-wrap: wrap; align-items: center; gap: .2rem .7rem; } .pch-bar { flex: 1 1 6rem; } .pch-n { margin: 0; } }
-@media (forced-colors: active) { .pch-bar { border: 1px solid CanvasText; } .pch-bar i { background: Highlight; forced-color-adjust: none; } .pch-fy { background: Canvas; } }
+@media (max-width: 640px) { .pch-item { grid-template-columns: minmax(0, 1fr); } .pch-num { display: flex; flex-wrap: wrap; align-items: center; gap: .2rem .7rem; } .pch-bar { flex: 1 1 6rem; } .pch-n { margin: 0; } }
+@media (max-width: 420px) { .pch-tl li { grid-template-columns: minmax(0, 1fr); } }
+@media (forced-colors: active) { .pch-tl li::before { border: 2px solid CanvasText; } .pch-bar { border: 1px solid CanvasText; } .pch-bar i { background: Highlight; forced-color-adjust: none; } .pch-fy { background: Canvas; } }
 @media print { .pch-tools { display: none; } .pch-fy { position: static; } }
 
 /* ===== グラフの部品（.gf-*。2026-12-29。使い方は docs/claude/ui.md「グラフの部品」）=====

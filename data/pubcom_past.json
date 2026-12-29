@@ -1,5 +1,5 @@
 {
- "description": "これまでのパブリックコメント（平成19〜令和6年度）の手入力の記録（2026-12-29 ユーザー指示）。build_pubcom_history.py が data/pubcom.json の gen（令和7年度から、自動）と合わせて data/pubcom_history.json を作る。people＝意見を出した人数、opinions＝意見の件数（市の公表が見つかったものだけ。推測で埋めない）、by＝出し方の内訳（郵送・ファクス・メール・持参。by_unit が opinions のものは市の表が件数で書いている）、field＝分野、theme＝同じ計画のくり返し、tag＝east（東部）・school（学校）、src＝出どころ（sources）。start が年月だけの案件は日付が確かめられていないもの。令和4年度は、市の一覧にも広報にも案件が見つからない。auto は自動で載る案件の補い、year_pages は案件ページが消えたあとのリンク先。",
+ "description": "これまでのパブリックコメント（平成19〜令和6年度）の手入力の記録（2026-12-29 ユーザー指示）。build_pubcom_history.py が data/pubcom.json の gen（令和7年度から、自動）と合わせて data/pubcom_history.json を作る。people＝意見を出した人数、opinions＝意見の件数（市の公表が見つかったものだけ。推測で埋めない）、by＝出し方の内訳（郵送・ファクス・メール・持参。by_unit が opinions のものは市の表が件数で書いている）、field＝分野、theme＝同じ計画のくり返し、tag＝east（東部）・school（学校）、src＝出どころ（sources）。start が年月だけの案件は日付が確かめられていないもの。令和4年度は、市の一覧にも広報にも案件が見つからない。auto は自動で載る案件の補い、year_pages は案件ページが消えたあとのリンク先。 final＝計画・条例として決まった日か月（市の「行政計画」のページの本文と議案の議決結果で確かめたもの。2026-12-29。yes は決まったことだけが確かめられ、時期が書かれていないもの。わからない案件は書かない）、final_by＝council は市議会の可決の日。",
  "sources": {
   "list_h": "市「過去の実施状況」一覧（平成19〜30年度、更新日2019年7月21日）の保存された写し（Internet Archive）",
   "page_r1": "市の案件ページ（令和元年度）の保存された写し（Internet Archive）",
@@ -21,23 +21,27 @@
    "tag": [
     "school",
     "east"
-   ]
+   ],
+   "final": "yes"
   },
   "49969": {
    "opinions": 7,
-   "theme": "waste"
+   "theme": "waste",
+   "final": "yes"
   },
   "50072": {
    "opinions": 1
   },
   "50250": {
-   "opinions": 1
+   "opinions": 1,
+   "final": "yes"
   },
   "46884": {
    "theme": "station"
   },
   "52267": {
-   "theme": "kids"
+   "theme": "kids",
+   "final": "2026-10"
   },
   "53074": {
    "theme": "master",
@@ -58,6 +62,17 @@
   "53002": {
    "theme": "gender",
    "field": "city"
+  },
+  "49213": {
+   "final": "2025-12-18",
+   "final_by": "council"
+  },
+  "49210": {
+   "final": "2025-12-18",
+   "final_by": "council"
+  },
+  "50986": {
+   "final": "2026-03"
   }
  },
  "cases": [
@@ -174,22 +189,22 @@
   {"id": "2021-07", "title": "東部振興構想（案）", "start": "2022-01-17", "end": "2022-02-15", "dept": "東部まちづくり推進室", "people": 10, "opinions": 10, "field": "town", "theme": "tobu", "tag": ["east"], "src": "koho"},
   {"id": "2021-08", "title": "小牧市中心市街地グランドデザイン（案）", "start": "2022-02-09", "end": "2022-03-10", "dept": "都市計画課", "people": 11, "opinions": 11, "field": "town", "src": "koho"},
   {"id": "2021-09", "title": "小牧市下水道事業長期経営計画（案）", "start": "2022-02-15", "end": "2022-03-16", "dept": "上下水道経営課", "people": 3, "opinions": 4, "field": "env", "src": "koho"},
-  {"id": "2023-01", "title": "小牧市まちづくり推進計画 第2次基本計画（案）", "start": "2023-12-06", "end": "2024-01-04", "dept": "秘書政策課", "people": 1, "opinions": 105, "field": "city", "theme": "master", "src": "year_koho"},
+  {"id": "2023-01", "title": "小牧市まちづくり推進計画 第2次基本計画（案）", "start": "2023-12-06", "end": "2024-01-04", "dept": "秘書政策課", "people": 1, "opinions": 105, "field": "city", "theme": "master", "src": "year_koho", "final": "yes"},
   {"id": "2023-02", "title": "小牧市DV対策基本計画（案）", "start": "2024-01-09", "end": "2024-02-09", "dept": "子育て世代包括支援センター", "people": 4, "opinions": 4, "field": "health", "theme": "dv", "src": "year_koho"},
-  {"id": "2023-03", "title": "小牧市健康づくり推進プラン（案）", "start": "2024-01-16", "end": "2024-02-14", "dept": "健康生きがい推進課", "people": 1, "opinions": 1, "field": "health", "src": "year_koho"},
-  {"id": "2023-04", "title": "小牧市地域包括ケア推進計画（案）", "start": "2024-01-16", "end": "2024-02-14", "dept": "地域包括ケア推進課", "people": 1, "opinions": 2, "field": "health", "src": "year_koho"},
-  {"id": "2023-05", "title": "小牧市第3期データヘルス計画（案）", "start": "2024-01-16", "end": "2024-02-14", "dept": "保険医療課", "people": 2, "opinions": 2, "field": "health", "src": "year_koho"},
+  {"id": "2023-03", "title": "小牧市健康づくり推進プラン（案）", "start": "2024-01-16", "end": "2024-02-14", "dept": "健康生きがい推進課", "people": 1, "opinions": 1, "field": "health", "src": "year_koho", "final": "yes"},
+  {"id": "2023-04", "title": "小牧市地域包括ケア推進計画（案）", "start": "2024-01-16", "end": "2024-02-14", "dept": "地域包括ケア推進課", "people": 1, "opinions": 2, "field": "health", "src": "year_koho", "final": "yes"},
+  {"id": "2023-05", "title": "小牧市第3期データヘルス計画（案）", "start": "2024-01-16", "end": "2024-02-14", "dept": "保険医療課", "people": 2, "opinions": 2, "field": "health", "src": "year_koho", "final": "yes"},
   {"id": "2023-06", "title": "第4次小牧市障がい者計画（案）、第7期小牧市障がい福祉計画・第3期小牧市障がい児福祉計画（案）", "start": "2024-01-16", "end": "2024-02-14", "dept": "障がい福祉課", "people": 1, "opinions": 1, "field": "health", "src": "year_koho"},
-  {"id": "2023-07", "title": "小牧市観光振興基本計画改定（案）", "start": "2024-02-01", "end": "2024-03-01", "dept": "シティプロモーション課", "people": 1, "opinions": 1, "field": "work", "src": "year_koho"},
-  {"id": "2024-01", "title": "小牧市新たな学校づくり推進計画（案）", "start": "2024-07-10", "end": "2024-08-09", "dept": "教育総務課", "people": 28, "opinions": 60, "by": {"post": 2, "fax": 2, "mail": 21, "hand": 3}, "field": "school", "theme": "schoolplan", "tag": ["school"], "result_date": "2024-09-02", "src": "page_r6"},
+  {"id": "2023-07", "title": "小牧市観光振興基本計画改定（案）", "start": "2024-02-01", "end": "2024-03-01", "dept": "シティプロモーション課", "people": 1, "opinions": 1, "field": "work", "src": "year_koho", "final": "yes"},
+  {"id": "2024-01", "title": "小牧市新たな学校づくり推進計画（案）", "start": "2024-07-10", "end": "2024-08-09", "dept": "教育総務課", "people": 28, "opinions": 60, "by": {"post": 2, "fax": 2, "mail": 21, "hand": 3}, "field": "school", "theme": "schoolplan", "tag": ["school"], "result_date": "2024-09-02", "src": "page_r6", "final": "yes"},
   {"id": "2024-02", "title": "令和8年度こまき巡回バス再編に係る基本方針・ルート（案）", "start": "2024-11-05", "end": "2024-12-04", "dept": "都市整備課", "people": 6, "opinions": 10, "by": {"post": 2, "fax": 0, "mail": 4, "hand": 0}, "field": "place", "theme": "bus", "result_date": "2025-01-28", "src": "page_r6"},
-  {"id": "2024-03", "title": "小牧市地域公共交通計画（案）", "start": "2024-11-05", "end": "2024-12-04", "dept": "都市整備課", "people": 7, "opinions": 12, "by": {"post": 1, "fax": 1, "mail": 1, "hand": 4}, "field": "town", "result_date": "2025-01-28", "src": "page_r6"},
-  {"id": "2024-04", "title": "小牧市景観計画（案）及び小牧市景観条例（案）", "start": "2024-11-05", "end": "2024-12-04", "dept": "都市計画課", "people": 0, "opinions": 0, "by": {"post": 0, "fax": 0, "mail": 0, "hand": 0}, "field": "town", "result_date": "2025-01-10", "src": "page_r6"},
-  {"id": "2024-05", "title": "小牧市立地適正化計画（案）", "start": "2024-11-05", "end": "2024-12-04", "dept": "都市計画課", "people": 0, "opinions": 0, "by": {"post": 0, "fax": 0, "mail": 0, "hand": 0}, "field": "town", "result_date": "2025-01-10", "src": "page_r6"},
-  {"id": "2024-06", "title": "小牧市都市計画マスタープラン（案）", "start": "2024-11-05", "end": "2024-12-04", "dept": "都市計画課", "people": 0, "opinions": 0, "by": {"post": 0, "fax": 0, "mail": 0, "hand": 0}, "field": "town", "theme": "townplan", "result_date": "2025-01-10", "src": "page_r6"},
-  {"id": "2024-07", "title": "小牧市環境都市宣言（案）", "start": "2024-12-06", "end": "2025-01-06", "dept": "環境対策課", "people": 1, "opinions": 4, "by": {"post": 0, "fax": 0, "mail": 1, "hand": 0}, "field": "env", "result_date": "2025-02-28", "src": "page_r6"},
-  {"id": "2024-08", "title": "第三次小牧市環境基本計画（改訂版）（案）", "start": "2024-12-06", "end": "2025-01-06", "dept": "環境対策課", "people": 2, "opinions": 29, "by": {"post": 0, "fax": 0, "mail": 1, "hand": 1}, "field": "env", "theme": "envplan", "result_date": "2025-02-28", "src": "page_r6"},
+  {"id": "2024-03", "title": "小牧市地域公共交通計画（案）", "start": "2024-11-05", "end": "2024-12-04", "dept": "都市整備課", "people": 7, "opinions": 12, "by": {"post": 1, "fax": 1, "mail": 1, "hand": 4}, "field": "town", "result_date": "2025-01-28", "src": "page_r6", "final": "2025-03"},
+  {"id": "2024-04", "title": "小牧市景観計画（案）及び小牧市景観条例（案）", "start": "2024-11-05", "end": "2024-12-04", "dept": "都市計画課", "people": 0, "opinions": 0, "by": {"post": 0, "fax": 0, "mail": 0, "hand": 0}, "field": "town", "result_date": "2025-01-10", "src": "page_r6", "final": "2025-03"},
+  {"id": "2024-05", "title": "小牧市立地適正化計画（案）", "start": "2024-11-05", "end": "2024-12-04", "dept": "都市計画課", "people": 0, "opinions": 0, "by": {"post": 0, "fax": 0, "mail": 0, "hand": 0}, "field": "town", "result_date": "2025-01-10", "src": "page_r6", "final": "2025-03"},
+  {"id": "2024-06", "title": "小牧市都市計画マスタープラン（案）", "start": "2024-11-05", "end": "2024-12-04", "dept": "都市計画課", "people": 0, "opinions": 0, "by": {"post": 0, "fax": 0, "mail": 0, "hand": 0}, "field": "town", "theme": "townplan", "result_date": "2025-01-10", "src": "page_r6", "final": "2025-03"},
+  {"id": "2024-07", "title": "小牧市環境都市宣言（案）", "start": "2024-12-06", "end": "2025-01-06", "dept": "環境対策課", "people": 1, "opinions": 4, "by": {"post": 0, "fax": 0, "mail": 1, "hand": 0}, "field": "env", "result_date": "2025-02-28", "src": "page_r6", "final": "2025-03-21", "final_by": "council"},
+  {"id": "2024-08", "title": "第三次小牧市環境基本計画（改訂版）（案）", "start": "2024-12-06", "end": "2025-01-06", "dept": "環境対策課", "people": 2, "opinions": 29, "by": {"post": 0, "fax": 0, "mail": 1, "hand": 1}, "field": "env", "theme": "envplan", "result_date": "2025-02-28", "src": "page_r6", "final": "yes"},
   {"id": "2024-09", "title": "第2次小牧市自殺対策計画（案）", "start": "2025-01-10", "end": "2025-02-10", "dept": "保健センター", "people": 0, "opinions": 0, "by": {"post": 0, "fax": 0, "mail": 0, "hand": 0}, "field": "health", "result_date": "2025-04-01", "src": "page_r6"},
-  {"id": "2024-10", "title": "小牧市こども計画（案）", "start": "2025-01-17", "end": "2025-02-17", "dept": "こども政策課", "people": 3, "opinions": 12, "by": {"post": 0, "fax": 0, "mail": 2, "hand": 1}, "field": "school", "theme": "kids", "result_date": "2025-04-01", "src": "page_r6"}
+  {"id": "2024-10", "title": "小牧市こども計画（案）", "start": "2025-01-17", "end": "2025-02-17", "dept": "こども政策課", "people": 3, "opinions": 12, "by": {"post": 0, "fax": 0, "mail": 2, "hand": 1}, "field": "school", "theme": "kids", "result_date": "2025-04-01", "src": "page_r6", "final": "yes"}
  ]
 }

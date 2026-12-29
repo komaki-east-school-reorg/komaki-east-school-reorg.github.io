@@ -163,6 +163,26 @@ jobs:
             git push
           fi
 
+      # 意見募集の資料の本文を、市のページから消える前に残す（2026-12-29 ユーザー指示「更新して保存しておく」）。
+      # 毎週日曜だけ、案件のページ（十数枚）を見て、新しい・差し替わった PDF だけ本文を取り出す。
+      # 学校再編の一次情報ではないので、上と同じく単独でコミットする。失敗してもワークフローは止めない。
+      - name: Archive public comment documents (Sundays)
+        continue-on-error: true
+        run: |
+          if [ "$(TZ=Asia/Tokyo date +%u)" != "7" ]; then echo "日曜ではないので飛ばします"; exit 0; fi
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          pip install --quiet --disable-pip-version-check 'pdfminer.six==20260107'
+          timeout 1500 python3 .github/scripts/fetch_pdf_docs.py --only=pubcom_archive --only=pubcom_cases || true
+          git add data/official_pages/pubcom_archive data/official_pages/pubcom_cases
+          if git diff --staged --quiet; then
+            echo "Nothing to commit"
+          else
+            git commit -m "chore: archive public comment documents [skip ci]"
+            git pull --rebase --autostash
+            git push
+          fi
+
       # 春日井市の学校再編（2026-11-07 ユーザー指示。about.html#nearby の出典と自動の一覧）。
       # 「小中学校の適正規模等について」の索引と配下の HTML（約25ページ）を 3〜5 秒あけて取り、
       # 添付 PDF は新しいものだけ本文を取り出す。小牧市の一次情報ではないので、小牧の

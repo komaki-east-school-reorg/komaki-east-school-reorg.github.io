@@ -185,9 +185,12 @@ class Data:
         self.by = {c["id"]: c for c in self.items}
         self.out = load("data/pubcom_outcomes.json")
         self.buzz = load("data/pubcom_buzz.json")
+        self.fixed = []       # 自動で作った結果の要約にある「計画が直った所」（文は要約ページにあるので、数とリンクだけ）
         for p in sorted(glob.glob("data/pubcom_result/*.json")):
             r = load(p)
             cid = str(r["id"])
+            if r.get("fix") and cid in self.by and cid not in {x["case"] for x in self.out["changes"]}:
+                self.fixed.append((cid, len(r["fix"])))
             if r.get("kinds") and cid in self.by and cid not in self.out["cases"]:
                 self.out["cases"][cid] = {"answers": {k: r["kinds"].get(k, 0) for k in KINDS}}
         lost = [i for i in list(self.out["cases"]) + [x["case"] for x in self.buzz["items"]] if i not in self.by]
@@ -387,6 +390,8 @@ def results(d):
         c = d.by[i]
         blocks.append(f'<div class="gf-p"><h4>{case(c)} <small>{year(c)}</small></h4>\n<ul class="gf-ch">' + "".join(
             f'<li><span class="gf-tag">{T("pct_kd_" + x["kind"])}</span>{T(x["key"])}</li>' for x in ch if x["case"] == i) + "</ul></div>")
+    for i, n in sorted(d.fixed, key=lambda x: d.by[x[0]]["start"]):
+        blocks.insert(0, f'<div class="gf-p"><h4>{case(d.by[i])} <small>{year(d.by[i])}</small></h4>\n<p><a href="pubcom/{i}.html#result">{T("pch_s_chg", n=n)}</a></p></div>')
     out.append(fig("chg", '<div class="gf-ps gf-ps--chg">\n' + "\n".join(blocks) + "\n</div>", wide=True))
     # 同じ回答
     same = [(i, d.out["cases"][i]["same"], sum(d.out["cases"][i]["answers"].values())) for i in ids if "same" in d.out["cases"][i]]

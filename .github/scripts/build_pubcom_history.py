@@ -45,11 +45,20 @@ FIELD_WORDS = (
     ("work", ("文化", "スポーツ", "観光", "産業", "商工", "企業", "農業", "生涯学習")),
 )
 KEYS = ("id", "title", "full", "start", "end", "dept", "people", "opinions", "by", "by_unit", "field", "theme", "tag",
-        "result_date", "url", "src")
+        "result_date", "final", "final_by", "answers", "changed", "chg", "url", "src")
+# 市のページから消えても前の値を残す項目と、値が変わったときに前の値と日付を chg に書きとめる項目（2026-12-29 ユーザー指示
+# 「案件が更新されるごとに内容を更新して保存しておく」）
+KEEP = ("start", "end", "dept", "people", "opinions", "by", "result_date")
+LOGGED = ("start", "end", "people", "opinions")
+OUTCOMES = "data/pubcom_outcomes.json"
+RESULT_DIR = "data/pubcom_result"
 DESCRIPTION = ("これまでのパブリックコメントの全案件（自動生成・手編集不可）。.github/scripts/build_pubcom_history.py が "
                "data/pubcom_past.json（手で入力した平成19〜令和6年度）と data/pubcom.json の gen（令和7年度から、自動）から作る。"
                "一度載せたものは消さない（2026-12-29 ユーザー指示）。people は意見を出した人数、opinions は意見の件数"
                "（無いものは市の公表が見つかっていない）。start が年月・年度だけの案件は日付が確かめられていない。by は出し方の内訳で、by_unit が opinions の案件は件数で書かれている。"
+               "final は計画・条例として決まった日・月（yes＝決まったが時期は市のページに書かれていない）、final_by が council のものは市議会の可決の日。"
+               "answers は市の回答の分かれ方、changed は計画が直った所の数。chg は、市のページの値があとから変わったときの記録（on＝ページの更新日、from＝前の値）。"
+               "市のページから消えた項目は前の値を残す。"
                "full は自動で載った案件の市の題名（訳は headline_i18n.json）。ほかの題名の訳は " + I18N_DIR + "/<言語>.json。")
 
 
@@ -102,6 +111,33 @@ def auto_items(extra):
     return out
 
 
+def outcomes():
+    """案件ごとの、市の回答の分かれ方と、計画が直った所の数。手で入力したものと、自動で作った結果の要約から。"""
+    o = load(OUTCOMES, {})
+    out = {cid: {"answers": {k: v for k, v in x["answers"].items() if v}} for cid, x in o.get("cases", {}).items()}
+    for x in o.get("changes", []):
+        out.setdefault(x["case"], {})["changed"] = out.get(x["case"], {}).get("changed", 0) + 1
+    for name in sorted(os.listdir(RESULT_DIR)) if os.path.isdir(RESULT_DIR) else []:
+        r = load(os.path.join(RESULT_DIR, name), {})
+        if r.get("kinds") and str(r.get("id")) not in out:
+            out[str(r["id"])] = {"answers": {k: v for k, v in r["kinds"].items() if v and k != "same"}, "changed": len(r.get("fix", []))}
+    return {k: {a: b for a, b in v.items() if b} for k, v in out.items()}
+
+
+def keep_fields(cur, old, on):
+    """市のページから消えた項目は前の値を残し、変わった項目は前の値を書きとめる。"""
+    for k in KEEP:
+        if k in old and cur.get(k) in (None, "", {}):
+            cur[k] = old[k]
+    log = list(old.get("chg", []))
+    for k in LOGGED:
+        if k in old and k in cur and old[k] != cur[k]:
+            log.append({"k": k, "on": on, "from": old[k], "to": cur[k]})
+    if log:
+        cur["chg"] = log
+    return cur
+
+
 def merge(past, old):
     pages = past.get("year_pages", {})
     hand = []
@@ -112,6 +148,7 @@ def merge(past, old):
             x["url"] = u
         hand.append(x)
     autos = {x["id"]: x for x in auto_items(past.get("auto", {}))}
+    updated = {g["id"]: g.get("updated_at") or "" for g in load("data/pubcom.json", {}).get("gen", [])}
     for o in old:
         if not o.get("full"):
             continue
@@ -124,11 +161,14 @@ def merge(past, old):
                 x["url"] = u
             x.update(past.get("auto", {}).get(o["id"], {}))
             autos[o["id"]] = x
-        elif o.get("result_date") and cur.get("result_date"):
+            continue
+        keep_fields(cur, o, updated.get(o["id"], ""))
+        if o.get("result_date") and cur.get("result_date"):
             # 市のページはあとから直されることがある。結果を公表した日は、はじめに読んだ日のまま
             cur["result_date"] = min(o["result_date"], cur["result_date"])
-    items = []
+    items, res = [], outcomes()
     for x in hand + list(autos.values()):
+        x.update(res.get(x["id"], {}))
         u = article_url(x.get("url"), OUTPUT) if x.get("url") else None
         x.pop("url", None)
         if u:
@@ -168,6 +208,9 @@ def problems(items):
                 out.append(f"{n}の出し方の合計 {sum(x['by'].values())} が {want} と合わない")
         if x.get("result_date") and x["result_date"] <= x["end"]:
             out.append(f"{n}の結果の日が募集の終わりより前")
+        f = x.get("final")
+        if f and f != "yes" and not (re.fullmatch(r"\d{4}-\d{2}(-\d{2})?", f) and f[:7] >= x["end"][:7]):
+            out.append(f"{n}の決まった時期 {f} が読めないか、募集の終わりより前")
     return out
 
 
@@ -176,9 +219,19 @@ def lost(items):
         prev = json.loads(subprocess.check_output(["git", "show", f"HEAD:{OUTPUT}"], stderr=subprocess.DEVNULL))["items"]
     except (subprocess.CalledProcessError, OSError, ValueError, KeyError):
         return []
-    have = {(x["title"], x["start"]) for x in items} | {x["id"] for x in items if x.get("full")}
-    return [f"「{x['title']}」（{x['start']}）の記録が消えた。一度載せた案件は消さない"
-            for x in prev if (x["title"], x["start"]) not in have and x["id"] not in have]
+    have, out = {x["id"]: x for x in items}, []
+    for x in prev:
+        n = f"「{x['title']}」（{x['start']}）"
+        cur = have.get(x["id"])
+        if cur is None:
+            out.append(f"{n}の記録が消えた。一度載せた案件は消さない")
+            continue
+        gone = [k for k in KEYS if k in x and k not in cur and k != "url"]
+        if gone:
+            out.append(f"{n}の項目 {'・'.join(gone)} が消えた。一度書きとめた項目は消さない")
+        if len(cur.get("chg", [])) < len(x.get("chg", [])):
+            out.append(f"{n}の変更の記録 chg が減った")
+    return out
 
 
 def missing_i18n(items):
