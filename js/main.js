@@ -6647,6 +6647,99 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
     });
 })();
 
+/* ===== PUBCOM HISTORY（pubcom.html#cases と要約ページ pubcom/<ID>.html「これまでの意見募集」。2026-12-29 ユーザー指示）=====
+   平成19年度からの全案件を、高さの決まった枠の中に新しい順で並べる。data/pubcom_history.json は
+   .github/scripts/build_pubcom_history.py の生成物で、一度載せた案件は消さない。
+   ・案件名：日本語以外は data/pubcom_history_i18n/<言語>.json（短い案件名の訳）、無ければ data/headline_i18n.json（自動で載った案件の見出しの訳）。
+     訳のファイルがまだ無い言語は英語。担当課は日本語のまま
+   ・人数の棒は、一覧でいちばん多い案件を 100% とした長さ。数字を必ず添え、棒は読み上げない（aria-hidden）
+   ・要約ページでは、いま読んでいる案件に印を付け、枠の中でそこまで送る（ページは動かさない） */
+(function () {
+  var box = document.getElementById('pch');
+  if (!box) return;
+  var list = document.getElementById('pch-scroll'), q = document.getElementById('pch-q');
+  var cur = document.documentElement.getAttribute('data-pcs-id') || '';
+  var lang = window.KomakiLang(), loc = {ja: 'ja-JP', en: 'en-US', pt: 'pt-BR', es: 'es-419', tl: 'fil', zh: 'zh-CN', th: 'th-TH-u-ca-gregory'}[lang] || lang;
+  function s(k) { var e = box.querySelector('[data-p="' + k + '"]'); return e ? e.textContent.trim() : ''; }
+  function esc(t) { return String(t == null ? '' : t).replace(/[&<>"]/g, function (c) { return {'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]; }); }
+  function norm(t) { t = String(t || ''); return (t.normalize ? t.normalize('NFKC') : t).toLowerCase().replace(/\s+/g, ''); }
+  function json(u) { return fetch(u).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); }
+  function day(iso) {
+    var p = iso.split('-');
+    return new Date(+p[0], +p[1] - 1, +p[2]).toLocaleDateString(loc, {year: 'numeric', month: lang === 'ja' ? 'long' : 'short', day: 'numeric'});
+  }
+  function fy(iso) { var y = +iso.slice(0, 4); return iso.length === 4 || +iso.slice(5, 7) >= 4 ? y : y - 1; }
+  function era(y) { return y < 2019 ? '平成' + (y - 1988) : '令和' + (y === 2019 ? '元' : y - 2018); }
+  function fyLabel(y) { var t = s('fy').replace('{y}', y); return lang === 'ja' ? era(y) + '年度（' + t + '）' : t; }
+  var num = new Intl.NumberFormat(loc), items = [], sums = {}, max = 1, today = new Date().toLocaleDateString('sv-SE');
+
+  function row(it) {
+    var open = !!it.end && it.start <= today && today <= it.end, wait = !open && it.people == null && it.full && it.start <= today;
+    var name = it.url && /^https:\/\/www\.city\.komaki\.aichi\.jp\/admin\/shisei\/shisei\/2\/[\w\/]+\.html$/.test(it.url)
+      ? '<a class="pch-name" href="' + esc(it.url) + '" target="_blank" rel="noopener">' : '<span class="pch-name">';
+    // 訳した名前には data-hl で日本語の原題を持たせる（原文の併記を選んだ人に添えるため）
+    name += '<span' + (it.tr ? ' lang="' + it.trLang + '" data-hl="' + esc(it.title) + '"' : ' lang="ja"') + '>' + esc(it.tr || it.title) + '</span>' + (it.url ? '</a>' : '</span>');
+    var n = it.people == null
+      ? '<span class="pch-none">' + esc(open ? '' : s(wait ? 'wait' : 'none')) + '</span>'
+      : '<span class="pch-bar" aria-hidden="true"><i style="inline-size:' + (it.people / max * 100).toFixed(1) + '%"></i></span>' +
+        '<span class="pch-n"><b>' + esc(s('p').replace('{p}', num.format(it.people))) + '</b>' +
+        (it.opinions ? ' <span>' + esc(s('o').replace('{o}', num.format(it.opinions))) + '</span>' : '') + '</span>';
+    return '<li class="pch-item' + (it.id === cur ? ' pch-item--now" aria-current="true' : '') + '">' +
+             '<div class="pch-main">' + name +
+               (open ? ' <span class="pc-state pc-state--open">' + esc(s('open')) + '</span>' : '') +
+               (it.id === cur ? ' <span class="pch-now">' + esc(s('now')) + '</span>' : '') +
+               '<span class="pch-meta">' + esc(it.end ? day(it.start) + (lang === 'ja' || lang === 'zh' ? '〜' : ' – ') + day(it.end) : s('nodate')) +
+                 (it.dept ? ' ・ <span lang="ja" translate="no">' + esc(it.dept) + '</span>' : '') + '</span>' +
+               (sums[it.id] && it.id !== cur ? '<a class="pch-sum" href="pubcom/' + esc(it.id) + '.html">' + esc(s('sum')) + '</a>' : '') +
+             '</div><div class="pch-num">' + n + '</div></li>';
+  }
+  function draw() {
+    var w = norm(q.value), last = null, n = 0, html = '';
+    items.forEach(function (it) {
+      if (w && it.key.indexOf(w) === -1) return;
+      var y = fy(it.start);
+      if (y !== last) {
+        if (last !== null) html += '</ul>';
+        // 案件が見つからない年度は、飛ばさずに「見つかっていない」と書く（0件とは言いきれないため）
+        for (var g = last - 1; last !== null && !w && g > y; g--) html += '<h3 class="pch-fy">' + esc(fyLabel(g)) + '</h3><p class="pch-gap">' + esc(s('gap')) + '</p>';
+        html += '<h3 class="pch-fy">' + esc(fyLabel(y)) + '</h3><ul class="pch-list">'; last = y;
+      }
+      html += row(it); n++;
+    });
+    list.innerHTML = n ? html + '</ul>' : '<p class="school-empty">' + esc(s('empty')) + '</p>';
+    document.getElementById('pch-count').textContent = s('count').replace('{all}', num.format(items.length)).replace('{n}', num.format(n));
+    list.scrollTop = 0;
+    if (window.KomakiOrigHl) window.KomakiOrigHl(list);
+  }
+  Promise.all([
+    json('./data/pubcom_history.json'),
+    json('./data/pubcom_summary_index.json').catch(function () { return {}; }),
+    lang === 'ja' ? {} : window.KomakiHeadline.load()
+  ]).then(function (r) {
+    var tl = (r[0].langs || []).indexOf(lang) !== -1 ? lang : 'en';
+    (r[1].ids || []).forEach(function (x) { sums[x] = true; });
+    return (lang === 'ja' ? Promise.resolve({}) : json('./data/pubcom_history_i18n/' + tl + '.json').catch(function () { return {}; })).then(function (t) {
+      items = (r[0].items || []).filter(function (x) { return x.title && x.start; });
+      items.forEach(function (it) {
+        var h = it.full && r[2][it.full], own = t.titles && t.titles[it.title];
+        if (h && h[lang] && !(own && tl === lang)) { it.tr = h[lang]; it.trLang = lang; }
+        else if (own) { it.tr = own; it.trLang = tl; }
+        if (it.people > max) max = it.people;
+        it.key = norm([it.title, it.tr, it.dept, fyLabel(fy(it.start)), it.start.slice(0, 4)].join(' '));
+      });
+      q.placeholder = s('ph');
+      draw();
+      document.getElementById('pch-tools').hidden = false;
+      q.addEventListener('input', draw);
+      var me = list.querySelector('.pch-item--now');
+      if (me) list.scrollTop = Math.max(0, me.offsetTop - list.offsetTop - 60);
+    });
+  }).catch(function () {
+    // 読めなければ、JS なしの日本語の一覧（pubcom.html）をそのまま残す
+    if (!list.querySelector('.pch-item')) list.innerHTML = '<p class="official-news-error">' + esc(s('error')) + '</p>';
+  });
+})();
+
 /* ===== NEARBY KOMAKI（about.html#nearby「ほかの地区や、となりのまちでは？」の小牧市のほかの地区の一覧）=====
    2026-11-07 追加（ユーザー指示「随時更新されるように」）。data/nearby_komaki.json は
    .github/scripts/build_nearby_komaki.py が fetch_news.py のスナップショット（303-719-<地区>-*）から

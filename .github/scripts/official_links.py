@@ -23,6 +23,7 @@ ARTICLE_SCOPES = {
     "data/nearby_komaki.json": (CITY, "/admin/soshiki/kyoiku/kyouikusoumu/303/719/"),
     "data/kasugai_reorg.json": (KASUGAI, "/kosodate/kyouiku/school/1009208/"),
     "data/pubcom.json": (CITY, "/admin/shisei/shisei/2/"),   # パブリックコメント（2026-12-02）
+    "data/pubcom_history.json": (CITY, "/admin/shisei/shisei/2/"),   # これまでの意見募集の一覧（2026-12-29）
 }
 
 _URL_RE = re.compile(r"^https://([^/?#]+)(/[^?#\s\"'<>]*)$")

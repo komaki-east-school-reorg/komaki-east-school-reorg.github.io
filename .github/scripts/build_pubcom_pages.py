@@ -421,7 +421,7 @@ def page(cid, s, case, ja, frame, lib, res=None):
     </div>
   </section>
 
-{frame["contact"]}  <section class="section related">
+{frame["cases"]}{frame["contact"]}  <section class="section related">
     <div class="container">
       <h2 class="related-h" data-i18n="related_h">{k("related_h")}</h2>
       <div class="related-list">
@@ -444,7 +444,12 @@ def frame_parts():
         footer = footer.replace(f'<script src="js/{name}.js"></script>\n', "")
     return {
         "header": chunk(text, '<div class="notice-banner"', "<main>"),
-        "contact": chunk(text, '  <section class="section" id="contact">', '  <section class="section related">'),
+        # これまでの意見募集の枠（2026-12-29）。静的な一覧は毎日変わるので写さず、JS なしのときは pubcom.html へ案内する
+        "cases": re.sub(r"[ \t]*<!-- PCH-STATIC.*?-->\n(?:.*?<!-- PCH-STATIC:END -->\n)?",
+                        '          <noscript><p><a href="pubcom.html#cases" data-i18n="pch_noscript">これまでの意見募集の一覧を見る →</a></p></noscript>\n',
+                        chunk(text, '  <section class="section section-alt" id="cases">', '  <section class="section" id="about-tool">'), count=1, flags=re.S)
+        .replace('class="section section-alt" id="cases"', 'class="section" id="cases"', 1),
+        "contact": chunk(text, '  <section class="section section-alt" id="contact">', '  <section class="section related">'),
         "share": chunk(text, '  <!-- ===== このページを共有する', "</main>"),
         "footer": footer,
     }

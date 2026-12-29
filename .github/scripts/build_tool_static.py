@@ -9,7 +9,8 @@
                 この案件で意見文をつくる）。元は data/pubcom.json の gen（ジェネレータが選ばせる全案件）と、
                 data/pubcom_summary_index.json の控え（募集が終わっても要約ページは残すため）。
                 市のページへのリンクは張らない（サイトの中だけ）。募集中かどうかは pubcom.js の openCases() と同じく
-                「始まり ≦ 今日（日本時間）≦ 終わり」で決める。終わった案件は要約ページのあるものだけを別の一覧に。
+                「始まり ≦ 今日（日本時間）≦ 終わり」で決める。#cases の「これまでの意見募集」の一覧も、
+                data/pubcom_history.json（build_pubcom_history.py）から日本語で書く（2026-12-29）。終わった案件は要約ページのあるものだけを別の一覧に。
                 今日の日付で中身が変わるので、毎朝の fetch-news.yml で作り直す（--check も今日の日付で比べる）。
   quiz.html   ：#east-quiz の直後に「テーマと問題の例」（テーマ名・問題数・問いを1つ）。**答えは出さない**
                 （ユーザー決定）。サイトの中に確かめ先（more）がある問いを優先し、その飛び先へのリンクを付ける
@@ -27,8 +28,12 @@ import collections
 import datetime
 import html
 import json
+import os
 import re
 import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from build_pubcom_history import fiscal_year  # noqa: E402
 
 BEGIN = "<!-- TOOL-STATIC:BEGIN（build_tool_static.py が生成。手で直さない） -->"
 END = "<!-- TOOL-STATIC:END -->"
@@ -147,6 +152,50 @@ def pubcom_block():
     return lines
 
 
+PCH_BEGIN = "<!-- PCH-STATIC:BEGIN（build_tool_static.py が生成。手で直さない） -->"
+PCH_END = "<!-- PCH-STATIC:END -->"
+PCH_RE = re.compile(r"[ \t]*<!-- PCH-STATIC(?::BEGIN.*?<!-- PCH-STATIC:END)? ?-->\n", re.S)
+
+
+def era(y):
+    """2025 → 令和7年度（2025年度）"""
+    n = f"平成{y - 1988}" if y < 2019 else "令和" + ("元" if y == 2019 else str(y - 2018))
+    return f"{n}年度（{y}年度）"
+
+
+def history_block():
+    """これまでの意見募集（pubcom.html#cases）の、JavaScript なしで読む一覧。"""
+    items = load("data/pubcom_history.json")["items"]
+    ids, now, lines, fy = set(load("data/pubcom_summary_index.json").get("ids", [])), today(), [], None
+    for c in items:
+        y = fiscal_year(c["start"])
+        if y != fy:
+            if fy is not None:
+                lines.append("</ul>")
+                for g in range(fy - 1, y, -1):
+                    lines += [f'<h3 class="pch-fy">{era(g)}</h3>', '<p class="pch-gap">市の一覧にも広報にも、案件が見つかっていません。</p>']
+            lines += [f'<h3 class="pch-fy">{era(y)}</h3>', '<ul class="pch-list">']
+            fy = y
+        name = esc(c["title"])
+        if c.get("url"):
+            name = f'<a href="{esc(c["url"])}" target="_blank" rel="noopener">{name}</a>'
+        n = ("" if "people" not in c else f'・{c["people"]}人' + (f'・意見{c["opinions"]}件' if c.get("opinions") else ""))
+        if c["start"] <= now <= c.get("end", ""):
+            n = "・募集中"
+        when = f'{jdate(c["start"])}〜{jdate(c["end"])}' if c.get("end") else "募集の日付は未確認"
+        tail = f'　<a href="pubcom/{c["id"]}.html">要約を読む →</a>' if c["id"] in ids else ""
+        lines.append(f'<li class="pch-item"><span class="pch-name">{name}</span>（{when}・{esc(c.get("dept", ""))}{n}）{tail}</li>')
+    return lines + ["</ul>"]
+
+
+def render_history(src):
+    ind = " " * 10
+    block = ind + PCH_BEGIN + "\n" + "".join(ind + x + "\n" for x in history_block()) + ind + PCH_END + "\n"
+    if len(PCH_RE.findall(src)) != 1:
+        raise SystemExit("pubcom.html: これまでの意見募集（PCH-STATIC）の場所が見つからない")
+    return PCH_RE.sub(lambda _: block, src, count=1)
+
+
 def quiz_block():
     items, total = quiz_items()
     lines = ['<div class="tool-static" id="quiz-static">',
@@ -167,6 +216,8 @@ def quiz_block():
 
 def render(page, src):
     base = BLOCK_RE.sub("", src)
+    if page == "pubcom.html":
+        base = render_history(base)
     body = pubcom_block() if page == "pubcom.html" else quiz_block()
     if page == "pubcom.html":
         anchor = ANCHOR[page]

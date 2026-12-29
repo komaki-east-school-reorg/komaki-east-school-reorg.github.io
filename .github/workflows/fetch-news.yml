@@ -107,6 +107,11 @@ jobs:
       - name: Build public comment list
         run: python3 .github/scripts/build_pubcom.py
 
+      # これまでの意見募集の全案件（pubcom.html#cases と要約ページの一覧。2026-12-29）。上の pubcom.json と、手で入力した
+      # 平成19〜令和6年度の記録（data/pubcom_past.json）から作る。一度載せた案件は消さない。市サーバへは行かない。
+      - name: Record past public comments
+        run: python3 .github/scripts/build_pubcom_history.py
+
       # 小牧市の、篠岡地区以外の地区の学校再編の掲載（about.html「ほかの地区や、となりのまちでは？」。2026-11-07）。
       # これも市サーバへは行かず、直前の fetch_news.py のスナップショットを読むだけ。
       - name: Build nearby-district list (Komaki)
@@ -280,7 +285,7 @@ jobs:
         id: report
         if: steps.fetch.outputs.changed == 'true' || steps.newsletters.outputs.changed == 'true'
         run: |
-          git add data/news.json data/official_pages ':!data/official_pages/kasugai' data/community_events.json data/community_history.json data/tobu_actions.json data/toshikeikaku_east.json data/pubcom.json data/nearby_komaki.json data/site-updates.json data/weekly.json feed.xml calendar.*.ics
+          git add data/news.json data/official_pages ':!data/official_pages/kasugai' data/community_events.json data/community_history.json data/tobu_actions.json data/toshikeikaku_east.json data/pubcom.json data/pubcom_history.json data/nearby_komaki.json data/site-updates.json data/weekly.json feed.xml calendar.*.ics
           if git diff --staged --quiet -- data/official_pages; then
             echo "pages_changed=false" >> "$GITHUB_OUTPUT"
           else

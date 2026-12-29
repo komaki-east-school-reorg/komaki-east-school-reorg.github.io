@@ -106,6 +106,7 @@ The bottom of **`community.html`** lists the city's community-council event anno
 - **更新履歴**：新しくピックアップした案件（募集が終わっていないもの）を1行（「「<短い題>」の意見募集を掲載」、`auto_key: "pubcom:<ページID>"`、`link: community.html#pubcom`）。生成モードのときだけ。
 - 見出しは元の案件のページへ直リンク（`official_links.py` の `data/pubcom.json` の範囲）。出典の索引 `.../shisei/shisei/2/index.html` は許可URL（community.html と js/main.js だけ）。題名は日本語以外で `headline_i18n.json` の訳（`current_headlines()` に追加済み）。担当課は日本語のまま。FETCH STATUS の `MAP` に `pubcom-container`。
 - 【事実】だけの欄。当サイトの見方は書かない。
+- **これまでの一覧へ**（2026-12-29）：`build_pubcom.py` のすぐあとに `build_pubcom_history.py` が `data/pubcom_history.json` を作る（市サーバへは行かない。人数・件数・出し方は `pubcom_result.counts_for`、結果の日は案件ページの更新日で、はじめに読んだ日のまま）。詳しくは `docs/claude/pages-other.md`。
 - **ツールのページへ**（2026-12-15）：`fetch-news.yml` の「Refresh static text of tool pages」が毎日 `build_tool_static.py` を回し、pubcom.html の「いま意見を募集している案件」（JS なしで読む本文）を作り直す（docs/claude/seo.md「ツールのページを単独で見つけてもらう」）。
 
 ## パブリックコメント案件の要約ページ（`.github/workflows/pubcom-summary.yml`、2026-12-06）

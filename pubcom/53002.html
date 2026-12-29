@@ -336,7 +336,41 @@
     </div>
   </section>
 
-  <section class="section" id="contact">
+  <section class="section" id="cases">
+    <div class="container">
+      <h2 class="section-title ill-h ill-h--archive" id="cases-h" data-i18n-html="pch_h">これまでの意見募集<small>Past Public Comments</small></h2>
+      <p class="section-lead" data-i18n="pch_lead">平成19年度からの、小牧市のパブリックコメントの案件です。市のサイトから消えた案件も、公開の記録と広報こまきで確かめて残しています。</p>
+      <div class="pch" id="pch">
+        <div class="pch-tools" id="pch-tools" hidden>
+          <label class="pch-label" for="pch-q" data-i18n="pch_filter">案件名・担当課・年度で絞り込む</label>
+          <input type="search" id="pch-q" autocomplete="off" dir="auto">
+          <span class="pch-count" id="pch-count" role="status"></span>
+        </div>
+        <div class="past-ev-scroll pch-scroll" id="pch-scroll" tabindex="0" role="region" aria-labelledby="cases-h">
+          <noscript><p><a href="pubcom.html#cases" data-i18n="pch_noscript">これまでの意見募集の一覧を見る →</a></p></noscript>
+        </div>
+        <p class="pch-src"><span data-i18n="pch_src">出典：</span><a href="https://www.city.komaki.aichi.jp/admin/shisei/shisei/2/index.html" target="_blank" rel="noopener" data-i18n="pch_src_city">小牧市「パブリックコメント」</a>／<a href="https://web.archive.org/web/20201126205005/https://www.city.komaki.aichi.jp/admin/shisei/shisei/2/7373.html" target="_blank" rel="noopener" data-i18n="pch_src_h">平成19〜30年度の実施状況（保存された写し）</a>／<a href="https://web.archive.org/web/20201126215046/https://www.city.komaki.aichi.jp/admin/shisei/shisei/2/h30_1/index.html" target="_blank" rel="noopener" data-i18n="pch_src_r1">令和元年度の実施状況（保存された写し）</a>／<span data-i18n="pch_src_koho">令和2〜6年度は、市の実施状況・案件ページの写しと「広報こまき」</span></p>
+        <div id="pch-strings" hidden>
+          <span data-p="p" data-i18n="pch_s_people">{p}人</span>
+          <span data-p="o" data-i18n="pch_s_opinions">意見{o}件</span>
+          <span data-p="none" data-i18n="pch_s_none">人数は未確認</span>
+          <span data-p="gap" data-i18n="pch_s_gap">市の一覧にも広報にも、案件が見つかっていません。</span>
+          <span data-p="nodate" data-i18n="pch_s_nodate">募集の日付は未確認</span>
+          <span data-p="open" data-i18n="pch_s_open">募集中</span>
+          <span data-p="wait" data-i18n="pch_s_wait">結果の公表待ち</span>
+          <span data-p="now" data-i18n="pch_s_now">いま読んでいる案件</span>
+          <span data-p="fy" data-i18n="pch_s_fy">{y}年度</span>
+          <span data-p="sum" data-i18n="pch_s_sum">要約を読む →</span>
+          <span data-p="count" data-i18n="pch_s_count">{all}件のうち{n}件</span>
+          <span data-p="empty" data-i18n="pch_s_empty">あてはまる案件はありません。</span>
+          <span data-p="error" data-i18n="pch_s_error">一覧を読み込めませんでした。</span>
+          <span data-p="ph" data-i18n="pch_s_ph">例：図書館</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="contact">
     <div class="container">
       <h2 class="section-title ill-h ill-h--phone" data-i18n-html="pcg_contact_h">問い合わせ先<small>Who to Contact</small></h2>
       <p class="section-lead" data-i18n="contact_rel_lead">このページの内容に関係する市・県・国の部署です。番号は各部署が公表しているものです（2026年9月現在）。</p>

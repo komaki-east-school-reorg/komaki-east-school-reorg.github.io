@@ -3,6 +3,13 @@
   "updates": [
     {
       "date": "2026-12-29",
+      "type": "feature",
+      "ja": "これまでのパブリックコメント144件の一覧をパブコメジェネレータに追加",
+      "en": "List of 144 past public comment periods added to the comment generator",
+      "link": "pubcom.html#cases"
+    },
+    {
+      "date": "2026-12-29",
       "type": "content",
       "ja": "「地域のレガシー」を「東部の記録を読む」のページへまとめて掲載",
       "en": "Local Heritage now on the “Reading the Records of the East” page",

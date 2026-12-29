@@ -41,6 +41,8 @@ GitHub の Issue（通知メールが届きます）と、メールで届きま�
 - **Instagram**（地域の取組）は機械で読むことが禁じられているので、人が見て反映します。
 - **パブコメジェネレータの箇所の中身**（`data/pubcom_gen/cases/<ID>.json`）：新しい意見募集が拾われたら、Actions の「Public Comment Summary」の `gen_case` が自動で作ります（書き方は `docs/claude/pubcom-gen-brief.md`）。手で直すときも同じ書き方で、`check_pubcom_gen.py` を通します。無くても共通の質問だけで動きます。
 
+- **これまでの意見募集の一覧**（`data/pubcom_past.json`）：令和7年度からの案件は自動で足されます。年度が終わって市の案件ページが消えても記録は残ります。市が年度ごとの実施状況のページを作ったら、`year_pages` に1行足すとリンクがそこへ向きます。
+
 ## 4. 直すときの手順
 
 ```bash

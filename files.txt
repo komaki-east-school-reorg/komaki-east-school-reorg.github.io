@@ -168,6 +168,7 @@ sitemap.txt                 URL だけを1行に1つ並べた軽いサイトマ�
 .github/scripts/build_llms.py       llms.txt / llms-full.txt を生成する。build_search_index.py のあとに実行。--check で鮮度検証（auto_gates.py check 30）。
 .github/scripts/build_static_seo.py 各ページ <head> の SEO:BEGIN〜END に WebPage・BreadcrumbList（faq.html は FAQPage も）の JSON-LD を書く。（pubcom.html は WebApplication・quiz.html は Quiz も、2026-12-15）--check（auto_gates.py check 31 は警告だけ、site_lint.py が週1回知らせる）。
 .github/scripts/build_tool_static.py pubcom.html・quiz.html の TOOL-STATIC:BEGIN〜END に、JavaScript なしで読む本文（募集中の案件／クイズのテーマと問いの例、日本語）を書く。毎朝 fetch-news.yml が実行。--check（site_lint.py が知らせる）。
+.github/scripts/build_pubcom_history.py data/pubcom_history.json を生成する（これまでの意見募集の全案件）。毎朝 fetch-news.yml が実行。--check は auto_gates.py check 36。
 .github/scripts/build_crosslinks.py  data/crosslinks/ を生成する（関連リンク）。build_search_index.py のあとに実行してコミットすること。--check で鮮度検証のみ（auto_gates.py check 27）、--show で選ばれた組み合わせを一覧。
 .github/scripts/build_qr.py         共有欄の「QR」ボタンが使うQRコード（qr/<ページ>.<言語>.svg）を生成する。segnoが必要（pip install segno）。--check で鮮度検証のみ。
 .github/scripts/auto_gates.py       自動更新のガードレール検証（編集範囲・スキーマ・ja/enキー一致・こどもモード1行の長さ・ページ別辞書の鮮度・外部リンク規則・出典実在チェック）。exit 0=合格/3=変更なし/1=不合格。
@@ -222,6 +223,9 @@ data/quiz_facts.json クイズの「組み立てる問題」の元（手で直�
 pubcom/<ID>.html     パブリックコメント案件の要約ページ（2026-12-06、自動生成・手編集不可）。build_pubcom_pages.py が data/pubcom_summary/<ID>.json から作る。外国語は js/main.js の PUBCOM SUMMARY が描き直す
 data/pubcom_summary/<ID>.json  要約ページの中身（pubcom-summary.yml の AI が書き、check_pubcom_summary.py と監査AIを通ったもの）。14言語、【事実】の quote は ja だけで画面には出さない
 data/pubcom_summary_index.json 要約ページのある案件のページID（自動生成）。community.html#pubcom と pubcom.html が「要約を読む」の有無に使う
+data/pubcom_past.json  これまでの意見募集のうち平成19〜令和6年度の130件（手で入力、2026-12-29）。人数・件数・出し方・分野・出どころ。自動の案件の補い（auto）と年度のページ（year_pages）も
+data/pubcom_history.json これまでの意見募集の全案件（自動生成・手編集不可）。build_pubcom_history.py が pubcom_past.json と pubcom.json から作る。pubcom.html#cases と要約ページの一覧が読む
+data/pubcom_history_i18n/<言語>.json 上の案件名の訳（短い名前がキー）
 data/official_pages/pubcom_cases/  意見募集の案件の添付PDF（計画案）の本文（自動生成・手編集不可）。fetch_pdf_docs.py の pubcom_cases 群。pubcom-summary.yml だけが取り込む
 .github/workflows/pubcom-summary.yml 要約のない一覧の案件を1件選び、AI の起案（ja・en）→訳（10言語）→機械検査→監査AI→自動マージで要約ページを作る。失敗は Issue 📝
                              2つ目のジョブ gen_case は、パブコメジェネレータの「箇所の中身」（data/pubcom_gen/cases/<ID>.json）を同じ手順で1日1件作る

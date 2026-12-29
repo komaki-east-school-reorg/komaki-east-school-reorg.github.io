@@ -152,7 +152,7 @@ PERMITTED_LINKS = ("303/index.html", "sasaeai/3/3_2/index.html",
 # council.html の出典欄の下だけに置く。配下の会議録・個別記事・PDF は不可のまま。
 CITY_PAGE_ONLY = {"purattofo-mu/38222.html": ("community.html",),
                   "toshikeikaku/1/index.html": ("community.html", "js/main.js"),
-                  "shisei/shisei/2/index.html": ("community.html", "js/main.js"),
+                  "shisei/shisei/2/index.html": ("community.html", "js/main.js", "pubcom.html", "pubcom-trends.html"),
                   "jp/shigikai/index.html": ("council.html",),
                   "jp/shigikai/houkoku/43556.html": ("council.html",),
                   # 8つ目＝こまき歴史発見館（文化財課、ラピオ4階。2026-10-31 ユーザー指示）。
@@ -244,6 +244,20 @@ LEGACY_SOURCES = {
     "www.pref.aichi.jp": {"/soshiki/kotsu/0000006608.html", "/soshiki/koen/keikanshigen-group2.html"},
     "www.aoi-eng.co.jp": {"/river/shounai/timei02/r022053.html", "/river/shounai/timei02/r022115.html", "/river/shounai/timei02/r022108.html", "/river/shounai/timei02/r022104.html", "/river/shounai/timei02/r022105.html", "/river/shounai/timei02/r022106.html", "/river/shounai/timei02/r022071.html", "/river/shounai/timei02/r022087.html", "/river/shounai/timei02/r022086.html"},
 }
+# 市のサイトから消えたパブリックコメントの一覧の、保存された写し（Internet Archive。2026-12-29 ユーザー承認の計画）。
+# これまでの一覧の枠（pubcom.html と、それを写す要約ページ）と傾向のページの出典行だけ。この URL だけ。
+ARCHIVE_URLS = {
+    "https://web.archive.org/web/20201126205005/https://www.city.komaki.aichi.jp/admin/shisei/shisei/2/7373.html",
+    "https://web.archive.org/web/20201126215046/https://www.city.komaki.aichi.jp/admin/shisei/shisei/2/h30_1/index.html",
+}
+ARCHIVE_PAGES = ("pubcom.html", "pubcom-trends.html")
+# これまでの意見募集の一覧にある市のページ（自動生成の data/pubcom_history.json の url と一致するものだけ）は、
+# JavaScript なしの一覧を持つ pubcom.html と、傾向のページに書いてよい（2026-12-29）
+try:
+    with open("data/pubcom_history.json", encoding="utf-8") as _f:
+        HISTORY_URLS = {x["url"] for x in json.load(_f).get("items", []) if x.get("url")}
+except (OSError, ValueError, KeyError):
+    HISTORY_URLS = set()
 YOUTUBE_LEGACY = "/watch?v=h_WC-X5YbuE"   # 地域のレガシー「新篠岡音頭」の音源。この1本だけ
 # 9本目の行政ページ＝春日井市「小中学校の適正規模等について」の索引（2026-11-07 ユーザー指示）。
 # about.html の「ほかの地区や、となりのまちでは？」の出典行だけに使う（URL は js/main.js の KASUGAI WATCH）。
@@ -281,6 +295,7 @@ PERMITTED_HOSTS = {
     "syouunji.net",                                # 祥雲寺の公式サイト（SHOUNJI_PATHS、history.html だけ）
     "akiba.busshin.or.jp",                         # 福厳寺 あきば大祭（AKIBA_PATHS、data/community_actions.json だけ）
     "www.komaki-bunka.or.jp",                      # 地域の取組の発信元（パスは BUNKA_PATHS、data/community_actions.json だけ）
+    "web.archive.org",                             # 市の消えた一覧の写し（ARCHIVE_URLS、ARCHIVE_PAGES と pubcom/ だけ）
     "maps.google.co.jp",                           # 地図の検索語リンク
     "schema.org", "www.w3.org",                    # 構造化データ・SVG の名前空間（リンクではない）
     # 地域クラブ・団体（clubs.html。PERMITTED_CLUB_SITES）
@@ -656,6 +671,10 @@ def main():
         is_dict = p.startswith("data/i18n/")
         with open(p, encoding="utf-8") as f:
             for i, line in enumerate(f, 1):
+                for u in ARCHIVE_URLS:                  # 写しの URL の中には市の URL が入っている（場所は 6b が見る）
+                    line = line.replace(u, "")
+                if p in ARCHIVE_PAGES:                  # これまでの意見募集の一覧の、市の案件のページ
+                    line = re.sub(r'href="([^"]+)"', lambda m: "" if m.group(1) in HISTORY_URLS else m.group(0), line)
                 for m in re.finditer(r"city\.komaki\.aichi\.jp[^\s\"'<)\\]*", line):
                     # 部分一致だと「…/x.pdf#303/index.html」や「?a=303/index.html」が通るので、
                     # パス（クエリ・断片を除く）が許可URLのどれかで「終わる」ことまで見る
@@ -751,6 +770,8 @@ def main():
             if p.startswith("pubcom/") and host == "www.city.komaki.aichi.jp" and \
                     in_scope(m.group(0) if m.group(0).startswith("https:") else "https:" + m.group(0), "data/pubcom.json"):
                 continue
+            if p in ARCHIVE_PAGES and m.group(0) in HISTORY_URLS:
+                continue
             # 要約ページの「ほかの市の実例」（2026-12-13 ユーザー決定）：data/pubcom_examples.json に載っている公式ページの
             # URL だけ（国・県・市の HTML に限ることは check 34 が見る）。pubcom/ の外では張らない
             if (p.startswith("pubcom/") or p == "data/pubcom_examples.json") and \
@@ -767,6 +788,11 @@ def main():
                 path = unquote(re.split(r"[?#]", m.group(2), 1)[0])
                 if path not in LEGACY_SOURCES[host] or p != "history.html":
                     host_violations.append(f"{p}: 地域のレガシーの出典以外のURL {host}{path[:60]}")
+            elif host == "web.archive.org":
+                if m.group(0) not in ARCHIVE_URLS:
+                    host_violations.append(f"{p}: 許可外の保存された写しのURL {m.group(0)[:90]}")
+                elif p not in ARCHIVE_PAGES and not p.startswith("pubcom/"):
+                    host_violations.append(f"{p}: 保存された写しへのリンクは {', '.join(ARCHIVE_PAGES)} と pubcom/ だけ")
             elif host == "www.city.kasugai.lg.jp":
                 path = re.split(r"[?#]", m.group(2), 1)[0]
                 if path not in KASUGAI_PATHS:
@@ -1196,6 +1222,17 @@ def main():
             fail(f"パブコメジェネレータ: {line}")
     else:
         ok("パブコメジェネレータの箇所の中身は合格")
+
+    # --- 36. これまでの意見募集の一覧（サイト全体を検査。2026-12-29 ユーザー指示） ---
+    # data/pubcom_history.json（平成19年度からの全案件）が最新で、一度載せた案件が消えず、日付・人数・件数・
+    # 出し方の内訳・訳のそろいに矛盾が無いか。build_pubcom_history.py --check。
+    r = subprocess.run([sys.executable, ".github/scripts/build_pubcom_history.py", "--check"],
+                       capture_output=True, text=True)
+    if r.returncode != 0:
+        for line in (r.stdout + r.stderr).strip().splitlines()[:20]:
+            fail(f"これまでの意見募集: {line}")
+    else:
+        ok("これまでの意見募集の一覧は最新")
 
     # --- 34. パブコメの「東部のいま」と「ほかの市の実例」の一覧（サイト全体を検査。2026-12-13 ユーザー指示） ---
     # どの案件でも使い回す確かめ済みの事実。原文の実在・数字・公式ページだけ・14言語・「小牧との違い」を決定的に確かめる。

@@ -4173,6 +4173,39 @@ html:lang(ja) .sn-gist { display: none; }
 @media (forced-colors: active) { .pc-state { border: 1px solid CanvasText; } .pc-state--open { outline: 2px solid Highlight; } }
 /* 募集中の案件から、パブコメジェネレータ（pubcom.html）へ */
 .pc-write { display: inline-block; margin-top: .35rem; font-size: .84rem; font-weight: 700; color: var(--primary); }
+/* これまでの意見募集の一覧（pubcom.html#cases と要約ページ。2026-12-29）。スクロールの枠は .past-ev-scroll と共通。
+   棒はいちばん多い案件を 100% とした長さで、数字を必ず添える */
+.pch { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 1rem 0 .4rem; }
+.pch-tools { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .8rem; padding: 0 1rem .8rem; }
+.pch-tools[hidden] { display: none; }
+.pch-label { font-size: .86rem; font-weight: 700; }
+.pch-tools input { flex: 1 1 12rem; max-width: 22rem; min-width: 0; padding: .45rem .7rem; font: inherit; font-size: 1rem; border: 1px solid var(--text-muted); border-radius: 8px; background: #fff; color: var(--text); }
+.pch-tools input:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.pch-count { font-size: .82rem; color: var(--text-muted); }
+.pch-scroll { max-height: 27rem; position: relative; }
+.pch-fy { position: sticky; inset-block-start: 0; z-index: 1; margin: 0; padding: .4rem .2rem; background: var(--white); font-size: .92rem; color: var(--primary); border-bottom: 2px solid var(--primary-light); }
+.pch-list { list-style: none; margin: 0 0 .8rem; padding: 0; }
+.pch-item { display: grid; grid-template-columns: minmax(0, 1fr) 13rem; gap: .2rem 1.2rem; align-items: center; padding: .6rem .2rem; border-top: 1px solid var(--border); font-size: .92rem; }
+.pch-list > .pch-item:first-child { border-top: 0; }
+.pch-name { font-weight: 700; color: var(--text); }
+a.pch-name { color: var(--primary); }
+.pch-meta { display: block; margin-top: .15rem; font-size: .8rem; color: var(--text-muted); }
+.pch-sum { display: inline-block; margin-top: .2rem; font-size: .84rem; font-weight: 700; color: var(--primary); }
+.pch-num { min-width: 0; }
+.pch-main { min-width: 0; overflow-wrap: anywhere; }
+.pch-bar { display: block; height: .6rem; background: var(--primary-light); border-radius: 0 4px 4px 0; overflow: hidden; }
+[dir="rtl"] .pch-bar { border-radius: 4px 0 0 4px; }
+.pch-bar i { display: block; height: 100%; background: var(--primary); }
+.pch-n { display: block; margin-top: .15rem; font-size: .82rem; color: var(--text); }
+.pch-n span { color: var(--text-muted); }
+.pch-none { font-size: .8rem; color: var(--text-muted); }
+.pch-gap { margin: .5rem .2rem .9rem; font-size: .82rem; color: var(--text-muted); }
+.pch-now { display: inline-block; padding: 0 .5rem; border: 1px solid var(--primary); border-radius: var(--radius-pill); font-size: .74rem; font-weight: 700; color: var(--primary); }
+.pch-item--now { background: var(--accent-light); border-inline-start: 4px solid var(--accent); padding-inline-start: .6rem; }
+.pch-src { margin: .6rem 1rem .4rem; font-size: .78rem; color: var(--text-muted); line-height: 1.8; }
+@media (max-width: 640px) { .pch-item { grid-template-columns: 1fr; } .pch-num { display: flex; flex-wrap: wrap; align-items: center; gap: .2rem .7rem; } .pch-bar { flex: 1 1 6rem; } .pch-n { margin: 0; } }
+@media (forced-colors: active) { .pch-bar { border: 1px solid CanvasText; } .pch-bar i { background: Highlight; forced-color-adjust: none; } .pch-fy { background: Canvas; } }
+@media print { .pch-tools { display: none; } .pch-fy { position: static; } }
 /* 要約ページ（pubcom/<ID>.html）へのリンクは目立つ塗りのボタン（2026-12-06 ユーザー指示「要約へのリンクが目立つように」）。
    意見募集の一覧（.pc-summary）とパブコメジェネレータの案件カード（.pcg-case-summary）で同じ見た目。
    📄 は ::before（読み上げ・原文併記に混ぜない）。強制カラーでも枠線でボタンとわかる。 */
