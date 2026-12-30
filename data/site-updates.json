@@ -25,6 +25,18 @@
       "type": "feature",
       "ja": "掲載の要望を、案内のURLが無くても送れる形に変更",
       "en": "Listing requests can now be sent without a public page",
+      "pt": "Pedido de inclusão agora pode ser enviado sem URL de página pública",
+      "vi": "Có thể gửi yêu cầu đăng tải mà không cần URL trang giới thiệu",
+      "tl": "Maaari nang ipadala ang hiling na ilista kahit walang URL ng pahina",
+      "es": "Solicitud de publicación ahora se puede enviar sin URL de página pública",
+      "zh": "申请收录无需提供介绍页网址也可提交",
+      "id": "Permintaan pencantuman kini dapat dikirim tanpa URL halaman publik",
+      "ko": "게재 요청을 안내 페이지 URL 없이도 보낼 수 있도록 변경",
+      "ne": "सार्वजनिक पृष्ठको URL बिना पनि सूचीकरण अनुरोध पठाउन मिल्ने गरी परिवर्तन",
+      "tr": "Listeleme talebi artık herkese açık sayfa URL'si olmadan gönderilebiliyor",
+      "my": "အများသိစာမျက်နှာ URL မပါဘဲလည်း ဖော်ပြရန်တောင်းဆိုမှု ပို့နိုင်အောင် ပြောင်းလဲမှု",
+      "ur": "اندراج کی درخواست اب عوامی صفحے کے URL کے بغیر بھی بھیجی جا سکتی ہے",
+      "th": "ส่งคำขอลงรายการได้โดยไม่ต้องมี URL หน้าประกาศ",
       "link": "clubs.html#request"
     },
     {
