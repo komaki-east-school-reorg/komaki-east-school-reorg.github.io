@@ -224,7 +224,7 @@ data/pubcom_gen/cases/<ID>.json  案件ごとの箇所の中身（案に書い�
 .github/scripts/test_pubcom_read.py  「書いた文から箇所を選ぶ」と要旨の当たりを、見本 pubcom_read_samples.json と実ブラウザで測る（手元で使う）
 .github/scripts/make_near_table.py  言葉の近さの表を作り直す（ふだんは回さない）
 .github/scripts/check_pubcom_gen.py  上の中身を決定的に検査（原文・数字・資料の範囲の実在、言語のそろい、誘う言い方）
-data/shops.json       東部のお店の表（約150件。shops-update.yml が毎日少しずつ確かめて直す。手でも直せる）。shops.html・対象エリアの地図・クイズの共通の元。住所・位置・営業を確かめた根拠と日付。
+data/shops.json       東部のお店の表（約150件。手で直す。毎日の自動点検 shops-update.yml は準備中）。shops.html・対象エリアの地図・クイズの共通の元。住所・位置・営業を確かめた根拠と日付。
 data/map_points.json  対象エリアの地図に載せる点（学校・施設・公園・コンビニ・活動できる場所）の台帳。手で直す。
 .github/scripts/build_map_points.py  上の台帳を data/bus_map.geojson に書き込む（ベースは変えない）。--check あり。
 .github/scripts/map_candidates.py  月1回 OpenStreetMap と見くらべ、足す・消す候補を作る（map-info.yml）。

@@ -3,6 +3,20 @@
   "updates": [
     {
       "date": "2026-12-30",
+      "type": "feature",
+      "ja": "すべての地図を、手でつかんで動かせるように（拡大も）",
+      "en": "All maps can now be dragged to move, and enlarged",
+      "link": "shops.html#find"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "content",
+      "ja": "小中一貫・中高一貫の節を、同じ項目と最新の数・動きで書き直し",
+      "en": "Combined-school sections rebuilt with matching items, latest numbers and news",
+      "link": "nationwide.html#nw-ikkan"
+    },
+    {
+      "date": "2026-12-30",
       "type": "content",
       "ja": "東部のお店マップと一覧を公開（喫茶店・医院・塾など約150か所）",
       "en": "New page: shop map and list for eastern Komaki (about 150 places)",

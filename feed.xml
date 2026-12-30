@@ -43,6 +43,14 @@
     <summary>サイトの更新履歴｜掲載の要望を、案内のURLが無くても送れる形に変更</summary>
   </entry>
   <entry>
+    <title>小中一貫・中高一貫の節を、同じ項目と最新の数・動きで書き直し</title>
+    <link rel="alternate" type="text/html" href="https://komaki-east-school-reorg.github.io/nationwide.html#nw-ikkan"/>
+    <id>tag:komaki-east-school-reorg.github.io,2026:4e7cc19467d3c260</id>
+    <updated>2026-12-30T00:00:00+09:00</updated>
+    <category term="サイトの更新履歴"/>
+    <summary>サイトの更新履歴｜小中一貫・中高一貫の節を、同じ項目と最新の数・動きで書き直し</summary>
+  </entry>
+  <entry>
     <title>地図や昔の空中写真を押すと、その場所の町名・学校・施設を表示</title>
     <link rel="alternate" type="text/html" href="https://komaki-east-school-reorg.github.io/map.html#bus-area"/>
     <id>tag:komaki-east-school-reorg.github.io,2026:ae2df1f7f6f8a1e7</id>
@@ -57,6 +65,14 @@
     <updated>2026-12-30T00:00:00+09:00</updated>
     <category term="サイトの更新履歴"/>
     <summary>サイトの更新履歴｜地名「上末」「下末」の、もう一つの読み方を追記</summary>
+  </entry>
+  <entry>
+    <title>すべての地図を、手でつかんで動かせるように（拡大も）</title>
+    <link rel="alternate" type="text/html" href="https://komaki-east-school-reorg.github.io/shops.html#find"/>
+    <id>tag:komaki-east-school-reorg.github.io,2026:85232a34cfe1fe35</id>
+    <updated>2026-12-30T00:00:00+09:00</updated>
+    <category term="サイトの更新履歴"/>
+    <summary>サイトの更新履歴｜すべての地図を、手でつかんで動かせるように（拡大も）</summary>
   </entry>
   <entry>
     <title>「活動・練習に使える場所」に、各区の会館・集会場12か所を追加</title>
@@ -315,21 +331,5 @@
     <updated>2026-12-28T00:00:00+09:00</updated>
     <category term="サイトの更新履歴"/>
     <summary>サイトの更新履歴｜パブリックコメントの一覧を「地域とまちづくり」のページへ移動</summary>
-  </entry>
-  <entry>
-    <title>パブコメジェネレータに、自由に書いた文から箇所を選ぶ機能</title>
-    <link rel="alternate" type="text/html" href="https://komaki-east-school-reorg.github.io/pubcom.html"/>
-    <id>tag:komaki-east-school-reorg.github.io,2026:36cffaa671ee6bd6</id>
-    <updated>2026-12-28T00:00:00+09:00</updated>
-    <category term="サイトの更新履歴"/>
-    <summary>サイトの更新履歴｜パブコメジェネレータに、自由に書いた文から箇所を選ぶ機能</summary>
-  </entry>
-  <entry>
-    <title>「地域とまちづくり」のページを、催し・計画・歴史の順に整理</title>
-    <link rel="alternate" type="text/html" href="https://komaki-east-school-reorg.github.io/community.html"/>
-    <id>tag:komaki-east-school-reorg.github.io,2026:2e4e23b95b1dab7d</id>
-    <updated>2026-12-28T00:00:00+09:00</updated>
-    <category term="サイトの更新履歴"/>
-    <summary>サイトの更新履歴｜「地域とまちづくり」のページを、催し・計画・歴史の順に整理</summary>
   </entry>
 </feed>

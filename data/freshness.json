@@ -500,9 +500,9 @@
   },
   "shops": {
    "shops_find_h": {
-    "by": "auto",
+    "by": "hand",
     "days": 30,
-    "basis": "shops-update.yml が毎日少しずつ、公式の一覧・公式サイト・開店と閉店の情報で確かめる（全店をひと回り約2週間）",
+    "basis": "公式の一覧・公式サイト・開店と閉店の情報（毎日の自動点検 shops-update.yml は準備中。できるまでは手で確かめる）",
     "checked": "2026-12-30"
    },
    "shops_kp_h": {
