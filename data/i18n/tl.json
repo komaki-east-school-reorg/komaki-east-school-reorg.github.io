@@ -4277,13 +4277,13 @@
   "ct_w_pref_shogyo": "Pagpapaunlad ng mga shopping street at lokal na komersiyo",
   "ct_w_nat_chubu": "Pagpapaunlad ng mga industriya ng distribusyon at serbisyo, suporta sa maliliit na retailer (sakop ang limang prepektura ng Chubu)",
   "rel_shops_map": "Mapa ng lugar: mga paaralan, pasilidad at parke, kada lugar",
-  "rel_shops_community": "Local events and town-planning projects",
-  "rel_shops_history": "Local heritage and specialties, and the East Komaki Quiz",
-  "meta_title_shops": "Shop Map and List: Eastern Komaki – Community Info Media",
-  "meta_desc_shops": "Find about 150 cafes, restaurants, shops, hair salons, clinics, pharmacies, study classes and gyms in Tokadai and eastern Komaki on a map and in a list.",
-  "footer_shops": "Shop Map and List",
-  "ql_shops_h": "Shop Map and List",
-  "ql_shops_p": "About 150 cafes, restaurants, shops, clinics, pharmacies and classes on a map and in a list. You can also show only the shops that accept vouchers.",
+  "rel_shops_community": "Mga lokal na event at proyekto sa pagpaplano ng bayan",
+  "rel_shops_history": "Lokal na pamana at espesyalidad, at ang East Komaki Quiz",
+  "meta_title_shops": "Mapa at listahan ng mga tindahan sa silangang Komaki – Community Info Media",
+  "meta_desc_shops": "Hanapin sa mapa at listahan ang halos 150 café, restawran, tindahan, barberya at salon, klinika, botika, tutorial class at gym sa Tokadai at silangang Komaki. Maaari ring salain ang mga tindahang tumatanggap ng voucher.",
+  "footer_shops": "Mapa at listahan ng mga tindahan",
+  "ql_shops_h": "Mapa at listahan ng mga tindahan sa silangan",
+  "ql_shops_p": "Halos 150 café, restawran, tindahan, klinika, botika at klase sa mapa at listahan. Maaari ring ipakita lamang ang mga tindahang tumatanggap ng voucher.",
   "sht_okusa": "Okusa",
   "sht_oyama": "Oyama",
   "sht_noguchi": "Noguchi",
@@ -4297,5 +4297,5 @@
   "sht_koga": "Koga",
   "sht_hikari": "Hikarigaoka",
   "shops_kp_link": "Komaki Premium Vouchers 2026 (Komaki Navi, Japanese)",
-  "shops_more_link": "See the full shop map and list, including clinics and shopping →"
+  "shops_more_link": "Tingnan ang buong mapa at listahan ng mga tindahan, kasama ang mga klinika at pamilihan →"
 }
