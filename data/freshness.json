@@ -498,6 +498,32 @@
     "checked": null
    }
   },
+  "shops": {
+   "shops_find_h": {
+    "by": "auto",
+    "days": 30,
+    "basis": "shops-update.yml が毎日少しずつ、公式の一覧・公式サイト・開店と閉店の情報で確かめる（全店をひと回り約2週間）",
+    "checked": "2026-12-30"
+   },
+   "shops_kp_h": {
+    "by": "hand",
+    "days": 120,
+    "basis": "小牧ナビの商品券の案内（2027-04-30 まで）",
+    "checked": "2026-12-30"
+   },
+   "shops_own_h": {
+    "by": "hand",
+    "days": 180,
+    "basis": "市のデジタル化支援補助金のページ、掲載の窓口",
+    "checked": "2026-12-30"
+   },
+   "contact_rel_h": {
+    "by": "hand",
+    "days": 120,
+    "basis": "data/contacts.json と各課の公表ページ（番号は毎週、機械が照合）",
+    "checked": "2026-12-30"
+   }
+  },
   "index": {
    "section_whatis": {
     "by": "hand",

@@ -1,0 +1,27 @@
+name: お店の掲載・変更・閉店の知らせ / Add, change or remove a shop
+description: 「東部のお店マップと一覧」に載せたい・直したい・やめたいとき、閉店や移転を知らせるとき / For our shop map and list
+title: "【お店の掲載】"
+labels: ["shop-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **送った内容はインターネット上に公開されます。** 自宅の住所や個人の携帯番号、お客さんの名前は書かないでください。公開したくないときは saihennavi@gmail.com へメールで送れます。
+        載せるのは、名前・種類・所在地・電話・公式サイトだけです。載せるかどうかは、運営者が確かめて決めます。掲載は無料で、推薦ではありません。
+
+        **This will be public on the internet.** Please do not include home addresses, personal mobile numbers or customers' names. To keep it private, email saihennavi@gmail.com instead. Listing is free and is not a recommendation.
+  - type: textarea
+    id: request
+    attributes:
+      label: 知らせる内容 / Details
+      value: |
+        要望（新しく載せる／内容を変える／載せるのをやめる／閉店・移転の知らせ）：
+        お店の名前：
+        種類（喫茶店、理容店など）：
+        所在地：
+        電話（お店の固定電話）：
+        公式サイト：
+        あなたは（お店の人／お客さん）：
+        伝えたいこと：
+    validations:
+      required: true

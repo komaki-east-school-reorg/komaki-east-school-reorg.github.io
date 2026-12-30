@@ -21,6 +21,7 @@ from urllib.parse import urlsplit
 
 BOOK, ARCHIVE = "data/trends.json", "data/trends_archive.json"
 OPEN, KEEP = 6, 12                       # 開いて見せる数・ページに置く数（pages の open・keep で変えられる）
+START = 3                                          # この件数がそろうまで、そのページの節を出さない
 WORD_CATS = ["all", "come", "buy", "pay", "back", "send"]
 MAX = {"t": 42, "p": 190, "n": 24, "wp": 90, "ws": 90, "wc": 90}
 OFFICIAL = re.compile(r"(^|\.)(go\.jp|lg\.jp|ed\.jp|ac\.jp)$|(^|\.)(city|pref|town|vill|metro)\.[a-z0-9.-]+\.jp$"
@@ -166,21 +167,38 @@ def render(page, book, ja):
         o += ['      <details class="td-old">', f'        <summary data-i18n="td_old">{E(ja["td_old"])}</summary>', '        <ul class="td-list">']
         o += [ln for x in items[n:] for ln in card(x, ja, book, "          ")] + ['        </ul>', '      </details>']
     d = pg["looked"]
+    if len(items) < START and pg.get("wrap"):
+        return None                                # 3件そろうまで節を出さない
     o.append(f'      <p class="gf-foot" data-i18n="td_looked" data-fill="d=@{d}">{E(ja["td_looked"].replace("{d}", month(d)))}</p>')
-    return "\n".join(o)
+    if not pg.get("wrap"):                          # council・shops はページの中の見出しの下
+        return "\n".join(o)
+    k, ill = f"trend_{page.replace('-', '_')}_h", f" ill-h ill-h--{pg['ill']}" if pg.get("ill") else ""
+    lead = [f'      <p class="td-lead" data-i18n="trend_lead">{E(ja["trend_lead"])}</p>']
+    if page in ("review", "analysis", "naze"):      # 当サイトの考えを書くページでは、ここが事実だと先に断る
+        lead.insert(0, f'      <p class="td-lead" data-i18n="trend_lead_rev">{E(ja["trend_lead_rev"])}</p>')
+    if pg["wrap"] == "h2":
+        return "\n".join([f'      <h2 class="section-title{ill}" id="trend" style="margin-top:2.5rem; margin-bottom:1.2rem;" data-i18n-html="{k}">{ja[k]}</h2>'] + lead + o)
+    return "\n".join([f'  <section class="section{" section-alt" if pg["wrap"] == "section-alt" else ""}" id="trend">', '    <div class="container">',
+                      f'      <h2 class="section-title{ill}" data-i18n-html="{k}">{ja[k]}</h2>'] + lead + o + ['    </div>', '  </section>'])
 
 
 def render_index(book, ja):
-    """トップ：全ページの「最近の動き」から新しい順に6件（1ページ1件まで）"""
-    labels, seen, o = __import__("build_search_index").PAGE_LABEL, set(), ['      <ul class="td-idx">']
-    for x in order(book["items"]):
+    """トップ：全ページの「最近の動き」から新しい順に6件（1ページ1件まで）。4ページ以上で出ているときだけ"""
+    labels, seen = __import__("build_search_index").PAGE_LABEL, set()
+    shown = {p for p in book["pages"] if render(p, book, ja)}
+    if len(shown) < 4:
+        return None
+    o = ['  <section class="section" id="trend">', '    <div class="container">',
+         f'      <h3 class="section-title sub ill-h ill-h--network" data-i18n-html="idx_trend_h">{ja["idx_trend_h"]}</h3>',
+         f'      <p class="school-lead" data-i18n="idx_trend_lead">{E(ja["idx_trend_lead"])}</p>', '      <ul class="td-idx">']
+    for x in order(x for x in book["items"] if x["page"] in shown):
         if x["page"] in seen or len(seen) == 6:
             continue
         seen.add(x["page"])
         k = labels[x["page"]]
         o.append(f'        <li><time class="gf-d" datetime="{x["date"]}">{month(x["date"])}</time> <a href="{x["page"]}.html#td-{x["id"].replace("_", "-")}" data-i18n="td_{x["id"]}_t">{E(ja[f"td_{x["id"]}_t"])}</a> '
                  f'<span class="td-pg" data-i18n="{k}">{E(re.sub(r"<[^>]+>.*", "", ja[k]))}</span></li>')
-    return "\n".join(o + ['      </ul>'])
+    return "\n".join(o + ['      </ul>', '    </div>', '  </section>'])
 
 
 def render_words(book, ja):
@@ -204,7 +222,7 @@ def render_words(book, ja):
 
 
 def live(page, mark, body):
-    return re.subn(rf"(<!-- LIVE:{mark}:BEGIN[^>]*-->\n).*?( *<!-- LIVE:{mark}:END -->)", lambda m: m[1] + body + "\n" + m[2], page, flags=re.S)
+    return re.subn(rf"(<!-- LIVE:{mark}:BEGIN[^>]*-->\n).*?( *<!-- LIVE:{mark}:END -->)", lambda m: m[1] + (body + "\n" if body else "") + m[2], page, flags=re.S)
 
 
 def main():
@@ -213,9 +231,8 @@ def main():
     if bad:
         print("\n".join("NG: " + b for b in bad))
         return 1
-    jobs = [(p + ".html", "trend", render(p, book, ja)) for p in book["pages"] if any(x["page"] == p for x in book["items"])]
-    if len({x["page"] for x in book["items"]}) >= 4:      # トップにまとめるのは、4ページ以上に話題があるときだけ
-        jobs += [("index.html", "trend", render_index(book, ja))]
+    jobs = [(p + ".html", "trend", render(p, book, ja)) for p in book["pages"] if "LIVE:trend:BEGIN" in (open(f"{p}.html", encoding="utf-8").read() if os.path.exists(f"{p}.html") else "")]
+    jobs.append(("index.html", "trend", render_index(book, ja)))
     if book.get("words"):
         jobs.append(("shops.html", "words", render_words(book, ja)))
     code = 0

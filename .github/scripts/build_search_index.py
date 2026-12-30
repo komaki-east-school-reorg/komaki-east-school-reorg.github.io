@@ -33,7 +33,7 @@ SKIP_PAGES = {"voices.html", "404.html"}
 PAGE_LABEL = {"index": "nav_home", "about": "nav_about", "schedule": "nav_schedule", "faq": "nav_faq",
               "council": "nav_council", "community": "nav_community", "map": "nav_map",
               "nationwide": "nav_nationwide", "bus": "nav_bus", "review": "nav_review",
-              "clubs": "nav_clubs", "analysis": "rev_tab2", "naze": "rev_tab3", "site": "footer_site", "quiz": "quiz_h", "shinooka": "sn_h", "history": "hy_h", "pubcom": "pcg_h", "pubcom-trends": "pct_h"}
+              "clubs": "nav_clubs", "analysis": "rev_tab2", "naze": "rev_tab3", "site": "footer_site", "quiz": "quiz_h", "shinooka": "sn_h", "history": "hy_h", "pubcom": "pcg_h", "pubcom-trends": "pct_h", "shops": "shops_h"}
 SKIP_CLASSES = {"xlinks", "share", "related", "page-toc", "tts-row", "breadcrumb", "share-buttons", "mc-card", "faq-tools", "cal-month-list", "club-filter", "chk-tools", "plan-steps", "ask-tools", "ask-copy-hint", "leg-season-box", "east-quiz", "season-line", "hero-quiz-link", "leg-src", "lang-band", "badge-link", "lang-list", "tool-static", "pch-scroll",
                 # グラフの部品（.gf-*、2026-12-29）は見出し・説明・項目の名前だけを入れる。棒の数字・案件名・日付はデータで変わる
                 "gf-t", "gf-v", "gf-n", "gf-heat", "gf-gantt", "gf-tiles", "gf-case", "gf-d", "gf-src",

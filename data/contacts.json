@@ -61,7 +61,8 @@
         "community.html",
         "naze.html",
         "pubcom.html",
-        "pubcom-trends.html"
+        "pubcom-trends.html",
+        "shops.html"
       ]
     },
     {
@@ -154,6 +155,35 @@
       ]
     },
     {
+      "id": "city-shoko",
+      "level": "city",
+      "name": "地域活性化営業部　商工振興課　商工労政係",
+      "location": "小牧市役所　本庁舎3階",
+      "tel": "0568-76-1134",
+      "source": "https://www.city.komaki.aichi.jp/admin/soshiki/chiikikassei/syoukou/2/8/1/9061.html",
+      "probe": {
+        "kind": "article_contact"
+      },
+      "shown_in": [
+        "shops.html"
+      ]
+    },
+    {
+      "id": "city-shinsan",
+      "level": "city",
+      "name": "地域活性化営業部　商工振興課　新産業創出係",
+      "location": "小牧市役所　本庁舎3階",
+      "tel": "0568-76-1112",
+      "fax": "0568-75-8283",
+      "source": "https://www.city.komaki.aichi.jp/admin/soshiki/chiikikassei/syoukou/1/6/2/40561.html",
+      "probe": {
+        "kind": "article_contact"
+      },
+      "shown_in": [
+        "shops.html"
+      ]
+    },
+    {
       "id": "city-hisyoseisaku",
       "level": "city",
       "name": "市長公室　秘書政策課",
@@ -233,6 +263,20 @@
         "review.html",
         "analysis.html",
         "naze.html"
+      ]
+    },
+    {
+      "id": "pref-shogyo",
+      "level": "pref",
+      "name": "経済産業局　商業流通課　商業振興グループ",
+      "tel": "052-954-6337",
+      "source": "https://www.pref.aichi.jp/soshiki/shogyo/",
+      "probe": {
+        "kind": "pref_group",
+        "label": "商業振興グループ"
+      },
+      "shown_in": [
+        "shops.html"
       ]
     },
     {
@@ -657,6 +701,21 @@
       ]
     },
     {
+      "id": "meti-chubu-ryutsu",
+      "level": "nat",
+      "name": "中部経済産業局　産業部　流通・サービス産業課",
+      "tel": "052-951-0597",
+      "source": "https://www.chubu.meti.go.jp/information/soshiki.html",
+      "probe": {
+        "kind": "text",
+        "check_tel": true,
+        "match": "流通・サービス産業課"
+      },
+      "shown_in": [
+        "shops.html"
+      ]
+    },
+    {
       "id": "city-senkyo",
       "level": "city",
       "name": "選挙管理委員会事務局",
@@ -794,7 +853,8 @@
         "naze.html",
         "history.html",
         "pubcom.html",
-        "pubcom-trends.html"
+        "pubcom-trends.html",
+        "shops.html"
       ]
     },
     {
@@ -824,7 +884,8 @@
         "naze.html",
         "history.html",
         "pubcom.html",
-        "pubcom-trends.html"
+        "pubcom-trends.html",
+        "shops.html"
       ]
     },
     {
@@ -854,7 +915,8 @@
         "naze.html",
         "history.html",
         "pubcom.html",
-        "pubcom-trends.html"
+        "pubcom-trends.html",
+        "shops.html"
       ]
     },
     {
@@ -884,7 +946,8 @@
         "naze.html",
         "history.html",
         "pubcom.html",
-        "pubcom-trends.html"
+        "pubcom-trends.html",
+        "shops.html"
       ]
     },
     {

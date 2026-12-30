@@ -689,7 +689,8 @@
     35.30089
    ],
    "name": {
-    "ja": "風まつり"
+    "ja": "風まつり",
+    "en": "Kazamatsuri"
    },
    "place": "peare"
   },
@@ -773,6 +774,73 @@
     "ja": "一刻魁堂 小牧下末店",
     "en": "Ikkoku Sakigakedo (ramen)"
    }
+  },
+  {
+   "id": "kinroures",
+   "kind": "food",
+   "town": "kamisue",
+   "pos": [
+    136.95294,
+    35.2938
+   ],
+   "name": {
+    "ja": "小牧勤労センター レストラン",
+    "en": "Komaki Kinro Center Restaurant"
+   }
+  },
+  {
+   "id": "takaju",
+   "kind": "food",
+   "town": "shimosue",
+   "pos": [
+    136.95905,
+    35.2869
+   ],
+   "name": {
+    "ja": "たか重",
+    "en": "Takaju"
+   }
+  },
+  {
+   "id": "winery",
+   "kind": "food",
+   "town": "noguchi",
+   "pos": [
+    136.99749,
+    35.31683
+   ],
+   "name": {
+    "ja": "小牧ワイナリー",
+    "en": "Komaki Winery"
+   }
+  },
+  {
+   "id": "prosper",
+   "kind": "cafe",
+   "town": "koga",
+   "pos": [
+    136.98288,
+    35.30089
+   ],
+   "name": {
+    "ja": "カフェ・プロスペール 桃花台店",
+    "en": "Café Prospère Tokadai"
+   },
+   "place": "peare"
+  },
+  {
+   "id": "yonenoya",
+   "kind": "food",
+   "town": "koga",
+   "pos": [
+    136.98288,
+    35.30089
+   ],
+   "name": {
+    "ja": "米乃家 桃花台店（持ち帰り）",
+    "en": "Yonenoya Tokadai (takeout)"
+   },
+   "place": "peare"
   }
  ]
 }

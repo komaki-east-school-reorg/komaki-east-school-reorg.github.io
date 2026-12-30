@@ -704,7 +704,7 @@ def quiz_runs():
 
 
 def shop_spots():
-    """地図の喫茶店・飲食店（data/shops.json）とクイズのつながり（2026-12-19）：どちらかだけ古くなっていないか。"""
+    """お店の表（data/shops.json）。クイズとのつながり（2026-12-19）と、電話の形・同じ店の重なり・学区の中か（2026-12-30）。"""
     import subprocess
     out = []
     S = json.loads(read("data/shops.json"))["shops"]
@@ -724,6 +724,12 @@ def shop_spots():
             out.append(f"{s['id']}: 種類か町がクイズ（quiz_facts.json）と地図（shops.json）で違う")
         if (datetime.date.today() - datetime.date.fromisoformat(s["checked"])).days > 365:
             out.append(f"{s['id']}: 営業を確かめてから1年過ぎた（{s['checked']}、{s['addr']}）")
+        if s.get("tel") and not re.fullmatch(r"0(?!90|80|70)\d{1,3}-\d{2,3}-\d{3,4}", s["tel"]):
+            out.append(f"{s['id']}: 電話の形がちがうか、携帯の番号（{s['tel']}）")
+        if s.get("web") and re.search(r"tabelog|hotpepper|gnavi|gurunavi|retty|ekiten|instagram|facebook|x\.com|google|navitime|mapion", s["web"]):
+            out.append(f"{s['id']}: web は店か会社の公式ページだけ（{s['web']}）")
+    names = [(s.get("name") or facts[s["id"]]["name"])["ja"] for s in S if s.get("name") or s["id"] in facts]
+    out += [f"同じ名前の店が2つある：{n}" for n in sorted({n for n in names if names.count(n) > 1})]
     for q, i in M.items():
         if i not in ids:
             out.append(f"quiz_meta.json spots {q}: 地図に無い店 {i}")
@@ -744,7 +750,7 @@ def shop_spots():
             j = i
         return hit
     for s in S:
-        if not any(inside(s["pos"], r) for r in rings):
+        if s["pos"] and not any(inside(s["pos"], r) for r in rings):
             out.append(f"{s['id']}: 位置が新しい通学区域の外")
     r = subprocess.run([sys.executable, ".github/scripts/build_shops.py", "--check"], capture_output=True, text=True)
     if r.returncode:

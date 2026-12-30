@@ -550,8 +550,10 @@ PERMITTED_GITHUB = (
     "github.com/komaki-east-school-reorg/komaki-east-school-reorg.github.io/issues/new?template=translation.yml",
     # 掲載の要望（2026-12-29 ユーザー指示）。clubs.html#request と community.html#request
     "github.com/komaki-east-school-reorg/komaki-east-school-reorg.github.io/issues/new?template=club.yml",
+    # お店の掲載・変更・閉店の知らせ（2026-12-30 ユーザー指示）。shops.html#for-shops
+    "github.com/komaki-east-school-reorg/komaki-east-school-reorg.github.io/issues/new?template=shop.yml",
 )
-GITHUB_PAGES = ("site.html", "clubs.html", "community.html")
+GITHUB_PAGES = ("site.html", "clubs.html", "community.html", "shops.html")
 # 掲載の要望を受け、運営者が「掲載OK」の印を付けて載せたクラブ・団体の案内（data/listed_groups.json、2026-12-29）。
 # その URL だけ、その種類のページの一覧（build_groups.py が書く所）にだけ張ってよい
 try:
@@ -569,6 +571,12 @@ try:
         LISTED_URLS.setdefault(_x["page"] + ".html", set()).update(_s["url"] for _s in _x["src"])
     for _x in _t.get("words", []):
         LISTED_URLS.setdefault("shops.html", set()).update(_s["url"] for _s in _x["src"])
+except (OSError, ValueError, KeyError):
+    pass
+# お店の一覧（data/shops.json の web＝店か会社の公式ページ。2026-12-30 ユーザー決定）と、商品券の案内。shops.html だけ
+try:
+    with open("data/shops.json", encoding="utf-8") as _f:
+        LISTED_URLS.setdefault("shops.html", set()).update([s["web"] for s in json.load(_f)["shops"] if s.get("web")] + ["https://komaki-navi.jp/premium/about/"])
 except (OSError, ValueError, KeyError):
     pass
 MIN_QUOTE_LEN = 10

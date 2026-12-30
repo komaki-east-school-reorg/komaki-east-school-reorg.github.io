@@ -94,6 +94,7 @@ def tools(ja, full=False):
     out = ["## ツール", "",
            "このサイトの、JavaScript で動く道具です。どれも無料で、登録はいりません。ジェネレータに入力した内容は、読者が AI を使うと選んだときを除いて端末の外に送らず、クイズの記録も端末の中だけに残ります。", ""]
     out.append(f"- [{title(ja, 'pubcom')}]({url('pubcom')}): {clean(ja.get('meta_desc_pubcom'))}")
+    out.append(f"- [{title(ja, 'shops')}]({url('shops')}): {clean(ja.get('meta_desc_shops'))}")
     out.append(f"- [{title(ja, 'pubcom-trends')}]({url('pubcom-trends')}): {clean(ja.get('meta_desc_pubcom-trends'))}")
     out.append("  - 選択肢は書き方の例で、当サイトは意見の中身を決めません。できた文は、市の案件ページにある方法で本人が提出します。")
     cases = tool_static.summary_cases()

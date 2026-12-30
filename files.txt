@@ -24,6 +24,8 @@ quiz.html           東部たんけんクイズの専用ページ（2026-11-22�
 shinooka.html       「篠岡」の名前の由来と当サイトの見解（2026-11-22）。地域のレガシーの「篠岡」カードからリンク
 history.html        東部の記録を読む（2026-11-30）。先頭に「地域のレガシー」（#legacy：季節・見どころのカード・クイズの枠。2026-12-29 に community.html から移した）、つづけて『東春日井郡誌』と情報誌「飛行船」をもとにした事実。クイズの飛び先でもある
 pubcom.html         パブコメジェネレータ（2026-12-05）。市の意見募集の案件を選び、質問に答えると意見文（該当箇所・要旨・修正案・理由・求めること）ができる
+shops.html          東部のお店マップと一覧（2026-12-30）。お店をさがす（略図と一覧、名前・町・種類・商品券でしぼる）・こまペイとプレミアム商品券・お店の方へ・問い合わせ先。
+                    表は data/shops.json、一覧と印は build_shops.py、動きは js/shops.js。店名はサイト内検索にも出る（#shop-<id> へ直リンク）
 pubcom-trends.html  パブコメの傾向（2026-12-29）。平成19年度からの意見募集を24のグラフで（募集の傾向・結果の傾向・新聞とSNSの話題の数）。グラフは build_pubcom_trends.py が書く
 404.html            存在しない URL を開いたときに GitHub Pages が返すページ。主なページと14言語への入口（noindex・sitemap 対象外・共有欄なし）。深いパスでも崩れないよう <base href="/"> を持つ。
 
@@ -46,6 +48,7 @@ manifest.<言語>.webmanifest  ウェブアプリのマニフェスト（14言�
 ■ JavaScript
 js/i18n.js          言語JSONファイルを非同期取得してページ内テキストを多言語に切り替える国際化スクリプト。
 js/main.js          ハンバーガーメニュー・カレンダー・日付自動ステータス更新・公式ニュース表示・共有ボタン（SNS＋はてな）・学年ビュー（schedule.html）・回覧板シート印刷などのUIロジックを担うメインスクリプト。
+js/shops.js         お店のページのしぼり込みと地図の動き（shops.html だけで読む）。入力した言葉は端末の外に出ない。
 js/quiz.js          東部たんけんクイズの出題と画面（index・community・quiz の3ページだけで読む）。
 js/pubcom.js        パブコメジェネレータ（pubcom.html だけで読む）。意見文の組み立て・出す前の点検・印刷・控え（募集が終わったあとの #mine とカレンダー）を端末の中で行う。オプションで読者自身の API キーから api.anthropic.com を呼ぶ
 js/pubcom-read.js   自由に書いた文から意見を出す箇所と項目を選び、要旨にする文を抜き出す計算（2026-12-28、要旨は 12-29）。pubcom.html だけで読む。画面も通信も無く、文は変えない
@@ -221,7 +224,7 @@ data/pubcom_gen/cases/<ID>.json  案件ごとの箇所の中身（案に書い�
 .github/scripts/test_pubcom_read.py  「書いた文から箇所を選ぶ」と要旨の当たりを、見本 pubcom_read_samples.json と実ブラウザで測る（手元で使う）
 .github/scripts/make_near_table.py  言葉の近さの表を作り直す（ふだんは回さない）
 .github/scripts/check_pubcom_gen.py  上の中身を決定的に検査（原文・数字・資料の範囲の実在、言語のそろい、誘う言い方）
-data/shops.json       東部の喫茶店・飲食店の表（手で直す）。対象エリアの地図とクイズの共通の元。住所・位置・営業を確かめた根拠と日付。
+data/shops.json       東部のお店の表（約150件。shops-update.yml が毎日少しずつ確かめて直す。手でも直せる）。shops.html・対象エリアの地図・クイズの共通の元。住所・位置・営業を確かめた根拠と日付。
 data/map_points.json  対象エリアの地図に載せる点（学校・施設・公園・コンビニ・活動できる場所）の台帳。手で直す。
 .github/scripts/build_map_points.py  上の台帳を data/bus_map.geojson に書き込む（ベースは変えない）。--check あり。
 .github/scripts/map_candidates.py  月1回 OpenStreetMap と見くらべ、足す・消す候補を作る（map-info.yml）。

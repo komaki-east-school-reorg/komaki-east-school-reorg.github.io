@@ -1,5 +1,5 @@
 {
- "description": "東部地域の喫茶店・飲食店の表（手で直す。2026-12-19）。対象エリアの地図（bus.html・map.html の「喫茶店・飲食店」）とクイズの両方の元。id はクイズの事実 data/quiz_facts.json の facts と同じで、名前はクイズにある店はそこから、無い店だけ name に書く。直したら .github/scripts/build_shops.py を回す（data/shops_map.json ができる）。載せる条件：新しい通学区域の中・いまも営業していると確かめられた店だけ（src に根拠、checked に確かめた日）。addr は見直し用で画面には出さない。pos は経度・緯度で、pos_src が osm＝OpenStreetMap、gsi＝国土地理院の住所検索（番地まで。誤差はおおむね数十m）。同じ建物の店は place を書くと印が1つにまとまる。電話・営業時間・評価・店へのリンクは載せない。",
+ "description": "東部のお店の表（手で直す。2026-12-19 に喫茶店・飲食店で始め、2026-12-30 に買い物・くらし・医療・学びまで広げた）。お店のページ shops.html の一覧と略図、対象エリアの地図（bus.html・map.html の「喫茶店・飲食店」＝kind が cafe・bakery・food で pos のある店だけ）、クイズの元。id はクイズの事実 data/quiz_facts.json の facts と同じで、名前はクイズにある店はそこから、無い店だけ name（ja・en）に書く。直したら .github/scripts/build_shops.py を回す（data/shops_map.json と shops.html の一覧ができる）。載せる条件：新しい通学区域の中・客を迎える店・いまも営業していると確かめられた店だけ（src に根拠、checked に確かめた日）。工事会社や自宅兼用らしい所は載せない。携帯番号だけの店は番号を載せない。営業時間・評価・おすすめは載せない。pos は経度・緯度（番地まで分からない店は null。一覧にだけ出る）で、pos_src が osm＝OpenStreetMap、gsi＝国土地理院の住所検索（誤差はおおむね数十m）、mhlw＝厚生労働省の医療情報ネット。同じ建物の店は place を書くと印が1つにまとまる。web は店か会社の公式ページだけ（予約サイト・口コミサイト・SNS は不可）。pay は「こまきプレミアム商品券2026」（2027-04-30 まで）で、koma＝こまペイと紙、paper＝紙だけ。",
  "places": {
   "peare": {
    "ja": "ピアーレ",
@@ -27,6 +27,23 @@
    "my": "Shimozue",
    "ur": "شیموزوئے",
    "th": "ชิโมซุเอะ"
+  },
+  "hikari": {
+   "ja": "光ヶ丘",
+   "en": "Hikarigaoka",
+   "zh": "光之丘",
+   "ko": "히카리가오카",
+   "ne": "हिकारिगाओका",
+   "my": "Hikarigaoka",
+   "ur": "ہیکاری گاؤکا",
+   "th": "ฮิคาริกาโอกะ",
+   "ja-kids": "光ヶ丘",
+   "pt": "Hikarigaoka",
+   "vi": "Hikarigaoka",
+   "tl": "Hikarigaoka",
+   "es": "Hikarigaoka",
+   "id": "Hikarigaoka",
+   "tr": "Hikarigaoka"
   }
  },
  "shops": [
@@ -66,8 +83,10 @@
    ],
    "pos_src": "gsi",
    "addr": "大草2503-3",
-   "src": "小牧つーしん（2023年3月）",
-   "checked": "2026-12-19"
+   "tel": "0568-47-0268",
+   "pay": "paper",
+   "src": "小牧つーしん（2023年3月）・プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30"
   },
   {
    "id": "monterosa",
@@ -79,8 +98,10 @@
    ],
    "pos_src": "gsi",
    "addr": "大草1385",
-   "src": "店舗案内に掲載・閉店の情報なし",
-   "checked": "2026-12-19"
+   "tel": "0568-79-6262",
+   "pay": "koma",
+   "src": "店舗案内に掲載・閉店の情報なし・プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30"
   },
   {
    "id": "bambina",
@@ -131,8 +152,10 @@
    ],
    "pos_src": "gsi",
    "addr": "池之内626",
-   "src": "小牧つーしん（2022年10月）・閉店の情報なし",
-   "checked": "2026-12-19"
+   "tel": "0568-79-2700",
+   "pay": "koma",
+   "src": "小牧つーしん（2022年10月）・閉店の情報なし・プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30"
   },
   {
    "id": "ebisuya",
@@ -144,8 +167,10 @@
    ],
    "pos_src": "gsi",
    "addr": "池之内685-1",
-   "src": "公式サイト",
-   "checked": "2026-12-19"
+   "tel": "0568-79-8106",
+   "pay": "koma",
+   "src": "公式サイト・プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30"
   },
   {
    "id": "panbell",
@@ -157,8 +182,10 @@
    ],
    "pos_src": "osm",
    "addr": "城山3-3",
-   "src": "小牧つーしん（2022年9月）・OpenStreetMap（2025年7月）",
-   "checked": "2026-12-19"
+   "tel": "0568-78-7033",
+   "pay": "paper",
+   "src": "小牧つーしん（2022年9月）・OpenStreetMap（2025年7月）・プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30"
   },
   {
    "id": "hotei",
@@ -197,8 +224,10 @@
    ],
    "pos_src": "gsi",
    "addr": "上末3630-2",
-   "src": "公式サイト・小牧つーしん（2023年1月）",
-   "checked": "2026-12-19"
+   "tel": "0568-78-7899",
+   "pay": "koma",
+   "src": "公式サイト・小牧つーしん（2023年1月）・プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30"
   },
   {
    "id": "sasakatsu",
@@ -210,8 +239,10 @@
    ],
    "pos_src": "gsi",
    "addr": "池之内3261",
-   "src": "小牧つーしん（2023年7月に改装開店）",
-   "checked": "2026-12-19"
+   "tel": "0568-79-3371",
+   "pay": "koma",
+   "src": "小牧つーしん（2023年7月に改装開店）・プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30"
   },
   {
    "id": "izumi",
@@ -262,8 +293,10 @@
    ],
    "pos_src": "gsi",
    "addr": "大草5801-2",
-   "src": "公式サイト・小牧つーしん（2022年12月）",
-   "checked": "2026-12-19"
+   "tel": "0568-55-7320",
+   "pay": "koma",
+   "src": "公式サイト・小牧つーしん（2022年12月）・プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30"
   },
   {
    "id": "benico",
@@ -398,7 +431,7 @@
    "pos_src": "osm",
    "addr": "古雅1-1 ピアーレ3階",
    "src": "ピアーレ公式の店舗一覧",
-   "checked": "2026-12-19"
+   "checked": "2026-12-30"
   },
   {
    "id": "pennylane",
@@ -411,8 +444,10 @@
    ],
    "pos_src": "osm",
    "addr": "古雅1-1 ピアーレ3階",
-   "src": "ピアーレ公式の店舗一覧",
-   "checked": "2026-12-19"
+   "tel": "0568-78-7558",
+   "pay": "koma",
+   "src": "ピアーレ公式の店舗一覧・プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30"
   },
   {
    "id": "kazamatsuri",
@@ -426,9 +461,10 @@
    "pos_src": "osm",
    "addr": "古雅1-1 ピアーレ3階",
    "src": "ピアーレ公式の店舗一覧",
-   "checked": "2026-12-19",
+   "checked": "2026-12-30",
    "name": {
-    "ja": "風まつり"
+    "ja": "風まつり",
+    "en": "Kazamatsuri"
    }
   },
   {
@@ -442,8 +478,10 @@
    ],
    "pos_src": "osm",
    "addr": "古雅1-1 ピアーレ3階",
-   "src": "ピアーレ公式の店舗一覧",
-   "checked": "2026-12-19",
+   "tel": "0568-78-1273",
+   "pay": "koma",
+   "src": "ピアーレ公式の店舗一覧・プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30",
    "name": {
     "ja": "自家製麺 杵屋",
     "en": "Kineya (udon)"
@@ -460,8 +498,9 @@
    ],
    "pos_src": "osm",
    "addr": "古雅1-1 ピアーレ2階",
-   "src": "ピアーレ公式の店舗一覧・小牧つーしん（2025年10月開店）",
-   "checked": "2026-12-19",
+   "web": "https://www.zetteria.jp/shop/shop3320.html",
+   "src": "公式の店舗案内",
+   "checked": "2026-12-30",
    "name": {
     "ja": "ゼッテリア",
     "en": "Zetteria (burgers)"
@@ -477,8 +516,11 @@
    ],
    "pos_src": "osm",
    "addr": "高根2-189-5",
-   "src": "公式の店舗案内",
-   "checked": "2026-12-19",
+   "tel": "0568-78-5571",
+   "web": "https://www.komeda.co.jp/shop/detail.html?id=172",
+   "pay": "koma",
+   "src": "公式の店舗案内・プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30",
    "name": {
     "ja": "コメダ珈琲店 桃花台店",
     "en": "Komeda’s Coffee Tokadai"
@@ -495,8 +537,10 @@
    ],
    "pos_src": "osm",
    "addr": "城山1-3 ピエスタ2階",
-   "src": "店舗案内に掲載・OpenStreetMap（2025年7月）",
-   "checked": "2026-12-19",
+   "tel": "0568-78-7055",
+   "web": "https://shop.saizeriya.co.jp/sz_restaurant/spot/detail?code=0311",
+   "src": "公式の店舗案内",
+   "checked": "2026-12-30",
    "name": {
     "ja": "サイゼリヤ",
     "en": "Saizeriya"
@@ -512,8 +556,10 @@
    ],
    "pos_src": "gsi",
    "addr": "下末1571-21",
+   "tel": "0570-021-524",
+   "web": "https://maps.hama-sushi.co.jp/jp/detail/4429.html",
    "src": "公式の店舗案内",
-   "checked": "2026-12-19",
+   "checked": "2026-12-30",
    "name": {
     "ja": "はま寿司 小牧下末店",
     "en": "Hama Sushi Komaki Shimozue"
@@ -529,11 +575,2218 @@
    ],
    "pos_src": "gsi",
    "addr": "下末1228",
-   "src": "公式の店舗案内・小牧つーしん（2025年5月に改装開店）",
-   "checked": "2026-12-19",
+   "tel": "0568-75-9811",
+   "pay": "koma",
+   "src": "公式の店舗案内・小牧つーしん（2025年5月に改装開店）・プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30",
    "name": {
     "ja": "一刻魁堂 小牧下末店",
     "en": "Ikkoku Sakigakedo (ramen)"
+   }
+  },
+  {
+   "id": "nafco",
+   "kind": "super",
+   "town": "takane",
+   "pos": [
+    136.98014,
+    35.29186
+   ],
+   "pos_src": "osm",
+   "addr": "高根2-84-3",
+   "tel": "0568-65-8111",
+   "pay": "koma",
+   "src": "プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "ナフコ不二屋 桃花台店",
+    "en": "Nafco Fujiya Tokadai"
+   }
+  },
+  {
+   "id": "valorhc",
+   "kind": "goods",
+   "town": "koga",
+   "pos": [
+    136.98108,
+    35.30209
+   ],
+   "pos_src": "osm",
+   "addr": "古雅1-2",
+   "tel": "0568-47-5811",
+   "web": "https://stores.homecentervalor.co.jp/detail/31/",
+   "pay": "koma",
+   "src": "プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "ホームセンターバロー 桃花台店",
+    "en": "Valor Home Center Tokadai"
+   }
+  },
+  {
+   "id": "donki",
+   "kind": "super",
+   "town": "koga",
+   "place": "peare",
+   "pos": [
+    136.98288,
+    35.30089
+   ],
+   "pos_src": "osm",
+   "addr": "古雅1-1",
+   "tel": "0570-092-511",
+   "web": "https://www.donki.com/store/shop_detail.php?shop_id=522",
+   "pay": "koma",
+   "src": "公式の店舗案内・プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "MEGAドン・キホーテUNY 桃花台店",
+    "en": "MEGA Don Quijote UNY Tokadai"
+   }
+  },
+  {
+   "id": "kinroures",
+   "kind": "food",
+   "town": "kamisue",
+   "pos": [
+    136.95294,
+    35.2938
+   ],
+   "pos_src": "osm",
+   "addr": "上末2233-2",
+   "tel": "0568-79-7777",
+   "pay": "koma",
+   "src": "プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "小牧勤労センター レストラン",
+    "en": "Komaki Kinro Center Restaurant"
+   }
+  },
+  {
+   "id": "takaju",
+   "kind": "food",
+   "town": "shimosue",
+   "pos": [
+    136.95905,
+    35.2869
+   ],
+   "pos_src": "gsi",
+   "addr": "下末1332-3",
+   "tel": "0568-73-6726",
+   "pay": "koma",
+   "src": "プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "たか重",
+    "en": "Takaju"
+   }
+  },
+  {
+   "id": "anisvert",
+   "kind": "food",
+   "town": "kamisue",
+   "pos": null,
+   "addr": "上末稲葉台30",
+   "tel": "0568-78-2629",
+   "pay": "paper",
+   "src": "プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "アニス・ヴェール（フランス料理）",
+    "en": "Anis Vert (French)"
+   }
+  },
+  {
+   "id": "winery",
+   "kind": "food",
+   "town": "noguchi",
+   "pos": [
+    136.99749,
+    35.31683
+   ],
+   "pos_src": "osm",
+   "addr": "野口2325-2",
+   "tel": "0568-79-3001",
+   "web": "https://komakiwinery.com/",
+   "pay": "koma",
+   "src": "プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "小牧ワイナリー",
+    "en": "Komaki Winery"
+   }
+  },
+  {
+   "id": "green",
+   "kind": "super",
+   "town": "takane",
+   "pos": [
+    136.97865,
+    35.29366
+   ],
+   "pos_src": "gsi",
+   "addr": "高根2-7-2",
+   "tel": "0568-79-6001",
+   "pay": "paper",
+   "src": "プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "JA尾張中央 グリーンセンター桃花台店",
+    "en": "JA Green Center Tokadai"
+   }
+  },
+  {
+   "id": "marumatsu",
+   "kind": "super",
+   "town": "shinooka",
+   "pos": [
+    136.98433,
+    35.30489
+   ],
+   "pos_src": "gsi",
+   "addr": "篠岡1-3",
+   "tel": "0568-79-4688",
+   "pay": "koma",
+   "src": "プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "フードショップ マルマツ",
+    "en": "Food Shop Marumatsu"
+   }
+  },
+  {
+   "id": "kikuchi",
+   "kind": "goods",
+   "town": "koga",
+   "place": "peare",
+   "pos": [
+    136.98288,
+    35.30089
+   ],
+   "pos_src": "osm",
+   "addr": "古雅1-1 MEGAドン・キホーテ2階",
+   "tel": "0568-78-1152",
+   "web": "https://www.kikuchi-megane.co.jp/store/detail/143.html",
+   "pay": "koma",
+   "src": "プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "キクチメガネ ドンキ桃花台店",
+    "en": "Kikuchi Megane (eyewear)"
+   }
+  },
+  {
+   "id": "suzuya",
+   "kind": "goods",
+   "town": "koga",
+   "pos": [
+    136.97484,
+    35.30311
+   ],
+   "pos_src": "gsi",
+   "addr": "古雅3-22-16",
+   "tel": "0568-79-8869",
+   "pay": "koma",
+   "src": "プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "スクール衣料 鈴屋",
+    "en": "Suzuya (school clothing)"
+   }
+  },
+  {
+   "id": "amanodrug",
+   "kind": "drug",
+   "town": "shiroyama",
+   "place": "piesta",
+   "pos": [
+    136.98475,
+    35.29948
+   ],
+   "pos_src": "osm",
+   "addr": "城山1-3 ピエスタ1階",
+   "tel": "0568-48-0033",
+   "pay": "koma",
+   "src": "プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "アマノドラッグ 桃花台店",
+    "en": "Amano Drug Tokadai"
+   }
+  },
+  {
+   "id": "kairo",
+   "kind": "bone",
+   "town": "ikenouchi",
+   "pos": [
+    136.97639,
+    35.31494
+   ],
+   "pos_src": "gsi",
+   "addr": "池之内598-4",
+   "tel": "0568-58-4420",
+   "pay": "paper",
+   "src": "プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "かいろ整体院",
+    "en": "Kairo Seitaiin"
+   }
+  },
+  {
+   "id": "taya",
+   "kind": "bone",
+   "town": "ikenouchi",
+   "pos": [
+    136.96762,
+    35.31256
+   ],
+   "pos_src": "gsi",
+   "addr": "池之内1478-20",
+   "tel": "0568-79-4555",
+   "pay": "koma",
+   "src": "プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "たや整体院",
+    "en": "Taya Seitaiin"
+   }
+  },
+  {
+   "id": "vdrug",
+   "kind": "drug",
+   "town": "takane",
+   "pos": [
+    136.97696,
+    35.29407
+   ],
+   "pos_src": "gsi",
+   "addr": "高根1-288-1",
+   "tel": "0568-47-3180",
+   "web": "https://store.vdrug.co.jp/detail/01760/",
+   "pay": "koma",
+   "src": "プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "V・drug 桃花台店",
+    "en": "V-drug Tokadai"
+   }
+  },
+  {
+   "id": "momoseitai",
+   "kind": "bone",
+   "town": "takane",
+   "pos": [
+    136.97815,
+    35.29454
+   ],
+   "pos_src": "gsi",
+   "addr": "高根1-251",
+   "tel": "0568-78-1235",
+   "pay": "koma",
+   "src": "プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "桃ケ丘整体院",
+    "en": "Momogaoka Seitaiin"
+   }
+  },
+  {
+   "id": "ayl",
+   "kind": "hair",
+   "town": "takane",
+   "pos": [
+    136.97467,
+    35.29179
+   ],
+   "pos_src": "gsi",
+   "addr": "高根2-334",
+   "tel": "0568-78-5482",
+   "pay": "koma",
+   "src": "プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "AYL hair toukadai（美容室）",
+    "en": "AYL hair toukadai (hair salon)"
+   }
+  },
+  {
+   "id": "gish",
+   "kind": "hair",
+   "town": "takane",
+   "pos": [
+    136.97696,
+    35.29407
+   ],
+   "pos_src": "gsi",
+   "addr": "高根1-272",
+   "tel": "0568-78-0718",
+   "pay": "paper",
+   "src": "プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "美容室 ギッシュ 桃花台店",
+    "en": "Hair Salon Gish Tokadai"
+   }
+  },
+  {
+   "id": "silky",
+   "kind": "hair",
+   "town": "noguchi",
+   "pos": [
+    136.9885,
+    35.31464
+   ],
+   "pos_src": "gsi",
+   "addr": "野口11-1",
+   "tel": "0568-78-7456",
+   "pay": "koma",
+   "src": "プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "シルキータッチ",
+    "en": "Silky Touch"
+   }
+  },
+  {
+   "id": "palucha",
+   "kind": "hair",
+   "town": "koga",
+   "pos": [
+    136.97484,
+    35.30311
+   ],
+   "pos_src": "gsi",
+   "addr": "古雅3-22-11",
+   "tel": "0568-79-9651",
+   "pay": "paper",
+   "src": "プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "美容室 パルーシャ",
+    "en": "Hair Salon Parusha"
+   }
+  },
+  {
+   "id": "blanche",
+   "kind": "hair",
+   "town": "shiroyama",
+   "place": "piesta",
+   "pos": [
+    136.98475,
+    35.29948
+   ],
+   "pos_src": "osm",
+   "addr": "城山1-3 ピエスタ2階",
+   "tel": "0568-78-7555",
+   "pay": "koma",
+   "src": "プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "ブランシェ桃花台 ピエスタ店",
+    "en": "Blanche Tokadai Piesta"
+   }
+  },
+  {
+   "id": "boite",
+   "kind": "hair",
+   "town": "ikenouchi",
+   "pos": [
+    136.97759,
+    35.30825
+   ],
+   "pos_src": "gsi",
+   "addr": "池之内3201-2",
+   "tel": "0568-39-6330",
+   "pay": "koma",
+   "src": "プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "boite（美容室）",
+    "en": "boite (hair salon)"
+   }
+  },
+  {
+   "id": "snowwhite",
+   "kind": "hair",
+   "town": "noguchi",
+   "pos": [
+    136.99025,
+    35.31568
+   ],
+   "pos_src": "gsi",
+   "addr": "野口1423",
+   "tel": "0568-79-8007",
+   "pay": "koma",
+   "src": "プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "メナード フェイシャルサロン SNOW WHITE",
+    "en": "Menard Facial Salon SNOW WHITE"
+   }
+  },
+  {
+   "id": "aki",
+   "kind": "hair",
+   "town": "takane",
+   "pos": [
+    136.97998,
+    35.29254
+   ],
+   "pos_src": "gsi",
+   "addr": "高根2-55-1",
+   "tel": "0568-78-3978",
+   "pay": "paper",
+   "src": "プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "理容アキ",
+    "en": "Barber Aki"
+   }
+  },
+  {
+   "id": "yogo",
+   "kind": "hair",
+   "town": "ikenouchi",
+   "pos": [
+    136.97496,
+    35.31582
+   ],
+   "pos_src": "gsi",
+   "addr": "池之内511-1",
+   "tel": "0568-78-4545",
+   "pay": "koma",
+   "src": "プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "理容室 YOGO",
+    "en": "Barber YOGO"
+   }
+  },
+  {
+   "id": "aigarden",
+   "kind": "goods",
+   "town": "noguchi",
+   "pos": null,
+   "addr": "野口375",
+   "tel": "0568-79-2814",
+   "pay": "paper",
+   "src": "プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "あいあいガーデニング",
+    "en": "Ai Ai Gardening"
+   }
+  },
+  {
+   "id": "oriental",
+   "kind": "goods",
+   "town": "kamisue",
+   "pos": [
+    136.97171,
+    35.3021
+   ],
+   "pos_src": "gsi",
+   "addr": "上末3676-3",
+   "tel": "0568-79-6603",
+   "pay": "koma",
+   "src": "プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "オリエンタルフラワー",
+    "en": "Oriental Flower"
+   }
+  },
+  {
+   "id": "kitsukawa",
+   "kind": "life",
+   "town": "shiroyama",
+   "pos": [
+    136.99086,
+    35.29353
+   ],
+   "pos_src": "gsi",
+   "addr": "城山3-7-1",
+   "tel": "0568-78-7817",
+   "pay": "koma",
+   "src": "プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "橘川新聞店（中日新聞）",
+    "en": "Kitsukawa Newspaper Shop"
+   }
+  },
+  {
+   "id": "hitokuwa",
+   "kind": "sport",
+   "town": "takane",
+   "pos": [
+    136.9724,
+    35.2941
+   ],
+   "pos_src": "gsi",
+   "addr": "高根1-53",
+   "tel": "0568-79-4767",
+   "pay": "koma",
+   "src": "プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "一鍬ゴルフクラブ",
+    "en": "Hitokuwa Golf Club"
+   }
+  },
+  {
+   "id": "kurachi",
+   "kind": "goods",
+   "town": "ikenouchi",
+   "pos": [
+    136.974,
+    35.31513
+   ],
+   "pos_src": "gsi",
+   "addr": "池之内361-1",
+   "tel": "0568-79-8001",
+   "pay": "koma",
+   "src": "プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "倉知佛壇店",
+    "en": "Kurachi Butsudan (altars)"
+   }
+  },
+  {
+   "id": "addict",
+   "kind": "car",
+   "town": "okusa",
+   "pos": [
+    137.00375,
+    35.30458
+   ],
+   "pos_src": "gsi",
+   "addr": "大草6119-14",
+   "tel": "0568-78-1008",
+   "pay": "paper",
+   "src": "プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "ADDICT（自動車）",
+    "en": "ADDICT (cars)"
+   }
+  },
+  {
+   "id": "hira",
+   "kind": "car",
+   "town": "shimosue",
+   "pos": [
+    136.95537,
+    35.28883
+   ],
+   "pos_src": "gsi",
+   "addr": "下末564-1",
+   "tel": "0568-73-7480",
+   "pay": "koma",
+   "src": "プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "比良タイヤ工業所 小牧店",
+    "en": "Hira Tire Komaki"
+   }
+  },
+  {
+   "id": "seven_okusakita",
+   "kind": "conveni",
+   "town": "okusa",
+   "pos": [
+    136.99558,
+    35.29278
+   ],
+   "pos_src": "osm",
+   "addr": "大草北148-2",
+   "tel": "0568-78-0770",
+   "pay": "koma",
+   "src": "プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "セブン-イレブン 小牧大草店",
+    "en": "7-Eleven Komaki Okusa"
+   }
+  },
+  {
+   "id": "seven_oyama",
+   "kind": "conveni",
+   "town": "oyama",
+   "pos": [
+    137.00287,
+    35.31502
+   ],
+   "pos_src": "osm",
+   "addr": "大山南47-1",
+   "tel": "0568-78-7127",
+   "pay": "koma",
+   "src": "プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "セブン-イレブン 小牧大山南店",
+    "en": "7-Eleven Komaki Oyama Minami"
+   }
+  },
+  {
+   "id": "seven_takane",
+   "kind": "conveni",
+   "town": "takane",
+   "pos": [
+    136.97251,
+    35.29167
+   ],
+   "pos_src": "osm",
+   "addr": "高根1-309-4",
+   "tel": "0568-78-0032",
+   "pay": "koma",
+   "src": "プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "セブン-イレブン 小牧高根1丁目店",
+    "en": "7-Eleven Komaki Takane 1-chome"
+   }
+  },
+  {
+   "id": "fm_okusanaka",
+   "kind": "conveni",
+   "town": "okusa",
+   "pos": [
+    136.98766,
+    35.28377
+   ],
+   "pos_src": "osm",
+   "addr": "大草236",
+   "tel": "0568-47-1510",
+   "web": "https://store.family.co.jp/points/56030",
+   "pay": "koma",
+   "src": "プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "ファミリーマート 小牧大草中店",
+    "en": "FamilyMart Komaki Okusa Naka"
+   }
+  },
+  {
+   "id": "fm_tojo",
+   "kind": "conveni",
+   "town": "okusa",
+   "pos": [
+    136.99566,
+    35.29168
+   ],
+   "pos_src": "osm",
+   "addr": "大草2718-6",
+   "tel": "0568-47-2441",
+   "web": "https://store.family.co.jp/points/63052",
+   "pay": "koma",
+   "src": "プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "ファミリーマート 小牧大草東上店",
+    "en": "FamilyMart Komaki Okusa Tojo"
+   }
+  },
+  {
+   "id": "fm_kamisuehigashi",
+   "kind": "conveni",
+   "town": "kamisue",
+   "pos": [
+    136.97124,
+    35.29813
+   ],
+   "pos_src": "osm",
+   "addr": "上末3589-1",
+   "tel": "0568-47-5020",
+   "pay": "koma",
+   "src": "プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "ファミリーマート 小牧上末東店",
+    "en": "FamilyMart Komaki Kamisue Higashi"
+   }
+  },
+  {
+   "id": "fm_kamisue",
+   "kind": "conveni",
+   "town": "kamisue",
+   "pos": [
+    136.96037,
+    35.29798
+   ],
+   "pos_src": "osm",
+   "addr": "上末767-1",
+   "tel": "0568-47-5207",
+   "src": "電話帳（Mapion）・OpenStreetMap（2026年12月）",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "ファミリーマート 小牧上末店",
+    "en": "FamilyMart Komaki Kamisue"
+   }
+  },
+  {
+   "id": "fm_shinooka",
+   "kind": "conveni",
+   "town": "ikenouchi",
+   "pos": [
+    136.97743,
+    35.30723
+   ],
+   "pos_src": "osm",
+   "addr": "池之内3193-1",
+   "tel": "0568-47-6603",
+   "web": "https://store.family.co.jp/points/28887",
+   "pay": "koma",
+   "src": "プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "ファミリーマート 小牧篠岡店",
+    "en": "FamilyMart Komaki Shinooka"
+   }
+  },
+  {
+   "id": "fm_takane",
+   "kind": "conveni",
+   "town": "takane",
+   "pos": [
+    136.97398,
+    35.29231
+   ],
+   "pos_src": "osm",
+   "addr": "高根1-304-6",
+   "tel": "0568-47-5080",
+   "web": "https://store.family.co.jp/points/28973",
+   "pay": "koma",
+   "src": "プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "ファミリーマート 小牧高根店",
+    "en": "FamilyMart Komaki Takane"
+   }
+  },
+  {
+   "id": "fm_shiroyama",
+   "kind": "conveni",
+   "town": "shiroyama",
+   "pos": [
+    136.98399,
+    35.29898
+   ],
+   "pos_src": "osm",
+   "addr": "城山1-5-15",
+   "tel": "0568-47-0526",
+   "web": "https://store.family.co.jp/points/55429",
+   "src": "公式の店舗案内",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "ファミリーマート 小牧桃花台城山店",
+    "en": "FamilyMart Komaki Tokadai Shiroyama"
+   }
+  },
+  {
+   "id": "lawson_hikari",
+   "kind": "conveni",
+   "town": "hikari",
+   "pos": [
+    136.98718,
+    35.30195
+   ],
+   "pos_src": "osm",
+   "addr": "光ヶ丘1-2-3",
+   "src": "小牧つーしん（2026年1月開店）",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "ローソン 小牧光ヶ丘店",
+    "en": "Lawson Komaki Hikarigaoka"
+   }
+  },
+  {
+   "id": "outletj",
+   "kind": "goods",
+   "town": "koga",
+   "place": "peare",
+   "pos": [
+    136.98288,
+    35.30089
+   ],
+   "pos_src": "osm",
+   "addr": "古雅1-1 ピアーレ3階",
+   "tel": "0568-47-2765",
+   "pay": "paper",
+   "src": "プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "OUTLET-J 桃花台店",
+    "en": "OUTLET-J Tokadai"
+   }
+  },
+  {
+   "id": "eyeelegance",
+   "kind": "hair",
+   "town": "koga",
+   "place": "peare",
+   "pos": [
+    136.98288,
+    35.30089
+   ],
+   "pos_src": "osm",
+   "addr": "古雅1-1 ピアーレ2階",
+   "tel": "0568-78-1262",
+   "pay": "koma",
+   "src": "プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "美容室 アイ・エレガンス",
+    "en": "Hair Salon Ai Elegance"
+   }
+  },
+  {
+   "id": "kajiro",
+   "kind": "hair",
+   "town": "koga",
+   "place": "peare",
+   "pos": [
+    136.98288,
+    35.30089
+   ],
+   "pos_src": "osm",
+   "addr": "古雅1-1 ピアーレ2階",
+   "tel": "0568-78-1256",
+   "pay": "paper",
+   "src": "プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "ヘアーサロン カジロ",
+    "en": "Hair Salon Kajiro"
+   }
+  },
+  {
+   "id": "meitetsuclean",
+   "kind": "life",
+   "town": "koga",
+   "place": "peare",
+   "pos": [
+    136.98288,
+    35.30089
+   ],
+   "pos_src": "osm",
+   "addr": "古雅1-1 ピアーレ3階",
+   "tel": "0568-78-1261",
+   "pay": "paper",
+   "src": "プレミアム商品券2026の加盟店一覧",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "名鉄クリーニング 桃花台店",
+    "en": "Meitetsu Cleaning Tokadai"
+   }
+  },
+  {
+   "id": "copin",
+   "kind": "sport",
+   "town": "koga",
+   "place": "peare",
+   "pos": [
+    136.98288,
+    35.30089
+   ],
+   "pos_src": "osm",
+   "addr": "古雅1-1 ピアーレ3階",
+   "tel": "0568-79-0881",
+   "web": "https://www.copin.co.jp/shop/toukadai/index.html",
+   "src": "公式の店舗案内",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "COPIN 桃花台",
+    "en": "COPIN Tokadai (sports club)"
+   }
+  },
+  {
+   "id": "sarara",
+   "kind": "goods",
+   "town": "koga",
+   "place": "peare",
+   "pos": [
+    136.98288,
+    35.30089
+   ],
+   "pos_src": "osm",
+   "addr": "古雅1-1 ピアーレ2階",
+   "src": "ピアーレ公式の店舗一覧・小牧つーしん（2026年2月開店）",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "さららショップ 桃花台店",
+    "en": "Sarara Shop Tokadai (health food)"
+   }
+  },
+  {
+   "id": "meirin",
+   "kind": "school",
+   "town": "koga",
+   "place": "peare",
+   "pos": [
+    136.98288,
+    35.30089
+   ],
+   "pos_src": "osm",
+   "addr": "古雅1-1 ピアーレ2階",
+   "src": "ピアーレ公式の店舗一覧",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "明倫ゼミナール 桃花台校",
+    "en": "Meirin Seminar Tokadai"
+   }
+  },
+  {
+   "id": "navi",
+   "kind": "school",
+   "town": "koga",
+   "place": "peare",
+   "pos": [
+    136.98288,
+    35.30089
+   ],
+   "pos_src": "osm",
+   "addr": "古雅1-1 ピアーレ2階",
+   "web": "https://www.navi-school.com/school/aichi/tokadai/",
+   "src": "公式の教室案内",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "ナビ個別指導学院 桃花台校",
+    "en": "Navi Kobetsu Tokadai"
+   }
+  },
+  {
+   "id": "pilatesk",
+   "kind": "sport",
+   "town": "koga",
+   "place": "peare",
+   "pos": [
+    136.98288,
+    35.30089
+   ],
+   "pos_src": "osm",
+   "addr": "古雅1-1 ピアーレ2階",
+   "web": "https://pilates-k.jp/studio/aichi/toukadai",
+   "src": "公式の店舗案内・ピアーレ公式の店舗一覧",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "pilates K ピアーレ桃花台店",
+    "en": "pilates K Peare Tokadai"
+   }
+  },
+  {
+   "id": "tokasekkotsu",
+   "kind": "bone",
+   "town": "koga",
+   "place": "peare",
+   "pos": [
+    136.98288,
+    35.30089
+   ],
+   "pos_src": "osm",
+   "addr": "古雅1-1 ピアーレ2階",
+   "src": "ピアーレ公式の店舗一覧",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "桃花接骨院",
+    "en": "Toka Sekkotsuin"
+   }
+  },
+  {
+   "id": "toshun_toka",
+   "kind": "bank",
+   "town": "koga",
+   "place": "peare",
+   "pos": [
+    136.98288,
+    35.30089
+   ],
+   "pos_src": "osm",
+   "addr": "古雅1-1 ピアーレ2階",
+   "tel": "0568-78-1241",
+   "web": "https://www.shinkin.co.jp/toshun/shop/shop-25.php",
+   "src": "公式の店舗案内",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "東春信用金庫 桃花台支店",
+    "en": "Toshun Shinkin Bank Tokadai"
+   }
+  },
+  {
+   "id": "toshun_shino",
+   "kind": "bank",
+   "town": "ikenouchi",
+   "pos": [
+    136.97496,
+    35.31582
+   ],
+   "pos_src": "gsi",
+   "addr": "池之内505",
+   "tel": "0568-79-8108",
+   "web": "https://www.shinkin.co.jp/toshun/shop/shop-13.php",
+   "src": "公式の店舗案内",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "東春信用金庫 篠岡支店",
+    "en": "Toshun Shinkin Bank Shinooka"
+   }
+  },
+  {
+   "id": "ja_shinooka",
+   "kind": "bank",
+   "town": "hayashi",
+   "pos": [
+    136.97943,
+    35.31513
+   ],
+   "pos_src": "gsi",
+   "addr": "林916-1",
+   "tel": "0568-79-8115",
+   "src": "金融機関の支店一覧",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "JA尾張中央 篠岡支店",
+    "en": "JA Owari Chuo Shinooka"
+   }
+  },
+  {
+   "id": "post_toka",
+   "kind": "bank",
+   "town": "koga",
+   "place": "peare",
+   "pos": [
+    136.98288,
+    35.30089
+   ],
+   "pos_src": "osm",
+   "addr": "古雅1-1 ピアーレ2階",
+   "tel": "0568-78-0202",
+   "web": "https://map.japanpost.jp/p/search/dtl/300120019000/",
+   "src": "日本郵便の公式案内",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "小牧桃花台郵便局",
+    "en": "Komaki Tokadai Post Office"
+   }
+  },
+  {
+   "id": "post_koga",
+   "kind": "bank",
+   "town": "koga",
+   "pos": [
+    136.9759,
+    35.30224
+   ],
+   "pos_src": "osm",
+   "addr": "古雅3-52-5",
+   "tel": "0568-79-1511",
+   "web": "https://map.japanpost.jp/p/search/dtl/300121774000/",
+   "src": "日本郵便の公式案内",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "小牧古雅郵便局",
+    "en": "Komaki Koga Post Office"
+   }
+  },
+  {
+   "id": "post_oshiro",
+   "kind": "bank",
+   "town": "shiroyama",
+   "pos": [
+    136.9894,
+    35.29484
+   ],
+   "pos_src": "osm",
+   "addr": "城山3-3 サンコート桃花台A棟1階",
+   "tel": "0568-79-1899",
+   "web": "https://map.japanpost.jp/p/search/dtl/300120055000/",
+   "src": "日本郵便の公式案内",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "小牧大城郵便局",
+    "en": "Komaki Oshiro Post Office"
+   }
+  },
+  {
+   "id": "post_ike",
+   "kind": "bank",
+   "town": "ikenouchi",
+   "pos": [
+    136.976,
+    35.31457
+   ],
+   "pos_src": "osm",
+   "addr": "池之内680",
+   "tel": "0568-79-8090",
+   "web": "https://map.japanpost.jp/p/search/dtl/300121265000/",
+   "src": "日本郵便の公式案内",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "小牧池之内郵便局",
+    "en": "Komaki Ikenouchi Post Office"
+   }
+  },
+  {
+   "id": "post_okusa",
+   "kind": "bank",
+   "town": "takane",
+   "pos": [
+    136.98023,
+    35.29177
+   ],
+   "pos_src": "osm",
+   "addr": "高根2-84",
+   "tel": "0568-78-0260",
+   "web": "https://map.japanpost.jp/p/search/dtl/300121812000/",
+   "src": "日本郵便の公式案内",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "大草簡易郵便局",
+    "en": "Okusa Post Office"
+   }
+  },
+  {
+   "id": "post_tojo",
+   "kind": "bank",
+   "town": "okusa",
+   "pos": [
+    136.99599,
+    35.29152
+   ],
+   "pos_src": "gsi",
+   "addr": "大草2713-1",
+   "tel": "0568-79-3244",
+   "web": "https://map.japanpost.jp/p/search/dtl/300121817000/",
+   "src": "日本郵便の公式案内（2026年9月に造形大学前簡易郵便局から移転・改称）",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "大草東上簡易郵便局",
+    "en": "Okusa Tojo Post Office"
+   }
+  },
+  {
+   "id": "apollo",
+   "kind": "car",
+   "town": "koga",
+   "pos": [
+    136.97901,
+    35.30503
+   ],
+   "pos_src": "osm",
+   "addr": "古雅3-83-5",
+   "src": "小牧つーしん（2026年10月。11月中旬に改装開店の予定）",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "apollostation 桃花台SS",
+    "en": "apollostation Tokadai SS"
+   }
+  },
+  {
+   "id": "ikess",
+   "kind": "car",
+   "town": "ikenouchi",
+   "pos": [
+    136.97687,
+    35.31484
+   ],
+   "pos_src": "gsi",
+   "addr": "池之内624-1",
+   "tel": "0568-79-2278",
+   "src": "店舗案内（NAVITIME）",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "池之内SS（伊藤石油店）",
+    "en": "Ikenouchi SS (gas station)"
+   }
+  },
+  {
+   "id": "softbank",
+   "kind": "goods",
+   "town": "koga",
+   "place": "peare",
+   "pos": [
+    136.98288,
+    35.30089
+   ],
+   "pos_src": "osm",
+   "addr": "古雅1-1 MEGAドン・キホーテ2階",
+   "tel": "0568-47-2611",
+   "web": "https://www.softbank.jp/shop/search/detail/C3A9/",
+   "src": "公式の店舗案内",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "ソフトバンク MEGAドン・キホーテUNY桃花台",
+    "en": "SoftBank Tokadai"
+   }
+  },
+  {
+   "id": "seria",
+   "kind": "goods",
+   "town": "koga",
+   "place": "peare",
+   "pos": [
+    136.98288,
+    35.30089
+   ],
+   "pos_src": "osm",
+   "addr": "古雅1-1 MEGAドン・キホーテ2階",
+   "tel": "0568-54-6767",
+   "src": "MEGAドン・キホーテ公式の専門店案内",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "Seria MEGAドン・キホーテUNY桃花台店",
+    "en": "Seria Tokadai (100-yen shop)"
+   }
+  },
+  {
+   "id": "kumazawa",
+   "kind": "goods",
+   "town": "koga",
+   "place": "peare",
+   "pos": [
+    136.98288,
+    35.30089
+   ],
+   "pos_src": "osm",
+   "addr": "古雅1-1 MEGAドン・キホーテ2階",
+   "tel": "0568-78-1191",
+   "web": "https://www.kumabook.com/shop/tokadai/",
+   "src": "公式の店舗案内",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "くまざわ書店 桃花台店",
+    "en": "Kumazawa Books Tokadai"
+   }
+  },
+  {
+   "id": "nicenail",
+   "kind": "hair",
+   "town": "koga",
+   "place": "peare",
+   "pos": [
+    136.98288,
+    35.30089
+   ],
+   "pos_src": "osm",
+   "addr": "古雅1-1 MEGAドン・キホーテ2階",
+   "web": "https://www.nice-nail.com/salon/tokai/tokadai/",
+   "src": "公式の店舗案内",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "NICE NAIL MEGAドン・キホーテ桃花台店",
+    "en": "NICE NAIL Tokadai"
+   }
+  },
+  {
+   "id": "otakaraya",
+   "kind": "goods",
+   "town": "shiroyama",
+   "place": "piesta",
+   "pos": [
+    136.98475,
+    35.29948
+   ],
+   "pos_src": "osm",
+   "addr": "城山1-3 ピエスタ2階",
+   "tel": "0568-65-8977",
+   "web": "https://www.otakaraya-shop.jp/peasta-komaki/",
+   "src": "公式の店舗案内",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "おたからや ピエスタ小牧店",
+    "en": "Otakaraya Piesta Komaki (buying)"
+   }
+  },
+  {
+   "id": "fiteasy",
+   "kind": "sport",
+   "town": "shiroyama",
+   "place": "piesta",
+   "pos": [
+    136.98475,
+    35.29948
+   ],
+   "pos_src": "osm",
+   "addr": "城山1-3 ピエスタ",
+   "tel": "0568-48-5781",
+   "web": "https://shops.fiteasy.jp/shop119",
+   "src": "公式の店舗案内",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "FIT-EASY 小牧桃花台店",
+    "en": "FIT-EASY Komaki Tokadai"
+   }
+  },
+  {
+   "id": "lifefit",
+   "kind": "sport",
+   "town": "ikenouchi",
+   "pos": [
+    136.97859,
+    35.30744
+   ],
+   "pos_src": "gsi",
+   "addr": "池之内3188-3",
+   "src": "小牧つーしん（2026年6月開店）",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "LifeFit 小牧池之内店",
+    "en": "LifeFit Komaki Ikenouchi"
+   }
+  },
+  {
+   "id": "meiko",
+   "kind": "school",
+   "town": "takane",
+   "pos": [
+    136.97696,
+    35.29407
+   ],
+   "pos_src": "gsi",
+   "addr": "高根1-267",
+   "tel": "0568-78-3521",
+   "web": "https://www.meikogijuku.jp/school/aichi/komaki-shi/S1847/",
+   "src": "公式の教室案内",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "明光義塾 桃花台教室",
+    "en": "Meiko Gijuku Tokadai"
+   }
+  },
+  {
+   "id": "kumon",
+   "kind": "school",
+   "town": "takane",
+   "pos": [
+    136.98014,
+    35.29186
+   ],
+   "pos_src": "osm",
+   "addr": "高根2-84-3 ナフコ2階",
+   "src": "小牧つーしん（2025年6月開設）",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "公文式 高根二丁目教室",
+    "en": "Kumon Takane 2-chome Classroom"
+   }
+  },
+  {
+   "id": "arai",
+   "kind": "clinic",
+   "town": "hikari",
+   "pos": [
+    136.99099,
+    35.30049
+   ],
+   "pos_src": "mhlw",
+   "addr": "光ヶ丘1-31-2",
+   "tel": "0568-78-0050",
+   "web": "https://www.arai-naika.com/",
+   "src": "東海北陸厚生局の一覧（2026年12月1日）",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "新井内科クリニック",
+    "en": "Arai Internal Medicine Clinic"
+   }
+  },
+  {
+   "id": "takatsu",
+   "kind": "clinic",
+   "town": "shinooka",
+   "pos": [
+    136.98501,
+    35.3045
+   ],
+   "pos_src": "mhlw",
+   "addr": "篠岡1-46-3",
+   "tel": "0568-78-0080",
+   "web": "https://takatsuhifuka.net/",
+   "src": "東海北陸厚生局の一覧（2026年12月1日）",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "高津皮フ科クリニック",
+    "en": "Takatsu Dermatology Clinic"
+   }
+  },
+  {
+   "id": "shimizu",
+   "kind": "clinic",
+   "town": "takane",
+   "pos": [
+    136.97748,
+    35.29433
+   ],
+   "pos_src": "mhlw",
+   "addr": "高根1-271-2",
+   "tel": "0568-78-2111",
+   "web": "https://www.smzcl.jp/",
+   "src": "東海北陸厚生局の一覧（2026年12月1日）",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "清水クリニック",
+    "en": "Shimizu Clinic"
+   }
+  },
+  {
+   "id": "takano",
+   "kind": "clinic",
+   "town": "koga",
+   "pos": [
+    136.97579,
+    35.30252
+   ],
+   "pos_src": "mhlw",
+   "addr": "古雅3-52-3",
+   "tel": "0568-79-4587",
+   "src": "東海北陸厚生局の一覧（2026年12月1日）",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "高野耳鼻咽喉科",
+    "en": "Takano ENT Clinic"
+   }
+  },
+  {
+   "id": "ochiai",
+   "kind": "clinic",
+   "town": "kamisue",
+   "pos": [
+    136.96176,
+    35.29758
+   ],
+   "pos_src": "mhlw",
+   "addr": "上末414",
+   "tel": "0568-79-2600",
+   "src": "東海北陸厚生局の一覧（2026年12月1日）",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "落合医院",
+    "en": "Ochiai Clinic"
+   }
+  },
+  {
+   "id": "maekawa",
+   "kind": "clinic",
+   "town": "kamisue",
+   "pos": [
+    136.9719,
+    35.29827
+   ],
+   "pos_src": "mhlw",
+   "addr": "上末3592-1",
+   "tel": "0568-78-0015",
+   "src": "東海北陸厚生局の一覧（2026年12月1日）",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "前川クリニック",
+    "en": "Maekawa Clinic"
+   }
+  },
+  {
+   "id": "nanba",
+   "kind": "clinic",
+   "town": "shiroyama",
+   "place": "piesta",
+   "pos": [
+    136.98475,
+    35.29948
+   ],
+   "pos_src": "osm",
+   "addr": "城山1-3 ピエスタ2階",
+   "tel": "0568-47-2311",
+   "src": "東海北陸厚生局の一覧（2026年12月1日）",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "南波眼科皮膚科",
+    "en": "Nanba Eye and Skin Clinic"
+   }
+  },
+  {
+   "id": "shinookac",
+   "kind": "clinic",
+   "town": "ikenouchi",
+   "pos": [
+    136.97533,
+    35.31355
+   ],
+   "pos_src": "mhlw",
+   "addr": "池之内1",
+   "tel": "0568-79-8116",
+   "web": "https://www.shinooka-clinic.com/",
+   "src": "東海北陸厚生局の一覧（2026年12月1日）",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "しのおか内科クリニック",
+    "en": "Shinooka Internal Medicine Clinic"
+   }
+  },
+  {
+   "id": "smilec",
+   "kind": "clinic",
+   "town": "shiroyama",
+   "pos": [
+    136.98344,
+    35.29814
+   ],
+   "pos_src": "mhlw",
+   "addr": "城山1-5-68",
+   "tel": "0568-47-2220",
+   "web": "https://www.smlc.or.jp/toukadai/",
+   "src": "東海北陸厚生局の一覧（2026年12月1日）",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "桃花台スマイルクリニック",
+    "en": "Tokadai Smile Clinic"
+   }
+  },
+  {
+   "id": "seishokai",
+   "kind": "clinic",
+   "town": "takane",
+   "pos": [
+    136.97662,
+    35.29323
+   ],
+   "pos_src": "mhlw",
+   "addr": "高根2-316-3",
+   "tel": "0568-48-8126",
+   "src": "東海北陸厚生局の一覧（2026年12月1日）",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "正翔会クリニック小牧（訪問診療）",
+    "en": "Seishokai Clinic Komaki (home visits)"
+   }
+  },
+  {
+   "id": "kato",
+   "kind": "clinic",
+   "town": "shinooka",
+   "pos": [
+    136.98487,
+    35.30466
+   ],
+   "pos_src": "mhlw",
+   "addr": "篠岡1-46-2",
+   "tel": "0568-79-7722",
+   "web": "http://www.katonaikakodomo.com/",
+   "src": "東海北陸厚生局の一覧（2026年12月1日）",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "加藤内科こどもクリニック",
+    "en": "Kato Internal Medicine and Children’s Clinic"
+   }
+  },
+  {
+   "id": "kenkojuku",
+   "kind": "clinic",
+   "town": "shimosue",
+   "pos": [
+    136.96432,
+    35.28461
+   ],
+   "pos_src": "mhlw",
+   "addr": "下末1571-240",
+   "tel": "0568-72-8166",
+   "src": "東海北陸厚生局の一覧（2026年12月1日）",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "健康塾クリニック",
+    "en": "Kenkojuku Clinic"
+   }
+  },
+  {
+   "id": "kawahara",
+   "kind": "dental",
+   "town": "ikenouchi",
+   "pos": [
+    136.98026,
+    35.30486
+   ],
+   "pos_src": "mhlw",
+   "addr": "池之内3407-1",
+   "tel": "0568-79-6767",
+   "src": "東海北陸厚生局の一覧（2026年12月1日）",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "川原歯科医院",
+    "en": "Kawahara Dental Clinic"
+   }
+  },
+  {
+   "id": "momoshika",
+   "kind": "dental",
+   "town": "shinooka",
+   "pos": [
+    136.98515,
+    35.30402
+   ],
+   "pos_src": "mhlw",
+   "addr": "篠岡1-12-1",
+   "tel": "0568-79-8244",
+   "src": "東海北陸厚生局の一覧（2026年12月1日）",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "桃花台歯科",
+    "en": "Tokadai Dental Clinic"
+   }
+  },
+  {
+   "id": "shiroyamad",
+   "kind": "dental",
+   "town": "shiroyama",
+   "pos": [
+    136.99103,
+    35.29397
+   ],
+   "pos_src": "mhlw",
+   "addr": "城山3-6-3",
+   "tel": "0568-79-0418",
+   "src": "東海北陸厚生局の一覧（2026年12月1日）",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "城山歯科医院",
+    "en": "Shiroyama Dental Clinic"
+   }
+  },
+  {
+   "id": "view",
+   "kind": "dental",
+   "town": "takane",
+   "pos": [
+    136.97982,
+    35.29113
+   ],
+   "pos_src": "mhlw",
+   "addr": "高根2-104-1",
+   "tel": "0568-78-5678",
+   "src": "東海北陸厚生局の一覧（2026年12月1日）",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "ビュー歯科クリニック",
+    "en": "View Dental Clinic"
+   }
+  },
+  {
+   "id": "sasaki",
+   "kind": "dental",
+   "town": "ikenouchi",
+   "pos": [
+    136.96837,
+    35.31096
+   ],
+   "pos_src": "mhlw",
+   "addr": "池之内3421-6",
+   "tel": "0568-78-1288",
+   "src": "東海北陸厚生局の一覧（2026年12月1日）",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "ササキデンタルクリニック",
+    "en": "Sasaki Dental Clinic"
+   }
+  },
+  {
+   "id": "kamegai",
+   "kind": "dental",
+   "town": "okusa",
+   "pos": [
+    136.9932,
+    35.29283
+   ],
+   "pos_src": "mhlw",
+   "addr": "大草4357-2",
+   "tel": "0568-47-1171",
+   "src": "東海北陸厚生局の一覧（2026年12月1日）",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "かめがい歯科医院",
+    "en": "Kamegai Dental Clinic"
+   }
+  },
+  {
+   "id": "kajino",
+   "kind": "dental",
+   "town": "oyama",
+   "pos": [
+    137.0027,
+    35.3159
+   ],
+   "pos_src": "mhlw",
+   "addr": "大山南50",
+   "tel": "0568-78-8885",
+   "src": "東海北陸厚生局の一覧（2026年12月1日）",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "かじの歯科",
+    "en": "Kajino Dental Clinic"
+   }
+  },
+  {
+   "id": "smiled",
+   "kind": "dental",
+   "town": "shiroyama",
+   "place": "piesta",
+   "pos": [
+    136.98475,
+    35.29948
+   ],
+   "pos_src": "osm",
+   "addr": "城山1-3 ピエスタ2階",
+   "web": "https://smilekyousei.net/",
+   "src": "厚生労働省の医療情報ネット（2026年12月1日）",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "スマイル歯科クリニック・矯正歯科",
+    "en": "Smile Dental Clinic and Orthodontics"
+   }
+  },
+  {
+   "id": "peach",
+   "kind": "dental",
+   "town": "koga",
+   "place": "peare",
+   "pos": [
+    136.98288,
+    35.30089
+   ],
+   "pos_src": "osm",
+   "addr": "古雅1-1 ピアーレ3階",
+   "tel": "0568-48-7818",
+   "src": "東海北陸厚生局の一覧（2026年12月1日）",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "ピーチファミリー歯科",
+    "en": "Peach Family Dental"
+   }
+  },
+  {
+   "id": "momoshika2",
+   "kind": "dental",
+   "town": "shinooka",
+   "pos": [
+    136.98515,
+    35.30402
+   ],
+   "pos_src": "mhlw",
+   "addr": "篠岡1-47-4",
+   "tel": "0568-79-8244",
+   "src": "東海北陸厚生局の一覧（2026年12月1日）",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "桃花台歯科第2診療所",
+    "en": "Tokadai Dental Clinic No. 2"
+   }
+  },
+  {
+   "id": "nanzando",
+   "kind": "pharmacy",
+   "town": "shinooka",
+   "pos": [
+    136.98459,
+    35.3047
+   ],
+   "pos_src": "mhlw",
+   "addr": "篠岡1-3",
+   "tel": "0568-68-8881",
+   "src": "東海北陸厚生局の一覧（2026年12月1日）",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "南山堂薬局 桃花台店",
+    "en": "Nanzando Pharmacy Tokadai"
+   }
+  },
+  {
+   "id": "sumire",
+   "kind": "pharmacy",
+   "town": "shiroyama",
+   "pos": [
+    136.98328,
+    35.29774
+   ],
+   "pos_src": "mhlw",
+   "addr": "城山1-5-69",
+   "tel": "0568-54-2230",
+   "src": "東海北陸厚生局の一覧（2026年12月1日）",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "すみれ薬局",
+    "en": "Sumire Pharmacy"
+   }
+  },
+  {
+   "id": "amanoph",
+   "kind": "pharmacy",
+   "town": "shiroyama",
+   "place": "piesta",
+   "pos": [
+    136.98475,
+    35.29948
+   ],
+   "pos_src": "osm",
+   "addr": "城山1-3 ピエスタ1階",
+   "tel": "0568-47-2920",
+   "src": "東海北陸厚生局の一覧（2026年12月1日）",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "調剤薬局amano 桃花台店",
+    "en": "Amano Pharmacy Tokadai"
+   }
+  },
+  {
+   "id": "vdrugph",
+   "kind": "pharmacy",
+   "town": "takane",
+   "pos": [
+    136.97696,
+    35.29407
+   ],
+   "pos_src": "gsi",
+   "addr": "高根1-288-1",
+   "tel": "0568-68-7601",
+   "src": "東海北陸厚生局の一覧（2026年12月1日）",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "V・drug 桃花台薬局",
+    "en": "V-drug Tokadai Pharmacy"
+   }
+  },
+  {
+   "id": "nanairo",
+   "kind": "pharmacy",
+   "town": "shimosue",
+   "pos": [
+    136.96411,
+    35.28465
+   ],
+   "pos_src": "mhlw",
+   "addr": "下末1571-222",
+   "tel": "0568-41-7555",
+   "src": "東海北陸厚生局の一覧（2026年12月1日）",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "なないろ薬局 こまきかすがい店",
+    "en": "Nanairo Pharmacy Komaki Kasugai"
+   }
+  },
+  {
+   "id": "chunichik",
+   "kind": "pharmacy",
+   "town": "koga",
+   "pos": [
+    136.97533,
+    35.30248
+   ],
+   "pos_src": "mhlw",
+   "addr": "古雅3-52-1",
+   "tel": "0568-47-5777",
+   "web": "https://shop.sogo-pharmacy.jp/detail/834/",
+   "src": "東海北陸厚生局の一覧（2026年12月1日）",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "中日調剤薬局 古雅医者村店",
+    "en": "Chunichi Pharmacy Koga"
+   }
+  },
+  {
+   "id": "chunichit",
+   "kind": "pharmacy",
+   "town": "hikari",
+   "pos": [
+    136.99131,
+    35.30022
+   ],
+   "pos_src": "mhlw",
+   "addr": "光ヶ丘3-65-2",
+   "tel": "0568-47-5633",
+   "web": "https://shop.sogo-pharmacy.jp/detail/837/",
+   "src": "東海北陸厚生局の一覧（2026年12月1日）",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "中日調剤薬局 桃花台店",
+    "en": "Chunichi Pharmacy Tokadai"
+   }
+  },
+  {
+   "id": "sekimoto",
+   "kind": "clinic",
+   "town": "takane",
+   "pos": [
+    136.97626,
+    35.29288
+   ],
+   "pos_src": "gsi",
+   "addr": "高根2-325",
+   "tel": "0568-78-2535",
+   "src": "東海北陸厚生局の一覧（2026年12月1日）",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "関本内科医院",
+    "en": "Sekimoto Internal Medicine Clinic"
+   }
+  },
+  {
+   "id": "tsuji",
+   "kind": "clinic",
+   "town": "ikenouchi",
+   "pos": [
+    136.97339,
+    35.31372
+   ],
+   "pos_src": "gsi",
+   "addr": "池之内350",
+   "tel": "0568-79-1177",
+   "src": "東海北陸厚生局の一覧（2026年12月1日）",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "辻医院 眼科整形外科",
+    "en": "Tsuji Clinic (eyes and orthopedics)"
+   }
+  },
+  {
+   "id": "pearec",
+   "kind": "clinic",
+   "town": "koga",
+   "place": "peare",
+   "pos": [
+    136.98288,
+    35.30089
+   ],
+   "pos_src": "osm",
+   "addr": "古雅1-1 ピアーレ3階",
+   "tel": "0568-78-1300",
+   "src": "東海北陸厚生局の一覧（2026年12月1日）",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "ピアーレクリニック",
+    "en": "Peare Clinic"
+   }
+  },
+  {
+   "id": "inagaki",
+   "kind": "dental",
+   "town": "takane",
+   "pos": [
+    136.97626,
+    35.29288
+   ],
+   "pos_src": "gsi",
+   "addr": "高根2-324",
+   "tel": "0568-78-2525",
+   "src": "東海北陸厚生局の一覧（2026年12月1日）",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "稲垣歯科",
+    "en": "Inagaki Dental Clinic"
+   }
+  },
+  {
+   "id": "chunichii",
+   "kind": "pharmacy",
+   "town": "ikenouchi",
+   "pos": [
+    136.97569,
+    35.31306
+   ],
+   "pos_src": "gsi",
+   "addr": "池之内2-1",
+   "tel": "0568-54-1971",
+   "src": "東海北陸厚生局の一覧（2026年12月1日）",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "中日調剤薬局 小牧池之内店",
+    "en": "Chunichi Pharmacy Komaki Ikenouchi"
+   }
+  },
+  {
+   "id": "prosper",
+   "kind": "cafe",
+   "town": "koga",
+   "place": "peare",
+   "pos": [
+    136.98288,
+    35.30089
+   ],
+   "pos_src": "osm",
+   "addr": "古雅1-1 MEGAドン・キホーテ2階",
+   "tel": "0568-78-1182",
+   "src": "MEGAドン・キホーテ公式の専門店案内",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "カフェ・プロスペール 桃花台店",
+    "en": "Café Prospère Tokadai"
+   }
+  },
+  {
+   "id": "yonenoya",
+   "kind": "food",
+   "town": "koga",
+   "place": "peare",
+   "pos": [
+    136.98288,
+    35.30089
+   ],
+   "pos_src": "osm",
+   "addr": "古雅1-1 MEGAドン・キホーテ2階",
+   "tel": "0568-48-5552",
+   "src": "MEGAドン・キホーテ公式の専門店案内",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "米乃家 桃花台店（持ち帰り）",
+    "en": "Yonenoya Tokadai (takeout)"
+   }
+  },
+  {
+   "id": "exselect",
+   "kind": "goods",
+   "town": "koga",
+   "place": "peare",
+   "pos": [
+    136.98288,
+    35.30089
+   ],
+   "pos_src": "osm",
+   "addr": "古雅1-1 MEGAドン・キホーテ2階",
+   "tel": "0568-47-5081",
+   "src": "MEGAドン・キホーテ公式の専門店案内",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "ex-select 桃花台店（婦人服）",
+    "en": "ex-select Tokadai (women’s clothing)"
+   }
+  },
+  {
+   "id": "exselectbis",
+   "kind": "goods",
+   "town": "koga",
+   "place": "peare",
+   "pos": [
+    136.98288,
+    35.30089
+   ],
+   "pos_src": "osm",
+   "addr": "古雅1-1 MEGAドン・キホーテ2階",
+   "tel": "0568-48-3006",
+   "src": "MEGAドン・キホーテ公式の専門店案内",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "ex-select Bis（婦人服）",
+    "en": "ex-select Bis (women’s clothing)"
+   }
+  },
+  {
+   "id": "recycleking",
+   "kind": "goods",
+   "town": "koga",
+   "place": "peare",
+   "pos": [
+    136.98288,
+    35.30089
+   ],
+   "pos_src": "osm",
+   "addr": "古雅1-1 MEGAドン・キホーテ2階",
+   "tel": "0568-47-1370",
+   "src": "MEGAドン・キホーテ公式の専門店案内",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "リサイクルキング（買取・販売）",
+    "en": "Recycle King (secondhand)"
+   }
+  },
+  {
+   "id": "sunrepair",
+   "kind": "life",
+   "town": "koga",
+   "place": "peare",
+   "pos": [
+    136.98288,
+    35.30089
+   ],
+   "pos_src": "osm",
+   "addr": "古雅1-1 MEGAドン・キホーテ2階",
+   "tel": "0568-78-1131",
+   "src": "MEGAドン・キホーテ公式の専門店案内",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "サンリペア（靴・かばんの修理、合鍵）",
+    "en": "Sun Repair (shoes, bags, keys)"
+   }
+  },
+  {
+   "id": "sunreform",
+   "kind": "life",
+   "town": "koga",
+   "place": "peare",
+   "pos": [
+    136.98288,
+    35.30089
+   ],
+   "pos_src": "osm",
+   "addr": "古雅1-1 MEGAドン・キホーテ2階",
+   "tel": "0568-78-1130",
+   "src": "MEGAドン・キホーテ公式の専門店案内",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "サンリフォーム 桃花台店（洋服の直し）",
+    "en": "Sun Reform Tokadai (clothing repair)"
+   }
+  },
+  {
+   "id": "cutcomz",
+   "kind": "hair",
+   "town": "koga",
+   "place": "peare",
+   "pos": [
+    136.98288,
+    35.30089
+   ],
+   "pos_src": "osm",
+   "addr": "古雅1-1 MEGAドン・キホーテ2階",
+   "web": "https://www.cutcomz.jp/",
+   "src": "MEGAドン・キホーテ公式の専門店案内",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "ヘアカット専門 カットコムズ",
+    "en": "Cutcomz (haircuts)"
+   }
+  },
+  {
+   "id": "karun",
+   "kind": "school",
+   "town": "koga",
+   "place": "peare",
+   "pos": [
+    136.98288,
+    35.30089
+   ],
+   "pos_src": "osm",
+   "addr": "古雅1-1 MEGAドン・キホーテ2階",
+   "tel": "0568-54-3567",
+   "web": "https://www.pc-yarebadekiru.com/",
+   "src": "MEGAドン・キホーテ公式の専門店案内",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "パソコン教室 かるん♪",
+    "en": "Karun PC School"
+   }
+  },
+  {
+   "id": "fantasy",
+   "kind": "play",
+   "town": "koga",
+   "place": "peare",
+   "pos": [
+    136.98288,
+    35.30089
+   ],
+   "pos_src": "osm",
+   "addr": "古雅1-1 MEGAドン・キホーテ2階",
+   "tel": "0568-47-0751",
+   "src": "MEGAドン・キホーテ公式の専門店案内",
+   "checked": "2026-12-30",
+   "name": {
+    "ja": "ファンタジープラザ（ゲーム）",
+    "en": "Fantasy Plaza (arcade)"
    }
   }
  ]

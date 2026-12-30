@@ -50,6 +50,7 @@ PAGES = {
     "quiz": "quiz.html",
     "shinooka": "shinooka.html",
     "history": "history.html",
+    "shops": "shops.html",
     "pubcom": "pubcom.html",
     "pubcom-trends": "pubcom-trends.html",
 }

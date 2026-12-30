@@ -40,6 +40,7 @@ JOB, OUT, TAKEN, LOG = f"{DIR}/job.json", f"{DIR}/out.json", f"{DIR}/taken.json"
 UA = "Mozilla/5.0 (compatible; community-info-check/1.0)"
 BOTS = ("*", "ClaudeBot", "Claude-User", "Claude-SearchBot", "anthropic-ai")
 PER_PAGE, PER_RUN, MAX_AGE = 2, 3, 550          # 1ページ1回に足す数・1回に見るページ数・新しい話題の古さの上限（日）
+FIRST = 4                                        # まだ話題がそろっていないページに、最初に足す数
 COPY = {"press": 22, "org": 26, "official": 34}   # 原文とここまで続けて同じなら、写しとみなす
 
 
@@ -290,12 +291,13 @@ def check_word(x, book, texts):
 def plan():
     book, ja = T.load(), json.loads(T.read("data/i18n/ja.json"))
     only = next((a[8:].split(",") for a in sys.argv if a.startswith("--pages=") and a[8:]), None)
-    names = [p for p in (only or sorted(book["pages"], key=lambda p: (book["pages"][p]["looked"], p))) if p in book["pages"]][:None if only else PER_RUN]
+    ready = {p for p in book["pages"] if os.path.exists(p + ".html")}
+    names = [p for p in (only or sorted(book["pages"], key=lambda p: (book["pages"][p]["looked"], p))) if p in ready][:None if only else PER_RUN]
     job = {"today": today().isoformat(), "press": book["hosts"]["press"], "org": book["hosts"]["org"], "pages": []}
     for p in names:
         pg = book["pages"][p]
         have = T.order(x for x in book["items"] if x["page"] == p)
-        job["pages"].append({"page": p, "theme": pg["theme"], "tags": {t: ja[f"td_g_{t}"] for t in pg["tags"]}, "add_up_to": pg.get("add", PER_PAGE),
+        job["pages"].append({"page": p, "theme": pg["theme"], "tags": {t: ja[f"td_g_{t}"] for t in pg["tags"]}, "add_up_to": FIRST if len(have) < T.START else pg.get("add", PER_PAGE),
                              "now": [{**{k: x[k] for k in ("id", "tag", "date", "src")}, "t": ja[f"td_{x['id']}_t"], "p": ja[f"td_{x['id']}_p"]} for x in have]})
     if "shops" in names:
         job["words"] = {"add_up_to": 1, "cats": {c: ja[f"tw_cat_{c}"] for c in T.WORD_CATS if f"tw_cat_{c}" in ja}, "now": [ja[f"tw_{w['id']}_n"] for w in book["words"]]}

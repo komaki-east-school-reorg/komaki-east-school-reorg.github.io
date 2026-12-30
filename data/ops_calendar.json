@@ -159,6 +159,13 @@
       "repeat": "yearly",
       "title": "全国の動き：学校基本調査（確定値）などの数字を新しくする",
       "how": "文部科学省が毎年12月中ごろに公表する確定値で、小学校・中学校の人数、義務教育学校の数と人数を確かめ、nationwide_s4_list・nationwide_s4_note・nationwide_s5_p・rev_p4_p を直す。あわせて、廃校の調査・統合の実態調査・コミュニティ・スクールの調査の新しい版が出ていないかを見る。廃校の数が新しくなったら data/nation_map.json の closures を直して build_nation_map.py（合計が資料と合わないと止まる）。"
+    },
+    {
+      "id": "shops-voucher-2027-04-30",
+      "due": "2027-05-01",
+      "notice_days": 10,
+      "title": "お店のページの商品券の節と印を直す（2027-04-30 で使えなくなる）",
+      "how": "shops.html#komapay の文（shops_kp_*、14言語＋こどもむけ）を過去の形にするか、2027年度の発行が発表されていれば新しい内容に書き直す。data/shops.json の pay（koma・paper）を新しい加盟店一覧に合わせるか外し、「プレミアム商品券が使える」のボタン（shops_payonly）も合わせる。小牧ナビ https://komaki-navi.jp/premium/about/ で確かめる。build_shops.py を回す。"
     }
   ]
 }

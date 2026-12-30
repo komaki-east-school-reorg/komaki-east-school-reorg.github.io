@@ -42,6 +42,10 @@
 | `.../soshiki/shicokoshitsu/kouhou/media/9/2/2881.html` | 市の歩み（2010年代）— `pubcom-trends.html` の「中央図書館のその後」の出典 **only** (added 2026-12-29 with the user's approval of the plan; `CITY_PAGE_ONLY`) |
 | `.../soshiki/soumu/soumu/1/1_1/5369.html` | 住民投票条例の制定請求の経過 — 同上 |
 
+**お店のページ（`shops.html` だけ。2026-12-30 ユーザー決定）**：`data/shops.json` の `web`（店か会社の公式ページ。口コミ・予約・地図・SNS のサイトは不可）と、商品券の案内 `https://komaki-navi.jp/premium/about/`。`auto_gates.py` は `LISTED_URLS` で台帳にある URL だけを許す — ほかの文書に1件ずつ書き足さなくてよい。
+
+**「最近の動き」と「言葉のメモ」（2026-12-30 ユーザー決定）**：`data/trends.json` の `src` にある URL だけを、その話題を載せるページの中だけで許す。公的機関・公式発表・`hosts.press` の媒体の HTML のページだけ（PDF・SNS・個人ブログ・まとめサイト・AI の読み取りを断っている媒体は不可）。検査は check 38。
+
 **地域のレガシーのカードの出典（2026-11-22 ユーザー指示、history.html だけ（2026-12-29 に community.html から節ごと移した））：市の4ページ shiteibunkazai/1/9109.html・shiteibunkazai/4/9128.html・sisetuunnei/2_1/3492.html・dragons/51869.html と、komakici.jp・dragons.jp・www.kashiwabara.co.jp・www.blue-style.com・komaki2.jp の各1〜2ページ（`LEGACY_SOURCES`）。PDF へは今までどおり直リンクしない。**
 
 ```bash
