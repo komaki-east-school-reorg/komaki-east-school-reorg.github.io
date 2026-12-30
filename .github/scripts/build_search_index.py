@@ -36,7 +36,8 @@ PAGE_LABEL = {"index": "nav_home", "about": "nav_about", "schedule": "nav_schedu
               "clubs": "nav_clubs", "analysis": "rev_tab2", "naze": "rev_tab3", "site": "footer_site", "quiz": "quiz_h", "shinooka": "sn_h", "history": "hy_h", "pubcom": "pcg_h", "pubcom-trends": "pct_h"}
 SKIP_CLASSES = {"xlinks", "share", "related", "page-toc", "tts-row", "breadcrumb", "share-buttons", "mc-card", "faq-tools", "cal-month-list", "club-filter", "chk-tools", "plan-steps", "ask-tools", "ask-copy-hint", "leg-season-box", "east-quiz", "season-line", "hero-quiz-link", "leg-src", "lang-band", "badge-link", "lang-list", "tool-static", "pch-scroll",
                 # グラフの部品（.gf-*、2026-12-29）は見出し・説明・項目の名前だけを入れる。棒の数字・案件名・日付はデータで変わる
-                "gf-t", "gf-v", "gf-n", "gf-heat", "gf-gantt", "gf-tiles", "gf-case", "gf-d", "gf-src"}  # mc-card＝窓口で見せる日本語（日本語表示では出さない）
+                "gf-t", "gf-v", "gf-n", "gf-heat", "gf-gantt", "gf-tiles", "gf-case", "gf-d", "gf-src",
+                "td-m", "td-s", "td-filter", "td-idx"}  # mc-card＝窓口で見せる日本語（日本語表示では出さない）
 VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"}
 
 

@@ -9387,3 +9387,28 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
     fig.addEventListener('click', function (ev) { var n = at(ev); if (n) { stay = stay === n ? null : n; show(stay); } });
   });
 })();
+
+/* ===== TREND FILTER（「最近の動き」を話題の印で絞り込む。2026-12-30） =====
+   中身は build_trends.py が書いた HTML。ボタンは JavaScript が動くときだけ出す。
+   たたんだ「これまでの動き」にあるカードも対象で、絞り込んだときは開く。 */
+(function () {
+  document.querySelectorAll('.td-filter').forEach(function (box) {
+    var root = box.parentNode, old = root.querySelector('.td-old'), btns = box.querySelectorAll('button');
+    box.hidden = false;
+    btns.forEach(function (b) {
+      b.addEventListener('click', function () {
+        var tag = b.getAttribute('data-tag');
+        btns.forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+        root.querySelectorAll('.td-list > li').forEach(function (li) { li.hidden = !!tag && li.getAttribute('data-tag') !== tag; });
+        if (old) { if (tag) old.open = true; old.hidden = !!tag && !old.querySelector('.td-list > li:not([hidden])'); }
+      });
+    });
+  });
+  // #td-… で来たとき、たたんだ中にあれば開いて見せる
+  function open() {
+    var el = /^#td-[\w-]+$/.test(location.hash) && document.getElementById(location.hash.slice(1)), d = el && el.closest('details');
+    if (d && !d.open) { d.open = true; el.scrollIntoView(); }
+  }
+  open();
+  window.addEventListener('hashchange', open);
+})();

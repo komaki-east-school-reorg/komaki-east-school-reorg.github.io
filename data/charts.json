@@ -250,6 +250,15 @@
   "g-busways": {
    "mode": "record",
    "why": "文部科学省の通学の調査研究（令和7年12月1日の発表資料）"
+  },
+  "g-online": {
+   "mode": "edition",
+   "src": [
+    "live/soumu-gikai.txt"
+   ],
+   "seen": {
+    "live/soumu-gikai.txt": "2ae52d31fb51"
+   }
   }
  },
  "texts": {

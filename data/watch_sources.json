@@ -69,6 +69,7 @@
   {"id": "scot-guide-3", "url": "https://www.gov.scot/publications/schools-consultation-scotland-act-2010-statutory-guidance/pages/3/", "every": "once", "pages": ["nationwide"]},
   {"id": "scot-guide-4", "url": "https://www.gov.scot/publications/schools-consultation-scotland-act-2010-statutory-guidance/pages/4/", "every": "once", "pages": ["nationwide"]},
   {"id": "ontario-review", "url": "https://www.ontario.ca/page/capital-resources-school-boards", "every": "monthly", "pages": ["nationwide"]},
-  {"id": "oecd-87", "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/12/how-are-demographic-changes-affecting-education-systems_2de89d67/158d4c5c-en.pdf", "kind": "pdf", "title": "OECD Education Indicators in Focus No.87（2024年12月）", "every": "once", "pages": ["nationwide"]}
+  {"id": "oecd-87", "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/12/how-are-demographic-changes-affecting-education-systems_2de89d67/158d4c5c-en.pdf", "kind": "pdf", "title": "OECD Education Indicators in Focus No.87（2024年12月）", "every": "once", "pages": ["nationwide"]},
+  {"id": "soumu-gikai", "url": "https://www.soumu.go.jp/main_sosiki/jichi_gyousei/bunken/chihogikai.html", "every": "monthly", "pages": ["council"]}
  ]
 }

@@ -92,8 +92,20 @@ FOLLOWUP_ALLOWED = re.compile(r"^(data/followups\.json|data/live/_followup_seen\
                               r"|data/i18n/pages/[A-Za-z0-9-]+\.[A-Za-z-]+\.json|sitemap\.(?:xml|txt)|feed\.xml"
                               r"|data/search/[A-Za-z-]+\.json|data/crosslinks/[a-z0-9-]+\.json|llms\.txt|llms-full\.txt)$")
 
+# 「最近の動き」「言葉のメモ」の追加（trend-update.yml が --trend で呼ぶ。2026-12-30 ユーザー指示）。変わってよいのは台帳・記録・辞書と、
+# build_trends.py が書くページの印の間、その生成物だけ。出典との照合は trend_job.py take が原典を取り直して済ませている。
+TREND_MODE = "--trend" in sys.argv
+TREND_PAGES = ("about", "analysis", "bus", "clubs", "community", "council", "faq", "history", "index", "map", "nationwide", "naze",
+               "pubcom", "pubcom-trends", "quiz", "review", "schedule", "shinooka", "shops", "site")
+TREND_ALLOWED = re.compile(r"^(data/trends\.json|data/trends_archive\.json|data/i18n/[A-Za-z-]+\.json|data/i18n_pending\.json"
+                           r"|(?:" + "|".join(TREND_PAGES) + r")\.html"
+                           r"|data/i18n/pages/[A-Za-z0-9-]+\.[A-Za-z-]+\.json|sitemap\.(?:xml|txt)"
+                           r"|data/search/[A-Za-z-]+\.json|data/crosslinks/[a-z0-9-]+\.json|llms\.txt|llms-full\.txt)$")
+
 
 def is_allowed_path(p):
+    if TREND_MODE:
+        return bool(TREND_ALLOWED.match(p))
     if FOLLOWUP_MODE:
         return bool(FOLLOWUP_ALLOWED.match(p))
     if PUBCOM_GEN_MODE:
@@ -102,7 +114,7 @@ def is_allowed_path(p):
         return bool(PUBCOM_ALLOWED.match(p))
     return p in ALLOWED or bool(ALLOWED_GENERATED.match(p))
 # 自動化の作業ファイル置き場（検査対象外）
-IGNORE_PREFIXES = ("auto_update/", "report/", "auto_pubcom/", "auto_followup/", "auto_review/")
+IGNORE_PREFIXES = ("auto_update/", "report/", "auto_pubcom/", "auto_followup/", "auto_review/", "auto_trend/")
 EVIDENCE = "auto_update/evidence.json"
 # 市サイトへのリンクを張ってよいページ（下の7つのみ。PDF直リンク・
 # 個別記事ページは不可）。1つ目＝学校再編（教育総務課）、2つ目＝地域協議会（支え合い
@@ -549,6 +561,16 @@ try:
             LISTED_URLS.setdefault({"club": "clubs.html", "group": "community.html"}[_x["kind"]], set()).update([_x["url"]] if _x["url"] else [])
 except (OSError, ValueError, KeyError):
     LISTED_URLS = {}
+# 「最近の動き」と「言葉のメモ」の出典（data/trends.json）。その話題を載せるページだけに許す。使ってよい所かは check 38 が確かめる
+try:
+    with open("data/trends.json", encoding="utf-8") as _f:
+        _t = json.load(_f)
+    for _x in _t.get("items", []):
+        LISTED_URLS.setdefault(_x["page"] + ".html", set()).update(_s["url"] for _s in _x["src"])
+    for _x in _t.get("words", []):
+        LISTED_URLS.setdefault("shops.html", set()).update(_s["url"] for _s in _x["src"])
+except (OSError, ValueError, KeyError):
+    pass
 MIN_QUOTE_LEN = 10
 
 fails = []
@@ -582,6 +604,54 @@ def changed_paths():
             continue
         paths.append(path)
     return paths
+
+
+def check_trend_diff(changed):
+    """--trend：増えてよいのは新しい話題と言葉だけ。前からある話題・言葉・使ってよい媒体・ほかの文は変わっていないこと。"""
+    n0 = len(fails)
+
+    def old(p):
+        r = subprocess.run(["git", "show", "HEAD:" + p], capture_output=True, text=True)
+        return json.loads(r.stdout) if r.returncode == 0 else {}
+
+    def now(p):
+        try:
+            with open(p, encoding="utf-8") as f:
+                return json.load(f)
+        except OSError:
+            return {}
+    a, b, arc = old("data/trends.json"), now("data/trends.json"), now("data/trends_archive.json")
+    if a.get("hosts") != b.get("hosts") or a.get("description") != b.get("description"):
+        fail("使ってよい媒体か説明が変わっている（人が直す所）")
+    strip = lambda pg: {k: {x: y for x, y in v.items() if x != "looked"} for k, v in pg.items()}
+    if strip(a.get("pages", {})) != strip(b.get("pages", {})):
+        fail("ページのテーマや印が変わっている（人が直す所）")
+    keep = {x["id"]: x for x in b.get("items", [])}
+    kept = {x["id"]: x for x in arc.get("items", [])}
+    for x in a.get("items", []):
+        if keep.get(x["id"]) != x and {k: v for k, v in kept.get(x["id"], {}).items() if k in x} != x:
+            fail(f"前からある話題 {x['id']} が変わったか、記録に移らずに消えている")
+    if any(x not in b.get("words", []) for x in a.get("words", [])):
+        fail("前からある言葉が変わったか、消えている")
+    if any(x not in arc.get("items", []) for x in old("data/trends_archive.json").get("items", [])):
+        fail("記録（trends_archive.json）から話題が消えている")
+    ids = {x["id"] for x in a.get("items", [])} | {x["id"] for x in a.get("words", [])}
+    for p in changed:
+        if re.fullmatch(r"data/i18n/[A-Za-z-]+\.json", p):
+            o, n = old(p), now(p)
+            for k in {*o, *n}:
+                if o.get(k) == n.get(k):
+                    continue
+                m = re.fullmatch(r"t[dw]_(.+)_[a-z]", k)
+                if not m or (m[1] in ids and k in n and k in o):
+                    fail(f"{p}: 話題・言葉ではない文か、前からある文が変わっている（{k}）")
+        elif re.fullmatch(r"[a-z-]+\.html", p):
+            r = subprocess.run(["git", "show", "HEAD:" + p], capture_output=True, text=True)
+            cut = lambda t: re.sub(r"(<!-- (LIVE:(?:trend|words)):BEGIN[^>]*-->).*?(<!-- \2:END -->)", r"\1\3", t, flags=re.S)
+            if cut(r.stdout) != cut(open(p, encoding="utf-8").read()):
+                fail(f"{p}: 「最近の動き」の外が変わっている")
+    if len(fails) == n0:
+        ok("変わったのは新しい話題と言葉、記録への移しかえだけ")
 
 
 def main():
@@ -1383,6 +1453,16 @@ def main():
     else:
         ok("パブコメの傾向のデータは合格")
 
+    # --- 38. 「最近の動き」と「言葉のメモ」（サイト全体を検査。2026-12-30 ユーザー指示） ---
+    # 出典が使ってよい所だけか（公的機関・公式発表・許可した新聞と専門メディア。市の記事と PDF は不可）、報道だけが根拠の話題は
+    # 「〜と報じられています」の書き方か、長さ・言葉づかい、台帳とページの一致。build_trends.py --check。
+    r = subprocess.run([sys.executable, ".github/scripts/build_trends.py", "--check"], capture_output=True, text=True)
+    if r.returncode != 0:
+        for line in (r.stdout + r.stderr).strip().splitlines()[-20:]:
+            fail(f"最近の動き: {line}")
+    else:
+        ok("「最近の動き」と「言葉のメモ」は合格")
+
     # --- 34. パブコメの「東部のいま」と「ほかの市の実例」の一覧（サイト全体を検査。2026-12-13 ユーザー指示） ---
     # どの案件でも使い回す確かめ済みの事実。原文の実在・数字・公式ページだけ・14言語・「小牧との違い」を決定的に確かめる。
     r = subprocess.run([sys.executable, ".github/scripts/check_pubcom_examples.py"], capture_output=True, text=True)
@@ -1741,6 +1821,8 @@ def main():
             fail("箇所の中身の作成なのに data/pubcom_gen/cases/<ID>.json の変更が無い")
         else:
             ok(f"出典は check 33 で確認済み（{', '.join(cases)}）")
+    elif TREND_MODE:
+        check_trend_diff(changed)
     elif FOLLOWUP_MODE:
         if "data/followups.json" not in changed:
             fail("「その後」の更新なのに data/followups.json の変更が無い")

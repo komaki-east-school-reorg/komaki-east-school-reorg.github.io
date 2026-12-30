@@ -397,6 +397,12 @@
     "basis": "市議会だより・会議録",
     "checked": null
    },
+   "council_mt_h": {
+    "by": "auto",
+    "days": 60,
+    "basis": "最近の動き＝trend-update.yml が約1週間に1回。手引きと図 g-online＝総務省の地方議会のページ（年1回の新しい表が出たら直す）",
+    "checked": "2026-12-30"
+   },
    "council_s7_h": {
     "by": "hand",
     "days": 180,
