@@ -46,6 +46,7 @@ RUNTIME_KEYS = [
     # og_image_alt_<ページID>（専用のカード画像の代替テキスト）は keys_for_page() がそのページの分だけ足す（2026-12-29）
     "tr_footer",          # TRANSLATION HELP（外国語表示のフッタの一行、main.js。2026-11-08）
     "table_scroll_hint",  # TABLE SCROLL HINT（横長の表の合図、main.js。2026-11-07）
+    "bus_map_zoom_in", "bus_map_zoom_out", "bus_map_zoom_reset",   # MAP MOVE（地図のボタン、main.js。2026-12-30）
     "search_h",           # SITE SEARCH（全ページ、main.js。2026-11-05）
     "page_recent_h", "search_ph", "search_hints", "search_sug_pop", "search_sug_guess", "search_link_copy", "search_link_copied",
     "search_hint",

@@ -568,7 +568,7 @@ try:
     with open("data/trends.json", encoding="utf-8") as _f:
         _t = json.load(_f)
     for _x in _t.get("items", []):
-        LISTED_URLS.setdefault(_x["page"] + ".html", set()).update(_s["url"] for _s in _x["src"])
+        LISTED_URLS.setdefault((_t["pages"][_x["page"]].get("host") or _x["page"]) + ".html", set()).update(_s["url"] for _s in _x["src"])
     for _x in _t.get("words", []):
         LISTED_URLS.setdefault("shops.html", set()).update(_s["url"] for _s in _x["src"])
 except (OSError, ValueError, KeyError):
@@ -655,7 +655,7 @@ def check_trend_diff(changed):
                     fail(f"{p}: 話題・言葉ではない文か、前からある文が変わっている（{k}）")
         elif re.fullmatch(r"[a-z-]+\.html", p):
             r = subprocess.run(["git", "show", "HEAD:" + p], capture_output=True, text=True)
-            cut = lambda t: re.sub(r"(<!-- (LIVE:(?:trend|words)):BEGIN[^>]*-->).*?(<!-- \2:END -->)", r"\1\3", t, flags=re.S)
+            cut = lambda t: re.sub(r"(<!-- (LIVE:(?:trend(?:-[a-z]+)?|words)):BEGIN[^>]*-->).*?(<!-- \2:END -->)", r"\1\3", t, flags=re.S)
             if cut(r.stdout) != cut(open(p, encoding="utf-8").read()):
                 fail(f"{p}: 「最近の動き」の外が変わっている")
     if len(fails) == n0:

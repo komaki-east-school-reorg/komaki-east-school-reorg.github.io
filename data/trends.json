@@ -254,6 +254,34 @@
    "open": 8,
    "keep": 18,
    "looked": "2026-12-30"
+  },
+  "nw-ikkan": {
+   "host": "nationwide",
+   "mark": "ikkan",
+   "theme": "小中一貫教育と義務教育学校。愛知県と近くの県の新しい学校、開校の準備や延期、校舎（一体型・分離型）、学年の区切り・異学年の活動、先生の兼務や負担、続けた学校の検証、国の制度の見直し。⚠️ 学校数・制度の説明・愛知県の学校名は、この節の本文に自動で載っているので話題にしない",
+   "tags": [
+    "aichi",
+    "jirei",
+    "kuni",
+    "sekai"
+   ],
+   "looked": "2026-12-30",
+   "wrap": "h3",
+   "keep": 10
+  },
+  "nw-chuko": {
+   "host": "nationwide",
+   "mark": "chuko",
+   "theme": "中高一貫教育。愛知県の県立附属中学校と連携型の高校、名古屋市の動き、各地の新しい中高一貫校や統合、入学者の選び方、学力の差や先生の負担への手立て、国の高校改革の中での中高一貫。塾や受験の対策・偏差値・合格実績は扱わない。⚠️ 学校数・制度の説明・愛知県の学校名は、この節の本文に自動で載っているので話題にしない",
+   "tags": [
+    "aichi",
+    "jirei",
+    "kuni",
+    "sekai"
+   ],
+   "looked": "2026-12-30",
+   "wrap": "h3",
+   "keep": 10
   }
  },
  "items": [
@@ -412,6 +440,146 @@
      "name": "GOV.UK",
      "url": "https://www.gov.uk/government/consultations/enabling-remote-attendance-and-proxy-voting-at-local-authority-meetings/outcome/remote-attendance-and-proxy-voting-in-local-authorities-consultation-results-and-government-response",
      "q": "we plan to legislate to support permanent provision in relation to both policies, when parliamentary time allows"
+    }
+   ]
+  },
+  {
+   "id": "nw_ikkan_261127a",
+   "page": "nw-ikkan",
+   "tag": "jirei",
+   "date": "2026-11-27",
+   "added": "2026-12-30",
+   "src": [
+    {
+     "name": "熊本市",
+     "url": "https://www.city.kumamoto.jp/kiji00372060/index.html",
+     "q": "現在の奥古閑小学校及び天明中学校の校舎を活用した分離型で開校することとなりました"
+    }
+   ]
+  },
+  {
+   "id": "nw_ikkan_2609a",
+   "page": "nw-ikkan",
+   "tag": "aichi",
+   "date": "2026-09",
+   "added": "2026-12-30",
+   "src": [
+    {
+     "name": "蒲郡市",
+     "url": "https://www.city.gamagori.lg.jp/site/nishiuragakuen/",
+     "q": "小学校・中学校・公民館・児童クラブが統合した「複合施設」となります"
+    }
+   ]
+  },
+  {
+   "id": "nw_ikkan_260407a",
+   "page": "nw-ikkan",
+   "tag": "jirei",
+   "date": "2026-04-07",
+   "added": "2026-12-30",
+   "src": [
+    {
+     "name": "岐阜市",
+     "url": "https://www.city.gifu.lg.jp/info/sichounoheya/1006213/1039028/1039030.html",
+     "q": "教科授業を除く生活の時間を「ファミリー」と呼ばれる異年齢集団で過ごします"
+    }
+   ]
+  },
+  {
+   "id": "nw_ikkan_260930a",
+   "page": "nw-ikkan",
+   "tag": "aichi",
+   "date": "2026-09-30",
+   "added": "2026-12-30",
+   "src": [
+    {
+     "name": "西尾市",
+     "url": "https://www.city.nishio.aichi.jp/kosodate/gakko/1011287.html",
+     "q": "原則、後期課程（中学）卒業まで通学する意思がある"
+    }
+   ]
+  },
+  {
+   "id": "nw_ikkan_251218a",
+   "page": "nw-ikkan",
+   "tag": "jirei",
+   "date": "2025-12-18",
+   "added": "2026-12-30",
+   "src": [
+    {
+     "name": "久留米市",
+     "url": "https://www.city.kurume.fukuoka.jp/1060manabi/2020kyouiku/3150shoukibo/2025-1211-1303-162.html",
+     "q": "児童会・生徒会の交流など"
+    }
+   ]
+  },
+  {
+   "id": "nw_chuko_2604a",
+   "page": "nw-chuko",
+   "tag": "aichi",
+   "date": "2026-04",
+   "added": "2026-12-30",
+   "src": [
+    {
+     "name": "愛知県",
+     "url": "https://www.pref.aichi.jp/press-release/260318-1.html",
+     "q": "県立中高一貫校の第二次導入校７校を開校します"
+    }
+   ]
+  },
+  {
+   "id": "nw_chuko_260707a",
+   "page": "nw-chuko",
+   "tag": "aichi",
+   "date": "2026-07-07",
+   "added": "2026-12-30",
+   "src": [
+    {
+     "name": "リセマム",
+     "url": "https://resemom.jp/article/2026/07/09/86746.html",
+     "q": "2027年度に入学者を募集する県立中学校は、9校10コース"
+    }
+   ]
+  },
+  {
+   "id": "nw_chuko_261203a",
+   "page": "nw-chuko",
+   "tag": "jirei",
+   "date": "2026-12-03",
+   "added": "2026-12-30",
+   "src": [
+    {
+     "name": "リシード",
+     "url": "https://reseed.resemom.jp/article/2026/12/07/14704.html",
+     "q": "熊谷高校と熊谷女子高校を統合した中高一貫教育校"
+    }
+   ]
+  },
+  {
+   "id": "nw_chuko_260105a",
+   "page": "nw-chuko",
+   "tag": "aichi",
+   "date": "2026-01-05",
+   "added": "2026-12-30",
+   "src": [
+    {
+     "name": "リセマム",
+     "url": "https://resemom.jp/article/2026/01/05/84501.html",
+     "q": "早ければ2029年度に開校する見通し"
+    }
+   ]
+  },
+  {
+   "id": "nw_chuko_2604b",
+   "page": "nw-chuko",
+   "tag": "jirei",
+   "date": "2026-04",
+   "added": "2026-12-30",
+   "src": [
+    {
+     "name": "山口県",
+     "url": "https://www.pref.yamaguchi.lg.jp/soshiki/262/297295.html",
+     "q": "進学指導に重点を置いた中高一貫教育を行うため"
     }
    ]
   }

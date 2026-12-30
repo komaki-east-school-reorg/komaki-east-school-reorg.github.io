@@ -5466,6 +5466,195 @@ window.KomakiPeriodBar = function (start, end, past) {
   });
 })();
 
+/* ===== MAP MOVE（地図を手でつかんで動かす。2026-12-30 ユーザー指示「Google マップのように」） =====
+   サイトの地図は全部この1組で動かす：対象エリアの地図（gestures だけ使う）・各ページの略図 .sm-pic・全国ページの .nm-svg・
+   空中写真 .mh-img（box を使う）・お店の略図（js/shops.js から box を使う）。
+   ・マウス：つかんで動かす。全体が見えているときは動かす先が無いので、つかんだ所を少し大きくしてから動かす
+   ・タッチ：2本指で拡大と移動。1本指は、拡大しているあいだだけ地図を動かし、ふだんはページのスクロールに残す
+   ・Ctrl（⌘）＋ホイール・ダブルクリック・ボタンで拡大。ボタンにいるときは矢印キーでも動く
+   図の座標や色には触れない。開いたときの見た目も変えない */
+window.KomakiMapMove = (function () {
+  var still = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)');
+  // v = {z(): 今の倍率, by(dx, dy): 中身を画面の px だけ動かす, at(x, y, f): 画面のその点を中心に f 倍}
+  function gestures(host, v) {
+    var d = null, t = null, moved = false, run = 0, sp = {x: 0, y: 0, t: 0};
+    function speed(dx, dy, now) {
+      var dt = Math.max(1, now - sp.t);
+      sp = {x: sp.x * .4 + dx / dt * .6, y: sp.y * .4 + dy / dt * .6, t: now};
+    }
+    function rest() { cancelAnimationFrame(run); sp = {x: 0, y: 0, t: 0}; }
+    // はなしたあと、少しすべって止まる
+    function slide(now) {
+      if (now - sp.t > 60 || (still && still.matches) || Math.hypot(sp.x, sp.y) < .15) return;
+      var last = performance.now();
+      (function step() {
+        run = requestAnimationFrame(function (n) {
+          var dt = Math.min(40, Math.max(0, n - last)), k = Math.pow(.994, dt);
+          last = n;
+          v.by(sp.x * dt, sp.y * dt);
+          sp.x *= k; sp.y *= k;
+          if (Math.hypot(sp.x, sp.y) > .03) step();
+        });
+      })();
+    }
+    host.addEventListener('dragstart', function (e) { e.preventDefault(); });   // 画像やリンクそのものを引っぱらせない
+    host.addEventListener('pointerdown', function (e) {
+      rest(); moved = false;
+      d = e.pointerType !== 'touch' && e.button === 0 ? {id: e.pointerId, x: e.clientX, y: e.clientY, on: false} : null;
+    });
+    host.addEventListener('pointermove', function (e) {
+      if (!d || e.pointerId !== d.id) return;
+      if (!e.buttons) { d = null; return; }
+      if (!d.on) {
+        if (Math.hypot(e.clientX - d.x, e.clientY - d.y) < 5) return;   // 押しただけのときは、印や場所の案内に残す
+        d.on = moved = true;
+        try { host.setPointerCapture(d.id); } catch (err) {}
+        host.classList.add('is-dragging');
+        if (v.z() < 1.01) v.at(d.x, d.y, 1.6);
+      }
+      var dx = e.clientX - d.x, dy = e.clientY - d.y;
+      v.by(dx, dy); speed(dx, dy, e.timeStamp);
+      d.x = e.clientX; d.y = e.clientY;
+    });
+    function end(e) {
+      if (!d || e.pointerId !== d.id) return;
+      if (d.on) { host.classList.remove('is-dragging'); if (e.type === 'pointerup') slide(e.timeStamp); }
+      d = null;
+    }
+    host.addEventListener('pointerup', end);
+    host.addEventListener('pointercancel', end);
+    host.addEventListener('click', function (e) { if (moved) { moved = false; e.preventDefault(); e.stopPropagation(); } }, true);
+    host.addEventListener('dblclick', function (e) { v.at(e.clientX, e.clientY, e.shiftKey ? .5 : 2); });
+    host.addEventListener('wheel', function (e) {
+      if (!(e.ctrlKey || e.metaKey)) return;   // ふつうのホイールはページのスクロールに残す
+      e.preventDefault();
+      v.at(e.clientX, e.clientY, Math.exp(Math.max(-1, Math.min(1, -e.deltaY * (e.deltaMode ? .05 : .002)))));
+    }, {passive: false});
+    function touch(e) {
+      var a = e.touches[0], b = e.touches[1];
+      if (b) t = {n: 2, x: (a.clientX + b.clientX) / 2, y: (a.clientY + b.clientY) / 2, s: Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY) || 1};
+      else t = a && v.z() > 1.001 ? {n: 1, x: a.clientX, y: a.clientY} : null;
+    }
+    host.addEventListener('touchstart', function (e) { rest(); touch(e); if (t && t.n === 2) e.preventDefault(); }, {passive: false});
+    host.addEventListener('touchmove', function (e) {
+      if (!t) return;
+      if (e.cancelable) e.preventDefault();
+      var q = t;
+      if (e.touches.length !== (q.n === 2 ? 2 : 1)) return;
+      touch(e);
+      if (!t) t = {n: 1, x: e.touches[0].clientX, y: e.touches[0].clientY};
+      if (q.n === 2) v.at(q.x, q.y, t.s / q.s);
+      v.by(t.x - q.x, t.y - q.y);
+      if (q.n === 1) speed(t.x - q.x, t.y - q.y, e.timeStamp); else rest();
+    }, {passive: false});
+    host.addEventListener('touchend', function (e) { var q = t; if (e.touches.length) touch(e); else { t = null; if (q && q.n === 1) slide(e.timeStamp); } });
+    host.addEventListener('touchcancel', function () { t = null; });
+  }
+  // ボタンの組にいるときの矢印キー
+  function arrows(el, v) {
+    el.addEventListener('keydown', function (e) {
+      var m = {ArrowLeft: [60, 0], ArrowRight: [-60, 0], ArrowUp: [0, 60], ArrowDown: [0, -60]}[e.key];
+      if (m && v.z() > 1.001) { e.preventDefault(); v.by(m[0], m[1]); }
+    });
+  }
+  function buttons() {
+    var z = document.createElement('div');
+    z.className = 'bus-map-zoom mv-z';
+    [['in', '拡大', '＋'], ['out', '縮小', '−'], ['reset', '元の範囲に戻す', '⟲']].forEach(function (x) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.setAttribute('data-zoom', x[0]); b.setAttribute('aria-label', x[1]); b.setAttribute('data-i18n-aria', 'bus_map_zoom_' + x[0]);
+      b.textContent = x[2];
+      z.appendChild(b);
+    });
+    ['pointerdown', 'pointerup', 'click', 'dblclick'].forEach(function (n) { z.addEventListener(n, function (e) { e.stopPropagation(); }); });   // 下の地図を押したことにしない
+    return z;
+  }
+  // outer の中身（または o.inner）を箱に入れ、中身の幅を変えて拡大する。o: {max, inner, bare（ボタンなし）, corner, on（動いたとき）}
+  function box(outer, o) {
+    o = o || {};
+    var host = document.createElement('div'), inner = o.inner || document.createElement('div'), z = 1, x = 0, y = 0, max = o.max || 5, bar = null;
+    host.className = 'mv'; inner.classList.add('mv-in');
+    if (!o.inner) while (outer.firstChild) inner.appendChild(outer.firstChild);
+    outer.insertBefore(host, outer.firstChild);
+    host.appendChild(inner);
+    function put() {
+      x = Math.max(0, Math.min(inner.offsetWidth - host.clientWidth, x)); y = Math.max(0, Math.min(inner.offsetHeight - host.clientHeight, y));
+      host.scrollLeft = x; host.scrollTop = y;
+      if (o.on) o.on();
+    }
+    function size(n) {
+      n = Math.max(1, Math.min(max, n));
+      if (n < 1.02) n = 1;
+      if (z === 1 && n > 1) host.style.aspectRatio = host.offsetWidth + ' / ' + host.offsetHeight;
+      z = n;
+      host.classList.toggle('is-zoomed', z > 1);
+      inner.style.width = z > 1 ? z * 100 + '%' : '';
+      if (z > 1) inner.style.setProperty('--mk', (1 / Math.pow(z, .7)).toFixed(3)); else { host.style.aspectRatio = ''; inner.style.removeProperty('--mk'); }
+      if (bar) ['in', 'out', 'reset'].forEach(function (k) { bar.querySelector('[data-zoom="' + k + '"]').disabled = k === 'in' ? z >= max : z === 1; });
+    }
+    var v = {
+      z: function () { return z; },
+      max: max,
+      by: function (dx, dy) {
+        if (Math.abs(host.scrollLeft - x) > 1.5) x = host.scrollLeft;
+        if (Math.abs(host.scrollTop - y) > 1.5) y = host.scrollTop;
+        x -= dx; y -= dy; put();
+      },
+      at: function (cx, cy, f) {
+        var r = host.getBoundingClientRect(), px = cx - r.left, py = cy - r.top, u = (host.scrollLeft + px) / inner.offsetWidth, w = (host.scrollTop + py) / inner.offsetHeight;
+        size(z * f);
+        x = u * inner.offsetWidth - px; y = w * inner.offsetHeight - py; put();
+      },
+      mid: function () { return {x: (host.scrollLeft + host.clientWidth / 2) / inner.offsetWidth, y: (host.scrollTop + host.clientHeight / 2) / inner.offsetHeight, z: z}; },
+      // 中身の (fx, fy)（0〜1）をまん中に、倍率 n で見せる
+      show: function (fx, fy, n) {
+        if (!host.offsetWidth) return;
+        size(n || z);
+        x = fx * inner.offsetWidth - host.clientWidth / 2; y = fy * inner.offsetHeight - host.clientHeight / 2; put();
+      },
+      step: function (f) { var m = v.mid(); v.show(m.x, m.y, z * f); }
+    };
+    gestures(host, v);
+    if (!o.bare) {
+      bar = buttons();
+      bar.addEventListener('click', function (e) {
+        var b = e.target.closest('[data-zoom]'), k = b && b.getAttribute('data-zoom');
+        if (k) v.step(k === 'in' ? 1.6 : k === 'out' ? 1 / 1.6 : .001);
+      });
+      arrows(bar, v);
+      outer.appendChild(bar);
+      size(1);
+      corner(outer, bar, o.corner);
+    }
+    return v;
+  }
+  // ボタンが印や文字にかぶらない角をえらぶ
+  function corner(outer, bar, want) {
+    var C = want ? [want] : ['tl', 'tr', 'bl', 'br'], marks = [].slice.call(outer.querySelectorAll('.sm-pin, .sm-dot, .sm-scale, .nm-pin, .nm-star, .nm-inset, .nm-hi')).map(function (m) { return m.getBoundingClientRect(); }), best = null;
+    C.forEach(function (c) {
+      bar.setAttribute('data-c', c);
+      var r = bar.getBoundingClientRect(), n = marks.filter(function (m) { return m.width && r.left < m.right && r.right > m.left && r.top < m.bottom && r.bottom > m.top; }).length;
+      if (!best || n < best.n) best = {c: c, n: n};
+    });
+    bar.setAttribute('data-c', best.c);
+  }
+  document.querySelectorAll('.sm-pic').forEach(function (p) { box(p); });
+  document.querySelectorAll('.nm-svg').forEach(function (s) {
+    var w = document.createElement('div');
+    w.className = 'mv-w';
+    s.parentNode.insertBefore(w, s);
+    w.appendChild(s);
+    box(w);
+  });
+  // 空中写真：年代を切り替えても、見ている場所と大きさを引きつぐ
+  var photos = [].map.call(document.querySelectorAll('.mh-img'), function (p) {
+    var v = box(p, {max: 4, corner: 'bl', on: function () { if (p.offsetWidth) seen = v.mid(); }});
+    return v;
+  }), seen = null, mh = document.querySelector('fieldset.mh');
+  if (mh) mh.addEventListener('change', function (e) { var s = seen; if (s && e.target.name === 'mh') photos.forEach(function (v) { v.show(s.x, s.y, s.z); }); });
+  return {gestures: gestures, box: box, arrows: arrows};
+})();
+
 /* ===== MAP SPOT（地図を押した場所の案内。map.html・bus.html、2026-12-30 ユーザー指示） =====
    対象エリアの地図と「空から見た移り変わり」の写真を押すと、その場所の町名・通学区域・学校までの直線の長さ・
    近くの施設・緯度経度を #map-spot に出す。文は HTML の data-i18n で流し、ここでは名前と数字だけを入れる。
@@ -5598,7 +5787,7 @@ window.KomakiSpot = (function () {
       if (s.town) v.appendChild(el('path', {'class': 'spot-line', d: s.town.r.map(function (r) {
         return 'M' + r.map(function (q) { return photoXY(q[0], q[1]).map(function (n) { return n.toFixed(1); }).join(' '); }).join('L') + 'Z'; }).join('')}));
       v.appendChild(el('circle', {'class': 'spot-pin', cx: c[0], cy: c[1], r: 12}));
-      box.appendChild(v);
+      box.querySelector('.mv-in').appendChild(v);
     });
   }
   function open(lon, lat, from) {
@@ -5673,7 +5862,7 @@ window.KomakiSpot = (function () {
     mh.addEventListener('change', function () { if (now && now.from === 'photo') place(); });
     mh.querySelectorAll('.mh-img').forEach(function (box) {
       tap(box, function (x, y) {
-        var r = box.getBoundingClientRect(), m = merc(PHOTO.n) - (y - r.top) / r.height * (merc(PHOTO.n) - merc(PHOTO.s));
+        var r = box.querySelector('.mv-in').getBoundingClientRect(), m = merc(PHOTO.n) - (y - r.top) / r.height * (merc(PHOTO.n) - merc(PHOTO.s));
         return {lon: PHOTO.w + (x - r.left) / r.width * (PHOTO.e - PHOTO.w), lat: Math.atan(Math.exp(m)) * 360 / Math.PI - 90};
       }, 'photo');
       keys(box, function () { return {lon: (PHOTO.w + PHOTO.e) / 2, lat: (PHOTO.s + PHOTO.n) / 2}; }, 'photo', 'spot-hint2');
@@ -6034,84 +6223,18 @@ window.KomakiSpot = (function () {
         });
       }
 
-      // マウス・トラックパッド: Ctrl／⌘＋ホイールで拡大縮小（ふつうのホイールはページのスクロールに残す）
-      host.addEventListener('wheel', function (e) {
-        if (!(e.ctrlKey || e.metaKey)) return;
-        e.preventDefault();
-        var p = toMap(e.clientX, e.clientY);
-        zoomAt(p.x, p.y, Math.exp(Math.max(-1, Math.min(1, -e.deltaY * (e.deltaMode ? 0.05 : 0.002)))));
-      }, {passive: false});
-      host.addEventListener('dblclick', function (e) {
-        var p = toMap(e.clientX, e.clientY);
-        zoomAt(p.x, p.y, e.shiftKey ? 1 / 2 : 2);
-      });
-      var drag = null;
-      host.addEventListener('pointerdown', function (e) {
-        if (e.pointerType === 'touch' || e.button !== 0 || zoomOf() < 1.0001) return;
-        drag = {id: e.pointerId, cx: e.clientX, cy: e.clientY, vx: view.x, vy: view.y};
-        try { host.setPointerCapture(e.pointerId); } catch (err) {}
-        host.classList.add('is-dragging');
-      });
-      host.addEventListener('pointermove', function (e) {
-        if (!drag || e.pointerId !== drag.id) return;
-        var r = svg.getBoundingClientRect();
-        view.x = drag.vx - (e.clientX - drag.cx) / r.width * view.w;
-        view.y = drag.vy - (e.clientY - drag.cy) / r.height * view.h;
-        clampView();
-        schedule();
-      });
-      function endDrag(e) {
-        if (!drag || e.pointerId !== drag.id) return;
-        drag = null;
-        host.classList.remove('is-dragging');
-      }
-      host.addEventListener('pointerup', endDrag);
-      host.addEventListener('pointercancel', endDrag);
-
-      // タッチ: 2本指で拡大縮小・移動。拡大中は1本指でも動かす。
-      var touch = null;
-      function touchStart(e) {
-        var t = e.touches;
-        if (t.length >= 2) {
-          var a = t[0], b = t[1];
-          var mid = toMap((a.clientX + b.clientX) / 2, (a.clientY + b.clientY) / 2);
-          touch = {mode: 'pinch', dist: Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY) || 1,
-                   w: view.w, mx: mid.x, my: mid.y};
-          e.preventDefault();
-        } else if (t.length === 1 && zoomOf() > 1.0001) {
-          touch = {mode: 'pan', cx: t[0].clientX, cy: t[0].clientY, vx: view.x, vy: view.y};
-          e.preventDefault();
-        } else {
-          touch = null;
-        }
-      }
-      host.addEventListener('touchstart', touchStart, {passive: false});
-      host.addEventListener('touchmove', function (e) {
-        if (!touch) return;
-        var t = e.touches, r = svg.getBoundingClientRect();
-        e.preventDefault();
-        if (touch.mode === 'pinch' && t.length >= 2) {
-          var a = t[0], b = t[1];
-          var d = Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY) || 1;
-          view.w = Math.min(VIEW_W, Math.max(VIEW_W / MAX_ZOOM, touch.w * touch.dist / d));
-          view.h = view.w * VIEW_H / VIEW_W;
-          // 指を置いた地点が、2本の指のまん中に来つづけるように動かす
-          var cx = (a.clientX + b.clientX) / 2, cy = (a.clientY + b.clientY) / 2;
-          view.x = touch.mx - (cx - r.left) / r.width * view.w;
-          view.y = touch.my - (cy - r.top) / r.height * view.h;
-        } else if (touch.mode === 'pan' && t.length === 1) {
-          view.x = touch.vx - (t[0].clientX - touch.cx) / r.width * view.w;
-          view.y = touch.vy - (t[0].clientY - touch.cy) / r.height * view.h;
-        }
-        clampView();
-        schedule();
-      }, {passive: false});
-      host.addEventListener('touchend', function (e) {
-        if (!touch) return;
-        // 2本指のうち1本を離したら、残りの1本での移動に切り替える（倍率1なら終わり）
-        if (e.touches.length) touchStart(e); else touch = null;
-      });
-      host.addEventListener('touchcancel', function () { touch = null; });
+      // つかんで動かす・2本指・Ctrl＋ホイール・ダブルクリックは、サイトの地図で共通の部品（MAP MOVE）
+      var mover = {
+        z: zoomOf,
+        by: function (dx, dy) {
+          var r = svg.getBoundingClientRect();
+          view.x -= dx / r.width * view.w; view.y -= dy / r.height * view.h;
+          clampView(); schedule();
+        },
+        at: function (cx, cy, f) { var p = toMap(cx, cy); zoomAt(p.x, p.y, f); }
+      };
+      window.KomakiMapMove.gestures(host, mover);
+      if (zoomBox) window.KomakiMapMove.arrows(zoomBox, mover);
       render();
 
       // --- 押した場所の案内（MAP SPOT。2026-12-30 ユーザー指示）。押すまでは図に何も足さない
@@ -6138,10 +6261,7 @@ window.KomakiSpot = (function () {
         var lonLat = function (p) { return {lon: lo0 + p.x / (MPD_LON * S), lat: la1 - p.y / (MPD_LAT * S)}; };
         spot.tap(host, function (cx, cy, node) {
           var mark = node.closest && node.closest('.bmf-mark');
-          if (!mark) return lonLat(toMap(cx, cy));
-          // 店の印は店の案内を出す。拡大中はドラッグの用意で click が印に届かないので、ここで渡す
-          if (zoomOf() > 1.0001) mark.dispatchEvent(new MouseEvent('click'));
-          return null;
+          return mark ? null : lonLat(toMap(cx, cy));   // 店の印は店の案内（click）を出す
         }, 'bus');
         spot.keys(host, function () { return lonLat({x: view.x + view.w / 2, y: view.y + view.h / 2}); }, 'bus', 'spot-hint');
       }

@@ -238,6 +238,8 @@ data/pubcom_summary/<ID>.json  要約ページの中身（pubcom-summary.yml の
 data/pubcom_summary_index.json 要約ページのある案件のページID（自動生成）。community.html#pubcom と pubcom.html が「要約を読む」の有無に使う
 data/pubcom_past.json  これまでの意見募集のうち平成19〜令和6年度の130件（手で入力、2026-12-29）。人数・件数・出し方・分野・出どころ。自動の案件の補い（auto）と年度のページ（year_pages）も
 data/pubcom_history.json これまでの意見募集の全案件（自動生成・手編集不可）。build_pubcom_history.py が pubcom_past.json と pubcom.json から作る。pubcom.html#cases と要約ページの一覧が読む
+.github/scripts/fetch_ikkan.py e-Stat の学校基本調査から、小中一貫・中高一貫の学校数を28日に1回取り直して data/ikkan.json へ（live-update.yml）
+.github/scripts/build_ikkan.py nationwide.html の「小中一貫」「中高一貫」の2節を、同じひな形で書く（元は data/ikkan.json と辞書）
 .github/scripts/build_pubcom_trends.py pubcom-trends.html のグラフと pubcom.html の数字を書く（毎朝 fetch-news.yml が実行。--check＝最新か、--verify＝データの矛盾）
 data/pubcom_outcomes.json 意見募集の結果のまとめ（手で入力、2026-12-29）。市の回答の分かれ方・話題・計画が直った所・中央図書館のその後
 data/pubcom_charts.json パブコメの要約ページに足すグラフ（手で入力、2026-12-29）。いまの数字と目標の棒、ほかのページの図の取り込み

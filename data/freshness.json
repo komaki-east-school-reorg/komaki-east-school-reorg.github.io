@@ -631,15 +631,15 @@
     "checked": null
    },
    "nationwide_s5_h": {
-    "by": "hand",
+    "by": "auto",
     "days": 365,
-    "basis": "文部科学省の小中一貫教育の調査",
+    "basis": "学校数と動きは自動（fetch_ikkan.py・trend-update.yml）。制度の説明と調査の割合は文部科学省の資料",
     "checked": "2026-12-29"
    },
    "nationwide_s5b_h": {
-    "by": "hand",
+    "by": "auto",
     "days": 365,
-    "basis": "文部科学省の中高一貫教育の調査",
+    "basis": "学校数と動きは自動（fetch_ikkan.py・trend-update.yml）。制度の説明と調査の割合は文部科学省の資料",
     "checked": null
    },
    "nationwide_s6_h": {

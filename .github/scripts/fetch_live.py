@@ -55,7 +55,10 @@ def main_text(html):
     if t:
         return t.strip()
     h = re.sub(r"<!--.*?-->", "", html, flags=re.S)
-    h = re.sub(r"<(script|style|noscript|svg|nav|header|footer|form|iframe)\b[^>]*>.*?</\1>", "", h, flags=re.S | re.I)
+    h = re.sub(r"<(script|style|noscript|svg|nav|header|footer|iframe)\b[^>]*>.*?</\1>", "", h, flags=re.S | re.I)
+    cut = re.sub(r"<form\b[^>]*>.*?</form>", "", h, flags=re.S | re.I)
+    if len(re.sub(r"<[^>]+>|\s", "", cut)) > 300:     # ページ全体を form で包んでいるサイト（熊本市など）では、form を落とすと本文が消える
+        h = cut
     m = max((x for x in re.findall(r"<(?:main|article)\b[^>]*>(.*?)</(?:main|article)>", h, re.S | re.I)), key=len, default="")
     b = m if len(re.sub(r"<[^>]+>|\s", "", m)) > 200 else h
     b = unescape(re.sub(r"<[^>]+>", "\n", b))

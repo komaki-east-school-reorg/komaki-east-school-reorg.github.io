@@ -2722,9 +2722,18 @@ html.has-share-sticky body {
 .bus-map-figure { margin: 0 0 1.2rem; position: relative; }
 /* 倍率1のあいだは1本指の操作をページのスクロールに残し、2本指の拡大は JS が受ける。
    拡大中は1本指でも地図を動かすので、ブラウザの操作を止める。 */
-.bus-area-map { touch-action: pan-x pan-y; -webkit-user-select: none; user-select: none; }
-.bus-area-map.is-zoomed { touch-action: none; cursor: grab; }
-.bus-area-map.is-dragging { cursor: grabbing; }
+.bus-area-map, .mv { touch-action: pan-x pan-y; cursor: grab; -webkit-user-select: none; user-select: none; }
+.bus-area-map.is-zoomed, .mv.is-zoomed { touch-action: none; }
+.bus-area-map.is-dragging, .mv.is-dragging, .is-dragging * { cursor: grabbing !important; }
+/* つかんで動かせる図の箱（js/main.js の MAP MOVE。略図・全国の地図・空中写真・お店の略図で共通）。拡大した中身は幅を変え、印は大きくしすぎない */
+.mv-w { position: relative; direction: ltr; min-width: 0; }
+.mv-in { position: relative; }
+.mv.is-zoomed { overflow: hidden; border-radius: inherit; }
+.mv.is-zoomed :is(.sm-pin, .sm-dot, .sm-head, .nm-pin, .nm-num, .nm-star, .spot-pin) { transform-box: fill-box; transform-origin: center; transform: scale(var(--mk, 1)); }
+.mv-z { z-index: 2; }
+.mv-z[data-c="tr"], .mv-z[data-c="br"] { inset-inline: auto .55rem; }
+.mv-z[data-c="bl"], .mv-z[data-c="br"] { inset-block: auto .55rem; }
+@media print { .mv { aspect-ratio: auto !important; overflow: visible !important; } .mv-in { width: 100% !important; } }
 .bus-map-zoom {
   position: absolute; top: .55rem; left: .55rem;
   display: flex; flex-direction: column; gap: .3rem;
@@ -2967,7 +2976,6 @@ html.has-share-sticky body {
 .spot-pin { fill: var(--accent); fill-opacity: .55; stroke: #1b3826; stroke-width: 5; }
 .spot-ov { position: absolute; inset: 0; inline-size: 100%; block-size: 100%; pointer-events: none; border-radius: var(--radius); }
 .spot-ov .spot-pin { stroke: #fff; fill: #1b3826; fill-opacity: 1; }
-.mh-img { cursor: pointer; }
 .mh-f { position: relative; }
 .bus-area-map:focus-visible, .mh-img:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 @media (max-width: 768px) { .spot li small { display: block; } }
@@ -5070,7 +5078,6 @@ html[dir="rtl"] .nz-ladder li:not(:last-child)::after { content: "←"; right: a
 .sh-wrap { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 1.4rem; align-items: start; }
 .sh-map { position: sticky; inset-block-start: calc(var(--header-h, 80px) + .8rem); min-width: 0; }
 .sh-pic { position: relative; direction: ltr; overflow: hidden; border: 1px solid var(--border); border-radius: var(--radius-sm); background: #eef0e4; }
-.sh-pic.is-zoom { overflow: auto; overscroll-behavior: contain; }
 .sh-in { position: relative; inline-size: 100%; } .sh-in img { display: block; width: 100%; height: auto; }
 .sh-pin { position: absolute; inline-size: 26px; block-size: 26px; margin: -13px 0 0 -13px; display: grid; place-items: center; filter: drop-shadow(0 0 .8px #fff) drop-shadow(0 0 .8px #fff); }
 .sh-pin i { display: grid; place-items: center; inline-size: 13px; block-size: 13px; background: var(--sh); font: 700 11px/1 Arial, sans-serif; color: #fff; }

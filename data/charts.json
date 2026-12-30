@@ -99,14 +99,37 @@
     "live/mext-tekisei.txt": "d5ec10c9866a"
    }
   },
-  "g-ikkan": {
-   "mode": "edition",
-   "src": [
-    "live/mext-ikkan.txt"
-   ],
-   "seen": {
-    "live/mext-ikkan.txt": "0b6d41294ea8"
-   }
+  "g-ikkan-by": {
+   "mode": "live",
+   "by": "build_ikkan.py（data/ikkan.json。fetch_ikkan.py が e-Stat の学校基本調査から取り直す）"
+  },
+  "g-ikkan-yr": {
+   "mode": "live",
+   "by": "build_ikkan.py（data/ikkan.json。fetch_ikkan.py が e-Stat の学校基本調査から取り直す）"
+  },
+  "g-ikkan-good": {
+   "mode": "record",
+   "why": "文部科学省「小中一貫教育の導入状況調査」（2017年）。国が新しい調査を出したら data/ikkan.json の survey を直す"
+  },
+  "g-ikkan-hard": {
+   "mode": "record",
+   "why": "文部科学省「小中一貫教育の導入状況調査」（2017年）。国が新しい調査を出したら data/ikkan.json の survey を直す"
+  },
+  "g-chuko-by": {
+   "mode": "live",
+   "by": "build_ikkan.py（data/ikkan.json。fetch_ikkan.py が e-Stat の学校基本調査から取り直す）"
+  },
+  "g-chuko-yr": {
+   "mode": "live",
+   "by": "build_ikkan.py（data/ikkan.json。fetch_ikkan.py が e-Stat の学校基本調査から取り直す）"
+  },
+  "g-chuko-good": {
+   "mode": "record",
+   "why": "文部科学省の中高一貫教育の実態調査（2010年）。国が新しい調査を出したら data/ikkan.json の survey を直す"
+  },
+  "g-chuko-hard": {
+   "mode": "record",
+   "why": "文部科学省の中高一貫教育の実態調査（2010年）。国が新しい調査を出したら data/ikkan.json の survey を直す"
   },
   "g-shiroyama": {
    "mode": "edition",
@@ -292,7 +315,7 @@
     "live/wactive.txt": "ccef0b8a7a3d"
    }
   },
-  "nationwide.html#nw-figures・#nw-scale・#nw-ikkan": {
+  "nationwide.html#nw-figures・#nw-scale": {
    "src": [
     "live/mext-kihon.txt",
     "live/mext-haikou.txt"

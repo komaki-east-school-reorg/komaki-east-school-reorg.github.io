@@ -291,7 +291,7 @@ def check_word(x, book, texts):
 def plan():
     book, ja = T.load(), json.loads(T.read("data/i18n/ja.json"))
     only = next((a[8:].split(",") for a in sys.argv if a.startswith("--pages=") and a[8:]), None)
-    ready = {p for p in book["pages"] if os.path.exists(p + ".html")}
+    ready = {p for p in book["pages"] if os.path.exists(T.place(p, book)[0])}
     names = [p for p in (only or sorted(book["pages"], key=lambda p: (book["pages"][p]["looked"], p))) if p in ready][:None if only else PER_RUN]
     job = {"today": today().isoformat(), "press": book["hosts"]["press"], "org": book["hosts"]["org"], "pages": []}
     for p in names:

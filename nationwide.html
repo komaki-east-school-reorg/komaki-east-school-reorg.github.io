@@ -69,6 +69,17 @@
       flex-wrap: wrap;
     }
 
+    /* 小中一貫・中高一貫の2節（build_ikkan.py）。項目の見出しと、3つの形の一覧 */
+    .nw-it > p { font-size: .95rem; line-height: 1.9; margin: 0; }
+    .nw-it > p + .nw-card-title { margin-top: 1.2rem; }
+    .nw-it > p + p, .nw-it > ul + p { margin-top: .9rem; }
+    .nw-forms { list-style: none; margin: 0; padding: 0; display: grid; gap: .8rem; }
+    .nw-forms li { border-inline-start: 4px solid var(--primary); padding-inline-start: .9rem; }
+    .nw-forms b { color: var(--primary-dark); }
+    .nw-forms p { margin: .25rem 0 0; font-size: .92rem; line-height: 1.8; }
+    .nw-n { display: inline-block; margin-inline-start: .4rem; padding: .05rem .6rem; border-radius: var(--radius-pill); background: var(--accent-light); font-weight: 700; font-size: .84rem; }
+    .nw-it-h { font-family: var(--heading-font); font-size: 1.05rem; font-weight: 800; color: var(--primary-dark); margin: 0 0 .9rem; }
+    .nw-it-foot { margin: -.6rem 0 1.4rem; } .clubs-src + .nw-it-h { margin-top: 1.6rem; }
     .nw-meta {
       display: flex;
       flex-wrap: wrap;
@@ -881,43 +892,259 @@
       </div>
 
       <!-- ============================
-           小中一貫
+           小中一貫・中高一貫（2026-12-30 ユーザー指示：同じ粒度で、最新の情報に更新）
+           2つの節の中身は build_ikkan.py が同じひな形で書く（学校数は国の統計から自動）。動きのカードは build_trends.py
            ============================ -->
       <h2 class="section-title ill-h ill-h--integrated" id="nw-ikkan" style="margin-top:2.5rem; margin-bottom:1.2rem;" data-i18n-html="nationwide_s5_h">
         小中一貫という形
         <small>Compulsory Education Schools</small>
       </h2>
       <div class="info-box kd" data-i18n-html="nationwide_s5_kids"><strong>子どもにとって：</strong>義務教育学校では、6年生のあとに学校が変わらず、9年間を同じ学校で過ごします。</div>
-
-      <div class="nw-card">
-        <p style="font-size:.92rem;" data-i18n-html="nationwide_s5_p">小牧市東部の計画では、第2期として小学校1校・中学校1校に統合し、<strong>小中一貫教育</strong>を導入することも検討されています。全国では、小学校と中学校を一つにした<strong>義務教育学校</strong>が令和8年度に296校（うち公立288校）あり、通う子どもは9万5千人と過去最多になりました。制度上の標準規模は18学級以上27学級以下です。</p>
-        <div style="margin-top:.8rem;">
-          <a href="about.html" class="card-link" data-i18n="nationwide_s5_link">第2期として検討されている内容を見る →</a>
-        </div>
+      <!-- LIVE:ikkan:BEGIN（自動生成 build_ikkan.py。手で直さない） -->
+      <div class="nw-card nw-it">
+        <p data-i18n-html="nw_ik_p"><strong>小中一貫教育</strong>は、小学校と中学校の9年間を、同じ目標とひと続きの教育課程で教えるしくみです。2016年度に国の制度になり、どの形にするかは市町村などが決めます。</p>
+        <h3 class="nw-card-title" data-i18n="nw_it_form">どんな形がある？</h3>
+        <ul class="nw-forms">
+          <li><b><span data-i18n="gf_ig_1">義務教育学校</span></b> <span class="nw-n" data-i18n="nw_it_nk" data-fill="n=296|k=95,010">296校・95,010人</span><p data-i18n="nw_ik_f1">一つの学校で9年間を学びます。校長は1人です。学年の区切りを「4・3・2」のように変えられます。標準の大きさは18〜27学級です。</p></li>
+          <li><b><span data-i18n="nw_ik_n2">併設型の小学校・中学校</span></b> <span class="nw-n" data-i18n="nw_it_n2" data-fill="n=1,131|k=689">小学校1,131校・中学校689校</span><p data-i18n="nw_ik_f2">同じ市町村などがつくった小学校と中学校です。校長はそれぞれにいて、9年間の教育課程をそろえます。</p></li>
+          <li><b><span data-i18n="nw_ik_n3">連携型の小学校・中学校</span></b><p data-i18n="nw_ik_f3">つくった所がちがう小学校と中学校が、話し合って教育課程をつなぎます。学校数は、上の併設型と合わせて数えています。</p></li>
+        </ul>
+        <p data-i18n-html="nw_ik_bld" data-fill="n=296|a=268|b=436"><strong>校舎：</strong>義務教育学校は、296校のうち268校が、小学校と中学校を一つにまとめた校舎（施設一体型）です。小中一貫の中学校では、436校が小学校と離れた校舎のまま（施設分離型）です。</p>
       </div>
+      <h3 class="nw-it-h" data-i18n="nw_it_num">学校はどれくらいある？</h3>
+      <div class="gf-grid">
+        <figure class="gf" id="g-ikkan-by">
+          <figcaption><h4 data-i18n="gf_it_by_h">形ごとの学校数</h4><p class="gf-sub" data-i18n="gf_it_by_s" data-fill="y=2026">2026年度の数です。色は、学校を設けた所を表します。</p></figcaption>
+          <ul class="gf-lg"><li><i class="gf-a1" aria-hidden="true"></i><span data-i18n="gf_ik_na">国立</span></li><li><i class="gf-a2" aria-hidden="true"></i><span data-i18n="gf_ik_pu">公立</span></li><li><i class="gf-a3" aria-hidden="true"></i><span data-i18n="gf_ik_pr">私立</span></li></ul>
+          <ul class="gf-sl gf-sl--case">
+            <li><span class="gf-l"><span data-i18n="gf_ig_1">義務教育学校</span> <small>296</small></span><span class="gf-s" aria-hidden="true" style="--w:26.2"><i class="gf-a1" style="--v:6"></i><i class="gf-a2" style="--v:288"></i><i class="gf-a3" style="--v:2"></i></span><span class="gf-n"><span><i class="gf-a1" aria-hidden="true"></i><span class="visually-hidden" data-i18n="gf_ik_na">国立</span> 6</span><span><i class="gf-a2" aria-hidden="true"></i><span class="visually-hidden" data-i18n="gf_ik_pu">公立</span> 288</span><span><i class="gf-a3" aria-hidden="true"></i><span class="visually-hidden" data-i18n="gf_ik_pr">私立</span> 2</span></span></li>
+            <li><span class="gf-l"><span data-i18n="gf_ig_2">小中一貫の小学校</span> <small>1,131</small></span><span class="gf-s" aria-hidden="true" style="--w:100.0"><i class="gf-a1" style="--v:2"></i><i class="gf-a2" style="--v:1105"></i><i class="gf-a3" style="--v:24"></i></span><span class="gf-n"><span><i class="gf-a1" aria-hidden="true"></i><span class="visually-hidden" data-i18n="gf_ik_na">国立</span> 2</span><span><i class="gf-a2" aria-hidden="true"></i><span class="visually-hidden" data-i18n="gf_ik_pu">公立</span> 1,105</span><span><i class="gf-a3" aria-hidden="true"></i><span class="visually-hidden" data-i18n="gf_ik_pr">私立</span> 24</span></span></li>
+            <li><span class="gf-l"><span data-i18n="gf_ig_3">小中一貫の中学校</span> <small>689</small></span><span class="gf-s" aria-hidden="true" style="--w:60.9"><i class="gf-a1" style="--v:2"></i><i class="gf-a2" style="--v:662"></i><i class="gf-a3" style="--v:25"></i></span><span class="gf-n"><span><i class="gf-a1" aria-hidden="true"></i><span class="visually-hidden" data-i18n="gf_ik_na">国立</span> 2</span><span><i class="gf-a2" aria-hidden="true"></i><span class="visually-hidden" data-i18n="gf_ik_pu">公立</span> 662</span><span><i class="gf-a3" aria-hidden="true"></i><span class="visually-hidden" data-i18n="gf_ik_pr">私立</span> 25</span></span></li>
+          </ul>
+        </figure>
+        <figure class="gf" id="g-ikkan-yr">
+          <figcaption><h4 data-i18n="gf_it_yr_h">年ごとの学校数</h4><p class="gf-sub" data-i18n="gf_it_yr_ik">義務教育学校の数です。2016年度に始まりました。</p></figcaption>
+          <ol class="gf-v">
+            <li><b>22</b><i style="--v:7"></i><span dir="ltr">16</span></li>
+            <li><b>48</b><i style="--v:16"></i><span dir="ltr">17</span></li>
+            <li><b>82</b><i style="--v:28"></i><span dir="ltr">18</span></li>
+            <li><b>94</b><i style="--v:32"></i><span dir="ltr">19</span></li>
+            <li><b>126</b><i style="--v:43"></i><span dir="ltr">20</span></li>
+            <li><b>151</b><i style="--v:51"></i><span dir="ltr">21</span></li>
+            <li><b>178</b><i style="--v:60"></i><span dir="ltr">22</span></li>
+            <li><b>207</b><i style="--v:70"></i><span dir="ltr">23</span></li>
+            <li><b>238</b><i style="--v:80"></i><span dir="ltr">24</span></li>
+            <li><b>261</b><i style="--v:88"></i><span dir="ltr">25</span></li>
+            <li><b>296</b><i style="--v:100"></i><span dir="ltr">26</span></li>
+          </ol>
+        </figure>
+      </div>
+      <div class="nw-card nw-it">
+        <h3 class="nw-card-title" data-i18n="nw_it_enter">入るとき・進むときは？</h3>
+        <p data-i18n="nw_ik_in">市町村立の学校は、ふつうの小・中学校と同じように、住んでいる所で通う学校が決まり、入学試験はありません。義務教育学校では、7年生（中学1年）になるときも、そのまま同じ学校で学び続けます。</p>
+      </div>
+      <h3 class="nw-it-h" data-i18n="nw_it_good">よい点と、難しい点は？</h3>
+      <div class="gf-grid nw-it-sv">
+        <figure class="gf" id="g-ikkan-good">
+          <figcaption><h4 data-i18n="gf_it_good_h">「成果があった」と答えた割合</h4><p class="gf-sub" data-i18n="gf_it_sv_ik">小中一貫教育を進める249の市区町村の答え（文部科学省、2017年）。</p></figcaption>
+          <ul class="gf-h gf-h--case">
+            <li><span class="gf-l" data-i18n="gf_ig_g1">教職員が協力して教える意識が高まった</span><span class="gf-t"><i style="--v:97" aria-hidden="true"></i><b dir="ltr">97%</b></span></li>
+            <li><span class="gf-l" data-i18n="gf_ig_g2">中学校へ進む不安が減った</span><span class="gf-t"><i style="--v:96" aria-hidden="true"></i><b dir="ltr">96%</b></span></li>
+            <li><span class="gf-l" data-i18n="gf_ig_g3">上級生が手本になろうとする意識が高まった</span><span class="gf-t"><i style="--v:94" aria-hidden="true"></i><b dir="ltr">94%</b></span></li>
+            <li><span class="gf-l" data-i18n="gf_ig_g4">中1ギャップがやわらいだ</span><span class="gf-t"><i style="--v:93" aria-hidden="true"></i><b dir="ltr">93%</b></span></li>
+            <li><span class="gf-l" data-i18n="gf_ig_g5">学年や学校をこえた交流が深まった</span><span class="gf-t"><i style="--v:90" aria-hidden="true"></i><b dir="ltr">90%</b></span></li>
+          </ul>
+        </figure>
+        <figure class="gf" id="g-ikkan-hard">
+          <figcaption><h4 data-i18n="gf_it_hard_h">「課題がある」と答えた割合</h4><p class="gf-sub" data-i18n="gf_it_sv_ik">小中一貫教育を進める249の市区町村の答え（文部科学省、2017年）。</p></figcaption>
+          <ul class="gf-h gf-h--case">
+            <li><span class="gf-l" data-i18n="gf_ig_h1">教職員の負担感・多忙感</span><span class="gf-t"><i class="gf-c1" style="--v:64" aria-hidden="true"></i><b dir="ltr">64%</b></span></li>
+            <li><span class="gf-l" data-i18n="gf_ig_h2">小・中の教職員が打ち合わせる時間</span><span class="gf-t"><i class="gf-c1" style="--v:64" aria-hidden="true"></i><b dir="ltr">64%</b></span></li>
+            <li><span class="gf-l" data-i18n="gf_ig_h3">9年間の指導計画と教材づくり</span><span class="gf-t"><i class="gf-c1" style="--v:43" aria-hidden="true"></i><b dir="ltr">43%</b></span></li>
+            <li><span class="gf-l" data-i18n="gf_ig_h4">交流のための移動の手段と時間</span><span class="gf-t"><i class="gf-c1" style="--v:41" aria-hidden="true"></i><b dir="ltr">41%</b></span></li>
+            <li><span class="gf-l" data-i18n="gf_ig_h5">人間関係が固定しないための配慮</span><span class="gf-t"><i class="gf-c1" style="--v:27" aria-hidden="true"></i><b dir="ltr">27%</b></span></li>
+          </ul>
+        </figure>
+      </div>
+      <p class="gf-foot nw-it-foot" data-i18n="nw_it_sv">取り組んでいる側が自分で答えた結果です。ほかの学校と比べた効果ではありません。</p>
+      <div class="nw-card nw-it">
+        <h3 class="nw-card-title" data-i18n="nw_it_near">愛知県と、近くのまちでは？</h3>
+        <ul class="point-list">
+          <li data-i18n="nw_ik_near1" data-fill="y=2026|n=3">愛知県の義務教育学校は3校です（2026年度）。飛島村の飛島学園、西尾市の佐久島しおさい学校、2026年4月に開校した蒲郡市の西浦学園があります。</li>
+          <li data-i18n="nw_ik_near2">瀬戸市は2020年4月、小学校5校と中学校2校を統合して、小中一貫校「にじの丘学園」を開きました。</li>
+          <li data-i18n="nw_ik_near3">国の手引（2016年）は、9年間の学びをつなぐ授業の工夫をしている学校として、飛島学園と小牧市の小牧中学校の名を挙げています。</li>
+        </ul>
+        <p><a href="about.html#nearby" class="card-link" data-i18n="nw_ik_near_link">小牧市北里地区と春日井市の動きを見る →</a></p>
+      </div>
+      <div class="nw-card nw-it">
+        <h3 class="nw-card-title" data-i18n="nw_it_here">小牧市東部との関わり</h3>
+        <p data-i18n="nw_ik_here">市の計画は、第1期（2027年4月）のあと、さらに子どもが減った場合に、小学校1校・中学校1校にまとめて小中一貫教育を取り入れることを検討するとしています。進むかどうかは、第1期の状況を見て判断される予定です。</p>
+        <p><a href="about.html" class="card-link" data-i18n="nationwide_s5_link">第2期として検討されている内容を見る →</a></p>
+      </div>
+      <p class="clubs-src"><span data-i18n="nw_ik_src" data-fill="y=2026">出典：文部科学省「学校基本調査」（2026年度ほか、e-Stat）、「小中一貫教育の導入状況調査」（2017年）、小中一貫教育の制度化の通知（2015年）と手引（2016年）、県内の市村の公表資料。</span> <span data-i18n="nw_it_auto">🔄 学校数は、国の新しい統計が出ると自動で書き換わります。</span></p>
+      <!-- LIVE:ikkan:END -->
+      <!-- LIVE:trend-ikkan:BEGIN（自動生成 build_trends.py。手で直さない） -->
+      <h3 class="nw-it-h" id="trend-ikkan" data-i18n="nw_it_news">最近の動き</h3>
+      <p class="td-lead" data-i18n="trend_lead">🔄 公的機関の公表、公式の発表、新聞・専門メディアから、約1週間に1回さがして、当サイトの言葉で短くまとめています。小牧市の計画の説明ではありません。</p>
+      <ul class="td-list">
+        <li id="td-nw-ikkan-261127a" data-tag="jirei">
+          <p class="td-m"><span class="td-tag" data-i18n="td_g_jirei">各地の取組</span> <time class="gf-d" datetime="2026-11-27">2026年11月27日</time></p>
+          <p class="td-t" data-i18n="td_nw_ikkan_261127a_t">新校舎が間に合わず、離れた2つの校舎で開校へ（熊本市）</p>
+          <p class="td-p" data-i18n="td_nw_ikkan_261127a_p">2027年4月に開く「天明みらい学園」は、2026年の熊本地震で新校舎の工事が遅れ、今ある小学校と中学校の校舎を使って始まります。4つの小学校のPTAが10月に要望書を出し、市の教育委員会は11月27日に答えました。</p>
+          <p class="td-s"><span class="td-k td-k--official" data-i18n="td_k_official">公的機関</span> <a href="https://www.city.kumamoto.jp/kiji00372060/index.html" target="_blank" rel="noopener" lang="ja">熊本市</a></p>
+        </li>
+        <li id="td-nw-ikkan-260930a" data-tag="aichi">
+          <p class="td-m"><span class="td-tag" data-i18n="td_g_aichi">愛知県</span> <time class="gf-d" datetime="2026-09-30">2026年9月30日</time></p>
+          <p class="td-t" data-i18n="td_nw_ikkan_260930a_t">島の小さな学校へ、市内のほかの地域からも通える（西尾市）</p>
+          <p class="td-p" data-i18n="td_nw_ikkan_260930a_p">佐久島しおさい学校は、市内のほかの地域に住む子も通える「しおかぜ通学」を続けています。2027年度は小学1〜3年生を募集しました。入るには説明会と体験入学に出て、原則として中学卒業まで通うことが条件です。</p>
+          <p class="td-s"><span class="td-k td-k--official" data-i18n="td_k_official">公的機関</span> <a href="https://www.city.nishio.aichi.jp/kosodate/gakko/1011287.html" target="_blank" rel="noopener" lang="ja">西尾市</a></p>
+        </li>
+        <li id="td-nw-ikkan-2609a" data-tag="aichi">
+          <p class="td-m"><span class="td-tag" data-i18n="td_g_aichi">愛知県</span> <time class="gf-d" datetime="2026-09">2026年9月</time></p>
+          <p class="td-t" data-i18n="td_nw_ikkan_2609a_t">公民館と児童クラブも入る校舎、9月から使い始める（蒲郡市）</p>
+          <p class="td-p" data-i18n="td_nw_ikkan_2609a_p">2026年4月に開校した義務教育学校「西浦学園」の新しい校舎です。小学校と中学校に、公民館と児童クラブを合わせた建物で、9月に使い始めました。義務教育学校は東三河では初めてです。</p>
+          <p class="td-s"><span class="td-k td-k--official" data-i18n="td_k_official">公的機関</span> <a href="https://www.city.gamagori.lg.jp/site/nishiuragakuen/" target="_blank" rel="noopener" lang="ja">蒲郡市</a></p>
+        </li>
+        <li id="td-nw-ikkan-260407a" data-tag="jirei">
+          <p class="td-m"><span class="td-tag" data-i18n="td_g_jirei">各地の取組</span> <time class="gf-d" datetime="2026-04-07">2026年4月7日</time></p>
+          <p class="td-t" data-i18n="td_nw_ikkan_260407a_t">朝の会も給食も、学年をこえた「ファミリー」で（岐阜市）</p>
+          <p class="td-p" data-i18n="td_nw_ikkan_260407a_p">小学校と中学校を1つにした「藍東学園」が4月7日に開校しました。好きなことが同じ子どもが学年をこえて集まり、朝の会や給食、探究の時間を一緒に過ごします。教科の授業は同じ学年で受けます。</p>
+          <p class="td-s"><span class="td-k td-k--official" data-i18n="td_k_official">公的機関</span> <a href="https://www.city.gifu.lg.jp/info/sichounoheya/1006213/1039028/1039030.html" target="_blank" rel="noopener" lang="ja">岐阜市</a></p>
+        </li>
+        <li id="td-nw-ikkan-251218a" data-tag="jirei">
+          <p class="td-m"><span class="td-tag" data-i18n="td_g_jirei">各地の取組</span> <time class="gf-d" datetime="2025-12-18">2025年12月18日</time></p>
+          <p class="td-t" data-i18n="td_nw_ikkan_251218a_t">2032年の開校をめざし、子どもの意見を聞く場も計画に（久留米市）</p>
+          <p class="td-p" data-i18n="td_nw_ikkan_251218a_p">4つの小学校と1つの中学校を合わせる計画です。開校の目標は2032年4月（令和14年）で、保護者・地域・校長が月1回ほど話し合います。子どものワークショップやアンケート、通学の支え、カウンセラーを増やすことも書かれています。</p>
+          <p class="td-s"><span class="td-k td-k--official" data-i18n="td_k_official">公的機関</span> <a href="https://www.city.kurume.fukuoka.jp/1060manabi/2020kyouiku/3150shoukibo/2025-1211-1303-162.html" target="_blank" rel="noopener" lang="ja">久留米市</a></p>
+        </li>
+      </ul>
+      <p class="gf-foot" data-i18n="td_looked" data-fill="d=@2026-12-30">最後にさがした日：2026年12月30日</p>
+      <!-- LIVE:trend-ikkan:END -->
 
-      <!-- ============================
-           中高一貫（2026-09-26 ユーザー指示で追加。数値は文科省の資料＝学校基本調査）
-           ============================ -->
       <h2 class="section-title ill-h ill-h--highschool" id="nw-chuko" style="margin-top:2.5rem; margin-bottom:1.2rem;" data-i18n-html="nationwide_s5b_h">
         中高一貫という形
         <small>Secondary Education Schools</small>
       </h2>
       <div class="info-box kd" data-i18n-html="nationwide_s5b_kids"><strong>子どもにとって：</strong>中等教育学校と併設型では、高校入試を受けずに高校の学びへ進めます。</div>
-
-      <div class="nw-card">
-        <div style="font-size:.92rem;" data-i18n-html="nationwide_s5b_p">中学校と高等学校の6年間をつなぐ<strong>中高一貫教育</strong>は、平成11年4月に制度として始まりました。形は次の3つです。<ul class="point-list"><li><strong>中等教育学校</strong>：一つの学校として6年間を一体的に教える形。<strong>57校</strong>（国立4・公立35・私立18）</li><li><strong>併設型</strong>：同じ設置者の中学校と高等学校を、高校入試をせずにつなぐ形。<strong>537校</strong>（国立1・公立105・私立431）</li><li><strong>連携型</strong>：設置者が違っても組める形で、教育課程の編成や先生・生徒の交流で連携する。<strong>84校</strong>（公立79・私立5）</li></ul>合わせて<strong>678校</strong>（令和5年度）で、制度が始まってから増え続けています。併設型の8割は私立、連携型のほとんどは公立です。</div>
-        <figure class="gf gf-in" id="g-ikkan">
-          <figcaption><h3 data-i18n="gf_ik_h">中高一貫の3つの形の学校数</h3><p class="gf-sub" data-i18n="gf_ik_s">令和5年度の数です。色は、学校を設けた所を表します。</p></figcaption>
+      <!-- LIVE:chuko:BEGIN（自動生成 build_ikkan.py。手で直さない） -->
+      <div class="nw-card nw-it">
+        <p data-i18n-html="nw_ck_p"><strong>中高一貫教育</strong>は、中学校と高校の6年間を、ひと続きの教育課程や学校どうしの連携で教えるしくみです。1999年度に国の制度になりました。公立では、都道府県がつくった学校が多くを占めます。</p>
+        <h3 class="nw-card-title" data-i18n="nw_it_form">どんな形がある？</h3>
+        <ul class="nw-forms">
+          <li><b><span data-i18n="gf_ik_1">中等教育学校</span></b> <span class="nw-n" data-i18n="nw_it_nk" data-fill="n=60|k=35,185">60校・35,185人</span><p data-i18n="nw_ck_f1">一つの学校で6年間を学びます。前の3年（前期課程）が中学校、後の3年（後期課程）が高校にあたります。</p></li>
+          <li><b><span data-i18n="gf_ik_2">併設型</span></b> <span class="nw-n" data-i18n="nw_it_n" data-fill="n=554">554校</span><p data-i18n="nw_ck_f2">同じ県や学校法人などがつくった中学校と高校を、高校入試なしでつなぎます。3つの中で、いちばん数が多い形です。</p></li>
+          <li><b><span data-i18n="gf_ik_3">連携型</span></b> <span class="nw-n" data-i18n="nw_it_n" data-fill="n=91">91校</span><p data-i18n="nw_ck_f3">市町村立の中学校と県立高校のように、つくった所がちがっても組める形です。教育課程を話し合って決め、先生や生徒が交流します。</p></li>
+        </ul>
+        <p data-i18n-html="nw_ck_bld" data-fill="n=9"><strong>校舎：</strong>愛知県立の附属中学校9校は、どれも今ある県立高校に置かれました。2026年4月に開校した5校のうち3校では、中学校の校舎と体育館を新しく建てています。</p>
+      </div>
+      <h3 class="nw-it-h" data-i18n="nw_it_num">学校はどれくらいある？</h3>
+      <div class="gf-grid">
+        <figure class="gf" id="g-chuko-by">
+          <figcaption><h4 data-i18n="gf_it_by_h">形ごとの学校数</h4><p class="gf-sub" data-i18n="gf_it_by_s" data-fill="y=2026">2026年度の数です。色は、学校を設けた所を表します。</p></figcaption>
           <ul class="gf-lg"><li><i class="gf-a1" aria-hidden="true"></i><span data-i18n="gf_ik_na">国立</span></li><li><i class="gf-a2" aria-hidden="true"></i><span data-i18n="gf_ik_pu">公立</span></li><li><i class="gf-a3" aria-hidden="true"></i><span data-i18n="gf_ik_pr">私立</span></li></ul>
           <ul class="gf-sl gf-sl--case">
-            <li><span class="gf-l"><span data-i18n="gf_ik_1">中等教育学校</span> <small>57</small></span><span class="gf-s" aria-hidden="true" style="--w:10.6"><i class="gf-a1" style="--v:4"></i><i class="gf-a2" style="--v:35"></i><i class="gf-a3" style="--v:18"></i></span><span class="gf-n"><span><i class="gf-a1" aria-hidden="true"></i><span class="visually-hidden" data-i18n="gf_ik_na">国立</span> 4</span><span><i class="gf-a2" aria-hidden="true"></i><span class="visually-hidden" data-i18n="gf_ik_pu">公立</span> 35</span><span><i class="gf-a3" aria-hidden="true"></i><span class="visually-hidden" data-i18n="gf_ik_pr">私立</span> 18</span></span></li>
-            <li><span class="gf-l"><span data-i18n="gf_ik_2">併設型</span> <small>537</small></span><span class="gf-s" aria-hidden="true" style="--w:100"><i class="gf-a1" style="--v:1"></i><i class="gf-a2" style="--v:105"></i><i class="gf-a3" style="--v:431"></i></span><span class="gf-n"><span><i class="gf-a1" aria-hidden="true"></i><span class="visually-hidden" data-i18n="gf_ik_na">国立</span> 1</span><span><i class="gf-a2" aria-hidden="true"></i><span class="visually-hidden" data-i18n="gf_ik_pu">公立</span> 105</span><span><i class="gf-a3" aria-hidden="true"></i><span class="visually-hidden" data-i18n="gf_ik_pr">私立</span> 431</span></span></li>
-            <li><span class="gf-l"><span data-i18n="gf_ik_3">連携型</span> <small>84</small></span><span class="gf-s" aria-hidden="true" style="--w:15.6"><i class="gf-a2" style="--v:79"></i><i class="gf-a3" style="--v:5"></i></span><span class="gf-n"><span><i class="gf-a2" aria-hidden="true"></i><span class="visually-hidden" data-i18n="gf_ik_pu">公立</span> 79</span><span><i class="gf-a3" aria-hidden="true"></i><span class="visually-hidden" data-i18n="gf_ik_pr">私立</span> 5</span></span></li>
+            <li><span class="gf-l"><span data-i18n="gf_ik_1">中等教育学校</span> <small>60</small></span><span class="gf-s" aria-hidden="true" style="--w:10.8"><i class="gf-a1" style="--v:4"></i><i class="gf-a2" style="--v:36"></i><i class="gf-a3" style="--v:20"></i></span><span class="gf-n"><span><i class="gf-a1" aria-hidden="true"></i><span class="visually-hidden" data-i18n="gf_ik_na">国立</span> 4</span><span><i class="gf-a2" aria-hidden="true"></i><span class="visually-hidden" data-i18n="gf_ik_pu">公立</span> 36</span><span><i class="gf-a3" aria-hidden="true"></i><span class="visually-hidden" data-i18n="gf_ik_pr">私立</span> 20</span></span></li>
+            <li><span class="gf-l"><span data-i18n="gf_ik_2">併設型</span> <small>554</small></span><span class="gf-s" aria-hidden="true" style="--w:100.0"><i class="gf-a1" style="--v:2"></i><i class="gf-a2" style="--v:117"></i><i class="gf-a3" style="--v:435"></i></span><span class="gf-n"><span><i class="gf-a1" aria-hidden="true"></i><span class="visually-hidden" data-i18n="gf_ik_na">国立</span> 2</span><span><i class="gf-a2" aria-hidden="true"></i><span class="visually-hidden" data-i18n="gf_ik_pu">公立</span> 117</span><span><i class="gf-a3" aria-hidden="true"></i><span class="visually-hidden" data-i18n="gf_ik_pr">私立</span> 435</span></span></li>
+            <li><span class="gf-l"><span data-i18n="gf_ik_3">連携型</span> <small>91</small></span><span class="gf-s" aria-hidden="true" style="--w:16.4"><i class="gf-a2" style="--v:82"></i><i class="gf-a3" style="--v:9"></i></span><span class="gf-n"><span><i class="gf-a2" aria-hidden="true"></i><span class="visually-hidden" data-i18n="gf_ik_pu">公立</span> 82</span><span><i class="gf-a3" aria-hidden="true"></i><span class="visually-hidden" data-i18n="gf_ik_pr">私立</span> 9</span></span></li>
           </ul>
         </figure>
-        <p style="font-size:.82rem; color:var(--text-muted); margin-top:.7rem;" data-i18n="nationwide_s5b_note">出典：文部科学省「中高一貫教育の概要と設置状況」、高等学校教育の在り方ワーキンググループ（第14回・令和6年9月12日）参考資料5（数値は学校基本調査による）。</p>
+        <figure class="gf" id="g-chuko-yr">
+          <figcaption><h4 data-i18n="gf_it_yr_h">年ごとの学校数</h4><p class="gf-sub" data-i18n="gf_it_yr_ck">3つの形を合わせた数です。「?」は、もとの資料に数がない年です。</p></figcaption>
+          <ol class="gf-v">
+            <li><b>604</b><i style="--v:86"></i><span dir="ltr">16</span></li>
+            <li class="gf-na"><b>?</b><i></i><span dir="ltr">17</span></li>
+            <li><b>635</b><i style="--v:90"></i><span dir="ltr">18</span></li>
+            <li class="gf-na"><b>?</b><i></i><span dir="ltr">19</span></li>
+            <li><b>640</b><i style="--v:91"></i><span dir="ltr">20</span></li>
+            <li class="gf-na"><b>?</b><i></i><span dir="ltr">21</span></li>
+            <li><b>673</b><i style="--v:95"></i><span dir="ltr">22</span></li>
+            <li><b>678</b><i style="--v:96"></i><span dir="ltr">23</span></li>
+            <li><b>685</b><i style="--v:97"></i><span dir="ltr">24</span></li>
+            <li><b>691</b><i style="--v:98"></i><span dir="ltr">25</span></li>
+            <li><b>705</b><i style="--v:100"></i><span dir="ltr">26</span></li>
+          </ol>
+        </figure>
       </div>
+      <div class="nw-card nw-it">
+        <h3 class="nw-card-title" data-i18n="nw_it_enter">入るとき・進むときは？</h3>
+        <p data-i18n="nw_ck_in">公立の学校では学力検査を行わず、愛知県立の附属中学校では適性検査や面接などで入学者を決めます。中等教育学校と併設型では、高校入試を受けずに高校の学びへ進みます。連携型の高校は、連携する中学校の生徒を、学力検査の成績によらない方法で選べます。</p>
+      </div>
+      <h3 class="nw-it-h" data-i18n="nw_it_good">よい点と、難しい点は？</h3>
+      <div class="gf-grid nw-it-sv">
+        <figure class="gf" id="g-chuko-good">
+          <figcaption><h4 data-i18n="gf_it_good_h">「成果があった」と答えた割合</h4><p class="gf-sub" data-i18n="gf_it_sv_ck">中高一貫教育を行う公立の学校の答え（文部科学省、2010年）。</p></figcaption>
+          <ul class="gf-h gf-h--case">
+            <li><span class="gf-l" data-i18n="gf_ic_g1">ちがう年齢との交流で生徒が育つ</span><span class="gf-t"><i style="--v:64.5" aria-hidden="true"></i><b dir="ltr">64.5%</b></span></li>
+            <li><span class="gf-l" data-i18n="gf_ic_g2">学力の定着・向上</span><span class="gf-t"><i style="--v:62.0" aria-hidden="true"></i><b dir="ltr">62.0%</b></span></li>
+            <li><span class="gf-l" data-i18n="gf_ic_g3">教職員の意識と指導力の向上</span><span class="gf-t"><i style="--v:52.4" aria-hidden="true"></i><b dir="ltr">52.4%</b></span></li>
+            <li><span class="gf-l" data-i18n="gf_ic_g4">進路の希望がかなう</span><span class="gf-t"><i style="--v:42.8" aria-hidden="true"></i><b dir="ltr">42.8%</b></span></li>
+            <li><span class="gf-l" data-i18n="gf_ic_g5">保護者の満足度が高い</span><span class="gf-t"><i style="--v:38.6" aria-hidden="true"></i><b dir="ltr">38.6%</b></span></li>
+          </ul>
+        </figure>
+        <figure class="gf" id="g-chuko-hard">
+          <figcaption><h4 data-i18n="gf_it_hard_h">「課題がある」と答えた割合</h4><p class="gf-sub" data-i18n="gf_it_sv_ck">中高一貫教育を行う公立の学校の答え（文部科学省、2010年）。</p></figcaption>
+          <ul class="gf-h gf-h--case">
+            <li><span class="gf-l" data-i18n="gf_ic_h1">生徒の間の学力の差</span><span class="gf-t"><i class="gf-c1" style="--v:73.5" aria-hidden="true"></i><b dir="ltr">73.5%</b></span></li>
+            <li><span class="gf-l" data-i18n="gf_ic_h2">高校入試がなく、学ぶ意欲を保ちにくい</span><span class="gf-t"><i class="gf-c1" style="--v:69.3" aria-hidden="true"></i><b dir="ltr">69.3%</b></span></li>
+            <li><span class="gf-l" data-i18n="gf_ic_h3">教員の負担が増える</span><span class="gf-t"><i class="gf-c1" style="--v:53.0" aria-hidden="true"></i><b dir="ltr">53.0%</b></span></li>
+            <li><span class="gf-l" data-i18n="gf_ic_h4">人間関係が固定する</span><span class="gf-t"><i class="gf-c1" style="--v:27.7" aria-hidden="true"></i><b dir="ltr">27.7%</b></span></li>
+            <li><span class="gf-l" data-i18n="gf_ic_h5">男女の人数のかたより</span><span class="gf-t"><i class="gf-c1" style="--v:22.9" aria-hidden="true"></i><b dir="ltr">22.9%</b></span></li>
+          </ul>
+        </figure>
+      </div>
+      <p class="gf-foot nw-it-foot" data-i18n="nw_it_sv">取り組んでいる側が自分で答えた結果です。ほかの学校と比べた効果ではありません。</p>
+      <div class="nw-card nw-it">
+        <h3 class="nw-card-title" data-i18n="nw_it_near">愛知県と、近くのまちでは？</h3>
+        <ul class="point-list">
+          <li data-i18n="nw_ck_near1" data-fill="n=9">愛知県立の附属中学校は9校です。2025年4月に明和・津島・半田・刈谷、2026年4月に豊田西・時習館・西尾・日進・愛知総合工科の各高校に置かれました。</li>
+          <li data-i18n="nw_ck_near2" data-fill="y=2026|n=5">連携型の県立高校は5校です（2026年度）。あま市の美和高校、田原市の福江高校、設楽町の田口高校などが、地元の中学校と組んでいます。</li>
+          <li data-i18n="nw_ck_near3">小牧市に住む子が出願できるのは、明和・半田・日進・津島・愛知総合工科の5校です（2027年度入学の募集）。</li>
+        </ul>
+      </div>
+      <div class="nw-card nw-it">
+        <h3 class="nw-card-title" data-i18n="nw_it_here">小牧市東部との関わり</h3>
+        <p data-i18n="nw_ck_here">篠岡地区に高校はありません。市の計画で検討されているのは小中一貫で、中高一貫は入っていません。当サイトは、この地区に高校を置く道があるかを、深掘り検証のページで考えています。</p>
+        <p><a href="analysis.html#rev-highschool" class="card-link" data-i18n="nw_ck_here_link">この地区に高校を置けるかを考えた節を見る →</a></p>
+      </div>
+      <p class="clubs-src"><span data-i18n="nw_ck_src" data-fill="y=2026">出典：文部科学省「学校基本調査」（2026年度ほか、e-Stat）、「高等学校教育の現状について」（2026年8月）、「中高一貫教育の概要と設置状況」、中高一貫教育の実態調査（2010年）、愛知県教育委員会の公表資料。</span> <span data-i18n="nw_it_auto">🔄 学校数は、国の新しい統計が出ると自動で書き換わります。</span></p>
+      <!-- LIVE:chuko:END -->
+      <!-- LIVE:trend-chuko:BEGIN（自動生成 build_trends.py。手で直さない） -->
+      <h3 class="nw-it-h" id="trend-chuko" data-i18n="nw_it_news">最近の動き</h3>
+      <p class="td-lead" data-i18n="trend_lead">🔄 公的機関の公表、公式の発表、新聞・専門メディアから、約1週間に1回さがして、当サイトの言葉で短くまとめています。小牧市の計画の説明ではありません。</p>
+      <ul class="td-list">
+        <li id="td-nw-chuko-261203a" data-tag="jirei">
+          <p class="td-m"><span class="td-tag" data-i18n="td_g_jirei">各地の取組</span> <time class="gf-d" datetime="2026-12-03">2026年12月3日</time></p>
+          <p class="td-t" data-i18n="td_nw_chuko_261203a_t">熊谷高校と熊谷女子高校をまとめ、中高一貫校にする案（埼玉県）</p>
+          <p class="td-p" data-i18n="td_nw_chuko_261203a_p">埼玉県が12月3日に示した再編の案に入っていると報じられています。中学校を卒業する子が減るためで、開校は2030年度の予定です。意見の募集は2027年1月8日までで、3月ごろに決める予定です。</p>
+          <p class="td-s"><span class="td-k td-k--press" data-i18n="td_k_press">報道</span> <a href="https://reseed.resemom.jp/article/2026/12/07/14704.html" target="_blank" rel="noopener" lang="ja">リシード</a></p>
+        </li>
+        <li id="td-nw-chuko-260707a" data-tag="aichi">
+          <p class="td-m"><span class="td-tag" data-i18n="td_g_aichi">愛知県</span> <time class="gf-d" datetime="2026-07-07">2026年7月7日</time></p>
+          <p class="td-t" data-i18n="td_nw_chuko_260707a_t">県立の附属中学校、2027年度は9校で募集</p>
+          <p class="td-p" data-i18n="td_nw_chuko_260707a_p">県教育委員会が7月7日に発表したと報じられています。人数は多くのコースで70人、明和の音楽が20人、愛知総合工科と日進が35人です。願い出は12月、適性検査は2027年1月9日で、1校の1コースだけに出せます。</p>
+          <p class="td-s"><span class="td-k td-k--press" data-i18n="td_k_press">報道</span> <a href="https://resemom.jp/article/2026/07/09/86746.html" target="_blank" rel="noopener" lang="ja">リセマム</a></p>
+        </li>
+        <li id="td-nw-chuko-2604b" data-tag="jirei">
+          <p class="td-m"><span class="td-tag" data-i18n="td_g_jirei">各地の取組</span> <time class="gf-d" datetime="2026-04">2026年4月</time></p>
+          <p class="td-t" data-i18n="td_nw_chuko_2604b_t">県立高校の再編の中で、附属中学校をつくる（山口県）</p>
+          <p class="td-p" data-i18n="td_nw_chuko_2604b_p">山口県は、県立高校の再編の計画に、岩国高校と下関西高校へ附属中学校を置くことを入れました。設置は2026年4月です。進学の指導に力を入れ、高校までひと続きで学びます。</p>
+          <p class="td-s"><span class="td-k td-k--official" data-i18n="td_k_official">公的機関</span> <a href="https://www.pref.yamaguchi.lg.jp/soshiki/262/297295.html" target="_blank" rel="noopener" lang="ja">山口県</a></p>
+        </li>
+        <li id="td-nw-chuko-2604a" data-tag="aichi">
+          <p class="td-m"><span class="td-tag" data-i18n="td_g_aichi">愛知県</span> <time class="gf-d" datetime="2026-04">2026年4月</time></p>
+          <p class="td-t" data-i18n="td_nw_chuko_2604a_t">愛知県、2度目の導入で県立の中高一貫校を7校ひらく</p>
+          <p class="td-p" data-i18n="td_nw_chuko_2604a_p">2026年4月、県が2度目に選んだ7校で中高一貫が始まりました。このうち豊田西・時習館・西尾の3校では、附属中学校の校舎と体育館を新しく建てています。県は開校の前に、関係者が中を見る会を開きました。</p>
+          <p class="td-s"><span class="td-k td-k--official" data-i18n="td_k_official">公的機関</span> <a href="https://www.pref.aichi.jp/press-release/260318-1.html" target="_blank" rel="noopener" lang="ja">愛知県</a></p>
+        </li>
+        <li id="td-nw-chuko-260105a" data-tag="aichi">
+          <p class="td-m"><span class="td-tag" data-i18n="td_g_aichi">愛知県</span> <time class="gf-d" datetime="2026-01-05">2026年1月5日</time></p>
+          <p class="td-t" data-i18n="td_nw_chuko_260105a_t">名古屋市立大学に、中高6年の学校をつくる構想</p>
+          <p class="td-p" data-i18n="td_nw_chuko_260105a_p">名古屋市長が1月5日の会見で、大学の中に中等教育学校を設ける考えを示したと報じられています。早ければ2029年度の開校です。応募が多いときの選び方や、学力の競争にしない工夫が課題とされています。</p>
+          <p class="td-s"><span class="td-k td-k--press" data-i18n="td_k_press">報道</span> <a href="https://resemom.jp/article/2026/01/05/84501.html" target="_blank" rel="noopener" lang="ja">リセマム</a></p>
+        </li>
+      </ul>
+      <p class="gf-foot" data-i18n="td_looked" data-fill="d=@2026-12-30">最後にさがした日：2026年12月30日</p>
+      <!-- LIVE:trend-chuko:END -->
 
       <!-- ============================
            海外の決め方（政府・公的機関の資料だけ。番号は data/nation_map.json の world の順）

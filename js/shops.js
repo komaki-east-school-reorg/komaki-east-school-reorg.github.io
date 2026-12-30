@@ -12,7 +12,8 @@
   var num = document.querySelector('.sh-num'), groups = [].slice.call(document.querySelectorAll('.sh-g'));
   var items = [].map.call(document.querySelectorAll('li.sh'), function (li) { return {li: li, id: li.id, g: li.closest('.sh-g').getAttribute('data-g')}; });
   var pins = [].map.call(document.querySelectorAll('.sh-pin'), function (a) { return {a: a, n: a.querySelector('i'), ids: a.getAttribute('data-s').split(' ').map(function (x) { return 'shop-' + x; })}; });
-  var byId = {}, on = {g: '', pay: false}, ZOOM = [1, 1.7, 2.7, 4], z = 0, was = false;
+  var byId = {}, on = {g: '', pay: false}, was = false;
+  var map = window.KomakiMapMove.box(pic, {inner: inner, bare: true, on: zoomBtns});   // つかんで動かす・拡大（js/main.js の MAP MOVE）
   items.forEach(function (x) { byId[x.id] = x; });
 
   // 全角・半角、カタカナ・ひらがな、大文字・小文字のちがいを気にしない
@@ -61,9 +62,7 @@
     pop.hidden = true;
     pins.forEach(function (p) { p.a.classList.remove('is-on'); });
   }
-  function center(a) {
-    pic.scrollTo({left: a.offsetLeft - pic.clientWidth / 2, top: a.offsetTop - pic.clientHeight / 2, behavior: 'auto'});
-  }
+  function center(a) { map.show(parseFloat(a.style.left) / 100, parseFloat(a.style.top) / 100); }
   function showPin(p) {
     hidePop();
     p.a.classList.add('is-on');
@@ -94,17 +93,13 @@
   function clear() { q.value = ''; t.value = ''; on.g = ''; on.pay = false; apply(); }
 
   function zoom(d) {
-    var cx = (pic.scrollLeft + pic.clientWidth / 2) / inner.offsetWidth, cy = (pic.scrollTop + pic.clientHeight / 2) / inner.offsetHeight;
-    var sel = pic.querySelector('.sh-pin.is-on');
-    // はじめて大きくするときは、店の多い桃花台のあたりを中心にする
-    if (z === 0 && !sel) { cx = .49; cy = .6; }
-    if (z === 0) pic.style.height = pic.clientHeight + 'px';
-    z = Math.max(0, Math.min(ZOOM.length - 1, z + d));
-    inner.style.width = ZOOM[z] * 100 + '%';
-    if (z === 0) pic.style.height = '';
-    pic.classList.toggle('is-zoom', z > 0);
-    if (sel) center(sel); else pic.scrollTo(cx * inner.offsetWidth - pic.clientWidth / 2, cy * inner.offsetHeight - pic.clientHeight / 2);
-    [].forEach.call(document.querySelectorAll('.sh-zoom'), function (b) { b.disabled = b.getAttribute('data-z') === '1' ? z === ZOOM.length - 1 : z === 0; });
+    var sel = pic.querySelector('.sh-pin.is-on'), f = d > 0 ? 1.7 : 1 / 1.7;
+    if (sel) map.show(parseFloat(sel.style.left) / 100, parseFloat(sel.style.top) / 100, map.z() * f);
+    else if (map.z() === 1) map.show(.49, .6, f);   // はじめて大きくするときは、店の多い桃花台のあたりを中心にする
+    else map.step(f);
+  }
+  function zoomBtns() {
+    [].forEach.call(document.querySelectorAll('.sh-zoom'), function (b) { b.disabled = b.getAttribute('data-z') === '1' ? map.z() >= map.max : map.z() === 1; });
   }
 
   tool.hidden = false;
@@ -134,7 +129,7 @@
     var id = b.closest('li').id, p = pins.filter(function (x) { return x.ids.indexOf(id) !== -1; })[0];
     openItem(id);
     showPin(p);
-    if (z > 0) center(p.a);
+    if (map.z() > 1) center(p.a);
     var r = pic.getBoundingClientRect();
     if (r.top < 0 || r.bottom > window.innerHeight) pic.scrollIntoView({block: 'center'});
   });

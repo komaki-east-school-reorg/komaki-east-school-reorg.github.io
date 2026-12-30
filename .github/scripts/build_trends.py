@@ -3,6 +3,7 @@
 
 もとは data/trends.json（台帳）と辞書のキー td_<id>_t（題）・td_<id>_p（文）。HTML は人も AI も直接書かない。
   pages … ページごとのテーマ（trend_job.py が AI に渡す）・話題の印（tags）・最後にさがした日（looked）
+          host があるもの（nw-ikkan・nw-chuko）は、そのページの中の節。印は <!-- LIVE:trend-<mark>:BEGIN/END -->
   items … 1件＝ページ・話題の印・年月・出典（名前・URL・一節 q）
   words … shops.html の「言葉のメモ」（辞書のキー tw_<id>_n 名前・_p ひとこと・_s 買い物では・_c 気をつけること）
   hosts … 出典に使ってよい新聞・専門メディア（press）と、団体・会社の公式発表（org）。公的機関はドメインで決まる（kind()）
@@ -56,6 +57,12 @@ def kind(url, book):
 
 def pid(page):
     return page.replace("-", "_")
+
+
+def place(page, book):
+    """(ファイル, 印の名前)。host のある節は、そのページの中の LIVE:trend-<mark>"""
+    pg = book["pages"][page]
+    return (pg["host"] + ".html", "trend-" + pg["mark"]) if pg.get("host") else (page + ".html", "trend")
 
 
 def text_problems(i, vals, limits, only_press):
@@ -176,6 +183,8 @@ def render(page, book, ja):
     lead = [f'      <p class="td-lead" data-i18n="trend_lead">{E(ja["trend_lead"])}</p>']
     if page in ("review", "analysis", "naze"):      # 当サイトの考えを書くページでは、ここが事実だと先に断る
         lead.insert(0, f'      <p class="td-lead" data-i18n="trend_lead_rev">{E(ja["trend_lead_rev"])}</p>')
+    if pg["wrap"] == "h3":                          # ページの中の節の、最後の項目
+        return "\n".join([f'      <h3 class="nw-it-h" id="trend-{pg["mark"]}" data-i18n="nw_it_news">{E(ja["nw_it_news"])}</h3>'] + lead + o)
     if pg["wrap"] == "h2":
         return "\n".join([f'      <h2 class="section-title{ill}" id="trend" style="margin-top:2.5rem; margin-bottom:1.2rem;" data-i18n-html="{k}">{ja[k]}</h2>'] + lead + o)
     return "\n".join([f'  <section class="section{" section-alt" if pg["wrap"] == "section-alt" else ""}" id="trend">', '    <div class="container">',
@@ -192,11 +201,12 @@ def render_index(book, ja):
          f'      <h3 class="section-title sub ill-h ill-h--network" data-i18n-html="idx_trend_h">{ja["idx_trend_h"]}</h3>',
          f'      <p class="school-lead" data-i18n="idx_trend_lead">{E(ja["idx_trend_lead"])}</p>', '      <ul class="td-idx">']
     for x in order(x for x in book["items"] if x["page"] in shown):
-        if x["page"] in seen or len(seen) == 6:
+        to = place(x["page"], book)[0]
+        if to in seen or len(seen) == 6:
             continue
-        seen.add(x["page"])
-        k = labels[x["page"]]
-        o.append(f'        <li><time class="gf-d" datetime="{x["date"]}">{month(x["date"])}</time> <a href="{x["page"]}.html#td-{x["id"].replace("_", "-")}" data-i18n="td_{x["id"]}_t">{E(ja[f"td_{x["id"]}_t"])}</a> '
+        seen.add(to)
+        k = labels[to[:-5]]
+        o.append(f'        <li><time class="gf-d" datetime="{x["date"]}">{month(x["date"])}</time> <a href="{to}#td-{x["id"].replace("_", "-")}" data-i18n="td_{x["id"]}_t">{E(ja[f"td_{x["id"]}_t"])}</a> '
                  f'<span class="td-pg" data-i18n="{k}">{E(re.sub(r"<[^>]+>.*", "", ja[k]))}</span></li>')
     return "\n".join(o + ['      </ul>', '    </div>', '  </section>'])
 
@@ -231,7 +241,7 @@ def main():
     if bad:
         print("\n".join("NG: " + b for b in bad))
         return 1
-    jobs = [(p + ".html", "trend", render(p, book, ja)) for p in book["pages"] if "LIVE:trend:BEGIN" in (open(f"{p}.html", encoding="utf-8").read() if os.path.exists(f"{p}.html") else "")]
+    jobs = [(*place(p, book), render(p, book, ja)) for p in book["pages"] if os.path.exists(place(p, book)[0]) and f"LIVE:{place(p, book)[1]}:BEGIN" in read(place(p, book)[0])]
     jobs.append(("index.html", "trend", render_index(book, ja)))
     if book.get("words"):
         jobs.append(("shops.html", "words", render_words(book, ja)))

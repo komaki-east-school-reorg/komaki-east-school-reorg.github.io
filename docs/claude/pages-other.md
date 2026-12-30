@@ -250,3 +250,10 @@ Added 2026-08-22. It answers "is this only happening here?" with MEXT statistics
 - `#kids-voice`（`kvo_*`）：公式の窓口だけを案内する。当サイトは子どもの名前や声を集めない。
 - `#listen`（`lsn_*`）：実例は実施した自治体と開発元の公式資料だけ。道具や会社はすすめない。
 - Q&A は38問。問いを足したら `faq_qa_intro` と `meta_desc_faq` の数を14言語で直す（言語によっては数が単語で書いてある）。
+
+## 小中一貫・中高一貫の2節（nationwide.html `#nw-ikkan`・`#nw-chuko`、2026-12-30 ユーザー指示「同じ粒度で・最新の情報で更新」）
+
+- **2つの節は同じひな形**（形→学校数→入り方→よい点と難しい点→愛知と近くのまち→東部との関わり→最近の動き→出典）。`build_ikkan.py` が `LIVE:ikkan`・`LIVE:chuko` の間を書く。**片方に項目を足すときは、もう片方にも足す**（キーは `nw_ik_*`／`nw_ck_*`、共通は `nw_it_*`・`gf_it_*`）。
+- 学校数・人数・愛知県の数は `fetch_ikkan.py` が e-Stat の学校基本調査から28日に1回だけ取り直して `data/ikkan.json` に書く（`live-update.yml`）。合わない数は書かずに Issue 📈 で知らせる。愛知県の学校名（`nw_ik_near1`・`nw_ck_near1`〜`3`）は手で書いてあるので、愛知県の数が変わったら文も直す。
+- 「最近の動き」は `data/trends.json` の `nw-ikkan`・`nw-chuko`（`host` があるページ＝そのページの中の節。印は `LIVE:trend-ikkan`・`LIVE:trend-chuko`）。
+- 調査の割合は「答えたのは市区町村・学校自身」の断り（`nw_it_sv`）を外さない。年ごとの図の「?」は、もとの数が見つからない年。

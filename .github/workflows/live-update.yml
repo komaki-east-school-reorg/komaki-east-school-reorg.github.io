@@ -34,6 +34,9 @@ jobs:
           python3 .github/scripts/build_live.py > /tmp/live.log 2>&1 || sed 's/^/- /' /tmp/live.log > /tmp/notes_live.md
           cat /tmp/live.log
           python3 .github/scripts/build_charts.py --notes=/tmp/notes_charts.md
+          # 小中一貫・中高一貫の学校数（nationwide.html）。国の統計は28日に1回だけ見に行く
+          python3 .github/scripts/fetch_ikkan.py --notes=/tmp/notes_ikkan.md || true
+          python3 .github/scripts/build_ikkan.py
 
       - name: Rebuild generated files
         run: |
@@ -56,7 +59,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          cat /tmp/notes_live.md /tmp/notes_charts.md > /tmp/notes.md 2>/dev/null || true
+          cat /tmp/notes_live.md /tmp/notes_charts.md /tmp/notes_ikkan.md > /tmp/notes.md 2>/dev/null || true
           if [ ! -s /tmp/notes.md ]; then exit 0; fi
           if [ -n "$(gh issue list --state open --search '📈 グラフと公式資料の確認 in:title' --json number --jq '.[].number')" ]; then
             echo "同じ題の Issue が開いているので、新しく作らない"; cat /tmp/notes.md; exit 0
