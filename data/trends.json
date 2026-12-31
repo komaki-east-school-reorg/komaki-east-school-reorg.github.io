@@ -47,7 +47,7 @@
     "kaiko",
     "shisetsu"
    ],
-   "looked": "2026-12-30",
+   "looked": "2026-12-31",
    "wrap": "section",
    "ill": "integrated"
   },
@@ -59,7 +59,7 @@
     "ninaite",
     "jido"
    ],
-   "looked": "2026-12-30",
+   "looked": "2026-12-31",
    "wrap": "h2",
    "ill": "bus"
   },
@@ -161,7 +161,7 @@
     "jugyo",
     "sensei"
    ],
-   "looked": "2026-12-30",
+   "looked": "2026-12-31",
    "wrap": "section",
    "ill": "classroom"
   },
@@ -580,6 +580,117 @@
      "name": "山口県",
      "url": "https://www.pref.yamaguchi.lg.jp/soshiki/262/297295.html",
      "q": "進学指導に重点を置いた中高一貫教育を行うため"
+    }
+   ]
+  },
+  {
+   "id": "about_2608a",
+   "page": "about",
+   "tag": "shisetsu",
+   "date": "2026-08",
+   "added": "2026-12-31",
+   "src": [
+    {
+     "name": "文部科学省",
+     "url": "https://www.mext.go.jp/a_menu/shotou/tekisei/1413885_00007.htm",
+     "q": "交通担当部局と連携した通学手段の確保を含む",
+     "doc": "https://www.mext.go.jp/content/20260803-mtx_syoto02-000051341-1.pdf"
+    }
+   ]
+  },
+  {
+   "id": "analysis_261224a",
+   "page": "analysis",
+   "tag": "jugyo",
+   "date": "2026-12-24",
+   "added": "2026-12-31",
+   "src": [
+    {
+     "name": "文部科学省",
+     "url": "https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo0/toushin/1420275_00019.htm",
+     "q": "次期学習指導要領等の在り方及びその実現を支える方策等について（答申）",
+     "doc": "https://www.mext.go.jp/content/20261224-mxt_kyoiku01-000054339_06.pdf"
+    },
+    {
+     "name": "リシード",
+     "url": "https://reseed.resemom.jp/article/2026/12/25/14876.html",
+     "q": "2030年度に小学校、2031年度に中学校で全面実施"
+    }
+   ]
+  },
+  {
+   "id": "analysis_261224b",
+   "page": "analysis",
+   "tag": "sensei",
+   "date": "2026-12-24",
+   "added": "2026-12-31",
+   "src": [
+    {
+     "name": "文部科学省",
+     "url": "https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo3/079/sonota/1412985_00010.htm",
+     "q": "多様な専門性を有する質の高い教職員集団の形成を加速するための方策について",
+     "doc": "https://www.mext.go.jp/content/20261224-kyoikushokuin-000054315_2.pdf"
+    },
+    {
+     "name": "リシード",
+     "url": "https://reseed.resemom.jp/article/2026/12/25/14877.html",
+     "q": "「基礎的な免許状」「標準的な免許状」「より上級の免許状」の3段階に再編する。"
+    }
+   ]
+  },
+  {
+   "id": "bus_2610a",
+   "page": "bus",
+   "tag": "anzen",
+   "date": "2026-10",
+   "added": "2026-12-31",
+   "src": [
+    {
+     "name": "東京都教育委員会",
+     "url": "https://www.kyoiku.metro.tokyo.lg.jp/ja/recruitment/teacher/recruit_schoolbus_staff_r8_12_01",
+     "q": "スクールバスの降車（登校便）及び乗車（下校便）の確認業務"
+    }
+   ]
+  },
+  {
+   "id": "bus_2509a",
+   "page": "bus",
+   "tag": "anzen",
+   "date": "2025-09",
+   "added": "2026-12-31",
+   "src": [
+    {
+     "name": "文部科学省",
+     "url": "https://www.mext.go.jp/a_menu/kenko/anzen/1416686_00035.htm",
+     "q": "車外警報が鳴動しない不具合が確認されました。"
+    }
+   ]
+  },
+  {
+   "id": "bus_2611a",
+   "page": "bus",
+   "tag": "bus",
+   "date": "2026-11",
+   "added": "2026-12-31",
+   "src": [
+    {
+     "name": "ジチタイワークス",
+     "url": "https://jichitai.works/articles/3793",
+     "q": "そこで専用乗車券を新たに作り、普段運行している路線バスを利用する方法に切り替えました。"
+    }
+   ]
+  },
+  {
+   "id": "bus_2610b",
+   "page": "bus",
+   "tag": "bus",
+   "date": "2026-10",
+   "added": "2026-12-31",
+   "src": [
+    {
+     "name": "ジチタイワークス",
+     "url": "https://jichitai.works/articles/3814",
+     "q": "スマホにマイナンバーカードをかざせば、申請に必要な本人情報を読み取り、割引適用額で購入できる仕組みだ。"
     }
    ]
   }
