@@ -93,7 +93,7 @@
     "kotsu",
     "gakko"
    ],
-   "looked": "2026-12-30",
+   "looked": "2027-01-01",
    "wrap": "section-alt",
    "ill": "handshake"
   },
@@ -104,7 +104,7 @@
     "jirei",
     "hiyo"
    ],
-   "looked": "2026-12-30",
+   "looked": "2027-01-01",
    "wrap": "section",
    "ill": "sports"
   },
@@ -119,7 +119,7 @@
    ],
    "open": 8,
    "keep": 18,
-   "looked": "2026-12-30"
+   "looked": "2027-01-01"
   },
   "faq": {
    "theme": "子どもの声と学びの場。子どもの意見を聴く仕組み（こども基本法）、転校や環境の変化への支え、相談窓口、不登校の学びの場・校内の居場所",
@@ -691,6 +691,53 @@
      "name": "ジチタイワークス",
      "url": "https://jichitai.works/articles/3814",
      "q": "スマホにマイナンバーカードをかざせば、申請に必要な本人情報を読み取り、割引適用額で購入できる仕組みだ。"
+    }
+   ]
+  },
+  {
+   "id": "clubs_251222a",
+   "page": "clubs",
+   "tag": "kuni",
+   "date": "2025-12-22",
+   "added": "2027-01-01",
+   "src": [
+    {
+     "name": "スポーツ庁",
+     "url": "https://www.mext.go.jp/sports/b_menu/houdou/jsa_00220.html",
+     "q": "令和8年度から新たに「改革実行期間」がスタートすることを踏まえ"
+    },
+    {
+     "name": "スポーツ庁",
+     "url": "https://www.mext.go.jp/sports/b_menu/sports/mcatetop01/list/jsa_00017.html",
+     "q": "休日について、改革実行期間内に、原則、全ての学校部活動において地域展開の実現を目指すことを示しています。"
+    }
+   ]
+  },
+  {
+   "id": "clubs_2610a",
+   "page": "clubs",
+   "tag": "hiyo",
+   "date": "2026-10",
+   "added": "2027-01-01",
+   "src": [
+    {
+     "name": "北九州市",
+     "url": "https://www.city.kitakyushu.lg.jp/kyouiku/02800311.html",
+     "q": "生徒1人につき、支援対象となる月会費の実支出額と年額10,500 円のいずれか低い額"
+    }
+   ]
+  },
+  {
+   "id": "community_261210a",
+   "page": "community",
+   "tag": "newtown",
+   "date": "2026-12-10",
+   "added": "2027-01-01",
+   "src": [
+    {
+     "name": "東京都",
+     "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026121008",
+     "q": "高度経済成長期の住宅需要に応えるため、日本各地でニュータウンが整備されてきましたが"
     }
    ]
   }
