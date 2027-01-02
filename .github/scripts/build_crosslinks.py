@@ -42,7 +42,7 @@ TITLE_WEIGHT = 3
 
 # リンク元にしない節（連絡先・自動で描く一覧・サイトの運営の話）
 SKIP_SOURCE = {"contact", "rev-contact", "changelog", "site-updates", "latest", "news",
-               "site-card", "trend", "trend-ikkan", "trend-chuko", "trend-tech", "trend-listen", "trend-plan", "trend-method", "trend-audit", "trend-skill", "toc-section_news", "privacy", "translation", "feedback"}
+               "site-card", "trend", "trend-ikkan", "trend-chuko", "trend-tech", "trend-listen", "trend-plan", "trend-method", "trend-audit", "trend-skill", "trend-make", "toc-section_news", "privacy", "translation", "feedback"}
 # リンク先にしない項目（ページの先頭・連絡先・部品の id・自動で描く一覧の器）
 SKIP_TARGET_RE = re.compile(r"^(|contact|rev-contact|.*-container|site-updates.*|site-card|latest|news|"
                             r"changelog|privacy|translation|feedback|cal-grid|cal-sub.*|grade-ics|"

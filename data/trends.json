@@ -74,14 +74,14 @@
    "ill": "reuse"
   },
   "map": {
-   "theme": "通学路の安全と地図の技術。通学路の安全対策、子どもがつくる安全マップ、地図やデータの公開（GIS・3D都市モデル・人工衛星）、ハザードマップと避難",
+   "theme": "通学路の安全と、災害のときの避難。通学路の安全対策、車の速さや事故のデータを使った点検、ハザードマップと避難の行動。⚠️ 地図の作り方・新しい地図の技術・子どもや住民の地図づくり・地図の活用は map-make の話題なので、ここでは扱わない",
    "tags": [
     "anzen",
     "chizu",
     "bosai"
    ],
    "looked": "2027-01-02",
-   "wrap": "section",
+   "wrap": "section-alt",
    "ill": "safety"
   },
   "community": {
@@ -360,7 +360,7 @@
   "clubs-skill": {
    "host": "clubs",
    "mark": "skill",
-   "theme": "中学生のスポーツと文化の活動・練習と、その種目についての新しい取り組み・技術・手法。動画やAIでの動きの確認、遠隔での指導、短い時間で上達する練習、けが・熱中症の予防、種目のルールや大会の時期・形の見直し、いろいろな種目を体験する活動、新しい種目、吹奏楽・合唱・美術・演劇・ダンス・科学・将棋などの文化の活動での新しい練習や発表の方法、海外の例。スポーツと文化の両方から選び、片方にかたよらせない。特定の会社や道具をすすめない。⚠️ 国の方針・費用・クラブの運営は clubs の話題、プロの試合の結果と球場の話は扱わない",
+   "theme": "中学生のあらゆる部活動・クラブ活動（野球・サッカー・バスケットボール・バレーボール・ハンドボール・卓球・バドミントン・テニス・陸上・水泳・体操・武道・ダンス・新しいスポーツ・eスポーツ、吹奏楽・合唱・美術・演劇・科学・ロボット・プログラミング・将棋・囲碁・料理・手芸など、種目は問わない）の活動と練習についての新しい取り組み・技術・手法。動画やAIでの動きの確認、遠隔での指導、短い時間で上達する練習、けが・熱中症の予防、種目のルールや大会の時期・形の見直し、いろいろな種目を体験する活動、海外の例。まだ取り上げていない種目を優先し、同じ種目を続けない。特定の会社や道具をすすめない。⚠️ 国の方針・費用・クラブの運営は clubs の話題、プロの試合の結果と球場の話は扱わない",
    "tags": [
     "renshu",
     "kega",
@@ -371,6 +371,20 @@
    "looked": "2027-01-02",
    "wrap": "section-alt",
    "ill": "classroom"
+  },
+  "map-make": {
+   "host": "map",
+   "mark": "make",
+   "theme": "地図づくりと、地図を活用した新しい取り組み・技術・手法。子どもや住民が集めた情報でつくる地図（ヒヤリハットの地図など）、地図を使った授業やコンテスト、いくつもの情報を重ねて見られる地図、3D都市モデル・人工衛星・AI・GIS・オープンデータの活用、だれもが使いやすい地図、海外の例。⚠️ 通学路の安全対策そのものと避難の話は map の話題なので、ここでは扱わない",
+   "tags": [
+    "tsukuru",
+    "tsukau",
+    "chizu",
+    "sekai"
+   ],
+   "looked": "2027-01-02",
+   "wrap": "section",
+   "ill": "safety"
   }
  },
  "items": [
@@ -1409,6 +1423,146 @@
      "name": "こどもとIT",
      "url": "https://edu.watch.impress.co.jp/docs/news/2068651.html",
      "q": "オンラインクラブ活動によって地域クラブの新しい形を検証する"
+    }
+   ]
+  },
+  {
+   "id": "clubs_skill_261127a",
+   "page": "clubs-skill",
+   "tag": "shumoku",
+   "date": "2026-11-27",
+   "added": "2027-01-02",
+   "src": [
+    {
+     "name": "リセマム",
+     "url": "https://resemom.jp/article/2026/11/27/88470.html",
+     "q": "中学校の部活動チームと地域のクラブチームが同じ大会"
+    }
+   ]
+  },
+  {
+   "id": "clubs_skill_261110a",
+   "page": "clubs-skill",
+   "tag": "renshu",
+   "date": "2026-11-10",
+   "added": "2027-01-02",
+   "src": [
+    {
+     "name": "リシード",
+     "url": "https://reseed.resemom.jp/article/2026/11/10/14521.html",
+     "q": "各種目の楽しさを知ってもらうことを目指す"
+    }
+   ]
+  },
+  {
+   "id": "clubs_skill_260630a",
+   "page": "clubs-skill",
+   "tag": "bunka",
+   "date": "2026-06-30",
+   "added": "2027-01-02",
+   "src": [
+    {
+     "name": "こどもとIT",
+     "url": "https://edu.watch.impress.co.jp/docs/news/2120955.html",
+     "q": "プログラミングやドローン操縦体験、ロボット製作"
+    }
+   ]
+  },
+  {
+   "id": "clubs_skill_261201a",
+   "page": "clubs-skill",
+   "tag": "shumoku",
+   "date": "2026-12-01",
+   "added": "2027-01-02",
+   "src": [
+    {
+     "name": "板橋区",
+     "url": "https://www.city.itabashi.tokyo.jp/kyoikuiinkai/1044316/1044317.html",
+     "q": "ロボットを作るために必要な数学の考え方や仕組みを学ぶクラブ"
+    }
+   ]
+  },
+  {
+   "id": "clubs_skill_260324a",
+   "page": "clubs-skill",
+   "tag": "bunka",
+   "date": "2026-03-24",
+   "added": "2027-01-02",
+   "src": [
+    {
+     "name": "東洋経済オンライン",
+     "url": "https://toyokeizai.net/articles/-/937504?page=3",
+     "q": "チューナーマイクで収音した個々の演奏を分析して可視化し"
+    }
+   ]
+  },
+  {
+   "id": "clubs_skill_260829a",
+   "page": "clubs-skill",
+   "tag": "shumoku",
+   "date": "2026-08-29",
+   "added": "2027-01-02",
+   "src": [
+    {
+     "name": "東洋経済オンライン",
+     "url": "https://toyokeizai.net/articles/-/956115?page=2",
+     "q": "一度ベンチに下がった選手がもう一度出場できる"
+    }
+   ]
+  },
+  {
+   "id": "map_make_260818a",
+   "page": "map-make",
+   "tag": "tsukuru",
+   "date": "2026-08-18",
+   "added": "2027-01-02",
+   "src": [
+    {
+     "name": "三鷹市",
+     "url": "https://www.city.mitaka.lg.jp/c_press/120/120732.html",
+     "q": "約3,000人の市民が参加、交通危険度が色で分かる"
+    }
+   ]
+  },
+  {
+   "id": "map_make_260824a",
+   "page": "map-make",
+   "tag": "tsukuru",
+   "date": "2026-08-24",
+   "added": "2027-01-02",
+   "src": [
+    {
+     "name": "福岡県",
+     "url": "https://www.pref.fukuoka.lg.jp/press-release/miyamahiyarihatto.html",
+     "q": "について意見を出し合い、班毎にとりまとめて発表します"
+    }
+   ]
+  },
+  {
+   "id": "map_make_260821a",
+   "page": "map-make",
+   "tag": "tsukau",
+   "date": "2026-08-21",
+   "added": "2027-01-02",
+   "src": [
+    {
+     "name": "ITmedia",
+     "url": "https://www.itmedia.co.jp/news/article/2608/21/2000000680/",
+     "q": "各局がそれぞれのWebサイトで提供しており"
+    }
+   ]
+  },
+  {
+   "id": "map_make_260715a",
+   "page": "map-make",
+   "tag": "chizu",
+   "date": "2026-07-15",
+   "added": "2027-01-02",
+   "src": [
+    {
+     "name": "こどもとIT",
+     "url": "https://edu.watch.impress.co.jp/docs/news/2125725.html",
+     "q": "いずれかのワールドデータの利用が必須となる"
     }
    ]
   }

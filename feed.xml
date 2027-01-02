@@ -35,6 +35,14 @@
     <summary>サイトの更新履歴｜地域クラブのページに、練習と活動の新しい方法の「最近の動き」を追加</summary>
   </entry>
   <entry>
+    <title>地図のページに、地図づくりと新しい使い方の「最近の動き」を追加</title>
+    <link rel="alternate" type="text/html" href="https://komaki-east-school-reorg.github.io/map.html#trend-make"/>
+    <id>tag:komaki-east-school-reorg.github.io,2026:f24c33c18dec7a3e</id>
+    <updated>2027-01-02T00:00:00+09:00</updated>
+    <category term="サイトの更新履歴"/>
+    <summary>サイトの更新履歴｜地図のページに、地図づくりと新しい使い方の「最近の動き」を追加</summary>
+  </entry>
+  <entry>
     <title>となりの春日井市で、2つの小学校を先に統合する時期と通学バスの案を追記</title>
     <link rel="alternate" type="text/html" href="https://komaki-east-school-reorg.github.io/about.html#nearby"/>
     <id>tag:komaki-east-school-reorg.github.io,2026:caae30dfb8ee3e42</id>
@@ -321,13 +329,5 @@
     <updated>2026-12-29T00:00:00+09:00</updated>
     <category term="サイトの更新履歴"/>
     <summary>サイトの更新履歴｜グラフを公式資料に合わせて毎日自動更新、議案の賛否のグラフを追加</summary>
-  </entry>
-  <entry>
-    <title>クラブや団体の掲載をメールかGitHubで要望できる窓口を追加</title>
-    <link rel="alternate" type="text/html" href="https://komaki-east-school-reorg.github.io/clubs.html#request"/>
-    <id>tag:komaki-east-school-reorg.github.io,2026:b2428f71f4dd0a45</id>
-    <updated>2026-12-29T00:00:00+09:00</updated>
-    <category term="サイトの更新履歴"/>
-    <summary>サイトの更新履歴｜クラブや団体の掲載をメールかGitHubで要望できる窓口を追加</summary>
   </entry>
 </feed>
