@@ -10,6 +10,8 @@
 ⚠️ 新聞・専門メディアを根拠にしてよいのは、この「最近の動き」と「言葉のメモ」だけ（サイトのほかの文の根拠は公表資料だけ）。
    見出しや記事の文は写さない。記事の本文はリポジトリに残さない（短い一節 q だけ）。
 
+⛔ トップページには出さない（2027-01-02 ユーザー指示で「各ページの新しい話題」の節を廃止。戻さない）。
+
 使い方: python3 .github/scripts/build_trends.py [--check]    終了コード 0=よい / 1=だめ・古い
 """
 import datetime
@@ -174,8 +176,8 @@ def render(page, book, ja):
         o += ['      <details class="td-old">', f'        <summary data-i18n="td_old">{E(ja["td_old"])}</summary>', '        <ul class="td-list">']
         o += [ln for x in items[n:] for ln in card(x, ja, book, "          ")] + ['        </ul>', '      </details>']
     d = pg["looked"]
-    if len(items) < START and pg.get("wrap"):
-        return None                                # 3件そろうまで節を出さない
+    if len(items) < START and (pg.get("wrap") or not items):
+        return None                                # 3件そろうまで節を出さない（見出しが手書きの council・shops は、0件のときだけ）
     o.append(f'      <p class="gf-foot" data-i18n="td_looked" data-fill="d=@{d}">{E(ja["td_looked"].replace("{d}", month(d)))}</p>')
     if not pg.get("wrap"):                          # council・shops はページの中の見出しの下
         return "\n".join(o)
@@ -189,26 +191,6 @@ def render(page, book, ja):
         return "\n".join([f'      <h2 class="section-title{ill}" id="trend" style="margin-top:2.5rem; margin-bottom:1.2rem;" data-i18n-html="{k}">{ja[k]}</h2>'] + lead + o)
     return "\n".join([f'  <section class="section{" section-alt" if pg["wrap"] == "section-alt" else ""}" id="trend">', '    <div class="container">',
                       f'      <h2 class="section-title{ill}" data-i18n-html="{k}">{ja[k]}</h2>'] + lead + o + ['    </div>', '  </section>'])
-
-
-def render_index(book, ja):
-    """トップ：全ページの「最近の動き」から新しい順に6件（1ページ1件まで）。4ページ以上で出ているときだけ"""
-    labels, seen = __import__("build_search_index").PAGE_LABEL, set()
-    shown = {p for p in book["pages"] if render(p, book, ja)}
-    if len(shown) < 4:
-        return None
-    o = ['  <section class="section" id="trend">', '    <div class="container">',
-         f'      <h3 class="section-title sub ill-h ill-h--network" data-i18n-html="idx_trend_h">{ja["idx_trend_h"]}</h3>',
-         f'      <p class="school-lead" data-i18n="idx_trend_lead">{E(ja["idx_trend_lead"])}</p>', '      <ul class="td-idx">']
-    for x in order(x for x in book["items"] if x["page"] in shown):
-        to = place(x["page"], book)[0]
-        if to in seen or len(seen) == 6:
-            continue
-        seen.add(to)
-        k = labels[to[:-5]]
-        o.append(f'        <li><time class="gf-d" datetime="{x["date"]}">{month(x["date"])}</time> <a href="{to}#td-{x["id"].replace("_", "-")}" data-i18n="td_{x["id"]}_t">{E(ja[f"td_{x["id"]}_t"])}</a> '
-                 f'<span class="td-pg" data-i18n="{k}">{E(re.sub(r"<[^>]+>.*", "", ja[k]))}</span></li>')
-    return "\n".join(o + ['      </ul>', '    </div>', '  </section>'])
 
 
 def render_words(book, ja):
@@ -242,9 +224,7 @@ def main():
         print("\n".join("NG: " + b for b in bad))
         return 1
     jobs = [(*place(p, book), render(p, book, ja)) for p in book["pages"] if os.path.exists(place(p, book)[0]) and f"LIVE:{place(p, book)[1]}:BEGIN" in read(place(p, book)[0])]
-    jobs.append(("index.html", "trend", render_index(book, ja)))
-    if book.get("words"):
-        jobs.append(("shops.html", "words", render_words(book, ja)))
+    jobs.append(("shops.html", "words", render_words(book, ja)))
     code = 0
     for path, mark, body in jobs:
         page = read(path)

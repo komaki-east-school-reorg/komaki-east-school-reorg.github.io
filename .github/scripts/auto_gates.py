@@ -95,7 +95,7 @@ FOLLOWUP_ALLOWED = re.compile(r"^(data/followups\.json|data/live/_followup_seen\
 # 「最近の動き」「言葉のメモ」の追加（trend-update.yml が --trend で呼ぶ。2026-12-30 ユーザー指示）。変わってよいのは台帳・記録・辞書と、
 # build_trends.py が書くページの印の間、その生成物だけ。出典との照合は trend_job.py take が原典を取り直して済ませている。
 TREND_MODE = "--trend" in sys.argv
-TREND_PAGES = ("about", "analysis", "bus", "clubs", "community", "council", "faq", "history", "index", "map", "nationwide", "naze",
+TREND_PAGES = ("about", "analysis", "bus", "clubs", "community", "council", "faq", "history", "map", "nationwide", "naze",
                "pubcom", "pubcom-trends", "quiz", "review", "schedule", "shinooka", "shops", "site")
 TREND_ALLOWED = re.compile(r"^(data/trends\.json|data/trends_archive\.json|data/i18n/[A-Za-z-]+\.json|data/i18n_pending\.json"
                            r"|(?:" + "|".join(TREND_PAGES) + r")\.html"

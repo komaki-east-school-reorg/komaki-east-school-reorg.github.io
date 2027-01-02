@@ -226,6 +226,14 @@ The bottom of **`community.html`** lists the city's community-council event anno
 - `followup-update.yml`：毎日の `live-update.yml` のあと、`followup_job.py changed` が前に見たときから変わった資料を見つけた日だけ AI が動く。起案（書けるのは `auto_followup/out.json` だけ）→ `take`（検査して台帳と辞書へ。訳は pending）→ `auto_gates.py --followup`（変わってよいファイルを絞る）→ 監査 → 自動マージ。**AI は話題を足せない**（人が足す）。`trial` を付けて手動で動かすと、公開せずに試せる。
 - 「当サイトの提案のおかげ」「質問のおかげ」とは書かない。通告に載っただけのことを `done` にしない。
 
+## 「最近の動き」と「言葉のメモ」（`trend-update.yml`、2026-12-30 ユーザー指示）
+
+`data/trends.json`（台帳）→ `build_trends.py` が各ページの `<!-- LIVE:trend -->` の間と、`shops.html` の `<!-- LIVE:words -->` の間に書く（手で直さない）。毎日1回、最後にさがした日が古い3ページずつ：起案AI（書けるのは `auto_trend/out.json` だけ）→ `trend_job.py take`（出典を自分で取り直し、一節・数字・年月・写しを確かめる）→ 監査AI → `auto_gates.py --trend` → 自動マージ。話題が3件そろうまで、そのページの節は出ない。
+
+- **⛔ トップページには出さない。** 全ページの新しい話題を集めた節「各ページの新しい話題」は、2027-01-02 にユーザー指示で廃止した。戻さない・似たものを足さない。各ページの「最近の動き」はそのまま。
+- 新聞・専門メディア（`hosts.press`）を根拠にしてよいのは、この2つの欄の中だけ。見出しや記事の文は写さず、本文はリポジトリに残さない（短い一節 `q` だけ）。
+- 人が足すときも同じ検査に通す：`auto_trend/out.json` を書き、`trend_job.py take --old` → `build_trends.py`。
+
 ## 鮮度の台帳・総点検・候補さがし・ふりかえり（2026-12-29）
 
 - `data/freshness.json`：全ページの `h2.section-title` を1件ずつ、何をもとに・だれが（`auto`／`hand`／`record`）・何日ごとに確かめるかを登録する。**節を足したら1件足す**（無いと `site_lint.py` が知らせる）。直して確かめたら `checked` を今日にする。
