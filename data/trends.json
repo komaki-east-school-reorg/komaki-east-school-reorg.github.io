@@ -81,7 +81,7 @@
     "chizu",
     "bosai"
    ],
-   "looked": "2026-12-30",
+   "looked": "2027-01-02",
    "wrap": "section",
    "ill": "safety"
   },
@@ -128,7 +128,7 @@
     "ibasho",
     "futoko"
    ],
-   "looked": "2026-12-30",
+   "looked": "2027-01-02",
    "wrap": "section",
    "ill": "kids"
   },
@@ -194,7 +194,7 @@
     "digital",
     "manabi"
    ],
-   "looked": "2026-12-30",
+   "looked": "2027-01-02",
    "wrap": "section",
    "ill": ""
   },
@@ -738,6 +738,48 @@
      "name": "東京都",
      "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026121008",
      "q": "高度経済成長期の住宅需要に応えるため、日本各地でニュータウンが整備されてきましたが"
+    }
+   ]
+  },
+  {
+   "id": "history_2603a",
+   "page": "history",
+   "tag": "manabi",
+   "date": "2026-03",
+   "added": "2027-01-02",
+   "src": [
+    {
+     "name": "静岡県",
+     "url": "https://www.pref.shizuoka.jp/kodomokyoiku/school/e-journal/1048469/1082272.html",
+     "q": "令和8年3月に県文化財ポータルサイトにて公開しました。"
+    }
+   ]
+  },
+  {
+   "id": "history_2606a",
+   "page": "history",
+   "tag": "digital",
+   "date": "2026-06",
+   "added": "2027-01-02",
+   "src": [
+    {
+     "name": "国立国会図書館",
+     "url": "https://current.ndl.go.jp/e2891",
+     "q": "メモリに概ね1GB程度の空きがあれば動作し、外部との通信を行わずに処理が完結する。"
+    }
+   ]
+  },
+  {
+   "id": "map_2609a",
+   "page": "map",
+   "tag": "anzen",
+   "date": "2026-09",
+   "added": "2027-01-02",
+   "src": [
+    {
+     "name": "横浜市",
+     "url": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/kotsu/anzen/gakkou/tsugakurotaisaku.html",
+     "q": "道路上で車両の速度抑制を促す対策を行っています"
     }
    ]
   }
