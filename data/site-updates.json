@@ -3,6 +3,13 @@
   "updates": [
     {
       "date": "2027-01-03",
+      "type": "content",
+      "link": "bus.html#words",
+      "ja": "「言葉のメモ」を、バスや議会など9つのページに追加",
+      "en": "Words to Know added to nine more pages, including buses and the council"
+    },
+    {
+      "date": "2027-01-03",
       "type": "feature",
       "ja": "パブコメジェネレータの冒頭から、案件ごとに選べるカードを追加",
       "en": "Cards for choosing a plan added to the top of the Public Comment Generator",

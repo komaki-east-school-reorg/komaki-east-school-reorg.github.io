@@ -228,11 +228,12 @@ The bottom of **`community.html`** lists the city's community-council event anno
 
 ## 「最近の動き」と「言葉のメモ」（`trend-update.yml`、2026-12-30 ユーザー指示）
 
-`data/trends.json`（台帳）→ `build_trends.py` が各ページの `<!-- LIVE:trend -->` の間と、`shops.html` の `<!-- LIVE:words -->` の間に書く（手で直さない）。毎日1回、最後にさがした日が古い3ページずつ：起案AI（書けるのは `auto_trend/out.json` だけ）→ `trend_job.py take`（出典を自分で取り直し、一節・数字・年月・写しを確かめる）→ 監査AI → `auto_gates.py --trend` → 自動マージ。話題が3件そろうまで、そのページの節は出ない。**同じページの2つめの枠**（`bus-tech`・`faq-listen`・`schedule-plan`・`community-method`・`review-audit`・`clubs-skill`・`map-make`、2027-01-02）も1ページと同じに数えるので、台帳は28件、一周は約10日。`host`（載せるページ）と `mark`（印の名前）を持ち、ふつうの枠とテーマが重ならないよう、両方の `theme` に「⚠️ ここでは扱わない」を書く。枠を足したら `build_crosslinks.py` の `SKIP_SOURCE` にも足す。
+`data/trends.json`（台帳）→ `build_trends.py` が各ページの `<!-- LIVE:trend -->` の間と、`<!-- LIVE:words -->` の間に書く（手で直さない）。毎日1回、最後にさがした日が古い3ページずつ：起案AI（書けるのは `auto_trend/out.json` だけ）→ `trend_job.py take`（出典を自分で取り直し、一節・数字・年月・写しを確かめる）→ 監査AI → `auto_gates.py --trend` → 自動マージ。話題が3件そろうまで、そのページの節は出ない。**同じページの2つめの枠**（`bus-tech`・`faq-listen`・`schedule-plan`・`community-method`・`review-audit`・`clubs-skill`・`map-make`、2027-01-02）も1ページと同じに数えるので、台帳は28件、一周は約10日。`host`（載せるページ）と `mark`（印の名前）を持ち、ふつうの枠とテーマが重ならないよう、両方の `theme` に「⚠️ ここでは扱わない」を書く。枠を足したら `build_crosslinks.py` の `SKIP_SOURCE` にも足す。
 
 - **⛔ トップページには出さない。** 全ページの新しい話題を集めた節「各ページの新しい話題」は、2027-01-02 にユーザー指示で廃止した。戻さない・似たものを足さない。各ページの「最近の動き」はそのまま。
 - **各ページでの置き場所は、問い合わせ先の節の下・「関連するページ」の上**（2027-01-02 ユーザー指示。理由と例外は `pages-other.md`）。小中一貫・中高一貫（`nw-*`）も同じ（`nationwide.html` に節が2つ出る）。
 - 新聞・専門メディア（`hosts.press`）を根拠にしてよいのは、この2つの欄の中だけ。見出しや記事の文は写さず、本文はリポジトリに残さない（短い一節 `q` だけ）。
+- **「言葉のメモ」は10ページ**（お店は 2026-12-30、bus・faq・schedule・community・review・clubs・map・council・nationwide は 2027-01-03 ユーザー指示）。お店は分け方が6つ（`SHOP_CATS`）、ほかは1ページ1組で `cat` がページの名前（`WORD_PAGES`、見出しは辞書 `tw_cat_<ページ>`）。お店以外は `#words` の節まるごとを `build_trends.py` が書き、2つめの札は「買い物では」でなく「身近では」（`tw_ln`）。そのページが当番の日に1語まで自動で足す。about の「ことばメモ」（計画の用語）にある言葉は重ねない。ページを増やすときは、`WORD_PAGES` に足す → 辞書に `tw_cat_<ページ>` → 関連するページの上に印の組 → 目次の下のカード。出どころは公的機関の説明を先にさがす。
 - 人が足すときも同じ検査に通す：`auto_trend/out.json` を書き、`trend_job.py take --old` → `build_trends.py`。
 
 ## お店の一覧の自動点検（`shops-update.yml`、2026-12-30 ユーザー指示・2027-01-02 開始）

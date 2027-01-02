@@ -3631,6 +3631,7 @@ main p, main li, main dd, main blockquote { overflow-wrap: anywhere; }
 .pcc-meta { margin: 0; font-size: .82rem; color: var(--text-muted); }
 .pcc-meta .pcs-state { margin-inline-start: 0; }
 .pcc-main { flex: 1; display: flex; flex-direction: column; justify-content: space-between; gap: .3rem; color: var(--primary-dark); font-weight: 800; line-height: 1.5; text-decoration: none; }
+.pcc-name { word-break: normal; overflow-wrap: anywhere; }
 .pcc-go { font-size: .88rem; text-decoration: underline; }
 .pcc-main:hover .pcc-name, .pcc-main:focus-visible .pcc-name { text-decoration: underline; }
 .pcc-gen { align-self: start; padding: .5rem .9rem; border-radius: 999px; background: var(--primary); color: var(--white); font-weight: 700; font-size: .9rem; text-decoration: none; }
@@ -5051,7 +5052,7 @@ html[dir="rtl"] .nz-ladder li:not(:last-child)::after { content: "←"; right: a
 .tw-list { list-style: none; margin: 0; padding: 0 1rem 1rem; display: grid; gap: 0 1.6rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); }
 .tw-list > li { border-top: 1px solid var(--border); padding: .9rem 0 1rem; display: flex; flex-direction: column; gap: .4rem; scroll-margin-top: calc(var(--header-h, 5rem) + 1rem); }
 .tw-list > li:target { background: var(--accent-light); box-shadow: 0 0 0 .5rem var(--accent-light); }
-.tw-list h4 { margin: 0; font-size: 1.02rem; color: var(--primary); overflow-wrap: anywhere; }
+.tw-list h3, .tw-list h4 { margin: 0; font-size: 1.02rem; color: var(--primary); overflow-wrap: anywhere; }
 .tw-list p { margin: 0; font-size: .9rem; line-height: 1.75; }
 .tw-s b, .tw-c b { display: inline-block; font-size: .76rem; border: 1px solid currentColor; border-radius: 4px; padding: 0 .4rem; margin-inline-end: .3rem; }
 .tw-s b { color: var(--primary); } .tw-c b { color: #8a4b00; }

@@ -579,7 +579,7 @@ try:
     for _x in _t.get("items", []):
         LISTED_URLS.setdefault((_t["pages"][_x["page"]].get("host") or _x["page"]) + ".html", set()).update(_s["url"] for _s in _x["src"])
     for _x in _t.get("words", []):
-        LISTED_URLS.setdefault("shops.html", set()).update(_s["url"] for _s in _x["src"])
+        LISTED_URLS.setdefault(("shops" if _x["cat"] in ("all", "come", "buy", "pay", "back", "send") else _x["cat"]) + ".html", set()).update(_s["url"] for _s in _x["src"])
 except (OSError, ValueError, KeyError):
     pass
 # お店の一覧（data/shops.json の web＝店か会社の公式ページ。2026-12-30 ユーザー決定）と、商品券の案内・移動スーパーの紹介（愛知県）。shops.html だけ

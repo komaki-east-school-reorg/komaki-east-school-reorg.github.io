@@ -25,7 +25,16 @@ from urllib.parse import urlsplit
 BOOK, ARCHIVE = "data/trends.json", "data/trends_archive.json"
 OPEN, KEEP = 6, 12                       # 開いて見せる数・ページに置く数（pages の open・keep で変えられる）
 START = 3                                          # この件数がそろうまで、そのページの節を出さない
-WORD_CATS = ["all", "come", "buy", "pay", "back", "send"]
+SHOP_CATS = ["all", "come", "buy", "pay", "back", "send"]      # shops.html の「言葉のメモ」の分け方
+WORD_PAGES = ["bus", "faq", "schedule", "community", "review", "clubs", "map", "council", "nationwide"]   # 1ページ1組（2027-01-03 ユーザー指示。cat がページの名前）
+WORD_CATS = SHOP_CATS + WORD_PAGES
+
+
+def word_page(cat):
+    return "shops" if cat in SHOP_CATS else cat
+
+
+
 MAX = {"t": 42, "p": 190, "n": 24, "wp": 90, "ws": 90, "wc": 90}
 OFFICIAL = re.compile(r"(^|\.)(go\.jp|lg\.jp|ed\.jp|ac\.jp)$|(^|\.)(city|pref|town|vill|metro)\.[a-z0-9.-]+\.jp$"
                       r"|(^|\.)(gov|gov\.[a-z]{2}|gouv\.fr|govt\.nz|europa\.eu|parliament\.uk|go\.kr|gov\.scot|un\.org|unesco\.org)$")
@@ -189,23 +198,30 @@ def render(page, book, ja):
                       f'      <h2 class="section-title{ill}" data-i18n-html="{k}">{ja[k]}</h2>'] + lead + o + ['    </div>', '  </section>'])
 
 
-def render_words(book, ja):
+def render_words(book, ja, page):
+    """shops は分け方ごとの開閉。ほかのページは、自分の見出しを持つ節を1つ（関連するページのすぐ上）。"""
     o = []
-    for c in WORD_CATS:
+    for c in SHOP_CATS if page == "shops" else [page]:
         ws = [w for w in book.get("words", []) if w["cat"] == c]
         if not ws:
             continue
-        o += [f'      <details class="tw-cat" id="words-{c}"' + (" open" if c == "come" else "") + '>',
+        o += [f'      <details class="tw-cat" id="words-{c}"' + (" open" if c == "come" or page != "shops" else "") + '>',
               f'        <summary><span data-i18n="tw_cat_{c}">{E(ja["tw_cat_" + c])}</span> <small data-i18n="tw_count" data-fill="n={len(ws)}">{E(ja["tw_count"].replace("{n}", str(len(ws))))}</small></summary>',
               '        <ul class="tw-list">']
         for w in ws:
             i = w["id"]
-            o += [f'          <li id="word-{i.replace("_", "-")}">', f'            <h4 data-i18n="tw_{i}_n">{E(ja[f"tw_{i}_n"])}</h4>',
+            o += [f'          <li id="word-{i.replace("_", "-")}">', f'            <h{4 if page == "shops" else 3} data-i18n="tw_{i}_n">{E(ja[f"tw_{i}_n"])}</h{4 if page == "shops" else 3}>',
                   f'            <p data-i18n="tw_{i}_p">{E(ja[f"tw_{i}_p"])}</p>']
             for k in "sc":
-                o.append(f'            <p class="tw-{k}"><b data-i18n="tw_l{k}">{E(ja["tw_l" + k])}</b> <span data-i18n="tw_{i}_{k}">{E(ja[f"tw_{i}_{k}"])}</span></p>')
+                lab = "tw_ln" if k == "s" and page != "shops" else "tw_l" + k
+                o.append(f'            <p class="tw-{k}"><b data-i18n="{lab}">{E(ja[lab])}</b> <span data-i18n="tw_{i}_{k}">{E(ja[f"tw_{i}_{k}"])}</span></p>')
             o += [f'            <p class="td-s">{sources(w["src"], book)}</p>', '          </li>']
         o += ['        </ul>', '      </details>']
+    if o and page != "shops":
+        before = re.findall(r'<section[^>]*class="section([^"]*)"', read(f"{page}.html").split("<!-- LIVE:words:BEGIN")[0])
+        alt = "" if before and "section-alt" in before[-1] else " section-alt"      # すぐ上の節と背景を互いちがいにする
+        o = [f'  <section class="section{alt}" id="words">', '    <div class="container">', f'      <h2 class="section-title ill-h ill-h--book" data-i18n-html="trend_words_h">{ja["trend_words_h"]}</h2>',
+             f'      <p class="td-lead" data-i18n="tw_lead">{E(ja["tw_lead"])}</p>'] + o + ['    </div>', '  </section>']
     return "\n".join(o)
 
 
@@ -220,9 +236,10 @@ def main():
         print("\n".join("NG: " + b for b in bad))
         return 1
     jobs = [(*place(p, book), render(p, book, ja)) for p in book["pages"] if os.path.exists(place(p, book)[0]) and f"LIVE:{place(p, book)[1]}:BEGIN" in read(place(p, book)[0])]
-    jobs.append(("shops.html", "words", render_words(book, ja)))
     code = 0
-    for path, mark, body in jobs:
+    for path, mark, body in jobs + [(f"{p}.html", "words", p) for p in ["shops"] + WORD_PAGES]:
+        if mark == "words":
+            body = render_words(book, ja, body)      # 背景の互いちがいは、上の節を書いたあとに決まる
         page = read(path)
         new, n = live(page, mark, body)
         if n != 1:

@@ -2043,6 +2043,424 @@
      "q": "輸配送の効率化のためにドローンを活用した荷物等の配送が期待されています"
     }
    ]
+  },
+  {
+   "id": "maas",
+   "cat": "bus",
+   "src": [
+    {
+     "name": "国土交通省",
+     "url": "https://www.mlit.go.jp/sogoseisaku/japanmaas/promotion/",
+     "q": "複数の公共交通やそれ以外の移動サービスを最適に"
+    }
+   ]
+  },
+  {
+   "id": "grislo",
+   "cat": "bus",
+   "src": [
+    {
+     "name": "国土交通省",
+     "url": "https://www.mlit.go.jp/sogoseisaku/environment/sosei_environment_fr_000139.html",
+     "q": "公道を走ることができる電動車を活用した"
+    }
+   ]
+  },
+  {
+   "id": "kukuhaku",
+   "cat": "bus",
+   "src": [
+    {
+     "name": "国土交通省",
+     "url": "https://www.mlit.go.jp/sogoseisaku/transport/sosei_transport_tk_000237.html",
+     "q": "地域住民や来訪者が使えない"
+    }
+   ]
+  },
+  {
+   "id": "tokuteiunko",
+   "cat": "bus",
+   "src": [
+    {
+     "name": "警察庁",
+     "url": "https://www.npa.go.jp/bureau/traffic/selfdriving/index.html",
+     "q": "運転者がいない状態での自動運転"
+    }
+   ]
+  },
+  {
+   "id": "workshop",
+   "cat": "faq",
+   "src": [
+    {
+     "name": "札幌市",
+     "url": "https://www.city.sapporo.jp/kikaku/miraisousei/yukitaisakushingikai-ws1.html",
+     "q": "市政に反映する仕組みづくりに活かすこと"
+    }
+   ]
+  },
+  {
+   "id": "facilitator",
+   "cat": "faq",
+   "src": [
+    {
+     "name": "武蔵野市",
+     "url": "https://www.city.musashino.lg.jp/shiseijoho/shisaku_keikaku/sogoseisakubu_shisaku_keikaku/chokikeikaku/6th_choki_keikaku_sakutei/1019333.html",
+     "q": "各グループでの対話の進行を務める"
+    }
+   ]
+  },
+  {
+   "id": "musakui",
+   "cat": "faq",
+   "src": [
+    {
+     "name": "武蔵野市",
+     "url": "https://www.city.musashino.lg.jp/shiseijoho/shisaku_keikaku/sogoseisakubu_shisaku_keikaku/chokikeikaku/6th_choki_keikaku_sakutei/1019333.html",
+     "q": "1,000名を無作為に選んで案内を送付し"
+    }
+   ]
+  },
+  {
+   "id": "sogokeikaku",
+   "cat": "schedule",
+   "src": [
+    {
+     "name": "泉南市",
+     "url": "https://www.city.sennan.lg.jp/kakuka/gyouseikeiei/seisakusuishin/seisaku/seisakukeikaku/sogokeikaku/1455072819355.html",
+     "q": "三層で構成されており"
+    }
+   ]
+  },
+  {
+   "id": "pdca",
+   "cat": "schedule",
+   "src": [
+    {
+     "name": "小城市",
+     "url": "https://www.city.ogi.lg.jp/main/1961.html",
+     "q": "課題を明確化し、次年度以降の"
+    }
+   ]
+  },
+  {
+   "id": "hosei",
+   "cat": "schedule",
+   "src": [
+    {
+     "name": "土浦市",
+     "url": "https://www.city.tsuchiura.lg.jp/shisei/zaseikeikaku-yosan/page000172.html",
+     "q": "既定の予算（当初予算等）に、追加その他の変更を加える"
+    }
+   ]
+  },
+  {
+   "id": "saimu",
+   "cat": "schedule",
+   "src": [
+    {
+     "name": "土浦市",
+     "url": "https://www.city.tsuchiura.lg.jp/shisei/zaseikeikaku-yosan/page000172.html",
+     "q": "継続費と同様、年度をまたがる予算の一種です"
+    }
+   ]
+  },
+  {
+   "id": "kurikoshi",
+   "cat": "schedule",
+   "src": [
+    {
+     "name": "土浦市",
+     "url": "https://www.city.tsuchiura.lg.jp/shisei/zaseikeikaku-yosan/page000172.html",
+     "q": "その性質上又は予算成立後の事由等により"
+    }
+   ]
+  },
+  {
+   "id": "ricchi",
+   "cat": "community",
+   "src": [
+    {
+     "name": "国土交通省",
+     "url": "https://www.mlit.go.jp/en/toshi/city_plan/compactcity_network.html",
+     "q": "我が国の都市における今後のまちづくりは"
+    }
+   ]
+  },
+  {
+   "id": "chikukeikaku",
+   "cat": "community",
+   "src": [
+    {
+     "name": "横浜市",
+     "url": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/toshiseibi/plan-rule/chikukeikaku/index2.html",
+     "q": "または 地区計画の区域内における行為の届出制度"
+    }
+   ]
+  },
+  {
+   "id": "kubun",
+   "cat": "community",
+   "src": [
+    {
+     "name": "国土交通省",
+     "url": "https://www.mlit.go.jp/crd/city/plan/03_mati/03/index.htm",
+     "q": "●線引き（区域区分）"
+    }
+   ]
+  },
+  {
+   "id": "areamane",
+   "cat": "community",
+   "src": [
+    {
+     "name": "地方創生",
+     "url": "https://www.chisou.go.jp/sousei/about/areamanagement/index.html",
+     "q": "民間が主体となって、まちづくりや地域経営"
+    }
+   ]
+  },
+  {
+   "id": "walkable",
+   "cat": "community",
+   "src": [
+    {
+     "name": "国土交通省",
+     "url": "https://www.mlit.go.jp/toshi/walkable/",
+     "q": "沿道と路上を一体的に使って"
+    }
+   ]
+  },
+  {
+   "id": "ebpm",
+   "cat": "review",
+   "src": [
+    {
+     "name": "内閣府",
+     "url": "https://www.cao.go.jp/others/kichou/ebpm/ebpm.html",
+     "q": "政策の企画をその場限りのエピソードに頼るのではなく"
+    }
+   ]
+  },
+  {
+   "id": "kansaseikyu",
+   "cat": "review",
+   "src": [
+    {
+     "name": "横浜市",
+     "url": "https://www.city.yokohama.lg.jp/city-info/gyosei-kansa/kansa/seikyu/ju.html",
+     "q": "監査委員に対し監査を求め"
+    }
+   ]
+  },
+  {
+   "id": "johokokai",
+   "cat": "review",
+   "src": [
+    {
+     "name": "愛知県",
+     "url": "https://www.pref.aichi.jp/soshiki/kenminsoumu/0000000719.html",
+     "q": "県が保有している行政文書を"
+    }
+   ]
+  },
+  {
+   "id": "sogogata",
+   "cat": "clubs",
+   "src": [
+    {
+     "name": "スポーツ庁",
+     "url": "https://www.mext.go.jp/sports/b_menu/sports/mcatetop05/list/1371972.htm",
+     "q": "人々が、身近な地域で"
+    }
+   ]
+  },
+  {
+   "id": "shidoin",
+   "cat": "clubs",
+   "src": [
+    {
+     "name": "横浜市",
+     "url": "https://www.city.yokohama.lg.jp/kosodate-kyoiku/kyoiku/sesaku/school/bukatsu.html",
+     "q": "校長の監督のもとで、技術的な指導のほ"
+    }
+   ]
+  },
+  {
+   "id": "godobu",
+   "cat": "clubs",
+   "src": [
+    {
+     "name": "スポーツ庁",
+     "url": "https://www.mext.go.jp/sports/b_menu/sports/mcatetop04/list/detail/1405721.htm",
+     "q": "複数校の生徒が拠点校の運動部に参加する"
+    }
+   ]
+  },
+  {
+   "id": "wbgt",
+   "cat": "clubs",
+   "src": [
+    {
+     "name": "環境省",
+     "url": "https://www.wbgt.env.go.jp/wbgt.php",
+     "q": "算出方法と留意事項"
+    }
+   ]
+  },
+  {
+   "id": "gis",
+   "cat": "map",
+   "src": [
+    {
+     "name": "国土交通省",
+     "url": "https://www.mlit.go.jp/kokudoseisaku/gis/guidance/guidance_1.html",
+     "q": "コンピュータ上で様々な地理空間情報を"
+    }
+   ]
+  },
+  {
+   "id": "opendata",
+   "cat": "map",
+   "src": [
+    {
+     "name": "デジタル庁",
+     "url": "https://www.digital.go.jp/resources/open_data",
+     "q": "オープンデータに関する決定文書や各種資料等"
+    }
+   ]
+  },
+  {
+   "id": "toshimodel",
+   "cat": "map",
+   "src": [
+    {
+     "name": "国土交通省",
+     "url": "https://www.mlit.go.jp/plateau/about/",
+     "q": "既存のデータから3D都市モデルを生成する"
+    }
+   ]
+  },
+  {
+   "id": "kasaneru",
+   "cat": "map",
+   "src": [
+    {
+     "name": "ハザードマップポータルサイト",
+     "url": "https://disaportal.gsi.go.jp/hazardmapportal/hazardmap/faq/faq.html",
+     "q": "周辺の災害リスクを面的に把握しやすくする"
+    }
+   ]
+  },
+  {
+   "id": "gian",
+   "cat": "council",
+   "src": [
+    {
+     "name": "横浜市",
+     "url": "https://www.city.yokohama.lg.jp/shikai/shikumi/sonota/yougo.html",
+     "q": "議会の議決を得るために、市長や委員会・議員が提出する"
+    }
+   ]
+  },
+  {
+   "id": "ippan",
+   "cat": "council",
+   "src": [
+    {
+     "name": "横浜市",
+     "url": "https://www.city.yokohama.lg.jp/shikai/shikumi/sonota/yougo.html",
+     "q": "議員が広く市政全般にわたり"
+    }
+   ]
+  },
+  {
+   "id": "shitsugi",
+   "cat": "council",
+   "src": [
+    {
+     "name": "横浜市",
+     "url": "https://www.city.yokohama.lg.jp/shikai/shikumi/sonota/yougo.html",
+     "q": "討論、表決の前に、疑問点をただすこと"
+    }
+   ]
+  },
+  {
+   "id": "futaku",
+   "cat": "council",
+   "src": [
+    {
+     "name": "横浜市",
+     "url": "https://www.city.yokohama.lg.jp/shikai/shikumi/sonota/yougo.html",
+     "q": "付託を受けた議案、請願等を論議し"
+    }
+   ]
+  },
+  {
+   "id": "seigan",
+   "cat": "council",
+   "src": [
+    {
+     "name": "愛知県",
+     "url": "https://www.pref.aichi.jp/site/gikai/seigan-chinjo.html",
+     "q": "請願とは異なり採択、不採択などの"
+    }
+   ]
+  },
+  {
+   "id": "kaiki",
+   "cat": "council",
+   "src": [
+    {
+     "name": "横浜市",
+     "url": "https://www.city.yokohama.lg.jp/shikai/shikumi/sonota/yougo.html",
+     "q": "会期の日数は、本会議開会後に議決により"
+    }
+   ]
+  },
+  {
+   "id": "cs",
+   "cat": "nationwide",
+   "src": [
+    {
+     "name": "文部科学省",
+     "url": "https://www.mext.go.jp/a_menu/shotou/community/index.htm",
+     "q": "学校の運営に取り組むことが可能となる"
+    }
+   ]
+  },
+  {
+   "id": "tokunin",
+   "cat": "nationwide",
+   "src": [
+    {
+     "name": "文部科学省",
+     "url": "https://www.mext.go.jp/a_menu/shotou/gakko-sentaku/06041014/002.htm",
+     "q": "従来の通学区域は残したままで、特定の学校について"
+    }
+   ]
+  },
+  {
+   "id": "kuikigai",
+   "cat": "nationwide",
+   "src": [
+    {
+     "name": "文部科学省",
+     "url": "https://www.mext.go.jp/a_menu/shotou/gakko-sentaku/06041014/002.htm",
+     "q": "関係市町村教育委員会間の協議が整えば"
+    }
+   ]
+  },
+  {
+   "id": "tayoka",
+   "cat": "nationwide",
+   "src": [
+    {
+     "name": "文部科学省",
+     "url": "https://www.mext.go.jp/a_menu/shotou/seitoshidou/1387004.htm",
+     "q": "不登校児童生徒を対象とする特別の教育課程を編成して"
+    }
+   ]
   }
  ]
 }

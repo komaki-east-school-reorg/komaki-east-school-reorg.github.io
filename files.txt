@@ -234,7 +234,7 @@ data/shops_watch.json  お店の自動点検の覚え書き（最後に読めた
 data/shops_closed.json 一覧から外したお店の記録（shop_job.py が書く。画面には出ない。最初に外したときにできる）。
 .github/workflows/shops-update.yml  お店の一覧の毎日の自動点検（公式の一覧との見くらべ→候補がある日と月曜だけ AI→検査→監査→自動マージ。2027-01-02）
 .github/scripts/shop_job.py  上の点検の AI を使わない部分。plan＝見くらべ、take＝出典を取り直して1件ずつ確かめ、合ったものだけ入れる
-data/trends.json      各ページの「最近の動き」と、お店ページの「言葉のメモ」の台帳（2026-12-30。trend-update.yml が足す）。
+data/trends.json      各ページの「最近の動き」と「言葉のメモ」（お店ほか10ページ）の台帳（2026-12-30。trend-update.yml が足す）。
 data/trends_archive.json  「最近の動き」から下げた話題の記録（自動。画面には出ない）。
 .github/workflows/trend-update.yml  上の台帳に、毎日3ページずつ新しい話題を足す（起案AI→検査→監査AI→自動マージ）
 .github/scripts/trend_job.py  上の起案の出典を取り直して確かめる（plan・take）

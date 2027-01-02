@@ -299,8 +299,10 @@ def plan():
         have = T.order(x for x in book["items"] if x["page"] == p)
         job["pages"].append({"page": p, "theme": pg["theme"], "tags": {t: ja[f"td_g_{t}"] for t in pg["tags"]}, "add_up_to": FIRST if len(have) < T.START else pg.get("add", PER_PAGE),
                              "now": [{**{k: x[k] for k in ("id", "tag", "date", "src")}, "t": ja[f"td_{x['id']}_t"], "p": ja[f"td_{x['id']}_p"]} for x in have]})
-    if "shops" in names:
-        job["words"] = {"add_up_to": 1, "cats": {c: ja[f"tw_cat_{c}"] for c in T.WORD_CATS if f"tw_cat_{c}" in ja}, "now": [ja[f"tw_{w['id']}_n"] for w in book["words"]]}
+    files = {os.path.basename(T.place(p, book)[0]).split(".")[0] for p in names}      # 「faq-listen」も「nw-world」も、載せるページの名前にそろえる
+    cats = [c for c in T.WORD_CATS if T.word_page(c) in files and f"tw_cat_{c}" in ja]
+    if cats:
+        job["words"] = {"add_up_to": 1, "cats": {c: ja[f"tw_cat_{c}"] for c in cats}, "now": [ja[f"tw_{w['id']}_n"] for w in book["words"]]}
     os.makedirs(DIR, exist_ok=True)
     J.dump(JOB, job)
     print("さがすページ: " + "・".join(names))
@@ -350,6 +352,8 @@ def take():
     if "words" in job:
         for x in (out.get("words") or [])[:80]:
             bad, i = check_word(x, book, texts) if isinstance(x, dict) else (["言葉の形がちがう"], "")
+            if not bad and x["cat"] not in job["words"].get("cats", T.WORD_CATS):
+                bad = ["言葉の分け方が、今日のページのものでない"]
             if not bad and sum(t["page"] == "words" for t in taken) >= job["words"]["add_up_to"]:
                 bad = [f"{i}: 1回に足せる言葉の数を超えた"]
             if bad or i in skip:
