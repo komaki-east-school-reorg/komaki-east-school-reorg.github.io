@@ -3,6 +3,13 @@
   "updates": [
     {
       "date": "2027-01-02",
+      "type": "content",
+      "link": "bus.html#trend-tech",
+      "ja": "自動運転・声の集め方・まちづくりなど、方法と技術の「最近の動き」5つを追加",
+      "en": "Five new “Latest” sections on methods and technology, from self-driving buses to audits"
+    },
+    {
+      "date": "2027-01-02",
       "type": "feature",
       "ja": "「あわせて読みたい」を、見出しごとに1か所・3件までに整理",
       "en": "Related links trimmed to one box of up to three links per section",

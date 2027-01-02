@@ -183,7 +183,7 @@ def render(page, book, ja):
         return "\n".join(o)
     k, ill = f"trend_{page.replace('-', '_')}_h", f" ill-h ill-h--{pg['ill']}" if pg.get("ill") else ""
     lead = [f'      <p class="td-lead" data-i18n="trend_lead">{E(ja["trend_lead"])}</p>']
-    if page in ("review", "analysis", "naze"):      # 当サイトの考えを書くページでは、ここが事実だと先に断る
+    if pg.get("host", page) in ("review", "analysis", "naze"):      # 当サイトの考えを書くページでは、ここが事実だと先に断る
         lead.insert(0, f'      <p class="td-lead" data-i18n="trend_lead_rev">{E(ja["trend_lead_rev"])}</p>')
     return "\n".join([f'  <section class="section{" section-alt" if pg["wrap"] == "section-alt" else ""}" id="trend{"-" + pg["mark"] if pg.get("mark") else ""}">', '    <div class="container">',
                       f'      <h2 class="section-title{ill}" data-i18n-html="{k}">{ja[k]}</h2>'] + lead + o + ['    </div>', '  </section>'])

@@ -52,16 +52,15 @@
    "ill": "integrated"
   },
   "bus": {
-   "theme": "スクールバスと通学の安全。置き去り防止、見守りの仕組み（GPS・乗車の確認）、通学の費用の支え、運転手の確保、路線バスや自動運転バスを通学に使う取組",
+   "theme": "スクールバスと通学の安全。置き去り防止、見守りの仕組み（GPS・乗車の確認）、通学の費用の支え、運転手の確保、路線バスを通学に使う取組。⚠️ 自動運転・予約で走るバス・新しい車両の技術は bus-tech の話題なので、ここでは扱わない",
    "tags": [
     "bus",
     "anzen",
-    "ninaite",
-    "jido"
+    "ninaite"
    ],
    "looked": "2026-12-31",
-   "wrap": "section-alt",
-   "ill": "bus"
+   "wrap": "section",
+   "ill": "safety"
   },
   "schedule": {
    "theme": "閉校と開校の準備、跡地の活用。閉校の行事や記念誌・思い出の残し方、使わなくなった校舎の使い道、開校に向けた引っこしや交流",
@@ -71,7 +70,7 @@
     "kaiko"
    ],
    "looked": "2026-12-30",
-   "wrap": "section",
+   "wrap": "section-alt",
    "ill": "reuse"
   },
   "map": {
@@ -86,7 +85,7 @@
    "ill": "safety"
   },
   "community": {
-   "theme": "地域のつながりとまちづくり。地域運営組織・町内会・コミュニティスクール、ニュータウンの再生、地域の交通（デマンド交通・ライドシェア）、多世代の居場所",
+   "theme": "地域のつながりとまちづくり。地域運営組織・町内会・コミュニティスクール、ニュータウンの再生、地域の交通（デマンド交通・ライドシェア）、多世代の居場所。⚠️ 新しい技術・手法と都市計画は community-method の話題なので、ここでは扱わない",
    "tags": [
     "soshiki",
     "newtown",
@@ -94,7 +93,7 @@
     "gakko"
    ],
    "looked": "2027-01-01",
-   "wrap": "section-alt",
+   "wrap": "section",
    "ill": "handshake"
   },
   "clubs": {
@@ -129,7 +128,7 @@
     "futoko"
    ],
    "looked": "2027-01-02",
-   "wrap": "section-alt",
+   "wrap": "section",
    "ill": "kids"
   },
   "nationwide": {
@@ -151,7 +150,7 @@
     "shigoto"
    ],
    "looked": "2026-12-30",
-   "wrap": "section",
+   "wrap": "section-alt",
    "ill": "houses"
   },
   "analysis": {
@@ -166,7 +165,7 @@
    "ill": "classroom"
   },
   "naze": {
-   "theme": "計画のつくり方と公共施設。公共施設の総量や複合化、根拠にもとづく政策づくり（EBPM）、計画の見直しや検証の仕組み、住民が参加する計画づくり",
+   "theme": "計画のつくり方と公共施設。公共施設の総量や複合化、根拠にもとづく政策づくり（EBPM）、計画の見直しや検証の仕組み、住民が参加する計画づくり。⚠️ 監査・事業の評価・住民の提案の制度は review-audit、工程の管理・時期の見直し・予定の共有は schedule-plan の話題なので、ここでは扱わない",
    "tags": [
     "shisetsu",
     "kensho",
@@ -199,7 +198,7 @@
    "ill": ""
   },
   "pubcom": {
-   "theme": "意見を集めて生かすしくみ。パブリックコメント制度の見直し、集まった意見の分析と生成AI、自治体のアンケートや住民参加のサイト、意見がどう生かされたかの示し方",
+   "theme": "意見を集めて生かすしくみ。パブリックコメント制度の見直し、集まった意見の分析と生成AI、自治体のアンケートや住民参加のサイト、意見がどう生かされたかの示し方。⚠️ 住民の声を集める方法そのもの（ネットの話し合い、くじで選ぶ会議、AIでの整理）は faq-listen の話題なので、ここでは扱わない",
    "tags": [
     "iken",
     "ai",
@@ -284,6 +283,79 @@
    "wrap": "section",
    "keep": 10,
    "ill": "highschool"
+  },
+  "bus-tech": {
+   "host": "bus",
+   "mark": "tech",
+   "theme": "バスの新しい技術と自動運転。自動運転バスの運行・実証（レベル2・4、通学や住宅地での例、愛知県と近くの県、ニュータウン）、予約に合わせて走るバス（AIオンデマンド）、電気バス、乗り降りの確認や見守りの新しい装置、国の制度、海外のスクールバスの技術。うまくいった話だけでなく、延期・縮小・課題も選ぶ。⚠️ 小牧市の実証は本文に載せているので話題にしない",
+   "tags": [
+    "jido",
+    "yoyaku",
+    "sochi",
+    "sekai"
+   ],
+   "looked": "2027-01-02",
+   "wrap": "section-alt",
+   "ill": "bus"
+  },
+  "faq-listen": {
+   "host": "faq",
+   "mark": "listen",
+   "theme": "住民の声を集める方法。くじで選ぶ住民の会議、ワークショップ、ネット上の話し合いの場、AIでの意見の整理、子どもの意見の聴き方（とくに学校の統合や新しい学校づくり）、来られない人の声の集め方、集めた声をどう生かしたかの示し方、海外の例。特定の会社や道具をすすめない。⚠️ パブリックコメントの制度は pubcom、相談窓口や居場所は faq の話題なので、ここでは扱わない",
+   "tags": [
+    "taimen",
+    "net",
+    "ai",
+    "koe",
+    "sekai"
+   ],
+   "looked": "2027-01-02",
+   "wrap": "section-alt",
+   "ill": "ask"
+  },
+  "schedule-plan": {
+   "host": "schedule",
+   "mark": "plan",
+   "theme": "計画や予定の立て方・進め方の管理の手法と新しい方法。工程の管理、時期の見直しや延期の決め方と知らせ方（とくに学校の統合・建てかえ）、根拠にもとづく計画の点検（EBPM）、計画の数を減らす国の動き、行事や予定を家庭・地域と共有する仕組み、予定づくりのデジタル化やAI、海外の例。⚠️ 閉校・開校の行事や跡地は schedule の話題なので、ここでは扱わない",
+   "tags": [
+    "kensho",
+    "kotei",
+    "yotei",
+    "sekai"
+   ],
+   "looked": "2027-01-02",
+   "wrap": "section",
+   "ill": "calendar"
+  },
+  "community-method": {
+   "host": "community",
+   "mark": "method",
+   "theme": "地域づくり・まちづくり・都市計画の新しい取り組み、技術、手法。3D都市モデル、立地適正化計画や用途地域の見直しの進め方、ニュータウン・団地の再生の新しいやり方、地域と企業・学生をつなぐ仕組み、地域運営組織の運営の工夫、データを使ったまちづくり、海外の例。⚠️ パブリックコメントは pubcom、声の集め方は faq-listen、小牧市の都市計画の案件は本文に載せているので話題にしない",
+   "tags": [
+    "toshi",
+    "chizu",
+    "soshiki",
+    "newtown",
+    "sekai"
+   ],
+   "looked": "2027-01-02",
+   "wrap": "section-alt",
+   "ill": "town"
+  },
+  "review-audit": {
+   "host": "review",
+   "mark": "audit",
+   "theme": "行政の監査、政治と行政の見守り・検証、提案の新しい取り組み・技術・手法。監査委員の行政監査や監査でのデータ分析・AI、住民が加わる事業評価、議会の決算審査を予算につなげるやり方、予算や事業の見える化、情報公開、住民の提案と投票の制度（参加型予算）、提案を実現につなげる工夫、海外の会計検査や住民参加。仕組みとやり方だけを扱い、特定の政治家・政党・選挙・不祥事は話題にしない。⚠️ 議会の会議の運営は council、計画の工程は schedule-plan、声の集め方は faq-listen の話題なので、ここでは扱わない",
+   "tags": [
+    "kansa",
+    "kensho",
+    "teian",
+    "gikai",
+    "sekai"
+   ],
+   "looked": "2027-01-02",
+   "wrap": "section",
+   "ill": "magnifier"
   }
  },
  "items": [
@@ -941,6 +1013,331 @@
      "name": "ペイメントナビ",
      "url": "https://paymentnavi.com/paymentnews/170438.html",
      "q": "電子レシートは「イオン」「マックスバリュ」「まいばすけっと」など"
+    }
+   ]
+  },
+  {
+   "id": "bus_tech_261118a",
+   "page": "bus-tech",
+   "tag": "jido",
+   "date": "2026-11-18",
+   "added": "2027-01-02",
+   "src": [
+    {
+     "name": "広島市",
+     "url": "https://www.city.hiroshima.lg.jp/buspf/1038971/1053533.html",
+     "q": "AIの学習量を増やすことでより安全かつ安定した走行とするため"
+    }
+   ]
+  },
+  {
+   "id": "bus_tech_261002a",
+   "page": "bus-tech",
+   "tag": "jido",
+   "date": "2026-10-02",
+   "added": "2027-01-02",
+   "src": [
+    {
+     "name": "つくば市",
+     "url": "https://www.city.tsukuba.lg.jp/soshikikarasagasu/seisakuinnovationbusmartcitysenryakuka/gyomuannai/1/18462.html",
+     "q": "路線バスとして本格運行（レベル2）を開始します"
+    }
+   ]
+  },
+  {
+   "id": "bus_tech_260113a",
+   "page": "bus-tech",
+   "tag": "jido",
+   "date": "2026-01-13",
+   "added": "2027-01-02",
+   "src": [
+    {
+     "name": "経済産業省",
+     "url": "https://www.meti.go.jp/press/2025/01/20260113001/20260113001.html",
+     "q": "その走行距離は700mとなります"
+    }
+   ]
+  },
+  {
+   "id": "faq_listen_260814a",
+   "page": "faq-listen",
+   "tag": "sekai",
+   "date": "2026-08-14",
+   "added": "2027-01-02",
+   "src": [
+    {
+     "name": "Culver City",
+     "url": "https://www.culvercity.gov/News/Culver-City-Civic-Assembly-Summer-2026",
+     "q": "residents selected through a civic lottery"
+    }
+   ]
+  },
+  {
+   "id": "faq_listen_260724a",
+   "page": "faq-listen",
+   "tag": "ai",
+   "date": "2026-07-24",
+   "added": "2027-01-02",
+   "src": [
+    {
+     "name": "横浜市",
+     "url": "https://www.city.yokohama.lg.jp/city-info/koho-kocho/press/zaisei/2026/0724broadlistening.html",
+     "q": "従来のアンケート等では見えない「本音（背景・理由など）」"
+    }
+   ]
+  },
+  {
+   "id": "faq_listen_260701a",
+   "page": "faq-listen",
+   "tag": "net",
+   "date": "2026-07-01",
+   "added": "2027-01-02",
+   "src": [
+    {
+     "name": "名古屋市",
+     "url": "https://www.city.nagoya.jp/houdou/3003942/3003946/3004907.html",
+     "q": "他の方の意見を閲覧できるものです"
+    }
+   ]
+  },
+  {
+   "id": "faq_listen_2605a",
+   "page": "faq-listen",
+   "tag": "koe",
+   "date": "2026-05",
+   "added": "2027-01-02",
+   "src": [
+    {
+     "name": "こども家庭庁",
+     "url": "https://www.bousai.go.jp/kohou/kouhoubousai/r08/116/news_04.html",
+     "q": "こどもや若者の意見を聴き、支援に生かすための人員を確保することが難しい"
+    }
+   ]
+  },
+  {
+   "id": "faq_listen_2602a",
+   "page": "faq-listen",
+   "tag": "koe",
+   "date": "2026-02",
+   "added": "2027-01-02",
+   "src": [
+    {
+     "name": "町田市",
+     "url": "https://www.city.machida.tokyo.jp/kodomo/kyoiku/keikakutou/kibohaiti/gakko-togo-kaichiku/minaminarusechiku/kyougikai_minaminaruse.html",
+     "q": "いつでも意見を伝えることができる",
+     "doc": "https://www.city.machida.tokyo.jp/kodomo/kyoiku/keikakutou/kibohaiti/gakko-togo-kaichiku/minaminarusechiku/kyougikai_minaminaruse.files/20260220_02-02.pdf"
+    }
+   ]
+  },
+  {
+   "id": "schedule_plan_261218a",
+   "page": "schedule-plan",
+   "tag": "kotei",
+   "date": "2026-12-18",
+   "added": "2027-01-02",
+   "src": [
+    {
+     "name": "町田市",
+     "url": "https://www.city.machida.tokyo.jp/kodomo/kyoiku/keikakutou/kibohaiti/gakko-togo-kaichiku/honmachidachiku/honmachida_kyougikai.html",
+     "q": "児童・生徒数の将来推計の再実施",
+     "doc": "https://www.city.machida.tokyo.jp/kodomo/kyoiku/keikakutou/kibohaiti/gakko-togo-kaichiku/honmachidachiku/honmachida_kyougikai.files/20261218_2-8.pdf"
+    }
+   ]
+  },
+  {
+   "id": "schedule_plan_260901a",
+   "page": "schedule-plan",
+   "tag": "kensho",
+   "date": "2026-09-01",
+   "added": "2027-01-02",
+   "src": [
+    {
+     "name": "政府の行政改革",
+     "url": "https://www.gyoukaku.go.jp/ebpm/shien/",
+     "q": "機動的で柔軟な見直しを可能とする政策形成・改善の実践を普及・浸透させるため"
+    }
+   ]
+  },
+  {
+   "id": "schedule_plan_260805a",
+   "page": "schedule-plan",
+   "tag": "kotei",
+   "date": "2026-08-05",
+   "added": "2027-01-02",
+   "src": [
+    {
+     "name": "静岡新聞",
+     "url": "https://www.at-s.com/snews/article/ats/2029672.html",
+     "q": "生徒や保護者からの意見や要望を踏まえ当初の予定を見直し"
+    }
+   ]
+  },
+  {
+   "id": "schedule_plan_260211a",
+   "page": "schedule-plan",
+   "tag": "sekai",
+   "date": "2026-02-11",
+   "added": "2027-01-02",
+   "src": [
+    {
+     "name": "Department for Education",
+     "url": "https://www.gov.uk/government/publications/education-estates-strategy",
+     "q": "a shift to more proactive management, long-term strategic maintenance and renewal"
+    }
+   ]
+  },
+  {
+   "id": "community_method_260807a",
+   "page": "community-method",
+   "tag": "soshiki",
+   "date": "2026-08-07",
+   "added": "2027-01-02",
+   "src": [
+    {
+     "name": "広島市",
+     "url": "https://www.city.hiroshima.lg.jp/hiroshima-kigyo-nintei/1051692.html",
+     "q": "地域活動を見える化し、地域と地域活動を支援したい企業をつなげるため"
+    }
+   ]
+  },
+  {
+   "id": "community_method_260717a",
+   "page": "community-method",
+   "tag": "toshi",
+   "date": "2026-07-17",
+   "added": "2027-01-02",
+   "src": [
+    {
+     "name": "国土交通省",
+     "url": "https://www.mlit.go.jp/report/press/toshi03_hh_000223.html",
+     "q": "2025年度末時点で329都市において3D都市モデルが整備され"
+    }
+   ]
+  },
+  {
+   "id": "bus_tech_261126a",
+   "page": "bus-tech",
+   "tag": "yoyaku",
+   "date": "2026-11-26",
+   "added": "2027-01-02",
+   "src": [
+    {
+     "name": "箕面市",
+     "url": "https://www.city.minoh.lg.jp/koutuu/aiondemandokoutuujissyounnkou.html",
+     "q": "実証運行期間の利用状況やアンケートなどから評価を行い"
+    }
+   ]
+  },
+  {
+   "id": "bus_tech_260817a",
+   "page": "bus-tech",
+   "tag": "yoyaku",
+   "date": "2026-08-17",
+   "added": "2027-01-02",
+   "src": [
+    {
+     "name": "愛知県",
+     "url": "https://www.pref.aichi.jp/press-release/jidounten/toshin-2026.html",
+     "q": "3台の車両によるオンデマンド方式"
+    }
+   ]
+  },
+  {
+   "id": "community_method_2603a",
+   "page": "community-method",
+   "tag": "soshiki",
+   "date": "2026-03",
+   "added": "2027-01-02",
+   "src": [
+    {
+     "name": "総務省",
+     "url": "https://www.soumu.go.jp/main_sosiki/jichi_gyousei/c-gyousei/chiiki_unneisosiki.html",
+     "q": "地域運営組織が全国で8,587団体が確認され",
+     "doc": "https://www.soumu.go.jp/main_content/001064808.pdf"
+    }
+   ]
+  },
+  {
+   "id": "bus_tech_261214a",
+   "page": "bus-tech",
+   "tag": "jido",
+   "date": "2026-12-14",
+   "added": "2027-01-02",
+   "src": [
+    {
+     "name": "愛知県",
+     "url": "https://www.pref.aichi.jp/press-release/jidounten/morikoro-2026.html",
+     "q": "園内バスの自動運転化及び社会受容性の向上に向けた運行実証"
+    }
+   ]
+  },
+  {
+   "id": "community_method_261209a",
+   "page": "community-method",
+   "tag": "chizu",
+   "date": "2026-12-09",
+   "added": "2027-01-02",
+   "src": [
+    {
+     "name": "藤沢市",
+     "url": "https://www.city.fujisawa.kanagawa.jp/tosikei/machizukuri/toshi/3dtosimodel.html",
+     "q": "これまでは平面で説明していた問題をより視覚的に把握できるようになります"
+    }
+   ]
+  },
+  {
+   "id": "review_audit_261217a",
+   "page": "review-audit",
+   "tag": "kensho",
+   "date": "2026-12-17",
+   "added": "2027-01-02",
+   "src": [
+    {
+     "name": "町田市",
+     "url": "https://www.city.machida.tokyo.jp/shisei/gyousei/keiei/machidashiwake/jigyohyoka2026.html",
+     "q": "高校生を含む市民と有識者で構成する評価人チームが"
+    }
+   ]
+  },
+  {
+   "id": "review_audit_261208a",
+   "page": "review-audit",
+   "tag": "gikai",
+   "date": "2026-12-08",
+   "added": "2027-01-02",
+   "src": [
+    {
+     "name": "浜松市",
+     "url": "https://www.city.hamamatsu.shizuoka.jp/gikai/tayori/261205/kessan.html",
+     "q": "2つの分科会で集中的に審査を行いました"
+    }
+   ]
+  },
+  {
+   "id": "review_audit_261006a",
+   "page": "review-audit",
+   "tag": "teian",
+   "date": "2026-10-06",
+   "added": "2027-01-02",
+   "src": [
+    {
+     "name": "長野県",
+     "url": "https://www.pref.nagano.lg.jp/koho/happyou/260930press.html",
+     "q": "県民投票の結果を踏まえて予算化を検討する新たな取組"
+    }
+   ]
+  },
+  {
+   "id": "review_audit_260430a",
+   "page": "review-audit",
+   "tag": "kansa",
+   "date": "2026-04-30",
+   "added": "2027-01-02",
+   "src": [
+    {
+     "name": "東京都",
+     "url": "https://shintosei.metro.tokyo.lg.jp/leading-project/leading-project-31/",
+     "q": "監査の事前準備における着眼点の整理等に活用し"
     }
    ]
   }
