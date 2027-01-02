@@ -4,14 +4,25 @@
     {
       "date": "2027-01-02",
       "type": "content",
-      "link": "about.html#nearby",
       "ja": "となりの春日井市で、2つの小学校を先に統合する時期と通学バスの案を追記",
-      "en": "Kasugai City: timing and bus plan for merging two elementary schools first"
+      "en": "Kasugai City: timing and bus plan for merging two elementary schools first",
+      "pt": "Cidade vizinha de Kasugai: adicionados o prazo da fusão antecipada de duas escolas e o plano de ônibus escolar",
+      "vi": "Thành phố Kasugai lân cận: bổ sung thời điểm sáp nhập trước hai trường tiểu học và phương án xe buýt",
+      "tl": "Kalapit na Lungsod ng Kasugai: idinagdag ang oras ng maagang pagsasanib ng dalawang elementarya at plano sa bus",
+      "es": "Ciudad vecina de Kasugai: se añade el plazo de la fusión anticipada de dos escuelas primarias y el plan de bus",
+      "zh": "邻市春日井市：补充两所小学先行合并的时间及校车方案",
+      "id": "Kota tetangga Kasugai: ditambahkan waktu penggabungan awal dua SD dan rencana bus sekolah",
+      "ko": "이웃 가스가이시, 초등학교 2곳 먼저 통합하는 시기와 통학버스 안 추가",
+      "ne": "छिमेकी कासुगाई शहर: दुई प्राथमिक विद्यालय पहिले गाभ्ने समय र बसको योजना थपियो",
+      "tr": "Komşu Kasugai Şehri: iki ilkokulun öne alınan birleşme zamanı ve servis otobüsü planı eklendi",
+      "my": "ကပ်လျက်မြို့ Kasugai၊ မူလတန်းကျောင်း ၂ ကျောင်းကို ကြိုတင်ပေါင်းစည်းမည့်အချိန်နှင့် ကျောင်းကားစီမံချက် ထပ်ဖြည့်",
+      "ur": "پڑوسی شہر کاسوگائی: دو پرائمری اسکولوں کے پہلے انضمام کا وقت اور بس کا منصوبہ شامل",
+      "th": "เมืองคาซูกาอิที่อยู่ติดกัน: เพิ่มช่วงเวลาควบรวมโรงเรียนประถม 2 แห่งก่อนและแผนรถรับส่ง",
+      "link": "about.html#nearby"
     },
     {
       "date": "2027-01-01",
       "type": "content",
-      "link": "site.html",
       "ja": "パブコメの傾向をグラフでまとめた新ページの公開で Ver.1.3 に",
       "en": "Ver.1.3, marking the new page of public comment trends in charts",
       "pt": "Ver.1.3, marcando a nova página com as tendências das consultas públicas em gráficos",
@@ -25,7 +36,8 @@
       "tr": "Görüş toplama eğilimlerini grafiklerle gösteren yeni sayfayla Ver.1.3",
       "my": "Ver.1.3 — အကြံပြုချက်ကောက်ခံမှု လမ်းကြောင်းကို ဂရပ်ဖြင့် ပြသည့် စာမျက်နှာသစ် ဖွင့်လှစ်ခြင်းကြောင့်",
       "ur": "Ver.1.3 — رائے طلبی کے رجحانات کو چارٹ میں دکھانے والے نئے صفحے کے آغاز کی وجہ سے",
-      "th": "Ver.1.3 เนื่องจากเปิดหน้าใหม่ที่สรุปแนวโน้มการรับฟังความคิดเห็นด้วยกราฟ"
+      "th": "Ver.1.3 เนื่องจากเปิดหน้าใหม่ที่สรุปแนวโน้มการรับฟังความคิดเห็นด้วยกราฟ",
+      "link": "site.html"
     },
     {
       "date": "2026-12-30",
