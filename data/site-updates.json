@@ -3,6 +3,13 @@
   "updates": [
     {
       "date": "2027-01-02",
+      "type": "feature",
+      "link": "shops.html#find",
+      "ja": "お店の一覧を、公式の一覧などと毎日見くらべて直す仕組みを開始",
+      "en": "Shop list now compared with official lists and updated every day"
+    },
+    {
+      "date": "2027-01-02",
       "type": "content",
       "ja": "新しい取り組みと「最近の動き」を、各ページの問い合わせ先の下へ移動",
       "en": "New initiatives and recent developments moved below the contacts on each page",

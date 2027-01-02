@@ -4259,7 +4259,7 @@
   "shops_pop_h": "At this spot",
   "shops_map_tip": "Press a mark to see what is there. A mark with a number means several places share one building.",
   "shops_map_note": "This sketch map shows approximate locations, which may be off by a few dozen meters. Places without an exact lot number appear only in the list.",
-  "shops_src": "Sources: each shop’s official website, the list of shops accepting the 2026 Komaki Premium Vouchers, the shop guides of Peare Tokadai and MEGA Don Quijote UNY Tokadai, the Tokai-Hokuriku Regional Bureau of Health and Welfare’s list of medical institutions, Japan Post’s guide, and Komaki Tsushin (articles on openings and closings). Checked on {d}.",
+  "shops_src": "🔄 We compare this list with official lists every day and update it once an opening or closing is confirmed. Sources: each shop’s official website, the list of shops accepting the 2026 Komaki Premium Vouchers, the shop guides of Peare Tokadai and MEGA Don Quijote UNY Tokadai, the Tokai-Hokuriku Regional Bureau of Health and Welfare’s list of medical institutions, Japan Post’s guide, and Komaki Tsushin (articles on openings and closings). Last check: {d}.",
   "shops_kp_h": "KomaPay and Premium Vouchers<small>こまペイとプレミアム商品券</small>",
   "shops_kp_lead": "For fiscal 2026, the Komaki Premium Vouchers, accepted at member shops in Komaki, were issued not only on paper but also, as a trial, in a smartphone version called KomaPay.",
   "shops_kp_l1": "10,000 yen buys 12,000 yen worth of vouchers (a 20% bonus). 60,000 sets each were issued for the app version and the paper version.",

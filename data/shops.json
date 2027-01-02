@@ -1,5 +1,5 @@
 {
- "description": "東部のお店の表（手で直す。2026-12-19 に喫茶店・飲食店で始め、2026-12-30 に買い物・くらし・医療・学びまで広げた）。お店のページ shops.html の一覧と略図、対象エリアの地図（bus.html・map.html の「喫茶店・飲食店」＝kind が cafe・bakery・food で pos のある店だけ）、クイズの元。id はクイズの事実 data/quiz_facts.json の facts と同じで、名前はクイズにある店はそこから、無い店だけ name（ja・en）に書く。直したら .github/scripts/build_shops.py を回す（data/shops_map.json と shops.html の一覧ができる）。載せる条件：新しい通学区域の中・客を迎える店・いまも営業していると確かめられた店だけ（src に根拠、checked に確かめた日）。工事会社や自宅兼用らしい所は載せない。携帯番号だけの店は番号を載せない。営業時間・評価・おすすめは載せない。pos は経度・緯度（番地まで分からない店は null。一覧にだけ出る）で、pos_src が osm＝OpenStreetMap、gsi＝国土地理院の住所検索（誤差はおおむね数十m）、mhlw＝厚生労働省の医療情報ネット。同じ建物の店は place を書くと印が1つにまとまる。web は店か会社の公式ページだけ（予約サイト・口コミサイト・SNS は不可）。pay は「こまきプレミアム商品券2026」（2027-04-30 まで）で、koma＝こまペイと紙、paper＝紙だけ。",
+ "description": "東部のお店の表（手でも直せる。毎日 shops-update.yml が点検して直す。2026-12-19 に喫茶店・飲食店で始め、2026-12-30 に買い物・くらし・医療・学びまで広げた）。お店のページ shops.html の一覧と略図、対象エリアの地図（bus.html・map.html の「喫茶店・飲食店」＝kind が cafe・bakery・food で pos のある店だけ）、クイズの元。id はクイズの事実 data/quiz_facts.json の facts と同じで、名前はクイズにある店はそこから、無い店だけ name（ja・en）に書く。直したら .github/scripts/build_shops.py を回す（data/shops_map.json と shops.html の一覧ができる）。載せる条件：新しい通学区域の中・客を迎える店・いまも営業していると確かめられた店だけ（src に根拠、checked に確かめた日）。工事会社や自宅兼用らしい所は載せない。携帯番号だけの店は番号を載せない。営業時間・評価・おすすめは載せない。pos は経度・緯度（番地まで分からない店は null。一覧にだけ出る）で、pos_src が osm＝OpenStreetMap、gsi＝国土地理院の住所検索（誤差はおおむね数十m）、mhlw＝厚生労働省の医療情報ネット。同じ建物の店は place を書くと印が1つにまとまる。web は店か会社の公式ページだけ（予約サイト・口コミサイト・SNS は不可）。pay は「こまきプレミアム商品券2026」（2027-04-30 まで）で、koma＝こまペイと紙、paper＝紙だけ。",
  "places": {
   "peare": {
    "ja": "ピアーレ",
@@ -1777,8 +1777,8 @@
    ],
    "pos_src": "osm",
    "addr": "古雅3-83-5",
-   "src": "小牧つーしん（2026年10月。11月中旬に改装開店の予定）",
-   "checked": "2026-12-30",
+   "src": "小牧つーしん（2026年の開店・閉店まとめ。11月に改装開店）",
+   "checked": "2027-01-02",
    "name": {
     "ja": "apollostation 桃花台SS",
     "en": "apollostation Tokadai SS"

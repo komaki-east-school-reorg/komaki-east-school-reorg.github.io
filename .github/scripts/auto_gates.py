@@ -102,8 +102,17 @@ TREND_ALLOWED = re.compile(r"^(data/trends\.json|data/trends_archive\.json|data/
                            r"|data/i18n/pages/[A-Za-z0-9-]+\.[A-Za-z-]+\.json|sitemap\.(?:xml|txt)"
                            r"|data/search/[A-Za-z-]+\.json|data/crosslinks/[a-z0-9-]+\.json|llms\.txt|llms-full\.txt)$")
 
+# お店の一覧の毎日の自動点検（shops-update.yml が --shops で呼ぶ。2027-01-02）。変わってよいのは店の表・覚え書き・外した店の記録と、
+# build_shops.py が書く所、更新履歴の1行、その生成物だけ。出典との照合は shop_job.py take が原典を取り直して済ませている。
+SHOPS_MODE = "--shops" in sys.argv
+SHOPS_LIMIT = {"足した店": 3, "消した店": 3, "直した店": 15}          # 直す：AI は5件まで。残りは公式の一覧の番号と商品券の印（機械だけ）
+SHOPS_ALLOWED = re.compile(r"^(data/shops(?:_watch|_closed|_map)?\.json|shops\.html|data/site-updates\.json|feed\.xml|sitemap\.(?:xml|txt)"
+                           r"|data/search/[A-Za-z-]+\.json|data/crosslinks/[a-z0-9-]+\.json|llms\.txt|llms-full\.txt)$")
+
 
 def is_allowed_path(p):
+    if SHOPS_MODE:
+        return bool(SHOPS_ALLOWED.match(p))
     if TREND_MODE:
         return bool(TREND_ALLOWED.match(p))
     if FOLLOWUP_MODE:
@@ -114,7 +123,7 @@ def is_allowed_path(p):
         return bool(PUBCOM_ALLOWED.match(p))
     return p in ALLOWED or bool(ALLOWED_GENERATED.match(p))
 # 自動化の作業ファイル置き場（検査対象外）
-IGNORE_PREFIXES = ("auto_update/", "report/", "auto_pubcom/", "auto_followup/", "auto_review/", "auto_trend/")
+IGNORE_PREFIXES = ("auto_update/", "report/", "auto_pubcom/", "auto_followup/", "auto_review/", "auto_trend/", "auto_shops/")
 EVIDENCE = "auto_update/evidence.json"
 # 市サイトへのリンクを張ってよいページ（下の7つのみ。PDF直リンク・
 # 個別記事ページは不可）。1つ目＝学校再編（教育総務課）、2つ目＝地域協議会（支え合い
@@ -660,6 +669,57 @@ def check_trend_diff(changed):
                 fail(f"{p}: 「最近の動き」の外が変わっている")
     if len(fails) == n0:
         ok("変わったのは新しい話題と言葉、記録への移しかえだけ")
+
+
+def check_shops_diff(changed):
+    """--shops：店の増減が上限の中で、外した店は記録に残り、クイズの店は残っていること。shops.html は決まった所だけが変わること。"""
+    n0 = len(fails)
+
+    def old(p):
+        r = subprocess.run(["git", "show", "HEAD:" + p], capture_output=True, text=True)
+        return r.stdout if r.returncode == 0 else ""
+
+    def now(p):
+        return open(p, encoding="utf-8").read() if os.path.exists(p) else ""
+    a, b = json.loads(old("data/shops.json")), json.loads(now("data/shops.json"))
+    if {k: v for k, v in a.items() if k != "shops"} != {k: v for k, v in b.items() if k != "shops"}:
+        fail("店の表の説明か建物の名前が変わっている（人が直す所）")
+    x, y = {s["id"]: s for s in a["shops"]}, {s["id"]: s for s in b["shops"]}
+    if len(y) != len(b["shops"]):
+        fail("店の id が二重になっている")
+    body = lambda s: {k: v for k, v in s.items() if k not in ("checked", "src")}
+    gone, new = [i for i in x if i not in y], [i for i in y if i not in x]
+    edit = [i for i in x if i in y and body(x[i]) != body(y[i])]
+    for k, v in (("足した店", new), ("消した店", gone), ("直した店", edit)):
+        if len(v) > SHOPS_LIMIT[k]:
+            fail(f"{k}が多すぎる（{len(v)}件）: {'、'.join(v[:20])}")
+    c0, c1 = json.loads(old("data/shops_closed.json") or '{"shops": []}')["shops"], json.loads(now("data/shops_closed.json") or '{"shops": []}')["shops"]
+    if c1[:len(c0)] != c0 or sorted(s["id"] for s in c1[len(c0):]) != sorted(gone):
+        fail("外した店と、記録（shops_closed.json）が合わない")
+    quiz = {f["id"] for f in json.loads(now("data/quiz_facts.json"))["facts"]} | set(json.loads(now("data/quiz_meta.json")).get("spots", {}).values())
+    for i in gone:
+        if i in quiz:
+            fail(f"クイズに出てくる店 {i} が消えている")
+    for i in edit:
+        if x[i].get("kind") != y[i].get("kind") or ("name" in x[i]) != ("name" in y[i]):
+            fail(f"{i}: 種類か、名前の持ち方が変わっている（人が直す所）")
+    for i in new + edit:
+        s = y[i]
+        t = json.dumps(s, ensure_ascii=False)
+        if re.search(r"0[789]0-\d{4}|ソラミミ|[<>]", t) or not re.fullmatch(r"(?:https?://[^\s\"]{4,150})?", s.get("web", "")):
+            fail(f"{i}: 載せない決まりのもの（携帯の番号・タグなど）が入っている")
+    if "shops.html" in changed:
+        def cut(t):
+            t = re.sub(r"(<!-- LIVE:(shops|shop-pins):BEGIN[^>]*-->).*?(<!-- LIVE:\2:END -->)", r"\1\3", t, flags=re.S)
+            t = re.sub(r'(<b class="sh-num(?:-koma|-paper)?">)\d+', r"\1", t)
+            return re.sub(r'(data-i18n="shops_src" data-fill="d=@)[^<]*', r"\1", t)
+        if cut(old("shops.html")) != cut(now("shops.html")):
+            fail("shops.html: 店の一覧・印・数・点検の日の外が変わっている")
+    r = subprocess.run([sys.executable, ".github/scripts/build_shops.py", "--check"], capture_output=True, text=True)
+    if r.returncode:
+        fail("店の表とページ・地図が合わない: " + (r.stdout + r.stderr)[-300:])
+    if len(fails) == n0:
+        ok(f"店の増減は決まりの中（足した {len(new)}・直した {len(edit)}・消した {len(gone)}）")
 
 
 def main():
@@ -1775,10 +1835,13 @@ def main():
                 today = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).date()
                 for it in cur[:k]:
                     # 要約ページの作成（--pubcom-summary）では build_pubcom_pages.py が auto_key つきの1行を足す
-                    keys22 = {"date", "type", "ja", "en", "link"} | set(TR22) | ({"auto_key"} if PUBCOM_MODE else set())
+                    keys22 = {"date", "type", "ja", "en", "link"} | set(TR22) | ({"auto_key"} if PUBCOM_MODE or SHOPS_MODE else set())
                     if not isinstance(it, dict) or set(it) - keys22:
                         bad22.append(f"使えるのは {' / '.join(sorted(keys22))} だけ: {it!r}"[:160]); continue
-                    if "auto_key" in it and not re.fullmatch(r"pubcom-(?:summary|result):\d+", str(it["auto_key"])):
+                    if SHOPS_MODE:
+                        if it.get("auto_key") != f"shops:{it.get('date')}" or it.get("link") != "shops.html#find":
+                            bad22.append(f"お店の自動点検が足せるのは auto_key が shops:<日付> の行だけ: {it!r}"[:160])
+                    elif "auto_key" in it and not re.fullmatch(r"pubcom-(?:summary|result):\d+", str(it["auto_key"])):
                         bad22.append(f"auto_key は pubcom-summary:<ID> / pubcom-result:<ID> だけ: {it['auto_key']!r}")
                     if "link" in it and not re.fullmatch(r"(?:pubcom/\d+|[a-z0-9-]+)\.html(#[A-Za-z0-9_-]+)?", str(it["link"])):
                         bad22.append(f"link はサイト内の「ページ.html(#id)」だけ: {it['link']!r}"[:160])
@@ -1831,6 +1894,8 @@ def main():
             ok(f"出典は check 33 で確認済み（{', '.join(cases)}）")
     elif TREND_MODE:
         check_trend_diff(changed)
+    elif SHOPS_MODE:
+        check_shops_diff(changed)
     elif FOLLOWUP_MODE:
         if "data/followups.json" not in changed:
             fail("「その後」の更新なのに data/followups.json の変更が無い")

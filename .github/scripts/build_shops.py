@@ -118,6 +118,12 @@ def page():
             raise SystemExit(f"{PAGE} に LIVE:{name} の印が無い")
     for cls, v in (("sh-num", sum(n.values())), ("sh-num-koma", n["koma"]), ("sh-num-paper", n["paper"])):
         t = re.sub(rf'(<b class="{cls}">)\d*(</b>)', rf"\g<1>{v}\g<2>", t)
+    d = max(s["checked"] for s in load("data/shops.json")["shops"])          # 「最後の点検」の日
+    y, m, dd = map(int, d.split("-"))
+    src = E(load("data/i18n/ja.json")["shops_src"].replace("{d}", f"{y}年{m}月{dd}日"))
+    t, c = re.subn(r'(data-i18n="shops_src" data-fill="d=@)[\d-]*(">)[^<]*', lambda m: m[1] + d + m[2] + src, t)
+    if c != 1:
+        raise SystemExit(f"{PAGE} に shops_src の文が無い")
     return t
 
 

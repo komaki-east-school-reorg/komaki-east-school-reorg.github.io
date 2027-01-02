@@ -13,7 +13,7 @@
 
 ### 喫茶店・飲食店（`data-layer="food"`、2026-12-19 ユーザー指示）
 
-- **元は `data/shops.json`（手で直す）→ `build_shops.py` → `data/shops_map.json`（自動生成）。** 名前と町はクイズ（`quiz_facts.json`・`data/quiz/*.json`）と同じものを使い、クイズに無い店（全国チェーンなど）だけ `name` を書く。**クイズの店（種類 cafe・food・bakery の事実）は必ず地図にも載せる**（`site_lint.py` の `shop_spots` が、片方だけの店・種類や町の食い違い・区域の外・確かめて1年過ぎた店を知らせる）。店が閉店・改名したら両方直す。
+- **元は `data/shops.json`（手でも直せる。毎日 `shops-update.yml` が点検して直す。`pipelines.md`）→ `build_shops.py` → `data/shops_map.json`（自動生成）。** 名前と町はクイズ（`quiz_facts.json`・`data/quiz/*.json`）と同じものを使い、クイズに無い店（全国チェーンなど）だけ `name` を書く。**クイズの店（種類 cafe・food・bakery の事実）は必ず地図にも載せる**（`site_lint.py` の `shop_spots` が、片方だけの店・種類や町の食い違い・区域の外・確かめて1年過ぎた店を知らせる）。店が閉店・改名したら両方直す。
 - 載せるのは**新しい通学区域の中で、営業を確かめられた店だけ**（`src` に根拠、`checked` に日付）。個人店もチェーンも載せる。電話・営業時間・評価・店へのリンク・推薦に見える言葉は載せない。シリウス（大山）は公式ページに「休業中」とあるので載せていない。ソラミミPAN は扱わない。
 - **位置**：OpenStreetMap にあればそれ（`pos_src: osm`）、無ければ国土地理院の住所検索（`gsi`。`https://msearch.gsi.go.jp/address-search/AddressSearch?q=小牧市…`）。番地まで出れば数十mの差（OpenStreetMap にもある4か所で16〜62m）。グーグルマップや食べログからは取り込まない。
 - 画面：選んだときだけデータを読む。同じ番地・同じ建物の店は印を1つにまとめる。地図の下に名前の一覧（キーボードと読み上げでも使える）、選ぶと4倍に拡大して店の案内（`#bus-map-food-info`）を出す。全体表示で店名が重なる店は、拡大するまで名前を出さない（`.bmf-tight`）。

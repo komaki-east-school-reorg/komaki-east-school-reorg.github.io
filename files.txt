@@ -224,12 +224,21 @@ data/pubcom_gen/cases/<ID>.json  案件ごとの箇所の中身（案に書い�
 .github/scripts/test_pubcom_read.py  「書いた文から箇所を選ぶ」と要旨の当たりを、見本 pubcom_read_samples.json と実ブラウザで測る（手元で使う）
 .github/scripts/make_near_table.py  言葉の近さの表を作り直す（ふだんは回さない）
 .github/scripts/check_pubcom_gen.py  上の中身を決定的に検査（原文・数字・資料の範囲の実在、言語のそろい、誘う言い方）
-data/shops.json       東部のお店の表（約150件。手で直す。毎日の自動点検 shops-update.yml は準備中）。shops.html・対象エリアの地図・クイズの共通の元。住所・位置・営業を確かめた根拠と日付。
+data/shops.json       東部のお店の表（約150件。手でも直せる。毎日 shops-update.yml が点検して直す）。shops.html・対象エリアの地図・クイズの共通の元。住所・位置・営業を確かめた根拠と日付。
 data/map_points.json  対象エリアの地図に載せる点（学校・施設・公園・コンビニ・活動できる場所）の台帳。手で直す。
 .github/scripts/build_map_points.py  上の台帳を data/bus_map.geojson に書き込む（ベースは変えない）。--check あり。
 .github/scripts/map_candidates.py  月1回 OpenStreetMap と見くらべ、足す・消す候補を作る（map-info.yml）。
 data/live/_map_osm_seen.json  前回見くらべたときの OpenStreetMap の控え（自動生成）。
 data/shops_map.json   地図が読む形（build_shops.py が自動生成。手で直さない）。
+data/shops_watch.json  お店の自動点検の覚え書き（最後に読めた日と件数、載せないと決めた所、調べた日。shop_job.py が書く）。
+data/shops_closed.json 一覧から外したお店の記録（shop_job.py が書く。画面には出ない。最初に外したときにできる）。
+.github/workflows/shops-update.yml  お店の一覧の毎日の自動点検（公式の一覧との見くらべ→候補がある日と月曜だけ AI→検査→監査→自動マージ。2027-01-02）
+.github/scripts/shop_job.py  上の点検の AI を使わない部分。plan＝見くらべ、take＝出典を取り直して1件ずつ確かめ、合ったものだけ入れる
+data/trends.json      各ページの「最近の動き」と、お店ページの「言葉のメモ」の台帳（2026-12-30。trend-update.yml が足す）。
+data/trends_archive.json  「最近の動き」から下げた話題の記録（自動。画面には出ない）。
+.github/workflows/trend-update.yml  上の台帳に、毎日3ページずつ新しい話題を足す（起案AI→検査→監査AI→自動マージ）
+.github/scripts/trend_job.py  上の起案の出典を取り直して確かめる（plan・take）
+.github/scripts/build_trends.py  台帳から各ページの LIVE:trend・LIVE:words の中を書く。--check あり。
 .github/scripts/build_shops.py  data/shops.json とクイズのデータから data/shops_map.json を作る。--check あり。
 data/quiz_meta.json  クイズの問題の難しさ（1〜5）と、かんたん→むずかしいに並べたつながり（手で直す）
 data/quiz_facts.json クイズの「組み立てる問題」の元（手で直す）。確かめた事実（町・種類・年・月）と14言語＋こどもむけの名前、型 gt_*。js/quiz.js の QUIZ GEN が出題のたびに問題を組み立てる（2026-11-28）

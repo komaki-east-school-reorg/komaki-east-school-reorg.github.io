@@ -141,6 +141,7 @@
   data/shops.json の web（店か会社の公式ページ）と、商品券の案内 https://komaki-navi.jp/premium/about/、
   移動スーパーの紹介（愛知県）https://www.pref.aichi.jp/soshiki/shogyo/katsudotaisho2024-komaki.html だけ。
   口コミ・予約・地図・SNS のサイトは不可。評価・おすすめ・営業時間・個人名・個人の携帯番号は載せない。
+  毎日の自動点検（shops-update.yml）も同じ決まり。「閉店」と書いた出典があるときだけ一覧から外す。
 
 ■ 別枠：「最近の動き」と「言葉のメモ」（2026-12-30 ユーザー決定）
   data/trends.json の src にある URL だけを、その話題を載せるページで使う。新聞・専門メディアも使ってよいが、
