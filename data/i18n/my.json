@@ -4075,6 +4075,10 @@
   "td_g_toshi": "City planning",
   "td_g_kansa": "Audits and checks",
   "td_g_teian": "Residents’ proposals",
+  "td_g_renshu": "Practice and coaching",
+  "td_g_kega": "Preventing injury and heat illness",
+  "td_g_shumoku": "Events and competitions",
+  "td_g_bunka": "Arts and culture",
   "td_g_heiko": "ကျောင်းပိတ်ခြင်းနှင့် အမှတ်တရများ",
   "td_g_atochi": "ကျောင်းနေရာဟောင်းများ ပြန်လည်အသုံးချခြင်း",
   "td_g_chizu": "မြေပုံနှင့် ဒေတာ",
@@ -4137,6 +4141,7 @@
   "trend_schedule_plan_h": "Latest: Planning and Managing Schedules<small>計画の立て方と進め方の管理 — 最近の動き</small>",
   "trend_community_method_h": "Latest: New Methods in Community Building and City Planning<small>まちづくりと都市計画の新しい方法 — 最近の動き</small>",
   "trend_review_audit_h": "Latest: New Ways to Audit, Review and Propose<small>行政の監査・検証と提案の新しい方法 — 最近の動き</small>",
+  "trend_clubs_skill_h": "Latest: New Ways to Practice Sports and Arts<small>スポーツ・文化の活動と練習の新しい方法 — 最近の動き</small>",
   "trend_review_h": "ကလေးများ ကြီးပြင်းရာမြို့ — မကြာသေးမီ အခြေအနေ<small>Latest: Towns Where Children Grow Up</small>",
   "trend_analysis_h": "သင်ယူမှုအရည်အသွေးနှင့် အနာဂတ်သင်ခန်းစာများ — မကြာသေးမီ အခြေအနေ<small>Latest: Quality of Learning</small>",
   "trend_naze_h": "အစီအစဉ်ရေးဆွဲပုံနှင့် အများသုံးအဆောက်အအုံများ — မကြာသေးမီ အခြေအနေ<small>Latest: Planning and Public Facilities</small>",
@@ -4691,5 +4696,13 @@
   "td_review_audit_261006a_t": "Nagano Prefecture lets people vote on residents’ proposals for the budget",
   "td_review_audit_261006a_p": "The system began in fiscal 2026. The prefecture picked 10 of 159 proposals and took votes in September through its official LINE account. The top 5 will be considered for next year’s budget. It also plans to look at whether the others can be used in existing projects and publish the result.",
   "td_review_audit_260430a_t": "Tokyo’s auditors use data analysis and AI to prepare",
-  "td_review_audit_260430a_p": "The audit office uses data analysis tools before an audit to work out which points deserve a close look. It also plans to build AI apps for its work and train its staff. The aim is to cut the workload and raise the quality of audits."
+  "td_review_audit_260430a_p": "The audit office uses data analysis tools before an audit to work out which points deserve a close look. It also plans to build AI apps for its work and train its staff. The aim is to cut the workload and raise the quality of audits.",
+  "td_clubs_skill_261225a_t": "Local clubs show their ideas on video: 5 entries reach the final",
+  "td_clubs_skill_261225a_p": "Videos from 5 local governments, Nagoya among them, passed the first round of a Japan Sports Agency contest. Kesennuma, Miyagi shows boys’ volleyball practice across schools, with taxis for getting there. Hayashima, Okayama shows local instructors joining baseball and brass band. The videos are due online from late January 2027.",
+  "td_clubs_skill_260127a_t": "Japan’s guide to preventing sports injuries: 5 booklets by role",
+  "td_clubs_skill_260127a_p": "In January 2026 the Japan Sports Agency released a trial edition of safety guidance common to all sports. There are separate booklets for players, coaches, event organizers and others. It covers warming up, preventing heat illness and choosing the season and time of day for events, and says coaches must not force overly hard training.",
+  "td_clubs_skill_260105a_t": "Toyota City, Aichi tries AI form checks and remote coaching",
+  "td_clubs_skill_260105a_p": "The soft tennis and track clubs at Inabu Junior High, a school in the hills, ran a trial from January to March 2026. Students film their own movements and compare them with model videos in an app. The track club also gets an online lesson once a week from a remote coach. The plan was to check whether skills improve and students are satisfied.",
+  "td_clubs_skill_251205a_t": "Nagano links mountain schools in “online clubs”",
+  "td_clubs_skill_251205a_p": "Media report a trial in 5 towns and cities where coaches are hard to find. Students learn basketball, badminton, track and dance on screen from a pro team, a university, a dance school and others. It ran from October 2025 to February 2026, and the lessons learned are to shape what comes next."
 }

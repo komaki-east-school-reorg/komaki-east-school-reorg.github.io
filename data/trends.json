@@ -97,14 +97,14 @@
    "ill": "handshake"
   },
   "clubs": {
-   "theme": "部活動の地域展開。国の方針と費用の支え、各地の地域クラブ、指導者の確保と研修、文化部、子どもの体験の差を小さくする取組",
+   "theme": "部活動の地域展開。国の方針と費用の支え、各地の地域クラブ、指導者の確保と研修、文化部、子どもの体験の差を小さくする取組。⚠️ 練習や指導の新しい方法・技術、種目や大会のルール、けがと暑さの予防は clubs-skill の話題なので、ここでは扱わない",
    "tags": [
     "kuni",
     "jirei",
     "hiyo"
    ],
    "looked": "2027-01-01",
-   "wrap": "section-alt",
+   "wrap": "section",
    "ill": "sports"
   },
   "council": {
@@ -356,6 +356,21 @@
    "looked": "2027-01-02",
    "wrap": "section",
    "ill": "magnifier"
+  },
+  "clubs-skill": {
+   "host": "clubs",
+   "mark": "skill",
+   "theme": "中学生のスポーツと文化の活動・練習と、その種目についての新しい取り組み・技術・手法。動画やAIでの動きの確認、遠隔での指導、短い時間で上達する練習、けが・熱中症の予防、種目のルールや大会の時期・形の見直し、いろいろな種目を体験する活動、新しい種目、吹奏楽・合唱・美術・演劇・ダンス・科学・将棋などの文化の活動での新しい練習や発表の方法、海外の例。スポーツと文化の両方から選び、片方にかたよらせない。特定の会社や道具をすすめない。⚠️ 国の方針・費用・クラブの運営は clubs の話題、プロの試合の結果と球場の話は扱わない",
+   "tags": [
+    "renshu",
+    "kega",
+    "shumoku",
+    "bunka",
+    "sekai"
+   ],
+   "looked": "2027-01-02",
+   "wrap": "section-alt",
+   "ill": "classroom"
   }
  },
  "items": [
@@ -1338,6 +1353,62 @@
      "name": "東京都",
      "url": "https://shintosei.metro.tokyo.lg.jp/leading-project/leading-project-31/",
      "q": "監査の事前準備における着眼点の整理等に活用し"
+    }
+   ]
+  },
+  {
+   "id": "clubs_skill_261225a",
+   "page": "clubs-skill",
+   "tag": "shumoku",
+   "date": "2026-12-25",
+   "added": "2027-01-02",
+   "src": [
+    {
+     "name": "スポーツ庁",
+     "url": "https://www.mext.go.jp/sports/b_menu/sports/mcatetop01/list/jsa_00037.html",
+     "q": "タクシーを活用した移動支援など"
+    }
+   ]
+  },
+  {
+   "id": "clubs_skill_260127a",
+   "page": "clubs-skill",
+   "tag": "kega",
+   "date": "2026-01-27",
+   "added": "2027-01-02",
+   "src": [
+    {
+     "name": "スポーツ庁",
+     "url": "https://www.mext.go.jp/sports/b_menu/houdou/31/09/1421070_00032.htm",
+     "q": "日常的な体づくりや準備運動・体調調整の重要性"
+    }
+   ]
+  },
+  {
+   "id": "clubs_skill_260105a",
+   "page": "clubs-skill",
+   "tag": "renshu",
+   "date": "2026-01-05",
+   "added": "2027-01-02",
+   "src": [
+    {
+     "name": "豊田市",
+     "url": "https://www.city.toyota.aichi.jp/pressrelease/1072647/1072667.html",
+     "q": "日常の練習で生徒、教員及び地域指導者が活用します"
+    }
+   ]
+  },
+  {
+   "id": "clubs_skill_251205a",
+   "page": "clubs-skill",
+   "tag": "renshu",
+   "date": "2025-12-05",
+   "added": "2027-01-02",
+   "src": [
+    {
+     "name": "こどもとIT",
+     "url": "https://edu.watch.impress.co.jp/docs/news/2068651.html",
+     "q": "オンラインクラブ活動によって地域クラブの新しい形を検証する"
     }
    ]
   }

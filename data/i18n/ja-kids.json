@@ -4075,6 +4075,10 @@
   "td_g_toshi": "まちの 計画",
   "td_g_kansa": "たしかめる しくみ",
   "td_g_teian": "みんなの ていあん",
+  "td_g_renshu": "れんしゅうの ほうほう",
+  "td_g_kega": "けがと あつさを ふせぐ",
+  "td_g_shumoku": "しゅもくと 大会",
+  "td_g_bunka": "ぶんかの 活動",
   "td_g_heiko": "学校（がっこう）が なくなる ことと おもいで",
   "td_g_atochi": "学校（がっこう）の あとちの つかいかた",
   "td_g_chizu": "ちずと データ",
@@ -4137,6 +4141,7 @@
   "trend_schedule_plan_h": "計画の たてかたと すすめかた — さいきんの うごき<small>Latest: Planning and Managing Schedules</small>",
   "trend_community_method_h": "まちづくりの ほうほう — さいきんの うごき<small>Latest: New Methods</small>",
   "trend_review_audit_h": "しごとを たしかめる ほうほう — さいきん<small>Latest: Audits and Proposals</small>",
+  "trend_clubs_skill_h": "れんしゅうの 新しい ほうほう — さいきん<small>Latest: Sports and Arts Practice</small>",
   "trend_review_h": "子どもが そだつ まち — さいきんの うごき<small>Latest: Towns Where Children Grow Up</small>",
   "trend_analysis_h": "まなびの 質と これからの じゅぎょう — さいきんの うごき<small>Latest: Quality of Learning</small>",
   "trend_naze_h": "計画の つくりかたと みんなの しせつ — さいきんの うごき<small>Latest: Planning and Public Facilities</small>",
@@ -4691,5 +4696,13 @@
   "td_review_audit_261006a_t": "長野県、みんなの ていあんを とうひょうで えらぶ",
   "td_review_audit_261006a_p": "159の ていあんから 10に しぼって、9月に とうひょうを しました。上から 5つは、よさんに 入れるか 考えます。",
   "td_review_audit_260430a_t": "東京都、AIで たしかめる しごとを たすける",
-  "td_review_audit_260430a_p": "しらべる 前に、どこを よく 見るかを データで せいりします。しごとを へらして、よく たしかめるためです。"
+  "td_review_audit_260430a_p": "しらべる 前に、どこを よく 見るかを データで せいりします。しごとを へらして、よく たしかめるためです。",
+  "td_clubs_skill_261225a_t": "ちいきクラブの くふうを どうがで しょうかい",
+  "td_clubs_skill_261225a_p": "5つの まちが えらばれました。学校を こえて あつまる バレーボールや、すいそうがくの ようすが 見られます。2027年1月の おわりごろから 見られる よていです。",
+  "td_clubs_skill_260127a_t": "けがを ふせぐ 国の 手びき",
+  "td_clubs_skill_260127a_p": "する人、おしえる人などに 分けて 5さつ あります。あつさへの そなえや、きつすぎる れんしゅうを させないことも 書いてあります。",
+  "td_clubs_skill_260105a_t": "豊田市、AIで うごきを たしかめる れんしゅう",
+  "td_clubs_skill_260105a_p": "中学校の ソフトテニスぶと りくじょうぶが ためしました。じぶんの うごきを とって、おてほんと くらべます。とおくの 先生にも オンラインで ならいます。",
+  "td_clubs_skill_251205a_t": "長野県、ネットで ならう「オンラインクラブ」",
+  "td_clubs_skill_251205a_p": "5つの まちで ためしたと ほうじられています。バスケットボールや ダンスなどを、プロの チームや 大学の 人から、がめんで ならいます。"
 }

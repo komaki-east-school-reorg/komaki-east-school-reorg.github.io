@@ -4075,6 +4075,10 @@
   "td_g_toshi": "都市計画",
   "td_g_kansa": "監査と点検",
   "td_g_teian": "住民の提案",
+  "td_g_renshu": "練習と指導の方法",
+  "td_g_kega": "けがと暑さを防ぐ",
+  "td_g_shumoku": "種目と大会",
+  "td_g_bunka": "文化の活動",
   "td_g_heiko": "閉校と思い出",
   "td_g_atochi": "跡地の活用",
   "td_g_chizu": "地図とデータ",
@@ -4137,6 +4141,7 @@
   "trend_schedule_plan_h": "計画の立て方と進め方の管理 — 最近の動き<small>Latest: Planning and Managing Schedules</small>",
   "trend_community_method_h": "まちづくりと都市計画の新しい方法 — 最近の動き<small>Latest: New Methods in Community Building and City Planning</small>",
   "trend_review_audit_h": "行政の監査・検証と提案の新しい方法 — 最近の動き<small>Latest: New Ways to Audit, Review and Propose</small>",
+  "trend_clubs_skill_h": "スポーツ・文化の活動と練習の新しい方法 — 最近の動き<small>Latest: New Ways to Practice Sports and Arts</small>",
   "trend_review_h": "子どもが育つまち — 最近の動き<small>Latest: Towns Where Children Grow Up</small>",
   "trend_analysis_h": "学びの質とこれからの授業 — 最近の動き<small>Latest: Quality of Learning</small>",
   "trend_naze_h": "計画のつくり方と公共施設 — 最近の動き<small>Latest: Planning and Public Facilities</small>",
@@ -4691,5 +4696,13 @@
   "td_review_audit_261006a_t": "長野県、住民の提案を投票で選び予算を考える",
   "td_review_audit_261006a_p": "2026年度に始めた制度です。寄せられた159件から県が10件を選び、9月に県の公式LINEで投票を受け付けました。上位5件は来年度の予算に入れるかを検討し、選ばれなかった提案も今ある事業で生かせないか調べて公表するとしています。",
   "td_review_audit_260430a_t": "東京都の監査、データ分析とAIで下調べを助ける",
-  "td_review_audit_260430a_p": "監査事務局は、監査に入る前に、どこをよく見るべきかを整理する作業にデータ分析の道具を使っています。仕事で使うAIのアプリを作り、職員の研修も行う計画です。手間を減らし、監査の質を高めるのがねらいです。"
+  "td_review_audit_260430a_p": "監査事務局は、監査に入る前に、どこをよく見るべきかを整理する作業にデータ分析の道具を使っています。仕事で使うAIのアプリを作り、職員の研修も行う計画です。手間を減らし、監査の質を高めるのがねらいです。",
+  "td_clubs_skill_261225a_t": "地域クラブの工夫を動画で紹介、名古屋市など5作品が最終審査へ",
+  "td_clubs_skill_261225a_p": "スポーツ庁が募った動画の一次審査を、5つの自治体が通りました。宮城県気仙沼市は、学校をこえて集まる男子バレーボールの練習と、タクシーでの送り迎えを紹介しています。岡山県早島町は、野球や吹奏楽に地域の指導員が加わる様子を伝えます。動画は2027年1月下旬から公開の予定です。",
+  "td_clubs_skill_260127a_t": "けがや事故を防ぐ国の手引き、立場ごとに5冊",
+  "td_clubs_skill_260127a_p": "スポーツ庁は2026年1月、どの種目にも共通する安全の手引きの試行版を公表しました。する人、教える人、大会を開く人などに分かれています。体の準備、熱中症の予防、大会の時期や時間帯の決め方のほか、必要以上にきつい練習を強いてはならないことも示しています。",
+  "td_clubs_skill_260105a_t": "愛知県豊田市、AIで動きを確かめる練習と遠隔の指導を試す",
+  "td_clubs_skill_260105a_p": "山あいの稲武中学校のソフトテニス部と陸上部が、2026年1月から3月まで試しました。自分の動きを撮って手本の動画と比べるアプリを使い、陸上部は週1回、離れた所にいる指導者からもオンラインで教わります。上達に役立つか、生徒が満足できるかを調べる計画です。",
+  "td_clubs_skill_251205a_t": "長野県、山あいの学校をネットで結ぶ「オンラインクラブ」",
+  "td_clubs_skill_251205a_p": "指導者が見つかりにくい5つの市町で、バスケットボール、バドミントン、陸上、ダンスを、プロのチームや大学、ダンス教室などから画面ごしに教わる取り組みが報じられています。2025年10月から2026年2月まで試し、良い点と課題をその後の進め方に生かすとしています。"
 }
