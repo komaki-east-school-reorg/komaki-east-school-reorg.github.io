@@ -4259,7 +4259,7 @@
   "shops_pop_h": "Bu konumdakiler",
   "shops_map_tip": "Orada ne olduğunu görmek için bir işarete dokunun. Sayılı işaret, aynı binada birden fazla yer olduğunu gösterir.",
   "shops_map_note": "Yaklaşık konumları gösteren bir krokidir; birkaç on metre sapma olabilir. Adres numarası bilinmeyen yerler yalnızca listede yer alır.",
-  "shops_src": "Kaynaklar: her dükkânın resmî internet sitesi, 2026 Komaki Premium Kuponları'nı kabul eden dükkânların listesi, Peare Tokadai ve MEGA Don Quijote UNY Tokadai'nin mağaza rehberleri, Tokai-Hokuriku Bölgesel Sağlık ve Refah Bürosu'nun sağlık kuruluşları listesi, Japan Post'un rehberi ve Komaki Tsushin (açılış ve kapanış haberleri). {d} tarihinde kontrol edildi.",
+  "shops_src": "🔄 Bu listeyi her gün resmî listelerle karşılaştırıyor, bir açılış veya kapanış doğrulandığında düzeltiyoruz. Kaynaklar: her mağazanın resmî web sitesi, Komaki Premium Kuponları 2026’yı kabul eden mağazaların listesi, Peare Tokadai ve MEGA Don Quijote UNY Tokadai’nin mağaza rehberleri, Tokai-Hokuriku Bölge Sağlık ve Refah Bürosu’nun sağlık kuruluşları listesi, Japan Post rehberi ve Komaki Tsushin (açılış ve kapanış haberleri). Son kontrol: {d}.",
   "shops_kp_h": "KomaPay ve premium kuponlar<small>KomaPay and Premium Vouchers</small>",
   "shops_kp_lead": "2026 mali yılında, Komaki'deki üye dükkânlarda geçen Komaki Premium Kuponları kâğıt olarak çıkarılmanın yanı sıra, deneme amacıyla akıllı telefonla ödenen KomaPay adlı elektronik sürümüyle de çıkarıldı.",
   "shops_kp_l1": "10.000 yene 12.000 yenlik kupon alınır (%20 ek değer). Uygulama sürümünden ve kâğıt sürümden 60.000'er set çıkarıldı.",

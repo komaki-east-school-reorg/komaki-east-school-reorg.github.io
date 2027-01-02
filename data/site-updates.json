@@ -4,9 +4,21 @@
     {
       "date": "2027-01-02",
       "type": "feature",
-      "link": "shops.html#find",
       "ja": "お店の一覧を、公式の一覧などと毎日見くらべて直す仕組みを開始",
-      "en": "Shop list now compared with official lists and updated every day"
+      "en": "Shop list now compared with official lists and updated every day",
+      "pt": "Lista de lojas comparada todos os dias com listas oficiais e corrigida",
+      "vi": "Bắt đầu đối chiếu danh sách cửa hàng với danh sách chính thức mỗi ngày để sửa lại",
+      "tl": "Listahan ng mga tindahan, inihahambing na araw-araw sa mga opisyal na listahan at itinatama",
+      "es": "Lista de tiendas comparada a diario con listas oficiales y corregida",
+      "zh": "开始每天将店铺名单与官方名单对照并更正",
+      "id": "Daftar toko kini dibandingkan dengan daftar resmi setiap hari dan diperbaiki",
+      "ko": "가게 목록을 매일 공식 목록과 비교해 고치는 체계 시작",
+      "ne": "पसल सूचीलाई हरेक दिन आधिकारिक सूचीसँग तुलना गरी सच्याउने व्यवस्था सुरु",
+      "tr": "Mağaza listesi artık her gün resmî listelerle karşılaştırılıp düzeltiliyor",
+      "my": "ဆိုင်စာရင်းကို နေ့စဉ် တရားဝင်စာရင်းများနှင့် နှိုင်းယှဉ်ပြီး ပြင်ဆင်သည့်စနစ် စတင်",
+      "ur": "دکانوں کی فہرست کا روزانہ سرکاری فہرستوں سے موازنہ اور درستی کا نظام شروع",
+      "th": "เริ่มเทียบรายชื่อร้านค้ากับรายการทางการทุกวันและแก้ไขให้ถูกต้อง",
+      "link": "shops.html#find"
     },
     {
       "date": "2027-01-02",

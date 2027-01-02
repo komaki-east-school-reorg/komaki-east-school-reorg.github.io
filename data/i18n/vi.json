@@ -4259,7 +4259,7 @@
   "shops_pop_h": "Tại địa điểm này",
   "shops_map_tip": "Nhấn vào một dấu để xem có gì ở đó. Dấu có số cho biết nhiều nơi cùng nằm trong một tòa nhà.",
   "shops_map_note": "Đây là bản đồ phác thảo cho biết vị trí gần đúng, có thể lệch vài chục mét. Những nơi không rõ số nhà chỉ có trong danh sách.",
-  "shops_src": "Nguồn: trang web chính thức của từng cửa hàng, danh sách cửa hàng chấp nhận Phiếu mua hàng ưu đãi Komaki 2026, hướng dẫn cửa hàng của Peare Tokadai và MEGA Don Quijote UNY Tokadai, danh sách cơ sở y tế của Cục Y tế và Phúc lợi vùng Tokai-Hokuriku, hướng dẫn của Bưu điện Nhật Bản và Komaki Tsushin (bài về khai trương và đóng cửa). Đã kiểm tra vào {d}.",
+  "shops_src": "🔄 Mỗi ngày chúng tôi đối chiếu danh sách này với các danh sách chính thức và sửa lại khi xác nhận có cửa hàng mở hoặc đóng cửa. Nguồn: trang web chính thức của từng cửa hàng, danh sách cửa hàng chấp nhận Phiếu mua hàng Premium Komaki 2026, hướng dẫn cửa hàng của Peare Tokadai và MEGA Don Quijote UNY Tokadai, danh sách cơ sở y tế của Cục Y tế và Phúc lợi khu vực Tokai-Hokuriku, hướng dẫn của Bưu điện Nhật Bản và Komaki Tsushin (các bài về việc mở và đóng cửa hàng). Lần kiểm tra gần nhất: {d}.",
   "shops_kp_h": "KomaPay và phiếu mua hàng ưu đãi<small>KomaPay and Premium Vouchers</small>",
   "shops_kp_lead": "Trong năm tài khóa 2026, Phiếu mua hàng ưu đãi Komaki, dùng được tại các cửa hàng thành viên trong thành phố Komaki, được phát hành dưới dạng giấy và cũng được thử nghiệm bản trên điện thoại thông minh có tên KomaPay.",
   "shops_kp_l1": "10.000 yên mua được phiếu trị giá 12.000 yên (ưu đãi thêm 20%). Mỗi loại, bản ứng dụng và bản giấy, phát hành 60.000 bộ.",

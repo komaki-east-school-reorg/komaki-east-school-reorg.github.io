@@ -4259,7 +4259,7 @@
   "shops_pop_h": "En este lugar",
   "shops_map_tip": "Toca un marcador para ver qué hay allí. Un marcador con número indica que varios lugares comparten un edificio.",
   "shops_map_note": "Es un mapa esquemático con ubicaciones aproximadas, que pueden desviarse varias decenas de metros. Los lugares sin número de dirección solo aparecen en la lista.",
-  "shops_src": "Fuentes: el sitio web oficial de cada tienda, la lista de comercios que aceptan los Vales Premium Komaki 2026, las guías de tiendas de Peare Tokadai y MEGA Don Quijote UNY Tokadai, la lista de instituciones médicas de la Oficina Regional de Salud y Bienestar de Tokai-Hokuriku, la guía de Correos de Japón y Komaki Tsushin (artículos sobre aperturas y cierres). Verificado el {d}.",
+  "shops_src": "🔄 Comparamos esta lista todos los días con listas oficiales y la corregimos cuando se confirma una apertura o un cierre. Fuentes: el sitio web oficial de cada tienda, la lista de comercios que aceptan los Vales Premium de Komaki 2026, las guías de tiendas de Peare Tokadai y MEGA Don Quijote UNY Tokadai, la lista de instituciones médicas de la Oficina Regional de Salud y Bienestar de Tokai-Hokuriku, la guía de Correos de Japón y Komaki Tsushin (artículos sobre aperturas y cierres). Última revisión: {d}.",
   "shops_kp_h": "KomaPay y vales premium<small>KomaPay and Premium Vouchers</small>",
   "shops_kp_lead": "En el año fiscal 2026, los Vales Premium de Komaki, que se aceptan en los comercios adheridos de la ciudad, se emitieron en papel y también, como prueba, en una versión para celular llamada KomaPay.",
   "shops_kp_l1": "Con 10.000 yenes se obtienen vales por 12.000 yenes (un 20 % adicional). Se emitieron 60.000 juegos de la versión en aplicación y 60.000 de la versión en papel.",

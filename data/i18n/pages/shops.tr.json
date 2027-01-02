@@ -211,7 +211,7 @@
   "shops_q": "Ada veya adrese göre ara",
   "shops_q_ph": "örn. ekmek, Koga, diş hekimi",
   "shops_reset": "Filtreleri temizle",
-  "shops_src": "Kaynaklar: her dükkânın resmî internet sitesi, 2026 Komaki Premium Kuponları'nı kabul eden dükkânların listesi, Peare Tokadai ve MEGA Don Quijote UNY Tokadai'nin mağaza rehberleri, Tokai-Hokuriku Bölgesel Sağlık ve Refah Bürosu'nun sağlık kuruluşları listesi, Japan Post'un rehberi ve Komaki Tsushin (açılış ve kapanış haberleri). {d} tarihinde kontrol edildi.",
+  "shops_src": "🔄 Bu listeyi her gün resmî listelerle karşılaştırıyor, bir açılış veya kapanış doğrulandığında düzeltiyoruz. Kaynaklar: her mağazanın resmî web sitesi, Komaki Premium Kuponları 2026’yı kabul eden mağazaların listesi, Peare Tokadai ve MEGA Don Quijote UNY Tokadai’nin mağaza rehberleri, Tokai-Hokuriku Bölge Sağlık ve Refah Bürosu’nun sağlık kuruluşları listesi, Japan Post rehberi ve Komaki Tsushin (açılış ve kapanış haberleri). Son kontrol: {d}.",
   "shops_town": "Mahalle",
   "shops_town_all": "Tüm mahalleler",
   "shops_unit": "yer",
