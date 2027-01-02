@@ -784,6 +784,48 @@
       "my",
       "ur",
       "th"
+    ],
+    "pcc_h": [
+      "pt",
+      "vi",
+      "tl",
+      "es",
+      "zh",
+      "id",
+      "ko",
+      "ne",
+      "tr",
+      "my",
+      "ur",
+      "th"
+    ],
+    "pcc_sum": [
+      "pt",
+      "vi",
+      "tl",
+      "es",
+      "zh",
+      "id",
+      "ko",
+      "ne",
+      "tr",
+      "my",
+      "ur",
+      "th"
+    ],
+    "pcc_gen": [
+      "pt",
+      "vi",
+      "tl",
+      "es",
+      "zh",
+      "id",
+      "ko",
+      "ne",
+      "tr",
+      "my",
+      "ur",
+      "th"
     ]
   }
 }

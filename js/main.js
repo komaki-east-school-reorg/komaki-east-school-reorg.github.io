@@ -5327,6 +5327,31 @@ window.KomakiPeriodBar = function (start, end, past) {
     t('past', {n: w.length, a: w[0], b: last, m: w.length % 2 ? w[h] : (w[h - 1] + w[h]) / 2}), md(end), new Intl.NumberFormat(loc, {style: 'unit', unit: 'day', unitDisplay: 'long'}).format(last), ' gf-pg--wait');
 };
 
+/* ===== PUBCOM CASE CARDS（パブコメジェネレータ冒頭の案件カード）=====
+   2027-01-03 ユーザー指示。カードは build_tool_static.py が毎朝書く（日本語）。ここでは、締め切りが過ぎた案件の
+   「意見文をつくる」を外して札を替え、日付を表示言語に、題名を見出しの訳（data-hl）にする。 */
+(function () {
+  var items = document.querySelectorAll('.pcc-item');
+  if (!items.length) return;
+  var lang = window.KomakiLang();
+  var d = new Date();
+  var now = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+  function fmt(iso) {
+    var loc = lang === 'es' ? 'es-419' : lang === 'th' ? 'th-TH-u-ca-gregory' : lang === 'pt' ? 'pt-BR' : lang === 'zh' ? 'zh-Hans' : [lang, 'en-US'];
+    return new Date(iso + 'T00:00:00').toLocaleDateString(loc, {year: 'numeric', month: 'long', day: 'numeric'});
+  }
+  items.forEach(function (li) {
+    var st = li.getAttribute('data-start'), en = li.getAttribute('data-end');
+    var gen = li.querySelector('.pcc-gen');
+    if (en < now && gen) {
+      gen.remove();
+      li.querySelectorAll('.pcs-state').forEach(function (b) { b.hidden = !b.classList.contains('pcs-state--closed'); });
+    }
+    if (lang !== 'ja') li.querySelector('.pcc-when').textContent = fmt(st) + (lang === 'zh' ? '〜' : ' – ') + fmt(en);
+  });
+  if (lang !== 'ja' && window.KomakiHeadline) window.KomakiHeadline.apply(document.querySelector('.pcc'));
+})();
+
 /* ===== PUBCOM SUMMARY（パブリックコメント案件の要約ページ、pubcom/<ID>.html）=====
    2026-12-06 ユーザー指示。ページは .github/scripts/build_pubcom_pages.py が data/pubcom_summary/<ID>.json から
    作り、静的な本文は日本語。日本語以外では同じ JSON の表示言語の文で [data-pcs] を描き直す

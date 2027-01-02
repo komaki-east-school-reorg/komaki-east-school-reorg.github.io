@@ -329,6 +329,24 @@ def charts(cid, k):
     return "".join(out)
 
 
+def step_cards(cid, kh, has_res):
+    """目次の下のリンクカード（2027-01-03 ユーザー指示「今後すべてのページに付ける」）。
+    <base href="/"> があるので、ページの名前から書く。"""
+    items = ([("result", "voices", "pcs_res_h")] if has_res else []) + [
+        ("summary", "book", "pcs_sum_h"), ("points", "magnifier", "pcs_pts_h"), ("relations", "school", "pcs_rel_h"),
+        ("send", "mailbox", "pcs_send_h"), ("cases", "archive", "pch_h")]
+    lis = "".join(f'''          <li><a href="pubcom/{cid}.html#{i}"><img class="ill-step-pic" src="img/illust/{pic}.svg" alt="" width="160" height="120" loading="lazy" decoding="async"><span data-i18n-html="{key}">{kh(key)}</span></a></li>\n'''
+                  for i, pic, key in items)
+    return f'''  <section class="section ill-summary">
+    <div class="container">
+      <ol class="ill-steps">
+{lis}      </ol>
+    </div>
+  </section>
+
+'''
+
+
 def page(cid, s, case, ja, frame, lib, res=None):
     url = f"{SITE}{OUT_DIR}/{cid}.html"
     j = s["lang"]["ja"]
@@ -446,7 +464,7 @@ def page(cid, s, case, ja, frame, lib, res=None):
     </div>
   </section>
 
-{res_html}  <section class="section" id="summary">
+{step_cards(cid, kh, bool(res_html))}{res_html}  <section class="section" id="summary">
     <div class="container pcs-wrap">
       <h2 class="section-title" data-i18n-html="pcs_sum_h">{kh("pcs_sum_h")}</h2>
       <div class="pcs-summary">

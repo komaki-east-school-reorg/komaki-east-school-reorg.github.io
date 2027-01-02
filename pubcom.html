@@ -236,6 +236,28 @@
     </div>
   </section>
 
+  <!-- このページの要点（挿絵つきのリンクカード。2027-01-03 ユーザー指示。節を足す・移す・消すときはここも直す） -->
+  <section class="section ill-summary">
+    <div class="container">
+      <ol class="ill-steps">
+          <li><a href="#generator"><img class="ill-step-pic" src="img/illust/form.svg" alt="" width="160" height="120" loading="lazy" decoding="async"><span data-i18n-html="pcg_gen_h">意見文をつくる<small>Write Your Comment</small></span></a></li>
+          <li><a href="#cases"><img class="ill-step-pic" src="img/illust/archive.svg" alt="" width="160" height="120" loading="lazy" decoding="async"><span data-i18n-html="pch_h">これまでの意見募集<small>Past Public Comments</small></span></a></li>
+          <li><a href="pubcom-trends.html"><img class="ill-step-pic" src="img/illust/data.svg" alt="" width="160" height="120" loading="lazy" decoding="async"><span data-i18n="pct_h">パブコメの傾向</span></a></li>
+          <li><a href="#about-tool"><img class="ill-step-pic" src="img/illust/book.svg" alt="" width="160" height="120" loading="lazy" decoding="async"><span data-i18n-html="pcg_about_h">このジェネレータについて<small>About This Tool</small></span></a></li>
+          <li><a href="#contact"><img class="ill-step-pic" src="img/illust/phone.svg" alt="" width="160" height="120" loading="lazy" decoding="async"><span data-i18n-html="pcg_contact_h">問い合わせ先<small>Who to Contact</small></span></a></li>
+      </ol>
+      <!-- PCC:BEGIN（build_tool_static.py が生成。手で直さない） -->
+      <p class="pcc-h" id="case-cards" data-i18n="pcc_h">案件から選ぶ</p>
+      <ul class="pcc">
+        <li class="pcc-item" data-start="2026-12-01" data-end="2027-01-05"><p class="pcc-meta"><span class="pcs-state pcs-state--open" data-i18n="pcs_state_open">募集中</span><span class="pcs-state pcs-state--closed" data-i18n="pcs_state_closed" hidden>募集は終わりました</span> <span class="pcc-when">2026年12月1日〜2027年1月5日</span></p><a class="pcc-main" href="pubcom/53002.html"><span class="pcc-name" data-hl="第5次小牧市男女共同参画基本計画ハーモニー5（案）に関するパブリックコメント">第5次小牧市男女共同参画基本計画ハーモニー5（案）</span><span class="pcc-go" data-i18n="pcc_sum">要約を読む →</span></a><a class="pcc-gen" href="pubcom.html?id=53002#generator" data-i18n="pcc_gen">この案件で意見文をつくる →</a></li>
+        <li class="pcc-item" data-start="2026-11-27" data-end="2026-12-28"><p class="pcc-meta"><span class="pcs-state pcs-state--open" data-i18n="pcs_state_open" hidden>募集中</span><span class="pcs-state pcs-state--closed" data-i18n="pcs_state_closed">募集は終わりました</span> <span class="pcc-when">2026年11月27日〜2026年12月28日</span></p><a class="pcc-main" href="pubcom/53096.html"><span class="pcc-name" data-hl="東部振興構想中間見直し(案)に関するパブリックコメント">東部振興構想中間見直し(案)</span><span class="pcc-go" data-i18n="pcc_sum">要約を読む →</span></a></li>
+        <li class="pcc-item" data-start="2026-11-27" data-end="2026-12-28"><p class="pcc-meta"><span class="pcs-state pcs-state--open" data-i18n="pcs_state_open" hidden>募集中</span><span class="pcs-state pcs-state--closed" data-i18n="pcs_state_closed">募集は終わりました</span> <span class="pcc-when">2026年11月27日〜2026年12月28日</span></p><a class="pcc-main" href="pubcom/53093.html"><span class="pcc-name" data-hl="第2次小牧市教育大綱及び第2次小牧市教育振興基本計画（案）に係る意見募集について">第2次小牧市教育大綱及び第2次小牧市教育振興基本計画（案）</span><span class="pcc-go" data-i18n="pcc_sum">要約を読む →</span></a></li>
+        <li class="pcc-item" data-start="2026-11-27" data-end="2026-12-28"><p class="pcc-meta"><span class="pcs-state pcs-state--open" data-i18n="pcs_state_open" hidden>募集中</span><span class="pcs-state pcs-state--closed" data-i18n="pcs_state_closed">募集は終わりました</span> <span class="pcc-when">2026年11月27日〜2026年12月28日</span></p><a class="pcc-main" href="pubcom/53074.html"><span class="pcc-name" data-hl="小牧市まちづくり推進計画第3次基本計画（案）に係る意見募集について">小牧市まちづくり推進計画第3次基本計画（案）</span><span class="pcc-go" data-i18n="pcc_sum">要約を読む →</span></a></li>
+      </ul>
+      <!-- PCC:END -->
+    </div>
+  </section>
+
   <!-- パブコメジェネレータの本体（js/pubcom.js）。案件は data/pubcom.json、質問と論点は data/pubcom_gen/<言語>.json。
        入力はこの端末の中だけで組み立て、送信しない。残すのは「控えを残す」を選んだときだけ（オプションの AI を読者が選んだときだけ、本文を Anthropic へ）。 -->
   <section class="section pcg-sec" id="generator">

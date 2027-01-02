@@ -200,6 +200,35 @@ def render_history(src):
     return PCH_RE.sub(lambda _: block, src, count=1)
 
 
+PCC_BEGIN = "<!-- PCC:BEGIN（build_tool_static.py が生成。手で直さない） -->"
+PCC_RE = re.compile(r"[ \t]*<!-- PCC:BEGIN.*?<!-- PCC:END -->\n", re.S)
+CASE_CARDS = 8   # 案件のカードの上限（募集中は必ず出し、残りを新しい順に）
+
+
+def render_cases(src):
+    """pubcom.html の冒頭の案件カード（2027-01-03 ユーザー指示「上部から各案件に飛べるように」）。
+    札と日付の表示言語、締め切りが過ぎたあとの切り替えは js/main.js の PUBCOM CASE CARDS。"""
+    ja = load("data/i18n/ja.json")
+    open_, done = pubcom_split()
+    out = [PCC_BEGIN, f'<p class="pcc-h" id="case-cards" data-i18n="pcc_h">{ja["pcc_h"]}</p>', '<ul class="pcc">']
+    for c in open_ + done[:max(0, CASE_CARDS - len(open_))]:
+        state = "open" if c in open_ else "closed"
+        name = esc(re.sub(r"(に関するパブリックコメント|に係る意見募集について)$", "", c["title"]))
+        name = f'<span class="pcc-name" data-hl="{esc(c["title"])}">{name}</span>'
+        if c["summary"]:
+            name = f'<a class="pcc-main" href="pubcom/{esc(c["id"])}.html">{name}<span class="pcc-go" data-i18n="pcc_sum">{ja["pcc_sum"]}</span></a>'
+        gen = (f'<a class="pcc-gen" href="pubcom.html?id={esc(c["id"])}#generator" data-i18n="pcc_gen">{ja["pcc_gen"]}</a>' if state == "open" else "")
+        badges = "".join(f'<span class="pcs-state pcs-state--{s}" data-i18n="pcs_state_{s}"{"" if s == state else " hidden"}>{ja["pcs_state_" + s]}</span>'
+                         for s in ("open", "closed"))
+        out.append(f'  <li class="pcc-item" data-start="{c["start"]}" data-end="{c["end"]}">'
+                   f'<p class="pcc-meta">{badges} '
+                   f'<span class="pcc-when">{jdate(c["start"])}〜{jdate(c["end"])}</span></p>{name}{gen}</li>')
+    out += ["</ul>", "<!-- PCC:END -->"]
+    if len(PCC_RE.findall(src)) != 1:
+        raise SystemExit("pubcom.html: 案件カード（PCC）の場所が見つからない")
+    return PCC_RE.sub(lambda _: "".join("      " + x + "\n" for x in out), src, count=1)
+
+
 def quiz_block():
     items, total = quiz_items()
     lines = ['<div class="tool-static" id="quiz-static">',
@@ -222,6 +251,7 @@ def render(page, src):
     base = BLOCK_RE.sub("", src)
     if page == "pubcom.html":
         base = render_history(base)
+        base = render_cases(base)
     body = pubcom_block() if page == "pubcom.html" else quiz_block()
     if page == "pubcom.html":
         anchor = ANCHOR[page]

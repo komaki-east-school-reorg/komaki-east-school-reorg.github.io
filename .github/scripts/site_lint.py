@@ -461,6 +461,19 @@ def physical_css():
     return cap(out)
 
 
+def toc_cards():
+    """目次の下のリンクカードの付け忘れ（2027-01-03 ユーザー指示「今後すべてのページに付ける」）。
+    節の見出しが3つ以上あるページが対象。analysis は「このページの構成」（.rev-guide）が同じ役目をする。"""
+    out = []
+    for p in sorted(glob.glob("*.html") + glob.glob("pubcom/*.html")):
+        t = read(p)
+        if p == "404.html" or len(re.findall(r'<h2 class="section-title', t)) < 3:
+            continue
+        if not re.search(r'class="(?:ill-steps|rev-steps|rev-guide)\b', t):
+            out.append(f"{p}: 目次の下のリンクカード（.ill-steps）が無い")
+    return out
+
+
 def shuraku():
     """「集落」と書いている所（サイトは「地域」と書く。2026-12-19 ユーザー指示）。市の資料の原文（data/official_pages/）は見ない。"""
     out = []
@@ -1036,6 +1049,7 @@ def needs_targets():
 
 
 CHECKS = [
+    ("目次の下のリンクカードが無いページ", toc_cards),
     ("鮮度の台帳（登録の無い節・確かめる期限を過ぎた節）", freshness_ledger),
     ("時代の要請の台帳の飛び先", needs_targets),
     ("公式資料からの自動更新（議会の「その後」・グラフ・出典の取り込み）", live_sources),

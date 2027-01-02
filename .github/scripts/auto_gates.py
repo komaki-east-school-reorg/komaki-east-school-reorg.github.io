@@ -1680,13 +1680,13 @@ def main():
         except OSError:
             return set()
     card_bad = []
-    for page in sorted(glob.glob("*.html")):
+    for page in sorted(glob.glob("*.html") + glob.glob("pubcom/*.html")):
         with open(page, encoding="utf-8") as f:
             html = f.read()
         for blk in re.findall(r'<ol class="(?:ill|rev)-steps"[^>]*>(.*?)</ol>', html, re.DOTALL):
             for href in re.findall(r'href="([^"]*#[^"]+)"', blk):
                 target, frag = href.split("#", 1)
-                tpage = target or page
+                tpage = target or page   # 要約ページは <base> があるので、他ページへのリンクはルートから
                 if frag not in _ids(tpage):
                     card_bad.append(f"{page}: カード {href} の飛び先が {tpage} に無い")
     if card_bad:

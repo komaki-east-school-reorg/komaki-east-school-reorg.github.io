@@ -499,6 +499,19 @@
     </div>
   </section>
 
+  <!-- このページの要点（挿絵つきのリンクカード。2027-01-03 ユーザー指示。節を足す・移す・消すときはここも直す） -->
+  <section class="section ill-summary">
+    <div class="container">
+      <ol class="ill-steps">
+          <li><a href="#grade"><img class="ill-step-pic" src="img/illust/kids.svg" alt="" width="160" height="120" loading="lazy" decoding="async"><span data-i18n="grade_h">お子さんの学年で見る</span></a></li>
+          <li><a href="#toc-schedule_phase_h2"><img class="ill-step-pic" src="img/illust/naze-steps.svg" alt="" width="160" height="120" loading="lazy" decoding="async"><span data-i18n-html="schedule_phase_h2">計画フェーズ全体像<small>Overall Plan Phases</small></span></a></li>
+          <li><a href="#toc-schedule_cal_h2"><img class="ill-step-pic" src="img/illust/calendar.svg" alt="" width="160" height="120" loading="lazy" decoding="async"><span data-i18n-html="schedule_cal_h2">月別カレンダー<small>Monthly Calendar</small></span></a></li>
+          <li><a href="#toc-schedule_events_h2"><img class="ill-step-pic" src="img/illust/meeting.svg" alt="" width="160" height="120" loading="lazy" decoding="async"><span data-i18n-html="schedule_events_h2">主要イベント一覧（公式情報）<small>All Key Events</small></span></a></li>
+          <li><a href="#toc-section_news"><img class="ill-step-pic" src="img/illust/cityhall.svg" alt="" width="160" height="120" loading="lazy" decoding="async"><span data-i18n-html="section_news">市公式サイト お知らせ<small>Official Announcements</small></span></a></li>
+      </ol>
+    </div>
+  </section>
+
   <!-- GRADE VIEW（お子さんの学年で見る）
        選んだ学年は ?grade= と localStorage に残る。学年から予定に
        「そのとき何年生か」を添えるだけで、市の計画に学年別の扱いがあるという
@@ -506,7 +519,7 @@
   <section class="section">
     <div class="container">
       <div class="grade-box">
-        <h2 class="grade-h" data-i18n="grade_h">お子さんの学年で見る</h2>
+        <h2 class="grade-h" id="grade" data-i18n="grade_h">お子さんの学年で見る</h2>
         <p class="grade-lead" data-i18n="grade_lead">学年を選ぶと、下の予定に「そのときお子さんが何年生か」を添えて表示します。学年は令和8年度（2026年度）のものです。公表された日付から計算しているだけで、市の計画に学年ごとの扱いがあるわけではありません。通う学校は住所で決まります。</p>
         <div class="grade-row">
           <label class="grade-label" for="grade-select" data-i18n="grade_select_label">学年</label>
@@ -548,7 +561,7 @@
   <!-- PHASE TIMELINE -->
   <section class="section section-alt">
     <div class="container">
-      <h2 class="section-title" data-i18n-html="schedule_phase_h2">計画フェーズ全体像<small>Overall Plan Phases</small></h2>
+      <h2 class="section-title" id="toc-schedule_phase_h2" data-i18n-html="schedule_phase_h2">計画フェーズ全体像<small>Overall Plan Phases</small></h2>
       <div class="info-box kd" data-i18n-html="schedule_phase_kids"><strong>子どもにとって：</strong>2月に新しい学校へ通う練習、3月に閉校式があり、4月に新しい学校が始まります。</div>
       <ol class="plan-steps" id="plan-steps" hidden></ol>
 
@@ -670,7 +683,7 @@
   <!-- CALENDAR -->
   <section class="section">
     <div class="container">
-      <h2 class="section-title ill-h ill-h--calendar" data-i18n-html="schedule_cal_h2">月別カレンダー<small>Monthly Calendar</small></h2>
+      <h2 class="section-title ill-h ill-h--calendar" id="toc-schedule_cal_h2" data-i18n-html="schedule_cal_h2">月別カレンダー<small>Monthly Calendar</small></h2>
       <div class="info-box">
         <strong data-i18n="cal_legend_label">凡例：</strong>
         <span style="display:inline-block; background:#888; color:#fff; border-radius:3px; padding:.1rem .5rem; font-size:.78rem; margin:0 .3rem;" data-i18n="cal_badge_done">済</span><span data-i18n="cal_legend_done">実施済み</span>
@@ -731,7 +744,7 @@
   <!-- EVENT LIST -->
   <section class="section section-alt">
     <div class="container">
-      <h2 class="section-title ill-h ill-h--meeting" data-i18n-html="schedule_events_h2">主要イベント一覧（公式情報）<small>All Key Events</small></h2>
+      <h2 class="section-title ill-h ill-h--meeting" id="toc-schedule_events_h2" data-i18n-html="schedule_events_h2">主要イベント一覧（公式情報）<small>All Key Events</small></h2>
       <p class="section-updated" id="events-last-updated"></p>
       <label class="hide-done-toggle" hidden><input type="checkbox" id="hide-done"> <span data-i18n="sched_hide_done">終わった予定を隠す</span><span class="hide-done-n"></span></label>
 
@@ -1140,7 +1153,7 @@
   <!-- OFFICIAL NEWS -->
   <section class="section">
     <div class="container">
-      <h2 class="section-title" data-i18n-html="section_news">市公式サイト お知らせ<small>Official Announcements</small></h2>
+      <h2 class="section-title" id="toc-section_news" data-i18n-html="section_news">市公式サイト お知らせ<small>Official Announcements</small></h2>
       <div id="official-news-container">
         <p class="official-news-loading" data-i18n="news_loading">読み込み中…</p>
       </div>
