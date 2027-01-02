@@ -115,7 +115,7 @@
   "news_loading": "불러오는 중…",
   "news_note": "🔄 시 공식 사이트에서 매일 자동으로 가져옵니다. 제목은 자동 번역이며, 링크된 페이지는 일본어입니다.",
   "notice": "⚠️ 이 사이트는 뜻있는 주민들이 운영하는 정보 제공 사이트입니다. 고마키시의 공식 사이트가 아닙니다. 공식 정보는 <a href=\"https://www.city.komaki.aichi.jp/admin/soshiki/kyoiku/kyouikusoumu/303/index.html\" target=\"_blank\" rel=\"noopener\" style=\"color:#5a4000;font-weight:700;\">고마키시 교육위원회 페이지</a>를 확인해 주세요.",
-  "now_asof": "2026년 12월 기준",
+  "now_asof": "2027년 1월 기준",
   "now_asof__after": "2027년 4월 기준",
   "now_asof_day": "{date} 기준",
   "now_auto_count_a": "새 학교 개교까지 {n}일 남았습니다.",

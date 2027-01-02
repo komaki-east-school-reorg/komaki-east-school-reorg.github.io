@@ -6,10 +6,18 @@
   <link rel="self" type="application/atom+xml" href="https://komaki-east-school-reorg.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://komaki-east-school-reorg.github.io/"/>
   <id>https://komaki-east-school-reorg.github.io/</id>
-  <updated>2027-01-01T00:00:00+09:00</updated>
+  <updated>2027-01-02T00:00:00+09:00</updated>
   <author><name>「これがまちつくサイトの解。」THE UNIT（住民有志・非公式）</name></author>
   <icon>https://komaki-east-school-reorg.github.io/favicon.svg</icon>
   <rights>このサイトは「これがまちつくサイトの解。」THE UNIT（住民有志）が運営しており、小牧市・教育委員会とは無関係です。</rights>
+  <entry>
+    <title>となりの春日井市で、2つの小学校を先に統合する時期と通学バスの案を追記</title>
+    <link rel="alternate" type="text/html" href="https://komaki-east-school-reorg.github.io/about.html#nearby"/>
+    <id>tag:komaki-east-school-reorg.github.io,2026:caae30dfb8ee3e42</id>
+    <updated>2027-01-02T00:00:00+09:00</updated>
+    <category term="サイトの更新履歴"/>
+    <summary>サイトの更新履歴｜となりの春日井市で、2つの小学校を先に統合する時期と通学バスの案を追記</summary>
+  </entry>
   <entry>
     <title>パブコメの傾向をグラフでまとめた新ページの公開で Ver.1.3 に</title>
     <link rel="alternate" type="text/html" href="https://komaki-east-school-reorg.github.io/site.html"/>
@@ -323,13 +331,5 @@
     <updated>2026-12-28T00:00:00+09:00</updated>
     <category term="サイトの更新履歴"/>
     <summary>サイトの更新履歴｜都市計画「尾張都市計画桃花台地区計画の変更の案の縦覧について」の閲覧期間を予定に掲載</summary>
-  </entry>
-  <entry>
-    <title>都市計画「尾張都市計画桃花台地区計画の変更の案の縦覧について」の意見書の締切を予定に掲載</title>
-    <link rel="alternate" type="text/html" href="https://komaki-east-school-reorg.github.io/community.html#toshikeikaku"/>
-    <id>tag:komaki-east-school-reorg.github.io,2026:e0140221795c7779</id>
-    <updated>2026-12-28T00:00:00+09:00</updated>
-    <category term="サイトの更新履歴"/>
-    <summary>サイトの更新履歴｜都市計画「尾張都市計画桃花台地区計画の変更の案の縦覧について」の意見書の締切を予定に掲載</summary>
   </entry>
 </feed>

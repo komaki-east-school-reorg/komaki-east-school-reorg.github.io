@@ -782,6 +782,34 @@
      "q": "道路上で車両の速度抑制を促す対策を行っています"
     }
    ]
+  },
+  {
+   "id": "nationwide_261218a",
+   "page": "nationwide",
+   "tag": "jirei",
+   "date": "2026-12-18",
+   "added": "2027-01-02",
+   "src": [
+    {
+     "name": "堺市",
+     "url": "https://www.city.sakai.lg.jp/kosodate/kyoiku/gakko/kibohaititekiseika/kibohaitiikenbosyu.html",
+     "q": "ご意見に基づき案を修正した場合、修正内容と理由を併せて公表します"
+    }
+   ]
+  },
+  {
+   "id": "clubs_260630a",
+   "page": "clubs",
+   "tag": "kuni",
+   "date": "2026-06-30",
+   "added": "2027-01-02",
+   "src": [
+    {
+     "name": "文部科学省",
+     "url": "https://www.mext.go.jp/a_menu/kenko/anzen/1417343_00061.htm",
+     "q": "自家用自動車・レンタカー利用の際における「安全管理チェックシート」の活用"
+    }
+   ]
   }
  ],
  "words": []

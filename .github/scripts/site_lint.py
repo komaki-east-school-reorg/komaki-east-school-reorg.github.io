@@ -193,7 +193,7 @@ def unused_keys():
     out = []
     for k in ja:
         base = k[:-len("__after")] if k.endswith("__after") else k
-        if base in used or re.match(r"(meta_(title|desc)|og_image_alt)_", k):
+        if base in used or re.match(r"(meta_(title|desc)|og_image_alt|td|tw|trend)_", k):    # td・tw・trend は、話題が3件そろうまで画面に出ない
             continue
         # js やスクリプトが名前で（または接頭辞＋番号で）参照しているキー
         if re.search(r"['\"]%s['\"]" % re.escape(base), blob):

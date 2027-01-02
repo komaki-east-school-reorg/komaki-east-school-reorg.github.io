@@ -164,6 +164,14 @@ SOURCES = [
         "prefix": "sakashita-koukan-",
     },
     {
+        # 西尾小学校と神屋小学校の先行統合の意見交換会（2026年12月16日・17日。12月28日掲載）。同じく次第・資料だけ
+        "key": "kasugai-nishio-kamiya",
+        "pages": ["https://www.city.kasugai.lg.jp/kosodate/kyouiku/school/1009208/1040236/1041507.html"],
+        "title_re": re.compile(r"^次第及び資料"),
+        "out_dir": "kasugai/pdf",
+        "prefix": "nishio-kamiya-",
+    },
+    {
         "key": "kasugai-tsushin",
         "pages": ["https://www.city.kasugai.lg.jp/kosodate/kyouiku/school/1009208/1040208.html",
                   "https://www.city.kasugai.lg.jp/kosodate/kyouiku/school/1009208/1040209.html"],

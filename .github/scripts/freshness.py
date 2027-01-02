@@ -52,7 +52,7 @@ def sections():
         hs = [(h.start(), re.search(r'data-i18n(?:-html)?="([^"]+)"', h[0])) for h in H2.finditer(m)]
         ends = [a for a, _ in hs[1:]] + [len(m)]
         out[name] = {k[1]: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", m[a:e]))).strip()
-                     for (a, k), e in zip(hs, ends) if k}
+                     for (a, k), e in zip(hs, ends) if k and not re.fullmatch(r"trend_[a-z_]+_h", k[1])}   # 「最近の動き」は話題が3件そろうと自動で出る節（trend-update.yml が毎週さがす）
     return out
 
 

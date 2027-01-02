@@ -359,7 +359,7 @@ def take():
             for k in "npsc":
                 put(f"tw_{i}_{k}", x, k)
             taken.append({"id": i, "page": "words", "new": True, "sources": [f"{DIR}/sources/{t.replace('/', '-')}.txt" for t in texts if t.startswith(f"言葉「{x['ja']['n'][:16]}」")]})
-    if "--trial" not in sys.argv:
+    if "--trial" not in sys.argv and "--old" not in sys.argv:      # 人が足した（--old）ときは「最後にさがした日」を動かさない
         for p in room:
             book["pages"][p]["looked"] = today().isoformat()
     # ページに置く数を超えた古い話題は、辞書から外して data/trends_archive.json へ移す（記録は消さない）
