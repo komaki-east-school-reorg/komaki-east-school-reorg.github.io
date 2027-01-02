@@ -408,7 +408,7 @@
   "trend_lead": "🔄 약 일주일에 한 번, 공공기관의 발표와 공식 발표, 신문·전문 매체에서 찾아 이 사이트의 말로 짧게 정리합니다. 고마키시 계획의 설명은 아닙니다.",
   "trend_lead_rev": "이곳은 본 사이트의 의견이 아니라, 공표되었거나 보도된 사실을 정리한 것입니다.",
   "trend_review_audit_h": "행정 감사·검증과 제안의 새로운 방법 — 최근 동향<small>Latest: New Ways to Audit, Review and Propose</small>",
-  "trend_words_h": "Words to Know<small>言葉のメモ</small>",
+  "trend_words_h": "용어 메모<small>Words to Know</small>",
   "tts_all": "🔊 전체 읽기",
   "tts_play": "🔊 읽어 주기",
   "tts_rate_fast": "빠르게",
@@ -416,7 +416,7 @@
   "tts_rate_normal": "보통",
   "tts_rate_slow": "느리게",
   "tts_stop": "■ 멈추기",
-  "tw_cat_review": "Checking how things are done",
+  "tw_cat_review": "확인을 위한 용어",
   "tw_count": "{n}개 용어",
   "tw_ebpm_c": "Some important things are hard to count. Look at which numbers were chosen and why.",
   "tw_ebpm_n": "Evidence-based policymaking (EBPM)",
@@ -431,7 +431,7 @@
   "tw_kansaseikyu_p": "A system for residents to ask the audit commissioners to check how the city spends money or manages property.",
   "tw_kansaseikyu_s": "Even one person can file. It covers money matters, such as contracts and payments for construction.",
   "tw_lc": "유의할 점",
-  "tw_lead": "What the words you often see on this page and in the news mean, checked against explanations from public bodies.",
-  "tw_ln": "Close to home",
+  "tw_lead": "이 페이지와 뉴스에 자주 나오는 말의 뜻을 공공기관의 설명으로 확인해 정리했습니다.",
+  "tw_ln": "우리 주변에서는",
   "xlinks_label": "함께 읽기"
 }

@@ -408,7 +408,7 @@
   "trend_lead": "🔄 တစ်ပတ်လျှင် တစ်ကြိမ်ခန့် ပြည်သူ့အဖွဲ့အစည်းများ၏ ထုတ်ပြန်ချက်၊ တရားဝင်ကြေညာချက်၊ သတင်းစာနှင့် အထူးပြုမီဒီယာများကို ရှာဖွေပြီး ဤဆိုက်၏ စကားလုံးများဖြင့် အတိုချုပ်ရေးသားထားသည်။ ၎င်းတို့သည် ကိုမာကိမြို့၏ အစီအစဉ်ကို ရှင်းပြခြင်း မဟုတ်ပါ။",
   "trend_lead_rev": "ဤအပိုင်းသည် ဤဝက်ဘ်ဆိုက်၏ ထင်မြင်ချက်မဟုတ်ပါ။ ထုတ်ပြန်ထားသော သို့မဟုတ် သတင်းပေးထားသော အချက်အလက်များကို အနှစ်ချုပ်ထားခြင်းဖြစ်သည်။",
   "trend_review_audit_h": "စစ်ဆေးခြင်း၊ သုံးသပ်ခြင်းနှင့် အကြံပြုခြင်း နည်းလမ်းသစ်များ — မကြာသေးမီ လှုပ်ရှားမှုများ<small>Latest: New Ways to Audit, Review and Propose</small>",
-  "trend_words_h": "Words to Know<small>言葉のメモ</small>",
+  "trend_words_h": "သိထားသင့်သော စကားလုံးများ<small>Words to Know</small>",
   "tts_all": "🔊 အားလုံးနားထောင်ရန်",
   "tts_play": "🔊 နားထောင်ရန်",
   "tts_rate_fast": "မြန်",
@@ -416,7 +416,7 @@
   "tts_rate_normal": "ပုံမှန်",
   "tts_rate_slow": "နှေး",
   "tts_stop": "■ ရပ်ရန်",
-  "tw_cat_review": "Checking how things are done",
+  "tw_cat_review": "လုပ်ငန်းစဉ်များကို စစ်ဆေးရန်",
   "tw_count": "စကားလုံး {n} လုံး",
   "tw_ebpm_c": "Some important things are hard to count. Look at which numbers were chosen and why.",
   "tw_ebpm_n": "Evidence-based policymaking (EBPM)",
@@ -431,7 +431,7 @@
   "tw_kansaseikyu_p": "A system for residents to ask the audit commissioners to check how the city spends money or manages property.",
   "tw_kansaseikyu_s": "Even one person can file. It covers money matters, such as contracts and payments for construction.",
   "tw_lc": "သတိပြုရန်အချက်များ",
-  "tw_lead": "What the words you often see on this page and in the news mean, checked against explanations from public bodies.",
-  "tw_ln": "Close to home",
+  "tw_lead": "ဤစာမျက်နှာနှင့် သတင်းများတွင် မကြာခဏတွေ့ရသော စကားလုံးများ၏ အဓိပ္ပာယ်ကို အများပြည်သူဆိုင်ရာ အဖွဲ့အစည်းများ၏ ရှင်းလင်းချက်များနှင့် ယှဉ်စစ်၍ စုစည်းထားပါသည်။",
+  "tw_ln": "ကျွန်ုပ်တို့အနီးတွင်",
   "xlinks_label": "ဆက်စပ် ဖတ်ရန်"
 }

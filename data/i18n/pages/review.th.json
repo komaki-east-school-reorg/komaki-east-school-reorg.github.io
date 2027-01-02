@@ -408,7 +408,7 @@
   "trend_lead": "🔄 ประมาณสัปดาห์ละครั้ง เราค้นหาจากประกาศของหน่วยงานรัฐ ประกาศอย่างเป็นทางการ หนังสือพิมพ์ และสื่อเฉพาะทาง แล้วสรุปสั้นๆ ด้วยถ้อยคำของเว็บไซต์ ไม่ใช่คำอธิบายแผนของเมืองโคมากิ",
   "trend_lead_rev": "ส่วนนี้ไม่ใช่ความเห็นของเว็บไซต์เรา แต่เป็นการสรุปข้อเท็จจริงที่ประกาศหรือมีการรายงาน",
   "trend_review_audit_h": "วิธีใหม่ในการตรวจสอบ ทบทวน และเสนอแนะ — ความเคลื่อนไหวล่าสุด<small>Latest: New Ways to Audit, Review and Propose</small>",
-  "trend_words_h": "Words to Know<small>言葉のメモ</small>",
+  "trend_words_h": "บันทึกคำศัพท์<small>Words to Know</small>",
   "tts_all": "🔊 อ่านทั้งหมด",
   "tts_play": "🔊 ฟัง",
   "tts_rate_fast": "เร็ว",
@@ -416,7 +416,7 @@
   "tts_rate_normal": "ปกติ",
   "tts_rate_slow": "ช้า",
   "tts_stop": "■ หยุด",
-  "tw_cat_review": "Checking how things are done",
+  "tw_cat_review": "คำสำหรับตรวจสอบวิธีดำเนินการ",
   "tw_count": "{n} คำ",
   "tw_ebpm_c": "Some important things are hard to count. Look at which numbers were chosen and why.",
   "tw_ebpm_n": "Evidence-based policymaking (EBPM)",
@@ -431,7 +431,7 @@
   "tw_kansaseikyu_p": "A system for residents to ask the audit commissioners to check how the city spends money or manages property.",
   "tw_kansaseikyu_s": "Even one person can file. It covers money matters, such as contracts and payments for construction.",
   "tw_lc": "สิ่งที่ควรระวัง",
-  "tw_lead": "What the words you often see on this page and in the news mean, checked against explanations from public bodies.",
-  "tw_ln": "Close to home",
+  "tw_lead": "ความหมายของคำที่พบบ่อยในหน้านี้และในข่าว ตรวจสอบกับคำอธิบายของหน่วยงานภาครัฐแล้วนำมารวบรวมไว้",
+  "tw_ln": "ใกล้ตัวเรา",
   "xlinks_label": "ที่เกี่ยวข้อง"
 }
