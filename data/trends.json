@@ -140,7 +140,7 @@
     "sekai"
    ],
    "looked": "2026-12-30",
-   "wrap": "section",
+   "wrap": "section-alt",
    "ill": "school"
   },
   "review": {
@@ -266,8 +266,9 @@
     "sekai"
    ],
    "looked": "2026-12-30",
-   "wrap": "h3",
-   "keep": 10
+   "wrap": "section-alt",
+   "keep": 10,
+   "ill": "integrated"
   },
   "nw-chuko": {
    "host": "nationwide",
@@ -280,8 +281,9 @@
     "sekai"
    ],
    "looked": "2026-12-30",
-   "wrap": "h3",
-   "keep": 10
+   "wrap": "section",
+   "keep": 10,
+   "ill": "highschool"
   }
  },
  "items": [

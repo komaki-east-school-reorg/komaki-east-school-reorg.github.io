@@ -10,6 +10,7 @@ js/main.js の CROSS LINKS が、そのページの1枚だけを読んで描く�
   リンク先：索引のすべての項目（節・Q&A・根拠のカード rev-…・legacy-…・予定 ev-… など）。同じページは除く
   計算    ：文字2-gram の TF-IDF（tf は 1+log）のコサイン類似度。見出しは3回数えて重くする。
             似ている順に、1ページにつき1件まで、節は最大 SEC_MAX 件・Q&A は最大 FAQ_MAX 件。
+            節の中のカード・予定は、自分の枠を持たず、入っている節の枠にまとめる。同じ行き先は1ページに1回だけ。
             MIN_SIM を下回るものは出さない（関係の薄いリンクを作らない）。
 見出しとページ名は 13 表示（12言語＋こどもむけ）ぶん、各言語の索引から同じ（ページ, id）の見出しを引く。
 出力は入力だけで決まる（--check のため）。
@@ -32,8 +33,8 @@ import build_search_index as bsi  # noqa: E402
 SEARCH = "data/search"
 OUT = "data/crosslinks"
 LANGS = bsi.LANGS
-SEC_MAX = 4
-FAQ_MAX = 2      # Q&A の1問・カード・予定の1件ごとの上限
+SEC_MAX = 3      # h2 の節1つに出す数。節の中のカード・予定のぶんも、この中にまとめる（2027-01-02 ユーザー指示で適正化）
+FAQ_MAX = 2      # Q&A の1問ごとの上限（開いたときだけ見える）
 # 節の中のカード（根拠のカード・核心・地域のレガシー・議会の答弁・予定）もリンク元にする
 CARD_RE = re.compile(r"^(rev-(?:[a-z]+\d+|[a-z]-[a-z]+\d+|cv\d+|cp\d+)|legacy-[a-z]+|council-[a-z0-9]+|ev-[0-9-]+)$")
 MIN_SIM = 0.17
@@ -41,7 +42,7 @@ TITLE_WEIGHT = 3
 
 # リンク元にしない節（連絡先・自動で描く一覧・サイトの運営の話）
 SKIP_SOURCE = {"contact", "rev-contact", "changelog", "site-updates", "latest", "news",
-               "site-card", "toc-section_news", "privacy", "translation", "feedback"}
+               "site-card", "trend", "trend-ikkan", "trend-chuko", "toc-section_news", "privacy", "translation", "feedback"}
 # リンク先にしない項目（ページの先頭・連絡先・部品の id・自動で描く一覧の器）
 SKIP_TARGET_RE = re.compile(r"^(|contact|rev-contact|.*-container|site-updates.*|site-card|latest|news|"
                             r"changelog|privacy|translation|feedback|cal-grid|cal-sub.*|grade-ics|"
@@ -133,6 +134,22 @@ def sources():
     return out
 
 
+def parents():
+    """{（ページ, id）: 入っている h2 の節の（ページ, id）}, {ページ: 本文に手で張ってあるリンク先}"""
+    up, written = {}, defaultdict(set)
+    for pid in sorted(bsi_pages()):
+        _, keep = bsi.page_records(pid + ".html")
+        sec = None
+        for r in keep:
+            if r.get("sec_id") is not None and r.get("h2key"):
+                sec = (pid, r["a"])
+            if sec:
+                up[(pid, r["a"])] = sec
+        with open(pid + ".html", encoding="utf-8") as f:
+            written[pid] = set(re.findall(r'href="([a-z-]+)\.html#([^"]+)"', f.read()))
+    return up, written
+
+
 def bsi_pages():
     import glob
     return [p[:-5] for p in sorted(glob.glob("*.html")) if p not in bsi.SKIP_PAGES and p[:-5] not in SKIP_CALC_PAGES]
@@ -174,22 +191,37 @@ def build():
                if pid not in SKIP_TARGET_PAGES and not SKIP_TARGET_RE.match(a) and len(t) <= TARGET_MAX_LEN]
     src = sorted(sources())
     links = defaultdict(dict)
+    parent, written = parents()
+    pool = defaultdict(dict)                     # 節 → {リンク先: 近さ}。カード・予定のぶんは、入っている節に足す
     for s in src:
         if s not in W:
             continue
         cands = sorted(((sim(s, t), t) for t in targets if t[0] != s[0]),
                        key=lambda x: (-round(x[0], 6), x[1]))
-        mx = FAQ_MAX if ("faq-q" in s[1] or CARD_RE.match(s[1])) else SEC_MAX
-        chosen, pages = [], set()
-        for v, t in cands:
-            if v < MIN_SIM or len(chosen) >= mx:
-                break
-            if t[0] in pages:
-                continue
-            pages.add(t[0])
-            chosen.append((t, round(v, 3)))
-        if chosen:
-            links[s[0]][s[1]] = chosen
+        cands = [(v, t) for v, t in cands if v >= MIN_SIM]
+        if "faq-q" in s[1]:
+            chosen, pages = [], set()
+            for v, t in cands:
+                if len(chosen) < FAQ_MAX and t[0] not in pages:
+                    pages.add(t[0])
+                    chosen.append((t, round(v, 3)))
+            if chosen:
+                links[s[0]][s[1]] = chosen
+            continue
+        home = parent.get(s)
+        if home and home[1] not in SKIP_SOURCE:
+            for v, t in cands[:12]:
+                pool[home][t] = max(v, pool[home].get(t, 0))
+    # 近い組み合わせから順に決める。1つの節に3本まで・1ページにつき1本・同じ行き先はそのページの中で1回だけ。
+    # ページの本文にもう張ってあるリンクは出さない
+    used = defaultdict(set)
+    for v, s, t in sorted(((v, s, t) for s, d in pool.items() for t, v in d.items()), key=lambda x: (-round(x[0], 6), x[1], x[2])):
+        got = links[s[0]].get(s[1], [])
+        if len(got) >= SEC_MAX or t in used[s[0]] or t in written[s[0]] or any(g[0][0] == t[0] for g in got):
+            continue
+        used[s[0]].add(t)
+        links[s[0]].setdefault(s[1], []).append((t, round(v, 3)))
+    links = defaultdict(dict, {k: d for k, d in links.items() if d})
 
     # 言語ごとの見出しとページ名
     # 節の中のカード・予定など（見出しが親の節と同じもの）は、本文の頭を見出しにする

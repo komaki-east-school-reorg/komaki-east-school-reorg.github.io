@@ -3,7 +3,7 @@
 
 もとは data/trends.json（台帳）と辞書のキー td_<id>_t（題）・td_<id>_p（文）。HTML は人も AI も直接書かない。
   pages … ページごとのテーマ（trend_job.py が AI に渡す）・話題の印（tags）・最後にさがした日（looked）
-          host があるもの（nw-ikkan・nw-chuko）は、そのページの中の節。印は <!-- LIVE:trend-<mark>:BEGIN/END -->
+          host があるもの（nw-ikkan・nw-chuko）は、そのページの問い合わせ先の下に、別の節として出す。印は <!-- LIVE:trend-<mark>:BEGIN/END -->
   items … 1件＝ページ・話題の印・年月・出典（名前・URL・一節 q）
   words … shops.html の「言葉のメモ」（辞書のキー tw_<id>_n 名前・_p ひとこと・_s 買い物では・_c 気をつけること）
   hosts … 出典に使ってよい新聞・専門メディア（press）と、団体・会社の公式発表（org）。公的機関はドメインで決まる（kind()）
@@ -185,9 +185,7 @@ def render(page, book, ja):
     lead = [f'      <p class="td-lead" data-i18n="trend_lead">{E(ja["trend_lead"])}</p>']
     if page in ("review", "analysis", "naze"):      # 当サイトの考えを書くページでは、ここが事実だと先に断る
         lead.insert(0, f'      <p class="td-lead" data-i18n="trend_lead_rev">{E(ja["trend_lead_rev"])}</p>')
-    if pg["wrap"] == "h3":                          # ページの中の節の、最後の項目
-        return "\n".join([f'      <h3 class="nw-it-h" id="trend-{pg["mark"]}" data-i18n="nw_it_news">{E(ja["nw_it_news"])}</h3>'] + lead + o)
-    return "\n".join([f'  <section class="section{" section-alt" if pg["wrap"] == "section-alt" else ""}" id="trend">', '    <div class="container">',
+    return "\n".join([f'  <section class="section{" section-alt" if pg["wrap"] == "section-alt" else ""}" id="trend{"-" + pg["mark"] if pg.get("mark") else ""}">', '    <div class="container">',
                       f'      <h2 class="section-title{ill}" data-i18n-html="{k}">{ja[k]}</h2>'] + lead + o + ['    </div>', '  </section>'])
 
 

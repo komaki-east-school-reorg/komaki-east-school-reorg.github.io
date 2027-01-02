@@ -4,6 +4,12 @@
     {
       "date": "2027-01-02",
       "type": "feature",
+      "ja": "「あわせて読みたい」を、見出しごとに1か所・3件までに整理",
+      "en": "Related links trimmed to one box of up to three links per section"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "feature",
       "ja": "お店の一覧を、公式の一覧などと毎日見くらべて直す仕組みを開始",
       "en": "Shop list now compared with official lists and updated every day",
       "pt": "Lista de lojas comparada todos os dias com listas oficiais e corrigida",

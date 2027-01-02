@@ -5127,7 +5127,7 @@ window.KomakiMine = (function () {
    2026-11-10 ユーザー指示「サイトの回遊性を高めるため、サイト内で必要と考えられる箇所すべて計算してたくさんリンクを作成」。
    どこからどこへ張るかは .github/scripts/build_crosslinks.py が検索の索引の本文の近さから計算し、
    data/crosslinks/<ページ>.json に書いてある（手編集不可。手でリンクを書き足さない）。ここはそのページの1枚だけを読んで描く。
-   ・h2 の節 → 節の終わり、Q&A の1問 → 開いた答えの下、カード・予定 → その要素の終わりに aside.xlinks を置く。
+   ・h2 の節 → その内容の終わり（次の h2 の手前）、Q&A の1問 → 開いた答えの下に aside.xlinks を置く。カード・予定は自分の枠を持たない。
    ・リンクの文字は「ページ名 › 見出し」で、表示言語（こどもむけを含む）の見出しを使う。言語が変わるたびに描き直す。
    ・読み上げ（READ ALOUD の SKIP）・原文併記（ORIG_SKIP）・検索の索引（SKIP_CLASSES）からは外してある。印刷では隠す。
    ・SECTION LINKS（Q&A の id）と PAGE TOC（toc-… の id）より後に置くこと。 */
@@ -5150,14 +5150,29 @@ window.KomakiMine = (function () {
   }
   function pick(m) { var l = lang(); return (m && (m[l] || m.en || m.ja)) || ''; }
 
+  // その見出しの内容の終わり＝同じ区画の、次の h2 の手前。1つの区画に h2 がいくつもあるページ（全国の動き・議会など）で、
+  // 全部の枠が区画の終わりに積み重ならないように（2027-01-02 ユーザー指示）
+  function endOf(head, box) {
+    var top = head;
+    while (top.parentNode && top.parentNode !== box) top = top.parentNode;
+    if (top.parentNode !== box) return {box: box};
+    for (var n = top.nextElementSibling; n; n = n.nextElementSibling) {
+      if (n.tagName === 'H2' || n.querySelector('h2')) return {before: n};
+    }
+    return {box: box};
+  }
+
   function placeFor(id) {
     var el = document.getElementById(id);
     if (!el || !main.contains(el)) return null;
     if (el.classList.contains('faq-item')) return {box: el, faq: true};
-    if (el.tagName === 'SECTION') return {box: el.querySelector(':scope > .container') || el};
+    if (el.tagName === 'SECTION') {
+      var c = el.querySelector(':scope > .container') || el, h2 = c.querySelector('h2');
+      return h2 ? endOf(h2, c) : {box: c};
+    }
     if (/^H[1-6]$/.test(el.tagName)) {
       var sec = el.closest('section');
-      return sec ? {box: sec.querySelector(':scope > .container') || sec} : null;
+      return sec ? endOf(el, sec.querySelector(':scope > .container') || sec) : null;
     }
     if (el.hasAttribute('data-i18n') || el.hasAttribute('data-i18n-html')) return {after: el};
     return {box: el};
@@ -5195,7 +5210,8 @@ window.KomakiMine = (function () {
       });
       if (!ul.children.length) return;
       aside.appendChild(ul);
-      if (at.after) at.after.parentNode.insertBefore(aside, at.after.nextSibling);
+      if (at.before) at.before.parentNode.insertBefore(aside, at.before);
+      else if (at.after) at.after.parentNode.insertBefore(aside, at.after.nextSibling);
       else at.box.appendChild(aside);
     });
   }
