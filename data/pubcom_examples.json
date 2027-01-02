@@ -325,6 +325,59 @@
    }
   },
   {
+   "id": "rapport",
+   "about": "公共交通・移動の支援・高齢者の買い物と通院",
+   "ref": [
+    "bus_rp_1",
+    "bus_rp_2"
+   ],
+   "link": "bus.html#rapport",
+   "lang": {
+    "ja": {
+     "t": "東部では、NPO法人ラポール（古雅）が、バスなどを使うのが難しい高齢者や障がいのある人を、車で病院や買い物へ送っています。運転する人は、始めた令和元年の1人から、令和8年度は10人になりました。"
+    },
+    "en": {
+     "t": "In the east, the NPO Rapport (Furuga) drives older people and people with disabilities who have trouble using buses to hospitals and shops. Its drivers grew from 1 when it began in 2019 to 10 in fiscal 2026."
+    },
+    "pt": {
+     "t": "Na zona leste, a ONG Rapport (Furuga) leva de carro a hospitais e lojas idosos e pessoas com deficiência que têm dificuldade para usar ônibus. Os motoristas passaram de 1, no início em 2019, para 10 no ano fiscal de 2026."
+    },
+    "es": {
+     "t": "En la zona este, la ONG Rapport (Furuga) lleva en auto a hospitales y tiendas a personas mayores y con discapacidad que tienen dificultad para usar el bus. Pasó de 1 conductor al empezar, en 2019, a 10 en el año fiscal 2026."
+    },
+    "vi": {
+     "t": "Ở khu vực phía đông, tổ chức phi lợi nhuận Rapport (Furuga) dùng ô tô đưa người cao tuổi và người khuyết tật khó đi xe buýt đến bệnh viện và cửa hàng. Số người lái tăng từ 1 khi bắt đầu năm 2019 lên 10 trong năm tài khóa 2026."
+    },
+    "tl": {
+     "t": "Sa silangang bahagi, inihahatid ng NPO na Rapport (Furuga) sakay ng kotse sa ospital at tindahan ang mga matatanda at may kapansanan na hirap sumakay ng bus. Mula 1 tsuper nang magsimula noong 2019, naging 10 sila sa fiscal year 2026."
+    },
+    "id": {
+     "t": "Di wilayah timur, NPO Rapport (Furuga) mengantar lansia dan penyandang disabilitas yang sulit naik bus dengan mobil ke rumah sakit dan toko. Pengemudinya bertambah dari 1 orang saat mulai pada 2019 menjadi 10 orang pada tahun fiskal 2026."
+    },
+    "tr": {
+     "t": "Doğu bölgesinde Rapport adlı STK (Furuga), otobüs kullanmakta zorlanan yaşlıları ve engellileri arabayla hastanelere ve mağazalara götürüyor. Sürücü sayısı, başladığı 2019’daki 1 kişiden 2026 mali yılında 10 kişiye çıktı."
+    },
+    "zh": {
+     "t": "在东部，NPO法人Rapport（古雅）用汽车接送乘坐公交车有困难的老年人和残障人士去医院和购物。司机从2019年开始时的1人增加到2026年度的10人。"
+    },
+    "ko": {
+     "t": "동부에서는 NPO 법인 라포르(후루가)가 버스 등을 이용하기 어려운 고령자와 장애인을 차로 병원과 상점까지 데려다줍니다. 운전하는 사람은 시작한 2019년 1명에서 2026년도에는 10명이 되었습니다."
+    },
+    "ne": {
+     "t": "पूर्वी क्षेत्रमा, NPO “ल्यापोर्ल” (फुरुगा) ले बस चढ्न गाह्रो हुने वृद्धवृद्धा र अपाङ्गता भएका मानिसहरूलाई गाडीमा अस्पताल र पसल पुर्‍याउँछ। चालक 2019 मा सुरु गर्दा 1 जना थिए, 2026 आर्थिक वर्षमा 10 जना पुगे।"
+    },
+    "my": {
+     "t": "အရှေ့ပိုင်းတွင် NPO Rapport (Furuga) သည် ဘတ်စ်ကားစီးရန် ခက်ခဲသော သက်ကြီးရွယ်အိုများနှင့် မသန်စွမ်းသူများကို ကားဖြင့် ဆေးရုံနှင့် ဆိုင်များသို့ ပို့ဆောင်ပေးသည်။ ယာဉ်မောင်းသူသည် 2019 တွင် စတင်စဉ်က 1 ဦးမှ 2026 ဘဏ္ဍာနှစ်တွင် 10 ဦး ဖြစ်လာသည်။"
+    },
+    "ur": {
+     "t": "مشرقی علاقے میں این پی او “ریپورٹ” (فوروگا) ان بزرگوں اور معذور افراد کو گاڑی سے ہسپتال اور دکانوں تک لے جاتی ہے جنہیں بس استعمال کرنا مشکل ہے۔ ڈرائیور 2019 میں آغاز کے وقت 1 تھے اور مالی سال 2026 میں 10 ہو گئے۔"
+    },
+    "th": {
+     "t": "ในเขตตะวันออก NPO “Rapport” (ฟุรุงะ) ใช้รถยนต์รับส่งผู้สูงอายุและผู้พิการที่ใช้รถบัสลำบากไปโรงพยาบาลและร้านค้า คนขับเพิ่มจาก 1 คนเมื่อเริ่มในปี 2019 เป็น 10 คนในปีงบประมาณ 2026"
+    }
+   }
+  },
+  {
    "id": "kenei",
    "about": "県営住宅・空き部屋・住まい",
    "ref": [

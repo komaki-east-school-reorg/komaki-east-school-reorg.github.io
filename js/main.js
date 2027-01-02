@@ -9524,9 +9524,9 @@ window.KomakiTobuSourceUrl = 'https://www.city.komaki.aichi.jp/admin/soshiki/tos
       });
     });
   });
-  // #td-… で来たとき、たたんだ中にあれば開いて見せる
+  // #td-…（言葉のメモは #word-…・#words-…）で来たとき、たたんだ中にあれば開いて見せる
   function open() {
-    var el = /^#td-[\w-]+$/.test(location.hash) && document.getElementById(location.hash.slice(1)), d = el && el.closest('details');
+    var el = /^#(?:td|words?)-[\w-]+$/.test(location.hash) && document.getElementById(location.hash.slice(1)), d = el && el.closest('details');
     if (d && !d.open) { d.open = true; el.scrollIntoView(); }
   }
   open();

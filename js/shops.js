@@ -2,6 +2,7 @@
    一覧（li.sh）と略図の印（.sh-pin）は build_shops.py が HTML に書いてあり、JavaScript が無くても読める。ここでは
    ・名前や住所の言葉・町・種類・商品券でしぼる（一覧と印の両方）
    ・印を押すと、その場所にある所の名前を出す。一覧の「地図で見る」で印を示す
+   ・言葉のメモ（#words）を名前でさがす
    ・#shop-<id> の直リンク（閉じた分類を開いて、その店を目立たせる）
    入力した言葉は端末の外に出ない。 */
 (function () {
@@ -138,6 +139,33 @@
   pop.addEventListener('click', function (e) { var a = e.target.closest('a'); if (a && a.getAttribute('href') === location.hash) openItem(location.hash.slice(1), true); });
   var kp = document.getElementById('sh-kp-go');
   if (kp) kp.addEventListener('click', function () { clear(); on.pay = true; apply(); });
-  document.addEventListener('komaki:i18n-applied', function () { index(); apply(); });
+  document.addEventListener('komaki:i18n-applied', function () { index(); apply(); words(); });
+
+  // 言葉のメモ（#words）を名前と説明でさがす。分類は、当てはまる言葉があるときだけ残して開く
+  var wq = document.getElementById('tw-q'), wcats = [].slice.call(document.querySelectorAll('.tw-cat')), wwas = false;
+  function words() {
+    if (!wq) return;
+    wq.placeholder = document.getElementById('tw-ph').textContent;
+    var w = fold(wq.value), any = false;
+    wcats.forEach(function (d, i) {
+      var n = 0;
+      [].forEach.call(d.querySelectorAll('.tw-list > li'), function (li) {
+        li.hidden = !!w && fold(li.querySelector('h4').textContent + li.querySelector('p').textContent).indexOf(w) === -1;
+        if (!li.hidden) n++;
+      });
+      d.hidden = !n;
+      if (n) any = true;
+      if (w) d.open = true; else if (wwas) d.open = i === 1;
+    });
+    wwas = !!w;
+    document.getElementById('tw-none').hidden = any;
+  }
+  if (wq) {
+    document.getElementById('tw-f').hidden = false;
+    wq.addEventListener('input', words);
+    // 探している途中で図の言葉を押したら、しぼり込みを消してから見せる
+    window.addEventListener('hashchange', function () { if (wq.value && /^#words?-/.test(location.hash)) { wq.value = ''; words(); } });
+    words();
+  }
   index(); apply(); fromHash();
 })();

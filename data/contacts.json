@@ -169,6 +169,20 @@
       ]
     },
     {
+      "id": "city-hokatsu",
+      "level": "city",
+      "name": "福祉部　地域包括ケア推進課　福祉政策係",
+      "location": "小牧市役所　本庁舎1階",
+      "tel": "0568-76-1188",
+      "source": "https://www.city.komaki.aichi.jp/admin/soshiki/fukushi/houkatsu/2/seikatsushiennseibitaisei/43416.html",
+      "probe": {
+        "kind": "article_contact"
+      },
+      "shown_in": [
+        "shops.html"
+      ]
+    },
+    {
       "id": "city-shinsan",
       "level": "city",
       "name": "地域活性化営業部　商工振興課　新産業創出係",

@@ -810,7 +810,615 @@
      "q": "自家用自動車・レンタカー利用の際における「安全管理チェックシート」の活用"
     }
    ]
+  },
+  {
+   "id": "shops_261223a",
+   "page": "shops",
+   "tag": "rule",
+   "date": "2026-12-23",
+   "added": "2027-01-02",
+   "src": [
+    {
+     "name": "J-Net21",
+     "url": "https://j-net21.smrj.go.jp/news/e4uma1000000cews.html",
+     "q": "補助額は2類型とも、ソフトウエアやサービスにかかる経費が1機能で最大50万円"
+    }
+   ]
+  },
+  {
+   "id": "shops_260710a",
+   "page": "shops",
+   "tag": "pay",
+   "date": "2026-07-10",
+   "added": "2027-01-02",
+   "src": [
+    {
+     "name": "警視庁",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/kurashi/cyber/notes/qrcord.html",
+     "q": "正規のQRコードの上に、偽物のQRコードのシールを貼るなどして、偽の決済画面に移動させ"
+    }
+   ]
+  },
+  {
+   "id": "shops_261005a",
+   "page": "shops",
+   "tag": "chiiki",
+   "date": "2026-10-05",
+   "added": "2027-01-02",
+   "src": [
+    {
+     "name": "ペイメントナビ",
+     "url": "https://paymentnavi.com/paymentnews/183179.html",
+     "q": "これまでキャッシュレス未対応だった店舗への導入も手厚く支援し"
+    }
+   ]
+  },
+  {
+   "id": "shops_261209a",
+   "page": "shops",
+   "tag": "urate",
+   "date": "2026-12-09",
+   "added": "2027-01-02",
+   "src": [
+    {
+     "name": "ネットショップ担当者フォーラム",
+     "url": "https://netshop.impress.co.jp/n/2026/12/09/17156",
+     "q": "何らかの形で対応を進めている企業は合わせて86.1％"
+    }
+   ]
+  },
+  {
+   "id": "shops_260331a",
+   "page": "shops",
+   "tag": "pay",
+   "date": "2026-03-31",
+   "added": "2027-01-02",
+   "src": [
+    {
+     "name": "Impress Watch",
+     "url": "https://www.watch.impress.co.jp/docs/news/2099068.html",
+     "q": "従来の指標(国際比較指標)では46.3%となる"
+    },
+    {
+     "name": "BCN+R",
+     "url": "https://www.bcnretail.com/topics_detail9/20260403_615392.html",
+     "q": "中間目標は「国内指標で2030年65％」"
+    }
+   ]
+  },
+  {
+   "id": "shops_260212a",
+   "page": "shops",
+   "tag": "todoke",
+   "date": "2026-02-12",
+   "added": "2027-01-02",
+   "src": [
+    {
+     "name": "東京都",
+     "url": "https://www.5g-boosters-tokyo.metro.tokyo.lg.jp/interview/post03.html",
+     "q": "注文が入ると、まずセブン-イレブンのシステムで在庫確認とピッキングが行われる"
+    }
+   ]
+  },
+  {
+   "id": "shops_260206a",
+   "page": "shops",
+   "tag": "urate",
+   "date": "2026-02-06",
+   "added": "2027-01-02",
+   "src": [
+    {
+     "name": "ダイヤモンド・チェーンストア",
+     "url": "https://diamond-rm.net/flash_news/535764/",
+     "q": "値引き作業をPOS上で自動化したことで、ロス率は1.3ポイント改善し"
+    }
+   ]
+  },
+  {
+   "id": "shops_250716a",
+   "page": "shops",
+   "tag": "urate",
+   "date": "2025-07-16",
+   "added": "2027-01-02",
+   "src": [
+    {
+     "name": "ダイヤモンド・チェーンストア",
+     "url": "https://diamond-rm.net/flash_news/518099/",
+     "q": "2025年7月より順次導入し、2026年中に全店舗への展開を完了する計画"
+    }
+   ]
+  },
+  {
+   "id": "shops_260206b",
+   "page": "shops",
+   "tag": "pay",
+   "date": "2026-02-06",
+   "added": "2027-01-02",
+   "src": [
+    {
+     "name": "ペイメントナビ",
+     "url": "https://paymentnavi.com/paymentnews/170438.html",
+     "q": "電子レシートは「イオン」「マックスバリュ」「まいばすけっと」など"
+    }
+   ]
   }
  ],
- "words": []
+ "words": [
+  {
+   "id": "dx",
+   "cat": "all",
+   "src": [
+    {
+     "name": "J-Net21",
+     "url": "https://j-net21.smrj.go.jp/solution/qa/systems/Q1460.html",
+     "q": "新しい価値を生み出すために、製品やサービス、ビジネスモデルはもちろん"
+    }
+   ]
+  },
+  {
+   "id": "shojinka",
+   "cat": "all",
+   "src": [
+    {
+     "name": "J-Net21",
+     "url": "https://j-net21.smrj.go.jp/startup/guide/retail/labor-saving.html",
+     "q": "近年、国内の各業界で「無人・省人化型店舗」の導入が急速に進んでいる"
+    }
+   ]
+  },
+  {
+   "id": "o2o",
+   "cat": "come",
+   "src": [
+    {
+     "name": "総務省",
+     "url": "https://www.soumu.go.jp/hakusho-kids/use/economy/economy_01.html",
+     "q": "オンライン上のインターネット店舗（てんぽ）とオフラインにある実店舗とをむすびつける"
+    }
+   ]
+  },
+  {
+   "id": "omni",
+   "cat": "come",
+   "src": [
+    {
+     "name": "総務省",
+     "url": "https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/h25/html/nc111320.html",
+     "q": "「すべての（オムニ）顧客接点（チャネル）」という意味で"
+    }
+   ]
+  },
+  {
+   "id": "omo",
+   "cat": "come",
+   "src": [
+    {
+     "name": "総務省",
+     "url": "https://www.soumu.go.jp/hakusho-kids/use/economy/economy_01.html",
+     "q": "実店舗にいながらそのお店のインターネット上のサービスも利用できる"
+    }
+   ]
+  },
+  {
+   "id": "unified",
+   "cat": "come",
+   "src": [
+    {
+     "name": "ダイヤモンド・チェーンストア",
+     "url": "https://diamond-rm.net/ec-epayment/ec/482445/",
+     "q": "ユニファイドコマースは「買物の体験や買物のしやすさ」に重点を置いている"
+    },
+    {
+     "name": "ネットショップ担当者フォーラム",
+     "url": "https://netshop.impress.co.jp/node/9185",
+     "q": "パーソナライズされた顧客体験やサービスを提供すること"
+    }
+   ]
+  },
+  {
+   "id": "meo",
+   "cat": "come",
+   "src": [
+    {
+     "name": "J-Net21",
+     "url": "https://j-net21.smrj.go.jp/qa/development/Q1471.html",
+     "q": "検索結果で自身の店舗が上位に表示されるように対策をすること"
+    }
+   ]
+  },
+  {
+   "id": "signage",
+   "cat": "come",
+   "src": [
+    {
+     "name": "J-Net21",
+     "url": "https://j-net21.smrj.go.jp/qa/development/Q0712.html",
+     "q": "ネットワークに接続したディスプレイなどの電子的な表示機器を使って"
+    }
+   ]
+  },
+  {
+   "id": "retailmedia",
+   "cat": "come",
+   "src": [
+    {
+     "name": "ダイヤモンド・チェーンストア",
+     "url": "https://diamond-rm.net/technology/227227/",
+     "q": "活用して広告を配信する手法のことを指す"
+    },
+    {
+     "name": "ネットショップ担当者フォーラム",
+     "url": "https://netshop.impress.co.jp/node/9422",
+     "q": "モール的なサイトやアプリに広告を掲出できるサービス全般"
+    }
+   ]
+  },
+  {
+   "id": "ec",
+   "cat": "buy",
+   "src": [
+    {
+     "name": "総務省",
+     "url": "https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r07/html/nd111150.html",
+     "q": "ECでの購入対象は、書籍、生活家電等だけでなく、生活雑貨や衣類等にも拡大している"
+    }
+   ]
+  },
+  {
+   "id": "netsuper",
+   "cat": "buy",
+   "src": [
+    {
+     "name": "総務省",
+     "url": "https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/h24/html/nc1221c0.html",
+     "q": "最寄の店舗からその日のうちに食料品・日用雑貨等が届けられるサービス"
+    }
+   ]
+  },
+  {
+   "id": "live",
+   "cat": "buy",
+   "src": [
+    {
+     "name": "総務省",
+     "url": "https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r06/html/nd217100.html",
+     "q": "動画コンテンツの視聴やライブコマースといった用途での利用が増えており"
+    },
+    {
+     "name": "ネットショップ担当者フォーラム",
+     "url": "https://netshop.impress.co.jp/node/10854",
+     "q": "視聴者からコメントで寄せられた質問を配信者が読み上げ"
+    }
+   ]
+  },
+  {
+   "id": "d2c",
+   "cat": "buy",
+   "src": [
+    {
+     "name": "総務省",
+     "url": "https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r03/html/nd121310.html",
+     "q": "自らが企画・生産した商品を消費者に対して直接販売する"
+    }
+   ]
+  },
+  {
+   "id": "morder",
+   "cat": "buy",
+   "src": [
+    {
+     "name": "J-Net21",
+     "url": "https://j-net21.smrj.go.jp/qa/development/Q1421.html",
+     "q": "利用客のスマートフォンからQRコードを読み取り注文をするモバイルオーダーシステム"
+    }
+   ]
+  },
+  {
+   "id": "bopis",
+   "cat": "buy",
+   "src": [
+    {
+     "name": "ダイヤモンド・チェーンストア",
+     "url": "https://diamond-rm.net/glossary/75041/",
+     "q": "自分で店舗まで取りに行くため、送料の負担はない"
+    },
+    {
+     "name": "ネットショップ担当者フォーラム",
+     "url": "https://netshop.impress.co.jp/node/10495",
+     "q": "ECサイトで購入した商品を店舗で受け取る仕組み"
+    }
+   ]
+  },
+  {
+   "id": "quick",
+   "cat": "buy",
+   "src": [
+    {
+     "name": "ダイヤモンド・チェーンストア",
+     "url": "https://diamond-rm.net/management/94827/",
+     "q": "最たる特徴は、注文から配達までのタイムラグの短さです"
+    },
+    {
+     "name": "ネットショップ担当者フォーラム",
+     "url": "https://netshop.impress.co.jp/node/13815",
+     "q": "指定の場所に届けるクイックコマースサービス"
+    }
+   ]
+  },
+  {
+   "id": "agentic",
+   "cat": "buy",
+   "src": [
+    {
+     "name": "ネットショップ担当者フォーラム",
+     "url": "https://netshop.impress.co.jp/n/2026/11/25/17091",
+     "q": "AIが購買判断に影響を与える段階から、AIが購入の実行まで担う段階までの購買"
+    },
+    {
+     "name": "Impress Watch",
+     "url": "https://www.watch.impress.co.jp/docs/series/suzukij/2080553.html",
+     "q": "AIモードから商品購入するエージェントコマース"
+    }
+   ]
+  },
+  {
+   "id": "fintech",
+   "cat": "pay",
+   "src": [
+    {
+     "name": "総務省",
+     "url": "https://www.soumu.go.jp/hakusho-kids/use/economy/economy_02.html",
+     "q": "おもにスマートフォンやタブレットなどで行われる新しい金融サービス"
+    }
+   ]
+  },
+  {
+   "id": "cashless",
+   "cat": "pay",
+   "src": [
+    {
+     "name": "総務省",
+     "url": "https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r07/html/nd111150.html",
+     "q": "決済方法は現金からキャッシュレスへの移行が進んでいる"
+    }
+   ]
+  },
+  {
+   "id": "codepay",
+   "cat": "pay",
+   "src": [
+    {
+     "name": "総務省",
+     "url": "https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r07/html/nd111150.html",
+     "q": "コード決済も利用が拡大し続けており"
+    },
+    {
+     "name": "警視庁",
+     "url": "https://www.keishicho.metro.tokyo.lg.jp/kurashi/cyber/notes/qrcord.html",
+     "q": "QRコードを読み取る前に、指で実際に触ってみる"
+    }
+   ]
+  },
+  {
+   "id": "touchpay",
+   "cat": "pay",
+   "src": [
+    {
+     "name": "国民生活センター",
+     "url": "https://www.kokusen.go.jp/wko/data/wko-202304.html",
+     "q": "読取機にスマホをタッチさせるだけで支払いが",
+     "doc": "https://www.kokusen.go.jp/wko/pdf/wko-202304_06.pdf"
+    }
+   ]
+  },
+  {
+   "id": "localcoin",
+   "cat": "pay",
+   "src": [
+    {
+     "name": "地域社会DXナビ",
+     "url": "https://dx-navi.soumu.go.jp/case/068",
+     "q": "スマートフォン（スマホ）でキャッシュレス決済が可能で、ポイントを貯めることもできます"
+    }
+   ]
+  },
+  {
+   "id": "bnpl",
+   "cat": "pay",
+   "src": [
+    {
+     "name": "国民生活センター",
+     "url": "https://www.kokusen.go.jp/wko/data/wko-202305.html",
+     "q": "では後払い決済を一般に BNPL（Buy Now Pay",
+     "doc": "https://www.kokusen.go.jp/wko/pdf/wko-202305_07.pdf"
+    }
+   ]
+  },
+  {
+   "id": "stable",
+   "cat": "pay",
+   "src": [
+    {
+     "name": "金融庁",
+     "url": "https://www.fsa.go.jp/singi/digital_2026/shiryo/20261102.html",
+     "q": "利用者の償還請求権が保護されること",
+     "doc": "https://www.fsa.go.jp/singi/digital_2026/shiryo/261102/jimukyoku.pdf"
+    }
+   ]
+  },
+  {
+   "id": "ereceipt",
+   "cat": "pay",
+   "src": [
+    {
+     "name": "ダイヤモンド・チェーンストア",
+     "url": "https://diamond-rm.net/technology/id-pos/523345/",
+     "q": "紙不足の教訓を踏まえ、電子レシートの普及に取り組んできた"
+    },
+    {
+     "name": "ペイメントナビ",
+     "url": "https://paymentnavi.com/paymentnews/170438.html",
+     "q": "紙レシートを受け取ることなく、購入情報が自動でアプリに保存される"
+    }
+   ]
+  },
+  {
+   "id": "pos",
+   "cat": "back",
+   "src": [
+    {
+     "name": "総務省",
+     "url": "https://www.soumu.go.jp/hakusho-kids/word/line_11_abc.html",
+     "q": "個々（ここ）の店舗において商品の販売情報（じょうほう）を記録し"
+    },
+    {
+     "name": "J-Net21",
+     "url": "https://j-net21.smrj.go.jp/news/e4uma1000000cews.html",
+     "q": "従来型のレジからスマートレジへの移行を支援する"
+    }
+   ]
+  },
+  {
+   "id": "selfreg",
+   "cat": "back",
+   "src": [
+    {
+     "name": "J-Net21",
+     "url": "https://j-net21.smrj.go.jp/qa/development/Q1421.html",
+     "q": "セルフレジを導入し顧客のみで会計を可能にすること"
+    }
+   ]
+  },
+  {
+   "id": "esl",
+   "cat": "back",
+   "src": [
+    {
+     "name": "流通ニュース",
+     "url": "https://www.ryutsuu.biz/it/n042215.html",
+     "q": "売価ロス・作業ロス・販売チャンスロスを削減できる電子棚札システム"
+    },
+    {
+     "name": "ダイヤモンド・チェーンストア",
+     "url": "https://diamond-rm.net/flash_news/518099/",
+     "q": "クラウド型電子棚札ソリューション"
+    }
+   ]
+  },
+  {
+   "id": "dynamic",
+   "cat": "back",
+   "src": [
+    {
+     "name": "消費者庁",
+     "url": "https://www.caa.go.jp/policies/policy/representation/fair_labeling/faq/premium/premium_regulation",
+     "q": "商品やサービスの需要に応じて価格を変動させる仕組み"
+    }
+   ]
+  },
+  {
+   "id": "rfid",
+   "cat": "back",
+   "src": [
+    {
+     "name": "ダイヤモンド・チェーンストア",
+     "url": "https://diamond-rm.net/glossary/222374/",
+     "q": "離れていても複数のタグを一括で読み取れるのが特徴だ"
+    },
+    {
+     "name": "流通ニュース",
+     "url": "https://www.ryutsuu.biz/it/n042215.html",
+     "q": "ICタグ（RFID）などの機器・機材の導入"
+    }
+   ]
+  },
+  {
+   "id": "crm",
+   "cat": "back",
+   "src": [
+    {
+     "name": "中小企業基盤整備機構",
+     "url": "https://digiwith.smrj.go.jp/it-map/solution/",
+     "q": "顧客情報とリレーション履歴をデータ化して一元的に管理する"
+    }
+   ]
+  },
+  {
+   "id": "einvoice",
+   "cat": "back",
+   "src": [
+    {
+     "name": "国税庁",
+     "url": "https://www.nta.go.jp/about/introduction/torikumi/jigyousyadx.htm",
+     "q": "インボイス等の電子文書をネットワーク上でやり取りするための国際標準規格"
+    }
+   ]
+  },
+  {
+   "id": "mujin",
+   "cat": "send",
+   "src": [
+    {
+     "name": "J-Net21",
+     "url": "https://j-net21.smrj.go.jp/startup/guide/retail/labor-saving.html",
+     "q": "万引きや不正利用のリスクが伴い、防犯対策が求められる"
+    }
+   ]
+  },
+  {
+   "id": "robot",
+   "cat": "send",
+   "src": [
+    {
+     "name": "警察庁",
+     "url": "https://www.npa.go.jp/hakusyo/r05/honbun/html/zt300000.html",
+     "q": "歩行者と同様の交通ルールを適用することとされた"
+    }
+   ]
+  },
+  {
+   "id": "msuper",
+   "cat": "send",
+   "src": [
+    {
+     "name": "消費者庁",
+     "url": "https://www.caa.go.jp/policies/policy/consumer_research/white_paper/2023/white_paper_example_04.html",
+     "q": "高齢者と会話をし、荷物を利用者の家に運ぶなどの高齢者の買物のサポート"
+    }
+   ]
+  },
+  {
+   "id": "salary",
+   "cat": "pay",
+   "src": [
+    {
+     "name": "厚生労働省",
+     "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/zigyonushi/shienjigyou/newpage_55414.html",
+     "q": "労働者が希望しない場合は賃金のデジタル払いを選択する必要はなく"
+    }
+   ]
+  },
+  {
+   "id": "forecast",
+   "cat": "back",
+   "src": [
+    {
+     "name": "中小企業基盤整備機構",
+     "url": "https://digiwith.smrj.go.jp/it-map/solution/",
+     "q": "過去の実績データや関連するデータから、未来の需要を予測する"
+    }
+   ]
+  },
+  {
+   "id": "drone",
+   "cat": "send",
+   "src": [
+    {
+     "name": "国土交通省",
+     "url": "https://www.mlit.go.jp/report/press/tokatsu01_hh_000675.html",
+     "q": "輸配送の効率化のためにドローンを活用した荷物等の配送が期待されています"
+    }
+   ]
+  }
+ ]
 }

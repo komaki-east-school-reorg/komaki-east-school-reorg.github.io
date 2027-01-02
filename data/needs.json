@@ -103,12 +103,13 @@
    "ask": "地域の店が、人手不足とデジタル化に対応しながら続けられるようにする",
    "from": "経済産業省の流通業のDXの資料／小牧市の中小企業デジタル化支援補助金",
    "pages": [
+    "shops.html#shop-tech",
     "shops.html#komapay",
     "shops.html#for-shops"
    ],
    "status": "partial",
-   "gap": "店が使える道具と、ほかのまちの取組の紹介を増やす",
-   "checked": "2026-12-30"
+   "gap": "東部のお店が実際に使っている道具の例は、まだ紹介できていない",
+   "checked": "2027-01-02"
   },
   {
    "id": "chiiki-goi",

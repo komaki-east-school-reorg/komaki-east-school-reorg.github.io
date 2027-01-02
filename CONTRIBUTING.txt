@@ -138,7 +138,8 @@
   載せてよい（data/pubcom_buzz.json）。見出し・記事の文・投稿・アカウント名・リンクは載せず、記事の中身を事実の根拠にしない。
 
 ■ 別枠：お店のページ（shops.html だけ。2026-12-30 ユーザー決定）
-  data/shops.json の web（店か会社の公式ページ）と、商品券の案内 https://komaki-navi.jp/premium/about/ だけ。
+  data/shops.json の web（店か会社の公式ページ）と、商品券の案内 https://komaki-navi.jp/premium/about/、
+  移動スーパーの紹介（愛知県）https://www.pref.aichi.jp/soshiki/shogyo/katsudotaisho2024-komaki.html だけ。
   口コミ・予約・地図・SNS のサイトは不可。評価・おすすめ・営業時間・個人名・個人の携帯番号は載せない。
 
 ■ 別枠：「最近の動き」と「言葉のメモ」（2026-12-30 ユーザー決定）

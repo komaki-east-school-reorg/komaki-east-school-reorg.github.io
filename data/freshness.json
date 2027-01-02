@@ -511,6 +511,12 @@
     "basis": "小牧ナビの商品券の案内（2027-04-30 まで）",
     "checked": "2026-12-30"
    },
+   "shtech_h": {
+    "by": "hand",
+    "days": 120,
+    "basis": "東部の例＝bus.html#rapport の出典・市の移動販売の案内（43416）・小牧ナビ。割合の図＝総務省の白書。最近の動きと言葉のメモは trend-update.yml が自動で足す",
+    "checked": "2027-01-02"
+   },
    "shops_own_h": {
     "by": "hand",
     "days": 180,

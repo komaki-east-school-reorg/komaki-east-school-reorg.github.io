@@ -158,7 +158,7 @@
       "due": "2027-05-01",
       "notice_days": 10,
       "title": "お店のページの商品券の節と印を直す（2027-04-30 で使えなくなる）",
-      "how": "shops.html#komapay の文（shops_kp_*、14言語＋こどもむけ）を過去の形にするか、2027年度の発行が発表されていれば新しい内容に書き直す。data/shops.json の pay（koma・paper）を新しい加盟店一覧に合わせるか外し、「プレミアム商品券が使える」のボタン（shops_payonly）も合わせる。小牧ナビ https://komaki-navi.jp/premium/about/ で確かめる。build_shops.py を回す。"
+      "how": "shops.html#komapay の文（shops_kp_*、14言語＋こどもむけ）を過去の形にするか、2027年度の発行が発表されていれば新しい内容に書き直す。data/shops.json の pay（koma・paper）を新しい加盟店一覧に合わせるか外し、「プレミアム商品券が使える」のボタン（shops_payonly）と、shops.html#shop-tech のこまペイの文（shtech_e3_*）も合わせる。小牧ナビ https://komaki-navi.jp/premium/about/ で確かめる。build_shops.py を回す。"
     }
   ]
 }

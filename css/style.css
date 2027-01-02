@@ -5034,6 +5034,7 @@ html[dir="rtl"] .nz-ladder li:not(:last-child)::after { content: "←"; right: a
 .tw-cat > summary { cursor: pointer; display: flex; align-items: center; gap: .6rem; min-height: 3rem; padding: .5rem 1rem; font-weight: 700; color: var(--primary-dark); }
 .tw-cat > summary::before { content: "＋"; color: var(--primary); }
 .tw-cat[open] > summary::before { content: "−"; }
+.tw-cat > summary span { min-width: 0; overflow-wrap: anywhere; }
 .tw-cat > summary small { margin-inline-start: auto; font-size: .8rem; font-weight: 400; color: var(--text-muted); white-space: nowrap; }
 .tw-list { list-style: none; margin: 0; padding: 0 1rem 1rem; display: grid; gap: 0 1.6rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); }
 .tw-list > li { border-top: 1px solid var(--border); padding: .9rem 0 1rem; display: flex; flex-direction: column; gap: .4rem; scroll-margin-top: calc(var(--header-h, 5rem) + 1rem); }
@@ -5118,3 +5119,43 @@ html[lang="ja"] .sh-n small, html[lang="ja"] .sh-tw { display: none; }
 @media (max-width: 560px) { .sh-tool { grid-template-columns: minmax(0, 1fr); } .sh-chip { padding-inline: .8rem; } }
 @media (forced-colors: active) { .sh-pin i, .sh-chip i, .sh-c { forced-color-adjust: none; } .sh-chip[aria-pressed="true"] { forced-color-adjust: none; background: Highlight; color: HighlightText; border-color: Highlight; } .sh.is-on { outline: 2px solid Highlight; } }
 @media print { .sh-tool, .sh-mapbar, .sh-go, .sh-pop, .sh-reset, #sh-tip, #for-shops .req-btns { display: none !important; } .sh-wrap { display: block; } .sh-map { position: static; max-inline-size: 60%; } .sh-list { columns: 2; } .sh { break-inside: avoid; } }
+
+/* お店と買い物の新しい取り組み（shops.html#shop-tech。2027-01-02）：東部の例 .st-east／4つの言葉の図 .st-cmp */
+.st-east { list-style: none; margin: 0 0 1.6rem; padding: 0; display: grid; gap: 1rem; }
+.st-east > li { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); gap: 1.1rem; align-items: center; background: #fff; border: 1.5px solid var(--border); border-radius: var(--radius); padding: 1rem 1.2rem; }
+.st-east img { inline-size: 100%; block-size: auto; }
+.st-east h4, .st-cmp h4 { margin: 0 0 .4rem; font-size: 1.05rem; line-height: 1.6; color: var(--primary-dark); }
+.st-east p { margin: 0 0 .5rem; font-size: .95rem; line-height: 1.85; }
+.st-east .st-go { margin: 0; font-weight: 700; }
+.st-go a { display: inline-block; padding-block: .35rem; text-decoration: underline; }
+.st-gf { max-inline-size: 44rem; margin-inline: auto; }
+.st-cmp { list-style: none; margin: 0 0 1.4rem; padding: 0; display: grid; gap: 1rem; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.st-cmp > li { display: grid; grid-template-rows: auto 7.6rem auto; background: #fff; border: 1.5px solid var(--border); border-radius: var(--radius); padding: .9rem 1rem; text-align: center; min-width: 0; }
+.st-cmp h4 a { text-decoration: underline; overflow-wrap: anywhere; }
+.st-cmp > li > div { display: grid; place-items: center; min-width: 0; }
+.st-cmp p { margin: 0; font-size: .9rem; line-height: 1.7; }
+.st-fig, .st-fig > span { display: flex; align-items: center; justify-content: center; }
+.st-chip { border: 2px solid var(--primary); border-radius: var(--radius-sm); background: #fff; color: var(--primary-dark); font-size: .8rem; font-weight: 700; line-height: 1.35; padding: .3rem .5rem; white-space: nowrap; }
+.st-chip--on { background: var(--primary); color: #fff; }
+.st-fig--to > i { inline-size: 1.8rem; border-block-start: 2px solid var(--primary-dark); position: relative; margin-inline: .2rem .6rem; }
+.st-fig--to > i::after { content: ""; position: absolute; inset-inline-end: -.5rem; inset-block-start: -.45rem; border-block: .4rem solid transparent; border-inline-start: .55rem solid var(--primary-dark); }
+.st-fig--all { flex-direction: column; }
+.st-fig--all > span:first-child { display: grid; grid-template-columns: auto auto; gap: .25rem; }
+.st-fig--all .st-chip { text-align: center; }
+.st-fig--all > i { block-size: .9rem; border-inline-start: 2px solid var(--primary-dark); }
+.st-fig--mix .st-chip { display: grid; place-items: center; inline-size: 4.9rem; block-size: 4.9rem; border-radius: 50%; padding: 0; opacity: .88; }
+.st-fig--mix .st-chip + .st-chip { margin-inline-start: -1.5rem; }
+.st-fig--one { flex-direction: column; gap: .45rem; border: 2px dashed var(--accent); border-radius: var(--radius); background: var(--accent-light); padding: .5rem; }
+.st-fig--one > b { font-size: .8rem; color: var(--primary-dark); }
+.st-fig--one > span { gap: .25rem; }
+.tw-f { max-inline-size: 26rem; margin-block-end: .9rem; }
+.tw-f[hidden] { display: none; }
+@media (max-width: 1000px) { .st-cmp { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) {
+  .st-cmp { grid-template-columns: minmax(0, 1fr); }
+  .st-cmp > li { grid-template-rows: auto 7rem auto; }
+  .st-east > li { grid-template-columns: minmax(0, 1fr); gap: .4rem; }
+  .st-east img { inline-size: 7rem; }
+}
+@media print { .tw-f { display: none; } }
+@media (forced-colors: active) { .st-chip--on { outline: 2px solid; } .st-fig--to > i::after { border-inline-start-color: CanvasText; } }

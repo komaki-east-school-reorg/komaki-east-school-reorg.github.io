@@ -573,10 +573,10 @@ try:
         LISTED_URLS.setdefault("shops.html", set()).update(_s["url"] for _s in _x["src"])
 except (OSError, ValueError, KeyError):
     pass
-# お店の一覧（data/shops.json の web＝店か会社の公式ページ。2026-12-30 ユーザー決定）と、商品券の案内。shops.html だけ
+# お店の一覧（data/shops.json の web＝店か会社の公式ページ。2026-12-30 ユーザー決定）と、商品券の案内・移動スーパーの紹介（愛知県）。shops.html だけ
 try:
     with open("data/shops.json", encoding="utf-8") as _f:
-        LISTED_URLS.setdefault("shops.html", set()).update([s["web"] for s in json.load(_f)["shops"] if s.get("web")] + ["https://komaki-navi.jp/premium/about/"])
+        LISTED_URLS.setdefault("shops.html", set()).update([s["web"] for s in json.load(_f)["shops"] if s.get("web")] + ["https://komaki-navi.jp/premium/about/", "https://www.pref.aichi.jp/soshiki/shogyo/katsudotaisho2024-komaki.html"])
 except (OSError, ValueError, KeyError):
     pass
 MIN_QUOTE_LEN = 10
