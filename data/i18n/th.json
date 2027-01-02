@@ -4891,8 +4891,8 @@
   "tw_futaku_p": "การส่งเข้าคือการมอบร่างญัตติให้คณะกรรมาธิการศึกษาอย่างละเอียด ส่วนการพิจารณาคือการที่คณะกรรมาธิการหารือและสรุปผล",
   "tw_futaku_s": "เรื่องของโรงเรียนจะถูกหารืออย่างละเอียดในคณะกรรมาธิการที่รับผิดชอบด้านการศึกษา",
   "tw_futaku_c": "ผู้ตัดสินขั้นสุดท้ายคือที่ประชุมใหญ่ของสมาชิกสภาทุกคน ซึ่งอาจต่างจากข้อสรุปของคณะกรรมาธิการ",
-  "tw_seigan_n": "Petitions (seigan and chinjo)",
-  "tw_seigan_p": "Two ways to send opinions or requests to a council. A seigan needs a council member’s introduction, a chinjo does not.",
-  "tw_seigan_s": "Anyone can submit a written request, such as asking for a school route to be repaired.",
-  "tw_seigan_c": "A council votes on a seigan, but how it treats a chinjo varies. Ask the council office first."
+  "tw_seigan_n": "คำร้อง (seigan และ chinjo)",
+  "tw_seigan_p": "สองวิธีในการส่งความเห็นหรือคำขอไปยังสภา seigan ต้องมีสมาชิกสภาเป็นผู้แนะนำ ส่วน chinjo ไม่ต้อง",
+  "tw_seigan_s": "ทุกคนสามารถยื่นคำขอเป็นลายลักษณ์อักษรได้ เช่น ขอให้ซ่อมเส้นทางไปโรงเรียน",
+  "tw_seigan_c": "สภาจะลงมติเห็นชอบหรือไม่เห็นชอบ seigan แต่การจัดการ chinjo แตกต่างกันไปตามแต่ละสภา ควรสอบถามสำนักงานสภาก่อน"
 }
