@@ -187,8 +187,6 @@ def render(page, book, ja):
         lead.insert(0, f'      <p class="td-lead" data-i18n="trend_lead_rev">{E(ja["trend_lead_rev"])}</p>')
     if pg["wrap"] == "h3":                          # ページの中の節の、最後の項目
         return "\n".join([f'      <h3 class="nw-it-h" id="trend-{pg["mark"]}" data-i18n="nw_it_news">{E(ja["nw_it_news"])}</h3>'] + lead + o)
-    if pg["wrap"] == "h2":
-        return "\n".join([f'      <h2 class="section-title{ill}" id="trend" style="margin-top:2.5rem; margin-bottom:1.2rem;" data-i18n-html="{k}">{ja[k]}</h2>'] + lead + o)
     return "\n".join([f'  <section class="section{" section-alt" if pg["wrap"] == "section-alt" else ""}" id="trend">', '    <div class="container">',
                       f'      <h2 class="section-title{ill}" data-i18n-html="{k}">{ja[k]}</h2>'] + lead + o + ['    </div>', '  </section>'])
 

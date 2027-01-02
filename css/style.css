@@ -1329,6 +1329,7 @@ nav a:hover, nav a.active { background: rgba(255,255,255,.22); color: #fff; text
   padding: 1.1rem 1.3rem;
   margin: 1.2rem 0;
   font-size: .92rem;
+  overflow-wrap: break-word;
 }
 .info-box strong { color: var(--primary); }
 /* 市の「こども版」の計画への案内（about.html#kids-plan、2026-12-27） */

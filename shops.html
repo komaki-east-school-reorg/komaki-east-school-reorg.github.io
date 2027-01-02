@@ -182,8 +182,8 @@
       <ol class="ill-steps">
           <li><a href="#find"><img class="ill-step-pic" src="img/illust/shop.svg" alt="" width="160" height="120" loading="lazy" decoding="async"><span data-i18n-html="shops_find_h">お店をさがす<small>Find a Shop</small></span></a></li>
           <li><a href="#komapay"><img class="ill-step-pic" src="img/illust/pay.svg" alt="" width="160" height="120" loading="lazy" decoding="async"><span data-i18n-html="shops_kp_h">こまペイとプレミアム商品券<small>KomaPay and Premium Vouchers</small></span></a></li>
-          <li><a href="#shop-tech"><img class="ill-step-pic" src="img/illust/smartphone.svg" alt="" width="160" height="120" loading="lazy" decoding="async"><span data-i18n-html="shtech_h">お店と買い物の新しい取り組み<small>New Ideas for Shops and Shopping</small></span></a></li>
           <li><a href="#for-shops"><img class="ill-step-pic" src="img/illust/mailbox.svg" alt="" width="160" height="120" loading="lazy" decoding="async"><span data-i18n-html="shops_own_h">お店の方へ：掲載・変更・取りやめ<small>For Shop Owners</small></span></a></li>
+          <li><a href="#shop-tech"><img class="ill-step-pic" src="img/illust/smartphone.svg" alt="" width="160" height="120" loading="lazy" decoding="async"><span data-i18n-html="shtech_h">お店と買い物の新しい取り組み<small>New Ideas for Shops and Shopping</small></span></a></li>
       </ol>
     </div>
   </section>
@@ -1264,6 +1264,85 @@
     </div>
   </section>
 
+
+  <section class="section section-alt" id="for-shops">
+    <div class="container" style="max-width:860px;">
+      <h2 class="section-title ill-h ill-h--mailbox" data-i18n-html="shops_own_h">お店の方へ：掲載・変更・取りやめ<small>For Shop Owners</small></h2>
+      <p class="section-lead" data-i18n="shops_own_lead">載っていないお店を加えたいとき、内容を変えたいとき、載せるのをやめたいときは、下のひな形を使って知らせてください。お客さんからの「閉店した」「移転した」という知らせも受け付けています。</p>
+      <ul class="app-points">
+        <li data-i18n="shops_own_c1">新しい2つの通学区域の中にあり、お客さんが行ける所が対象です。掲載は無料です</li>
+        <li data-i18n="shops_own_c2">載せるのは、名前・種類・所在地・電話・公式サイトだけです。評価やおすすめ、宣伝の文は載せません</li>
+        <li data-i18n="shops_own_c3">自宅の住所や個人の携帯番号は書かないでください。GitHub に送った内容は公開されます</li>
+      </ul>
+      <h3 class="section-title sub" data-i18n="shops_own_form">知らせる文のひな形</h3>
+      <pre class="req-out" id="shop-tpl" dir="auto" tabindex="0" data-i18n-html="shops_own_tpl">要望：新しく載せる／内容を変える／載せるのをやめる／閉店・移転の知らせ<br>お店の名前：<br>種類（喫茶店、理容店など）：<br>所在地：<br>電話（お店の固定電話）：<br>公式サイト：<br>あなたは：お店の人／お客さん<br>伝えたいこと：</pre>
+      <p class="req-btns">
+        <a class="app-install-cta" href="mailto:saihennavi@gmail.com?subject=%E3%80%90%E3%81%8A%E5%BA%97%E3%81%AE%E6%8E%B2%E8%BC%89%E3%80%91" data-i18n="req_mail">メールで送る</a>
+        <a class="req-btn" href="https://github.com/komaki-east-school-reorg/komaki-east-school-reorg.github.io/issues/new?template=shop.yml" target="_blank" rel="noopener" data-i18n="req_gh">GitHub で送る</a>
+        <button type="button" class="req-btn" data-copy="shop-tpl" hidden><span data-i18n="req_copy">文をコピー</span></button>
+        <span data-msg="copied" data-i18n="req_copied" hidden>コピーしました</span>
+      </p>
+      <p data-i18n="shops_dig">デジタル化を考えているお店には、小牧市の中小企業デジタル化支援補助金があります。費用の半分、100万円までで、令和8年度の受付は終わりました。次の年度のことは、下の商工振興課に確かめてください。</p>
+    </div>
+  </section>
+
+  <!-- id="contact" はトップページの「担当部署に直接たずねる」欄から張られている。外すとリンク切れ。 -->
+  <section class="section" id="contact">
+    <div class="container">
+      <h2 class="section-title ill-h ill-h--phone" data-i18n-html="contact_rel_h">関係する部署の問い合わせ先<small>Who to Contact</small></h2>
+      <p class="section-lead" data-i18n="contact_rel_lead">このページの内容に関係する市・県・国の部署です。番号は各部署が公表しているものです（2026年9月現在）。</p>
+      <h4 class="contact-level-h" data-i18n="rev_c_city_h">小牧市</h4>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th data-i18n="contact_tbl_dept">部署</th><th data-i18n="contact_tbl_scope">このページで触れた事柄</th><th data-i18n="contact_tbl_tel">電話</th></tr></thead>
+          <tbody>
+            <tr><td lang="ja" translate="no">地域活性化営業部 商工振興課 商工労政係</td><td data-i18n="ct_w_city_shoko">商店や中小企業の支援、商工団体</td><td><a href="tel:0568761134">0568-76-1134</a></td></tr>
+            <tr><td lang="ja" translate="no">地域活性化営業部 商工振興課 新産業創出係</td><td data-i18n="ct_w_city_shinsan">中小企業のデジタル化支援補助金、創業の支援</td><td><a href="tel:0568761112">0568-76-1112</a></td></tr>
+            <tr><td lang="ja" translate="no">福祉部 地域包括ケア推進課 福祉政策係</td><td data-i18n="ct_w_city_hokatsu">移動スーパーの運行、地域の見守りと支え合い</td><td><a href="tel:0568761188">0568-76-1188</a></td></tr>
+            <tr><td lang="ja" translate="no">都市政策部 東部まちづくり推進室</td><td data-i18n="rev_c_c2_w">東部振興構想、桃花台ニュータウン、東部のまちづくり</td><td><a href="tel:0568395229">0568-39-5229</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h4 class="contact-level-h" data-i18n="rev_c_pref_h">愛知県</h4>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th data-i18n="contact_tbl_dept">部署</th><th data-i18n="contact_tbl_scope">このページで触れた事柄</th><th data-i18n="contact_tbl_tel">電話</th></tr></thead>
+          <tbody>
+            <tr><td lang="ja" translate="no">経済産業局 商業流通課 商業振興グループ</td><td data-i18n="ct_w_pref_shogyo">商店街や地域の商業の振興</td><td><a href="tel:0529546337">052-954-6337</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h4 class="contact-level-h" data-i18n="contact_lv_nat">国</h4>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th data-i18n="contact_tbl_dept">部署</th><th data-i18n="contact_tbl_scope">このページで触れた事柄</th><th data-i18n="contact_tbl_tel">電話</th></tr></thead>
+          <tbody>
+            <tr><td lang="ja" translate="no">中部経済産業局 産業部 流通・サービス産業課</td><td data-i18n="ct_w_nat_chubu">流通産業・サービス産業の振興、中小の小売店の支援（中部5県の担当）</td><td><a href="tel:0529510597">052-951-0597</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h4 class="contact-level-h" data-i18n="contact_lv_library">図書館で調べる</h4>
+      <p class="contact-library-lead" data-i18n="contact_library_lead">資料をそろえて自分で確かめたいときは、図書館の調べものの相談（レファレンス）も使えます。</p>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th data-i18n="contact_tbl_dept">部署</th>
+              <th data-i18n="contact_tbl_scope">このページで触れた事柄</th>
+              <th data-i18n="contact_tbl_tel">電話</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td lang="ja" translate="no">小牧市立図書館（教育委員会事務局 図書館・小牧市中央図書館内）</td><td data-i18n="ct_w_lib_city">調べものの相談（図書館資料の案内と相談）、郷土の資料</td><td><a href="tel:0568739951">0568-73-9951</a></td></tr>
+            <tr><td lang="ja" translate="no">東部市民センター 図書室（小牧市篠岡二丁目23番地）</td><td data-i18n="ct_w_lib_toubu">篠岡地区にある市の図書室。本の貸出と、中央図書館の資料の取り寄せ</td><td><a href="tel:0568790012">0568-79-0012</a></td></tr>
+            <tr><td lang="ja" translate="no">愛知県図書館 調査相談</td><td data-i18n="ct_w_lib_pref">調査相談（レファレンス）の専用電話。県の資料や、ほかの図書館の所蔵を含めた調べもの</td><td><a href="tel:0522123200">052-212-3200</a></td></tr>
+            <tr><td lang="ja" translate="no">国立国会図書館 東京本館</td><td data-i18n="ct_w_lib_ndl">国内で出版された資料と、国会・官庁の資料</td><td><a href="tel:0335812331">03-3581-2331</a><span data-i18n="contact_tel_main">（代表）</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="contact-rel-note" data-i18n="contact_rel_note">※ 部署名は日本語のまま載せています。窓口や電話でそのまま伝えられるようにするためです。組織改編で名称や番号が変わることがあります。当サイトはどの部署とも関係がなく、問い合わせのときに当サイトの名前を出す必要はありません。</p>
+    </div>
+  </section>
   <!-- お店と買い物の新しい取り組み（2027-01-02）。東部の例（ラポールはユーザー指示）→ 割合の図 → 最近の動き → ちがいの図 → 言葉のメモ。
        最近の動きと言葉は data/trends.json から build_trends.py が書く（新聞・専門メディアを使ってよいのはこの2つだけ）。言葉の検索は js/shops.js -->
   <section class="section section-alt" id="shop-tech">
@@ -1286,7 +1365,7 @@
           <div>
             <h4 data-i18n="shtech_e2_h">お店のほうから近くへ来る：移動スーパー</h4>
             <p data-i18n="shtech_e2_p">食べ物や日用品を約500種類積んだ車が、毎週決まった曜日・時間・場所に来ます。味岡・篠岡地区を回るのは水曜と木曜です。小牧市・市の社会福祉協議会・マックスバリュ東海が協定を結び、2024年4月に始まりました。買い物に来た高齢の人を見守る役目もあります。電子マネーやカードでも払えます。</p>
-            <p class="sm-note" data-i18n="shtech_e2_n">止まる場所と時刻は変わることがあります。下の問い合わせ先の、市の地域包括ケア推進課に確かめてください。</p>
+            <p class="sm-note" data-i18n="shtech_e2_n">止まる場所と時刻は変わることがあります。このページの問い合わせ先にある、市の地域包括ケア推進課に確かめてください。</p>
             <p class="st-go"><a href="https://www.pref.aichi.jp/soshiki/shogyo/katsudotaisho2024-komaki.html" target="_blank" rel="noopener" data-i18n="shtech_e2_go">愛知県の紹介ページ（日本語）</a></p>
           </div>
         </li>
@@ -1714,85 +1793,6 @@
         </ul>
       </details>
       <!-- LIVE:words:END -->
-    </div>
-  </section>
-
-  <section class="section" id="for-shops">
-    <div class="container" style="max-width:860px;">
-      <h2 class="section-title ill-h ill-h--mailbox" data-i18n-html="shops_own_h">お店の方へ：掲載・変更・取りやめ<small>For Shop Owners</small></h2>
-      <p class="section-lead" data-i18n="shops_own_lead">載っていないお店を加えたいとき、内容を変えたいとき、載せるのをやめたいときは、下のひな形を使って知らせてください。お客さんからの「閉店した」「移転した」という知らせも受け付けています。</p>
-      <ul class="app-points">
-        <li data-i18n="shops_own_c1">新しい2つの通学区域の中にあり、お客さんが行ける所が対象です。掲載は無料です</li>
-        <li data-i18n="shops_own_c2">載せるのは、名前・種類・所在地・電話・公式サイトだけです。評価やおすすめ、宣伝の文は載せません</li>
-        <li data-i18n="shops_own_c3">自宅の住所や個人の携帯番号は書かないでください。GitHub に送った内容は公開されます</li>
-      </ul>
-      <h3 class="section-title sub" data-i18n="shops_own_form">知らせる文のひな形</h3>
-      <pre class="req-out" id="shop-tpl" dir="auto" tabindex="0" data-i18n-html="shops_own_tpl">要望：新しく載せる／内容を変える／載せるのをやめる／閉店・移転の知らせ<br>お店の名前：<br>種類（喫茶店、理容店など）：<br>所在地：<br>電話（お店の固定電話）：<br>公式サイト：<br>あなたは：お店の人／お客さん<br>伝えたいこと：</pre>
-      <p class="req-btns">
-        <a class="app-install-cta" href="mailto:saihennavi@gmail.com?subject=%E3%80%90%E3%81%8A%E5%BA%97%E3%81%AE%E6%8E%B2%E8%BC%89%E3%80%91" data-i18n="req_mail">メールで送る</a>
-        <a class="req-btn" href="https://github.com/komaki-east-school-reorg/komaki-east-school-reorg.github.io/issues/new?template=shop.yml" target="_blank" rel="noopener" data-i18n="req_gh">GitHub で送る</a>
-        <button type="button" class="req-btn" data-copy="shop-tpl" hidden><span data-i18n="req_copy">文をコピー</span></button>
-        <span data-msg="copied" data-i18n="req_copied" hidden>コピーしました</span>
-      </p>
-      <p data-i18n="shops_dig">デジタル化を考えているお店には、小牧市の中小企業デジタル化支援補助金があります。費用の半分、100万円までで、令和8年度の受付は終わりました。次の年度のことは、下の商工振興課に確かめてください。</p>
-    </div>
-  </section>
-
-  <!-- id="contact" はトップページの「担当部署に直接たずねる」欄から張られている。外すとリンク切れ。 -->
-  <section class="section section-alt" id="contact">
-    <div class="container">
-      <h2 class="section-title ill-h ill-h--phone" data-i18n-html="contact_rel_h">関係する部署の問い合わせ先<small>Who to Contact</small></h2>
-      <p class="section-lead" data-i18n="contact_rel_lead">このページの内容に関係する市・県・国の部署です。番号は各部署が公表しているものです（2026年9月現在）。</p>
-      <h4 class="contact-level-h" data-i18n="rev_c_city_h">小牧市</h4>
-      <div class="table-wrap">
-        <table class="data-table">
-          <thead><tr><th data-i18n="contact_tbl_dept">部署</th><th data-i18n="contact_tbl_scope">このページで触れた事柄</th><th data-i18n="contact_tbl_tel">電話</th></tr></thead>
-          <tbody>
-            <tr><td lang="ja" translate="no">地域活性化営業部 商工振興課 商工労政係</td><td data-i18n="ct_w_city_shoko">商店や中小企業の支援、商工団体</td><td><a href="tel:0568761134">0568-76-1134</a></td></tr>
-            <tr><td lang="ja" translate="no">地域活性化営業部 商工振興課 新産業創出係</td><td data-i18n="ct_w_city_shinsan">中小企業のデジタル化支援補助金、創業の支援</td><td><a href="tel:0568761112">0568-76-1112</a></td></tr>
-            <tr><td lang="ja" translate="no">福祉部 地域包括ケア推進課 福祉政策係</td><td data-i18n="ct_w_city_hokatsu">移動スーパーの運行、地域の見守りと支え合い</td><td><a href="tel:0568761188">0568-76-1188</a></td></tr>
-            <tr><td lang="ja" translate="no">都市政策部 東部まちづくり推進室</td><td data-i18n="rev_c_c2_w">東部振興構想、桃花台ニュータウン、東部のまちづくり</td><td><a href="tel:0568395229">0568-39-5229</a></td></tr>
-          </tbody>
-        </table>
-      </div>
-      <h4 class="contact-level-h" data-i18n="rev_c_pref_h">愛知県</h4>
-      <div class="table-wrap">
-        <table class="data-table">
-          <thead><tr><th data-i18n="contact_tbl_dept">部署</th><th data-i18n="contact_tbl_scope">このページで触れた事柄</th><th data-i18n="contact_tbl_tel">電話</th></tr></thead>
-          <tbody>
-            <tr><td lang="ja" translate="no">経済産業局 商業流通課 商業振興グループ</td><td data-i18n="ct_w_pref_shogyo">商店街や地域の商業の振興</td><td><a href="tel:0529546337">052-954-6337</a></td></tr>
-          </tbody>
-        </table>
-      </div>
-      <h4 class="contact-level-h" data-i18n="contact_lv_nat">国</h4>
-      <div class="table-wrap">
-        <table class="data-table">
-          <thead><tr><th data-i18n="contact_tbl_dept">部署</th><th data-i18n="contact_tbl_scope">このページで触れた事柄</th><th data-i18n="contact_tbl_tel">電話</th></tr></thead>
-          <tbody>
-            <tr><td lang="ja" translate="no">中部経済産業局 産業部 流通・サービス産業課</td><td data-i18n="ct_w_nat_chubu">流通産業・サービス産業の振興、中小の小売店の支援（中部5県の担当）</td><td><a href="tel:0529510597">052-951-0597</a></td></tr>
-          </tbody>
-        </table>
-      </div>
-      <h4 class="contact-level-h" data-i18n="contact_lv_library">図書館で調べる</h4>
-      <p class="contact-library-lead" data-i18n="contact_library_lead">資料をそろえて自分で確かめたいときは、図書館の調べものの相談（レファレンス）も使えます。</p>
-      <div class="table-wrap">
-        <table class="data-table">
-          <thead>
-            <tr>
-              <th data-i18n="contact_tbl_dept">部署</th>
-              <th data-i18n="contact_tbl_scope">このページで触れた事柄</th>
-              <th data-i18n="contact_tbl_tel">電話</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><td lang="ja" translate="no">小牧市立図書館（教育委員会事務局 図書館・小牧市中央図書館内）</td><td data-i18n="ct_w_lib_city">調べものの相談（図書館資料の案内と相談）、郷土の資料</td><td><a href="tel:0568739951">0568-73-9951</a></td></tr>
-            <tr><td lang="ja" translate="no">東部市民センター 図書室（小牧市篠岡二丁目23番地）</td><td data-i18n="ct_w_lib_toubu">篠岡地区にある市の図書室。本の貸出と、中央図書館の資料の取り寄せ</td><td><a href="tel:0568790012">0568-79-0012</a></td></tr>
-            <tr><td lang="ja" translate="no">愛知県図書館 調査相談</td><td data-i18n="ct_w_lib_pref">調査相談（レファレンス）の専用電話。県の資料や、ほかの図書館の所蔵を含めた調べもの</td><td><a href="tel:0522123200">052-212-3200</a></td></tr>
-            <tr><td lang="ja" translate="no">国立国会図書館 東京本館</td><td data-i18n="ct_w_lib_ndl">国内で出版された資料と、国会・官庁の資料</td><td><a href="tel:0335812331">03-3581-2331</a><span data-i18n="contact_tel_main">（代表）</span></td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="contact-rel-note" data-i18n="contact_rel_note">※ 部署名は日本語のまま載せています。窓口や電話でそのまま伝えられるようにするためです。組織改編で名称や番号が変わることがあります。当サイトはどの部署とも関係がなく、問い合わせのときに当サイトの名前を出す必要はありません。</p>
     </div>
   </section>
 

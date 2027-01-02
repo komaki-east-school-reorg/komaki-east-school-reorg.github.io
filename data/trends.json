@@ -48,7 +48,7 @@
     "shisetsu"
    ],
    "looked": "2026-12-31",
-   "wrap": "section",
+   "wrap": "section-alt",
    "ill": "integrated"
   },
   "bus": {
@@ -60,7 +60,7 @@
     "jido"
    ],
    "looked": "2026-12-31",
-   "wrap": "h2",
+   "wrap": "section-alt",
    "ill": "bus"
   },
   "schedule": {
@@ -105,7 +105,7 @@
     "hiyo"
    ],
    "looked": "2027-01-01",
-   "wrap": "section",
+   "wrap": "section-alt",
    "ill": "sports"
   },
   "council": {
@@ -129,7 +129,7 @@
     "futoko"
    ],
    "looked": "2027-01-02",
-   "wrap": "section",
+   "wrap": "section-alt",
    "ill": "kids"
   },
   "nationwide": {
@@ -140,7 +140,7 @@
     "sekai"
    ],
    "looked": "2026-12-30",
-   "wrap": "h2",
+   "wrap": "section",
    "ill": "school"
   },
   "review": {
@@ -162,7 +162,7 @@
     "sensei"
    ],
    "looked": "2026-12-31",
-   "wrap": "section",
+   "wrap": "section-alt",
    "ill": "classroom"
   },
   "naze": {
@@ -173,7 +173,7 @@
     "sanka"
    ],
    "looked": "2026-12-30",
-   "wrap": "section",
+   "wrap": "section-alt",
    "ill": "form"
   },
   "shinooka": {
@@ -184,7 +184,7 @@
     "geino"
    ],
    "looked": "2026-12-30",
-   "wrap": "section",
+   "wrap": "section-alt",
    "ill": ""
   },
   "history": {
@@ -206,7 +206,7 @@
     "sanka"
    ],
    "looked": "2026-12-30",
-   "wrap": "section-alt",
+   "wrap": "section",
    "ill": "mailbox"
   },
   "pubcom-trends": {
@@ -217,7 +217,7 @@
     "chosa"
    ],
    "looked": "2026-12-30",
-   "wrap": "section-alt",
+   "wrap": "section",
    "ill": "voices"
   },
   "quiz": {
